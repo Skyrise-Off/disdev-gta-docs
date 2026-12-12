@@ -29,7 +29,7 @@
 
 ## Ajouter une page
 
-Les règles complètes sont dans le [README anglais](README.md#add-a-page) : sections générées par `node tools/build/build.js`, une page par langue au même chemin (`fr/…`), navigation par cartes, liens partout, des faits avec leurs sources, puis `node tools/check-links.js`.
+Les règles complètes sont dans le [README anglais](README.md#add-a-page) : sections générées par `node tools/build/build.js`, une page par langue au même chemin dans `languages/<code>/` (adresse publique `/<code>/…`), navigation par cartes, liens partout, des faits avec leurs sources, puis `node tools/check-links.js`.
 
 ## Sources et images
 

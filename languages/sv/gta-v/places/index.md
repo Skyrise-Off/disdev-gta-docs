@@ -1,0 +1,14 @@
+---
+title: "Platser"
+parent: "GTA V"
+nav_order: 2
+permalink: "/sv/gta-v/places/"
+lang: "sv"
+generated: true
+---
+
+# Platser
+
+Platser på kartan, interiörer, koordinater som är användbara för skript.
+
+Fylls på efter hand.

@@ -1,0 +1,29 @@
+---
+title: "Trains"
+parent: "Araç kataloğu"
+grand_parent: "Araçlar"
+nav_order: 22
+permalink: "/tr/gta-v/vehicles/catalogue/trains.html"
+lang: "tr"
+generated: true
+---
+
+# Trains
+
+Oyun sınıfı #21: 11 araç, alfabetik sırayla. [Kataloğa](index.md) · [tüm markalara](../brands/index.md) geri dön.
+
+<div class="vgrid">
+<div class="vcard" id="cablecar"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cablecar.webp" alt="Cable Car" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Cable Car</span><dl class="vfields"><div><dt>Model name</dt><dd><code>cablecar</code></dd></div><div><dt>Hash</dt><dd><code>3334677549</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="freight"><span class="vpic"><img src="https://docs.fivem.net/vehicles/freight.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>freight</code></dd></div><div><dt>Hash</dt><dd><code>1030400667</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="freight2"><span class="vpic"><img src="https://docs.fivem.net/vehicles/freight2.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>freight2</code></dd></div><div><dt>Hash</dt><dd><code>3852738056</code></dd></div><div><dt>DLC</dt><dd>The Chop Shop (build 3095)</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="freightcar"><span class="vpic"><img src="https://docs.fivem.net/vehicles/freightcar.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>freightcar</code></dd></div><div><dt>Hash</dt><dd><code>184361638</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="freightcar2"><span class="vpic"><img src="https://docs.fivem.net/vehicles/freightcar2.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>freightcar2</code></dd></div><div><dt>Hash</dt><dd><code>3186376089</code></dd></div><div><dt>DLC</dt><dd>Los Santos Tuners (build 2372)</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="freightcar3"><span class="vpic"><img src="https://docs.fivem.net/vehicles/freightcar3.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>freightcar3</code></dd></div><div><dt>Hash</dt><dd><code>2420957787</code></dd></div><div><dt>DLC</dt><dd>Agents of Sabotage (build 3407)</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="freightcont1"><span class="vpic"><img src="https://docs.fivem.net/vehicles/freightcont1.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>freightcont1</code></dd></div><div><dt>Hash</dt><dd><code>920453016</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="freightcont2"><span class="vpic"><img src="https://docs.fivem.net/vehicles/freightcont2.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>freightcont2</code></dd></div><div><dt>Hash</dt><dd><code>240201337</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="freightgrain"><span class="vpic"><img src="https://docs.fivem.net/vehicles/freightgrain.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>freightgrain</code></dd></div><div><dt>Hash</dt><dd><code>642617954</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="metrotrain"><span class="vpic"><img src="https://docs.fivem.net/vehicles/metrotrain.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>metrotrain</code></dd></div><div><dt>Hash</dt><dd><code>868868440</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+<div class="vcard" id="tankercar"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tankercar.webp" alt="Freight Train" width="160" height="90" loading="lazy"></span><div class="vbody"><span class="vname">Freight Train</span><dl class="vfields"><div><dt>Model name</dt><dd><code>tankercar</code></dd></div><div><dt>Hash</dt><dd><code>586013744</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Marka</dt><dd>Markasız</dd></div></dl></div></div>
+</div>
+
+Kaynaklar: oyunun araç listesi; görünen adlar, hash’ler, DLC’ler ve resimler [FiveM belgelerinden](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Erişim tarihi: 2026-12-12.

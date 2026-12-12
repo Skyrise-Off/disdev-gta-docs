@@ -1,0 +1,14 @@
+---
+title: "Personagens"
+parent: "GTA V"
+nav_order: 4
+permalink: "/pt-br/gta-v/characters/"
+lang: "pt-br"
+generated: true
+---
+
+# Personagens
+
+Personagens da história, peds e modelos de peds.
+
+A ser preenchido aos poucos.

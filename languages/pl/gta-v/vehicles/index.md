@@ -1,0 +1,31 @@
+---
+title: "Pojazdy"
+parent: "GTA V"
+nav_order: 1
+has_children: true
+has_toc: false
+cards:
+  - title: "Katalog pojazdów"
+    url: "/pl/gta-v/vehicles/catalogue/"
+    image: "https://docs.fivem.net/vehicles/zentorno.webp"
+    fit: "contain"
+    text: "Wszystkie pojazdy z obrazem (921)"
+  - title: "Marki pojazdów"
+    url: "/pl/gta-v/vehicles/brands/"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/4/42/Pegassi-GTAO-Logo.png/revision/latest?cb=20200519135219"
+    fit: "logo"
+    logo_w: 31
+    text: "Marki: 65, każda na osobnej stronie"
+  - title: "Klasy pojazdów"
+    url: "/pl/gta-v/vehicles/classes.html"
+    image: "https://docs.fivem.net/vehicles/police.webp"
+    fit: "contain"
+    text: "Klasy pojazdów w grze (23)"
+permalink: "/pl/gta-v/vehicles/"
+lang: "pl"
+generated: true
+---
+
+# Pojazdy
+
+{% include cards.html items=page.cards %}

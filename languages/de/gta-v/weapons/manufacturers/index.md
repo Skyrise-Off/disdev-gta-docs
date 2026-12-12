@@ -1,0 +1,19 @@
+---
+title: "Waffenhersteller"
+parent: "Waffen"
+grand_parent: "GTA V"
+nav_order: 20
+has_children: true
+has_toc: false
+permalink: "/de/gta-v/weapons/manufacturers/"
+lang: "de"
+generated: true
+---
+
+# Waffenhersteller
+
+Waffenhersteller aus GTA V und GTA Online, die das GTA Wiki nennt, mit ihren Waffen.
+
+{% include cards.html items=site.data.weapon_manufacturers_de %}
+
+Weitere Hersteller der [Wiki-Kategorie](https://gta.fandom.com/wiki/Category:Weapon_manufacturers) ohne verknüpfte GTA-V-Waffe: Aftermath, Black Eagle, Eberhard Munitions, Kabel (GTA Online), Power Metal (Werkzeuge). Abgerufen am 2026-12-12.

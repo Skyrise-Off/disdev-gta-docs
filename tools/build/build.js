@@ -4,7 +4,7 @@
 // - Facts live in tools/build/data/*.json (game data, FiveM documentation, GTA Wiki facts).
 // - Texts live in tools/build/i18n/<lang>.js. Code names (classes, model names, hashes, DLC,
 //   weapon groups, file and anchor names) are never translated.
-// - The first language is written at the site root, the others under /<lang>/ with the same paths.
+// - The first language is written at the site root, the others in languages/<lang>/ (public URL /<lang>/, same paths).
 // - Only files whose front matter has `generated: true` are overwritten. Hand-written pages are left alone.
 const fs = require('fs'), path = require('path');
 
@@ -78,8 +78,12 @@ for (const w of weapons) if (!weaponCat(w)) throw new Error('no category for wea
 
 // ---------- writing ----------
 let written = 0;
+// The first language is written at the root; the others in languages/<code>/ with a permalink
+// so that their public URL stays /<code>/<same path>.
+const pageUrl = rel => '/' + rel.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '.html');
 function page(lang, rel, front, body) {
-  const file = path.join(ROOT, lang === LANGS[0] ? '' : lang, rel);
+  const file = path.join(ROOT, lang === LANGS[0] ? '' : path.join('languages', lang), rel);
+  if (lang !== LANGS[0] && !front.permalink) front = { ...front, permalink: '/' + lang + pageUrl(rel) };
   if (fs.existsSync(file) && !/^generated: true$/m.test(fs.readFileSync(file, 'utf8').split('\n---')[0])) return; // hand-written page
   const fm = Object.entries({ ...front, lang, generated: true }).filter(([, v]) => v !== undefined).map(([k, v]) => {
     if (k === 'cards') return 'cards:\n' + v.map(c => Object.entries(c).filter(([, x]) => x !== '' && x != null).map(([ck, cv], i) => (i ? '    ' : '  - ') + ck + ': ' + JSON.stringify(cv)).join('\n')).join('\n');

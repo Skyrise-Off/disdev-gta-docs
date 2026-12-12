@@ -44,7 +44,7 @@ Built with Jekyll and the [Just the Docs](https://just-the-docs.com/) theme on G
 ```
 gta-docs/
 ├── index.md, gta-v/        English site (default language)
-├── fr/, de/, pt-br/ …      other languages, same paths
+├── languages/<code>/       other languages (fr, de, pt-br…), same paths; public URL /<code>/…
 ├── _includes/cards.html    card grid used by every navigation page
 ├── _includes/…             language switcher and per-language navigation
 ├── _sass/custom/           cards, logo frames, catalogue grids
@@ -67,13 +67,13 @@ gta-docs/
    ---
    ```
    A stub page you start filling by hand: remove its `generated: true` line first.
-3. **Every page exists in every language**, at the same path: `gta-v/places/my-topic.md`, `fr/gta-v/places/my-topic.md`, `de/gta-v/places/my-topic.md`… (one folder per language of `_config.yml`). Translate the prose, the titles and the labels; never translate code names (vehicle classes, model names, hashes, DLC names, weapon groups, file and anchor names).
+3. **Every page exists in every language**, at the same path: `gta-v/places/my-topic.md`, `languages/fr/gta-v/places/my-topic.md`, `languages/de/gta-v/places/my-topic.md`… (one folder per language of `_config.yml`; translated pages need `permalink: /<code>/gta-v/places/my-topic.html` so their URL stays `/<code>/…`). Translate the prose, the titles and the labels; never translate code names (vehicle classes, model names, hashes, DLC names, weapon groups, file and anchor names).
 4. **Navigation uses cards**, not tables: put a `cards:` list in the header and `{% include cards.html items=page.cards %}` in the text. Each card takes `title`, `url` (site path), `image` (linked URL or `/assets/images/...`), `fit` (`cover`, `contain`, `logo`, `icon`), `text`, `badge`. Tables are for real data only.
 5. **Link everything**: a class name links to its catalogue page, a brand to its page, a vehicle to `catalogue/<class>.md#<model name>`, a weapon to `weapons/<category>.md#<hash in lower case>`. Same logic for future categories: one page or anchor per item, linked at every mention.
 6. **Facts only, sources always**: names, numbers, lists, in our own words, with a link and the date consulted. Never copy long texts, never store an image from Rockstar or a wiki: link it.
 7. Run `node tools/check-links.js` (links, anchors, cards, menus, both languages), then commit with an English message.
 
-**Add a language:** add it under `languages:` in `_config.yml`, copy `tools/build/i18n/en.js` to `<code>.js` and translate it, run the build, then translate the hand-written pages under `<code>/`.
+**Add a language:** add it under `languages:` in `_config.yml`, copy `tools/build/i18n/en.js` to `<code>.js` and translate it, run the build, then translate the hand-written pages under `languages/<code>/`.
 
 ## Sources and images
 

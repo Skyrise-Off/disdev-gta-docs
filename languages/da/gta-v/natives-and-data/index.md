@@ -1,0 +1,19 @@
+---
+title: "Natives og data"
+parent: "GTA V"
+nav_order: 7
+permalink: "/da/gta-v/natives-and-data/"
+lang: "da"
+generated: true
+---
+
+# Natives og data
+
+Offentlige tekniske kilder om GTA V (natives, modellister, animationer, lyde…).
+
+| Kilde | Indhold |
+|---|---|
+| [Cfx.re Native Reference](https://docs.fivem.net/natives/) | GTA- og CFX-natives |
+| [FiveM-dokumentationen: køretøjsmodeller](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) | Modelnavne, hashes, DLC og billeder af køretøjer |
+| [FiveM-dokumentationen: våben](https://docs.fivem.net/docs/game-references/weapon-models/) | Våbens hashes, modeller, DLC og billeder |
+| [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) | Lister udtrukket fra spillet: køretøjer, objekter, peds, våben, animationer, partikler, lyde, IPL'er… |

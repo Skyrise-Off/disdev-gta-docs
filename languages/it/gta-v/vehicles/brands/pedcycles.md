@@ -1,0 +1,33 @@
+---
+title: "PED Cycles"
+parent: "Marche di veicoli"
+grand_parent: "Veicoli"
+permalink: "/it/gta-v/vehicles/brands/pedcycles.html"
+lang: "it"
+generated: true
+---
+
+# PED Cycles
+
+
+
+Produttore di biciclette (una marca beta secondo la wiki, citata nei dati delle gare).
+
+<dl class="dd-facts">
+<div><dt>Pagina della wiki</dt><dd><a href="https://gta.fandom.com/wiki/PED_Cycles">PED Cycles</a></dd></div>
+<div><dt>Giochi (wiki)</dt><dd>GTA V, GTA Online</dd></div>
+<div><dt>Ispirazione reale (wiki)</dt><dd>BMC Switzerland</dd></div>
+<div><dt>Nome nei dati del gioco</dt><dd>— (nessun modello porta questo stemma)</dd></div>
+<div><dt>Tipi di veicolo</dt><dd>—</dd></div>
+<div><dt>Logo (pagina del file sulla wiki)</dt><dd>—</dd></div>
+</dl>
+
+## Modelli
+
+
+
+## Note
+
+- Nessun modello porta questo stemma nei dati del gioco. La wiki la collega a: [BMX](../catalogue/cycles.md#bmx), [Cruiser](../catalogue/cycles.md#cruiser), [Scorcher](../catalogue/cycles.md#scorcher) ([categoria](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_PED_Cycles)).
+- Una marca beta secondo la pagina elenco della wiki.
+- Consultato il 2026-12-12.
