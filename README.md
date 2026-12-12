@@ -4,11 +4,13 @@ nav_order: 1
 permalink: /
 ---
 
-# GTA Docs (DisDev)
+# GTA Docs
 
-Base de connaissances du studio DisDev sur l'univers Grand Theft Auto. Elle se remplit au fur et à mesure des besoins des scripts : quand on cherche une info sur le jeu, on la range ici pour la retrouver la prochaine fois.
+Base de connaissances sur l'univers Grand Theft Auto. Elle se remplit au fur et à mesure : quand on cherche une info sur le jeu, on la range ici pour la retrouver la prochaine fois.
 
-> **Non-affiliation.** Ce dépôt n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires. On n'y stocke aucun fichier du jeu, aucune image de Rockstar ni du wiki : seulement des faits et des liens.
+> **Non-affiliation.** Ce dépôt n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires. On n'y stocke aucun fichier du jeu, aucune image n'est copiée ici : seulement des faits et des liens.
+
+**Images.** Les logos et les photos de véhicules sont affichés depuis leurs sites d'origine (documentation FiveM, GTA Wiki). Ils appartiennent à Rockstar Games et ne sont pas stockés dans ce dépôt.
 
 ## Organisation
 
@@ -54,7 +56,7 @@ Le dépôt est prêt pour GitHub Pages : Jekyll avec le thème [Just the Docs](h
 
 - **Des faits, dans nos mots.** Noms, chiffres, coordonnées, listes : oui. Jamais de long texte copié depuis le wiki ou un autre site.
 - **Toujours la source** : un lien et la **date de consultation** (AAAA-MM-JJ) pour chaque info.
-- **Aucune image** de Rockstar ou du wiki dans le dépôt : un lien vers la page du fichier suffit.
+- **Aucune image copiée** dans le dépôt : on l'affiche depuis son site d'origine (balise `<img>`) avec la source à côté.
 - **Rien d'inventé.** Si une info n'est pas sûre, l'écrire (« à vérifier en jeu »).
 - Sources habituelles : [GTA Wiki (Fandom)](https://gta.fandom.com/) (via son API `https://gta.fandom.com/api.php`), les données du jeu, la documentation Cfx.re et les natives.
 

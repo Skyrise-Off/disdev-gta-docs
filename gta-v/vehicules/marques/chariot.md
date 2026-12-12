@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Chariot
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/7/70/Chariot-Logo-GTAO.png/revision/latest?cb=20181211193553" alt="Logo Chariot" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Chariot-Logo-GTAO.png) (Rockstar Games)</small>
+
 Carrossier de corbillards (un seul modèle).
 
 | | |
@@ -16,15 +20,16 @@ Carrossier de corbillards (un seul modèle).
 | Nom dans les données du jeu | `Chariot` |
 | Types de véhicules | voitures |
 | Logo (page du fichier sur le wiki) | [Chariot-Logo-GTAO.png](https://gta.fandom.com/wiki/File:Chariot-Logo-GTAO.png) |
-| Image de clé DisDev (slug) | `chariot` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 1 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 1 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Romero Hearse | `romero` | Berlines |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/romero.webp" alt="Romero Hearse" width="160" loading="lazy"> | Romero Hearse | `romero` | Berlines |
 
 ## Notes
 

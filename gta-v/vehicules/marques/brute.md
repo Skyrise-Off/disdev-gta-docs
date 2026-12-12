@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Brute
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/3/3c/Brute-Preview-GTAO-Logo.png/revision/latest?cb=20180802001707" alt="Logo Brute" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Brute-Preview-GTAO-Logo.png) (Rockstar Games)</small>
+
 Constructeur américain de camions, vans de livraison, bus et engins.
 
 | | |
@@ -16,26 +20,27 @@ Constructeur américain de camions, vans de livraison, bus et engins.
 | Nom dans les données du jeu | `Brute` |
 | Types de véhicules | utilitaires |
 | Logo (page du fichier sur le wiki) | [Brute-Preview-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Brute-Preview-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | `brute` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 12 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 12 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Bobcat Security Stockade | `stockade4` | Commerciaux |
-| Boxville | `boxville` | Vans |
-| Boxville | `boxville3` | Vans |
-| Boxville | `boxville4` | Vans |
-| Boxville (LSDS) | `boxville6` | Vans |
-| Camper | `camper` | Vans |
-| Pony | `pony` | Vans |
-| Pony | `pony2` | Vans |
-| Stockade | `stockade` | Commerciaux |
-| Stockade | `stockade3` | Commerciaux |
-| Taco Van | `taco` | Vans |
-| Tipper | `tiptruck` | Industriels |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/stockade4.webp" alt="Bobcat Security Stockade" width="160" loading="lazy"> | Bobcat Security Stockade | `stockade4` | Commerciaux |
+| <img src="https://docs.fivem.net/vehicles/boxville.webp" alt="Boxville" width="160" loading="lazy"> | Boxville | `boxville` | Vans |
+| <img src="https://docs.fivem.net/vehicles/boxville3.webp" alt="Boxville" width="160" loading="lazy"> | Boxville | `boxville3` | Vans |
+| <img src="https://docs.fivem.net/vehicles/boxville4.webp" alt="Boxville" width="160" loading="lazy"> | Boxville | `boxville4` | Vans |
+| <img src="https://docs.fivem.net/vehicles/boxville6.webp" alt="Boxville (LSDS)" width="160" loading="lazy"> | Boxville (LSDS) | `boxville6` | Vans |
+| <img src="https://docs.fivem.net/vehicles/camper.webp" alt="Camper" width="160" loading="lazy"> | Camper | `camper` | Vans |
+| <img src="https://docs.fivem.net/vehicles/pony.webp" alt="Pony" width="160" loading="lazy"> | Pony | `pony` | Vans |
+| <img src="https://docs.fivem.net/vehicles/pony2.webp" alt="Pony" width="160" loading="lazy"> | Pony | `pony2` | Vans |
+| <img src="https://docs.fivem.net/vehicles/stockade.webp" alt="Stockade" width="160" loading="lazy"> | Stockade | `stockade` | Commerciaux |
+| <img src="https://docs.fivem.net/vehicles/stockade3.webp" alt="Stockade" width="160" loading="lazy"> | Stockade | `stockade3` | Commerciaux |
+| <img src="https://docs.fivem.net/vehicles/taco.webp" alt="Taco Van" width="160" loading="lazy"> | Taco Van | `taco` | Vans |
+| <img src="https://docs.fivem.net/vehicles/tiptruck.webp" alt="Tipper" width="160" loading="lazy"> | Tipper | `tiptruck` | Industriels |
 
 ## Notes
 

@@ -16,15 +16,16 @@ Constructeur néerlandais, un coupé sportif (GTA Online).
 | Nom dans les données du jeu | `Vysser` |
 | Types de véhicules | voitures |
 | Logo (page du fichier sur le wiki) | — |
-| Image de clé DisDev (slug) | — |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 1 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 1 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Neo | `neo` | Sportives |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/neo.webp" alt="Neo" width="160" loading="lazy"> | Neo | `neo` | Sportives |
 
 ## Notes
 

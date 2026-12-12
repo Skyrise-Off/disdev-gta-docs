@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Liberty City Cycles (LCC)
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/Logo2-IV-LCC.png/revision/latest?cb=20130616145923" alt="Logo Liberty City Cycles (LCC)" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Logo2-IV-LCC.png) (Rockstar Games)</small>
+
 Fabricant de motos de type chopper, basé à Liberty City. Nom affiché en jeu : LCC.
 
 | | |
@@ -16,18 +20,19 @@ Fabricant de motos de type chopper, basé à Liberty City. Nom affiché en jeu :
 | Nom dans les données du jeu | `LCC` |
 | Types de véhicules | motos |
 | Logo (page du fichier sur le wiki) | [Logo2-IV-LCC.png](https://gta.fandom.com/wiki/File:Logo2-IV-LCC.png) |
-| Image de clé DisDev (slug) | `lcc` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 4 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 4 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Avarus | `avarus` | Motos |
-| Hexer | `hexer` | Motos |
-| Innovation | `innovation` | Motos |
-| Sanctus | `sanctus` | Motos |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/avarus.webp" alt="Avarus" width="160" loading="lazy"> | Avarus | `avarus` | Motos |
+| <img src="https://docs.fivem.net/vehicles/hexer.webp" alt="Hexer" width="160" loading="lazy"> | Hexer | `hexer` | Motos |
+| <img src="https://docs.fivem.net/vehicles/innovation.webp" alt="Innovation" width="160" loading="lazy"> | Innovation | `innovation` | Motos |
+| <img src="https://docs.fivem.net/vehicles/sanctus.webp" alt="Sanctus" width="160" loading="lazy"> | Sanctus | `sanctus` | Motos |
 
 ## Notes
 

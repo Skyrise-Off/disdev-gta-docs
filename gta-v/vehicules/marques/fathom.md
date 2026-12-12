@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Fathom
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/a/ae/Fathom-GTAO-Logo.png/revision/latest?cb=20181211201002" alt="Logo Fathom" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Fathom-GTAO-Logo.png) (Rockstar Games)</small>
+
 Constructeur japonais de SUV et coupés haut de gamme.
 
 | | |
@@ -16,17 +20,18 @@ Constructeur japonais de SUV et coupés haut de gamme.
 | Nom dans les données du jeu | `Fathom` |
 | Types de véhicules | voitures |
 | Logo (page du fichier sur le wiki) | [Fathom-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Fathom-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | `fathom` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 3 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 3 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| FQ 2 | `fq2` | SUV |
-| FR36 | `driftfr36` | Coupés |
-| FR36 | `fr36` | Coupés |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/fq2.webp" alt="FQ 2" width="160" loading="lazy"> | FQ 2 | `fq2` | SUV |
+| <img src="https://docs.fivem.net/vehicles/driftfr36.webp" alt="FR36" width="160" loading="lazy"> | FR36 | `driftfr36` | Coupés |
+| <img src="https://docs.fivem.net/vehicles/fr36.webp" alt="FR36" width="160" loading="lazy"> | FR36 | `fr36` | Coupés |
 
 ## Notes
 

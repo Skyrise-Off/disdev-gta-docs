@@ -16,7 +16,6 @@ Fabricant de vélos (marque beta selon le wiki, citée dans les données des cou
 | Nom dans les données du jeu | — (aucun modèle ne porte cette marque) |
 | Types de véhicules | — |
 | Logo (page du fichier sur le wiki) | — |
-| Image de clé DisDev (slug) | — |
 
 ## Modèles
 

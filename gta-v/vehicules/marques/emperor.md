@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Emperor
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/1/16/Emperor-GTAO-Logo.png/revision/latest?cb=20200419073336" alt="Logo Emperor" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Emperor-GTAO-Logo.png) (Rockstar Games)</small>
+
 Constructeur japonais de voitures de luxe et sportives.
 
 | | |
@@ -16,17 +20,18 @@ Constructeur japonais de voitures de luxe et sportives.
 | Nom dans les données du jeu | `Emperor` |
 | Types de véhicules | voitures |
 | Logo (page du fichier sur le wiki) | [Emperor-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Emperor-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | `emperor` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 3 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 3 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| ETR1 | `sheava` | Supersportives |
-| Habanero | `habanero` | SUV |
-| Vectre | `vectre` | Sportives |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/sheava.webp" alt="ETR1" width="160" loading="lazy"> | ETR1 | `sheava` | Supersportives |
+| <img src="https://docs.fivem.net/vehicles/habanero.webp" alt="Habanero" width="160" loading="lazy"> | Habanero | `habanero` | SUV |
+| <img src="https://docs.fivem.net/vehicles/vectre.webp" alt="Vectre" width="160" loading="lazy"> | Vectre | `vectre` | Sportives |
 
 ## Notes
 

@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Eberhard
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/Eberhard-GTAO-LogoOnWhite.png/revision/latest?cb=20241210132905" alt="Logo Eberhard" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png) (Rockstar Games)</small>
+
 Constructeur aéronautique et d'armement (GTA Online, 2024).
 
 | | |
@@ -16,15 +20,16 @@ Constructeur aéronautique et d'armement (GTA Online, 2024).
 | Nom dans les données du jeu | `Eberhard` |
 | Types de véhicules | avions |
 | Logo (page du fichier sur le wiki) | [Eberhard-GTAO-LogoOnWhite.png](https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png) |
-| Image de clé DisDev (slug) | `eberhard` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 1 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 1 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Titan 250 D | `titan2` | Avions |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/titan2.webp" alt="Titan 250 D" width="160" loading="lazy"> | Titan 250 D | `titan2` | Avions |
 
 ## Notes
 

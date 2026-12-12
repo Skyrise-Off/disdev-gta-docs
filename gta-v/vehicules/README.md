@@ -12,7 +12,7 @@ permalink: /gta-v/vehicules/
 
 ## Classes de véhicules
 
-Numéros renvoyés par le native `GET_VEHICLE_CLASS`. Le nombre de modèles vient de `scripts/disdev_vehicles/server/data/vehicle_makes.lua` (studio DisDev, 2026-12-12).
+Numéros renvoyés par le native `GET_VEHICLE_CLASS`. Le nombre de modèles vient des données du jeu (liste des modèles, consultée le 2026-12-12).
 
 | N° | Classe (jeu) | En français | Modèles |
 |---|---|---|---|

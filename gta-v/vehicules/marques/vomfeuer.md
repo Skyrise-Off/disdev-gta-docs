@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Vom Feuer
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/VomFeuer-GTAO-TextLogo.png/revision/latest?cb=20210827091432" alt="Logo Vom Feuer" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png) (Rockstar Games)</small>
+
 Fabricant d'armes autrichien ; n'apparaît comme marque que sur une remorque militaire dans les données.
 
 | | |
@@ -16,15 +20,16 @@ Fabricant d'armes autrichien ; n'apparaît comme marque que sur une remorque mil
 | Nom dans les données du jeu | `Vom Feuer` |
 | Types de véhicules | utilitaires |
 | Logo (page du fichier sur le wiki) | [VomFeuer-GTAO-TextLogo.png](https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png) |
-| Image de clé DisDev (slug) | `vomfeuer` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 1 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 1 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Anti-Aircraft Trailer | `trailersmall2` | Militaires |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/trailersmall2.webp" alt="Anti-Aircraft Trailer" width="160" loading="lazy"> | Anti-Aircraft Trailer | `trailersmall2` | Militaires |
 
 ## Notes
 

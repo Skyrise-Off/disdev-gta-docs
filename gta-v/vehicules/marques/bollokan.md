@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Bollokan
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/b/b7/Bollokan-GTAO-Logo.png/revision/latest?cb=20181211202513" alt="Logo Bollokan" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Bollokan-GTAO-Logo.png) (Rockstar Games)</small>
+
 Constructeur sud-coréen de voitures courantes.
 
 | | |
@@ -16,16 +20,17 @@ Constructeur sud-coréen de voitures courantes.
 | Nom dans les données du jeu | `Bollokan` |
 | Types de véhicules | voitures |
 | Logo (page du fichier sur le wiki) | [Bollokan-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Bollokan-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | `bollokan` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 2 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 2 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Envisage | `envisage` | Sportives |
-| Prairie | `prairie` | Compactes |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/envisage.webp" alt="Envisage" width="160" loading="lazy"> | Envisage | `envisage` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/prairie.webp" alt="Prairie" width="160" loading="lazy"> | Prairie | `prairie` | Compactes |
 
 ## Notes
 

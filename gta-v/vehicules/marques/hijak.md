@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Hijak
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/4/49/Hijak-GTAV-AutoCompanyName.png/revision/latest?cb=20181211193319" alt="Logo Hijak" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Hijak-GTAV-AutoCompanyName.png) (Rockstar Games)</small>
+
 Constructeur américain de coupés et sportives.
 
 | | |
@@ -16,16 +20,17 @@ Constructeur américain de coupés et sportives.
 | Nom dans les données du jeu | `Hijak` |
 | Types de véhicules | voitures |
 | Logo (page du fichier sur le wiki) | [Hijak-GTAV-AutoCompanyName.png](https://gta.fandom.com/wiki/File:Hijak-GTAV-AutoCompanyName.png) |
-| Image de clé DisDev (slug) | `hijak` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 2 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 2 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Khamelion | `khamelion` | Sportives |
-| Ruston | `ruston` | Sportives |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/khamelion.webp" alt="Khamelion" width="160" loading="lazy"> | Khamelion | `khamelion` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/ruston.webp" alt="Ruston" width="160" loading="lazy"> | Ruston | `ruston` | Sportives |
 
 ## Notes
 

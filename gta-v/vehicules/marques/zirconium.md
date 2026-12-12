@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Zirconium
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/7/78/Zirconium-Preview-GTAO-Logo.png/revision/latest?cb=20180802004510" alt="Logo Zirconium" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Zirconium-Preview-GTAO-Logo.png) (Rockstar Games)</small>
+
 Constructeur américain : camping-cars (gamme Journey) et break.
 
 | | |
@@ -16,17 +20,18 @@ Constructeur américain : camping-cars (gamme Journey) et break.
 | Nom dans les données du jeu | `Zirconium` |
 | Types de véhicules | voitures, utilitaires |
 | Logo (page du fichier sur le wiki) | [Zirconium-Preview-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Zirconium-Preview-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | `zirconium` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 3 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 3 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Journey | `journey` | Vans |
-| Journey II | `journey2` | Vans |
-| Stratum | `stratum` | Berlines |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/journey.webp" alt="Journey" width="160" loading="lazy"> | Journey | `journey` | Vans |
+| <img src="https://docs.fivem.net/vehicles/journey2.webp" alt="Journey II" width="160" loading="lazy"> | Journey II | `journey2` | Vans |
+| <img src="https://docs.fivem.net/vehicles/stratum.webp" alt="Stratum" width="160" loading="lazy"> | Stratum | `stratum` | Berlines |
 
 ## Notes
 

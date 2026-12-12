@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Stanley
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/6/69/Logo-stanley.png/revision/latest?cb=20150314235816" alt="Logo Stanley" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Logo-stanley.png) (Rockstar Games)</small>
+
 Fabricant américain de tracteurs.
 
 | | |
@@ -16,16 +20,17 @@ Fabricant américain de tracteurs.
 | Nom dans les données du jeu | `Stanley` |
 | Types de véhicules | utilitaires |
 | Logo (page du fichier sur le wiki) | [Logo-stanley.png](https://gta.fandom.com/wiki/File:Logo-stanley.png) |
-| Image de clé DisDev (slug) | `stanley` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 2 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 2 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Fieldmaster | `tractor2` | Utilitaires |
-| Fieldmaster | `tractor3` | Utilitaires |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/tractor2.webp" alt="Fieldmaster" width="160" loading="lazy"> | Fieldmaster | `tractor2` | Utilitaires |
+| <img src="https://docs.fivem.net/vehicles/tractor3.webp" alt="Fieldmaster" width="160" loading="lazy"> | Fieldmaster | `tractor3` | Utilitaires |
 
 ## Notes
 

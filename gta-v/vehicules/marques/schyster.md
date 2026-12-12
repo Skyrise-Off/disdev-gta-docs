@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Schyster
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/c/c2/Logo-IV-Schyster.png/revision/latest?cb=20181212080815" alt="Logo Schyster" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Logo-IV-Schyster.png) (Rockstar Games)</small>
+
 Constructeur américain de véhicules de milieu de gamme.
 
 | | |
@@ -16,16 +20,17 @@ Constructeur américain de véhicules de milieu de gamme.
 | Nom dans les données du jeu | `Schyster` |
 | Types de véhicules | voitures |
 | Logo (page du fichier sur le wiki) | [Logo-IV-Schyster.png](https://gta.fandom.com/wiki/File:Logo-IV-Schyster.png) |
-| Image de clé DisDev (slug) | `schyster` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 2 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 2 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Deviant | `deviant` | Muscle cars |
-| Fusilade | `fusilade` | Sportives |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/deviant.webp" alt="Deviant" width="160" loading="lazy"> | Deviant | `deviant` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/fusilade.webp" alt="Fusilade" width="160" loading="lazy"> | Fusilade | `fusilade` | Sportives |
 
 ## Notes
 

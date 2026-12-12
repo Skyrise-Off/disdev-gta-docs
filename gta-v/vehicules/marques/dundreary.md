@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Dundreary
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/9/9d/Dundreary-GTAO-Logo.png/revision/latest?cb=20200815145011" alt="Logo Dundreary" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Dundreary-GTAO-Logo.png) (Rockstar Games)</small>
+
 Constructeur américain de berlines, coupés et SUV de luxe.
 
 | | |
@@ -16,20 +20,21 @@ Constructeur américain de berlines, coupés et SUV de luxe.
 | Nom dans les données du jeu | `Dundreary` |
 | Types de véhicules | voitures |
 | Logo (page du fichier sur le wiki) | [Dundreary-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Dundreary-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | `dundreary` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 6 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 6 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Landstalker | `landstalker` | SUV |
-| Landstalker XL | `landstalker2` | SUV |
-| Regina | `regina` | Berlines |
-| Stretch | `stretch` | Berlines |
-| Virgo Classic | `virgo3` | Muscle cars |
-| Virgo Classic Custom | `virgo2` | Muscle cars |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/landstalker.webp" alt="Landstalker" width="160" loading="lazy"> | Landstalker | `landstalker` | SUV |
+| <img src="https://docs.fivem.net/vehicles/landstalker2.webp" alt="Landstalker XL" width="160" loading="lazy"> | Landstalker XL | `landstalker2` | SUV |
+| <img src="https://docs.fivem.net/vehicles/regina.webp" alt="Regina" width="160" loading="lazy"> | Regina | `regina` | Berlines |
+| <img src="https://docs.fivem.net/vehicles/stretch.webp" alt="Stretch" width="160" loading="lazy"> | Stretch | `stretch` | Berlines |
+| <img src="https://docs.fivem.net/vehicles/virgo3.webp" alt="Virgo Classic" width="160" loading="lazy"> | Virgo Classic | `virgo3` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/virgo2.webp" alt="Virgo Classic Custom" width="160" loading="lazy"> | Virgo Classic Custom | `virgo2` | Muscle cars |
 
 ## Notes
 

@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Buckingham
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/e/ee/Buckingham-GTAO-TextLogo.png/revision/latest?cb=20210827091343" alt="Logo Buckingham" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Buckingham-GTAO-TextLogo.png) (Rockstar Games)</small>
+
 Constructeur aéronautique : avions et hélicoptères civils et militaires.
 
 | | |
@@ -16,31 +20,32 @@ Constructeur aéronautique : avions et hélicoptères civils et militaires.
 | Nom dans les données du jeu | `Buckingham` |
 | Types de véhicules | hélicoptères, avions |
 | Logo (page du fichier sur le wiki) | [Buckingham-GTAO-TextLogo.png](https://gta.fandom.com/wiki/File:Buckingham-GTAO-TextLogo.png) |
-| Image de clé DisDev (slug) | `buckingham` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 17 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 17 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Alpha-Z1 | `alphaz1` | Avions |
-| Conada | `conada` | Hélicoptères |
-| DH-7 Iron Mule | `cargobob5` | Hélicoptères |
-| Howard NX-25 | `howard` | Avions |
-| Luxor | `luxor` | Avions |
-| Luxor Deluxe | `luxor2` | Avions |
-| Miljet | `miljet` | Avions |
-| Nimbus | `nimbus` | Avions |
-| Pyro | `pyro` | Avions |
-| Shamal | `shamal` | Avions |
-| SuperVolito | `supervolito` | Hélicoptères |
-| SuperVolito Carbon | `supervolito2` | Hélicoptères |
-| Swift | `swift` | Hélicoptères |
-| Swift Deluxe | `swift2` | Hélicoptères |
-| Vestra | `vestra` | Avions |
-| Volatus | `volatus` | Hélicoptères |
-| Weaponized Conada | `conada2` | Hélicoptères |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/alphaz1.webp" alt="Alpha-Z1" width="160" loading="lazy"> | Alpha-Z1 | `alphaz1` | Avions |
+| <img src="https://docs.fivem.net/vehicles/conada.webp" alt="Conada" width="160" loading="lazy"> | Conada | `conada` | Hélicoptères |
+| <img src="https://docs.fivem.net/vehicles/cargobob5.webp" alt="DH-7 Iron Mule" width="160" loading="lazy"> | DH-7 Iron Mule | `cargobob5` | Hélicoptères |
+| <img src="https://docs.fivem.net/vehicles/howard.webp" alt="Howard NX-25" width="160" loading="lazy"> | Howard NX-25 | `howard` | Avions |
+| <img src="https://docs.fivem.net/vehicles/luxor.webp" alt="Luxor" width="160" loading="lazy"> | Luxor | `luxor` | Avions |
+| <img src="https://docs.fivem.net/vehicles/luxor2.webp" alt="Luxor Deluxe" width="160" loading="lazy"> | Luxor Deluxe | `luxor2` | Avions |
+| <img src="https://docs.fivem.net/vehicles/miljet.webp" alt="Miljet" width="160" loading="lazy"> | Miljet | `miljet` | Avions |
+| <img src="https://docs.fivem.net/vehicles/nimbus.webp" alt="Nimbus" width="160" loading="lazy"> | Nimbus | `nimbus` | Avions |
+| <img src="https://docs.fivem.net/vehicles/pyro.webp" alt="Pyro" width="160" loading="lazy"> | Pyro | `pyro` | Avions |
+| <img src="https://docs.fivem.net/vehicles/shamal.webp" alt="Shamal" width="160" loading="lazy"> | Shamal | `shamal` | Avions |
+| <img src="https://docs.fivem.net/vehicles/supervolito.webp" alt="SuperVolito" width="160" loading="lazy"> | SuperVolito | `supervolito` | Hélicoptères |
+| <img src="https://docs.fivem.net/vehicles/supervolito2.webp" alt="SuperVolito Carbon" width="160" loading="lazy"> | SuperVolito Carbon | `supervolito2` | Hélicoptères |
+| <img src="https://docs.fivem.net/vehicles/swift.webp" alt="Swift" width="160" loading="lazy"> | Swift | `swift` | Hélicoptères |
+| <img src="https://docs.fivem.net/vehicles/swift2.webp" alt="Swift Deluxe" width="160" loading="lazy"> | Swift Deluxe | `swift2` | Hélicoptères |
+| <img src="https://docs.fivem.net/vehicles/vestra.webp" alt="Vestra" width="160" loading="lazy"> | Vestra | `vestra` | Avions |
+| <img src="https://docs.fivem.net/vehicles/volatus.webp" alt="Volatus" width="160" loading="lazy"> | Volatus | `volatus` | Hélicoptères |
+| <img src="https://docs.fivem.net/vehicles/conada2.webp" alt="Weaponized Conada" width="160" loading="lazy"> | Weaponized Conada | `conada2` | Hélicoptères |
 
 ## Notes
 

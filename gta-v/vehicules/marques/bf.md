@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Bürgerfahrzeug (BF)
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/b/b9/BF-Logo-GTAO.png/revision/latest?cb=20181211200428" alt="Logo Bürgerfahrzeug (BF)" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:BF-Logo-GTAO.png) (Rockstar Games)</small>
+
 Constructeur allemand de véhicules populaires, anciens et tout-terrain. Nom affiché en jeu : BF.
 
 | | |
@@ -16,25 +20,26 @@ Constructeur allemand de véhicules populaires, anciens et tout-terrain. Nom aff
 | Nom dans les données du jeu | `BF` |
 | Types de véhicules | voitures, utilitaires |
 | Logo (page du fichier sur le wiki) | [BF-Logo-GTAO.png](https://gta.fandom.com/wiki/File:BF-Logo-GTAO.png) |
-| Image de clé DisDev (slug) | `bf` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 11 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 11 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Bifta | `bifta` | Tout-terrain |
-| Club | `club` | Compactes |
-| Dune Buggy | `dune` | Tout-terrain |
-| Dune FAV | `dune3` | Tout-terrain |
-| Injection | `bfinjection` | Tout-terrain |
-| Raptor | `raptor` | Sportives |
-| Surfer | `surfer` | Vans |
-| Surfer | `surfer2` | Vans |
-| Surfer Custom | `surfer3` | Vans |
-| Weevil | `weevil` | Compactes |
-| Weevil Custom | `weevil2` | Muscle cars |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/bifta.webp" alt="Bifta" width="160" loading="lazy"> | Bifta | `bifta` | Tout-terrain |
+| <img src="https://docs.fivem.net/vehicles/club.webp" alt="Club" width="160" loading="lazy"> | Club | `club` | Compactes |
+| <img src="https://docs.fivem.net/vehicles/dune.webp" alt="Dune Buggy" width="160" loading="lazy"> | Dune Buggy | `dune` | Tout-terrain |
+| <img src="https://docs.fivem.net/vehicles/dune3.webp" alt="Dune FAV" width="160" loading="lazy"> | Dune FAV | `dune3` | Tout-terrain |
+| <img src="https://docs.fivem.net/vehicles/bfinjection.webp" alt="Injection" width="160" loading="lazy"> | Injection | `bfinjection` | Tout-terrain |
+| <img src="https://docs.fivem.net/vehicles/raptor.webp" alt="Raptor" width="160" loading="lazy"> | Raptor | `raptor` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/surfer.webp" alt="Surfer" width="160" loading="lazy"> | Surfer | `surfer` | Vans |
+| <img src="https://docs.fivem.net/vehicles/surfer2.webp" alt="Surfer" width="160" loading="lazy"> | Surfer | `surfer2` | Vans |
+| <img src="https://docs.fivem.net/vehicles/surfer3.webp" alt="Surfer Custom" width="160" loading="lazy"> | Surfer Custom | `surfer3` | Vans |
+| <img src="https://docs.fivem.net/vehicles/weevil.webp" alt="Weevil" width="160" loading="lazy"> | Weevil | `weevil` | Compactes |
+| <img src="https://docs.fivem.net/vehicles/weevil2.webp" alt="Weevil Custom" width="160" loading="lazy"> | Weevil Custom | `weevil2` | Muscle cars |
 
 ## Notes
 

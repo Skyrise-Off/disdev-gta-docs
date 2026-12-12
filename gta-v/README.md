@@ -17,5 +17,5 @@ Index des catégories.
 | [armes/](armes/README.md) | Armes et fabricants d'armes | À remplir |
 | [personnages/](personnages/README.md) | Personnages et PNJ | À remplir |
 | [entreprises-et-marques/](entreprises-et-marques/README.md) | Marques fictives hors véhicules | À remplir |
-| [missions-et-braquages/](missions-et-braquages/README.md) | Missions, braquages, activités | Liens vers les recherches du studio |
-| [natives-et-donnees/](natives-et-donnees/README.md) | Natives, listes de données du jeu | Liens vers les sources |
+| [missions-et-braquages/](missions-et-braquages/README.md) | Missions, braquages, activités | À remplir |
+| [natives-et-donnees/](natives-et-donnees/README.md) | Natives, listes de données du jeu | Sources publiques |

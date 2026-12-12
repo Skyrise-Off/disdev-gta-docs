@@ -16,18 +16,19 @@ Constructeur aéronautique américain : avions et hélicoptères militaires, de 
 | Nom dans les données du jeu | `Western` |
 | Types de véhicules | avions |
 | Logo (page du fichier sur le wiki) | [WesternCompany-GTAO-Logo.png](https://gta.fandom.com/wiki/File:WesternCompany-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | — |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 4 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 4 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Besra | `besra` | Avions |
-| Duster 300-H | `duster2` | Avions |
-| Rogue | `rogue` | Avions |
-| Seabreeze | `seabreeze` | Avions |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/besra.webp" alt="Besra" width="160" loading="lazy"> | Besra | `besra` | Avions |
+| <img src="https://docs.fivem.net/vehicles/duster2.webp" alt="Duster 300-H" width="160" loading="lazy"> | Duster 300-H | `duster2` | Avions |
+| <img src="https://docs.fivem.net/vehicles/rogue.webp" alt="Rogue" width="160" loading="lazy"> | Rogue | `rogue` | Avions |
+| <img src="https://docs.fivem.net/vehicles/seabreeze.webp" alt="Seabreeze" width="160" loading="lazy"> | Seabreeze | `seabreeze` | Avions |
 
 ## Notes
 

@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Cheval
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/Cheval-Logo-Badge-GTAO.png/revision/latest?cb=20181211210651" alt="Logo Cheval" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Cheval-Logo-Badge-GTAO.png) (Rockstar Games)</small>
+
 Constructeur de berlines, pick-up et sportives.
 
 | | |
@@ -16,19 +20,20 @@ Constructeur de berlines, pick-up et sportives.
 | Nom dans les données du jeu | `Cheval` |
 | Types de véhicules | voitures |
 | Logo (page du fichier sur le wiki) | [Cheval-Logo-Badge-GTAO.png](https://gta.fandom.com/wiki/File:Cheval-Logo-Badge-GTAO.png) |
-| Image de clé DisDev (slug) | `cheval` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 5 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 5 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Fugitive | `fugitive` | Berlines |
-| Marshall | `marshall` | Tout-terrain |
-| Picador | `picador` | Muscle cars |
-| Surge | `surge` | Berlines |
-| Taipan | `taipan` | Supersportives |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/fugitive.webp" alt="Fugitive" width="160" loading="lazy"> | Fugitive | `fugitive` | Berlines |
+| <img src="https://docs.fivem.net/vehicles/marshall.webp" alt="Marshall" width="160" loading="lazy"> | Marshall | `marshall` | Tout-terrain |
+| <img src="https://docs.fivem.net/vehicles/picador.webp" alt="Picador" width="160" loading="lazy"> | Picador | `picador` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/surge.webp" alt="Surge" width="160" loading="lazy"> | Surge | `surge` | Berlines |
+| <img src="https://docs.fivem.net/vehicles/taipan.webp" alt="Taipan" width="160" loading="lazy"> | Taipan | `taipan` | Supersportives |
 
 ## Notes
 

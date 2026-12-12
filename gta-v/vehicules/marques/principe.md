@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Principe
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/7/77/Principe-GTAO-Logo.png/revision/latest?cb=20200418181722" alt="Logo Principe" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Principe-GTAO-Logo.png) (Rockstar Games)</small>
+
 Constructeur italien de motos et de scooters.
 
 | | |
@@ -16,19 +20,20 @@ Constructeur italien de motos et de scooters.
 | Nom dans les données du jeu | `Principe` |
 | Types de véhicules | voitures, motos |
 | Logo (page du fichier sur le wiki) | [Principe-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Principe-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | `principe` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 5 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 5 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Deveste Eight | `deveste` | Supersportives |
-| Diabolus | `diablous` | Motos |
-| Diabolus Custom | `diablous2` | Motos |
-| Lectro | `lectro` | Motos |
-| Nemesis | `nemesis` | Motos |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/deveste.webp" alt="Deveste Eight" width="160" loading="lazy"> | Deveste Eight | `deveste` | Supersportives |
+| <img src="https://docs.fivem.net/vehicles/diablous.webp" alt="Diabolus" width="160" loading="lazy"> | Diabolus | `diablous` | Motos |
+| <img src="https://docs.fivem.net/vehicles/diablous2.webp" alt="Diabolus Custom" width="160" loading="lazy"> | Diabolus Custom | `diablous2` | Motos |
+| <img src="https://docs.fivem.net/vehicles/lectro.webp" alt="Lectro" width="160" loading="lazy"> | Lectro | `lectro` | Motos |
+| <img src="https://docs.fivem.net/vehicles/nemesis.webp" alt="Nemesis" width="160" loading="lazy"> | Nemesis | `nemesis` | Motos |
 
 ## Notes
 

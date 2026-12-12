@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # RUNE
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/3/30/RUNE-GTAO-Logo.png/revision/latest?cb=20200519135031" alt="Logo RUNE" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:RUNE-GTAO-Logo.png) (Rockstar Games)</small>
+
 Constructeur russe : voitures bon marché, véhicules spéciaux, sous-marin militaire (GTA Online).
 
 | | |
@@ -16,18 +20,19 @@ Constructeur russe : voitures bon marché, véhicules spéciaux, sous-marin mili
 | Nom dans les données du jeu | `RUNE` |
 | Types de véhicules | voitures, bateaux |
 | Logo (page du fichier sur le wiki) | [RUNE-GTAO-Logo.png](https://gta.fandom.com/wiki/File:RUNE-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | `rune` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 4 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 4 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Cheburek | `cheburek` | Sportives classiques |
-| Cheburek | `driftcheburek` | Sportives classiques |
-| Kosatka | `kosatka` | Bateaux |
-| Zhaba | `zhaba` | Tout-terrain |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/cheburek.webp" alt="Cheburek" width="160" loading="lazy"> | Cheburek | `cheburek` | Sportives classiques |
+| <img src="https://docs.fivem.net/vehicles/driftcheburek.webp" alt="Cheburek" width="160" loading="lazy"> | Cheburek | `driftcheburek` | Sportives classiques |
+| <img src="https://docs.fivem.net/vehicles/kosatka.webp" alt="Kosatka" width="160" loading="lazy"> | Kosatka | `kosatka` | Bateaux |
+| <img src="https://docs.fivem.net/vehicles/zhaba.webp" alt="Zhaba" width="160" loading="lazy"> | Zhaba | `zhaba` | Tout-terrain |
 
 ## Notes
 

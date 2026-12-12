@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Willard
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/6/69/Willard-Logo-GTAO.png/revision/latest?cb=20181211201601" alt="Logo Willard" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Willard-Logo-GTAO.png) (Rockstar Games)</small>
+
 Constructeur américain de berlines et coupés de luxe.
 
 | | |
@@ -16,19 +20,20 @@ Constructeur américain de berlines et coupés de luxe.
 | Nom dans les données du jeu | `Willard` |
 | Types de véhicules | voitures, utilitaires |
 | Logo (page du fichier sur le wiki) | [Willard-Logo-GTAO.png](https://gta.fandom.com/wiki/File:Willard-Logo-GTAO.png) |
-| Image de clé DisDev (slug) | `willard` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 5 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 5 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Eudora | `eudora` | Muscle cars |
-| Faction | `faction` | Muscle cars |
-| Faction Custom 1 | `faction2` | Muscle cars |
-| Faction Custom Donk | `faction3` | Muscle cars |
-| Outreach Faction | `polfaction2` | Urgences |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/eudora.webp" alt="Eudora" width="160" loading="lazy"> | Eudora | `eudora` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/faction.webp" alt="Faction" width="160" loading="lazy"> | Faction | `faction` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/faction2.webp" alt="Faction Custom 1" width="160" loading="lazy"> | Faction Custom 1 | `faction2` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/faction3.webp" alt="Faction Custom Donk" width="160" loading="lazy"> | Faction Custom Donk | `faction3` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/polfaction2.webp" alt="Outreach Faction" width="160" loading="lazy"> | Outreach Faction | `polfaction2` | Urgences |
 
 ## Notes
 

@@ -6,6 +6,10 @@ grand_parent: Véhicules
 
 # Invetero
 
+<img src="https://static.wikia.nocookie.net/gtawiki/images/3/3c/Invetero-GTAO-Logo.png/revision/latest?cb=20200815154640" alt="Logo Invetero" height="64" loading="lazy">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/File:Invetero-GTAO-Logo.png) (Rockstar Games)</small>
+
 Constructeur américain de coupés sportifs (gamme Coquette).
 
 | | |
@@ -16,21 +20,22 @@ Constructeur américain de coupés sportifs (gamme Coquette).
 | Nom dans les données du jeu | `Invetero` |
 | Types de véhicules | voitures, utilitaires |
 | Logo (page du fichier sur le wiki) | [Invetero-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Invetero-GTAO-Logo.png) |
-| Image de clé DisDev (slug) | `invetero` |
 
 ## Modèles
 
-Source : `disdev_vehicles/server/data/vehicle_makes.lua` (liste des véhicules du jeu, noms affichés en anglais). 7 entrée(s).
+Source : données du jeu (liste des modèles avec leur marque et leur nom affiché en anglais). 7 entrée(s).
 
-| Modèle | Nom de spawn | Classe |
-|---|---|---|
-| Coquette | `coquette` | Sportives |
-| Coquette BlackFin | `coquette3` | Muscle cars |
-| Coquette Classic | `coquette2` | Sportives classiques |
-| Coquette D1 | `coquette5` | Sportives classiques |
-| Coquette D10 | `coquette4` | Sportives |
-| Coquette D10 Pursuit | `polcoquette4` | Urgences |
-| Coquette D5 | `coquette6` | Sportives |
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+| Image | Modèle | Nom de spawn | Classe |
+|---|---|---|---|
+| <img src="https://docs.fivem.net/vehicles/coquette.webp" alt="Coquette" width="160" loading="lazy"> | Coquette | `coquette` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/coquette3.webp" alt="Coquette BlackFin" width="160" loading="lazy"> | Coquette BlackFin | `coquette3` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/coquette2.webp" alt="Coquette Classic" width="160" loading="lazy"> | Coquette Classic | `coquette2` | Sportives classiques |
+| <img src="https://docs.fivem.net/vehicles/coquette5.webp" alt="Coquette D1" width="160" loading="lazy"> | Coquette D1 | `coquette5` | Sportives classiques |
+| <img src="https://docs.fivem.net/vehicles/coquette4.webp" alt="Coquette D10" width="160" loading="lazy"> | Coquette D10 | `coquette4` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/polcoquette4.webp" alt="Coquette D10 Pursuit" width="160" loading="lazy"> | Coquette D10 Pursuit | `polcoquette4` | Urgences |
+| <img src="https://docs.fivem.net/vehicles/coquette6.webp" alt="Coquette D5" width="160" loading="lazy"> | Coquette D5 | `coquette6` | Sportives |
 
 ## Notes
 
