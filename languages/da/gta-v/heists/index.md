@@ -29,4 +29,4 @@ Alle kup i historietilstanden i GTA V og i GTA Online, med forberedelser, hold o
 
 {% include cards.html items=page.cards %}
 
-Kilder: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Set den 2026-12-12.
+Kilder: [GTA Wiki, Heists in GTA V](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki, Heists in GTA Online](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Set den 2026-12-12.

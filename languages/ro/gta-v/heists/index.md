@@ -29,4 +29,4 @@ Toate jafurile din modul poveste al GTA V și din GTA Online, cu pregătirile, e
 
 {% include cards.html items=page.cards %}
 
-Surse: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Consultat la 2026-12-12.
+Surse: [GTA Wiki, Heists in GTA V](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki, Heists in GTA Online](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Consultat la 2026-12-12.

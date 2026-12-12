@@ -29,4 +29,4 @@ Varje kupp i storyläget i GTA V och i GTA Online, med förberedelser, team och 
 
 {% include cards.html items=page.cards %}
 
-Källor: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Hämtad 2026-12-12.
+Källor: [GTA Wiki, Heists in GTA V](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki, Heists in GTA Online](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Hämtad 2026-12-12.

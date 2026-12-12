@@ -40,7 +40,7 @@ ${U.intro}
 
 {% include cards.html items=page.cards %}
 
-${U.sources}: ${groups.map(g => `[GTA Wiki](${g.source})`).join(', ')}. ${h.sourcesLine}
+${U.sources}: ${groups.map(g => `[GTA Wiki, ${decodeURI(g.source.split('/wiki/')[1]).replace(/_/g, ' ')}](${g.source})`).join(', ')}. ${h.sourcesLine}
 `);
   groups.forEach((g, i) => h.page(lang, `gta-v/heists/${g.slug}.md`, { title: g.title, parent: U.title, grand_parent: h.T.gtav, nav_order: i + 1, has_toc: false }, `
 # ${g.title}

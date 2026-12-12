@@ -29,4 +29,4 @@ Wszystkie napady z trybu fabularnego GTA V i z GTA Online, z przygotowaniami, ek
 
 {% include cards.html items=page.cards %}
 
-Źródła: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Sprawdzono 2026-12-12.
+Źródła: [GTA Wiki, Heists in GTA V](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki, Heists in GTA Online](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Sprawdzono 2026-12-12.

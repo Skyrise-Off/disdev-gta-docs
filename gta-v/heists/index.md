@@ -28,4 +28,4 @@ Every heist of GTA V story mode and GTA Online, with its setups, crew and approa
 
 {% include cards.html items=page.cards %}
 
-Sources: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Consulted on 2026-12-12.
+Sources: [GTA Wiki, Heists in GTA V](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki, Heists in GTA Online](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Consulted on 2026-12-12.

@@ -29,4 +29,4 @@ A GTA V történetmódjának és a GTA Online-nak minden rablása, az előkész�
 
 {% include cards.html items=page.cards %}
 
-Források: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Megtekintve: 2026-12-12.
+Források: [GTA Wiki, Heists in GTA V](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki, Heists in GTA Online](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Megtekintve: 2026-12-12.

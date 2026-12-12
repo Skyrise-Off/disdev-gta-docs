@@ -29,4 +29,4 @@ Todos los golpes del modo historia de GTA V y de GTA Online, con sus preparativo
 
 {% include cards.html items=page.cards %}
 
-Fuentes: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Consultado el 2026-12-12.
+Fuentes: [GTA Wiki, Heists in GTA V](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki, Heists in GTA Online](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Consultado el 2026-12-12.

@@ -29,4 +29,4 @@ Alle overvallen uit de verhaalmodus van GTA V en uit GTA Online, met hun voorber
 
 {% include cards.html items=page.cards %}
 
-Bronnen: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Geraadpleegd op 2026-12-12.
+Bronnen: [GTA Wiki, Heists in GTA V](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki, Heists in GTA Online](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Geraadpleegd op 2026-12-12.

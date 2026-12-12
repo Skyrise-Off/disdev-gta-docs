@@ -29,4 +29,4 @@ GTA V hikâye modunun ve GTA Online'ın tüm soygunları; hazırlıkları, ekibi
 
 {% include cards.html items=page.cards %}
 
-Kaynaklar: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Erişim tarihi: 2026-12-12.
+Kaynaklar: [GTA Wiki, Heists in GTA V](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki, Heists in GTA Online](https://gta.fandom.com/wiki/Heists_in_GTA_Online). Erişim tarihi: 2026-12-12.
