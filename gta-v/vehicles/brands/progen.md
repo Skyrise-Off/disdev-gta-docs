@@ -31,7 +31,7 @@ Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehi
 
 | Image | Display name | Model name | Hash | DLC | Class |
 |---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/emerus.webp" alt="Emerus" width="160" loading="lazy"> | [Emerus](../catalogue/super.md#emerus) | `emerus` | `1323778901` | The Diamond Casino &#x26; Resort (build 2060) | [Super](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/emerus.webp" alt="Emerus" width="160" loading="lazy"> | [Emerus](../catalogue/super.md#emerus) | `emerus` | `1323778901` | The Diamond Casino & Resort (build 2060) | [Super](../catalogue/super.md) |
 | <img src="https://docs.fivem.net/vehicles/gp1.webp" alt="GP1" width="160" loading="lazy"> | [GP1](../catalogue/super.md#gp1) | `gp1` | `1234311532` | Cunning Stunts: Special Vehicle Circuit | [Super](../catalogue/super.md) |
 | <img src="https://docs.fivem.net/vehicles/italigtb.webp" alt="Itali GTB" width="160" loading="lazy"> | [Itali GTB](../catalogue/super.md#italigtb) | `italigtb` | `2246633323` | Import/Export | [Super](../catalogue/super.md) |
 | <img src="https://docs.fivem.net/vehicles/italigtb2.webp" alt="Itali GTB Custom" width="160" loading="lazy"> | [Itali GTB Custom](../catalogue/super.md#italigtb2) | `italigtb2` | `3812247419` | Import/Export | [Super](../catalogue/super.md) |

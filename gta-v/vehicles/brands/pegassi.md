@@ -61,7 +61,7 @@ Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehi
 | <img src="https://docs.fivem.net/vehicles/vortex.webp" alt="Vortex" width="160" loading="lazy"> | [Vortex](../catalogue/motorcycles.md#vortex) | `vortex` | `3685342204` | Bikers | [Motorcycles](../catalogue/motorcycles.md) |
 | — | [Weaponized Ignus](../catalogue/super.md#ignus2) | `ignus2` | `956849991` | — | [Super](../catalogue/super.md) |
 | <img src="https://docs.fivem.net/vehicles/zentorno.webp" alt="Zentorno" width="160" loading="lazy"> | [Zentorno](../catalogue/super.md#zentorno) | `zentorno` | `2891838741` | The High Life | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/zorrusso.webp" alt="Zorrusso" width="160" loading="lazy"> | [Zorrusso](../catalogue/super.md#zorrusso) | `zorrusso` | `3612858749` | The Diamond Casino &#x26; Resort (build 2060) | [Super](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/zorrusso.webp" alt="Zorrusso" width="160" loading="lazy"> | [Zorrusso](../catalogue/super.md#zorrusso) | `zorrusso` | `3612858749` | The Diamond Casino & Resort (build 2060) | [Super](../catalogue/super.md) |
 
 ## Notes
 

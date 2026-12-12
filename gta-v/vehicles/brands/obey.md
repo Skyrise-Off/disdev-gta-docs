@@ -33,7 +33,7 @@ Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehi
 |---|---|---|---|---|---|
 | <img src="https://docs.fivem.net/vehicles/tenf.webp" alt="10F" width="160" loading="lazy"> | [10F](../catalogue/sports.md#tenf) | `tenf` | `3400983137` | The Criminal Enterprises (build 2699) | [Sports](../catalogue/sports.md) |
 | <img src="https://docs.fivem.net/vehicles/tenf2.webp" alt="10F Widebody" width="160" loading="lazy"> | [10F Widebody](../catalogue/sports.md#tenf2) | `tenf2` | `274946574` | The Criminal Enterprises (build 2699) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/drafter.webp" alt="8F Drafter" width="160" loading="lazy"> | [8F Drafter](../catalogue/sports.md#drafter) | `drafter` | `686471183` | The Diamond Casino &#x26; Resort (build 2060) | [Sports](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/drafter.webp" alt="8F Drafter" width="160" loading="lazy"> | [8F Drafter](../catalogue/sports.md#drafter) | `drafter` | `686471183` | The Diamond Casino & Resort (build 2060) | [Sports](../catalogue/sports.md) |
 | <img src="https://docs.fivem.net/vehicles/ninef.webp" alt="9F" width="160" loading="lazy"> | [9F](../catalogue/sports.md#ninef) | `ninef` | `1032823388` | Base game | [Sports](../catalogue/sports.md) |
 | <img src="https://docs.fivem.net/vehicles/ninef2.webp" alt="9F Cabrio" width="160" loading="lazy"> | [9F Cabrio](../catalogue/sports.md#ninef2) | `ninef2` | `2833484545` | Base game | [Sports](../catalogue/sports.md) |
 | <img src="https://docs.fivem.net/vehicles/iwagen.webp" alt="I-Wagen" width="160" loading="lazy"> | [I-Wagen](../catalogue/suvs.md#iwagen) | `iwagen` | `662793086` | The Contract (build 2545) | [SUVs](../catalogue/suvs.md) |

@@ -50,7 +50,7 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 | <img src="https://docs.fivem.net/vehicles/sentinel6.webp" alt="Sentinel XS4" width="160" loading="lazy"> | [Sentinel XS4](../catalogue/sedans.md#sentinel6) | `sentinel6` | `3936328504` | A Safehouse in the Hills (build 3751) | [Sedans](../catalogue/sedans.md) |
 | <img src="https://docs.fivem.net/vehicles/zion.webp" alt="Zion" width="160" loading="lazy"> | [Zion](../catalogue/coupes.md#zion) | `zion` | `3172678083` | Base game | [Coupes](../catalogue/coupes.md) |
 | <img src="https://docs.fivem.net/vehicles/zion2.webp" alt="Zion Cabrio" width="160" loading="lazy"> | [Zion Cabrio](../catalogue/coupes.md#zion2) | `zion2` | `3101863448` | Base game | [Coupes](../catalogue/coupes.md) |
-| <img src="https://docs.fivem.net/vehicles/zion3.webp" alt="Zion Classic" width="160" loading="lazy"> | [Zion Classic](../catalogue/sports-classics.md#zion3) | `zion3` | `1862507111` | The Diamond Casino &#x26; Resort (build 2060) | [Sports Classics](../catalogue/sports-classics.md) |
+| <img src="https://docs.fivem.net/vehicles/zion3.webp" alt="Zion Classic" width="160" loading="lazy"> | [Zion Classic](../catalogue/sports-classics.md#zion3) | `zion3` | `1862507111` | The Diamond Casino & Resort (build 2060) | [Sports Classics](../catalogue/sports-classics.md) |
 
 ## Notes
 

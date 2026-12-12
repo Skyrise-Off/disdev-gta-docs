@@ -34,7 +34,7 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 | <img src="https://docs.fivem.net/vehicles/adder.webp" alt="Adder" width="160" loading="lazy"> | [Adder](../catalogue/super.md#adder) | `adder` | `3078201489` | Base game | [Super](../catalogue/super.md) |
 | <img src="https://docs.fivem.net/vehicles/nero.webp" alt="Nero" width="160" loading="lazy"> | [Nero](../catalogue/super.md#nero) | `nero` | `1034187331` | Import/Export | [Super](../catalogue/super.md) |
 | <img src="https://docs.fivem.net/vehicles/nero2.webp" alt="Nero Custom" width="160" loading="lazy"> | [Nero Custom](../catalogue/super.md#nero2) | `nero2` | `1093792632` | Import/Export | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/thrax.webp" alt="Thrax" width="160" loading="lazy"> | [Thrax](../catalogue/super.md#thrax) | `thrax` | `1044193113` | The Diamond Casino &#x26; Resort (build 2060) | [Super](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/thrax.webp" alt="Thrax" width="160" loading="lazy"> | [Thrax](../catalogue/super.md#thrax) | `thrax` | `1044193113` | The Diamond Casino & Resort (build 2060) | [Super](../catalogue/super.md) |
 | <img src="https://docs.fivem.net/vehicles/ztype.webp" alt="Z-Type" width="160" loading="lazy"> | [Z-Type](../catalogue/sports-classics.md#ztype) | `ztype` | `758895617` | Base game | [Sports Classics](../catalogue/sports-classics.md) |
 
 ## Notes

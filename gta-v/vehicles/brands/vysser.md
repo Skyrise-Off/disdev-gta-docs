@@ -29,7 +29,7 @@ Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehi
 
 | Image | Display name | Model name | Hash | DLC | Class |
 |---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/neo.webp" alt="Neo" width="160" loading="lazy"> | [Neo](../catalogue/sports.md#neo) | `neo` | `2674840994` | The Diamond Casino &#x26; Resort (build 2060) | [Sports](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/neo.webp" alt="Neo" width="160" loading="lazy"> | [Neo](../catalogue/sports.md#neo) | `neo` | `2674840994` | The Diamond Casino & Resort (build 2060) | [Sports](../catalogue/sports.md) |
 
 ## Notes
 
