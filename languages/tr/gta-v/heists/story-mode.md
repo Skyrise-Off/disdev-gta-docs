@@ -3,6 +3,7 @@ title: "GTA V hikâye modu"
 parent: "Soygunlar"
 grand_parent: "GTA V"
 nav_order: 1
+has_toc: false
 permalink: "/tr/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
 lang: "tr"

@@ -3,6 +3,7 @@ title: "GTA Online"
 parent: "Colpi"
 grand_parent: "GTA V"
 nav_order: 2
+has_toc: false
 permalink: "/it/gta-v/heists/gta-online.html"
 icon: "world"
 lang: "it"

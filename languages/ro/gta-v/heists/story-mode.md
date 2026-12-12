@@ -3,6 +3,7 @@ title: "Modul poveste GTA V"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 1
+has_toc: false
 permalink: "/ro/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
 lang: "ro"

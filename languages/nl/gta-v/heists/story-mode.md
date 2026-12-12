@@ -3,6 +3,7 @@ title: "Verhaalmodus van GTA V"
 parent: "Overvallen"
 grand_parent: "GTA V"
 nav_order: 1
+has_toc: false
 permalink: "/nl/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
 lang: "nl"

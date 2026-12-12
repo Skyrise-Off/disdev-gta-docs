@@ -28,7 +28,7 @@ function buildHeists(lang, h) {
 
   // Heists page = two cards (story mode, GTA Online); each sub-category lists its heists as cards.
   const groups = [
-    { slug: 'story-mode', title: U.storyHead, list: heists.filter(x => x.game === 'GTA V'), cover: 'the-big-score', source: 'https://gta.fandom.com/wiki/Heists_in_GTA_V' },
+    { slug: 'story-mode', title: U.storyHead, list: heists.filter(x => x.game === 'GTA V'), cover: 'blitz-play', source: 'https://gta.fandom.com/wiki/Heists_in_GTA_V' },
     { slug: 'gta-online', title: U.onlineHead, list: heists.filter(x => x.game !== 'GTA V'), cover: 'the-diamond-casino-heist', source: 'https://gta.fandom.com/wiki/Heists_in_GTA_Online' },
   ];
   const groupOf = x => groups.find(g => g.list.includes(x));
@@ -42,7 +42,7 @@ ${U.intro}
 
 ${U.sources}: ${groups.map(g => `[GTA Wiki](${g.source})`).join(', ')}. ${h.sourcesLine}
 `);
-  groups.forEach((g, i) => h.page(lang, `gta-v/heists/${g.slug}.md`, { title: g.title, parent: U.title, grand_parent: h.T.gtav, nav_order: i + 1 }, `
+  groups.forEach((g, i) => h.page(lang, `gta-v/heists/${g.slug}.md`, { title: g.title, parent: U.title, grand_parent: h.T.gtav, nav_order: i + 1, has_toc: false }, `
 # ${g.title}
 
 ${grid(g.list)}

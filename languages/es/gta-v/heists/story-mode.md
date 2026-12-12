@@ -3,6 +3,7 @@ title: "Modo historia de GTA V"
 parent: "Golpes"
 grand_parent: "GTA V"
 nav_order: 1
+has_toc: false
 permalink: "/es/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
 lang: "es"

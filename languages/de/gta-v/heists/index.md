@@ -7,7 +7,7 @@ has_toc: false
 cards:
   - title: "Storymodus von GTA V"
     url: "/de/gta-v/heists/story-mode.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045"
     fit: "cover"
     badge: "6"
     icon: "device-gamepad-2"

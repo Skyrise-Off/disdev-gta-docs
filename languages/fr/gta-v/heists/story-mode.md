@@ -3,6 +3,7 @@ title: "Mode histoire de GTA V"
 parent: "Braquages"
 grand_parent: "GTA V"
 nav_order: 1
+has_toc: false
 permalink: "/fr/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
 lang: "fr"

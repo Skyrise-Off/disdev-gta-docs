@@ -3,6 +3,7 @@ title: "GTA V story mode"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 1
+has_toc: false
 icon: "device-gamepad-2"
 lang: "en"
 generated: true

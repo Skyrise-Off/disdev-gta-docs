@@ -3,6 +3,7 @@ title: "Historietilstanden i GTA V"
 parent: "Kup"
 grand_parent: "GTA V"
 nav_order: 1
+has_toc: false
 permalink: "/da/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
 lang: "da"

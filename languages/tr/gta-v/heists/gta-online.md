@@ -3,6 +3,7 @@ title: "GTA Online"
 parent: "Soygunlar"
 grand_parent: "GTA V"
 nav_order: 2
+has_toc: false
 permalink: "/tr/gta-v/heists/gta-online.html"
 icon: "world"
 lang: "tr"

@@ -230,3 +230,7 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .to-top { border-color: $dd-accent-strong; background: $dd-accent-strong; color: #fff; }
 @media (hover: hover) { .to-top:hover { background: darken($dd-accent-strong, 6%); } }
 .lb-btn:focus-visible, .lb-zoomable:focus-visible { outline-color: $link-color; }
+
+// Sidebar: no expander arrow on a section whose children are all reached through cards (nav_exclude).
+.site-nav .nav-list-item:not(:has(> .nav-list > .nav-list-item)) > .nav-list-expander { display: none; }
+.comp-table td:last-child { min-width: 18rem; } // weapon lists wrap less on phones (the table scrolls sideways)

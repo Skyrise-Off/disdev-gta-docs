@@ -3,6 +3,7 @@ title: "GTA Online"
 parent: "Kupper"
 grand_parent: "GTA V"
 nav_order: 2
+has_toc: false
 permalink: "/sv/gta-v/heists/gta-online.html"
 icon: "world"
 lang: "sv"

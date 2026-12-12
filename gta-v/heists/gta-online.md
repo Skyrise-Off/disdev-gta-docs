@@ -3,6 +3,7 @@ title: "GTA Online"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 2
+has_toc: false
 icon: "world"
 lang: "en"
 generated: true
