@@ -29,19 +29,19 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/defiler.webp" alt="Defiler" width="160" loading="lazy"> | Defiler | `defiler` | Motos |
-| <img src="https://docs.fivem.net/vehicles/hakuchou.webp" alt="Hakuchou" width="160" loading="lazy"> | Hakuchou | `hakuchou` | Motos |
-| <img src="https://docs.fivem.net/vehicles/hakuchou2.webp" alt="Hakuchou Drag" width="160" loading="lazy"> | Hakuchou Drag | `hakuchou2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/jetmax.webp" alt="Jetmax" width="160" loading="lazy"> | Jetmax | `jetmax` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/driftkeitora.webp" alt="Keitora" width="160" loading="lazy"> | Keitora | `driftkeitora` | Utilitaires |
-| <img src="https://docs.fivem.net/vehicles/keitora.webp" alt="Keitora" width="160" loading="lazy"> | Keitora | `keitora` | Utilitaires |
-| <img src="https://docs.fivem.net/vehicles/longfin.webp" alt="Longfin" width="160" loading="lazy"> | Longfin | `longfin` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/pcj.webp" alt="PCJ 600" width="160" loading="lazy"> | PCJ 600 | `pcj` | Motos |
-| <img src="https://docs.fivem.net/vehicles/squalo.webp" alt="Squalo" width="160" loading="lazy"> | Squalo | `squalo` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/suntrap.webp" alt="Suntrap" width="160" loading="lazy"> | Suntrap | `suntrap` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/tropic.webp" alt="Tropic" width="160" loading="lazy"> | Tropic | `tropic` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/tropic2.webp" alt="Tropic" width="160" loading="lazy"> | Tropic | `tropic2` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/vader.webp" alt="Vader" width="160" loading="lazy"> | Vader | `vader` | Motos |
+| <img src="https://docs.fivem.net/vehicles/defiler.webp" alt="Defiler" width="160" loading="lazy"> | [Defiler](../catalogue/motorcycles.md#defiler) | `defiler` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/hakuchou.webp" alt="Hakuchou" width="160" loading="lazy"> | [Hakuchou](../catalogue/motorcycles.md#hakuchou) | `hakuchou` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/hakuchou2.webp" alt="Hakuchou Drag" width="160" loading="lazy"> | [Hakuchou Drag](../catalogue/motorcycles.md#hakuchou2) | `hakuchou2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/jetmax.webp" alt="Jetmax" width="160" loading="lazy"> | [Jetmax](../catalogue/boats.md#jetmax) | `jetmax` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/driftkeitora.webp" alt="Keitora" width="160" loading="lazy"> | [Keitora](../catalogue/utility.md#driftkeitora) | `driftkeitora` | [Utilitaires](../catalogue/utility.md) |
+| <img src="https://docs.fivem.net/vehicles/keitora.webp" alt="Keitora" width="160" loading="lazy"> | [Keitora](../catalogue/utility.md#keitora) | `keitora` | [Utilitaires](../catalogue/utility.md) |
+| <img src="https://docs.fivem.net/vehicles/longfin.webp" alt="Longfin" width="160" loading="lazy"> | [Longfin](../catalogue/boats.md#longfin) | `longfin` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/pcj.webp" alt="PCJ 600" width="160" loading="lazy"> | [PCJ 600](../catalogue/motorcycles.md#pcj) | `pcj` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/squalo.webp" alt="Squalo" width="160" loading="lazy"> | [Squalo](../catalogue/boats.md#squalo) | `squalo` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/suntrap.webp" alt="Suntrap" width="160" loading="lazy"> | [Suntrap](../catalogue/boats.md#suntrap) | `suntrap` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/tropic.webp" alt="Tropic" width="160" loading="lazy"> | [Tropic](../catalogue/boats.md#tropic) | `tropic` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/tropic2.webp" alt="Tropic" width="160" loading="lazy"> | [Tropic](../catalogue/boats.md#tropic2) | `tropic2` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/vader.webp" alt="Vader" width="160" loading="lazy"> | [Vader](../catalogue/motorcycles.md#vader) | `vader` | [Motos](../catalogue/motorcycles.md) |
 
 ## Notes
 

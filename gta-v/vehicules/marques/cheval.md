@@ -29,11 +29,11 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/fugitive.webp" alt="Fugitive" width="160" loading="lazy"> | Fugitive | `fugitive` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/marshall.webp" alt="Marshall" width="160" loading="lazy"> | Marshall | `marshall` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/picador.webp" alt="Picador" width="160" loading="lazy"> | Picador | `picador` | Muscle cars |
-| <img src="https://docs.fivem.net/vehicles/surge.webp" alt="Surge" width="160" loading="lazy"> | Surge | `surge` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/taipan.webp" alt="Taipan" width="160" loading="lazy"> | Taipan | `taipan` | Supersportives |
+| <img src="https://docs.fivem.net/vehicles/fugitive.webp" alt="Fugitive" width="160" loading="lazy"> | [Fugitive](../catalogue/sedans.md#fugitive) | `fugitive` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/marshall.webp" alt="Marshall" width="160" loading="lazy"> | [Marshall](../catalogue/off-road.md#marshall) | `marshall` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/picador.webp" alt="Picador" width="160" loading="lazy"> | [Picador](../catalogue/muscle.md#picador) | `picador` | [Muscle cars](../catalogue/muscle.md) |
+| <img src="https://docs.fivem.net/vehicles/surge.webp" alt="Surge" width="160" loading="lazy"> | [Surge](../catalogue/sedans.md#surge) | `surge` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/taipan.webp" alt="Taipan" width="160" loading="lazy"> | [Taipan](../catalogue/super.md#taipan) | `taipan` | [Supersportives](../catalogue/super.md) |
 
 ## Notes
 

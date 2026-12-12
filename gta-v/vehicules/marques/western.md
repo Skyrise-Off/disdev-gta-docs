@@ -29,26 +29,26 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/deathbike.webp" alt="Apocalypse Deathbike" width="160" loading="lazy"> | Apocalypse Deathbike | `deathbike` | Motos |
-| <img src="https://docs.fivem.net/vehicles/bagger.webp" alt="Bagger" width="160" loading="lazy"> | Bagger | `bagger` | Motos |
-| <img src="https://docs.fivem.net/vehicles/cliffhanger.webp" alt="Cliffhanger" width="160" loading="lazy"> | Cliffhanger | `cliffhanger` | Motos |
-| <img src="https://docs.fivem.net/vehicles/daemon.webp" alt="Daemon" width="160" loading="lazy"> | Daemon | `daemon` | Motos |
-| <img src="https://docs.fivem.net/vehicles/daemon2.webp" alt="Daemon Custom" width="160" loading="lazy"> | Daemon Custom | `daemon2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/deathbike2.webp" alt="Future Shock Deathbike" width="160" loading="lazy"> | Future Shock Deathbike | `deathbike2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/gargoyle.webp" alt="Gargoyle" width="160" loading="lazy"> | Gargoyle | `gargoyle` | Motos |
-| <img src="https://docs.fivem.net/vehicles/nightblade.webp" alt="Nightblade" width="160" loading="lazy"> | Nightblade | `nightblade` | Motos |
-| <img src="https://docs.fivem.net/vehicles/deathbike3.webp" alt="Nightmare Deathbike" width="160" loading="lazy"> | Nightmare Deathbike | `deathbike3` | Motos |
-| <img src="https://docs.fivem.net/vehicles/policeb2.webp" alt="Police Bike" width="160" loading="lazy"> | Police Bike | `policeb2` | Urgences |
-| <img src="https://docs.fivem.net/vehicles/powersurge.webp" alt="Powersurge" width="160" loading="lazy"> | Powersurge | `powersurge` | Motos |
-| <img src="https://docs.fivem.net/vehicles/rrocket.webp" alt="Rampant Rocket" width="160" loading="lazy"> | Rampant Rocket | `rrocket` | Motos |
-| <img src="https://docs.fivem.net/vehicles/ratbike.webp" alt="Rat Bike" width="160" loading="lazy"> | Rat Bike | `ratbike` | Motos |
-| <img src="https://docs.fivem.net/vehicles/reever.webp" alt="Reever" width="160" loading="lazy"> | Reever | `reever` | Motos |
-| <img src="https://docs.fivem.net/vehicles/sovereign.webp" alt="Sovereign" width="160" loading="lazy"> | Sovereign | `sovereign` | Motos |
-| <img src="https://docs.fivem.net/vehicles/wolfsbane.webp" alt="Wolfsbane" width="160" loading="lazy"> | Wolfsbane | `wolfsbane` | Motos |
-| <img src="https://docs.fivem.net/vehicles/zombiea.webp" alt="Zombie Bobber" width="160" loading="lazy"> | Zombie Bobber | `zombiea` | Motos |
-| <img src="https://docs.fivem.net/vehicles/zombieb.webp" alt="Zombie Chopper" width="160" loading="lazy"> | Zombie Chopper | `zombieb` | Motos |
+| <img src="https://docs.fivem.net/vehicles/deathbike.webp" alt="Apocalypse Deathbike" width="160" loading="lazy"> | [Apocalypse Deathbike](../catalogue/motorcycles.md#deathbike) | `deathbike` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/bagger.webp" alt="Bagger" width="160" loading="lazy"> | [Bagger](../catalogue/motorcycles.md#bagger) | `bagger` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/cliffhanger.webp" alt="Cliffhanger" width="160" loading="lazy"> | [Cliffhanger](../catalogue/motorcycles.md#cliffhanger) | `cliffhanger` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/daemon.webp" alt="Daemon" width="160" loading="lazy"> | [Daemon](../catalogue/motorcycles.md#daemon) | `daemon` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/daemon2.webp" alt="Daemon Custom" width="160" loading="lazy"> | [Daemon Custom](../catalogue/motorcycles.md#daemon2) | `daemon2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/deathbike2.webp" alt="Future Shock Deathbike" width="160" loading="lazy"> | [Future Shock Deathbike](../catalogue/motorcycles.md#deathbike2) | `deathbike2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/gargoyle.webp" alt="Gargoyle" width="160" loading="lazy"> | [Gargoyle](../catalogue/motorcycles.md#gargoyle) | `gargoyle` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/nightblade.webp" alt="Nightblade" width="160" loading="lazy"> | [Nightblade](../catalogue/motorcycles.md#nightblade) | `nightblade` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/deathbike3.webp" alt="Nightmare Deathbike" width="160" loading="lazy"> | [Nightmare Deathbike](../catalogue/motorcycles.md#deathbike3) | `deathbike3` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/policeb2.webp" alt="Police Bike" width="160" loading="lazy"> | [Police Bike](../catalogue/emergency.md#policeb2) | `policeb2` | [Urgences](../catalogue/emergency.md) |
+| <img src="https://docs.fivem.net/vehicles/powersurge.webp" alt="Powersurge" width="160" loading="lazy"> | [Powersurge](../catalogue/motorcycles.md#powersurge) | `powersurge` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/rrocket.webp" alt="Rampant Rocket" width="160" loading="lazy"> | [Rampant Rocket](../catalogue/motorcycles.md#rrocket) | `rrocket` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/ratbike.webp" alt="Rat Bike" width="160" loading="lazy"> | [Rat Bike](../catalogue/motorcycles.md#ratbike) | `ratbike` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/reever.webp" alt="Reever" width="160" loading="lazy"> | [Reever](../catalogue/motorcycles.md#reever) | `reever` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/sovereign.webp" alt="Sovereign" width="160" loading="lazy"> | [Sovereign](../catalogue/motorcycles.md#sovereign) | `sovereign` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/wolfsbane.webp" alt="Wolfsbane" width="160" loading="lazy"> | [Wolfsbane](../catalogue/motorcycles.md#wolfsbane) | `wolfsbane` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/zombiea.webp" alt="Zombie Bobber" width="160" loading="lazy"> | [Zombie Bobber](../catalogue/motorcycles.md#zombiea) | `zombiea` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/zombieb.webp" alt="Zombie Chopper" width="160" loading="lazy"> | [Zombie Chopper](../catalogue/motorcycles.md#zombieb) | `zombieb` | [Motos](../catalogue/motorcycles.md) |
 
 ## Notes
 
-- Dans les données du jeu, les deux marques Western portent le même nom `Western`. Ici, les avions sont rangés chez Western Company et le reste chez Western Motorcycle Company. Les hélicoptères Western du wiki (Maverick, Cargobob, Annihilator…) n'ont pas de marque dans les données.
+- Dans les données du jeu, les deux marques Western portent le même nom `Western`. Ici, les avions sont rangés chez [Western Company](westerncompany.md) et le reste chez [Western Motorcycle Company](western.md). Les hélicoptères Western du wiki ([Maverick](../catalogue/helicopters.md#maverick), [Cargobob](../catalogue/helicopters.md#cargobob), [Annihilator](../catalogue/helicopters.md#annihilator)…) n'ont pas de marque dans les données.
 - Source consultée le 2026-12-12.

@@ -29,15 +29,15 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/autarch.webp" alt="Autarch" width="160" loading="lazy"> | Autarch | `autarch` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/entity3.webp" alt="Entity MT" width="160" loading="lazy"> | Entity MT | `entity3` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/entityxf.webp" alt="Entity XF" width="160" loading="lazy"> | Entity XF | `entityxf` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/entity2.webp" alt="Entity XXR" width="160" loading="lazy"> | Entity XXR | `entity2` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/imorgon.webp" alt="Imorgon" width="160" loading="lazy"> | Imorgon | `imorgon` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/pipistrello.webp" alt="Pipistrello" width="160" loading="lazy"> | Pipistrello | `pipistrello` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/suzume.webp" alt="Suzume" width="160" loading="lazy"> | Suzume | `suzume` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/tyrant.webp" alt="Tyrant" width="160" loading="lazy"> | Tyrant | `tyrant` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/zeno.webp" alt="Zeno" width="160" loading="lazy"> | Zeno | `zeno` | Supersportives |
+| <img src="https://docs.fivem.net/vehicles/autarch.webp" alt="Autarch" width="160" loading="lazy"> | [Autarch](../catalogue/super.md#autarch) | `autarch` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/entity3.webp" alt="Entity MT" width="160" loading="lazy"> | [Entity MT](../catalogue/super.md#entity3) | `entity3` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/entityxf.webp" alt="Entity XF" width="160" loading="lazy"> | [Entity XF](../catalogue/super.md#entityxf) | `entityxf` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/entity2.webp" alt="Entity XXR" width="160" loading="lazy"> | [Entity XXR](../catalogue/super.md#entity2) | `entity2` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/imorgon.webp" alt="Imorgon" width="160" loading="lazy"> | [Imorgon](../catalogue/sports.md#imorgon) | `imorgon` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/pipistrello.webp" alt="Pipistrello" width="160" loading="lazy"> | [Pipistrello](../catalogue/super.md#pipistrello) | `pipistrello` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/suzume.webp" alt="Suzume" width="160" loading="lazy"> | [Suzume](../catalogue/super.md#suzume) | `suzume` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/tyrant.webp" alt="Tyrant" width="160" loading="lazy"> | [Tyrant](../catalogue/super.md#tyrant) | `tyrant` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/zeno.webp" alt="Zeno" width="160" loading="lazy"> | [Zeno](../catalogue/super.md#zeno) | `zeno` | [Supersportives](../catalogue/super.md) |
 
 ## Notes
 

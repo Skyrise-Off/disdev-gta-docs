@@ -19,7 +19,7 @@ Fabricant de vélos (marque beta selon le wiki, citée dans les données des cou
 
 ## Modèles
 
-Aucun modèle ne porte cette marque dans les données du jeu. Le wiki lui rattache : BMX, Cruiser, Scorcher ([catégorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_PED_Cycles)).
+Aucun modèle ne porte cette marque dans les données du jeu. Le wiki lui rattache : [BMX](../catalogue/cycles.md#bmx), [Cruiser](../catalogue/cycles.md#cruiser), [Scorcher](../catalogue/cycles.md#scorcher) ([catégorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_PED_Cycles)).
 
 ## Notes
 

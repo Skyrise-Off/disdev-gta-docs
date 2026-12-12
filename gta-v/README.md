@@ -12,6 +12,7 @@ Index des catégories.
 | Dossier | Contenu | État |
 |---|---|---|
 | [vehicules/](vehicules/README.md) | Classes de véhicules | Classes |
+| [vehicules/catalogue/](vehicules/catalogue/README.md) | Tous les véhicules avec image, par classe | 921 véhicules |
 | [vehicules/marques/](vehicules/marques/README.md) | Toutes les marques de véhicules, une page par marque avec ses modèles | 65 marques GTA V + autres jeux |
 | [lieux/](lieux/README.md) | Lieux, intérieurs, coordonnées | À remplir |
 | [armes/](armes/README.md) | Armes et fabricants d'armes | À remplir |

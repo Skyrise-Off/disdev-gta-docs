@@ -29,7 +29,7 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/panthere.webp" alt="Panthere" width="160" loading="lazy"> | Panthere | `panthere` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/panthere.webp" alt="Panthere" width="160" loading="lazy"> | [Panthere](../catalogue/sports.md#panthere) | `panthere` | [Sportives](../catalogue/sports.md) |
 
 ## Notes
 

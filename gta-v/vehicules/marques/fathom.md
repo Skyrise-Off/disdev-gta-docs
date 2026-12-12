@@ -29,9 +29,9 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/fq2.webp" alt="FQ 2" width="160" loading="lazy"> | FQ 2 | `fq2` | SUV |
-| <img src="https://docs.fivem.net/vehicles/driftfr36.webp" alt="FR36" width="160" loading="lazy"> | FR36 | `driftfr36` | Coupés |
-| <img src="https://docs.fivem.net/vehicles/fr36.webp" alt="FR36" width="160" loading="lazy"> | FR36 | `fr36` | Coupés |
+| <img src="https://docs.fivem.net/vehicles/fq2.webp" alt="FQ 2" width="160" loading="lazy"> | [FQ 2](../catalogue/suvs.md#fq2) | `fq2` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/driftfr36.webp" alt="FR36" width="160" loading="lazy"> | [FR36](../catalogue/coupes.md#driftfr36) | `driftfr36` | [Coupés](../catalogue/coupes.md) |
+| <img src="https://docs.fivem.net/vehicles/fr36.webp" alt="FR36" width="160" loading="lazy"> | [FR36](../catalogue/coupes.md#fr36) | `fr36` | [Coupés](../catalogue/coupes.md) |
 
 ## Notes
 

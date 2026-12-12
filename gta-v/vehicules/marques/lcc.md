@@ -29,10 +29,10 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/avarus.webp" alt="Avarus" width="160" loading="lazy"> | Avarus | `avarus` | Motos |
-| <img src="https://docs.fivem.net/vehicles/hexer.webp" alt="Hexer" width="160" loading="lazy"> | Hexer | `hexer` | Motos |
-| <img src="https://docs.fivem.net/vehicles/innovation.webp" alt="Innovation" width="160" loading="lazy"> | Innovation | `innovation` | Motos |
-| <img src="https://docs.fivem.net/vehicles/sanctus.webp" alt="Sanctus" width="160" loading="lazy"> | Sanctus | `sanctus` | Motos |
+| <img src="https://docs.fivem.net/vehicles/avarus.webp" alt="Avarus" width="160" loading="lazy"> | [Avarus](../catalogue/motorcycles.md#avarus) | `avarus` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/hexer.webp" alt="Hexer" width="160" loading="lazy"> | [Hexer](../catalogue/motorcycles.md#hexer) | `hexer` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/innovation.webp" alt="Innovation" width="160" loading="lazy"> | [Innovation](../catalogue/motorcycles.md#innovation) | `innovation` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/sanctus.webp" alt="Sanctus" width="160" loading="lazy"> | [Sanctus](../catalogue/motorcycles.md#sanctus) | `sanctus` | [Motos](../catalogue/motorcycles.md) |
 
 ## Notes
 

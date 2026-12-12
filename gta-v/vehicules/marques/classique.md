@@ -29,7 +29,7 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/broadway.webp" alt="Broadway" width="160" loading="lazy"> | Broadway | `broadway` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/broadway.webp" alt="Broadway" width="160" loading="lazy"> | [Broadway](../catalogue/muscle.md#broadway) | `broadway` | [Muscle cars](../catalogue/muscle.md) |
 
 ## Notes
 

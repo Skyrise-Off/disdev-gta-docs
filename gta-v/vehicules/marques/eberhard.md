@@ -29,7 +29,7 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/titan2.webp" alt="Titan 250 D" width="160" loading="lazy"> | Titan 250 D | `titan2` | Avions |
+| <img src="https://docs.fivem.net/vehicles/titan2.webp" alt="Titan 250 D" width="160" loading="lazy"> | [Titan 250 D](../catalogue/planes.md#titan2) | `titan2` | [Avions](../catalogue/planes.md) |
 
 ## Notes
 

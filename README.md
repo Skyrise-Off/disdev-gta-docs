@@ -22,6 +22,7 @@ gta-docs/
 └── gta-v/                     GTA V et GTA Online
     ├── README.md              index
     ├── vehicules/             classes de véhicules
+    │   ├── catalogue/         tous les véhicules avec image, une page par classe
     │   └── marques/           toutes les marques (tableau + une page par marque)
     ├── lieux/                 lieux, intérieurs, coordonnées
     ├── armes/                 armes et fabricants d'armes
@@ -46,7 +47,12 @@ Un autre jeu (GTA IV, GTA VI…) aura son propre dossier à côté de `gta-v/` s
    ---
    ```
 4. Une phrase qui dit ce qu'on y trouve, puis le contenu. Mettre le lien de la page dans le `README.md` du dossier (liens relatifs vers les fichiers `.md` : ils marchent sur GitHub et sur le site).
-5. Vérifier : `node tools/check-links.js` (liens et menu), puis un commit par sujet, message en anglais.
+5. **Liens croisés, partout (règle pour toutes les pages)** :
+   - chaque nom de **classe** de véhicule renvoie à sa page du catalogue : `[Supersportives](gta-v/vehicules/catalogue/super.md)` ;
+   - chaque nom de **marque** renvoie à sa page : `[Truffade](gta-v/vehicules/marques/truffade.md)` ;
+   - chaque **modèle** cité renvoie à sa fiche du catalogue, l'ancre est le nom de spawn : `[Adder](gta-v/vehicules/catalogue/super.md#adder)` ;
+   - même logique pour les futures catégories (lieu, arme, personnage… : une page ou une ancre par élément, et on la lie à chaque mention).
+6. Vérifier : `node tools/check-links.js` (liens, ancres et menu), puis un commit par sujet, message en anglais.
 
 ## Site web
 

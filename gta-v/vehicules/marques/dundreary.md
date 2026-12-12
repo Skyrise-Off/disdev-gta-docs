@@ -29,12 +29,12 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/landstalker.webp" alt="Landstalker" width="160" loading="lazy"> | Landstalker | `landstalker` | SUV |
-| <img src="https://docs.fivem.net/vehicles/landstalker2.webp" alt="Landstalker XL" width="160" loading="lazy"> | Landstalker XL | `landstalker2` | SUV |
-| <img src="https://docs.fivem.net/vehicles/regina.webp" alt="Regina" width="160" loading="lazy"> | Regina | `regina` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/stretch.webp" alt="Stretch" width="160" loading="lazy"> | Stretch | `stretch` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/virgo3.webp" alt="Virgo Classic" width="160" loading="lazy"> | Virgo Classic | `virgo3` | Muscle cars |
-| <img src="https://docs.fivem.net/vehicles/virgo2.webp" alt="Virgo Classic Custom" width="160" loading="lazy"> | Virgo Classic Custom | `virgo2` | Muscle cars |
+| <img src="https://docs.fivem.net/vehicles/landstalker.webp" alt="Landstalker" width="160" loading="lazy"> | [Landstalker](../catalogue/suvs.md#landstalker) | `landstalker` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/landstalker2.webp" alt="Landstalker XL" width="160" loading="lazy"> | [Landstalker XL](../catalogue/suvs.md#landstalker2) | `landstalker2` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/regina.webp" alt="Regina" width="160" loading="lazy"> | [Regina](../catalogue/sedans.md#regina) | `regina` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/stretch.webp" alt="Stretch" width="160" loading="lazy"> | [Stretch](../catalogue/sedans.md#stretch) | `stretch` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/virgo3.webp" alt="Virgo Classic" width="160" loading="lazy"> | [Virgo Classic](../catalogue/muscle.md#virgo3) | `virgo3` | [Muscle cars](../catalogue/muscle.md) |
+| <img src="https://docs.fivem.net/vehicles/virgo2.webp" alt="Virgo Classic Custom" width="160" loading="lazy"> | [Virgo Classic Custom](../catalogue/muscle.md#virgo2) | `virgo2` | [Muscle cars](../catalogue/muscle.md) |
 
 ## Notes
 

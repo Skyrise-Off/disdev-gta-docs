@@ -29,23 +29,23 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/apc.webp" alt="APC" width="160" loading="lazy"> | APC | `apc` | Militaires |
-| <img src="https://docs.fivem.net/vehicles/scarab.webp" alt="Apocalypse Scarab" width="160" loading="lazy"> | Apocalypse Scarab | `scarab` | Militaires |
-| <img src="https://docs.fivem.net/vehicles/barracks2.webp" alt="Barracks Semi" width="160" loading="lazy"> | Barracks Semi | `barracks2` | Militaires |
-| <img src="https://docs.fivem.net/vehicles/biff.webp" alt="Biff" width="160" loading="lazy"> | Biff | `biff` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/cutter.webp" alt="Cutter" width="160" loading="lazy"> | Cutter | `cutter` | Industriels |
-| <img src="https://docs.fivem.net/vehicles/bulldozer.webp" alt="Dozer" width="160" loading="lazy"> | Dozer | `bulldozer` | Industriels |
-| <img src="https://docs.fivem.net/vehicles/dump.webp" alt="Dump" width="160" loading="lazy"> | Dump | `dump` | Industriels |
-| <img src="https://docs.fivem.net/vehicles/forklift.webp" alt="Forklift" width="160" loading="lazy"> | Forklift | `forklift` | Utilitaires |
-| <img src="https://docs.fivem.net/vehicles/scarab2.webp" alt="Future Shock Scarab" width="160" loading="lazy"> | Future Shock Scarab | `scarab2` | Militaires |
-| <img src="https://docs.fivem.net/vehicles/insurgent2.webp" alt="Insurgent" width="160" loading="lazy"> | Insurgent | `insurgent2` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/insurgent.webp" alt="Insurgent Pick-Up" width="160" loading="lazy"> | Insurgent Pick-Up | `insurgent` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/insurgent3.webp" alt="Insurgent Pick-Up Custom" width="160" loading="lazy"> | Insurgent Pick-Up Custom | `insurgent3` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/menacer.webp" alt="Menacer" width="160" loading="lazy"> | Menacer | `menacer` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/mixer.webp" alt="Mixer" width="160" loading="lazy"> | Mixer | `mixer` | Industriels |
-| <img src="https://docs.fivem.net/vehicles/mixer2.webp" alt="Mixer" width="160" loading="lazy"> | Mixer | `mixer2` | Industriels |
-| <img src="https://docs.fivem.net/vehicles/scarab3.webp" alt="Nightmare Scarab" width="160" loading="lazy"> | Nightmare Scarab | `scarab3` | Militaires |
-| <img src="https://docs.fivem.net/vehicles/nightshark.webp" alt="Nightshark" width="160" loading="lazy"> | Nightshark | `nightshark` | Tout-terrain |
+| <img src="https://docs.fivem.net/vehicles/apc.webp" alt="APC" width="160" loading="lazy"> | [APC](../catalogue/military.md#apc) | `apc` | [Militaires](../catalogue/military.md) |
+| <img src="https://docs.fivem.net/vehicles/scarab.webp" alt="Apocalypse Scarab" width="160" loading="lazy"> | [Apocalypse Scarab](../catalogue/military.md#scarab) | `scarab` | [Militaires](../catalogue/military.md) |
+| <img src="https://docs.fivem.net/vehicles/barracks2.webp" alt="Barracks Semi" width="160" loading="lazy"> | [Barracks Semi](../catalogue/military.md#barracks2) | `barracks2` | [Militaires](../catalogue/military.md) |
+| <img src="https://docs.fivem.net/vehicles/biff.webp" alt="Biff" width="160" loading="lazy"> | [Biff](../catalogue/commercial.md#biff) | `biff` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/cutter.webp" alt="Cutter" width="160" loading="lazy"> | [Cutter](../catalogue/industrial.md#cutter) | `cutter` | [Industriels](../catalogue/industrial.md) |
+| <img src="https://docs.fivem.net/vehicles/bulldozer.webp" alt="Dozer" width="160" loading="lazy"> | [Dozer](../catalogue/industrial.md#bulldozer) | `bulldozer` | [Industriels](../catalogue/industrial.md) |
+| <img src="https://docs.fivem.net/vehicles/dump.webp" alt="Dump" width="160" loading="lazy"> | [Dump](../catalogue/industrial.md#dump) | `dump` | [Industriels](../catalogue/industrial.md) |
+| <img src="https://docs.fivem.net/vehicles/forklift.webp" alt="Forklift" width="160" loading="lazy"> | [Forklift](../catalogue/utility.md#forklift) | `forklift` | [Utilitaires](../catalogue/utility.md) |
+| <img src="https://docs.fivem.net/vehicles/scarab2.webp" alt="Future Shock Scarab" width="160" loading="lazy"> | [Future Shock Scarab](../catalogue/military.md#scarab2) | `scarab2` | [Militaires](../catalogue/military.md) |
+| <img src="https://docs.fivem.net/vehicles/insurgent2.webp" alt="Insurgent" width="160" loading="lazy"> | [Insurgent](../catalogue/off-road.md#insurgent2) | `insurgent2` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/insurgent.webp" alt="Insurgent Pick-Up" width="160" loading="lazy"> | [Insurgent Pick-Up](../catalogue/off-road.md#insurgent) | `insurgent` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/insurgent3.webp" alt="Insurgent Pick-Up Custom" width="160" loading="lazy"> | [Insurgent Pick-Up Custom](../catalogue/off-road.md#insurgent3) | `insurgent3` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/menacer.webp" alt="Menacer" width="160" loading="lazy"> | [Menacer](../catalogue/off-road.md#menacer) | `menacer` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/mixer.webp" alt="Mixer" width="160" loading="lazy"> | [Mixer](../catalogue/industrial.md#mixer) | `mixer` | [Industriels](../catalogue/industrial.md) |
+| <img src="https://docs.fivem.net/vehicles/mixer2.webp" alt="Mixer" width="160" loading="lazy"> | [Mixer](../catalogue/industrial.md#mixer2) | `mixer2` | [Industriels](../catalogue/industrial.md) |
+| <img src="https://docs.fivem.net/vehicles/scarab3.webp" alt="Nightmare Scarab" width="160" loading="lazy"> | [Nightmare Scarab](../catalogue/military.md#scarab3) | `scarab3` | [Militaires](../catalogue/military.md) |
+| <img src="https://docs.fivem.net/vehicles/nightshark.webp" alt="Nightshark" width="160" loading="lazy"> | [Nightshark](../catalogue/off-road.md#nightshark) | `nightshark` | [Tout-terrain](../catalogue/off-road.md) |
 
 ## Notes
 

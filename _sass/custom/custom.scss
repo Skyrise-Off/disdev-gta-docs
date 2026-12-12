@@ -1,0 +1,9 @@
+// Vehicle catalogue grid
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin: 1rem 0; }
+.vcard { display: flex; flex-direction: column; gap: 2px; padding: 8px; border: 1px solid $border-color; border-radius: 6px; font-size: 0.8rem; scroll-margin-top: 4rem; }
+.vcard:target { border-color: $link-color; box-shadow: 0 0 0 2px $link-color; }
+.vcard img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+.vcard .vname { font-weight: 600; font-size: 0.9rem; }
+.vcard code { align-self: flex-start; }
+.vnopic { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; color: $grey-dk-000; background: $grey-lt-000; }
+.vnomake { color: $grey-dk-000; }

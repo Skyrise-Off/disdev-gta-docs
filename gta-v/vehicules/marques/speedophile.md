@@ -29,9 +29,9 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/seashark.webp" alt="Seashark" width="160" loading="lazy"> | Seashark | `seashark` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/seashark2.webp" alt="Seashark" width="160" loading="lazy"> | Seashark | `seashark2` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/seashark3.webp" alt="Seashark" width="160" loading="lazy"> | Seashark | `seashark3` | Bateaux |
+| <img src="https://docs.fivem.net/vehicles/seashark.webp" alt="Seashark" width="160" loading="lazy"> | [Seashark](../catalogue/boats.md#seashark) | `seashark` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/seashark2.webp" alt="Seashark" width="160" loading="lazy"> | [Seashark](../catalogue/boats.md#seashark2) | `seashark2` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/seashark3.webp" alt="Seashark" width="160" loading="lazy"> | [Seashark](../catalogue/boats.md#seashark3) | `seashark3` | [Bateaux](../catalogue/boats.md) |
 
 ## Notes
 

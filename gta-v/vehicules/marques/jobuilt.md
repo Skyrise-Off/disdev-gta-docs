@@ -29,13 +29,13 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/hauler.webp" alt="Hauler" width="160" loading="lazy"> | Hauler | `hauler` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/hauler2.webp" alt="Hauler Custom" width="160" loading="lazy"> | Hauler Custom | `hauler2` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/phantom.webp" alt="Phantom" width="160" loading="lazy"> | Phantom | `phantom` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/phantom4.webp" alt="Phantom" width="160" loading="lazy"> | Phantom | `phantom4` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/phantom3.webp" alt="Phantom Custom" width="160" loading="lazy"> | Phantom Custom | `phantom3` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/phantom2.webp" alt="Phantom Wedge" width="160" loading="lazy"> | Phantom Wedge | `phantom2` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/rubble.webp" alt="Rubble" width="160" loading="lazy"> | Rubble | `rubble` | Industriels |
+| <img src="https://docs.fivem.net/vehicles/hauler.webp" alt="Hauler" width="160" loading="lazy"> | [Hauler](../catalogue/commercial.md#hauler) | `hauler` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/hauler2.webp" alt="Hauler Custom" width="160" loading="lazy"> | [Hauler Custom](../catalogue/commercial.md#hauler2) | `hauler2` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/phantom.webp" alt="Phantom" width="160" loading="lazy"> | [Phantom](../catalogue/commercial.md#phantom) | `phantom` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/phantom4.webp" alt="Phantom" width="160" loading="lazy"> | [Phantom](../catalogue/commercial.md#phantom4) | `phantom4` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/phantom3.webp" alt="Phantom Custom" width="160" loading="lazy"> | [Phantom Custom](../catalogue/commercial.md#phantom3) | `phantom3` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/phantom2.webp" alt="Phantom Wedge" width="160" loading="lazy"> | [Phantom Wedge](../catalogue/commercial.md#phantom2) | `phantom2` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/rubble.webp" alt="Rubble" width="160" loading="lazy"> | [Rubble](../catalogue/industrial.md#rubble) | `rubble` | [Industriels](../catalogue/industrial.md) |
 
 ## Notes
 

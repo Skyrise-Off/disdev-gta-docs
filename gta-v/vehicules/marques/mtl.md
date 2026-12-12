@@ -29,19 +29,19 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/cerberus.webp" alt="Apocalypse Cerberus" width="160" loading="lazy"> | Apocalypse Cerberus | `cerberus` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/brickade.webp" alt="Brickade" width="160" loading="lazy"> | Brickade | `brickade` | Services |
-| <img src="https://docs.fivem.net/vehicles/brickade2.webp" alt="Brickade 6x6" width="160" loading="lazy"> | Brickade 6x6 | `brickade2` | Services |
-| <img src="https://docs.fivem.net/vehicles/flatbed2.webp" alt="Custom Flatbed" width="160" loading="lazy"> | Custom Flatbed | `flatbed2` | Industriels |
-| <img src="https://docs.fivem.net/vehicles/rallytruck.webp" alt="Dune" width="160" loading="lazy"> | Dune | `rallytruck` | Services |
-| <img src="https://docs.fivem.net/vehicles/firetruk.webp" alt="Fire Truck" width="160" loading="lazy"> | Fire Truck | `firetruk` | Urgences |
-| <img src="https://docs.fivem.net/vehicles/flatbed.webp" alt="Flatbed" width="160" loading="lazy"> | Flatbed | `flatbed` | Industriels |
-| <img src="https://docs.fivem.net/vehicles/cerberus2.webp" alt="Future Shock Cerberus" width="160" loading="lazy"> | Future Shock Cerberus | `cerberus2` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/cerberus3.webp" alt="Nightmare Cerberus" width="160" loading="lazy"> | Nightmare Cerberus | `cerberus3` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/packer.webp" alt="Packer" width="160" loading="lazy"> | Packer | `packer` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/pounder.webp" alt="Pounder" width="160" loading="lazy"> | Pounder | `pounder` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/pounder2.webp" alt="Pounder Custom" width="160" loading="lazy"> | Pounder Custom | `pounder2` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/wastelander.webp" alt="Wastelander" width="160" loading="lazy"> | Wastelander | `wastelander` | Services |
+| <img src="https://docs.fivem.net/vehicles/cerberus.webp" alt="Apocalypse Cerberus" width="160" loading="lazy"> | [Apocalypse Cerberus](../catalogue/commercial.md#cerberus) | `cerberus` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/brickade.webp" alt="Brickade" width="160" loading="lazy"> | [Brickade](../catalogue/service.md#brickade) | `brickade` | [Services](../catalogue/service.md) |
+| <img src="https://docs.fivem.net/vehicles/brickade2.webp" alt="Brickade 6x6" width="160" loading="lazy"> | [Brickade 6x6](../catalogue/service.md#brickade2) | `brickade2` | [Services](../catalogue/service.md) |
+| <img src="https://docs.fivem.net/vehicles/flatbed2.webp" alt="Custom Flatbed" width="160" loading="lazy"> | [Custom Flatbed](../catalogue/industrial.md#flatbed2) | `flatbed2` | [Industriels](../catalogue/industrial.md) |
+| <img src="https://docs.fivem.net/vehicles/rallytruck.webp" alt="Dune" width="160" loading="lazy"> | [Dune](../catalogue/service.md#rallytruck) | `rallytruck` | [Services](../catalogue/service.md) |
+| <img src="https://docs.fivem.net/vehicles/firetruk.webp" alt="Fire Truck" width="160" loading="lazy"> | [Fire Truck](../catalogue/emergency.md#firetruk) | `firetruk` | [Urgences](../catalogue/emergency.md) |
+| <img src="https://docs.fivem.net/vehicles/flatbed.webp" alt="Flatbed" width="160" loading="lazy"> | [Flatbed](../catalogue/industrial.md#flatbed) | `flatbed` | [Industriels](../catalogue/industrial.md) |
+| <img src="https://docs.fivem.net/vehicles/cerberus2.webp" alt="Future Shock Cerberus" width="160" loading="lazy"> | [Future Shock Cerberus](../catalogue/commercial.md#cerberus2) | `cerberus2` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/cerberus3.webp" alt="Nightmare Cerberus" width="160" loading="lazy"> | [Nightmare Cerberus](../catalogue/commercial.md#cerberus3) | `cerberus3` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/packer.webp" alt="Packer" width="160" loading="lazy"> | [Packer](../catalogue/commercial.md#packer) | `packer` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/pounder.webp" alt="Pounder" width="160" loading="lazy"> | [Pounder](../catalogue/commercial.md#pounder) | `pounder` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/pounder2.webp" alt="Pounder Custom" width="160" loading="lazy"> | [Pounder Custom](../catalogue/commercial.md#pounder2) | `pounder2` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/wastelander.webp" alt="Wastelander" width="160" loading="lazy"> | [Wastelander](../catalogue/service.md#wastelander) | `wastelander` | [Services](../catalogue/service.md) |
 
 ## Notes
 

@@ -29,11 +29,11 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/adder.webp" alt="Adder" width="160" loading="lazy"> | Adder | `adder` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/nero.webp" alt="Nero" width="160" loading="lazy"> | Nero | `nero` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/nero2.webp" alt="Nero Custom" width="160" loading="lazy"> | Nero Custom | `nero2` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/thrax.webp" alt="Thrax" width="160" loading="lazy"> | Thrax | `thrax` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/ztype.webp" alt="Z-Type" width="160" loading="lazy"> | Z-Type | `ztype` | Sportives classiques |
+| <img src="https://docs.fivem.net/vehicles/adder.webp" alt="Adder" width="160" loading="lazy"> | [Adder](../catalogue/super.md#adder) | `adder` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/nero.webp" alt="Nero" width="160" loading="lazy"> | [Nero](../catalogue/super.md#nero) | `nero` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/nero2.webp" alt="Nero Custom" width="160" loading="lazy"> | [Nero Custom](../catalogue/super.md#nero2) | `nero2` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/thrax.webp" alt="Thrax" width="160" loading="lazy"> | [Thrax](../catalogue/super.md#thrax) | `thrax` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/ztype.webp" alt="Z-Type" width="160" loading="lazy"> | [Z-Type](../catalogue/sports-classics.md#ztype) | `ztype` | [Sportives classiques](../catalogue/sports-classics.md) |
 
 ## Notes
 

@@ -1,0 +1,62 @@
+---
+title: "Berlines"
+parent: Catalogue des véhicules
+grand_parent: Véhicules
+nav_order: 2
+---
+
+# Berlines (Sedans)
+
+Classe n° 1 du jeu : 47 véhicule(s), par ordre alphabétique. Retour au [catalogue](README.md) · [toutes les marques](../marques/README.md).
+
+<div class="vgrid">
+<div class="vcard" id="asea"><img src="https://docs.fivem.net/vehicles/asea.webp" alt="Asea" width="160" height="90" loading="lazy"><span class="vname">Asea</span><code>asea</code><a href="../marques/declasse.html">Declasse</a></div>
+<div class="vcard" id="asea2"><img src="https://docs.fivem.net/vehicles/asea2.webp" alt="Asea" width="160" height="90" loading="lazy"><span class="vname">Asea</span><code>asea2</code><a href="../marques/declasse.html">Declasse</a></div>
+<div class="vcard" id="asterope"><img src="https://docs.fivem.net/vehicles/asterope.webp" alt="Asterope" width="160" height="90" loading="lazy"><span class="vname">Asterope</span><code>asterope</code><a href="../marques/karin.html">Karin</a></div>
+<div class="vcard" id="asterope2"><img src="https://docs.fivem.net/vehicles/asterope2.webp" alt="Asterope GZ" width="160" height="90" loading="lazy"><span class="vname">Asterope GZ</span><code>asterope2</code><a href="../marques/karin.html">Karin</a></div>
+<div class="vcard" id="chavosv6"><img src="https://docs.fivem.net/vehicles/chavosv6.webp" alt="Chavos V6" width="160" height="90" loading="lazy"><span class="vname">Chavos V6</span><code>chavosv6</code><a href="../marques/dinka.html">Dinka</a></div>
+<div class="vcard" id="driftchavosv6"><img src="https://docs.fivem.net/vehicles/driftchavosv6.webp" alt="Chavos V6" width="160" height="90" loading="lazy"><span class="vname">Chavos V6</span><code>driftchavosv6</code><a href="../marques/dinka.html">Dinka</a></div>
+<div class="vcard" id="cinquemila"><img src="https://docs.fivem.net/vehicles/cinquemila.webp" alt="Cinquemila" width="160" height="90" loading="lazy"><span class="vname">Cinquemila</span><code>cinquemila</code><a href="../marques/lampadati.html">Lampadati</a></div>
+<div class="vcard" id="cognoscenti"><img src="https://docs.fivem.net/vehicles/cognoscenti.webp" alt="Cognoscenti" width="160" height="90" loading="lazy"><span class="vname">Cognoscenti</span><code>cognoscenti</code><a href="../marques/enus.html">Enus</a></div>
+<div class="vcard" id="cognoscenti2"><img src="https://docs.fivem.net/vehicles/cognoscenti2.webp" alt="Cognoscenti (Armored)" width="160" height="90" loading="lazy"><span class="vname">Cognoscenti (Armored)</span><code>cognoscenti2</code><a href="../marques/enus.html">Enus</a></div>
+<div class="vcard" id="cog55"><img src="https://docs.fivem.net/vehicles/cog55.webp" alt="Cognoscenti 55" width="160" height="90" loading="lazy"><span class="vname">Cognoscenti 55</span><code>cog55</code><a href="../marques/enus.html">Enus</a></div>
+<div class="vcard" id="cog552"><img src="https://docs.fivem.net/vehicles/cog552.webp" alt="Cognoscenti 55 (Armored)" width="160" height="90" loading="lazy"><span class="vname">Cognoscenti 55 (Armored)</span><code>cog552</code><a href="../marques/enus.html">Enus</a></div>
+<div class="vcard" id="deity"><img src="https://docs.fivem.net/vehicles/deity.webp" alt="Deity" width="160" height="90" loading="lazy"><span class="vname">Deity</span><code>deity</code><a href="../marques/enus.html">Enus</a></div>
+<div class="vcard" id="emperor"><img src="https://docs.fivem.net/vehicles/emperor.webp" alt="Emperor" width="160" height="90" loading="lazy"><span class="vname">Emperor</span><code>emperor</code><a href="../marques/albany.html">Albany</a></div>
+<div class="vcard" id="emperor2"><img src="https://docs.fivem.net/vehicles/emperor2.webp" alt="Emperor" width="160" height="90" loading="lazy"><span class="vname">Emperor</span><code>emperor2</code><a href="../marques/albany.html">Albany</a></div>
+<div class="vcard" id="emperor3"><img src="https://docs.fivem.net/vehicles/emperor3.webp" alt="Emperor" width="160" height="90" loading="lazy"><span class="vname">Emperor</span><code>emperor3</code><a href="../marques/albany.html">Albany</a></div>
+<div class="vcard" id="fugitive"><img src="https://docs.fivem.net/vehicles/fugitive.webp" alt="Fugitive" width="160" height="90" loading="lazy"><span class="vname">Fugitive</span><code>fugitive</code><a href="../marques/cheval.html">Cheval</a></div>
+<div class="vcard" id="glendale"><img src="https://docs.fivem.net/vehicles/glendale.webp" alt="Glendale" width="160" height="90" loading="lazy"><span class="vname">Glendale</span><code>glendale</code><a href="../marques/benefactor.html">Benefactor</a></div>
+<div class="vcard" id="glendale2"><img src="https://docs.fivem.net/vehicles/glendale2.webp" alt="Glendale Custom" width="160" height="90" loading="lazy"><span class="vname">Glendale Custom</span><code>glendale2</code><a href="../marques/benefactor.html">Benefactor</a></div>
+<div class="vcard" id="drifthardy"><img src="https://docs.fivem.net/vehicles/drifthardy.webp" alt="Hardy" width="160" height="90" loading="lazy"><span class="vname">Hardy</span><code>drifthardy</code><a href="../marques/annis.html">Annis</a></div>
+<div class="vcard" id="hardy"><img src="https://docs.fivem.net/vehicles/hardy.webp" alt="Hardy" width="160" height="90" loading="lazy"><span class="vname">Hardy</span><code>hardy</code><a href="../marques/annis.html">Annis</a></div>
+<div class="vcard" id="ingot"><img src="https://docs.fivem.net/vehicles/ingot.webp" alt="Ingot" width="160" height="90" loading="lazy"><span class="vname">Ingot</span><code>ingot</code><a href="../marques/vulcar.html">Vulcar</a></div>
+<div class="vcard" id="intruder"><img src="https://docs.fivem.net/vehicles/intruder.webp" alt="Intruder" width="160" height="90" loading="lazy"><span class="vname">Intruder</span><code>intruder</code><a href="../marques/karin.html">Karin</a></div>
+<div class="vcard" id="minimus"><img src="https://docs.fivem.net/vehicles/minimus.webp" alt="Minimus" width="160" height="90" loading="lazy"><span class="vname">Minimus</span><code>minimus</code><a href="../marques/annis.html">Annis</a></div>
+<div class="vcard" id="premier"><img src="https://docs.fivem.net/vehicles/premier.webp" alt="Premier" width="160" height="90" loading="lazy"><span class="vname">Premier</span><code>premier</code><a href="../marques/declasse.html">Declasse</a></div>
+<div class="vcard" id="primo"><img src="https://docs.fivem.net/vehicles/primo.webp" alt="Primo" width="160" height="90" loading="lazy"><span class="vname">Primo</span><code>primo</code><a href="../marques/albany.html">Albany</a></div>
+<div class="vcard" id="primo2"><img src="https://docs.fivem.net/vehicles/primo2.webp" alt="Primo Custom" width="160" height="90" loading="lazy"><span class="vname">Primo Custom</span><code>primo2</code><a href="../marques/albany.html">Albany</a></div>
+<div class="vcard" id="regina"><img src="https://docs.fivem.net/vehicles/regina.webp" alt="Regina" width="160" height="90" loading="lazy"><span class="vname">Regina</span><code>regina</code><a href="../marques/dundreary.html">Dundreary</a></div>
+<div class="vcard" id="rhinehart"><img src="https://docs.fivem.net/vehicles/rhinehart.webp" alt="Rhinehart" width="160" height="90" loading="lazy"><span class="vname">Rhinehart</span><code>rhinehart</code><a href="../marques/ubermacht.html">Übermacht</a></div>
+<div class="vcard" id="romero"><img src="https://docs.fivem.net/vehicles/romero.webp" alt="Romero Hearse" width="160" height="90" loading="lazy"><span class="vname">Romero Hearse</span><code>romero</code><a href="../marques/chariot.html">Chariot</a></div>
+<div class="vcard" id="schafter2"><img src="https://docs.fivem.net/vehicles/schafter2.webp" alt="Schafter" width="160" height="90" loading="lazy"><span class="vname">Schafter</span><code>schafter2</code><a href="../marques/benefactor.html">Benefactor</a></div>
+<div class="vcard" id="schafter6"><img src="https://docs.fivem.net/vehicles/schafter6.webp" alt="Schafter LWB (Armored)" width="160" height="90" loading="lazy"><span class="vname">Schafter LWB (Armored)</span><code>schafter6</code><a href="../marques/benefactor.html">Benefactor</a></div>
+<div class="vcard" id="schafter5"><img src="https://docs.fivem.net/vehicles/schafter5.webp" alt="Schafter V12 (Armored)" width="160" height="90" loading="lazy"><span class="vname">Schafter V12 (Armored)</span><code>schafter5</code><a href="../marques/benefactor.html">Benefactor</a></div>
+<div class="vcard" id="sentinel6"><img src="https://docs.fivem.net/vehicles/sentinel6.webp" alt="Sentinel XS4" width="160" height="90" loading="lazy"><span class="vname">Sentinel XS4</span><code>sentinel6</code><a href="../marques/ubermacht.html">Übermacht</a></div>
+<div class="vcard" id="stafford"><img src="https://docs.fivem.net/vehicles/stafford.webp" alt="Stafford" width="160" height="90" loading="lazy"><span class="vname">Stafford</span><code>stafford</code><a href="../marques/enus.html">Enus</a></div>
+<div class="vcard" id="stanier"><img src="https://docs.fivem.net/vehicles/stanier.webp" alt="Stanier" width="160" height="90" loading="lazy"><span class="vname">Stanier</span><code>stanier</code><a href="../marques/vapid.html">Vapid</a></div>
+<div class="vcard" id="stratum"><img src="https://docs.fivem.net/vehicles/stratum.webp" alt="Stratum" width="160" height="90" loading="lazy"><span class="vname">Stratum</span><code>stratum</code><a href="../marques/zirconium.html">Zirconium</a></div>
+<div class="vcard" id="stretch"><img src="https://docs.fivem.net/vehicles/stretch.webp" alt="Stretch" width="160" height="90" loading="lazy"><span class="vname">Stretch</span><code>stretch</code><a href="../marques/dundreary.html">Dundreary</a></div>
+<div class="vcard" id="superd"><img src="https://docs.fivem.net/vehicles/superd.webp" alt="Super Diamond" width="160" height="90" loading="lazy"><span class="vname">Super Diamond</span><code>superd</code><a href="../marques/enus.html">Enus</a></div>
+<div class="vcard" id="surge"><img src="https://docs.fivem.net/vehicles/surge.webp" alt="Surge" width="160" height="90" loading="lazy"><span class="vname">Surge</span><code>surge</code><a href="../marques/cheval.html">Cheval</a></div>
+<div class="vcard" id="tailgater"><img src="https://docs.fivem.net/vehicles/tailgater.webp" alt="Tailgater" width="160" height="90" loading="lazy"><span class="vname">Tailgater</span><code>tailgater</code><a href="../marques/obey.html">Obey</a></div>
+<div class="vcard" id="tailgater2"><img src="https://docs.fivem.net/vehicles/tailgater2.webp" alt="Tailgater S" width="160" height="90" loading="lazy"><span class="vname">Tailgater S</span><code>tailgater2</code><a href="../marques/obey.html">Obey</a></div>
+<div class="vcard" id="limo2"><img src="https://docs.fivem.net/vehicles/limo2.webp" alt="Turreted Limo" width="160" height="90" loading="lazy"><span class="vname">Turreted Limo</span><code>limo2</code><a href="../marques/benefactor.html">Benefactor</a></div>
+<div class="vcard" id="driftvorschlag"><img src="https://docs.fivem.net/vehicles/driftvorschlag.webp" alt="Vorschlaghammer" width="160" height="90" loading="lazy"><span class="vname">Vorschlaghammer</span><code>driftvorschlag</code><a href="../marques/benefactor.html">Benefactor</a></div>
+<div class="vcard" id="vorschlaghammer"><img src="https://docs.fivem.net/vehicles/vorschlaghammer.webp" alt="Vorschlaghammer" width="160" height="90" loading="lazy"><span class="vname">Vorschlaghammer</span><code>vorschlaghammer</code><a href="../marques/benefactor.html">Benefactor</a></div>
+<div class="vcard" id="warrener"><img src="https://docs.fivem.net/vehicles/warrener.webp" alt="Warrener" width="160" height="90" loading="lazy"><span class="vname">Warrener</span><code>warrener</code><a href="../marques/vulcar.html">Vulcar</a></div>
+<div class="vcard" id="warrener2"><img src="https://docs.fivem.net/vehicles/warrener2.webp" alt="Warrener HKR" width="160" height="90" loading="lazy"><span class="vname">Warrener HKR</span><code>warrener2</code><a href="../marques/vulcar.html">Vulcar</a></div>
+<div class="vcard" id="washington"><img src="https://docs.fivem.net/vehicles/washington.webp" alt="Washington" width="160" height="90" loading="lazy"><span class="vname">Washington</span><code>washington</code><a href="../marques/albany.html">Albany</a></div>
+</div>
+
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Données consultées le 2026-12-12.

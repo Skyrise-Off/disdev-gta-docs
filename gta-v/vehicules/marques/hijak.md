@@ -29,8 +29,8 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/khamelion.webp" alt="Khamelion" width="160" loading="lazy"> | Khamelion | `khamelion` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/ruston.webp" alt="Ruston" width="160" loading="lazy"> | Ruston | `ruston` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/khamelion.webp" alt="Khamelion" width="160" loading="lazy"> | [Khamelion](../catalogue/sports.md#khamelion) | `khamelion` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/ruston.webp" alt="Ruston" width="160" loading="lazy"> | [Ruston](../catalogue/sports.md#ruston) | `ruston` | [Sportives](../catalogue/sports.md) |
 
 ## Notes
 

@@ -29,8 +29,8 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/asbo.webp" alt="Asbo" width="160" loading="lazy"> | Asbo | `asbo` | Compactes |
-| <img src="https://docs.fivem.net/vehicles/vagrant.webp" alt="Vagrant" width="160" loading="lazy"> | Vagrant | `vagrant` | Tout-terrain |
+| <img src="https://docs.fivem.net/vehicles/asbo.webp" alt="Asbo" width="160" loading="lazy"> | [Asbo](../catalogue/compacts.md#asbo) | `asbo` | [Compactes](../catalogue/compacts.md) |
+| <img src="https://docs.fivem.net/vehicles/vagrant.webp" alt="Vagrant" width="160" loading="lazy"> | [Vagrant](../catalogue/off-road.md#vagrant) | `vagrant` | [Tout-terrain](../catalogue/off-road.md) |
 
 ## Notes
 

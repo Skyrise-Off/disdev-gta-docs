@@ -29,20 +29,20 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/avenger.webp" alt="Avenger" width="160" loading="lazy"> | Avenger | `avenger` | Avions |
-| <img src="https://docs.fivem.net/vehicles/avenger2.webp" alt="Avenger" width="160" loading="lazy"> | Avenger | `avenger2` | Avions |
-| <img src="https://docs.fivem.net/vehicles/avenger3.webp" alt="Avenger" width="160" loading="lazy"> | Avenger | `avenger3` | Avions |
-| <img src="https://docs.fivem.net/vehicles/avenger4.webp" alt="Avenger" width="160" loading="lazy"> | Avenger | `avenger4` | Avions |
-| <img src="https://docs.fivem.net/vehicles/dodo.webp" alt="Dodo" width="160" loading="lazy"> | Dodo | `dodo` | Avions |
-| <img src="https://docs.fivem.net/vehicles/hydra.webp" alt="Hydra" width="160" loading="lazy"> | Hydra | `hydra` | Avions |
-| <img src="https://docs.fivem.net/vehicles/mogul.webp" alt="Mogul" width="160" loading="lazy"> | Mogul | `mogul` | Avions |
-| <img src="https://docs.fivem.net/vehicles/patriot.webp" alt="Patriot" width="160" loading="lazy"> | Patriot | `patriot` | SUV |
-| <img src="https://docs.fivem.net/vehicles/patriot3.webp" alt="Patriot Mil-Spec" width="160" loading="lazy"> | Patriot Mil-Spec | `patriot3` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/patriot2.webp" alt="Patriot Stretch" width="160" loading="lazy"> | Patriot Stretch | `patriot2` | SUV |
-| <img src="https://docs.fivem.net/vehicles/squaddie.webp" alt="Squaddie" width="160" loading="lazy"> | Squaddie | `squaddie` | SUV |
-| <img src="https://docs.fivem.net/vehicles/streamer216.webp" alt="Streamer216" width="160" loading="lazy"> | Streamer216 | `streamer216` | Avions |
-| <img src="https://docs.fivem.net/vehicles/thruster.webp" alt="Thruster" width="160" loading="lazy"> | Thruster | `thruster` | Militaires |
-| <img src="https://docs.fivem.net/vehicles/tula.webp" alt="Tula" width="160" loading="lazy"> | Tula | `tula` | Avions |
+| <img src="https://docs.fivem.net/vehicles/avenger.webp" alt="Avenger" width="160" loading="lazy"> | [Avenger](../catalogue/planes.md#avenger) | `avenger` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/avenger2.webp" alt="Avenger" width="160" loading="lazy"> | [Avenger](../catalogue/planes.md#avenger2) | `avenger2` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/avenger3.webp" alt="Avenger" width="160" loading="lazy"> | [Avenger](../catalogue/planes.md#avenger3) | `avenger3` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/avenger4.webp" alt="Avenger" width="160" loading="lazy"> | [Avenger](../catalogue/planes.md#avenger4) | `avenger4` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/dodo.webp" alt="Dodo" width="160" loading="lazy"> | [Dodo](../catalogue/planes.md#dodo) | `dodo` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/hydra.webp" alt="Hydra" width="160" loading="lazy"> | [Hydra](../catalogue/planes.md#hydra) | `hydra` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/mogul.webp" alt="Mogul" width="160" loading="lazy"> | [Mogul](../catalogue/planes.md#mogul) | `mogul` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/patriot.webp" alt="Patriot" width="160" loading="lazy"> | [Patriot](../catalogue/suvs.md#patriot) | `patriot` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/patriot3.webp" alt="Patriot Mil-Spec" width="160" loading="lazy"> | [Patriot Mil-Spec](../catalogue/off-road.md#patriot3) | `patriot3` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/patriot2.webp" alt="Patriot Stretch" width="160" loading="lazy"> | [Patriot Stretch](../catalogue/suvs.md#patriot2) | `patriot2` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/squaddie.webp" alt="Squaddie" width="160" loading="lazy"> | [Squaddie](../catalogue/suvs.md#squaddie) | `squaddie` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/streamer216.webp" alt="Streamer216" width="160" loading="lazy"> | [Streamer216](../catalogue/planes.md#streamer216) | `streamer216` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/thruster.webp" alt="Thruster" width="160" loading="lazy"> | [Thruster](../catalogue/military.md#thruster) | `thruster` | [Militaires](../catalogue/military.md) |
+| <img src="https://docs.fivem.net/vehicles/tula.webp" alt="Tula" width="160" loading="lazy"> | [Tula](../catalogue/planes.md#tula) | `tula` | [Avions](../catalogue/planes.md) |
 
 ## Notes
 

@@ -29,23 +29,23 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/alphaz1.webp" alt="Alpha-Z1" width="160" loading="lazy"> | Alpha-Z1 | `alphaz1` | Avions |
-| <img src="https://docs.fivem.net/vehicles/conada.webp" alt="Conada" width="160" loading="lazy"> | Conada | `conada` | Hélicoptères |
-| <img src="https://docs.fivem.net/vehicles/cargobob5.webp" alt="DH-7 Iron Mule" width="160" loading="lazy"> | DH-7 Iron Mule | `cargobob5` | Hélicoptères |
-| <img src="https://docs.fivem.net/vehicles/howard.webp" alt="Howard NX-25" width="160" loading="lazy"> | Howard NX-25 | `howard` | Avions |
-| <img src="https://docs.fivem.net/vehicles/luxor.webp" alt="Luxor" width="160" loading="lazy"> | Luxor | `luxor` | Avions |
-| <img src="https://docs.fivem.net/vehicles/luxor2.webp" alt="Luxor Deluxe" width="160" loading="lazy"> | Luxor Deluxe | `luxor2` | Avions |
-| <img src="https://docs.fivem.net/vehicles/miljet.webp" alt="Miljet" width="160" loading="lazy"> | Miljet | `miljet` | Avions |
-| <img src="https://docs.fivem.net/vehicles/nimbus.webp" alt="Nimbus" width="160" loading="lazy"> | Nimbus | `nimbus` | Avions |
-| <img src="https://docs.fivem.net/vehicles/pyro.webp" alt="Pyro" width="160" loading="lazy"> | Pyro | `pyro` | Avions |
-| <img src="https://docs.fivem.net/vehicles/shamal.webp" alt="Shamal" width="160" loading="lazy"> | Shamal | `shamal` | Avions |
-| <img src="https://docs.fivem.net/vehicles/supervolito.webp" alt="SuperVolito" width="160" loading="lazy"> | SuperVolito | `supervolito` | Hélicoptères |
-| <img src="https://docs.fivem.net/vehicles/supervolito2.webp" alt="SuperVolito Carbon" width="160" loading="lazy"> | SuperVolito Carbon | `supervolito2` | Hélicoptères |
-| <img src="https://docs.fivem.net/vehicles/swift.webp" alt="Swift" width="160" loading="lazy"> | Swift | `swift` | Hélicoptères |
-| <img src="https://docs.fivem.net/vehicles/swift2.webp" alt="Swift Deluxe" width="160" loading="lazy"> | Swift Deluxe | `swift2` | Hélicoptères |
-| <img src="https://docs.fivem.net/vehicles/vestra.webp" alt="Vestra" width="160" loading="lazy"> | Vestra | `vestra` | Avions |
-| <img src="https://docs.fivem.net/vehicles/volatus.webp" alt="Volatus" width="160" loading="lazy"> | Volatus | `volatus` | Hélicoptères |
-| <img src="https://docs.fivem.net/vehicles/conada2.webp" alt="Weaponized Conada" width="160" loading="lazy"> | Weaponized Conada | `conada2` | Hélicoptères |
+| <img src="https://docs.fivem.net/vehicles/alphaz1.webp" alt="Alpha-Z1" width="160" loading="lazy"> | [Alpha-Z1](../catalogue/planes.md#alphaz1) | `alphaz1` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/conada.webp" alt="Conada" width="160" loading="lazy"> | [Conada](../catalogue/helicopters.md#conada) | `conada` | [Hélicoptères](../catalogue/helicopters.md) |
+| <img src="https://docs.fivem.net/vehicles/cargobob5.webp" alt="DH-7 Iron Mule" width="160" loading="lazy"> | [DH-7 Iron Mule](../catalogue/helicopters.md#cargobob5) | `cargobob5` | [Hélicoptères](../catalogue/helicopters.md) |
+| <img src="https://docs.fivem.net/vehicles/howard.webp" alt="Howard NX-25" width="160" loading="lazy"> | [Howard NX-25](../catalogue/planes.md#howard) | `howard` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/luxor.webp" alt="Luxor" width="160" loading="lazy"> | [Luxor](../catalogue/planes.md#luxor) | `luxor` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/luxor2.webp" alt="Luxor Deluxe" width="160" loading="lazy"> | [Luxor Deluxe](../catalogue/planes.md#luxor2) | `luxor2` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/miljet.webp" alt="Miljet" width="160" loading="lazy"> | [Miljet](../catalogue/planes.md#miljet) | `miljet` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/nimbus.webp" alt="Nimbus" width="160" loading="lazy"> | [Nimbus](../catalogue/planes.md#nimbus) | `nimbus` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/pyro.webp" alt="Pyro" width="160" loading="lazy"> | [Pyro](../catalogue/planes.md#pyro) | `pyro` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/shamal.webp" alt="Shamal" width="160" loading="lazy"> | [Shamal](../catalogue/planes.md#shamal) | `shamal` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/supervolito.webp" alt="SuperVolito" width="160" loading="lazy"> | [SuperVolito](../catalogue/helicopters.md#supervolito) | `supervolito` | [Hélicoptères](../catalogue/helicopters.md) |
+| <img src="https://docs.fivem.net/vehicles/supervolito2.webp" alt="SuperVolito Carbon" width="160" loading="lazy"> | [SuperVolito Carbon](../catalogue/helicopters.md#supervolito2) | `supervolito2` | [Hélicoptères](../catalogue/helicopters.md) |
+| <img src="https://docs.fivem.net/vehicles/swift.webp" alt="Swift" width="160" loading="lazy"> | [Swift](../catalogue/helicopters.md#swift) | `swift` | [Hélicoptères](../catalogue/helicopters.md) |
+| <img src="https://docs.fivem.net/vehicles/swift2.webp" alt="Swift Deluxe" width="160" loading="lazy"> | [Swift Deluxe](../catalogue/helicopters.md#swift2) | `swift2` | [Hélicoptères](../catalogue/helicopters.md) |
+| <img src="https://docs.fivem.net/vehicles/vestra.webp" alt="Vestra" width="160" loading="lazy"> | [Vestra](../catalogue/planes.md#vestra) | `vestra` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/volatus.webp" alt="Volatus" width="160" loading="lazy"> | [Volatus](../catalogue/helicopters.md#volatus) | `volatus` | [Hélicoptères](../catalogue/helicopters.md) |
+| <img src="https://docs.fivem.net/vehicles/conada2.webp" alt="Weaponized Conada" width="160" loading="lazy"> | [Weaponized Conada](../catalogue/helicopters.md#conada2) | `conada2` | [Hélicoptères](../catalogue/helicopters.md) |
 
 ## Notes
 

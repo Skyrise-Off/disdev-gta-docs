@@ -29,25 +29,25 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/bf400.webp" alt="BF400" width="160" loading="lazy"> | BF400 | `bf400` | Motos |
-| <img src="https://docs.fivem.net/vehicles/blazer.webp" alt="Blazer" width="160" loading="lazy"> | Blazer | `blazer` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/blazer5.webp" alt="Blazer Aqua" width="160" loading="lazy"> | Blazer Aqua | `blazer5` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/blazer2.webp" alt="Blazer Lifeguard" width="160" loading="lazy"> | Blazer Lifeguard | `blazer2` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/carbonrs.webp" alt="Carbon RS" width="160" loading="lazy"> | Carbon RS | `carbonrs` | Motos |
-| <img src="https://docs.fivem.net/vehicles/chimera.webp" alt="Chimera" width="160" loading="lazy"> | Chimera | `chimera` | Motos |
-| <img src="https://docs.fivem.net/vehicles/dinghy.webp" alt="Dinghy" width="160" loading="lazy"> | Dinghy | `dinghy` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/dinghy2.webp" alt="Dinghy" width="160" loading="lazy"> | Dinghy | `dinghy2` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/dinghy3.webp" alt="Dinghy" width="160" loading="lazy"> | Dinghy | `dinghy3` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/dinghy4.webp" alt="Dinghy" width="160" loading="lazy"> | Dinghy | `dinghy4` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/havok.webp" alt="Havok" width="160" loading="lazy"> | Havok | `havok` | Hélicoptères |
-| <img src="https://docs.fivem.net/vehicles/blazer3.webp" alt="Hot Rod Blazer" width="160" loading="lazy"> | Hot Rod Blazer | `blazer3` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/outlaw.webp" alt="Outlaw" width="160" loading="lazy"> | Outlaw | `outlaw` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/shinobi.webp" alt="Shinobi" width="160" loading="lazy"> | Shinobi | `shinobi` | Motos |
-| <img src="https://docs.fivem.net/vehicles/shotaro.webp" alt="Shotaro" width="160" loading="lazy"> | Shotaro | `shotaro` | Motos |
-| <img src="https://docs.fivem.net/vehicles/blazer4.webp" alt="Street Blazer" width="160" loading="lazy"> | Street Blazer | `blazer4` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/stryder.webp" alt="Stryder" width="160" loading="lazy"> | Stryder | `stryder` | Motos |
-| <img src="https://docs.fivem.net/vehicles/microlight.webp" alt="Ultralight" width="160" loading="lazy"> | Ultralight | `microlight` | Avions |
-| <img src="https://docs.fivem.net/vehicles/dinghy5.webp" alt="Weaponized Dinghy" width="160" loading="lazy"> | Weaponized Dinghy | `dinghy5` | Bateaux |
+| <img src="https://docs.fivem.net/vehicles/bf400.webp" alt="BF400" width="160" loading="lazy"> | [BF400](../catalogue/motorcycles.md#bf400) | `bf400` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/blazer.webp" alt="Blazer" width="160" loading="lazy"> | [Blazer](../catalogue/off-road.md#blazer) | `blazer` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/blazer5.webp" alt="Blazer Aqua" width="160" loading="lazy"> | [Blazer Aqua](../catalogue/off-road.md#blazer5) | `blazer5` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/blazer2.webp" alt="Blazer Lifeguard" width="160" loading="lazy"> | [Blazer Lifeguard](../catalogue/off-road.md#blazer2) | `blazer2` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/carbonrs.webp" alt="Carbon RS" width="160" loading="lazy"> | [Carbon RS](../catalogue/motorcycles.md#carbonrs) | `carbonrs` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/chimera.webp" alt="Chimera" width="160" loading="lazy"> | [Chimera](../catalogue/motorcycles.md#chimera) | `chimera` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/dinghy.webp" alt="Dinghy" width="160" loading="lazy"> | [Dinghy](../catalogue/boats.md#dinghy) | `dinghy` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/dinghy2.webp" alt="Dinghy" width="160" loading="lazy"> | [Dinghy](../catalogue/boats.md#dinghy2) | `dinghy2` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/dinghy3.webp" alt="Dinghy" width="160" loading="lazy"> | [Dinghy](../catalogue/boats.md#dinghy3) | `dinghy3` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/dinghy4.webp" alt="Dinghy" width="160" loading="lazy"> | [Dinghy](../catalogue/boats.md#dinghy4) | `dinghy4` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/havok.webp" alt="Havok" width="160" loading="lazy"> | [Havok](../catalogue/helicopters.md#havok) | `havok` | [Hélicoptères](../catalogue/helicopters.md) |
+| <img src="https://docs.fivem.net/vehicles/blazer3.webp" alt="Hot Rod Blazer" width="160" loading="lazy"> | [Hot Rod Blazer](../catalogue/off-road.md#blazer3) | `blazer3` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/outlaw.webp" alt="Outlaw" width="160" loading="lazy"> | [Outlaw](../catalogue/off-road.md#outlaw) | `outlaw` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/shinobi.webp" alt="Shinobi" width="160" loading="lazy"> | [Shinobi](../catalogue/motorcycles.md#shinobi) | `shinobi` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/shotaro.webp" alt="Shotaro" width="160" loading="lazy"> | [Shotaro](../catalogue/motorcycles.md#shotaro) | `shotaro` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/blazer4.webp" alt="Street Blazer" width="160" loading="lazy"> | [Street Blazer](../catalogue/off-road.md#blazer4) | `blazer4` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/stryder.webp" alt="Stryder" width="160" loading="lazy"> | [Stryder](../catalogue/motorcycles.md#stryder) | `stryder` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/microlight.webp" alt="Ultralight" width="160" loading="lazy"> | [Ultralight](../catalogue/planes.md#microlight) | `microlight` | [Avions](../catalogue/planes.md) |
+| <img src="https://docs.fivem.net/vehicles/dinghy5.webp" alt="Weaponized Dinghy" width="160" loading="lazy"> | [Weaponized Dinghy](../catalogue/boats.md#dinghy5) | `dinghy5` | [Bateaux](../catalogue/boats.md) |
 
 ## Notes
 

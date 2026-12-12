@@ -1,0 +1,67 @@
+---
+title: "Utilitaires"
+parent: Catalogue des véhicules
+grand_parent: Véhicules
+nav_order: 12
+---
+
+# Utilitaires (Utility)
+
+Classe n° 11 du jeu : 52 véhicule(s), par ordre alphabétique. Retour au [catalogue](README.md) · [toutes les marques](../marques/README.md).
+
+<div class="vgrid">
+<div class="vcard" id="docktrailer"><img src="https://docs.fivem.net/vehicles/docktrailer.webp" alt="" width="160" height="90" loading="lazy"><span class="vname"></span><code>docktrailer</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="freighttrailer"><img src="https://docs.fivem.net/vehicles/freighttrailer.webp" alt="" width="160" height="90" loading="lazy"><span class="vname"></span><code>freighttrailer</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="proptrailer"><img src="https://docs.fivem.net/vehicles/proptrailer.webp" alt="" width="160" height="90" loading="lazy"><span class="vname"></span><code>proptrailer</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="tanker2"><img src="https://docs.fivem.net/vehicles/tanker2.webp" alt="" width="160" height="90" loading="lazy"><span class="vname"></span><code>tanker2</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="airtug"><img src="https://docs.fivem.net/vehicles/airtug.webp" alt="Airtug" width="160" height="90" loading="lazy"><span class="vname">Airtug</span><code>airtug</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="armytanker"><img src="https://docs.fivem.net/vehicles/armytanker.webp" alt="Army Trailer" width="160" height="90" loading="lazy"><span class="vname">Army Trailer</span><code>armytanker</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="armytrailer"><img src="https://docs.fivem.net/vehicles/armytrailer.webp" alt="Army Trailer" width="160" height="90" loading="lazy"><span class="vname">Army Trailer</span><code>armytrailer</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="armytrailer2"><img src="https://docs.fivem.net/vehicles/armytrailer2.webp" alt="Army Trailer" width="160" height="90" loading="lazy"><span class="vname">Army Trailer</span><code>armytrailer2</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="baletrailer"><img src="https://docs.fivem.net/vehicles/baletrailer.webp" alt="Baletrailer" width="160" height="90" loading="lazy"><span class="vname">Baletrailer</span><code>baletrailer</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="boattrailer"><img src="https://docs.fivem.net/vehicles/boattrailer.webp" alt="Boat Trailer" width="160" height="90" loading="lazy"><span class="vname">Boat Trailer</span><code>boattrailer</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="boattrailer2"><img src="https://docs.fivem.net/vehicles/boattrailer2.webp" alt="Boat Trailer" width="160" height="90" loading="lazy"><span class="vname">Boat Trailer</span><code>boattrailer2</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="boattrailer3"><img src="https://docs.fivem.net/vehicles/boattrailer3.webp" alt="Boat Trailer" width="160" height="90" loading="lazy"><span class="vname">Boat Trailer</span><code>boattrailer3</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="caddy"><img src="https://docs.fivem.net/vehicles/caddy.webp" alt="Caddy" width="160" height="90" loading="lazy"><span class="vname">Caddy</span><code>caddy</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="caddy2"><img src="https://docs.fivem.net/vehicles/caddy2.webp" alt="Caddy" width="160" height="90" loading="lazy"><span class="vname">Caddy</span><code>caddy2</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="caddy3"><img src="https://docs.fivem.net/vehicles/caddy3.webp" alt="Caddy" width="160" height="90" loading="lazy"><span class="vname">Caddy</span><code>caddy3</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="docktug"><img src="https://docs.fivem.net/vehicles/docktug.webp" alt="Docktug" width="160" height="90" loading="lazy"><span class="vname">Docktug</span><code>docktug</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="tractor2"><img src="https://docs.fivem.net/vehicles/tractor2.webp" alt="Fieldmaster" width="160" height="90" loading="lazy"><span class="vname">Fieldmaster</span><code>tractor2</code><a href="../marques/stanley.html">Stanley</a></div>
+<div class="vcard" id="tractor3"><img src="https://docs.fivem.net/vehicles/tractor3.webp" alt="Fieldmaster" width="160" height="90" loading="lazy"><span class="vname">Fieldmaster</span><code>tractor3</code><a href="../marques/stanley.html">Stanley</a></div>
+<div class="vcard" id="forklift"><img src="https://docs.fivem.net/vehicles/forklift.webp" alt="Forklift" width="160" height="90" loading="lazy"><span class="vname">Forklift</span><code>forklift</code><a href="../marques/hvy.html">HVY</a></div>
+<div class="vcard" id="graintrailer"><img src="https://docs.fivem.net/vehicles/graintrailer.webp" alt="Graintrailer" width="160" height="90" loading="lazy"><span class="vname">Graintrailer</span><code>graintrailer</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="driftkeitora"><img src="https://docs.fivem.net/vehicles/driftkeitora.webp" alt="Keitora" width="160" height="90" loading="lazy"><span class="vname">Keitora</span><code>driftkeitora</code><a href="../marques/shitzu.html">Shitzu</a></div>
+<div class="vcard" id="keitora"><img src="https://docs.fivem.net/vehicles/keitora.webp" alt="Keitora" width="160" height="90" loading="lazy"><span class="vname">Keitora</span><code>keitora</code><a href="../marques/shitzu.html">Shitzu</a></div>
+<div class="vcard" id="mower"><img src="https://docs.fivem.net/vehicles/mower.webp" alt="Lawn Mower" width="160" height="90" loading="lazy"><span class="vname">Lawn Mower</span><code>mower</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="trailerlarge"><img src="https://docs.fivem.net/vehicles/trailerlarge.webp" alt="Mobile Operations Center" width="160" height="90" loading="lazy"><span class="vname">Mobile Operations Center</span><code>trailerlarge</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="ripley"><img src="https://docs.fivem.net/vehicles/ripley.webp" alt="Ripley" width="160" height="90" loading="lazy"><span class="vname">Ripley</span><code>ripley</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="sadler"><img src="https://docs.fivem.net/vehicles/sadler.webp" alt="Sadler" width="160" height="90" loading="lazy"><span class="vname">Sadler</span><code>sadler</code><a href="../marques/vapid.html">Vapid</a></div>
+<div class="vcard" id="sadler2"><img src="https://docs.fivem.net/vehicles/sadler2.webp" alt="Sadler" width="160" height="90" loading="lazy"><span class="vname">Sadler</span><code>sadler2</code><a href="../marques/vapid.html">Vapid</a></div>
+<div class="vcard" id="scrap"><img src="https://docs.fivem.net/vehicles/scrap.webp" alt="Scrap Truck" width="160" height="90" loading="lazy"><span class="vname">Scrap Truck</span><code>scrap</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="slamtruck"><img src="https://docs.fivem.net/vehicles/slamtruck.webp" alt="Slamtruck" width="160" height="90" loading="lazy"><span class="vname">Slamtruck</span><code>slamtruck</code><a href="../marques/vapid.html">Vapid</a></div>
+<div class="vcard" id="towtruck"><img src="https://docs.fivem.net/vehicles/towtruck.webp" alt="Tow Truck" width="160" height="90" loading="lazy"><span class="vname">Tow Truck</span><code>towtruck</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="towtruck2"><img src="https://docs.fivem.net/vehicles/towtruck2.webp" alt="Tow Truck" width="160" height="90" loading="lazy"><span class="vname">Tow Truck</span><code>towtruck2</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="towtruck3"><img src="https://docs.fivem.net/vehicles/towtruck3.webp" alt="Tow Truck" width="160" height="90" loading="lazy"><span class="vname">Tow Truck</span><code>towtruck3</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="towtruck4"><img src="https://docs.fivem.net/vehicles/towtruck4.webp" alt="Tow Truck" width="160" height="90" loading="lazy"><span class="vname">Tow Truck</span><code>towtruck4</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="tractor"><img src="https://docs.fivem.net/vehicles/tractor.webp" alt="Tractor" width="160" height="90" loading="lazy"><span class="vname">Tractor</span><code>tractor</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="raketrailer"><img src="https://docs.fivem.net/vehicles/raketrailer.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>raketrailer</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="tanker"><img src="https://docs.fivem.net/vehicles/tanker.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>tanker</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="tr2"><img src="https://docs.fivem.net/vehicles/tr2.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>tr2</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="tr3"><img src="https://docs.fivem.net/vehicles/tr3.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>tr3</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="tr4"><img src="https://docs.fivem.net/vehicles/tr4.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>tr4</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="trailerlogs"><img src="https://docs.fivem.net/vehicles/trailerlogs.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>trailerlogs</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="trailers"><img src="https://docs.fivem.net/vehicles/trailers.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>trailers</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="trailers2"><img src="https://docs.fivem.net/vehicles/trailers2.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>trailers2</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="trailers3"><img src="https://docs.fivem.net/vehicles/trailers3.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>trailers3</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="trailers4"><img src="https://docs.fivem.net/vehicles/trailers4.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>trailers4</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="trailers5"><img src="https://docs.fivem.net/vehicles/trailers5.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>trailers5</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="trailersmall"><img src="https://docs.fivem.net/vehicles/trailersmall.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>trailersmall</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="trflat"><img src="https://docs.fivem.net/vehicles/trflat.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>trflat</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="tvtrailer"><img src="https://docs.fivem.net/vehicles/tvtrailer.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>tvtrailer</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="tvtrailer2"><img src="https://docs.fivem.net/vehicles/tvtrailer2.webp" alt="Trailer" width="160" height="90" loading="lazy"><span class="vname">Trailer</span><code>tvtrailer2</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="utillitruck"><img src="https://docs.fivem.net/vehicles/utillitruck.webp" alt="Utility Truck" width="160" height="90" loading="lazy"><span class="vname">Utility Truck</span><code>utillitruck</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="utillitruck2"><img src="https://docs.fivem.net/vehicles/utillitruck2.webp" alt="Utility Truck" width="160" height="90" loading="lazy"><span class="vname">Utility Truck</span><code>utillitruck2</code><span class="vnomake">Sans marque</span></div>
+<div class="vcard" id="utillitruck3"><img src="https://docs.fivem.net/vehicles/utillitruck3.webp" alt="Utility Truck" width="160" height="90" loading="lazy"><span class="vname">Utility Truck</span><code>utillitruck3</code><span class="vnomake">Sans marque</span></div>
+</div>
+
+Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Données consultées le 2026-12-12.

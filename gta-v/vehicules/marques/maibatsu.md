@@ -29,19 +29,19 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/manchez.webp" alt="Manchez" width="160" loading="lazy"> | Manchez | `manchez` | Motos |
-| <img src="https://docs.fivem.net/vehicles/manchez2.webp" alt="Manchez Scout" width="160" loading="lazy"> | Manchez Scout | `manchez2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/manchez3.webp" alt="Manchez Scout C" width="160" loading="lazy"> | Manchez Scout C | `manchez3` | Motos |
-| <img src="https://docs.fivem.net/vehicles/monstrociti.webp" alt="MonstroCiti" width="160" loading="lazy"> | MonstroCiti | `monstrociti` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/mule.webp" alt="Mule" width="160" loading="lazy"> | Mule | `mule` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/mule2.webp" alt="Mule" width="160" loading="lazy"> | Mule | `mule2` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/mule3.webp" alt="Mule" width="160" loading="lazy"> | Mule | `mule3` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/mule5.webp" alt="Mule" width="160" loading="lazy"> | Mule | `mule5` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/mule4.webp" alt="Mule Custom" width="160" loading="lazy"> | Mule Custom | `mule4` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/penumbra.webp" alt="Penumbra" width="160" loading="lazy"> | Penumbra | `penumbra` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/penumbra2.webp" alt="Penumbra FF" width="160" loading="lazy"> | Penumbra FF | `penumbra2` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/sanchez2.webp" alt="Sanchez" width="160" loading="lazy"> | Sanchez | `sanchez2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/sanchez.webp" alt="Sanchez (livery)" width="160" loading="lazy"> | Sanchez (livery) | `sanchez` | Motos |
+| <img src="https://docs.fivem.net/vehicles/manchez.webp" alt="Manchez" width="160" loading="lazy"> | [Manchez](../catalogue/motorcycles.md#manchez) | `manchez` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/manchez2.webp" alt="Manchez Scout" width="160" loading="lazy"> | [Manchez Scout](../catalogue/motorcycles.md#manchez2) | `manchez2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/manchez3.webp" alt="Manchez Scout C" width="160" loading="lazy"> | [Manchez Scout C](../catalogue/motorcycles.md#manchez3) | `manchez3` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/monstrociti.webp" alt="MonstroCiti" width="160" loading="lazy"> | [MonstroCiti](../catalogue/off-road.md#monstrociti) | `monstrociti` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/mule.webp" alt="Mule" width="160" loading="lazy"> | [Mule](../catalogue/commercial.md#mule) | `mule` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/mule2.webp" alt="Mule" width="160" loading="lazy"> | [Mule](../catalogue/commercial.md#mule2) | `mule2` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/mule3.webp" alt="Mule" width="160" loading="lazy"> | [Mule](../catalogue/commercial.md#mule3) | `mule3` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/mule5.webp" alt="Mule" width="160" loading="lazy"> | [Mule](../catalogue/commercial.md#mule5) | `mule5` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/mule4.webp" alt="Mule Custom" width="160" loading="lazy"> | [Mule Custom](../catalogue/commercial.md#mule4) | `mule4` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/penumbra.webp" alt="Penumbra" width="160" loading="lazy"> | [Penumbra](../catalogue/sports.md#penumbra) | `penumbra` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/penumbra2.webp" alt="Penumbra FF" width="160" loading="lazy"> | [Penumbra FF](../catalogue/sports.md#penumbra2) | `penumbra2` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/sanchez2.webp" alt="Sanchez" width="160" loading="lazy"> | [Sanchez](../catalogue/motorcycles.md#sanchez2) | `sanchez2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/sanchez.webp" alt="Sanchez (livery)" width="160" loading="lazy"> | [Sanchez (livery)](../catalogue/motorcycles.md#sanchez) | `sanchez` | [Motos](../catalogue/motorcycles.md) |
 
 ## Notes
 

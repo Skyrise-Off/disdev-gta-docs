@@ -29,12 +29,12 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/brawler.webp" alt="Brawler" width="160" loading="lazy"> | Brawler | `brawler` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/cyclone.webp" alt="Cyclone" width="160" loading="lazy"> | Cyclone | `cyclone` | Supersportives |
-| — | Cyclone II | `cyclone2` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/raiden.webp" alt="Raiden" width="160" loading="lazy"> | Raiden | `raiden` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/voltic2.webp" alt="Rocket Voltic" width="160" loading="lazy"> | Rocket Voltic | `voltic2` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/voltic.webp" alt="Voltic" width="160" loading="lazy"> | Voltic | `voltic` | Supersportives |
+| <img src="https://docs.fivem.net/vehicles/brawler.webp" alt="Brawler" width="160" loading="lazy"> | [Brawler](../catalogue/off-road.md#brawler) | `brawler` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/cyclone.webp" alt="Cyclone" width="160" loading="lazy"> | [Cyclone](../catalogue/super.md#cyclone) | `cyclone` | [Supersportives](../catalogue/super.md) |
+| — | [Cyclone II](../catalogue/super.md#cyclone2) | `cyclone2` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/raiden.webp" alt="Raiden" width="160" loading="lazy"> | [Raiden](../catalogue/sports.md#raiden) | `raiden` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/voltic2.webp" alt="Rocket Voltic" width="160" loading="lazy"> | [Rocket Voltic](../catalogue/super.md#voltic2) | `voltic2` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/voltic.webp" alt="Voltic" width="160" loading="lazy"> | [Voltic](../catalogue/super.md#voltic) | `voltic` | [Supersportives](../catalogue/super.md) |
 
 ## Notes
 

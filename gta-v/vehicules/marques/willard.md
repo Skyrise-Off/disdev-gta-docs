@@ -29,11 +29,11 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/eudora.webp" alt="Eudora" width="160" loading="lazy"> | Eudora | `eudora` | Muscle cars |
-| <img src="https://docs.fivem.net/vehicles/faction.webp" alt="Faction" width="160" loading="lazy"> | Faction | `faction` | Muscle cars |
-| <img src="https://docs.fivem.net/vehicles/faction2.webp" alt="Faction Custom 1" width="160" loading="lazy"> | Faction Custom 1 | `faction2` | Muscle cars |
-| <img src="https://docs.fivem.net/vehicles/faction3.webp" alt="Faction Custom Donk" width="160" loading="lazy"> | Faction Custom Donk | `faction3` | Muscle cars |
-| <img src="https://docs.fivem.net/vehicles/polfaction2.webp" alt="Outreach Faction" width="160" loading="lazy"> | Outreach Faction | `polfaction2` | Urgences |
+| <img src="https://docs.fivem.net/vehicles/eudora.webp" alt="Eudora" width="160" loading="lazy"> | [Eudora](../catalogue/muscle.md#eudora) | `eudora` | [Muscle cars](../catalogue/muscle.md) |
+| <img src="https://docs.fivem.net/vehicles/faction.webp" alt="Faction" width="160" loading="lazy"> | [Faction](../catalogue/muscle.md#faction) | `faction` | [Muscle cars](../catalogue/muscle.md) |
+| <img src="https://docs.fivem.net/vehicles/faction2.webp" alt="Faction Custom 1" width="160" loading="lazy"> | [Faction Custom 1](../catalogue/muscle.md#faction2) | `faction2` | [Muscle cars](../catalogue/muscle.md) |
+| <img src="https://docs.fivem.net/vehicles/faction3.webp" alt="Faction Custom Donk" width="160" loading="lazy"> | [Faction Custom Donk](../catalogue/muscle.md#faction3) | `faction3` | [Muscle cars](../catalogue/muscle.md) |
+| <img src="https://docs.fivem.net/vehicles/polfaction2.webp" alt="Outreach Faction" width="160" loading="lazy"> | [Outreach Faction](../catalogue/emergency.md#polfaction2) | `polfaction2` | [Urgences](../catalogue/emergency.md) |
 
 ## Notes
 

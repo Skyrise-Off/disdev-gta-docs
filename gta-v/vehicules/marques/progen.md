@@ -29,14 +29,14 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/emerus.webp" alt="Emerus" width="160" loading="lazy"> | Emerus | `emerus` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/gp1.webp" alt="GP1" width="160" loading="lazy"> | GP1 | `gp1` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/italigtb.webp" alt="Itali GTB" width="160" loading="lazy"> | Itali GTB | `italigtb` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/italigtb2.webp" alt="Itali GTB Custom" width="160" loading="lazy"> | Itali GTB Custom | `italigtb2` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/luiva.webp" alt="Luiva" width="160" loading="lazy"> | Luiva | `luiva` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/formula.webp" alt="PR4" width="160" loading="lazy"> | PR4 | `formula` | Monoplaces |
-| <img src="https://docs.fivem.net/vehicles/t20.webp" alt="T20" width="160" loading="lazy"> | T20 | `t20` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/tyrus.webp" alt="Tyrus" width="160" loading="lazy"> | Tyrus | `tyrus` | Supersportives |
+| <img src="https://docs.fivem.net/vehicles/emerus.webp" alt="Emerus" width="160" loading="lazy"> | [Emerus](../catalogue/super.md#emerus) | `emerus` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/gp1.webp" alt="GP1" width="160" loading="lazy"> | [GP1](../catalogue/super.md#gp1) | `gp1` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/italigtb.webp" alt="Itali GTB" width="160" loading="lazy"> | [Itali GTB](../catalogue/super.md#italigtb) | `italigtb` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/italigtb2.webp" alt="Itali GTB Custom" width="160" loading="lazy"> | [Itali GTB Custom](../catalogue/super.md#italigtb2) | `italigtb2` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/luiva.webp" alt="Luiva" width="160" loading="lazy"> | [Luiva](../catalogue/super.md#luiva) | `luiva` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/formula.webp" alt="PR4" width="160" loading="lazy"> | [PR4](../catalogue/open-wheel.md#formula) | `formula` | [Monoplaces](../catalogue/open-wheel.md) |
+| <img src="https://docs.fivem.net/vehicles/t20.webp" alt="T20" width="160" loading="lazy"> | [T20](../catalogue/super.md#t20) | `t20` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/tyrus.webp" alt="Tyrus" width="160" loading="lazy"> | [Tyrus](../catalogue/super.md#tyrus) | `tyrus` | [Supersportives](../catalogue/super.md) |
 
 ## Notes
 

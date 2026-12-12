@@ -19,7 +19,7 @@ Fabricant américain de motos chopper ; aucun logo visible sur ses modèles selo
 
 ## Modèles
 
-Aucun modèle ne porte cette marque dans les données du jeu. Le wiki lui rattache : Hexer, Zombie ([catégorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Steel_Horse)).
+Aucun modèle ne porte cette marque dans les données du jeu. Le wiki lui rattache : [Hexer](../catalogue/motorcycles.md#hexer), [Zombie](../catalogue/motorcycles.md#zombiea) ([catégorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Steel_Horse)).
 
 ## Notes
 

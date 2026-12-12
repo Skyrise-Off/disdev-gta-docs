@@ -29,7 +29,7 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/coureur.webp" alt="La Coureuse" width="160" loading="lazy"> | La Coureuse | `coureur` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/coureur.webp" alt="La Coureuse" width="160" loading="lazy"> | [La Coureuse](../catalogue/sports.md#coureur) | `coureur` | [Sportives](../catalogue/sports.md) |
 
 ## Notes
 

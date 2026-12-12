@@ -89,9 +89,9 @@ Colonnes : *Inspiration réelle* = ce que dit le wiki (principale inspiration) ;
 | <img src="https://static.wikia.nocookie.net/gtawiki/images/7/78/Zirconium-Preview-GTAO-Logo.png/revision/latest?cb=20180802004510" alt="Zirconium" height="28" loading="lazy"> | [Zirconium](zirconium.md) | Diamond-Star Motors, Saturn, Eagle | voitures, utilitaires | [wiki](https://gta.fandom.com/wiki/Zirconium) |
 
 Remarques :
-- **Western** : le jeu affiche le même nom `Western` pour deux marques du wiki. Les avions sont rangés chez Western Company, les motos chez Western Motorcycle Company.
-- **Vom Feuer** est un fabricant d'armes ; il figure ici car une remorque militaire porte sa marque dans les données du jeu.
-- **Jack Sheepe, PED Cycles, Steel Horse** : marques du wiki pour GTA V sans aucun modèle marqué dans les données.
+- **Western** : le jeu affiche le même nom `Western` pour deux marques du wiki. Les avions sont rangés chez [Western Company](westerncompany.md), les motos chez [Western Motorcycle Company](western.md).
+- **[Vom Feuer](vomfeuer.md)** est un fabricant d'armes ; il figure ici car [une remorque militaire](../catalogue/military.md#trailersmall2) porte sa marque dans les données du jeu.
+- **[Jack Sheepe](jacksheepe.md), [PED Cycles](pedcycles.md), [Steel Horse](steelhorse.md)** : marques du wiki pour GTA V sans aucun modèle marqué dans les données.
 - 156 véhicules des données n'ont aucune marque (bus, véhicules d'urgence, la plupart des hélicoptères, remorques, trains…).
 
 ## Mentionnées ou abandonnées dans GTA V
@@ -112,7 +112,7 @@ Marques absentes de GTA V et GTA Online (univers 3D, GTA IV, GTA VI). Pas de pag
 |---|---|---|---|
 | Airgator Airboats | GTA VI | Diamondback Airboats | [wiki](https://gta.fandom.com/wiki/Airgator_Airboats) |
 | American Motors | Vice City Stories | AMC | [wiki](https://gta.fandom.com/wiki/American_Motors) |
-| Asstone | GTA IV (beta, remplacée par Dewbauchee) | Aston Martin | [wiki](https://gta.fandom.com/wiki/Asstone) |
+| Asstone | GTA IV (beta, remplacée par [Dewbauchee](dewbauchee.md)) | Aston Martin | [wiki](https://gta.fandom.com/wiki/Asstone) |
 | Brute (univers 3D) | San Andreas | — | [wiki](https://gta.fandom.com/wiki/Brute_(3D_Universe)) |
 | Crest Kayaks | GTA VI | Crescent Kayaks | [wiki](https://gta.fandom.com/wiki/Crest_Kayaks) |
 | DUDE | Vice City, San Andreas, GTA IV, Episodes from Liberty City | Caterpillar, MAN | [wiki](https://gta.fandom.com/wiki/DUDE) |
@@ -132,7 +132,7 @@ Marques absentes de GTA V et GTA Online (univers 3D, GTA IV, GTA VI). Pas de pag
 | Constructeur sans nom inspiré de Ford | GTA III, Liberty City Stories | Ford, Chevrolet | [wiki](https://gta.fandom.com/wiki/Unnamed_GTA_III_Ford-inspired_manufacturer) |
 | Willard (univers 3D) | San Andreas | Buick | [wiki](https://gta.fandom.com/wiki/Willard_(3D_Universe_manufacturer)) |
 
-NAG n'est pas dans la catégorie du wiki mais figure sur sa page de liste. Les marques du wiki présentes dans GTA V et dans d'anciens jeux (Albany, Karin…) sont dans la première section.
+NAG n'est pas dans la catégorie du wiki mais figure sur sa page de liste. Les marques du wiki présentes dans GTA V et dans d'anciens jeux ([Albany](albany.md), [Karin](karin.md)…) sont dans la première section.
 
 ## Ajouter une marque
 

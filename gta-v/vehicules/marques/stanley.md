@@ -29,8 +29,8 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/tractor2.webp" alt="Fieldmaster" width="160" loading="lazy"> | Fieldmaster | `tractor2` | Utilitaires |
-| <img src="https://docs.fivem.net/vehicles/tractor3.webp" alt="Fieldmaster" width="160" loading="lazy"> | Fieldmaster | `tractor3` | Utilitaires |
+| <img src="https://docs.fivem.net/vehicles/tractor2.webp" alt="Fieldmaster" width="160" loading="lazy"> | [Fieldmaster](../catalogue/utility.md#tractor2) | `tractor2` | [Utilitaires](../catalogue/utility.md) |
+| <img src="https://docs.fivem.net/vehicles/tractor3.webp" alt="Fieldmaster" width="160" loading="lazy"> | [Fieldmaster](../catalogue/utility.md#tractor3) | `tractor3` | [Utilitaires](../catalogue/utility.md) |
 
 ## Notes
 

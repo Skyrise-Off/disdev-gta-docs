@@ -29,14 +29,14 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/baller.webp" alt="Baller" width="160" loading="lazy"> | Baller | `baller` | SUV |
-| <img src="https://docs.fivem.net/vehicles/baller2.webp" alt="Baller" width="160" loading="lazy"> | Baller | `baller2` | SUV |
-| <img src="https://docs.fivem.net/vehicles/baller3.webp" alt="Baller LE" width="160" loading="lazy"> | Baller LE | `baller3` | SUV |
-| <img src="https://docs.fivem.net/vehicles/baller5.webp" alt="Baller LE (Armored)" width="160" loading="lazy"> | Baller LE (Armored) | `baller5` | SUV |
-| <img src="https://docs.fivem.net/vehicles/baller4.webp" alt="Baller LE LWB" width="160" loading="lazy"> | Baller LE LWB | `baller4` | SUV |
-| <img src="https://docs.fivem.net/vehicles/baller6.webp" alt="Baller LE LWB (Armored)" width="160" loading="lazy"> | Baller LE LWB (Armored) | `baller6` | SUV |
-| <img src="https://docs.fivem.net/vehicles/baller7.webp" alt="Baller ST" width="160" loading="lazy"> | Baller ST | `baller7` | SUV |
-| <img src="https://docs.fivem.net/vehicles/baller8.webp" alt="Baller ST-D" width="160" loading="lazy"> | Baller ST-D | `baller8` | SUV |
+| <img src="https://docs.fivem.net/vehicles/baller.webp" alt="Baller" width="160" loading="lazy"> | [Baller](../catalogue/suvs.md#baller) | `baller` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/baller2.webp" alt="Baller" width="160" loading="lazy"> | [Baller](../catalogue/suvs.md#baller2) | `baller2` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/baller3.webp" alt="Baller LE" width="160" loading="lazy"> | [Baller LE](../catalogue/suvs.md#baller3) | `baller3` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/baller5.webp" alt="Baller LE (Armored)" width="160" loading="lazy"> | [Baller LE (Armored)](../catalogue/suvs.md#baller5) | `baller5` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/baller4.webp" alt="Baller LE LWB" width="160" loading="lazy"> | [Baller LE LWB](../catalogue/suvs.md#baller4) | `baller4` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/baller6.webp" alt="Baller LE LWB (Armored)" width="160" loading="lazy"> | [Baller LE LWB (Armored)](../catalogue/suvs.md#baller6) | `baller6` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/baller7.webp" alt="Baller ST" width="160" loading="lazy"> | [Baller ST](../catalogue/suvs.md#baller7) | `baller7` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/baller8.webp" alt="Baller ST-D" width="160" loading="lazy"> | [Baller ST-D](../catalogue/suvs.md#baller8) | `baller8` | [SUV](../catalogue/suvs.md) |
 
 ## Notes
 

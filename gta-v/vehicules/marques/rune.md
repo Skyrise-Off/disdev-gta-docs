@@ -29,10 +29,10 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/cheburek.webp" alt="Cheburek" width="160" loading="lazy"> | Cheburek | `cheburek` | Sportives classiques |
-| <img src="https://docs.fivem.net/vehicles/driftcheburek.webp" alt="Cheburek" width="160" loading="lazy"> | Cheburek | `driftcheburek` | Sportives classiques |
-| <img src="https://docs.fivem.net/vehicles/kosatka.webp" alt="Kosatka" width="160" loading="lazy"> | Kosatka | `kosatka` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/zhaba.webp" alt="Zhaba" width="160" loading="lazy"> | Zhaba | `zhaba` | Tout-terrain |
+| <img src="https://docs.fivem.net/vehicles/cheburek.webp" alt="Cheburek" width="160" loading="lazy"> | [Cheburek](../catalogue/sports-classics.md#cheburek) | `cheburek` | [Sportives classiques](../catalogue/sports-classics.md) |
+| <img src="https://docs.fivem.net/vehicles/driftcheburek.webp" alt="Cheburek" width="160" loading="lazy"> | [Cheburek](../catalogue/sports-classics.md#driftcheburek) | `driftcheburek` | [Sportives classiques](../catalogue/sports-classics.md) |
+| <img src="https://docs.fivem.net/vehicles/kosatka.webp" alt="Kosatka" width="160" loading="lazy"> | [Kosatka](../catalogue/boats.md#kosatka) | `kosatka` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/zhaba.webp" alt="Zhaba" width="160" loading="lazy"> | [Zhaba](../catalogue/off-road.md#zhaba) | `zhaba` | [Tout-terrain](../catalogue/off-road.md) |
 
 ## Notes
 

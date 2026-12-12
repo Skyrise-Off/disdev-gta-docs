@@ -29,26 +29,26 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/r300.webp" alt="300R" width="160" loading="lazy"> | 300R | `r300` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/zr380.webp" alt="Apocalypse ZR380" width="160" loading="lazy"> | Apocalypse ZR380 | `zr380` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/elegy.webp" alt="Elegy Retro Custom" width="160" loading="lazy"> | Elegy Retro Custom | `elegy` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/elegy2.webp" alt="Elegy RH8" width="160" loading="lazy"> | Elegy RH8 | `elegy2` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/drifteuros.webp" alt="Euros" width="160" loading="lazy"> | Euros | `drifteuros` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/euros.webp" alt="Euros" width="160" loading="lazy"> | Euros | `euros` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/eurosx32.webp" alt="Euros X32" width="160" loading="lazy"> | Euros X32 | `eurosx32` | Coupés |
-| <img src="https://docs.fivem.net/vehicles/zr3802.webp" alt="Future Shock ZR380" width="160" loading="lazy"> | Future Shock ZR380 | `zr3802` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/drifthardy.webp" alt="Hardy" width="160" loading="lazy"> | Hardy | `drifthardy` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/hardy.webp" alt="Hardy" width="160" loading="lazy"> | Hardy | `hardy` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/hellion.webp" alt="Hellion" width="160" loading="lazy"> | Hellion | `hellion` | Tout-terrain |
-| <img src="https://docs.fivem.net/vehicles/minimus.webp" alt="Minimus" width="160" loading="lazy"> | Minimus | `minimus` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/zr3803.webp" alt="Nightmare ZR380" width="160" loading="lazy"> | Nightmare ZR380 | `zr3803` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/le7b.webp" alt="RE-7B" width="160" loading="lazy"> | RE-7B | `le7b` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/driftremus.webp" alt="Remus" width="160" loading="lazy"> | Remus | `driftremus` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/remus.webp" alt="Remus" width="160" loading="lazy"> | Remus | `remus` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/s80.webp" alt="S80RR" width="160" loading="lazy"> | S80RR | `s80` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/savestra.webp" alt="Savestra" width="160" loading="lazy"> | Savestra | `savestra` | Sportives classiques |
-| <img src="https://docs.fivem.net/vehicles/driftzr350.webp" alt="ZR350" width="160" loading="lazy"> | ZR350 | `driftzr350` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/zr350.webp" alt="ZR350" width="160" loading="lazy"> | ZR350 | `zr350` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/r300.webp" alt="300R" width="160" loading="lazy"> | [300R](../catalogue/sports.md#r300) | `r300` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/zr380.webp" alt="Apocalypse ZR380" width="160" loading="lazy"> | [Apocalypse ZR380](../catalogue/sports.md#zr380) | `zr380` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/elegy.webp" alt="Elegy Retro Custom" width="160" loading="lazy"> | [Elegy Retro Custom](../catalogue/sports.md#elegy) | `elegy` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/elegy2.webp" alt="Elegy RH8" width="160" loading="lazy"> | [Elegy RH8](../catalogue/sports.md#elegy2) | `elegy2` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/drifteuros.webp" alt="Euros" width="160" loading="lazy"> | [Euros](../catalogue/sports.md#drifteuros) | `drifteuros` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/euros.webp" alt="Euros" width="160" loading="lazy"> | [Euros](../catalogue/sports.md#euros) | `euros` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/eurosx32.webp" alt="Euros X32" width="160" loading="lazy"> | [Euros X32](../catalogue/coupes.md#eurosx32) | `eurosx32` | [Coupés](../catalogue/coupes.md) |
+| <img src="https://docs.fivem.net/vehicles/zr3802.webp" alt="Future Shock ZR380" width="160" loading="lazy"> | [Future Shock ZR380](../catalogue/sports.md#zr3802) | `zr3802` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/drifthardy.webp" alt="Hardy" width="160" loading="lazy"> | [Hardy](../catalogue/sedans.md#drifthardy) | `drifthardy` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/hardy.webp" alt="Hardy" width="160" loading="lazy"> | [Hardy](../catalogue/sedans.md#hardy) | `hardy` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/hellion.webp" alt="Hellion" width="160" loading="lazy"> | [Hellion](../catalogue/off-road.md#hellion) | `hellion` | [Tout-terrain](../catalogue/off-road.md) |
+| <img src="https://docs.fivem.net/vehicles/minimus.webp" alt="Minimus" width="160" loading="lazy"> | [Minimus](../catalogue/sedans.md#minimus) | `minimus` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/zr3803.webp" alt="Nightmare ZR380" width="160" loading="lazy"> | [Nightmare ZR380](../catalogue/sports.md#zr3803) | `zr3803` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/le7b.webp" alt="RE-7B" width="160" loading="lazy"> | [RE-7B](../catalogue/super.md#le7b) | `le7b` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/driftremus.webp" alt="Remus" width="160" loading="lazy"> | [Remus](../catalogue/sports.md#driftremus) | `driftremus` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/remus.webp" alt="Remus" width="160" loading="lazy"> | [Remus](../catalogue/sports.md#remus) | `remus` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/s80.webp" alt="S80RR" width="160" loading="lazy"> | [S80RR](../catalogue/super.md#s80) | `s80` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/savestra.webp" alt="Savestra" width="160" loading="lazy"> | [Savestra](../catalogue/sports-classics.md#savestra) | `savestra` | [Sportives classiques](../catalogue/sports-classics.md) |
+| <img src="https://docs.fivem.net/vehicles/driftzr350.webp" alt="ZR350" width="160" loading="lazy"> | [ZR350](../catalogue/sports.md#driftzr350) | `driftzr350` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/zr350.webp" alt="ZR350" width="160" loading="lazy"> | [ZR350](../catalogue/sports.md#zr350) | `zr350` | [Sportives](../catalogue/sports.md) |
 
 ## Notes
 

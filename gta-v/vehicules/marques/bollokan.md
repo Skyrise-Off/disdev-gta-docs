@@ -29,8 +29,8 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/envisage.webp" alt="Envisage" width="160" loading="lazy"> | Envisage | `envisage` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/prairie.webp" alt="Prairie" width="160" loading="lazy"> | Prairie | `prairie` | Compactes |
+| <img src="https://docs.fivem.net/vehicles/envisage.webp" alt="Envisage" width="160" loading="lazy"> | [Envisage](../catalogue/sports.md#envisage) | `envisage` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/prairie.webp" alt="Prairie" width="160" loading="lazy"> | [Prairie](../catalogue/compacts.md#prairie) | `prairie` | [Compactes](../catalogue/compacts.md) |
 
 ## Notes
 

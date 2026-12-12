@@ -29,17 +29,17 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/tenf.webp" alt="10F" width="160" loading="lazy"> | 10F | `tenf` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/tenf2.webp" alt="10F Widebody" width="160" loading="lazy"> | 10F Widebody | `tenf2` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/drafter.webp" alt="8F Drafter" width="160" loading="lazy"> | 8F Drafter | `drafter` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/ninef.webp" alt="9F" width="160" loading="lazy"> | 9F | `ninef` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/ninef2.webp" alt="9F Cabrio" width="160" loading="lazy"> | 9F Cabrio | `ninef2` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/iwagen.webp" alt="I-Wagen" width="160" loading="lazy"> | I-Wagen | `iwagen` | SUV |
-| <img src="https://docs.fivem.net/vehicles/omnis.webp" alt="Omnis" width="160" loading="lazy"> | Omnis | `omnis` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/omnisegt.webp" alt="Omnis e-GT" width="160" loading="lazy"> | Omnis e-GT | `omnisegt` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/rocoto.webp" alt="Rocoto" width="160" loading="lazy"> | Rocoto | `rocoto` | SUV |
-| <img src="https://docs.fivem.net/vehicles/tailgater.webp" alt="Tailgater" width="160" loading="lazy"> | Tailgater | `tailgater` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/tailgater2.webp" alt="Tailgater S" width="160" loading="lazy"> | Tailgater S | `tailgater2` | Berlines |
+| <img src="https://docs.fivem.net/vehicles/tenf.webp" alt="10F" width="160" loading="lazy"> | [10F](../catalogue/sports.md#tenf) | `tenf` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/tenf2.webp" alt="10F Widebody" width="160" loading="lazy"> | [10F Widebody](../catalogue/sports.md#tenf2) | `tenf2` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/drafter.webp" alt="8F Drafter" width="160" loading="lazy"> | [8F Drafter](../catalogue/sports.md#drafter) | `drafter` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/ninef.webp" alt="9F" width="160" loading="lazy"> | [9F](../catalogue/sports.md#ninef) | `ninef` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/ninef2.webp" alt="9F Cabrio" width="160" loading="lazy"> | [9F Cabrio](../catalogue/sports.md#ninef2) | `ninef2` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/iwagen.webp" alt="I-Wagen" width="160" loading="lazy"> | [I-Wagen](../catalogue/suvs.md#iwagen) | `iwagen` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/omnis.webp" alt="Omnis" width="160" loading="lazy"> | [Omnis](../catalogue/sports.md#omnis) | `omnis` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/omnisegt.webp" alt="Omnis e-GT" width="160" loading="lazy"> | [Omnis e-GT](../catalogue/sports.md#omnisegt) | `omnisegt` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/rocoto.webp" alt="Rocoto" width="160" loading="lazy"> | [Rocoto](../catalogue/suvs.md#rocoto) | `rocoto` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/tailgater.webp" alt="Tailgater" width="160" loading="lazy"> | [Tailgater](../catalogue/sedans.md#tailgater) | `tailgater` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/tailgater2.webp" alt="Tailgater S" width="160" loading="lazy"> | [Tailgater S](../catalogue/sedans.md#tailgater2) | `tailgater2` | [Berlines](../catalogue/sedans.md) |
 
 ## Notes
 

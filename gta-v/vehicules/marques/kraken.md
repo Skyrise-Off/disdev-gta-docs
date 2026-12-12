@@ -29,7 +29,7 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/avisa.webp" alt="Avisa" width="160" loading="lazy"> | Avisa | `avisa` | Bateaux |
+| <img src="https://docs.fivem.net/vehicles/avisa.webp" alt="Avisa" width="160" loading="lazy"> | [Avisa](../catalogue/boats.md#avisa) | `avisa` | [Bateaux](../catalogue/boats.md) |
 
 ## Notes
 

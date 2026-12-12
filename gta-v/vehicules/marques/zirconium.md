@@ -29,9 +29,9 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/journey.webp" alt="Journey" width="160" loading="lazy"> | Journey | `journey` | Vans |
-| <img src="https://docs.fivem.net/vehicles/journey2.webp" alt="Journey II" width="160" loading="lazy"> | Journey II | `journey2` | Vans |
-| <img src="https://docs.fivem.net/vehicles/stratum.webp" alt="Stratum" width="160" loading="lazy"> | Stratum | `stratum` | Berlines |
+| <img src="https://docs.fivem.net/vehicles/journey.webp" alt="Journey" width="160" loading="lazy"> | [Journey](../catalogue/vans.md#journey) | `journey` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/journey2.webp" alt="Journey II" width="160" loading="lazy"> | [Journey II](../catalogue/vans.md#journey2) | `journey2` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/stratum.webp" alt="Stratum" width="160" loading="lazy"> | [Stratum](../catalogue/sedans.md#stratum) | `stratum` | [Berlines](../catalogue/sedans.md) |
 
 ## Notes
 

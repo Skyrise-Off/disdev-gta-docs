@@ -29,8 +29,8 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/deviant.webp" alt="Deviant" width="160" loading="lazy"> | Deviant | `deviant` | Muscle cars |
-| <img src="https://docs.fivem.net/vehicles/fusilade.webp" alt="Fusilade" width="160" loading="lazy"> | Fusilade | `fusilade` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/deviant.webp" alt="Deviant" width="160" loading="lazy"> | [Deviant](../catalogue/muscle.md#deviant) | `deviant` | [Muscle cars](../catalogue/muscle.md) |
+| <img src="https://docs.fivem.net/vehicles/fusilade.webp" alt="Fusilade" width="160" loading="lazy"> | [Fusilade](../catalogue/sports.md#fusilade) | `fusilade` | [Sportives](../catalogue/sports.md) |
 
 ## Notes
 

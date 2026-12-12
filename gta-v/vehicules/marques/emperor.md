@@ -29,9 +29,9 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/sheava.webp" alt="ETR1" width="160" loading="lazy"> | ETR1 | `sheava` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/habanero.webp" alt="Habanero" width="160" loading="lazy"> | Habanero | `habanero` | SUV |
-| <img src="https://docs.fivem.net/vehicles/vectre.webp" alt="Vectre" width="160" loading="lazy"> | Vectre | `vectre` | Sportives |
+| <img src="https://docs.fivem.net/vehicles/sheava.webp" alt="ETR1" width="160" loading="lazy"> | [ETR1](../catalogue/super.md#sheava) | `sheava` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/habanero.webp" alt="Habanero" width="160" loading="lazy"> | [Habanero](../catalogue/suvs.md#habanero) | `habanero` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/vectre.webp" alt="Vectre" width="160" loading="lazy"> | [Vectre](../catalogue/sports.md#vectre) | `vectre` | [Sportives](../catalogue/sports.md) |
 
 ## Notes
 

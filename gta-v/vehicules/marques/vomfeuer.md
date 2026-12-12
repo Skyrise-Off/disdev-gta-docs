@@ -29,7 +29,7 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/trailersmall2.webp" alt="Anti-Aircraft Trailer" width="160" loading="lazy"> | Anti-Aircraft Trailer | `trailersmall2` | Militaires |
+| <img src="https://docs.fivem.net/vehicles/trailersmall2.webp" alt="Anti-Aircraft Trailer" width="160" loading="lazy"> | [Anti-Aircraft Trailer](../catalogue/military.md#trailersmall2) | `trailersmall2` | [Militaires](../catalogue/military.md) |
 
 ## Notes
 

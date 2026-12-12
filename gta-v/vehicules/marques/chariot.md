@@ -29,7 +29,7 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/romero.webp" alt="Romero Hearse" width="160" loading="lazy"> | Romero Hearse | `romero` | Berlines |
+| <img src="https://docs.fivem.net/vehicles/romero.webp" alt="Romero Hearse" width="160" loading="lazy"> | [Romero Hearse](../catalogue/sedans.md#romero) | `romero` | [Berlines](../catalogue/sedans.md) |
 
 ## Notes
 

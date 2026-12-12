@@ -29,37 +29,37 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/bati.webp" alt="Bati 801" width="160" loading="lazy"> | Bati 801 | `bati` | Motos |
-| <img src="https://docs.fivem.net/vehicles/bati2.webp" alt="Bati 801RR" width="160" loading="lazy"> | Bati 801RR | `bati2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/esskey.webp" alt="Esskey" width="160" loading="lazy"> | Esskey | `esskey` | Motos |
-| <img src="https://docs.fivem.net/vehicles/faggio2.webp" alt="Faggio" width="160" loading="lazy"> | Faggio | `faggio2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/faggio3.webp" alt="Faggio Mod" width="160" loading="lazy"> | Faggio Mod | `faggio3` | Motos |
-| <img src="https://docs.fivem.net/vehicles/faggio.webp" alt="Faggio Sport" width="160" loading="lazy"> | Faggio Sport | `faggio` | Motos |
-| <img src="https://docs.fivem.net/vehicles/fcr.webp" alt="FCR 1000" width="160" loading="lazy"> | FCR 1000 | `fcr` | Motos |
-| <img src="https://docs.fivem.net/vehicles/fcr2.webp" alt="FCR 1000 Custom" width="160" loading="lazy"> | FCR 1000 Custom | `fcr2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/ignus.webp" alt="Ignus" width="160" loading="lazy"> | Ignus | `ignus` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/infernus.webp" alt="Infernus" width="160" loading="lazy"> | Infernus | `infernus` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/infernus2.webp" alt="Infernus Classic" width="160" loading="lazy"> | Infernus Classic | `infernus2` | Sportives classiques |
-| <img src="https://docs.fivem.net/vehicles/monroe.webp" alt="Monroe" width="160" loading="lazy"> | Monroe | `monroe` | Sportives classiques |
-| <img src="https://docs.fivem.net/vehicles/oppressor.webp" alt="Oppressor" width="160" loading="lazy"> | Oppressor | `oppressor` | Motos |
-| <img src="https://docs.fivem.net/vehicles/oppressor2.webp" alt="Oppressor Mk II" width="160" loading="lazy"> | Oppressor Mk II | `oppressor2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/osiris.webp" alt="Osiris" width="160" loading="lazy"> | Osiris | `osiris` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/pizzaboy.webp" alt="Pizza Boy" width="160" loading="lazy"> | Pizza Boy | `pizzaboy` | Motos |
-| <img src="https://docs.fivem.net/vehicles/reaper.webp" alt="Reaper" width="160" loading="lazy"> | Reaper | `reaper` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/ruffian.webp" alt="Ruffian" width="160" loading="lazy"> | Ruffian | `ruffian` | Motos |
-| <img src="https://docs.fivem.net/vehicles/speeder.webp" alt="Speeder" width="160" loading="lazy"> | Speeder | `speeder` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/speeder2.webp" alt="Speeder" width="160" loading="lazy"> | Speeder | `speeder2` | Bateaux |
-| <img src="https://docs.fivem.net/vehicles/tempesta.webp" alt="Tempesta" width="160" loading="lazy"> | Tempesta | `tempesta` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/tezeract.webp" alt="Tezeract" width="160" loading="lazy"> | Tezeract | `tezeract` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/toreador.webp" alt="Toreador" width="160" loading="lazy"> | Toreador | `toreador` | Sportives classiques |
-| <img src="https://docs.fivem.net/vehicles/torero.webp" alt="Torero" width="160" loading="lazy"> | Torero | `torero` | Sportives classiques |
-| <img src="https://docs.fivem.net/vehicles/torero2.webp" alt="Torero XO" width="160" loading="lazy"> | Torero XO | `torero2` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/toros.webp" alt="Toros" width="160" loading="lazy"> | Toros | `toros` | SUV |
-| <img src="https://docs.fivem.net/vehicles/vacca.webp" alt="Vacca" width="160" loading="lazy"> | Vacca | `vacca` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/vortex.webp" alt="Vortex" width="160" loading="lazy"> | Vortex | `vortex` | Motos |
-| — | Weaponized Ignus | `ignus2` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/zentorno.webp" alt="Zentorno" width="160" loading="lazy"> | Zentorno | `zentorno` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/zorrusso.webp" alt="Zorrusso" width="160" loading="lazy"> | Zorrusso | `zorrusso` | Supersportives |
+| <img src="https://docs.fivem.net/vehicles/bati.webp" alt="Bati 801" width="160" loading="lazy"> | [Bati 801](../catalogue/motorcycles.md#bati) | `bati` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/bati2.webp" alt="Bati 801RR" width="160" loading="lazy"> | [Bati 801RR](../catalogue/motorcycles.md#bati2) | `bati2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/esskey.webp" alt="Esskey" width="160" loading="lazy"> | [Esskey](../catalogue/motorcycles.md#esskey) | `esskey` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/faggio2.webp" alt="Faggio" width="160" loading="lazy"> | [Faggio](../catalogue/motorcycles.md#faggio2) | `faggio2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/faggio3.webp" alt="Faggio Mod" width="160" loading="lazy"> | [Faggio Mod](../catalogue/motorcycles.md#faggio3) | `faggio3` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/faggio.webp" alt="Faggio Sport" width="160" loading="lazy"> | [Faggio Sport](../catalogue/motorcycles.md#faggio) | `faggio` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/fcr.webp" alt="FCR 1000" width="160" loading="lazy"> | [FCR 1000](../catalogue/motorcycles.md#fcr) | `fcr` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/fcr2.webp" alt="FCR 1000 Custom" width="160" loading="lazy"> | [FCR 1000 Custom](../catalogue/motorcycles.md#fcr2) | `fcr2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/ignus.webp" alt="Ignus" width="160" loading="lazy"> | [Ignus](../catalogue/super.md#ignus) | `ignus` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/infernus.webp" alt="Infernus" width="160" loading="lazy"> | [Infernus](../catalogue/super.md#infernus) | `infernus` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/infernus2.webp" alt="Infernus Classic" width="160" loading="lazy"> | [Infernus Classic](../catalogue/sports-classics.md#infernus2) | `infernus2` | [Sportives classiques](../catalogue/sports-classics.md) |
+| <img src="https://docs.fivem.net/vehicles/monroe.webp" alt="Monroe" width="160" loading="lazy"> | [Monroe](../catalogue/sports-classics.md#monroe) | `monroe` | [Sportives classiques](../catalogue/sports-classics.md) |
+| <img src="https://docs.fivem.net/vehicles/oppressor.webp" alt="Oppressor" width="160" loading="lazy"> | [Oppressor](../catalogue/motorcycles.md#oppressor) | `oppressor` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/oppressor2.webp" alt="Oppressor Mk II" width="160" loading="lazy"> | [Oppressor Mk II](../catalogue/motorcycles.md#oppressor2) | `oppressor2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/osiris.webp" alt="Osiris" width="160" loading="lazy"> | [Osiris](../catalogue/super.md#osiris) | `osiris` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/pizzaboy.webp" alt="Pizza Boy" width="160" loading="lazy"> | [Pizza Boy](../catalogue/motorcycles.md#pizzaboy) | `pizzaboy` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/reaper.webp" alt="Reaper" width="160" loading="lazy"> | [Reaper](../catalogue/super.md#reaper) | `reaper` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/ruffian.webp" alt="Ruffian" width="160" loading="lazy"> | [Ruffian](../catalogue/motorcycles.md#ruffian) | `ruffian` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/speeder.webp" alt="Speeder" width="160" loading="lazy"> | [Speeder](../catalogue/boats.md#speeder) | `speeder` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/speeder2.webp" alt="Speeder" width="160" loading="lazy"> | [Speeder](../catalogue/boats.md#speeder2) | `speeder2` | [Bateaux](../catalogue/boats.md) |
+| <img src="https://docs.fivem.net/vehicles/tempesta.webp" alt="Tempesta" width="160" loading="lazy"> | [Tempesta](../catalogue/super.md#tempesta) | `tempesta` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/tezeract.webp" alt="Tezeract" width="160" loading="lazy"> | [Tezeract](../catalogue/super.md#tezeract) | `tezeract` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/toreador.webp" alt="Toreador" width="160" loading="lazy"> | [Toreador](../catalogue/sports-classics.md#toreador) | `toreador` | [Sportives classiques](../catalogue/sports-classics.md) |
+| <img src="https://docs.fivem.net/vehicles/torero.webp" alt="Torero" width="160" loading="lazy"> | [Torero](../catalogue/sports-classics.md#torero) | `torero` | [Sportives classiques](../catalogue/sports-classics.md) |
+| <img src="https://docs.fivem.net/vehicles/torero2.webp" alt="Torero XO" width="160" loading="lazy"> | [Torero XO](../catalogue/super.md#torero2) | `torero2` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/toros.webp" alt="Toros" width="160" loading="lazy"> | [Toros](../catalogue/suvs.md#toros) | `toros` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/vacca.webp" alt="Vacca" width="160" loading="lazy"> | [Vacca](../catalogue/super.md#vacca) | `vacca` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/vortex.webp" alt="Vortex" width="160" loading="lazy"> | [Vortex](../catalogue/motorcycles.md#vortex) | `vortex` | [Motos](../catalogue/motorcycles.md) |
+| — | [Weaponized Ignus](../catalogue/super.md#ignus2) | `ignus2` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/zentorno.webp" alt="Zentorno" width="160" loading="lazy"> | [Zentorno](../catalogue/super.md#zentorno) | `zentorno` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/zorrusso.webp" alt="Zorrusso" width="160" loading="lazy"> | [Zorrusso](../catalogue/super.md#zorrusso) | `zorrusso` | [Supersportives](../catalogue/super.md) |
 
 ## Notes
 

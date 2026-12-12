@@ -19,7 +19,7 @@ Fabricant de matériel agricole (tondeuse, tracteur).
 
 ## Modèles
 
-Aucun modèle ne porte cette marque dans les données du jeu. Le wiki lui rattache : Fieldmaster, Mower ([catégorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Jack_Sheepe)).
+Aucun modèle ne porte cette marque dans les données du jeu. Le wiki lui rattache : [Fieldmaster](../catalogue/utility.md#tractor2), [Mower](../catalogue/utility.md#mower) ([catégorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Jack_Sheepe)).
 
 ## Notes
 

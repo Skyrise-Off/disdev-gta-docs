@@ -29,21 +29,21 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/cognoscenti.webp" alt="Cognoscenti" width="160" loading="lazy"> | Cognoscenti | `cognoscenti` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/cognoscenti2.webp" alt="Cognoscenti (Armored)" width="160" loading="lazy"> | Cognoscenti (Armored) | `cognoscenti2` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/cog55.webp" alt="Cognoscenti 55" width="160" loading="lazy"> | Cognoscenti 55 | `cog55` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/cog552.webp" alt="Cognoscenti 55 (Armored)" width="160" loading="lazy"> | Cognoscenti 55 (Armored) | `cog552` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/cogcabrio.webp" alt="Cognoscenti Cabrio" width="160" loading="lazy"> | Cognoscenti Cabrio | `cogcabrio` | Coupés |
-| <img src="https://docs.fivem.net/vehicles/deity.webp" alt="Deity" width="160" loading="lazy"> | Deity | `deity` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/huntley.webp" alt="Huntley S" width="160" loading="lazy"> | Huntley S | `huntley` | SUV |
-| <img src="https://docs.fivem.net/vehicles/jubilee.webp" alt="Jubilee" width="160" loading="lazy"> | Jubilee | `jubilee` | SUV |
-| <img src="https://docs.fivem.net/vehicles/paragon.webp" alt="Paragon R" width="160" loading="lazy"> | Paragon R | `paragon` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/paragon2.webp" alt="Paragon R (Armored)" width="160" loading="lazy"> | Paragon R (Armored) | `paragon2` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/paragon3.webp" alt="Paragon S" width="160" loading="lazy"> | Paragon S | `paragon3` | Sportives |
-| <img src="https://docs.fivem.net/vehicles/stafford.webp" alt="Stafford" width="160" loading="lazy"> | Stafford | `stafford` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/superd.webp" alt="Super Diamond" width="160" loading="lazy"> | Super Diamond | `superd` | Berlines |
-| <img src="https://docs.fivem.net/vehicles/windsor.webp" alt="Windsor" width="160" loading="lazy"> | Windsor | `windsor` | Coupés |
-| <img src="https://docs.fivem.net/vehicles/windsor2.webp" alt="Windsor Drop" width="160" loading="lazy"> | Windsor Drop | `windsor2` | Coupés |
+| <img src="https://docs.fivem.net/vehicles/cognoscenti.webp" alt="Cognoscenti" width="160" loading="lazy"> | [Cognoscenti](../catalogue/sedans.md#cognoscenti) | `cognoscenti` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/cognoscenti2.webp" alt="Cognoscenti (Armored)" width="160" loading="lazy"> | [Cognoscenti (Armored)](../catalogue/sedans.md#cognoscenti2) | `cognoscenti2` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/cog55.webp" alt="Cognoscenti 55" width="160" loading="lazy"> | [Cognoscenti 55](../catalogue/sedans.md#cog55) | `cog55` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/cog552.webp" alt="Cognoscenti 55 (Armored)" width="160" loading="lazy"> | [Cognoscenti 55 (Armored)](../catalogue/sedans.md#cog552) | `cog552` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/cogcabrio.webp" alt="Cognoscenti Cabrio" width="160" loading="lazy"> | [Cognoscenti Cabrio](../catalogue/coupes.md#cogcabrio) | `cogcabrio` | [Coupés](../catalogue/coupes.md) |
+| <img src="https://docs.fivem.net/vehicles/deity.webp" alt="Deity" width="160" loading="lazy"> | [Deity](../catalogue/sedans.md#deity) | `deity` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/huntley.webp" alt="Huntley S" width="160" loading="lazy"> | [Huntley S](../catalogue/suvs.md#huntley) | `huntley` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/jubilee.webp" alt="Jubilee" width="160" loading="lazy"> | [Jubilee](../catalogue/suvs.md#jubilee) | `jubilee` | [SUV](../catalogue/suvs.md) |
+| <img src="https://docs.fivem.net/vehicles/paragon.webp" alt="Paragon R" width="160" loading="lazy"> | [Paragon R](../catalogue/sports.md#paragon) | `paragon` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/paragon2.webp" alt="Paragon R (Armored)" width="160" loading="lazy"> | [Paragon R (Armored)](../catalogue/sports.md#paragon2) | `paragon2` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/paragon3.webp" alt="Paragon S" width="160" loading="lazy"> | [Paragon S](../catalogue/sports.md#paragon3) | `paragon3` | [Sportives](../catalogue/sports.md) |
+| <img src="https://docs.fivem.net/vehicles/stafford.webp" alt="Stafford" width="160" loading="lazy"> | [Stafford](../catalogue/sedans.md#stafford) | `stafford` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/superd.webp" alt="Super Diamond" width="160" loading="lazy"> | [Super Diamond](../catalogue/sedans.md#superd) | `superd` | [Berlines](../catalogue/sedans.md) |
+| <img src="https://docs.fivem.net/vehicles/windsor.webp" alt="Windsor" width="160" loading="lazy"> | [Windsor](../catalogue/coupes.md#windsor) | `windsor` | [Coupés](../catalogue/coupes.md) |
+| <img src="https://docs.fivem.net/vehicles/windsor2.webp" alt="Windsor Drop" width="160" loading="lazy"> | [Windsor Drop](../catalogue/coupes.md#windsor2) | `windsor2` | [Coupés](../catalogue/coupes.md) |
 
 ## Notes
 

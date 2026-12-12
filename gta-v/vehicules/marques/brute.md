@@ -29,18 +29,18 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/stockade4.webp" alt="Bobcat Security Stockade" width="160" loading="lazy"> | Bobcat Security Stockade | `stockade4` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/boxville.webp" alt="Boxville" width="160" loading="lazy"> | Boxville | `boxville` | Vans |
-| <img src="https://docs.fivem.net/vehicles/boxville3.webp" alt="Boxville" width="160" loading="lazy"> | Boxville | `boxville3` | Vans |
-| <img src="https://docs.fivem.net/vehicles/boxville4.webp" alt="Boxville" width="160" loading="lazy"> | Boxville | `boxville4` | Vans |
-| <img src="https://docs.fivem.net/vehicles/boxville6.webp" alt="Boxville (LSDS)" width="160" loading="lazy"> | Boxville (LSDS) | `boxville6` | Vans |
-| <img src="https://docs.fivem.net/vehicles/camper.webp" alt="Camper" width="160" loading="lazy"> | Camper | `camper` | Vans |
-| <img src="https://docs.fivem.net/vehicles/pony.webp" alt="Pony" width="160" loading="lazy"> | Pony | `pony` | Vans |
-| <img src="https://docs.fivem.net/vehicles/pony2.webp" alt="Pony" width="160" loading="lazy"> | Pony | `pony2` | Vans |
-| <img src="https://docs.fivem.net/vehicles/stockade.webp" alt="Stockade" width="160" loading="lazy"> | Stockade | `stockade` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/stockade3.webp" alt="Stockade" width="160" loading="lazy"> | Stockade | `stockade3` | Commerciaux |
-| <img src="https://docs.fivem.net/vehicles/taco.webp" alt="Taco Van" width="160" loading="lazy"> | Taco Van | `taco` | Vans |
-| <img src="https://docs.fivem.net/vehicles/tiptruck.webp" alt="Tipper" width="160" loading="lazy"> | Tipper | `tiptruck` | Industriels |
+| <img src="https://docs.fivem.net/vehicles/stockade4.webp" alt="Bobcat Security Stockade" width="160" loading="lazy"> | [Bobcat Security Stockade](../catalogue/commercial.md#stockade4) | `stockade4` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/boxville.webp" alt="Boxville" width="160" loading="lazy"> | [Boxville](../catalogue/vans.md#boxville) | `boxville` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/boxville3.webp" alt="Boxville" width="160" loading="lazy"> | [Boxville](../catalogue/vans.md#boxville3) | `boxville3` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/boxville4.webp" alt="Boxville" width="160" loading="lazy"> | [Boxville](../catalogue/vans.md#boxville4) | `boxville4` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/boxville6.webp" alt="Boxville (LSDS)" width="160" loading="lazy"> | [Boxville (LSDS)](../catalogue/vans.md#boxville6) | `boxville6` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/camper.webp" alt="Camper" width="160" loading="lazy"> | [Camper](../catalogue/vans.md#camper) | `camper` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/pony.webp" alt="Pony" width="160" loading="lazy"> | [Pony](../catalogue/vans.md#pony) | `pony` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/pony2.webp" alt="Pony" width="160" loading="lazy"> | [Pony](../catalogue/vans.md#pony2) | `pony2` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/stockade.webp" alt="Stockade" width="160" loading="lazy"> | [Stockade](../catalogue/commercial.md#stockade) | `stockade` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/stockade3.webp" alt="Stockade" width="160" loading="lazy"> | [Stockade](../catalogue/commercial.md#stockade3) | `stockade3` | [Commerciaux](../catalogue/commercial.md) |
+| <img src="https://docs.fivem.net/vehicles/taco.webp" alt="Taco Van" width="160" loading="lazy"> | [Taco Van](../catalogue/vans.md#taco) | `taco` | [Vans](../catalogue/vans.md) |
+| <img src="https://docs.fivem.net/vehicles/tiptruck.webp" alt="Tipper" width="160" loading="lazy"> | [Tipper](../catalogue/industrial.md#tiptruck) | `tiptruck` | [Industriels](../catalogue/industrial.md) |
 
 ## Notes
 

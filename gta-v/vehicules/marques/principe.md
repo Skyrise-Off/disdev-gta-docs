@@ -29,11 +29,11 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 | Image | Modèle | Nom de spawn | Classe |
 |---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/deveste.webp" alt="Deveste Eight" width="160" loading="lazy"> | Deveste Eight | `deveste` | Supersportives |
-| <img src="https://docs.fivem.net/vehicles/diablous.webp" alt="Diabolus" width="160" loading="lazy"> | Diabolus | `diablous` | Motos |
-| <img src="https://docs.fivem.net/vehicles/diablous2.webp" alt="Diabolus Custom" width="160" loading="lazy"> | Diabolus Custom | `diablous2` | Motos |
-| <img src="https://docs.fivem.net/vehicles/lectro.webp" alt="Lectro" width="160" loading="lazy"> | Lectro | `lectro` | Motos |
-| <img src="https://docs.fivem.net/vehicles/nemesis.webp" alt="Nemesis" width="160" loading="lazy"> | Nemesis | `nemesis` | Motos |
+| <img src="https://docs.fivem.net/vehicles/deveste.webp" alt="Deveste Eight" width="160" loading="lazy"> | [Deveste Eight](../catalogue/super.md#deveste) | `deveste` | [Supersportives](../catalogue/super.md) |
+| <img src="https://docs.fivem.net/vehicles/diablous.webp" alt="Diabolus" width="160" loading="lazy"> | [Diabolus](../catalogue/motorcycles.md#diablous) | `diablous` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/diablous2.webp" alt="Diabolus Custom" width="160" loading="lazy"> | [Diabolus Custom](../catalogue/motorcycles.md#diablous2) | `diablous2` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/lectro.webp" alt="Lectro" width="160" loading="lazy"> | [Lectro](../catalogue/motorcycles.md#lectro) | `lectro` | [Motos](../catalogue/motorcycles.md) |
+| <img src="https://docs.fivem.net/vehicles/nemesis.webp" alt="Nemesis" width="160" loading="lazy"> | [Nemesis](../catalogue/motorcycles.md#nemesis) | `nemesis` | [Motos](../catalogue/motorcycles.md) |
 
 ## Notes
 
