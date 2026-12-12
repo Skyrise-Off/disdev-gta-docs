@@ -13,12 +13,12 @@ generated: true
 Fabricant américain de motos chopper ; aucun logo visible sur ses modèles selon le wiki.
 
 <dl class="dd-facts">
-<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></dd>
-<dt>Jeux (selon le wiki)</dt><dd>GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</dd>
-<dt>Inspiration réelle (selon le wiki)</dt><dd>American IronHorse</dd>
-<dt>Nom dans les données du jeu</dt><dd>— (aucun modèle ne porte cette marque)</dd>
-<dt>Types de véhicules</dt><dd>—</dd>
-<dt>Logo (page du fichier sur le wiki)</dt><dd>—</dd>
+<div><dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></dd></div>
+<div><dt>Jeux (selon le wiki)</dt><dd>GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</dd></div>
+<div><dt>Inspiration réelle (selon le wiki)</dt><dd>American IronHorse</dd></div>
+<div><dt>Nom dans les données du jeu</dt><dd>— (aucun modèle ne porte cette marque)</dd></div>
+<div><dt>Types de véhicules</dt><dd>—</dd></div>
+<div><dt>Logo (page du fichier sur le wiki)</dt><dd>—</dd></div>
 </dl>
 
 ## Modèles

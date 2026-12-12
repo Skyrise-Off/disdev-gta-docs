@@ -13,12 +13,12 @@ generated: true
 Fabricant de matériel agricole (tondeuse, tracteur).
 
 <dl class="dd-facts">
-<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></dd>
-<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd>
-<dt>Inspiration réelle (selon le wiki)</dt><dd>John Deere</dd>
-<dt>Nom dans les données du jeu</dt><dd>— (aucun modèle ne porte cette marque)</dd>
-<dt>Types de véhicules</dt><dd>—</dd>
-<dt>Logo (page du fichier sur le wiki)</dt><dd>—</dd>
+<div><dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></dd></div>
+<div><dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd></div>
+<div><dt>Inspiration réelle (selon le wiki)</dt><dd>John Deere</dd></div>
+<div><dt>Nom dans les données du jeu</dt><dd>— (aucun modèle ne porte cette marque)</dd></div>
+<div><dt>Types de véhicules</dt><dd>—</dd></div>
+<div><dt>Logo (page du fichier sur le wiki)</dt><dd>—</dd></div>
 </dl>
 
 ## Modèles

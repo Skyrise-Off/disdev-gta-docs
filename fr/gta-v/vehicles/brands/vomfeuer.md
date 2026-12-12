@@ -15,12 +15,12 @@ generated: true
 Fabricant d'armes autrichien ; n'apparaît comme marque que sur une remorque militaire dans les données.
 
 <dl class="dd-facts">
-<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></dd>
-<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd>
-<dt>Inspiration réelle (selon le wiki)</dt><dd>—</dd>
-<dt>Nom dans les données du jeu</dt><dd><code>Vom Feuer</code></dd>
-<dt>Types de véhicules</dt><dd>utilitaires</dd>
-<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></dd>
+<div><dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></dd></div>
+<div><dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd></div>
+<div><dt>Inspiration réelle (selon le wiki)</dt><dd>—</dd></div>
+<div><dt>Nom dans les données du jeu</dt><dd><code>Vom Feuer</code></dd></div>
+<div><dt>Types de véhicules</dt><dd>utilitaires</dd></div>
+<div><dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></dd></div>
 </dl>
 
 ## Modèles
@@ -30,7 +30,7 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/trailersmall2.webp" alt="Anti-Aircraft Trailer" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/military.html#trailersmall2">Anti-Aircraft Trailer</a><dl class="vfields"><dt>Model name</dt><dd><code>trailersmall2</code></dd><dt>Hash</dt><dd><code>2413121211</code></dd><dt>DLC</dt><dd>Gunrunning</dd><dt>Class</dt><dd><a href="../catalogue/military.html">Military</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/trailersmall2.webp" alt="Anti-Aircraft Trailer" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/military.html#trailersmall2">Anti-Aircraft Trailer</a><dl class="vfields"><div><dt>Model name</dt><dd><code>trailersmall2</code></dd></div><div><dt>Hash</dt><dd><code>2413121211</code></dd></div><div><dt>DLC</dt><dd>Gunrunning</dd></div><div><dt>Class</dt><dd><a href="../catalogue/military.html">Military</a></dd></div></dl></div></div>
 </div>
 
 ## Notes

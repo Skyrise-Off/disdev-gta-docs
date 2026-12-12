@@ -15,12 +15,12 @@ generated: true
 American maker: motorhomes (Journey line) and a station wagon.
 
 <dl class="dd-facts">
-<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Zirconium">Zirconium</a></dd>
-<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</dd>
-<dt>Real-world inspiration (wiki)</dt><dd>Diamond-Star Motors, Saturn, Eagle</dd>
-<dt>Name in the game data</dt><dd><code>Zirconium</code></dd>
-<dt>Vehicle types</dt><dd>cars, utility</dd>
-<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Zirconium-Preview-GTAO-Logo.png">Zirconium-Preview-GTAO-Logo.png</a></dd>
+<div><dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Zirconium">Zirconium</a></dd></div>
+<div><dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</dd></div>
+<div><dt>Real-world inspiration (wiki)</dt><dd>Diamond-Star Motors, Saturn, Eagle</dd></div>
+<div><dt>Name in the game data</dt><dd><code>Zirconium</code></dd></div>
+<div><dt>Vehicle types</dt><dd>cars, utility</dd></div>
+<div><dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Zirconium-Preview-GTAO-Logo.png">Zirconium-Preview-GTAO-Logo.png</a></dd></div>
 </dl>
 
 ## Models
@@ -30,9 +30,9 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/journey.webp" alt="Journey" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#journey">Journey</a><dl class="vfields"><dt>Model name</dt><dd><code>journey</code></dd><dt>Hash</dt><dd><code>4174679674</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/journey2.webp" alt="Journey II" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#journey2">Journey II</a><dl class="vfields"><dt>Model name</dt><dd><code>journey2</code></dd><dt>Hash</dt><dd><code>2667889793</code></dd><dt>DLC</dt><dd>Los Santos Drug Wars (build 2802)</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/stratum.webp" alt="Stratum" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#stratum">Stratum</a><dl class="vfields"><dt>Model name</dt><dd><code>stratum</code></dd><dt>Hash</dt><dd><code>1723137093</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/journey.webp" alt="Journey" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#journey">Journey</a><dl class="vfields"><div><dt>Model name</dt><dd><code>journey</code></dd></div><div><dt>Hash</dt><dd><code>4174679674</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/journey2.webp" alt="Journey II" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#journey2">Journey II</a><dl class="vfields"><div><dt>Model name</dt><dd><code>journey2</code></dd></div><div><dt>Hash</dt><dd><code>2667889793</code></dd></div><div><dt>DLC</dt><dd>Los Santos Drug Wars (build 2802)</dd></div><div><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/stratum.webp" alt="Stratum" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#stratum">Stratum</a><dl class="vfields"><div><dt>Model name</dt><dd><code>stratum</code></dd></div><div><dt>Hash</dt><dd><code>1723137093</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></div></dl></div></div>
 </div>
 
 ## Notes

@@ -31,7 +31,7 @@ $dd-media-bg: linear-gradient(180deg, #f7f8fb, #eceef4);
 @media (prefers-reduced-motion: reduce) { .dd-card { transition: none; } .dd-card:hover { transform: none; } }
 
 // Banner image at the top of a section page
-.dd-banner { display: block; width: 100%; height: auto; max-height: 300px; margin: 0.5rem 0 1rem; border-radius: $dd-radius; object-fit: cover; object-position: center 40%; }
+.dd-banner { display: block; width: 100%; height: auto; max-height: 300px; margin: 0.5rem 0 1rem; border-radius: $dd-radius; aspect-ratio: 21 / 9; object-fit: cover; object-position: center 12%; }
 
 // ---------- Logo frame: one class for every logo (cards, brand pages, tables) ----------
 // Every logo sits centred in the same 16:9 frame. Its width (--logo-w) is computed by the build from
@@ -54,25 +54,27 @@ $dd-media-bg: linear-gradient(180deg, #f7f8fb, #eceef4);
 .vbody { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px 12px; min-width: 0; }
 .vcard .vname { font-weight: 600; font-size: 0.95rem; line-height: 1.3; color: $body-heading-color; text-wrap: balance; }
 .vcard a.vname { color: $link-color; }
-// Fields: small muted labels in one column, values in the other, both left-aligned.
-.vfields, .dd-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 10px; margin: 0; align-items: baseline; }
+// Fields: a two-column grid of small muted labels above their values; long values span both columns.
+.vfields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; margin: 0; font-size: 0.75rem; line-height: 1.4; }
+.vfields > div { min-width: 0; }
+.vfields > .wide { grid-column: 1 / -1; }
 .vfields dt, .dd-facts dt { margin: 0; padding: 0; text-align: left; font-weight: 400; color: $grey-dk-000; }
 .vfields dt::after, .dd-facts dt::after { content: none; }
 .vfields dd, .dd-facts dd { margin: 0; padding: 0; min-width: 0; overflow-wrap: anywhere; }
-.vfields { font-size: 0.75rem; line-height: 1.4; }
-.vfields dt { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.04em; }
-.vfields code { font-size: 0.72rem; padding: 0 4px; white-space: nowrap; }
+.vfields dt { font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.vfields code { font-size: 0.72rem; padding: 0 4px; }
+.dd-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; }
+.dd-facts > div { display: contents; }
 @media (max-width: 479px) {
   .vgrid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .vcard { flex-direction: row; align-items: stretch; }
   .vpic { flex: 0 0 38%; aspect-ratio: auto; padding: 8px; }
   .vbody { flex: 1; padding: 10px 12px; }
-  .vfields code { white-space: normal; }
 }
 
 // Facts list of a brand page (replaces a two-column table with an empty header)
 .dd-facts { margin: 1.25rem 0 1.5rem; padding: 14px 16px; border: 1px solid $border-color; border-radius: $dd-radius; box-shadow: $dd-shadow; font-size: 0.9rem; gap: 8px 20px; }
-@media (max-width: 479px) { .dd-facts { grid-template-columns: minmax(0, 1fr); gap: 2px; } .dd-facts dd + dt { margin-top: 8px; } }
+@media (max-width: 479px) { .dd-facts { grid-template-columns: minmax(0, 1fr); gap: 2px; } .dd-facts > div + div dt { margin-top: 8px; } }
 
 // ---------- Language switcher (_includes/header_custom.html) ----------
 .main-header { align-items: center; }

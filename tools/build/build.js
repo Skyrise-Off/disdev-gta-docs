@@ -58,7 +58,7 @@ const logoImg = (url, alt, ratio, size) => `<span class="dd-logo dd-logo--${size
 
 // One vehicle card: picture, display name, then the 4 FiveM fields and one link field (brand or class).
 // nameHref: optional link on the name; extra: [label, html].
-const field = (label, html) => `<dt>${label}</dt><dd>${html}</dd>`;
+const field = (label, html, wide) => `<div${wide ? ' class="wide"' : ''}><dt>${label}</dt><dd>${html}</dd></div>`;
 const vehicleCard = (v, noImage, extra, nameHref, withId) => {
   const pic = v.image ? `<span class="vpic"><img src="${FIVEM_VEHICLE(v.spawn)}" alt="${esc(v.name)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
   const name = nameHref ? `<a class="vname" href="${nameHref}">${esc(v.name)}</a>` : `<span class="vname">${esc(v.name)}</span>`;
@@ -332,7 +332,7 @@ ${W.sources} ${sourcesLine(t)}
       const m = makerOf[w.name];
       const pic = w.img ? `<span class="vpic"><img src="${w.img}" alt="${esc(w.name)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${t.words.noImage}</span>`;
       const maker = m ? `<a href="manufacturers/${m.slug}.html">${esc(m.name)}</a>` : t.words.unknownMaker;
-      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${pic}<div class="vbody"><span class="vname">${esc(w.name)}</span><dl class="vfields"><dt>Hash</dt><dd><code>${w.hash}</code></dd><dt>Model</dt><dd><code>${esc(w.model)}</code></dd><dt>DLC</dt><dd>${esc(dlcLabel(w.dlc))}</dd><dt>Group</dt><dd>${esc(w.group)}</dd><dt>${t.words.manufacturer}</dt><dd>${maker}</dd></dl></div></div>`;
+      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${pic}<div class="vbody"><span class="vname">${esc(w.name)}</span><dl class="vfields">${field('Hash', `<code>${w.hash}</code>`, true)}${field('Model', `<code>${esc(w.model)}</code>`)}${field('DLC', esc(dlcLabel(w.dlc)))}${field('Group', esc(w.group))}${field(t.words.manufacturer, maker)}</dl></div></div>`;
     });
     page(lang, `gta-v/weapons/${slug}.md`, { title: t.weaponCats[slug], parent: T.weapons, grand_parent: T.gtav, nav_order: i + 1 }, `
 # ${t.weaponCats[slug]}
