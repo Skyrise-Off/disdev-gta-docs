@@ -1,0 +1,13 @@
+---
+title: "Places"
+parent: "GTA V"
+nav_order: 2
+lang: "en"
+generated: true
+---
+
+# Places
+
+Places of the map, interiors, coordinates useful for scripts.
+
+To be filled as we go.

@@ -1,9 +1,9 @@
 # GitHub Pages site (Jekyll + Just the Docs theme)
 title: GTA Docs
+description: Knowledge base on the GTA universe (facts and links; not affiliated with Rockstar Games).
 baseurl: /gta-docs
 url: https://skyrise-off.github.io
-description: Base de connaissances sur l'univers GTA (faits et liens, non affilié à Rockstar Games).
-lang: fr
+lang: en
 remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
   - jekyll-remote-theme
@@ -12,16 +12,26 @@ plugins:
 relative_links:
   enabled: true
   collections: false
+
+# Languages: the first one is served at the site root, the others under /<code>/ with the same paths.
+# To add a language: add it here, add tools/build/i18n/<code>.js, run node tools/build/build.js.
+languages:
+  - code: en
+    name: English
+  - code: fr
+    name: Français
+
 search_enabled: true
 search:
   heading_level: 2
   previews: 2
 nav_sort: case_insensitive
 heading_anchors: true
-back_to_top: true
-back_to_top_text: "Haut de page"
-footer_content: "Non affilié à Rockstar Games ni à Take-Two Interactive. Faits et liens uniquement ; sources citées sur chaque page."
+back_to_top: false
+
 exclude:
+  - README.md
+  - README.*.md
   - Gemfile
   - Gemfile.lock
   - tools/

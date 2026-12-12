@@ -1,0 +1,37 @@
+<div align="center">
+
+<img src="assets/images/cards/gta-v.webp" alt="GTA Docs : base de connaissances sur l'univers GTA" width="100%">
+
+<br>
+
+[![Site](https://img.shields.io/badge/site-en%20ligne-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
+[![Langues](https://img.shields.io/badge/langues-EN%20%7C%20FR-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
+[![Véhicules](https://img.shields.io/badge/v%C3%A9hicules-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/vehicles/catalogue/)
+[![Armes](https://img.shields.io/badge/armes-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/weapons/)
+
+**Une base de connaissances claire et visuelle sur l'univers GTA. Des faits et des liens, chaque source citée.**
+
+[Site](https://skyrise-off.github.io/gta-docs/fr/) · [Contenu](#contenu) · [Ajouter une page](#ajouter-une-page) · [English](README.md)
+
+</div>
+
+> [!NOTE]
+> Non affilié à Rockstar Games ni à Take-Two Interactive, ni approuvé par eux. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires.
+
+## Contenu
+
+- **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC et marque.
+- **Marques de véhicules** : 65 marques avec logo, inspiration réelle, jeux et modèles, plus les marques des autres GTA.
+- **Armes** : 113 armes par catégorie (hash, modèle, DLC, groupe) et leurs fabricants.
+- **Tout est relié** : une classe, une marque, un modèle ou une arme renvoie toujours à sa page ou à sa fiche.
+- **Anglais et français** : mêmes pages, mêmes adresses et ancres ; les noms de code restent en anglais partout.
+
+## Ajouter une page
+
+Les règles complètes sont dans le [README anglais](README.md#add-a-page) : sections générées par `node tools/build/build.js`, une page par langue au même chemin (`fr/…`), navigation par cartes, liens partout, des faits avec leurs sources, puis `node tools/check-links.js`.
+
+## Sources et images
+
+- Faits : [GTA Wiki](https://gta.fandom.com/), [documentation FiveM](https://docs.fivem.net/docs/game-references/) et données du jeu, avec la date de consultation sur chaque page.
+- Photos de véhicules et d'armes et logos : affichés depuis leurs sites d'origine ; ils appartiennent à Rockstar Games et ne sont pas stockés ici.
+- Les illustrations des catégories (`assets/images/cards/`) ont été générées par IA (ChatGPT) : ce ne sont pas des œuvres de Rockstar.

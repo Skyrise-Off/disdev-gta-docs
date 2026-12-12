@@ -1,0 +1,28 @@
+---
+title: "Vehicles"
+parent: "GTA V"
+nav_order: 1
+has_children: true
+has_toc: false
+cards:
+  - title: "Vehicle catalogue"
+    url: "/gta-v/vehicles/catalogue/"
+    image: "https://docs.fivem.net/vehicles/zentorno.webp"
+    text: "All 921 vehicles with a picture"
+  - title: "Vehicle brands"
+    url: "/gta-v/vehicles/brands/"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/4/42/Pegassi-GTAO-Logo.png/revision/latest?cb=20200519135219"
+    fit: "logo"
+    logo_w: 31
+    text: "65 brands, one page each"
+  - title: "Vehicle classes"
+    url: "/gta-v/vehicles/classes.html"
+    image: "https://docs.fivem.net/vehicles/police.webp"
+    text: "The 23 classes of the game"
+lang: "en"
+generated: true
+---
+
+# Vehicles
+
+{% include cards.html items=page.cards %}

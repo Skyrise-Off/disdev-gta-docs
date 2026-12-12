@@ -1,0 +1,30 @@
+{
+ "mentioned": [
+  {"name": "Ambulate", "wiki": "https://gta.fandom.com/wiki/Ambulate", "note": {"en": "Mobility scooters, only mentioned (radio, news) in GTA IV and GTA V", "fr": "Scooters de mobilité, seulement cités (radio, infos) dans GTA IV et GTA V"}},
+  {"name": "Skiver", "wiki": "https://gta.fandom.com/wiki/Vehicle_Manufacturers", "note": {"en": "Beta brand of GTA V, unknown speciality", "fr": "Marque beta de GTA V, spécialité inconnue"}},
+  {"name": "Tri-Cycles", "wiki": "https://gta.fandom.com/wiki/Vehicle_Manufacturers", "note": {"en": "Beta bicycle brand of GTA V (inspiration: Pinarello, De Rosa)", "fr": "Marque de vélos beta de GTA V (inspiration : Pinarello, De Rosa)"}}
+ ],
+ "other": [
+  {"name": "Airgator Airboats", "games": "GTA VI", "inspiration": "Diamondback Airboats", "wiki": "Airgator_Airboats"},
+  {"name": "American Motors", "games": "Vice City Stories", "inspiration": "AMC", "wiki": "American_Motors"},
+  {"name": "Asstone", "games": {"en": "GTA IV (beta, replaced by [Dewbauchee](dewbauchee.md))", "fr": "GTA IV (beta, remplacée par [Dewbauchee](dewbauchee.md))"}, "inspiration": "Aston Martin", "wiki": "Asstone"},
+  {"name": {"en": "Brute (3D universe)", "fr": "Brute (univers 3D)"}, "games": "San Andreas", "inspiration": "", "wiki": "Brute_(3D_Universe)"},
+  {"name": "Crest Kayaks", "games": "GTA VI", "inspiration": "Crescent Kayaks", "wiki": "Crest_Kayaks"},
+  {"name": "DUDE", "games": "Vice City, San Andreas, GTA IV, Episodes from Liberty City", "inspiration": "Caterpillar, MAN", "wiki": "DUDE"},
+  {"name": "Domestobot Corp", "games": {"en": "Vice City Stories (mentioned)", "fr": "Vice City Stories (mentionnée)"}, "inspiration": "", "wiki": "Domestobot_Corp"},
+  {"name": "Fasta", "games": {"en": "GTA III, Liberty City Stories (cut)", "fr": "GTA III, Liberty City Stories (coupée)"}, "inspiration": "", "wiki": "Fasta"},
+  {"name": {"en": "Grotti (3D universe)", "fr": "Grotti (univers 3D)"}, "games": "San Andreas", "inspiration": "Ferrari", "wiki": "Grotti_(3D_Universe)"},
+  {"name": {"en": "Imponte (3D universe)", "fr": "Imponte (univers 3D)"}, "games": "Vice City Stories", "inspiration": "Pontiac", "wiki": "Imponte_(3D_Universe)"},
+  {"name": "Kunst", "games": {"en": "San Andreas (mentioned)", "fr": "San Andreas (mentionnée)"}, "inspiration": "Mercedes-Benz", "wiki": "Kunst"},
+  {"name": "Liberty Chop Shop", "games": "The Lost and Damned", "inspiration": "Orange County Choppers", "wiki": "Liberty_Chop_Shop"},
+  {"name": "Lure Predator", "games": "GTA VI", "inspiration": "Contender Boats", "wiki": "Lure_Predator"},
+  {"name": {"en": "Maibatsu Corporation (3D universe)", "fr": "Maibatsu Corporation (univers 3D)"}, "games": "GTA III, Vice City, San Andreas, Liberty City Stories, Vice City Stories", "inspiration": "Mitsubishi", "wiki": "Maibatsu_Corporation_(3D_Universe)"},
+  {"name": "NAG", "games": "Vice City, San Andreas", "inspiration": "Caterpillar", "wiki": "NAG"},
+  {"name": "Nioka", "games": {"en": "San Andreas (mentioned)", "fr": "San Andreas (mentionnée)"}, "inspiration": "Mazda", "wiki": "Nioka"},
+  {"name": {"en": "Pfister (3D universe)", "fr": "Pfister (univers 3D)"}, "games": {"en": "San Andreas (mentioned)", "fr": "San Andreas (mentionnée)"}, "inspiration": "", "wiki": "Pfister_(3D_Universe)"},
+  {"name": "Shitsu", "games": "San Andreas", "inspiration": "Mazda, Suzuki", "wiki": "Shitsu"},
+  {"name": "Sirius", "games": "GTA VI", "inspiration": "", "wiki": "Sirius"},
+  {"name": {"en": "Unnamed Ford-inspired maker", "fr": "Constructeur sans nom inspiré de Ford"}, "games": "GTA III, Liberty City Stories", "inspiration": "Ford, Chevrolet", "wiki": "Unnamed_GTA_III_Ford-inspired_manufacturer"},
+  {"name": {"en": "Willard (3D universe)", "fr": "Willard (univers 3D)"}, "games": "San Andreas", "inspiration": "Buick", "wiki": "Willard_(3D_Universe_manufacturer)"}
+ ]
+}

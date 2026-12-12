@@ -1,14 +1,4 @@
-// Vehicle catalogue grid
-.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin: 1rem 0; }
-.vcard { display: flex; flex-direction: column; gap: 2px; padding: 8px; border: 1px solid $border-color; border-radius: 6px; font-size: 0.8rem; scroll-margin-top: 4rem; }
-.vcard:target { border-color: $link-color; box-shadow: 0 0 0 2px $link-color; }
-.vcard img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
-.vcard .vname { font-weight: 600; font-size: 0.9rem; }
-.vcard code { align-self: flex-start; }
-.vnopic { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; color: $grey-dk-000; background: $grey-lt-000; }
-.vnomake { color: $grey-dk-000; }
-
-// Navigation cards (_includes/cards.html)
+// ---------- Navigation cards (_includes/cards.html) ----------
 .dd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; margin: 1.5rem 0 2rem; }
 .dd-cards--small { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
 .dd-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid $border-color; border-radius: 12px; background: $body-background-color; color: $body-text-color; text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; }
@@ -16,9 +6,8 @@
 .dd-card:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
 .dd-card-media { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; background: linear-gradient(180deg, #f6f7fb, #e8eaf2); }
 .dd-card-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-.dd-card-media--cover img { object-fit: cover; object-position: center 20%; }
-.dd-card-media--logo { background: #fff; }
-.dd-card-media--logo img { inset: 12% 14%; width: 72%; height: 76%; }
+.dd-card-media--cover img { object-fit: cover; object-position: center 30%; }
+.dd-card-media--contain img { inset: 10% 8%; width: 84%; height: 80%; }
 .dd-card-media--icon { background: linear-gradient(180deg, #2b3245, #1b2030); }
 .dd-card-media--icon img { inset: 22% 0; height: 56%; }
 .dd-card-emoji { font-size: 2.6rem; font-weight: 700; color: $grey-dk-000; }
@@ -28,4 +17,31 @@
 .dd-card-text { font-size: 0.8rem; color: $grey-dk-000; }
 .dd-card-badge { align-self: flex-start; margin-top: 4px; padding: 1px 8px; border-radius: 999px; font-size: 0.7rem; background: $grey-lt-100; color: $grey-dk-200; }
 @media (prefers-reduced-motion: reduce) { .dd-card { transition: none; } .dd-card:hover { transform: none; } }
-.vcard .vmeta { font-size: 0.75rem; color: $grey-dk-000; }
+
+// ---------- Logo frame: one class for every logo (cards, brand pages, tables) ----------
+// Every logo sits centred in the same 16:9 frame. Its width (--logo-w) is computed by the build from
+// the logo's own ratio so that wide text logos and square badges cover the same visual area.
+.dd-logo { position: relative; display: inline-flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; background: #fff; vertical-align: middle; }
+.dd-logo img, .dd-card-media.dd-logo img { position: static; inset: auto; width: var(--logo-w, 50%); height: auto; max-width: 86%; max-height: 72%; object-fit: contain; }
+.dd-card-media.dd-logo { display: flex; border-bottom: 1px solid $border-color; }
+.dd-logo--lg { width: 280px; max-width: 100%; border: 1px solid $border-color; border-radius: 12px; }
+.dd-logo--sm { width: 96px; border: 1px solid $border-color; border-radius: 6px; }
+
+// ---------- Catalogue grids (vehicles and weapons) ----------
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin: 1rem 0; }
+.vcard { display: flex; flex-direction: column; gap: 2px; padding: 8px; border: 1px solid $border-color; border-radius: 6px; font-size: 0.8rem; scroll-margin-top: 4rem; }
+.vcard:target { border-color: $link-color; box-shadow: 0 0 0 2px $link-color; }
+.vcard img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+.vcard .vname { font-weight: 600; font-size: 0.9rem; }
+.vnopic { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; color: $grey-dk-000; background: $grey-lt-000; }
+.vcard .vfields { display: grid; grid-template-columns: auto 1fr; gap: 1px 6px; margin: 2px 0 0; font-size: 0.72rem; }
+.vcard .vfields dt { margin: 0; color: $grey-dk-000; font-weight: 400; }
+.vcard .vfields dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.vcard .vfields code { font-size: 0.7rem; padding: 0 3px; }
+
+// ---------- Language switcher (_includes/header_custom.html) ----------
+.main-header { align-items: center; }
+.lang-switch { display: flex; gap: 4px; padding: 0 1rem; white-space: nowrap; font-size: 0.85rem; }
+.lang-switch-item { padding: 2px 10px; border-radius: 999px; border: 1px solid $border-color; color: $body-text-color; text-decoration: none; }
+.lang-switch-item:hover { border-color: $link-color; text-decoration: none; }
+.lang-switch-item.is-current { background: $link-color; border-color: $link-color; color: #fff; }

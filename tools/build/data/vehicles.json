@@ -1,0 +1,8291 @@
+[
+ {
+  "spawn": "adder",
+  "name": "Adder",
+  "make": "Truffade",
+  "class": 7,
+  "image": true,
+  "hash": 3078201489,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "airbus",
+  "name": "Airport Bus",
+  "make": "",
+  "class": 17,
+  "image": true,
+  "hash": 1283517198,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "airtug",
+  "name": "Airtug",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1560980623,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "akula",
+  "name": "Akula",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 1181327175,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "akuma",
+  "name": "Akuma",
+  "make": "Dinka",
+  "class": 8,
+  "image": true,
+  "hash": 1672195559,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "aleutian",
+  "name": "Aleutian",
+  "make": "Vapid",
+  "class": 2,
+  "image": true,
+  "hash": 4256087847,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "alkonost",
+  "name": "RO-86 Alkonost",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 3929093893,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "alpha",
+  "name": "Alpha",
+  "make": "Albany",
+  "class": 6,
+  "image": true,
+  "hash": 767087018,
+  "dlc": "The Business Update"
+ },
+ {
+  "spawn": "alphaz1",
+  "name": "Alpha-Z1",
+  "make": "Buckingham",
+  "class": 16,
+  "image": true,
+  "hash": 2771347558,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "ambulance",
+  "name": "Ambulance",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 1171614426,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "annihilator",
+  "name": "Annihilator",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 837858166,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "annihilator2",
+  "name": "Annihilator Stealth",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 295054921,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "apc",
+  "name": "APC",
+  "make": "HVY",
+  "class": 19,
+  "image": true,
+  "hash": 562680400,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "arbitergt",
+  "name": "Arbiter GT",
+  "make": "Imponte",
+  "class": 4,
+  "image": false,
+  "hash": 1549009676,
+  "dlc": ""
+ },
+ {
+  "spawn": "ardent",
+  "name": "Ardent",
+  "make": "Ocelot",
+  "class": 5,
+  "image": true,
+  "hash": 159274291,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "armytanker",
+  "name": "Army Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3087536137,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "armytrailer",
+  "name": "Army Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2818520053,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "armytrailer2",
+  "name": "Army Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2657817814,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "asbo",
+  "name": "Asbo",
+  "make": "Maxwell",
+  "class": 0,
+  "image": true,
+  "hash": 1118611807,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "asea",
+  "name": "Asea",
+  "make": "Declasse",
+  "class": 1,
+  "image": true,
+  "hash": 2485144969,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "asea2",
+  "name": "Asea",
+  "make": "Declasse",
+  "class": 1,
+  "image": true,
+  "hash": 2487343317,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "asterope",
+  "name": "Asterope",
+  "make": "Karin",
+  "class": 1,
+  "image": true,
+  "hash": 2391954683,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "asterope2",
+  "name": "Asterope GZ",
+  "make": "Karin",
+  "class": 1,
+  "image": true,
+  "hash": 3553846961,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "astrale",
+  "name": "Astrale",
+  "make": "Pfister",
+  "class": 5,
+  "image": true,
+  "hash": 1596736441,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "astron",
+  "name": "Astron",
+  "make": "Pfister",
+  "class": 2,
+  "image": true,
+  "hash": 629969764,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "astron2",
+  "name": "Astron Custom",
+  "make": "Pfister",
+  "class": 2,
+  "image": false,
+  "hash": 2803699023,
+  "dlc": ""
+ },
+ {
+  "spawn": "autarch",
+  "name": "Autarch",
+  "make": "Overflod",
+  "class": 7,
+  "image": true,
+  "hash": 3981782132,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "avarus",
+  "name": "Avarus",
+  "make": "LCC",
+  "class": 8,
+  "image": true,
+  "hash": 2179174271,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "avenger",
+  "name": "Avenger",
+  "make": "Mammoth",
+  "class": 16,
+  "image": true,
+  "hash": 2176659152,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "avenger2",
+  "name": "Avenger",
+  "make": "Mammoth",
+  "class": 16,
+  "image": true,
+  "hash": 408970549,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "avenger3",
+  "name": "Avenger",
+  "make": "Mammoth",
+  "class": 16,
+  "image": true,
+  "hash": 3868033424,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "avenger4",
+  "name": "Avenger",
+  "make": "Mammoth",
+  "class": 16,
+  "image": true,
+  "hash": 4225674290,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "avisa",
+  "name": "Avisa",
+  "make": "Kraken",
+  "class": 14,
+  "image": true,
+  "hash": 2588363614,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "bagger",
+  "name": "Bagger",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 2154536131,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "baletrailer",
+  "name": "Baletrailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3895125590,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "baller",
+  "name": "Baller",
+  "make": "Gallivanter",
+  "class": 2,
+  "image": true,
+  "hash": 3486135912,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "baller2",
+  "name": "Baller",
+  "make": "Gallivanter",
+  "class": 2,
+  "image": true,
+  "hash": 142944341,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "baller3",
+  "name": "Baller LE",
+  "make": "Gallivanter",
+  "class": 2,
+  "image": true,
+  "hash": 1878062887,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "baller4",
+  "name": "Baller LE LWB",
+  "make": "Gallivanter",
+  "class": 2,
+  "image": true,
+  "hash": 634118882,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "baller5",
+  "name": "Baller LE (Armored)",
+  "make": "Gallivanter",
+  "class": 2,
+  "image": true,
+  "hash": 470404958,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "baller6",
+  "name": "Baller LE LWB (Armored)",
+  "make": "Gallivanter",
+  "class": 2,
+  "image": true,
+  "hash": 666166960,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "baller7",
+  "name": "Baller ST",
+  "make": "Gallivanter",
+  "class": 2,
+  "image": true,
+  "hash": 359875117,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "baller8",
+  "name": "Baller ST-D",
+  "make": "Gallivanter",
+  "class": 2,
+  "image": true,
+  "hash": 3431608412,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "banshee",
+  "name": "Banshee",
+  "make": "Bravado",
+  "class": 6,
+  "image": true,
+  "hash": 3253274834,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "banshee2",
+  "name": "Banshee 900R",
+  "make": "Bravado",
+  "class": 7,
+  "image": true,
+  "hash": 633712403,
+  "dlc": "January 2016 Update"
+ },
+ {
+  "spawn": "banshee3",
+  "name": "Banshee GTS",
+  "make": "Bravado",
+  "class": 6,
+  "image": true,
+  "hash": 3634959571,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "barracks",
+  "name": "Barracks",
+  "make": "",
+  "class": 19,
+  "image": true,
+  "hash": 3471458123,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "barracks2",
+  "name": "Barracks Semi",
+  "make": "HVY",
+  "class": 19,
+  "image": true,
+  "hash": 1074326203,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "barracks3",
+  "name": "Barracks",
+  "make": "",
+  "class": 19,
+  "image": true,
+  "hash": 630371791,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "barrage",
+  "name": "Barrage",
+  "make": "",
+  "class": 19,
+  "image": true,
+  "hash": 4081974053,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "bati",
+  "name": "Bati 801",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 4180675781,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "bati2",
+  "name": "Bati 801RR",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 3403504941,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "benson",
+  "name": "Benson",
+  "make": "Vapid",
+  "class": 20,
+  "image": true,
+  "hash": 2053223216,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "benson2",
+  "name": "Benson (Cluckin' Bell)",
+  "make": "Vapid",
+  "class": 20,
+  "image": true,
+  "hash": 728350375,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "besra",
+  "name": "Besra",
+  "make": "Western Company",
+  "class": 16,
+  "image": true,
+  "hash": 1824333165,
+  "dlc": "San Andreas Flight School"
+ },
+ {
+  "spawn": "bestiagts",
+  "name": "Bestia GTS",
+  "make": "Grotti",
+  "class": 6,
+  "image": true,
+  "hash": 1274868363,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "bf400",
+  "name": "BF400",
+  "make": "Nagasaki",
+  "class": 8,
+  "image": true,
+  "hash": 86520421,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "bfinjection",
+  "name": "Injection",
+  "make": "BF",
+  "class": 9,
+  "image": true,
+  "hash": 1126868326,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "biff",
+  "name": "Biff",
+  "make": "HVY",
+  "class": 20,
+  "image": true,
+  "hash": 850991848,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "bifta",
+  "name": "Bifta",
+  "make": "BF",
+  "class": 9,
+  "image": true,
+  "hash": 3945366167,
+  "dlc": "Beach Bum"
+ },
+ {
+  "spawn": "bison",
+  "name": "Bison",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 4278019151,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "bison2",
+  "name": "Bison",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 2072156101,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "bison3",
+  "name": "Bison",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 1739845664,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "bjxl",
+  "name": "BeeJay XL",
+  "make": "Karin",
+  "class": 2,
+  "image": true,
+  "hash": 850565707,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "blade",
+  "name": "Blade",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3089165662,
+  "dlc": "I'm Not a Hipster"
+ },
+ {
+  "spawn": "blazer",
+  "name": "Blazer",
+  "make": "Nagasaki",
+  "class": 9,
+  "image": true,
+  "hash": 2166734073,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "blazer2",
+  "name": "Blazer Lifeguard",
+  "make": "Nagasaki",
+  "class": 9,
+  "image": true,
+  "hash": 4246935337,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "blazer3",
+  "name": "Hot Rod Blazer",
+  "make": "Nagasaki",
+  "class": 9,
+  "image": true,
+  "hash": 3025077634,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "blazer4",
+  "name": "Street Blazer",
+  "make": "Nagasaki",
+  "class": 9,
+  "image": true,
+  "hash": 3854198872,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "blazer5",
+  "name": "Blazer Aqua",
+  "make": "Nagasaki",
+  "class": 9,
+  "image": true,
+  "hash": 2704629607,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "blimp",
+  "name": "Atomic Blimp",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 4143991942,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "blimp2",
+  "name": "Xero Blimp",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 3681241380,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "blimp3",
+  "name": "Blimp",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 3987008919,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "blista",
+  "name": "Blista",
+  "make": "Dinka",
+  "class": 0,
+  "image": true,
+  "hash": 3950024287,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "blista2",
+  "name": "Blista Compact",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 1039032026,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "blista3",
+  "name": "Go Go Monkey Blista",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 3703315515,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "bmx",
+  "name": "BMX",
+  "make": "",
+  "class": 13,
+  "image": true,
+  "hash": 1131912276,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "boattrailer",
+  "name": "Boat Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 524108981,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "boattrailer2",
+  "name": "Boat Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1835260592,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "boattrailer3",
+  "name": "Boat Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1539159908,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "bobcatxl",
+  "name": "Bobcat XL",
+  "make": "Vapid",
+  "class": 12,
+  "image": true,
+  "hash": 1069929536,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "bodhi2",
+  "name": "Bodhi",
+  "make": "Canis",
+  "class": 9,
+  "image": true,
+  "hash": 2859047862,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "bombushka",
+  "name": "RM-10 Bombushka",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 4262088844,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "boor",
+  "name": "Boor",
+  "make": "Karin",
+  "class": 9,
+  "image": true,
+  "hash": 996383885,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "boxville",
+  "name": "Boxville",
+  "make": "Brute",
+  "class": 12,
+  "image": true,
+  "hash": 2307837162,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "boxville2",
+  "name": "Boxville",
+  "make": "",
+  "class": 12,
+  "image": true,
+  "hash": 4061868990,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "boxville3",
+  "name": "Boxville",
+  "make": "Brute",
+  "class": 12,
+  "image": true,
+  "hash": 121658888,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "boxville4",
+  "name": "Boxville",
+  "make": "Brute",
+  "class": 12,
+  "image": true,
+  "hash": 444171386,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "boxville5",
+  "name": "Armored Boxville",
+  "make": "",
+  "class": 12,
+  "image": true,
+  "hash": 682434785,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "boxville6",
+  "name": "Boxville (LSDS)",
+  "make": "Brute",
+  "class": 12,
+  "image": true,
+  "hash": 3452201761,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "brawler",
+  "name": "Brawler",
+  "make": "Coil",
+  "class": 9,
+  "image": true,
+  "hash": 2815302597,
+  "dlc": "Ill-Gotten Gains Part 2"
+ },
+ {
+  "spawn": "brickade",
+  "name": "Brickade",
+  "make": "MTL",
+  "class": 17,
+  "image": true,
+  "hash": 3989239879,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "brickade2",
+  "name": "Brickade 6x6",
+  "make": "MTL",
+  "class": 17,
+  "image": true,
+  "hash": 2718380883,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "brigham",
+  "name": "Brigham",
+  "make": "Albany",
+  "class": 4,
+  "image": true,
+  "hash": 3640468689,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "brioso",
+  "name": "Brioso R/A",
+  "make": "Grotti",
+  "class": 0,
+  "image": true,
+  "hash": 1549126457,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "brioso2",
+  "name": "Brioso 300",
+  "make": "Grotti",
+  "class": 0,
+  "image": true,
+  "hash": 1429622905,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "brioso3",
+  "name": "Brioso 300 Widebody",
+  "make": "Grotti",
+  "class": 0,
+  "image": true,
+  "hash": 15214558,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "broadway",
+  "name": "Broadway",
+  "make": "Classique",
+  "class": 4,
+  "image": true,
+  "hash": 2361724968,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "bruiser",
+  "name": "Apocalypse Bruiser",
+  "make": "Benefactor",
+  "class": 9,
+  "image": true,
+  "hash": 668439077,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "bruiser2",
+  "name": "Future Shock Bruiser",
+  "make": "Benefactor",
+  "class": 9,
+  "image": true,
+  "hash": 2600885406,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "bruiser3",
+  "name": "Nightmare Bruiser",
+  "make": "Benefactor",
+  "class": 9,
+  "image": true,
+  "hash": 2252616474,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "brutus",
+  "name": "Apocalypse Brutus",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 2139203625,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "brutus2",
+  "name": "Future Shock Brutus",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 2403970600,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "brutus3",
+  "name": "Nightmare Brutus",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 2038858402,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "btype",
+  "name": "Roosevelt",
+  "make": "Albany",
+  "class": 5,
+  "image": true,
+  "hash": 117401876,
+  "dlc": "Valentine's Day Massacre"
+ },
+ {
+  "spawn": "btype2",
+  "name": "Frnken Stange",
+  "make": "Albany",
+  "class": 5,
+  "image": true,
+  "hash": 3463132580,
+  "dlc": "Halloween Surprise"
+ },
+ {
+  "spawn": "btype3",
+  "name": "Roosevelt Valor",
+  "make": "Albany",
+  "class": 5,
+  "image": true,
+  "hash": 3692679425,
+  "dlc": "Be My Valentine"
+ },
+ {
+  "spawn": "buccaneer",
+  "name": "Buccaneer",
+  "make": "Albany",
+  "class": 4,
+  "image": true,
+  "hash": 3612755468,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "buccaneer2",
+  "name": "Buccaneer Custom",
+  "make": "Albany",
+  "class": 4,
+  "image": true,
+  "hash": 3281516360,
+  "dlc": "Lowriders"
+ },
+ {
+  "spawn": "buffalo",
+  "name": "Buffalo",
+  "make": "Bravado",
+  "class": 6,
+  "image": true,
+  "hash": 3990165190,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "buffalo2",
+  "name": "Buffalo S",
+  "make": "Bravado",
+  "class": 6,
+  "image": true,
+  "hash": 736902334,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "buffalo3",
+  "name": "Sprunk Buffalo",
+  "make": "Bravado",
+  "class": 6,
+  "image": true,
+  "hash": 237764926,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "buffalo4",
+  "name": "Buffalo STX",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 3675036420,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "buffalo5",
+  "name": "Buffalo EVX",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 165968051,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "bulldozer",
+  "name": "Dozer",
+  "make": "HVY",
+  "class": 10,
+  "image": true,
+  "hash": 1886712733,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "bullet",
+  "name": "Bullet",
+  "make": "Vapid",
+  "class": 7,
+  "image": true,
+  "hash": 2598821281,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "burrito",
+  "name": "Burrito",
+  "make": "Declasse",
+  "class": 12,
+  "image": true,
+  "hash": 2948279460,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "burrito2",
+  "name": "Bugstars Burrito",
+  "make": "Declasse",
+  "class": 12,
+  "image": true,
+  "hash": 3387490166,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "burrito3",
+  "name": "Burrito",
+  "make": "Declasse",
+  "class": 12,
+  "image": true,
+  "hash": 2551651283,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "burrito4",
+  "name": "Burrito",
+  "make": "Declasse",
+  "class": 12,
+  "image": true,
+  "hash": 893081117,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "burrito5",
+  "name": "Burrito",
+  "make": "Declasse",
+  "class": 12,
+  "image": true,
+  "hash": 1132262048,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "bus",
+  "name": "Bus",
+  "make": "",
+  "class": 17,
+  "image": true,
+  "hash": 3581397346,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "buzzard",
+  "name": "Buzzard Attack Chopper",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 788747387,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "buzzard2",
+  "name": "Buzzard",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 745926877,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cablecar",
+  "name": "Cable Car",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 3334677549,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "caddy",
+  "name": "Caddy",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1147287684,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "caddy2",
+  "name": "Caddy",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3757070668,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "caddy3",
+  "name": "Caddy",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3525819835,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "calico",
+  "name": "Calico GTF",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 3101054893,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "camper",
+  "name": "Camper",
+  "make": "Brute",
+  "class": 12,
+  "image": true,
+  "hash": 1876516712,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "caracara",
+  "name": "Caracara",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 1254014755,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "caracara2",
+  "name": "Caracara 4x4",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 2945871676,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "carbonizzare",
+  "name": "Carbonizzare",
+  "make": "Grotti",
+  "class": 6,
+  "image": true,
+  "hash": 2072687711,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "carbonrs",
+  "name": "Carbon RS",
+  "make": "Nagasaki",
+  "class": 8,
+  "image": true,
+  "hash": 11251904,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cargobob",
+  "name": "Cargobob",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 4244420235,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cargobob2",
+  "name": "Cargobob",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 1621617168,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cargobob3",
+  "name": "Cargobob",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 1394036463,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cargobob4",
+  "name": "Cargobob",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 2025593404,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "cargobob5",
+  "name": "DH-7 Iron Mule",
+  "make": "Buckingham",
+  "class": 15,
+  "image": true,
+  "hash": 3942284983,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "cargoplane",
+  "name": "Cargo Plane",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 368211810,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cargoplane2",
+  "name": "Cargo Plane",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 2336777441,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "casco",
+  "name": "Casco",
+  "make": "Lampadati",
+  "class": 5,
+  "image": true,
+  "hash": 941800958,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "castigator",
+  "name": "Castigator",
+  "make": "Canis",
+  "class": 2,
+  "image": true,
+  "hash": 1307736079,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "cavalcade",
+  "name": "Cavalcade",
+  "make": "Albany",
+  "class": 2,
+  "image": true,
+  "hash": 2006918058,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cavalcade2",
+  "name": "Cavalcade",
+  "make": "Albany",
+  "class": 2,
+  "image": true,
+  "hash": 3505073125,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cavalcade3",
+  "name": "Cavalcade XL",
+  "make": "Albany",
+  "class": 2,
+  "image": true,
+  "hash": 3265236814,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "cerberus",
+  "name": "Apocalypse Cerberus",
+  "make": "MTL",
+  "class": 20,
+  "image": true,
+  "hash": 3493417227,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "cerberus2",
+  "name": "Future Shock Cerberus",
+  "make": "MTL",
+  "class": 20,
+  "image": true,
+  "hash": 679453769,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "cerberus3",
+  "name": "Nightmare Cerberus",
+  "make": "MTL",
+  "class": 20,
+  "image": true,
+  "hash": 1909700336,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "champion",
+  "name": "Champion",
+  "make": "Dewbauchee",
+  "class": 7,
+  "image": true,
+  "hash": 3379732821,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "chavosv6",
+  "name": "Chavos V6",
+  "make": "Dinka",
+  "class": 1,
+  "image": true,
+  "hash": 1992041063,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "cheburek",
+  "name": "Cheburek",
+  "make": "RUNE",
+  "class": 5,
+  "image": true,
+  "hash": 3306466016,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "cheetah",
+  "name": "Cheetah",
+  "make": "Grotti",
+  "class": 7,
+  "image": true,
+  "hash": 2983812512,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cheetah2",
+  "name": "Cheetah Classic",
+  "make": "Grotti",
+  "class": 5,
+  "image": true,
+  "hash": 223240013,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "cheetah3",
+  "name": "LSCM Cheetah Classic",
+  "make": "Grotti",
+  "class": 5,
+  "image": true,
+  "hash": 471399650,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "chernobog",
+  "name": "Chernobog",
+  "make": "",
+  "class": 19,
+  "image": true,
+  "hash": 3602674979,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "chimera",
+  "name": "Chimera",
+  "make": "Nagasaki",
+  "class": 8,
+  "image": true,
+  "hash": 6774487,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "chino",
+  "name": "Chino",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 349605904,
+  "dlc": "Ill-Gotten Gains Part 2"
+ },
+ {
+  "spawn": "chino2",
+  "name": "Chino Custom",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 2933279331,
+  "dlc": "Lowriders"
+ },
+ {
+  "spawn": "cinquemila",
+  "name": "Cinquemila",
+  "make": "Lampadati",
+  "class": 1,
+  "image": true,
+  "hash": 2767531027,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "cliffhanger",
+  "name": "Cliffhanger",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 390201602,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "clique",
+  "name": "Clique",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 2728360112,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "clique2",
+  "name": "Clique Wagon",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3315674721,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "club",
+  "name": "Club",
+  "make": "BF",
+  "class": 0,
+  "image": true,
+  "hash": 2196012677,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "coach",
+  "name": "Dashound",
+  "make": "",
+  "class": 17,
+  "image": true,
+  "hash": 2222034228,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cog55",
+  "name": "Cognoscenti 55",
+  "make": "Enus",
+  "class": 1,
+  "image": true,
+  "hash": 906642318,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "cog552",
+  "name": "Cognoscenti 55 (Armored)",
+  "make": "Enus",
+  "class": 1,
+  "image": true,
+  "hash": 704435172,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "cogcabrio",
+  "name": "Cognoscenti Cabrio",
+  "make": "Enus",
+  "class": 3,
+  "image": true,
+  "hash": 330661258,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cognoscenti",
+  "name": "Cognoscenti",
+  "make": "Enus",
+  "class": 1,
+  "image": true,
+  "hash": 2264796000,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "cognoscenti2",
+  "name": "Cognoscenti (Armored)",
+  "make": "Enus",
+  "class": 1,
+  "image": true,
+  "hash": 3690124666,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "comet2",
+  "name": "Comet",
+  "make": "Pfister",
+  "class": 6,
+  "image": true,
+  "hash": 3249425686,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "comet3",
+  "name": "Comet Retro Custom",
+  "make": "Pfister",
+  "class": 6,
+  "image": true,
+  "hash": 2272483501,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "comet4",
+  "name": "Comet Safari",
+  "make": "Pfister",
+  "class": 6,
+  "image": true,
+  "hash": 1561920505,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "comet5",
+  "name": "Comet SR",
+  "make": "Pfister",
+  "class": 6,
+  "image": true,
+  "hash": 661493923,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "comet6",
+  "name": "Comet S2",
+  "make": "Pfister",
+  "class": 6,
+  "image": true,
+  "hash": 2568944644,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "comet7",
+  "name": "Comet S2 Cabrio",
+  "make": "Pfister",
+  "class": 6,
+  "image": true,
+  "hash": 1141395928,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "conada",
+  "name": "Conada",
+  "make": "Buckingham",
+  "class": 15,
+  "image": true,
+  "hash": 3817135397,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "conada2",
+  "name": "Weaponized Conada",
+  "make": "Buckingham",
+  "class": 15,
+  "image": true,
+  "hash": 2635962482,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "contender",
+  "name": "Contender",
+  "make": "Vapid",
+  "class": 2,
+  "image": true,
+  "hash": 683047626,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "coquette",
+  "name": "Coquette",
+  "make": "Invetero",
+  "class": 6,
+  "image": true,
+  "hash": 108773431,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "coquette2",
+  "name": "Coquette Classic",
+  "make": "Invetero",
+  "class": 5,
+  "image": true,
+  "hash": 1011753235,
+  "dlc": "San Andreas Flight School"
+ },
+ {
+  "spawn": "coquette3",
+  "name": "Coquette BlackFin",
+  "make": "Invetero",
+  "class": 4,
+  "image": true,
+  "hash": 784565758,
+  "dlc": "Ill-Gotten Gains Part 2"
+ },
+ {
+  "spawn": "coquette4",
+  "name": "Coquette D10",
+  "make": "Invetero",
+  "class": 6,
+  "image": true,
+  "hash": 2566281822,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "coquette5",
+  "name": "Coquette D1",
+  "make": "Invetero",
+  "class": 5,
+  "image": true,
+  "hash": 2336538363,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "coquette6",
+  "name": "Coquette D5",
+  "make": "Invetero",
+  "class": 6,
+  "image": true,
+  "hash": 127317925,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "corsita",
+  "name": "Corsita",
+  "make": "Lampadati",
+  "class": 6,
+  "image": true,
+  "hash": 3540279623,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "coureur",
+  "name": "La Coureuse",
+  "make": "Penaud",
+  "class": 6,
+  "image": true,
+  "hash": 610429990,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "cruiser",
+  "name": "Cruiser",
+  "make": "",
+  "class": 13,
+  "image": true,
+  "hash": 448402357,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "crusader",
+  "name": "Crusader",
+  "make": "Canis",
+  "class": 19,
+  "image": true,
+  "hash": 321739290,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cuban800",
+  "name": "Cuban 800",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 3650256867,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cutter",
+  "name": "Cutter",
+  "make": "HVY",
+  "class": 10,
+  "image": true,
+  "hash": 3288047904,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "cyclone",
+  "name": "Cyclone",
+  "make": "Coil",
+  "class": 7,
+  "image": true,
+  "hash": 1392481335,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "cyclone2",
+  "name": "Cyclone II",
+  "make": "Coil",
+  "class": 7,
+  "image": false,
+  "hash": 386089410,
+  "dlc": ""
+ },
+ {
+  "spawn": "cypher",
+  "name": "Cypher",
+  "make": "Ubermacht",
+  "class": 6,
+  "image": true,
+  "hash": 1755697647,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "daemon",
+  "name": "Daemon",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 2006142190,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "daemon2",
+  "name": "Daemon Custom",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 2890830793,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "deathbike",
+  "name": "Apocalypse Deathbike",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 4267640610,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "deathbike2",
+  "name": "Future Shock Deathbike",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 2482017624,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "deathbike3",
+  "name": "Nightmare Deathbike",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 2920466844,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "defiler",
+  "name": "Defiler",
+  "make": "Shitzu",
+  "class": 8,
+  "image": true,
+  "hash": 822018448,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "deity",
+  "name": "Deity",
+  "make": "Enus",
+  "class": 1,
+  "image": true,
+  "hash": 1532171089,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "deluxo",
+  "name": "Deluxo",
+  "make": "Imponte",
+  "class": 5,
+  "image": true,
+  "hash": 1483171323,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "deveste",
+  "name": "Deveste Eight",
+  "make": "Principe",
+  "class": 7,
+  "image": true,
+  "hash": 1591739866,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "deviant",
+  "name": "Deviant",
+  "make": "Schyster",
+  "class": 4,
+  "image": true,
+  "hash": 1279262537,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "diablous",
+  "name": "Diabolus",
+  "make": "Principe",
+  "class": 8,
+  "image": true,
+  "hash": 4055125828,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "diablous2",
+  "name": "Diabolus Custom",
+  "make": "Principe",
+  "class": 8,
+  "image": true,
+  "hash": 1790834270,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "dilettante",
+  "name": "Dilettante",
+  "make": "Karin",
+  "class": 0,
+  "image": true,
+  "hash": 3164157193,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dilettante2",
+  "name": "Dilettante",
+  "make": "Karin",
+  "class": 0,
+  "image": true,
+  "hash": 1682114128,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dinghy",
+  "name": "Dinghy",
+  "make": "Nagasaki",
+  "class": 14,
+  "image": true,
+  "hash": 1033245328,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dinghy2",
+  "name": "Dinghy",
+  "make": "Nagasaki",
+  "class": 14,
+  "image": true,
+  "hash": 276773164,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dinghy3",
+  "name": "Dinghy",
+  "make": "Nagasaki",
+  "class": 14,
+  "image": true,
+  "hash": 509498602,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "dinghy4",
+  "name": "Dinghy",
+  "make": "Nagasaki",
+  "class": 14,
+  "image": true,
+  "hash": 867467158,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "dinghy5",
+  "name": "Weaponized Dinghy",
+  "make": "Nagasaki",
+  "class": 14,
+  "image": true,
+  "hash": 3314393930,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "dloader",
+  "name": "Duneloader",
+  "make": "Bravado",
+  "class": 9,
+  "image": true,
+  "hash": 1770332643,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "docktrailer",
+  "name": "",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2154757102,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "docktug",
+  "name": "Docktug",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3410276810,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dodo",
+  "name": "Dodo",
+  "make": "Mammoth",
+  "class": 16,
+  "image": true,
+  "hash": 3393804037,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "dominator",
+  "name": "Dominator",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 80636076,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dominator10",
+  "name": "Dominator FX",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 1579902654,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "dominator2",
+  "name": "Pisswasser Dominator",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3379262425,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "dominator3",
+  "name": "Dominator GTX",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3308022675,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "dominator4",
+  "name": "Apocalypse Dominator",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3606777648,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "dominator5",
+  "name": "Future Shock Dominator",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 2919906639,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "dominator6",
+  "name": "Nightmare Dominator",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3001042683,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "dominator7",
+  "name": "Dominator ASP",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 426742808,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "dominator8",
+  "name": "Dominator GTT",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 736672010,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "dominator9",
+  "name": "Dominator GT",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3853757601,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "dorado",
+  "name": "Dorado",
+  "make": "Bravado",
+  "class": 2,
+  "image": true,
+  "hash": 3526923154,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "double",
+  "name": "Double-T",
+  "make": "Dinka",
+  "class": 8,
+  "image": true,
+  "hash": 2623969160,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "drafter",
+  "name": "8F Drafter",
+  "make": "Obey",
+  "class": 6,
+  "image": true,
+  "hash": 686471183,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "draugur",
+  "name": "Draugur",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 3526730918,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "driftchavosv6",
+  "name": "Chavos V6",
+  "make": "Dinka",
+  "class": 1,
+  "image": true,
+  "hash": 457814204,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "driftcheburek",
+  "name": "Cheburek",
+  "make": "RUNE",
+  "class": 5,
+  "image": true,
+  "hash": 2828274931,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "driftcypher",
+  "name": "Cypher",
+  "make": "Ubermacht",
+  "class": 6,
+  "image": true,
+  "hash": 258105345,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "driftdominator10",
+  "name": "Dominator FX",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3355365473,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "driftdominator9",
+  "name": "Dominator GT",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3439117103,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "drifteuros",
+  "name": "Euros",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 821121576,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "driftfr36",
+  "name": "FR36",
+  "make": "Fathom",
+  "class": 3,
+  "image": true,
+  "hash": 2815031719,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "driftfuto",
+  "name": "Futo GTX",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 4113404654,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "driftfuto2",
+  "name": "Futo",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 3005741670,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "driftgauntlet4",
+  "name": "Gauntlet Hellfire",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 3933619103,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "drifthardy",
+  "name": "Hardy",
+  "make": "Annis",
+  "class": 1,
+  "image": true,
+  "hash": 3893408850,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "driftjester",
+  "name": "Jester RR",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 2531693357,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "driftjester3",
+  "name": "Jester Classic",
+  "make": "Dinka",
+  "class": 5,
+  "image": true,
+  "hash": 3932276298,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "driftkeitora",
+  "name": "Keitora",
+  "make": "Shitzu",
+  "class": 11,
+  "image": true,
+  "hash": 2739875593,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "driftl352",
+  "name": "Drift Walton L35",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 2312533665,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "driftnebula",
+  "name": "Nebula Turbo",
+  "make": "Vulcar",
+  "class": 5,
+  "image": true,
+  "hash": 1690421418,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "driftremus",
+  "name": "Remus",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 2670883828,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "driftrt3000",
+  "name": "RT3000",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 1730644782,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "driftsentinel",
+  "name": "Sentinel Classic Widebody",
+  "make": "Ubermacht",
+  "class": 6,
+  "image": true,
+  "hash": 3308310822,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "driftsentinel2",
+  "name": "Sentinel XS",
+  "make": "Ubermacht",
+  "class": 3,
+  "image": true,
+  "hash": 3288768346,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "drifttampa",
+  "name": "Drift Tampa",
+  "make": "Declasse",
+  "class": 6,
+  "image": true,
+  "hash": 2598648200,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "driftvorschlag",
+  "name": "Vorschlaghammer",
+  "make": "Benefactor",
+  "class": 1,
+  "image": true,
+  "hash": 4151380270,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "driftyosemite",
+  "name": "Drift Yosemite",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 2613313775,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "driftzr350",
+  "name": "ZR350",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 1923534526,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "dubsta",
+  "name": "Dubsta",
+  "make": "Benefactor",
+  "class": 2,
+  "image": true,
+  "hash": 1177543287,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dubsta2",
+  "name": "Dubsta",
+  "make": "Benefactor",
+  "class": 2,
+  "image": true,
+  "hash": 3900892662,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dubsta3",
+  "name": "Dubsta 6x6",
+  "make": "Benefactor",
+  "class": 9,
+  "image": true,
+  "hash": 3057713523,
+  "dlc": "I'm Not a Hipster"
+ },
+ {
+  "spawn": "dukes",
+  "name": "Dukes",
+  "make": "Imponte",
+  "class": 4,
+  "image": true,
+  "hash": 723973206,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "dukes2",
+  "name": "Duke O'Death",
+  "make": "Imponte",
+  "class": 4,
+  "image": true,
+  "hash": 3968823444,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "dukes3",
+  "name": "Beater Dukes",
+  "make": "Imponte",
+  "class": 4,
+  "image": true,
+  "hash": 2134119907,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "dump",
+  "name": "Dump",
+  "make": "HVY",
+  "class": 10,
+  "image": true,
+  "hash": 2164484578,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dune",
+  "name": "Dune Buggy",
+  "make": "BF",
+  "class": 9,
+  "image": true,
+  "hash": 2633113103,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dune2",
+  "name": "Space Docker",
+  "make": "",
+  "class": 9,
+  "image": true,
+  "hash": 534258863,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "dune3",
+  "name": "Dune FAV",
+  "make": "BF",
+  "class": 9,
+  "image": true,
+  "hash": 1897744184,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "dune4",
+  "name": "Ramp Buggy",
+  "make": "",
+  "class": 9,
+  "image": true,
+  "hash": 3467805257,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "dune5",
+  "name": "Ramp Buggy",
+  "make": "",
+  "class": 9,
+  "image": true,
+  "hash": 3982671785,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "duster",
+  "name": "Duster",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 970356638,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "duster2",
+  "name": "Duster 300-H",
+  "make": "Western Company",
+  "class": 16,
+  "image": true,
+  "hash": 84351789,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "dynasty",
+  "name": "Dynasty",
+  "make": "Weeny",
+  "class": 5,
+  "image": true,
+  "hash": 310284501,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "elegy",
+  "name": "Elegy Retro Custom",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 196747873,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "elegy2",
+  "name": "Elegy RH8",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 3728579874,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "ellie",
+  "name": "Ellie",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3027423925,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "emerus",
+  "name": "Emerus",
+  "make": "Progen",
+  "class": 7,
+  "image": true,
+  "hash": 1323778901,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "emperor",
+  "name": "Emperor",
+  "make": "Albany",
+  "class": 1,
+  "image": true,
+  "hash": 3609690755,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "emperor2",
+  "name": "Emperor",
+  "make": "Albany",
+  "class": 1,
+  "image": true,
+  "hash": 2411965148,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "emperor3",
+  "name": "Emperor",
+  "make": "Albany",
+  "class": 1,
+  "image": true,
+  "hash": 3053254478,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "enduro",
+  "name": "Enduro",
+  "make": "Dinka",
+  "class": 8,
+  "image": true,
+  "hash": 1753414259,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "entity2",
+  "name": "Entity XXR",
+  "make": "Overflod",
+  "class": 7,
+  "image": true,
+  "hash": 2174267100,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "entity3",
+  "name": "Entity MT",
+  "make": "Overflod",
+  "class": 7,
+  "image": true,
+  "hash": 1748565021,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "entityxf",
+  "name": "Entity XF",
+  "make": "Overflod",
+  "class": 7,
+  "image": true,
+  "hash": 3003014393,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "envisage",
+  "name": "Envisage",
+  "make": "Bollokan",
+  "class": 6,
+  "image": true,
+  "hash": 1121330119,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "esskey",
+  "name": "Esskey",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 2035069708,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "eudora",
+  "name": "Eudora",
+  "make": "Willard",
+  "class": 4,
+  "image": true,
+  "hash": 3045179290,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "euros",
+  "name": "Euros",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 2038480341,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "eurosx32",
+  "name": "Euros X32",
+  "make": "Annis",
+  "class": 3,
+  "image": true,
+  "hash": 3295372994,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "everon",
+  "name": "Everon",
+  "make": "Karin",
+  "class": 9,
+  "image": true,
+  "hash": 2538945576,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "everon2",
+  "name": "Hotring Everon",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 4163619118,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "everon3",
+  "name": "Everon RS",
+  "make": "Karin",
+  "class": 2,
+  "image": true,
+  "hash": 554408685,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "exemplar",
+  "name": "Exemplar",
+  "make": "Dewbauchee",
+  "class": 3,
+  "image": true,
+  "hash": 4289813342,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "f620",
+  "name": "F620",
+  "make": "Ocelot",
+  "class": 3,
+  "image": true,
+  "hash": 3703357000,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "faction",
+  "name": "Faction",
+  "make": "Willard",
+  "class": 4,
+  "image": true,
+  "hash": 2175389151,
+  "dlc": "Lowriders"
+ },
+ {
+  "spawn": "faction2",
+  "name": "Faction Custom 1",
+  "make": "Willard",
+  "class": 4,
+  "image": true,
+  "hash": 2504420315,
+  "dlc": "Lowriders"
+ },
+ {
+  "spawn": "faction3",
+  "name": "Faction Custom Donk",
+  "make": "Willard",
+  "class": 4,
+  "image": true,
+  "hash": 2255212070,
+  "dlc": "Lowriders: Custom Classics"
+ },
+ {
+  "spawn": "fagaloa",
+  "name": "Fagaloa",
+  "make": "Vulcar",
+  "class": 5,
+  "image": true,
+  "hash": 1617472902,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "faggio",
+  "name": "Faggio Sport",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 2452219115,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "faggio2",
+  "name": "Faggio",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 55628203,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "faggio3",
+  "name": "Faggio Mod",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 3005788552,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "fbi",
+  "name": "FIB",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 1127131465,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "fbi2",
+  "name": "FIB",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 2647026068,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "fcr",
+  "name": "FCR 1000",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 627535535,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "fcr2",
+  "name": "FCR 1000 Custom",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 3537231886,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "felon",
+  "name": "Felon",
+  "make": "Lampadati",
+  "class": 3,
+  "image": true,
+  "hash": 3903372712,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "felon2",
+  "name": "Felon GT",
+  "make": "Lampadati",
+  "class": 3,
+  "image": true,
+  "hash": 4205676014,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "feltzer2",
+  "name": "Feltzer",
+  "make": "Benefactor",
+  "class": 6,
+  "image": true,
+  "hash": 2299640309,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "feltzer3",
+  "name": "Feltzer Classic",
+  "make": "Benefactor",
+  "class": 5,
+  "image": true,
+  "hash": 2728226064,
+  "dlc": "Ill-Gotten Gains Part 1"
+ },
+ {
+  "spawn": "firebolt",
+  "name": "Firebolt ASP",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 3321950518,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "firetruk",
+  "name": "Fire Truck",
+  "make": "MTL",
+  "class": 18,
+  "image": true,
+  "hash": 1938952078,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "fixter",
+  "name": "Fixter",
+  "make": "",
+  "class": 13,
+  "image": true,
+  "hash": 3458454463,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "flashgt",
+  "name": "Flash GT",
+  "make": "Vapid",
+  "class": 6,
+  "image": true,
+  "hash": 3035832600,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "flatbed",
+  "name": "Flatbed",
+  "make": "MTL",
+  "class": 10,
+  "image": true,
+  "hash": 1353720154,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "flatbed2",
+  "name": "Custom Flatbed",
+  "make": "MTL",
+  "class": 10,
+  "image": true,
+  "hash": 2412056353,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "fmj",
+  "name": "FMJ",
+  "make": "Vapid",
+  "class": 7,
+  "image": true,
+  "hash": 1426219628,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "fmj2",
+  "name": "FMJ MK V",
+  "make": "Vapid",
+  "class": 7,
+  "image": true,
+  "hash": 3287642921,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "forklift",
+  "name": "Forklift",
+  "make": "HVY",
+  "class": 11,
+  "image": true,
+  "hash": 1491375716,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "formula",
+  "name": "PR4",
+  "make": "Progen",
+  "class": 22,
+  "image": true,
+  "hash": 340154634,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "formula2",
+  "name": "R88",
+  "make": "Ocelot",
+  "class": 22,
+  "image": true,
+  "hash": 2334210311,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "fq2",
+  "name": "FQ 2",
+  "make": "Fathom",
+  "class": 2,
+  "image": true,
+  "hash": 3157435195,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "fr36",
+  "name": "FR36",
+  "make": "Fathom",
+  "class": 3,
+  "image": true,
+  "hash": 3829141989,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "freecrawler",
+  "name": "Freecrawler",
+  "make": "Canis",
+  "class": 9,
+  "image": true,
+  "hash": 4240635011,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "freight",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 1030400667,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "freight2",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 3852738056,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "freightcar",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 184361638,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "freightcar2",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 3186376089,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "freightcar3",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 2420957787,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "freightcont1",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 920453016,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "freightcont2",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 240201337,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "freightgrain",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 642617954,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "freighttrailer",
+  "name": "",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3517691494,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "frogger",
+  "name": "Frogger",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 744705981,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "frogger2",
+  "name": "Frogger",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 1949211328,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "fugitive",
+  "name": "Fugitive",
+  "make": "Cheval",
+  "class": 1,
+  "image": true,
+  "hash": 1909141499,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "furia",
+  "name": "Furia",
+  "make": "Grotti",
+  "class": 7,
+  "image": true,
+  "hash": 960812448,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "furoregt",
+  "name": "Furore GT",
+  "make": "Lampadati",
+  "class": 6,
+  "image": true,
+  "hash": 3205927392,
+  "dlc": "Last Team Standing"
+ },
+ {
+  "spawn": "fusilade",
+  "name": "Fusilade",
+  "make": "Schyster",
+  "class": 6,
+  "image": true,
+  "hash": 499169875,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "futo",
+  "name": "Futo",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 2016857647,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "futo2",
+  "name": "Futo GTX",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 2787736776,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "gargoyle",
+  "name": "Gargoyle",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 741090084,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "gauntlet",
+  "name": "Gauntlet",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 2494797253,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "gauntlet2",
+  "name": "Redwood Gauntlet",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 349315417,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "gauntlet3",
+  "name": "Gauntlet Classic",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 722226637,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "gauntlet4",
+  "name": "Gauntlet Hellfire",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 1934384720,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "gauntlet5",
+  "name": "Gauntlet Classic Custom",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 2172320429,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "gauntlet6",
+  "name": "Hotring Hellfire",
+  "make": "Bravado",
+  "class": 6,
+  "image": true,
+  "hash": 1336514315,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "gb200",
+  "name": "GB200",
+  "make": "Vapid",
+  "class": 6,
+  "image": true,
+  "hash": 1909189272,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "gburrito",
+  "name": "Gang Burrito",
+  "make": "Declasse",
+  "class": 12,
+  "image": true,
+  "hash": 2549763894,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "gburrito2",
+  "name": "Gang Burrito",
+  "make": "Declasse",
+  "class": 12,
+  "image": true,
+  "hash": 296357396,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "glendale",
+  "name": "Glendale",
+  "make": "Benefactor",
+  "class": 1,
+  "image": true,
+  "hash": 75131841,
+  "dlc": "I'm Not a Hipster"
+ },
+ {
+  "spawn": "glendale2",
+  "name": "Glendale Custom",
+  "make": "Benefactor",
+  "class": 1,
+  "image": true,
+  "hash": 3381377750,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "gp1",
+  "name": "GP1",
+  "make": "Progen",
+  "class": 7,
+  "image": true,
+  "hash": 1234311532,
+  "dlc": "Cunning Stunts: Special Vehicle Circuit"
+ },
+ {
+  "spawn": "graintrailer",
+  "name": "Graintrailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1019737494,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "granger",
+  "name": "Granger",
+  "make": "Declasse",
+  "class": 2,
+  "image": true,
+  "hash": 2519238556,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "granger2",
+  "name": "Granger 3600LX",
+  "make": "Declasse",
+  "class": 2,
+  "image": true,
+  "hash": 4033620423,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "greenwood",
+  "name": "Greenwood",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 40817712,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "gresley",
+  "name": "Gresley",
+  "make": "Bravado",
+  "class": 2,
+  "image": true,
+  "hash": 2751205197,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "growler",
+  "name": "Growler",
+  "make": "Pfister",
+  "class": 6,
+  "image": true,
+  "hash": 1304459735,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "gt500",
+  "name": "GT500",
+  "make": "Grotti",
+  "class": 5,
+  "image": true,
+  "hash": 2215179066,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "gt750",
+  "name": "GT750",
+  "make": "Grotti",
+  "class": 5,
+  "image": true,
+  "hash": 1380582820,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "guardian",
+  "name": "Guardian",
+  "make": "Vapid",
+  "class": 10,
+  "image": true,
+  "hash": 2186977100,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "habanero",
+  "name": "Habanero",
+  "make": "Emperor",
+  "class": 2,
+  "image": true,
+  "hash": 884422927,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "hakuchou",
+  "name": "Hakuchou",
+  "make": "Shitzu",
+  "class": 8,
+  "image": true,
+  "hash": 1265391242,
+  "dlc": "Last Team Standing"
+ },
+ {
+  "spawn": "hakuchou2",
+  "name": "Hakuchou Drag",
+  "make": "Shitzu",
+  "class": 8,
+  "image": true,
+  "hash": 4039289119,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "halftrack",
+  "name": "Half-track",
+  "make": "Bravado",
+  "class": 19,
+  "image": true,
+  "hash": 4262731174,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "handler",
+  "name": "Dock Handler",
+  "make": "",
+  "class": 10,
+  "image": true,
+  "hash": 444583674,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "hardy",
+  "name": "Hardy",
+  "make": "Annis",
+  "class": 1,
+  "image": true,
+  "hash": 1580292663,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "hauler",
+  "name": "Hauler",
+  "make": "JoBuilt",
+  "class": 20,
+  "image": true,
+  "hash": 1518533038,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "hauler2",
+  "name": "Hauler Custom",
+  "make": "JoBuilt",
+  "class": 20,
+  "image": true,
+  "hash": 387748548,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "havok",
+  "name": "Havok",
+  "make": "Nagasaki",
+  "class": 15,
+  "image": true,
+  "hash": 2310691317,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "hellion",
+  "name": "Hellion",
+  "make": "Annis",
+  "class": 9,
+  "image": true,
+  "hash": 3932816511,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "hermes",
+  "name": "Hermes",
+  "make": "Albany",
+  "class": 4,
+  "image": true,
+  "hash": 15219735,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "hexer",
+  "name": "Hexer",
+  "make": "LCC",
+  "class": 8,
+  "image": true,
+  "hash": 301427732,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "hotknife",
+  "name": "Hotknife",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 37348240,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "hotring",
+  "name": "Hotring Sabre",
+  "make": "Declasse",
+  "class": 6,
+  "image": true,
+  "hash": 1115909093,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "howard",
+  "name": "Howard NX-25",
+  "make": "Buckingham",
+  "class": 16,
+  "image": true,
+  "hash": 3287439187,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "hunter",
+  "name": "FH-1 Hunter",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 4252008158,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "huntley",
+  "name": "Huntley S",
+  "make": "Enus",
+  "class": 2,
+  "image": true,
+  "hash": 486987393,
+  "dlc": "The High Life"
+ },
+ {
+  "spawn": "hustler",
+  "name": "Hustler",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 600450546,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "hydra",
+  "name": "Hydra",
+  "make": "Mammoth",
+  "class": 16,
+  "image": true,
+  "hash": 970385471,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "ignus",
+  "name": "Ignus",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 2850852987,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "ignus2",
+  "name": "Weaponized Ignus",
+  "make": "Pegassi",
+  "class": 7,
+  "image": false,
+  "hash": 956849991,
+  "dlc": ""
+ },
+ {
+  "spawn": "imorgon",
+  "name": "Imorgon",
+  "make": "Overflod",
+  "class": 6,
+  "image": true,
+  "hash": 3162245632,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "impaler",
+  "name": "Impaler",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 2198276962,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "impaler2",
+  "name": "Apocalypse Impaler",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 1009171724,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "impaler3",
+  "name": "Future Shock Impaler",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 2370166601,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "impaler4",
+  "name": "Nightmare Impaler",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 2550461639,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "impaler5",
+  "name": "Impaler SZ",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 3816328113,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "impaler6",
+  "name": "Impaler LX",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 4116524922,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "imperator",
+  "name": "Apocalypse Imperator",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 444994115,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "imperator2",
+  "name": "Future Shock Imperator",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 1637620610,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "imperator3",
+  "name": "Nightmare Imperator",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 3539435063,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "inductor",
+  "name": "Inductor",
+  "make": "",
+  "class": 13,
+  "image": true,
+  "hash": 3397143273,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "inductor2",
+  "name": "Junk Energy Inductor",
+  "make": "",
+  "class": 13,
+  "image": true,
+  "hash": 2311345272,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "infernus",
+  "name": "Infernus",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 418536135,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "infernus2",
+  "name": "Infernus Classic",
+  "make": "Pegassi",
+  "class": 5,
+  "image": true,
+  "hash": 2889029532,
+  "dlc": "Cunning Stunts: Special Vehicle Circuit"
+ },
+ {
+  "spawn": "ingot",
+  "name": "Ingot",
+  "make": "Vulcar",
+  "class": 1,
+  "image": true,
+  "hash": 3005245074,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "innovation",
+  "name": "Innovation",
+  "make": "LCC",
+  "class": 8,
+  "image": true,
+  "hash": 4135840458,
+  "dlc": "Last Team Standing"
+ },
+ {
+  "spawn": "insurgent",
+  "name": "Insurgent Pick-Up",
+  "make": "HVY",
+  "class": 9,
+  "image": true,
+  "hash": 2434067162,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "insurgent2",
+  "name": "Insurgent",
+  "make": "HVY",
+  "class": 9,
+  "image": true,
+  "hash": 2071877360,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "insurgent3",
+  "name": "Insurgent Pick-Up Custom",
+  "make": "HVY",
+  "class": 9,
+  "image": true,
+  "hash": 2370534026,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "intruder",
+  "name": "Intruder",
+  "make": "Karin",
+  "class": 1,
+  "image": true,
+  "hash": 886934177,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "issi2",
+  "name": "Issi",
+  "make": "Weeny",
+  "class": 0,
+  "image": true,
+  "hash": 3117103977,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "issi3",
+  "name": "Issi Classic",
+  "make": "Weeny",
+  "class": 0,
+  "image": true,
+  "hash": 931280609,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "issi4",
+  "name": "Apocalypse Issi",
+  "make": "Weeny",
+  "class": 0,
+  "image": true,
+  "hash": 628003514,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "issi5",
+  "name": "Future Shock Issi",
+  "make": "Weeny",
+  "class": 0,
+  "image": true,
+  "hash": 1537277726,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "issi6",
+  "name": "Nightmare Issi",
+  "make": "Weeny",
+  "class": 0,
+  "image": true,
+  "hash": 1239571361,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "issi7",
+  "name": "Issi Sport",
+  "make": "Weeny",
+  "class": 6,
+  "image": true,
+  "hash": 1854776567,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "issi8",
+  "name": "Issi Rally",
+  "make": "Weeny",
+  "class": 2,
+  "image": true,
+  "hash": 1550581940,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "itali2",
+  "name": "Itali Classic",
+  "make": "Grotti",
+  "class": 5,
+  "image": true,
+  "hash": 893780296,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "italigtb",
+  "name": "Itali GTB",
+  "make": "Progen",
+  "class": 7,
+  "image": true,
+  "hash": 2246633323,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "italigtb2",
+  "name": "Itali GTB Custom",
+  "make": "Progen",
+  "class": 7,
+  "image": true,
+  "hash": 3812247419,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "italigto",
+  "name": "Itali GTO",
+  "make": "Grotti",
+  "class": 6,
+  "image": true,
+  "hash": 3963499524,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "italirsx",
+  "name": "Itali RSX",
+  "make": "Grotti",
+  "class": 6,
+  "image": true,
+  "hash": 3145241962,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "iwagen",
+  "name": "I-Wagen",
+  "make": "Obey",
+  "class": 2,
+  "image": true,
+  "hash": 662793086,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "jackal",
+  "name": "Jackal",
+  "make": "Ocelot",
+  "class": 3,
+  "image": true,
+  "hash": 3670438162,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "jb700",
+  "name": "JB 700",
+  "make": "Dewbauchee",
+  "class": 5,
+  "image": true,
+  "hash": 1051415893,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "jb7002",
+  "name": "JB 700W",
+  "make": "Dewbauchee",
+  "class": 5,
+  "image": true,
+  "hash": 394110044,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "jester",
+  "name": "Jester",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 2997294755,
+  "dlc": "The Business Update"
+ },
+ {
+  "spawn": "jester2",
+  "name": "Jester (Racecar)",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 3188613414,
+  "dlc": "Festive Surprise 2014"
+ },
+ {
+  "spawn": "jester3",
+  "name": "Jester Classic",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 4080061290,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "jester4",
+  "name": "Jester RR",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 2712905841,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "jester5",
+  "name": "Jester RR Widebody",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 1484920335,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "jet",
+  "name": "Jet",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 1058115860,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "jetmax",
+  "name": "Jetmax",
+  "make": "Shitzu",
+  "class": 14,
+  "image": true,
+  "hash": 861409633,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "journey",
+  "name": "Journey",
+  "make": "Zirconium",
+  "class": 12,
+  "image": true,
+  "hash": 4174679674,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "journey2",
+  "name": "Journey II",
+  "make": "Zirconium",
+  "class": 12,
+  "image": true,
+  "hash": 2667889793,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "jubilee",
+  "name": "Jubilee",
+  "make": "Enus",
+  "class": 2,
+  "image": true,
+  "hash": 461465043,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "jugular",
+  "name": "Jugular",
+  "make": "Ocelot",
+  "class": 6,
+  "image": true,
+  "hash": 4086055493,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "kalahari",
+  "name": "Kalahari",
+  "make": "Canis",
+  "class": 9,
+  "image": true,
+  "hash": 92612664,
+  "dlc": "Beach Bum"
+ },
+ {
+  "spawn": "kamacho",
+  "name": "Kamacho",
+  "make": "Canis",
+  "class": 9,
+  "image": true,
+  "hash": 4173521127,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "kanjo",
+  "name": "Blista Kanjo",
+  "make": "Dinka",
+  "class": 0,
+  "image": true,
+  "hash": 409049982,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "kanjosj",
+  "name": "Kanjo SJ",
+  "make": "Dinka",
+  "class": 3,
+  "image": true,
+  "hash": 4230891418,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "keitora",
+  "name": "Keitora",
+  "make": "Shitzu",
+  "class": 11,
+  "image": true,
+  "hash": 3892551591,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "khamelion",
+  "name": "Khamelion",
+  "make": "Hijak",
+  "class": 6,
+  "image": true,
+  "hash": 544021352,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "khanjali",
+  "name": "TM-02 Khanjali",
+  "make": "",
+  "class": 19,
+  "image": true,
+  "hash": 2859440138,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "komoda",
+  "name": "Komoda",
+  "make": "Lampadati",
+  "class": 6,
+  "image": true,
+  "hash": 3460613305,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "kosatka",
+  "name": "Kosatka",
+  "make": "RUNE",
+  "class": 14,
+  "image": true,
+  "hash": 1336872304,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "krieger",
+  "name": "Krieger",
+  "make": "Benefactor",
+  "class": 7,
+  "image": true,
+  "hash": 3630826055,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "kuruma",
+  "name": "Kuruma",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 2922118804,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "kuruma2",
+  "name": "Kuruma (Armored)",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 410882957,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "l35",
+  "name": "Walton L35",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 2531292011,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "l352",
+  "name": "Walton L35 Stock",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 691148275,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "landstalker",
+  "name": "Landstalker",
+  "make": "Dundreary",
+  "class": 2,
+  "image": true,
+  "hash": 1269098716,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "landstalker2",
+  "name": "Landstalker XL",
+  "make": "Dundreary",
+  "class": 2,
+  "image": true,
+  "hash": 3456868130,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "lazer",
+  "name": "P-996 LAZER",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 3013282534,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "le7b",
+  "name": "RE-7B",
+  "make": "Annis",
+  "class": 7,
+  "image": true,
+  "hash": 3062131285,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "lectro",
+  "name": "Lectro",
+  "make": "Principe",
+  "class": 8,
+  "image": true,
+  "hash": 640818791,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "lguard",
+  "name": "Lifeguard",
+  "make": "Declasse",
+  "class": 18,
+  "image": true,
+  "hash": 469291905,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "limo2",
+  "name": "Turreted Limo",
+  "make": "Benefactor",
+  "class": 1,
+  "image": true,
+  "hash": 4180339789,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "lm87",
+  "name": "LM87",
+  "make": "Benefactor",
+  "class": 7,
+  "image": true,
+  "hash": 4284049613,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "locust",
+  "name": "Locust",
+  "make": "Ocelot",
+  "class": 6,
+  "image": true,
+  "hash": 3353694737,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "longfin",
+  "name": "Longfin",
+  "make": "Shitzu",
+  "class": 14,
+  "image": true,
+  "hash": 1861786828,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "luiva",
+  "name": "Luiva",
+  "make": "Progen",
+  "class": 7,
+  "image": true,
+  "hash": 3356898886,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "lurcher",
+  "name": "Lurcher",
+  "make": "Albany",
+  "class": 4,
+  "image": true,
+  "hash": 2068293287,
+  "dlc": "Halloween Surprise"
+ },
+ {
+  "spawn": "luxor",
+  "name": "Luxor",
+  "make": "Buckingham",
+  "class": 16,
+  "image": true,
+  "hash": 621481054,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "luxor2",
+  "name": "Luxor Deluxe",
+  "make": "Buckingham",
+  "class": 16,
+  "image": true,
+  "hash": 3080673438,
+  "dlc": "Ill-Gotten Gains Part 1"
+ },
+ {
+  "spawn": "lynx",
+  "name": "Lynx",
+  "make": "Ocelot",
+  "class": 6,
+  "image": true,
+  "hash": 482197771,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "mamba",
+  "name": "Mamba",
+  "make": "Declasse",
+  "class": 5,
+  "image": true,
+  "hash": 2634021974,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "mammatus",
+  "name": "Mammatus",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 2548391185,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "manana",
+  "name": "Manana",
+  "make": "Albany",
+  "class": 5,
+  "image": true,
+  "hash": 2170765704,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "manana2",
+  "name": "Manana Custom",
+  "make": "Albany",
+  "class": 4,
+  "image": true,
+  "hash": 1717532765,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "manchez",
+  "name": "Manchez",
+  "make": "Maibatsu",
+  "class": 8,
+  "image": true,
+  "hash": 2771538552,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "manchez2",
+  "name": "Manchez Scout",
+  "make": "Maibatsu",
+  "class": 8,
+  "image": true,
+  "hash": 1086534307,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "manchez3",
+  "name": "Manchez Scout C",
+  "make": "Maibatsu",
+  "class": 8,
+  "image": true,
+  "hash": 1384502824,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "marquis",
+  "name": "Marquis",
+  "make": "Dinka",
+  "class": 14,
+  "image": true,
+  "hash": 3251507587,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "marshall",
+  "name": "Marshall",
+  "make": "Cheval",
+  "class": 9,
+  "image": true,
+  "hash": 1233534620,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "massacro",
+  "name": "Massacro",
+  "make": "Dewbauchee",
+  "class": 6,
+  "image": true,
+  "hash": 4152024626,
+  "dlc": "The High Life"
+ },
+ {
+  "spawn": "massacro2",
+  "name": "Massacro (Racecar)",
+  "make": "Dewbauchee",
+  "class": 6,
+  "image": true,
+  "hash": 3663206819,
+  "dlc": "Festive Surprise 2014"
+ },
+ {
+  "spawn": "maverick",
+  "name": "Maverick",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 2634305738,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "maverick2",
+  "name": "Higgins Helitours Maverick",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 347619240,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "menacer",
+  "name": "Menacer",
+  "make": "HVY",
+  "class": 9,
+  "image": true,
+  "hash": 2044532910,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "mesa",
+  "name": "Mesa",
+  "make": "Canis",
+  "class": 2,
+  "image": true,
+  "hash": 914654722,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "mesa2",
+  "name": "Mesa",
+  "make": "Canis",
+  "class": 2,
+  "image": true,
+  "hash": 3546958660,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "mesa3",
+  "name": "Mesa",
+  "make": "Canis",
+  "class": 9,
+  "image": true,
+  "hash": 2230595153,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "metrotrain",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 868868440,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "michelli",
+  "name": "Michelli GT",
+  "make": "Lampadati",
+  "class": 5,
+  "image": true,
+  "hash": 1046206681,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "microlight",
+  "name": "Ultralight",
+  "make": "Nagasaki",
+  "class": 16,
+  "image": true,
+  "hash": 2531412055,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "miljet",
+  "name": "Miljet",
+  "make": "Buckingham",
+  "class": 16,
+  "image": true,
+  "hash": 165154707,
+  "dlc": "San Andreas Flight School"
+ },
+ {
+  "spawn": "minimus",
+  "name": "Minimus",
+  "make": "Annis",
+  "class": 1,
+  "image": true,
+  "hash": 3193860278,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "minitank",
+  "name": "Invade and Persuade Tank",
+  "make": "",
+  "class": 19,
+  "image": true,
+  "hash": 3040635986,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "minivan",
+  "name": "Minivan",
+  "make": "Vapid",
+  "class": 12,
+  "image": true,
+  "hash": 3984502180,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "minivan2",
+  "name": "Minivan Custom",
+  "make": "Vapid",
+  "class": 12,
+  "image": true,
+  "hash": 3168702960,
+  "dlc": "Lowriders: Custom Classics"
+ },
+ {
+  "spawn": "mixer",
+  "name": "Mixer",
+  "make": "HVY",
+  "class": 10,
+  "image": true,
+  "hash": 3510150843,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "mixer2",
+  "name": "Mixer",
+  "make": "HVY",
+  "class": 10,
+  "image": true,
+  "hash": 475220373,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "mogul",
+  "name": "Mogul",
+  "make": "Mammoth",
+  "class": 16,
+  "image": true,
+  "hash": 3545667823,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "molotok",
+  "name": "V-65 Molotok",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 1565978651,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "monroe",
+  "name": "Monroe",
+  "make": "Pegassi",
+  "class": 5,
+  "image": true,
+  "hash": 3861591579,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "monster",
+  "name": "Monster",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 3449006043,
+  "dlc": "Independence Day Special"
+ },
+ {
+  "spawn": "monster3",
+  "name": "Apocalypse Sasquatch",
+  "make": "Bravado",
+  "class": 9,
+  "image": true,
+  "hash": 1721676810,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "monster4",
+  "name": "Future Shock Sasquatch",
+  "make": "Bravado",
+  "class": 9,
+  "image": true,
+  "hash": 840387324,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "monster5",
+  "name": "Nightmare Sasquatch",
+  "make": "Bravado",
+  "class": 9,
+  "image": true,
+  "hash": 3579220348,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "monstrociti",
+  "name": "MonstroCiti",
+  "make": "Maibatsu",
+  "class": 9,
+  "image": true,
+  "hash": 802856453,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "moonbeam",
+  "name": "Moonbeam",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 525509695,
+  "dlc": "Lowriders"
+ },
+ {
+  "spawn": "moonbeam2",
+  "name": "Moonbeam Custom",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 1896491931,
+  "dlc": "Lowriders"
+ },
+ {
+  "spawn": "mower",
+  "name": "Lawn Mower",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1783355638,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "mule",
+  "name": "Mule",
+  "make": "Maibatsu",
+  "class": 20,
+  "image": true,
+  "hash": 904750859,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "mule2",
+  "name": "Mule",
+  "make": "Maibatsu",
+  "class": 20,
+  "image": true,
+  "hash": 3244501995,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "mule3",
+  "name": "Mule",
+  "make": "Maibatsu",
+  "class": 20,
+  "image": true,
+  "hash": 2242229361,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "mule4",
+  "name": "Mule Custom",
+  "make": "Maibatsu",
+  "class": 20,
+  "image": true,
+  "hash": 1945374990,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "mule5",
+  "name": "Mule",
+  "make": "Maibatsu",
+  "class": 20,
+  "image": true,
+  "hash": 1343932732,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "nebula",
+  "name": "Nebula Turbo",
+  "make": "Vulcar",
+  "class": 5,
+  "image": true,
+  "hash": 3412338231,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "nemesis",
+  "name": "Nemesis",
+  "make": "Principe",
+  "class": 8,
+  "image": true,
+  "hash": 3660088182,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "neo",
+  "name": "Neo",
+  "make": "Vysser",
+  "class": 6,
+  "image": true,
+  "hash": 2674840994,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "neon",
+  "name": "Neon",
+  "make": "Pfister",
+  "class": 6,
+  "image": true,
+  "hash": 2445973230,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "nero",
+  "name": "Nero",
+  "make": "Truffade",
+  "class": 7,
+  "image": true,
+  "hash": 1034187331,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "nero2",
+  "name": "Nero Custom",
+  "make": "Truffade",
+  "class": 7,
+  "image": true,
+  "hash": 1093792632,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "nightblade",
+  "name": "Nightblade",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 2688780135,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "nightshade",
+  "name": "Nightshade",
+  "make": "Imponte",
+  "class": 4,
+  "image": true,
+  "hash": 2351681756,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "nightshark",
+  "name": "Nightshark",
+  "make": "HVY",
+  "class": 9,
+  "image": true,
+  "hash": 433954513,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "nimbus",
+  "name": "Nimbus",
+  "make": "Buckingham",
+  "class": 16,
+  "image": true,
+  "hash": 2999939664,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "ninef",
+  "name": "9F",
+  "make": "Obey",
+  "class": 6,
+  "image": true,
+  "hash": 1032823388,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "ninef2",
+  "name": "9F Cabrio",
+  "make": "Obey",
+  "class": 6,
+  "image": true,
+  "hash": 2833484545,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "niobe",
+  "name": "Niobe",
+  "make": "Ubermacht",
+  "class": 6,
+  "image": true,
+  "hash": 1881415402,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "nokota",
+  "name": "P-45 Nokota",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 1036591958,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "novak",
+  "name": "Novak",
+  "make": "Lampadati",
+  "class": 2,
+  "image": true,
+  "hash": 2465530446,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "omnis",
+  "name": "Omnis",
+  "make": "Obey",
+  "class": 6,
+  "image": true,
+  "hash": 3517794615,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "omnisegt",
+  "name": "Omnis e-GT",
+  "make": "Obey",
+  "class": 6,
+  "image": true,
+  "hash": 3789743831,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "openwheel1",
+  "name": "BR8",
+  "make": "Benefactor",
+  "class": 22,
+  "image": true,
+  "hash": 1492612435,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "openwheel2",
+  "name": "DR1",
+  "make": "Declasse",
+  "class": 22,
+  "image": true,
+  "hash": 1181339704,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "oppressor",
+  "name": "Oppressor",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 884483972,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "oppressor2",
+  "name": "Oppressor Mk II",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 2069146067,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "oracle",
+  "name": "Oracle XS",
+  "make": "Ubermacht",
+  "class": 3,
+  "image": true,
+  "hash": 1348744438,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "oracle2",
+  "name": "Oracle",
+  "make": "Ubermacht",
+  "class": 3,
+  "image": true,
+  "hash": 3783366066,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "osiris",
+  "name": "Osiris",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 1987142870,
+  "dlc": "Ill-Gotten Gains Part 1"
+ },
+ {
+  "spawn": "outlaw",
+  "name": "Outlaw",
+  "make": "Nagasaki",
+  "class": 9,
+  "image": true,
+  "hash": 408825843,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "packer",
+  "name": "Packer",
+  "make": "MTL",
+  "class": 20,
+  "image": true,
+  "hash": 569305213,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "panthere",
+  "name": "Panthere",
+  "make": "Toundra",
+  "class": 6,
+  "image": true,
+  "hash": 2100457220,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "panto",
+  "name": "Panto",
+  "make": "Benefactor",
+  "class": 0,
+  "image": true,
+  "hash": 3863274624,
+  "dlc": "I'm Not a Hipster"
+ },
+ {
+  "spawn": "paradise",
+  "name": "Paradise",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 1488164764,
+  "dlc": "Beach Bum"
+ },
+ {
+  "spawn": "paragon",
+  "name": "Paragon R",
+  "make": "Enus",
+  "class": 6,
+  "image": true,
+  "hash": 3847255899,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "paragon2",
+  "name": "Paragon R (Armored)",
+  "make": "Enus",
+  "class": 6,
+  "image": true,
+  "hash": 1416466158,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "paragon3",
+  "name": "Paragon S",
+  "make": "Enus",
+  "class": 6,
+  "image": true,
+  "hash": 3348919626,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "pariah",
+  "name": "Pariah",
+  "make": "Ocelot",
+  "class": 6,
+  "image": true,
+  "hash": 867799010,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "patriot",
+  "name": "Patriot",
+  "make": "Mammoth",
+  "class": 2,
+  "image": true,
+  "hash": 3486509883,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "patriot2",
+  "name": "Patriot Stretch",
+  "make": "Mammoth",
+  "class": 2,
+  "image": true,
+  "hash": 3874056184,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "patriot3",
+  "name": "Patriot Mil-Spec",
+  "make": "Mammoth",
+  "class": 9,
+  "image": true,
+  "hash": 3624880708,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "patrolboat",
+  "name": "Kurtz 31 Patrol Boat",
+  "make": "",
+  "class": 14,
+  "image": true,
+  "hash": 4018222598,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "pbus",
+  "name": "Police Prison Bus",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 2287941233,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "pbus2",
+  "name": "Festival Bus",
+  "make": "",
+  "class": 17,
+  "image": true,
+  "hash": 345756458,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "pcj",
+  "name": "PCJ 600",
+  "make": "Shitzu",
+  "class": 8,
+  "image": true,
+  "hash": 3385765638,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "penetrator",
+  "name": "Penetrator",
+  "make": "Ocelot",
+  "class": 7,
+  "image": true,
+  "hash": 2536829930,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "penumbra",
+  "name": "Penumbra",
+  "make": "Maibatsu",
+  "class": 6,
+  "image": true,
+  "hash": 3917501776,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "penumbra2",
+  "name": "Penumbra FF",
+  "make": "Maibatsu",
+  "class": 6,
+  "image": true,
+  "hash": 3663644634,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "peyote",
+  "name": "Peyote",
+  "make": "Vapid",
+  "class": 5,
+  "image": true,
+  "hash": 1830407356,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "peyote2",
+  "name": "Peyote Gasser",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 2490551588,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "peyote3",
+  "name": "Peyote Custom",
+  "make": "Vapid",
+  "class": 5,
+  "image": true,
+  "hash": 1107404867,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "pfister811",
+  "name": "811",
+  "make": "Pfister",
+  "class": 7,
+  "image": true,
+  "hash": 2465164804,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "phantom",
+  "name": "Phantom",
+  "make": "JoBuilt",
+  "class": 20,
+  "image": true,
+  "hash": 2157618379,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "phantom2",
+  "name": "Phantom Wedge",
+  "make": "JoBuilt",
+  "class": 20,
+  "image": true,
+  "hash": 2645431192,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "phantom3",
+  "name": "Phantom Custom",
+  "make": "JoBuilt",
+  "class": 20,
+  "image": true,
+  "hash": 177270108,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "phantom4",
+  "name": "Phantom",
+  "make": "JoBuilt",
+  "class": 20,
+  "image": true,
+  "hash": 4165683409,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "phoenix",
+  "name": "Phoenix",
+  "make": "Imponte",
+  "class": 4,
+  "image": true,
+  "hash": 2199527893,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "picador",
+  "name": "Picador",
+  "make": "Cheval",
+  "class": 4,
+  "image": true,
+  "hash": 1507916787,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "pigalle",
+  "name": "Pigalle",
+  "make": "Lampadati",
+  "class": 5,
+  "image": true,
+  "hash": 1078682497,
+  "dlc": "I'm Not a Hipster"
+ },
+ {
+  "spawn": "pipistrello",
+  "name": "Pipistrello",
+  "make": "Overflod",
+  "class": 7,
+  "image": true,
+  "hash": 4071505793,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "pizzaboy",
+  "name": "Pizza Boy",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 1968807591,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "polbuffalo",
+  "name": "Buffalo Cruiser",
+  "make": "Bravado",
+  "class": 18,
+  "image": true,
+  "hash": 287906327,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "polbuffalo6",
+  "name": "Buffalo STX Pursuit",
+  "make": "Bravado",
+  "class": 18,
+  "image": true,
+  "hash": 617517171,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "polcaracara",
+  "name": "Caracara Pursuit",
+  "make": "Vapid",
+  "class": 18,
+  "image": true,
+  "hash": 2346018232,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "polcoquette4",
+  "name": "Coquette D10 Pursuit",
+  "make": "Invetero",
+  "class": 18,
+  "image": true,
+  "hash": 2042703219,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "poldominator10",
+  "name": "Dominator FX Interceptor",
+  "make": "Vapid",
+  "class": 18,
+  "image": true,
+  "hash": 3521165271,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "poldorado",
+  "name": "Dorado Cruiser",
+  "make": "Bravado",
+  "class": 18,
+  "image": true,
+  "hash": 2666966727,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "polfaction2",
+  "name": "Outreach Faction",
+  "make": "Willard",
+  "class": 18,
+  "image": true,
+  "hash": 1891140410,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "polgauntlet",
+  "name": "Gauntlet Interceptor",
+  "make": "Bravado",
+  "class": 18,
+  "image": true,
+  "hash": 3061199846,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "polgreenwood",
+  "name": "Greenwood Cruiser",
+  "make": "Bravado",
+  "class": 18,
+  "image": true,
+  "hash": 1737348074,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "police",
+  "name": "Police Cruiser",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 2046537925,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "police2",
+  "name": "Police Cruiser",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 2667966721,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "police3",
+  "name": "Police Cruiser",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 1912215274,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "police4",
+  "name": "Unmarked Cruiser",
+  "make": "Vapid",
+  "class": 18,
+  "image": true,
+  "hash": 2321795001,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "police5",
+  "name": "Stanier LE Cruiser",
+  "make": "Vapid",
+  "class": 18,
+  "image": true,
+  "hash": 2620582743,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "policeb",
+  "name": "Police Bike",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 4260343491,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "policeb2",
+  "name": "Police Bike",
+  "make": "Western Motorcycle Company",
+  "class": 18,
+  "image": true,
+  "hash": 2373455159,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "policeold1",
+  "name": "Police Rancher",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 2758042359,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "policeold2",
+  "name": "Police Roadcruiser",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 2515846680,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "policet",
+  "name": "Police Transporter",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 456714581,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "policet3",
+  "name": "Burrito (Bail Enforcement)",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 2850111293,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "polimpaler5",
+  "name": "Impaler SZ Cruiser",
+  "make": "Declasse",
+  "class": 18,
+  "image": true,
+  "hash": 1249425552,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "polimpaler6",
+  "name": "Impaler LX Cruiser",
+  "make": "Declasse",
+  "class": 18,
+  "image": true,
+  "hash": 1452003510,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "polmav",
+  "name": "Police Maverick",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 353883353,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "polterminus",
+  "name": "Terminus Patrol",
+  "make": "Canis",
+  "class": 18,
+  "image": true,
+  "hash": 2973836112,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "pony",
+  "name": "Pony",
+  "make": "Brute",
+  "class": 12,
+  "image": true,
+  "hash": 4175309224,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "pony2",
+  "name": "Pony",
+  "make": "Brute",
+  "class": 12,
+  "image": true,
+  "hash": 943752001,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "postlude",
+  "name": "Postlude",
+  "make": "Dinka",
+  "class": 3,
+  "image": true,
+  "hash": 4000288633,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "pounder",
+  "name": "Pounder",
+  "make": "MTL",
+  "class": 20,
+  "image": true,
+  "hash": 2112052861,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "pounder2",
+  "name": "Pounder Custom",
+  "make": "MTL",
+  "class": 20,
+  "image": true,
+  "hash": 1653666139,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "powersurge",
+  "name": "Powersurge",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 2908631255,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "prairie",
+  "name": "Prairie",
+  "make": "Bollokan",
+  "class": 0,
+  "image": true,
+  "hash": 2844316578,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "pranger",
+  "name": "Park Ranger",
+  "make": "Declasse",
+  "class": 18,
+  "image": true,
+  "hash": 741586030,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "predator",
+  "name": "Police Predator",
+  "make": "",
+  "class": 14,
+  "image": true,
+  "hash": 3806844075,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "premier",
+  "name": "Premier",
+  "make": "Declasse",
+  "class": 1,
+  "image": true,
+  "hash": 2411098011,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "previon",
+  "name": "Previon",
+  "make": "Karin",
+  "class": 3,
+  "image": true,
+  "hash": 1416471345,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "primo",
+  "name": "Primo",
+  "make": "Albany",
+  "class": 1,
+  "image": true,
+  "hash": 3144368207,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "primo2",
+  "name": "Primo Custom",
+  "make": "Albany",
+  "class": 1,
+  "image": true,
+  "hash": 2254540506,
+  "dlc": "Lowriders"
+ },
+ {
+  "spawn": "proptrailer",
+  "name": "",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 356391690,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "prototipo",
+  "name": "X80 Proto",
+  "make": "Grotti",
+  "class": 7,
+  "image": true,
+  "hash": 2123327359,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "pyro",
+  "name": "Pyro",
+  "make": "Buckingham",
+  "class": 16,
+  "image": true,
+  "hash": 2908775872,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "r300",
+  "name": "300R",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 1076201208,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "radi",
+  "name": "Radius",
+  "make": "Vapid",
+  "class": 2,
+  "image": true,
+  "hash": 2643899483,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "raiden",
+  "name": "Raiden",
+  "make": "Coil",
+  "class": 6,
+  "image": true,
+  "hash": 2765724541,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "raiju",
+  "name": "F-160 Raiju",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 239897677,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "raketrailer",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 390902130,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rallytruck",
+  "name": "Dune",
+  "make": "MTL",
+  "class": 17,
+  "image": true,
+  "hash": 2191146052,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "rancherxl",
+  "name": "Rancher XL",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 1645267888,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rancherxl2",
+  "name": "Rancher XL",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 1933662059,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rapidgt",
+  "name": "Rapid GT",
+  "make": "Dewbauchee",
+  "class": 6,
+  "image": true,
+  "hash": 2360515092,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rapidgt2",
+  "name": "Rapid GT",
+  "make": "Dewbauchee",
+  "class": 6,
+  "image": true,
+  "hash": 1737773231,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rapidgt3",
+  "name": "Rapid GT Classic",
+  "make": "Dewbauchee",
+  "class": 5,
+  "image": true,
+  "hash": 2049897956,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "rapidgt4",
+  "name": "Rapid GT X",
+  "make": "Dewbauchee",
+  "class": 6,
+  "image": true,
+  "hash": 1761301369,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "raptor",
+  "name": "Raptor",
+  "make": "BF",
+  "class": 6,
+  "image": true,
+  "hash": 3620039993,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "ratbike",
+  "name": "Rat Bike",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 1873600305,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "ratel",
+  "name": "Ratel",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 3758861739,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "ratloader",
+  "name": "Rat-Loader",
+  "make": "",
+  "class": 4,
+  "image": true,
+  "hash": 3627815886,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "ratloader2",
+  "name": "Rat-Truck",
+  "make": "Bravado",
+  "class": 4,
+  "image": true,
+  "hash": 3705788919,
+  "dlc": "Festive Surprise 2014"
+ },
+ {
+  "spawn": "rcbandito",
+  "name": "RC Bandito",
+  "make": "",
+  "class": 9,
+  "image": true,
+  "hash": 4008920556,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "reaper",
+  "name": "Reaper",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 234062309,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "rebel",
+  "name": "Rusty Rebel",
+  "make": "Karin",
+  "class": 9,
+  "image": true,
+  "hash": 3087195462,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rebel2",
+  "name": "Rebel",
+  "make": "Karin",
+  "class": 9,
+  "image": true,
+  "hash": 2249373259,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rebla",
+  "name": "Rebla GTS",
+  "make": "Ubermacht",
+  "class": 2,
+  "image": true,
+  "hash": 83136452,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "reever",
+  "name": "Reever",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 1993851908,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "regina",
+  "name": "Regina",
+  "make": "Dundreary",
+  "class": 1,
+  "image": true,
+  "hash": 4280472072,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "remus",
+  "name": "Remus",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 1377217886,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "rentalbus",
+  "name": "Rental Shuttle Bus",
+  "make": "",
+  "class": 17,
+  "image": true,
+  "hash": 3196165219,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "retinue",
+  "name": "Retinue",
+  "make": "Vapid",
+  "class": 5,
+  "image": true,
+  "hash": 1841130506,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "retinue2",
+  "name": "Retinue Mk II",
+  "make": "Vapid",
+  "class": 5,
+  "image": true,
+  "hash": 2031587082,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "revolter",
+  "name": "Revolter",
+  "make": "Ubermacht",
+  "class": 6,
+  "image": true,
+  "hash": 3884762073,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "rhapsody",
+  "name": "Rhapsody",
+  "make": "Declasse",
+  "class": 0,
+  "image": true,
+  "hash": 841808271,
+  "dlc": "I'm Not a Hipster"
+ },
+ {
+  "spawn": "rhinehart",
+  "name": "Rhinehart",
+  "make": "Ubermacht",
+  "class": 1,
+  "image": true,
+  "hash": 2439462158,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "rhino",
+  "name": "Rhino Tank",
+  "make": "",
+  "class": 19,
+  "image": true,
+  "hash": 782665360,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "riata",
+  "name": "Riata",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 2762269779,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "riot",
+  "name": "Police Riot",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 3089277354,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "riot2",
+  "name": "RCV",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 2601952180,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "ripley",
+  "name": "Ripley",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3448987385,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rocoto",
+  "name": "Rocoto",
+  "make": "Obey",
+  "class": 2,
+  "image": true,
+  "hash": 2136773105,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rogue",
+  "name": "Rogue",
+  "make": "Western Company",
+  "class": 16,
+  "image": true,
+  "hash": 3319621991,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "romero",
+  "name": "Romero Hearse",
+  "make": "Chariot",
+  "class": 1,
+  "image": true,
+  "hash": 627094268,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rrocket",
+  "name": "Rampant Rocket",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 916547552,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "rt3000",
+  "name": "RT3000",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 3842363289,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "rubble",
+  "name": "Rubble",
+  "make": "JoBuilt",
+  "class": 10,
+  "image": true,
+  "hash": 2589662668,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "ruffian",
+  "name": "Ruffian",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 3401388520,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "ruiner",
+  "name": "Ruiner",
+  "make": "Imponte",
+  "class": 4,
+  "image": true,
+  "hash": 4067225593,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "ruiner2",
+  "name": "Ruiner 2000",
+  "make": "Imponte",
+  "class": 4,
+  "image": true,
+  "hash": 941494461,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "ruiner3",
+  "name": "Ruiner",
+  "make": "Imponte",
+  "class": 4,
+  "image": true,
+  "hash": 777714999,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "ruiner4",
+  "name": "Ruiner ZZ-8",
+  "make": "Imponte",
+  "class": 4,
+  "image": true,
+  "hash": 1706945532,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "rumpo",
+  "name": "Rumpo",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 1162065741,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rumpo2",
+  "name": "Rumpo",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 2518351607,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "rumpo3",
+  "name": "Rumpo Custom",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 1475773103,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "ruston",
+  "name": "Ruston",
+  "make": "Hijak",
+  "class": 6,
+  "image": true,
+  "hash": 719660200,
+  "dlc": "Cunning Stunts: Special Vehicle Circuit"
+ },
+ {
+  "spawn": "s80",
+  "name": "S80RR",
+  "make": "Annis",
+  "class": 7,
+  "image": true,
+  "hash": 3970348707,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "s95",
+  "name": "S95",
+  "make": "Karin",
+  "class": 6,
+  "image": false,
+  "hash": 1133471123,
+  "dlc": ""
+ },
+ {
+  "spawn": "sabregt",
+  "name": "Sabre Turbo",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 2609945748,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sabregt2",
+  "name": "Sabre Turbo Custom",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 223258115,
+  "dlc": "Lowriders: Custom Classics"
+ },
+ {
+  "spawn": "sadler",
+  "name": "Sadler",
+  "make": "Vapid",
+  "class": 11,
+  "image": true,
+  "hash": 3695398481,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sadler2",
+  "name": "Sadler",
+  "make": "Vapid",
+  "class": 11,
+  "image": true,
+  "hash": 734217681,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sanchez",
+  "name": "Sanchez (livery)",
+  "make": "Maibatsu",
+  "class": 8,
+  "image": true,
+  "hash": 788045382,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sanchez2",
+  "name": "Sanchez",
+  "make": "Maibatsu",
+  "class": 8,
+  "image": true,
+  "hash": 2841686334,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sanctus",
+  "name": "Sanctus",
+  "make": "LCC",
+  "class": 8,
+  "image": true,
+  "hash": 1491277511,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "sandking",
+  "name": "Sandking XL",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 3105951696,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sandking2",
+  "name": "Sandking SWB",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 989381445,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "savage",
+  "name": "Savage",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 4212341271,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "savestra",
+  "name": "Savestra",
+  "make": "Annis",
+  "class": 5,
+  "image": true,
+  "hash": 903794909,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "sc1",
+  "name": "SC1",
+  "make": "Ubermacht",
+  "class": 7,
+  "image": true,
+  "hash": 1352136073,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "scarab",
+  "name": "Apocalypse Scarab",
+  "make": "HVY",
+  "class": 19,
+  "image": true,
+  "hash": 3147997943,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "scarab2",
+  "name": "Future Shock Scarab",
+  "make": "HVY",
+  "class": 19,
+  "image": true,
+  "hash": 1542143200,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "scarab3",
+  "name": "Nightmare Scarab",
+  "make": "HVY",
+  "class": 19,
+  "image": true,
+  "hash": 3715219435,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "schafter2",
+  "name": "Schafter",
+  "make": "Benefactor",
+  "class": 1,
+  "image": true,
+  "hash": 3039514899,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "schafter3",
+  "name": "Schafter V12",
+  "make": "Benefactor",
+  "class": 6,
+  "image": true,
+  "hash": 2809443750,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "schafter4",
+  "name": "Schafter LWB",
+  "make": "Benefactor",
+  "class": 6,
+  "image": true,
+  "hash": 1489967196,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "schafter5",
+  "name": "Schafter V12 (Armored)",
+  "make": "Benefactor",
+  "class": 1,
+  "image": true,
+  "hash": 3406724313,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "schafter6",
+  "name": "Schafter LWB (Armored)",
+  "make": "Benefactor",
+  "class": 1,
+  "image": true,
+  "hash": 1922255844,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "schlagen",
+  "name": "Schlagen GT",
+  "make": "Benefactor",
+  "class": 6,
+  "image": true,
+  "hash": 3787471536,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "schwarzer",
+  "name": "Schwartzer",
+  "make": "Benefactor",
+  "class": 6,
+  "image": true,
+  "hash": 3548084598,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "scorcher",
+  "name": "Scorcher",
+  "make": "",
+  "class": 13,
+  "image": true,
+  "hash": 4108429845,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "scramjet",
+  "name": "Scramjet",
+  "make": "Declasse",
+  "class": 7,
+  "image": true,
+  "hash": 3656405053,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "scrap",
+  "name": "Scrap Truck",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2594165727,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "seabreeze",
+  "name": "Seabreeze",
+  "make": "Western Company",
+  "class": 16,
+  "image": true,
+  "hash": 3902291871,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "seashark",
+  "name": "Seashark",
+  "make": "Speedophile",
+  "class": 14,
+  "image": true,
+  "hash": 3264692260,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "seashark2",
+  "name": "Seashark",
+  "make": "Speedophile",
+  "class": 14,
+  "image": true,
+  "hash": 3678636260,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "seashark3",
+  "name": "Seashark",
+  "make": "Speedophile",
+  "class": 14,
+  "image": true,
+  "hash": 3983945033,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "seasparrow",
+  "name": "Sea Sparrow",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 3568198617,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "seasparrow2",
+  "name": "Sparrow",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 1229411063,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "seasparrow3",
+  "name": "Sparrow",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 1593933419,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "seminole",
+  "name": "Seminole",
+  "make": "Canis",
+  "class": 2,
+  "image": true,
+  "hash": 1221512915,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "seminole2",
+  "name": "Seminole Frontier",
+  "make": "Canis",
+  "class": 2,
+  "image": true,
+  "hash": 2484160806,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "sentinel",
+  "name": "Sentinel XS",
+  "make": "Ubermacht",
+  "class": 3,
+  "image": true,
+  "hash": 1349725314,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sentinel2",
+  "name": "Sentinel",
+  "make": "Ubermacht",
+  "class": 3,
+  "image": true,
+  "hash": 873639469,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sentinel3",
+  "name": "Sentinel",
+  "make": "Ubermacht",
+  "class": 6,
+  "image": true,
+  "hash": 1104234922,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "sentinel4",
+  "name": "Sentinel Classic Widebody",
+  "make": "Ubermacht",
+  "class": 6,
+  "image": true,
+  "hash": 2938086457,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "sentinel5",
+  "name": "Sentinel GTS",
+  "make": "Ubermacht",
+  "class": 6,
+  "image": true,
+  "hash": 2709293299,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "sentinel6",
+  "name": "Sentinel XS4",
+  "make": "Ubermacht",
+  "class": 1,
+  "image": true,
+  "hash": 3936328504,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "serrano",
+  "name": "Serrano",
+  "make": "Benefactor",
+  "class": 2,
+  "image": true,
+  "hash": 1337041428,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "seven70",
+  "name": "Seven-70",
+  "make": "Dewbauchee",
+  "class": 6,
+  "image": true,
+  "hash": 2537130571,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "shamal",
+  "name": "Shamal",
+  "make": "Buckingham",
+  "class": 16,
+  "image": true,
+  "hash": 3080461301,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sheava",
+  "name": "ETR1",
+  "make": "Emperor",
+  "class": 7,
+  "image": true,
+  "hash": 819197656,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "sheriff",
+  "name": "Sheriff Cruiser",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 2611638396,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sheriff2",
+  "name": "Sheriff SUV",
+  "make": "",
+  "class": 18,
+  "image": true,
+  "hash": 1922257928,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "shinobi",
+  "name": "Shinobi",
+  "make": "Nagasaki",
+  "class": 8,
+  "image": true,
+  "hash": 1353120668,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "shotaro",
+  "name": "Shotaro",
+  "make": "Nagasaki",
+  "class": 8,
+  "image": true,
+  "hash": 3889340782,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "skylift",
+  "name": "Skylift",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 1044954915,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "slamtruck",
+  "name": "Slamtruck",
+  "make": "Vapid",
+  "class": 11,
+  "image": true,
+  "hash": 3249056020,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "slamvan",
+  "name": "Slamvan",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 729783779,
+  "dlc": "Festive Surprise 2014"
+ },
+ {
+  "spawn": "slamvan2",
+  "name": "Lost Slamvan",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 833469436,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "slamvan3",
+  "name": "Slamvan Custom",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 1119641113,
+  "dlc": "Lowriders: Custom Classics"
+ },
+ {
+  "spawn": "slamvan4",
+  "name": "Apocalypse Slamvan",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 2233918197,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "slamvan5",
+  "name": "Future Shock Slamvan",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 373261600,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "slamvan6",
+  "name": "Nightmare Slamvan",
+  "make": "Vapid",
+  "class": 4,
+  "image": true,
+  "hash": 1742022738,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "sm722",
+  "name": "SM722",
+  "make": "Benefactor",
+  "class": 6,
+  "image": true,
+  "hash": 775514032,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "sovereign",
+  "name": "Sovereign",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 743478836,
+  "dlc": "Independence Day Special"
+ },
+ {
+  "spawn": "specter",
+  "name": "Specter",
+  "make": "Dewbauchee",
+  "class": 6,
+  "image": true,
+  "hash": 1886268224,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "specter2",
+  "name": "Specter Custom",
+  "make": "Dewbauchee",
+  "class": 6,
+  "image": true,
+  "hash": 1074745671,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "speeder",
+  "name": "Speeder",
+  "make": "Pegassi",
+  "class": 14,
+  "image": true,
+  "hash": 231083307,
+  "dlc": "Beach Bum"
+ },
+ {
+  "spawn": "speeder2",
+  "name": "Speeder",
+  "make": "Pegassi",
+  "class": 14,
+  "image": true,
+  "hash": 437538602,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "speedo",
+  "name": "Speedo",
+  "make": "Vapid",
+  "class": 12,
+  "image": true,
+  "hash": 3484649228,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "speedo2",
+  "name": "Clown Van",
+  "make": "Vapid",
+  "class": 12,
+  "image": true,
+  "hash": 728614474,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "speedo4",
+  "name": "Speedo Custom",
+  "make": "Vapid",
+  "class": 12,
+  "image": true,
+  "hash": 219613597,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "speedo5",
+  "name": "Speedo Custom",
+  "make": "Vapid",
+  "class": 12,
+  "image": true,
+  "hash": 4250167832,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "squaddie",
+  "name": "Squaddie",
+  "make": "Mammoth",
+  "class": 2,
+  "image": true,
+  "hash": 4192631813,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "squalo",
+  "name": "Squalo",
+  "make": "Shitzu",
+  "class": 14,
+  "image": true,
+  "hash": 400514754,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "stafford",
+  "name": "Stafford",
+  "make": "Enus",
+  "class": 1,
+  "image": true,
+  "hash": 321186144,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "stalion",
+  "name": "Stallion",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 1923400478,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "stalion2",
+  "name": "Burger Shot Stallion",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 3893323758,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "stanier",
+  "name": "Stanier",
+  "make": "Vapid",
+  "class": 1,
+  "image": true,
+  "hash": 2817386317,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "starling",
+  "name": "LF-22 Starling",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 2594093022,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "stinger",
+  "name": "Stinger",
+  "make": "Grotti",
+  "class": 5,
+  "image": true,
+  "hash": 1545842587,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "stingergt",
+  "name": "Stinger GT",
+  "make": "Grotti",
+  "class": 5,
+  "image": true,
+  "hash": 2196019706,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "stingertt",
+  "name": "Itali GTO Stinger TT",
+  "make": "Grotti",
+  "class": 6,
+  "image": true,
+  "hash": 1447690049,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "stockade",
+  "name": "Stockade",
+  "make": "Brute",
+  "class": 20,
+  "image": true,
+  "hash": 1747439474,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "stockade3",
+  "name": "Stockade",
+  "make": "Brute",
+  "class": 20,
+  "image": true,
+  "hash": 4080511798,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "stockade4",
+  "name": "Bobcat Security Stockade",
+  "make": "Brute",
+  "class": 20,
+  "image": true,
+  "hash": 1089816240,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "stratum",
+  "name": "Stratum",
+  "make": "Zirconium",
+  "class": 1,
+  "image": true,
+  "hash": 1723137093,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "streamer216",
+  "name": "Streamer216",
+  "make": "Mammoth",
+  "class": 16,
+  "image": true,
+  "hash": 191916658,
+  "dlc": "San Andreas Mercenaries (build 2944)"
+ },
+ {
+  "spawn": "streiter",
+  "name": "Streiter",
+  "make": "Benefactor",
+  "class": 6,
+  "image": true,
+  "hash": 1741861769,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "stretch",
+  "name": "Stretch",
+  "make": "Dundreary",
+  "class": 1,
+  "image": true,
+  "hash": 2333339779,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "strikeforce",
+  "name": "B-11 Strikeforce",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 1692272545,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "stromberg",
+  "name": "Stromberg",
+  "make": "Ocelot",
+  "class": 5,
+  "image": true,
+  "hash": 886810209,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "stryder",
+  "name": "Stryder",
+  "make": "Nagasaki",
+  "class": 8,
+  "image": true,
+  "hash": 301304410,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "stunt",
+  "name": "Mallard",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 2172210288,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "submersible",
+  "name": "Submersible",
+  "make": "",
+  "class": 14,
+  "image": true,
+  "hash": 771711535,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "submersible2",
+  "name": "Kraken",
+  "make": "",
+  "class": 14,
+  "image": true,
+  "hash": 3228633070,
+  "dlc": "Base game (2014 re-release)"
+ },
+ {
+  "spawn": "sugoi",
+  "name": "Sugoi",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 987469656,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "sultan",
+  "name": "Sultan",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 970598228,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "sultan2",
+  "name": "Sultan Classic",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 872704284,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "sultan3",
+  "name": "Sultan RS Classic",
+  "make": "Karin",
+  "class": 6,
+  "image": true,
+  "hash": 4003946083,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "sultanrs",
+  "name": "Sultan RS",
+  "make": "Karin",
+  "class": 7,
+  "image": true,
+  "hash": 3999278268,
+  "dlc": "January 2016 Update"
+ },
+ {
+  "spawn": "suntrap",
+  "name": "Suntrap",
+  "make": "Shitzu",
+  "class": 14,
+  "image": true,
+  "hash": 4012021193,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "superd",
+  "name": "Super Diamond",
+  "make": "Enus",
+  "class": 1,
+  "image": true,
+  "hash": 1123216662,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "supervolito",
+  "name": "SuperVolito",
+  "make": "Buckingham",
+  "class": 15,
+  "image": true,
+  "hash": 710198397,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "supervolito2",
+  "name": "SuperVolito Carbon",
+  "make": "Buckingham",
+  "class": 15,
+  "image": true,
+  "hash": 2623428164,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "surano",
+  "name": "Surano",
+  "make": "Benefactor",
+  "class": 6,
+  "image": true,
+  "hash": 384071873,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "surfer",
+  "name": "Surfer",
+  "make": "BF",
+  "class": 12,
+  "image": true,
+  "hash": 699456151,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "surfer2",
+  "name": "Surfer",
+  "make": "BF",
+  "class": 12,
+  "image": true,
+  "hash": 2983726598,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "surfer3",
+  "name": "Surfer Custom",
+  "make": "BF",
+  "class": 12,
+  "image": true,
+  "hash": 3259477733,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "surge",
+  "name": "Surge",
+  "make": "Cheval",
+  "class": 1,
+  "image": true,
+  "hash": 2400073108,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "suzume",
+  "name": "Suzume",
+  "make": "Overflod",
+  "class": 7,
+  "image": true,
+  "hash": 687627128,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "swift",
+  "name": "Swift",
+  "make": "Buckingham",
+  "class": 15,
+  "image": true,
+  "hash": 3955379698,
+  "dlc": "San Andreas Flight School"
+ },
+ {
+  "spawn": "swift2",
+  "name": "Swift Deluxe",
+  "make": "Buckingham",
+  "class": 15,
+  "image": true,
+  "hash": 1075432268,
+  "dlc": "Ill-Gotten Gains Part 1"
+ },
+ {
+  "spawn": "swinger",
+  "name": "Swinger",
+  "make": "Ocelot",
+  "class": 5,
+  "image": true,
+  "hash": 500482303,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "t20",
+  "name": "T20",
+  "make": "Progen",
+  "class": 7,
+  "image": true,
+  "hash": 1663218586,
+  "dlc": "Ill-Gotten Gains Part 2"
+ },
+ {
+  "spawn": "taco",
+  "name": "Taco Van",
+  "make": "Brute",
+  "class": 12,
+  "image": true,
+  "hash": 1951180813,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tahoma",
+  "name": "Tahoma Coupe",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 3833117047,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "tailgater",
+  "name": "Tailgater",
+  "make": "Obey",
+  "class": 1,
+  "image": true,
+  "hash": 3286105550,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tailgater2",
+  "name": "Tailgater S",
+  "make": "Obey",
+  "class": 1,
+  "image": true,
+  "hash": 3050505892,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "taipan",
+  "name": "Taipan",
+  "make": "Cheval",
+  "class": 7,
+  "image": true,
+  "hash": 3160260734,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "tampa",
+  "name": "Tampa",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 972671128,
+  "dlc": "Festive Surprise 2015"
+ },
+ {
+  "spawn": "tampa2",
+  "name": "Drift Tampa",
+  "make": "Declasse",
+  "class": 6,
+  "image": true,
+  "hash": 3223586949,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "tampa3",
+  "name": "Weaponized Tampa",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 3084515313,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "tampa4",
+  "name": "Tampa GT",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 2786546796,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "tanker",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3564062519,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tanker2",
+  "name": "",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1956216962,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "tankercar",
+  "name": "Freight Train",
+  "make": "",
+  "class": 21,
+  "image": true,
+  "hash": 586013744,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "taxi",
+  "name": "Taxi",
+  "make": "",
+  "class": 17,
+  "image": true,
+  "hash": 3338918751,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "technical",
+  "name": "Technical",
+  "make": "Karin",
+  "class": 9,
+  "image": true,
+  "hash": 2198148358,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "technical2",
+  "name": "Technical Aqua",
+  "make": "Karin",
+  "class": 9,
+  "image": true,
+  "hash": 1180875963,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "technical3",
+  "name": "Technical Custom",
+  "make": "Karin",
+  "class": 9,
+  "image": true,
+  "hash": 1356124575,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "tempesta",
+  "name": "Tempesta",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 272929391,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "tenf",
+  "name": "10F",
+  "make": "Obey",
+  "class": 6,
+  "image": true,
+  "hash": 3400983137,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "tenf2",
+  "name": "10F Widebody",
+  "make": "Obey",
+  "class": 6,
+  "image": true,
+  "hash": 274946574,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "terbyte",
+  "name": "Terrorbyte",
+  "make": "Benefactor",
+  "class": 20,
+  "image": true,
+  "hash": 2306538597,
+  "dlc": "After Hours"
+ },
+ {
+  "spawn": "terminus",
+  "name": "Terminus",
+  "make": "Canis",
+  "class": 9,
+  "image": true,
+  "hash": 167522317,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "tezeract",
+  "name": "Tezeract",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 1031562256,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "thrax",
+  "name": "Thrax",
+  "make": "Truffade",
+  "class": 7,
+  "image": true,
+  "hash": 1044193113,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "thrust",
+  "name": "Thrust",
+  "make": "Dinka",
+  "class": 8,
+  "image": true,
+  "hash": 1836027715,
+  "dlc": "The High Life"
+ },
+ {
+  "spawn": "thruster",
+  "name": "Thruster",
+  "make": "Mammoth",
+  "class": 19,
+  "image": true,
+  "hash": 1489874736,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "tigon",
+  "name": "Tigon",
+  "make": "Lampadati",
+  "class": 7,
+  "image": true,
+  "hash": 2936769864,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "tiptruck",
+  "name": "Tipper",
+  "make": "Brute",
+  "class": 10,
+  "image": true,
+  "hash": 48339065,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tiptruck2",
+  "name": "Tipper",
+  "make": "",
+  "class": 10,
+  "image": true,
+  "hash": 3347205726,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "titan",
+  "name": "Titan",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 1981688531,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "titan2",
+  "name": "Titan 250 D",
+  "make": "Eberhard",
+  "class": 16,
+  "image": true,
+  "hash": 858355070,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "toreador",
+  "name": "Toreador",
+  "make": "Pegassi",
+  "class": 5,
+  "image": true,
+  "hash": 1455990255,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "torero",
+  "name": "Torero",
+  "make": "Pegassi",
+  "class": 5,
+  "image": true,
+  "hash": 1504306544,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "torero2",
+  "name": "Torero XO",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 4129572538,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "tornado",
+  "name": "Tornado",
+  "make": "Declasse",
+  "class": 5,
+  "image": true,
+  "hash": 464687292,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tornado2",
+  "name": "Tornado",
+  "make": "Declasse",
+  "class": 5,
+  "image": true,
+  "hash": 1531094468,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tornado3",
+  "name": "Tornado",
+  "make": "Declasse",
+  "class": 5,
+  "image": true,
+  "hash": 1762279763,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tornado4",
+  "name": "Tornado",
+  "make": "Declasse",
+  "class": 5,
+  "image": true,
+  "hash": 2261744861,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tornado5",
+  "name": "Tornado Custom",
+  "make": "Declasse",
+  "class": 5,
+  "image": true,
+  "hash": 2497353967,
+  "dlc": "Lowriders: Custom Classics"
+ },
+ {
+  "spawn": "tornado6",
+  "name": "Tornado Rat Rod",
+  "make": "Declasse",
+  "class": 5,
+  "image": true,
+  "hash": 2736567667,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "toro",
+  "name": "Toro",
+  "make": "Lampadati",
+  "class": 14,
+  "image": true,
+  "hash": 1070967343,
+  "dlc": "Ill-Gotten Gains Part 2"
+ },
+ {
+  "spawn": "toro2",
+  "name": "Toro",
+  "make": "Lampadati",
+  "class": 14,
+  "image": true,
+  "hash": 908897389,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "toros",
+  "name": "Toros",
+  "make": "Pegassi",
+  "class": 2,
+  "image": true,
+  "hash": 3126015148,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "tourbus",
+  "name": "Tour Bus",
+  "make": "",
+  "class": 17,
+  "image": true,
+  "hash": 1941029835,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "towtruck",
+  "name": "Tow Truck",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2971866336,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "towtruck2",
+  "name": "Tow Truck",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3852654278,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "towtruck3",
+  "name": "Tow Truck",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3623402354,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "towtruck4",
+  "name": "Tow Truck",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3392937977,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "tr2",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2078290630,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tr3",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1784254509,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tr4",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2091594960,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tractor",
+  "name": "Tractor",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1641462412,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tractor2",
+  "name": "Fieldmaster",
+  "make": "Stanley",
+  "class": 11,
+  "image": true,
+  "hash": 2218488798,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tractor3",
+  "name": "Fieldmaster",
+  "make": "Stanley",
+  "class": 11,
+  "image": true,
+  "hash": 1445631933,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "trailerlarge",
+  "name": "Mobile Operations Center",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 1502869817,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "trailerlogs",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2016027501,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "trailers",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3417488910,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "trailers2",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2715434129,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "trailers3",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2236089197,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "trailers4",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 3194418602,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "trailers5",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2960513480,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "trailersmall",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 712162987,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "trailersmall2",
+  "name": "Anti-Aircraft Trailer",
+  "make": "Vom Feuer",
+  "class": 19,
+  "image": true,
+  "hash": 2413121211,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "trash",
+  "name": "Trashmaster",
+  "make": "",
+  "class": 17,
+  "image": true,
+  "hash": 1917016601,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "trash2",
+  "name": "Trashmaster",
+  "make": "",
+  "class": 17,
+  "image": true,
+  "hash": 3039269212,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "trflat",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2942498482,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tribike",
+  "name": "Whippet Race Bike",
+  "make": "",
+  "class": 13,
+  "image": true,
+  "hash": 1127861609,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tribike2",
+  "name": "Endurex Race Bike",
+  "make": "",
+  "class": 13,
+  "image": true,
+  "hash": 3061159916,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tribike3",
+  "name": "Tri-Cycles Race Bike",
+  "make": "",
+  "class": 13,
+  "image": true,
+  "hash": 3894672200,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "trophytruck",
+  "name": "Trophy Truck",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 101905590,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "trophytruck2",
+  "name": "Desert Raid",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 3631668194,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "tropic",
+  "name": "Tropic",
+  "make": "Shitzu",
+  "class": 14,
+  "image": true,
+  "hash": 290013743,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tropic2",
+  "name": "Tropic",
+  "make": "Shitzu",
+  "class": 14,
+  "image": true,
+  "hash": 1448677353,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "tropos",
+  "name": "Tropos Rallye",
+  "make": "Lampadati",
+  "class": 6,
+  "image": true,
+  "hash": 1887331236,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "tug",
+  "name": "Tug",
+  "make": "",
+  "class": 14,
+  "image": true,
+  "hash": 2194326579,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "tula",
+  "name": "Tula",
+  "make": "Mammoth",
+  "class": 16,
+  "image": true,
+  "hash": 1043222410,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "tulip",
+  "name": "Tulip",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 1456744817,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "tulip2",
+  "name": "Tulip M-100",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 268758436,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "turismo2",
+  "name": "Turismo Classic",
+  "make": "Grotti",
+  "class": 5,
+  "image": true,
+  "hash": 3312836369,
+  "dlc": "Cunning Stunts: Special Vehicle Circuit"
+ },
+ {
+  "spawn": "turismo3",
+  "name": "Turismo Omaggio",
+  "make": "Grotti",
+  "class": 7,
+  "image": true,
+  "hash": 4171974011,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "turismor",
+  "name": "Turismo R",
+  "make": "Grotti",
+  "class": 7,
+  "image": true,
+  "hash": 408192225,
+  "dlc": "The Business Update"
+ },
+ {
+  "spawn": "tvtrailer",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2524324030,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "tvtrailer2",
+  "name": "Trailer",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 471034616,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "tyrant",
+  "name": "Tyrant",
+  "make": "Overflod",
+  "class": 7,
+  "image": true,
+  "hash": 3918533058,
+  "dlc": "Southern San Andreas Super Sport Series"
+ },
+ {
+  "spawn": "tyrus",
+  "name": "Tyrus",
+  "make": "Progen",
+  "class": 7,
+  "image": true,
+  "hash": 2067820283,
+  "dlc": "Cunning Stunts"
+ },
+ {
+  "spawn": "uranus",
+  "name": "Uranus LozSpeed",
+  "make": "Vapid",
+  "class": 5,
+  "image": true,
+  "hash": 1534326199,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "utillitruck",
+  "name": "Utility Truck",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 516990260,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "utillitruck2",
+  "name": "Utility Truck",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 887537515,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "utillitruck3",
+  "name": "Utility Truck",
+  "make": "",
+  "class": 11,
+  "image": true,
+  "hash": 2132890591,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "vacca",
+  "name": "Vacca",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 338562499,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "vader",
+  "name": "Vader",
+  "make": "Shitzu",
+  "class": 8,
+  "image": true,
+  "hash": 4154065143,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "vagner",
+  "name": "Vagner",
+  "make": "Dewbauchee",
+  "class": 7,
+  "image": true,
+  "hash": 1939284556,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "vagrant",
+  "name": "Vagrant",
+  "make": "Maxwell",
+  "class": 9,
+  "image": true,
+  "hash": 740289177,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "valkyrie",
+  "name": "Valkyrie",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 2694714877,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "valkyrie2",
+  "name": "Valkyrie MOD.0",
+  "make": "",
+  "class": 15,
+  "image": true,
+  "hash": 1543134283,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "vamos",
+  "name": "Vamos",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 4245851645,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "vectre",
+  "name": "Vectre",
+  "make": "Emperor",
+  "class": 6,
+  "image": true,
+  "hash": 2754593701,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "velum",
+  "name": "Velum",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 2621610858,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "velum2",
+  "name": "Velum 5-Seater",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 1077420264,
+  "dlc": "Heists"
+ },
+ {
+  "spawn": "verlierer2",
+  "name": "Verlierer",
+  "make": "Bravado",
+  "class": 6,
+  "image": true,
+  "hash": 1102544804,
+  "dlc": "Executives and Other Criminals"
+ },
+ {
+  "spawn": "verus",
+  "name": "Verus",
+  "make": "Dinka",
+  "class": 9,
+  "image": true,
+  "hash": 298565713,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "vestra",
+  "name": "Vestra",
+  "make": "Buckingham",
+  "class": 16,
+  "image": true,
+  "hash": 1341619767,
+  "dlc": "The Business Update"
+ },
+ {
+  "spawn": "vetir",
+  "name": "Vetir",
+  "make": "",
+  "class": 19,
+  "image": true,
+  "hash": 2014313426,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "veto",
+  "name": "Veto Classic",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 3437611258,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "veto2",
+  "name": "Veto Modern",
+  "make": "Dinka",
+  "class": 6,
+  "image": true,
+  "hash": 2802050217,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "vigero",
+  "name": "Vigero",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 3469130167,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "vigero2",
+  "name": "Vigero ZX",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 2536587772,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "vigero3",
+  "name": "Vigero ZX Convertible",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 372621319,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "vigilante",
+  "name": "Vigilante",
+  "make": "",
+  "class": 7,
+  "image": true,
+  "hash": 3052358707,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "vindicator",
+  "name": "Vindicator",
+  "make": "Dinka",
+  "class": 8,
+  "image": true,
+  "hash": 2941886209,
+  "dlc": "Ill-Gotten Gains Part 2"
+ },
+ {
+  "spawn": "virgo",
+  "name": "Virgo",
+  "make": "Albany",
+  "class": 4,
+  "image": true,
+  "hash": 3796912450,
+  "dlc": "Ill-Gotten Gains Part 1"
+ },
+ {
+  "spawn": "virgo2",
+  "name": "Virgo Classic Custom",
+  "make": "Dundreary",
+  "class": 4,
+  "image": true,
+  "hash": 3395457658,
+  "dlc": "Lowriders: Custom Classics"
+ },
+ {
+  "spawn": "virgo3",
+  "name": "Virgo Classic",
+  "make": "Dundreary",
+  "class": 4,
+  "image": true,
+  "hash": 16646064,
+  "dlc": "Lowriders: Custom Classics"
+ },
+ {
+  "spawn": "virtue",
+  "name": "Virtue",
+  "make": "Ocelot",
+  "class": 7,
+  "image": true,
+  "hash": 669204833,
+  "dlc": "Los Santos Drug Wars (build 2802)"
+ },
+ {
+  "spawn": "viseris",
+  "name": "Viseris",
+  "make": "Lampadati",
+  "class": 5,
+  "image": true,
+  "hash": 3903371924,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "visione",
+  "name": "Visione",
+  "make": "Grotti",
+  "class": 7,
+  "image": true,
+  "hash": 3296789504,
+  "dlc": "Smuggler's Run"
+ },
+ {
+  "spawn": "vivanite",
+  "name": "Vivanite",
+  "make": "Karin",
+  "class": 2,
+  "image": true,
+  "hash": 2922168362,
+  "dlc": "The Chop Shop (build 3095)"
+ },
+ {
+  "spawn": "vivanite2",
+  "name": "Vivanite",
+  "make": "Karin",
+  "class": 17,
+  "image": true,
+  "hash": 507621923,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "volatol",
+  "name": "Volatol",
+  "make": "",
+  "class": 16,
+  "image": true,
+  "hash": 447548909,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "volatus",
+  "name": "Volatus",
+  "make": "Buckingham",
+  "class": 15,
+  "image": true,
+  "hash": 2449479409,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "voltic",
+  "name": "Voltic",
+  "make": "Coil",
+  "class": 7,
+  "image": true,
+  "hash": 2672523198,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "voltic2",
+  "name": "Rocket Voltic",
+  "make": "Coil",
+  "class": 7,
+  "image": true,
+  "hash": 989294410,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "voodoo",
+  "name": "Voodoo Custom",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 2006667053,
+  "dlc": "Lowriders"
+ },
+ {
+  "spawn": "voodoo2",
+  "name": "Voodoo",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 523724515,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "vorschlaghammer",
+  "name": "Vorschlaghammer",
+  "make": "Benefactor",
+  "class": 1,
+  "image": true,
+  "hash": 3054795149,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "vortex",
+  "name": "Vortex",
+  "make": "Pegassi",
+  "class": 8,
+  "image": true,
+  "hash": 3685342204,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "vstr",
+  "name": "V-STR",
+  "make": "Albany",
+  "class": 6,
+  "image": true,
+  "hash": 1456336509,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "warrener",
+  "name": "Warrener",
+  "make": "Vulcar",
+  "class": 1,
+  "image": true,
+  "hash": 1373123368,
+  "dlc": "I'm Not a Hipster"
+ },
+ {
+  "spawn": "warrener2",
+  "name": "Warrener HKR",
+  "make": "Vulcar",
+  "class": 1,
+  "image": true,
+  "hash": 579912970,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "washington",
+  "name": "Washington",
+  "make": "Albany",
+  "class": 1,
+  "image": true,
+  "hash": 1777363799,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "wastelander",
+  "name": "Wastelander",
+  "make": "MTL",
+  "class": 17,
+  "image": true,
+  "hash": 2382949506,
+  "dlc": "Import/Export"
+ },
+ {
+  "spawn": "weevil",
+  "name": "Weevil",
+  "make": "BF",
+  "class": 0,
+  "image": true,
+  "hash": 1644055914,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "weevil2",
+  "name": "Weevil Custom",
+  "make": "BF",
+  "class": 4,
+  "image": true,
+  "hash": 3300595976,
+  "dlc": "The Criminal Enterprises (build 2699)"
+ },
+ {
+  "spawn": "windsor",
+  "name": "Windsor",
+  "make": "Enus",
+  "class": 3,
+  "image": true,
+  "hash": 1581459400,
+  "dlc": "Ill-Gotten Gains Part 1"
+ },
+ {
+  "spawn": "windsor2",
+  "name": "Windsor Drop",
+  "make": "Enus",
+  "class": 3,
+  "image": true,
+  "hash": 2364918497,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "winky",
+  "name": "Winky",
+  "make": "Vapid",
+  "class": 9,
+  "image": true,
+  "hash": 4084658662,
+  "dlc": "Cayo Perico Heist (build 2189)"
+ },
+ {
+  "spawn": "wolfsbane",
+  "name": "Wolfsbane",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 3676349299,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "woodlander",
+  "name": "Woodlander",
+  "make": "Karin",
+  "class": 2,
+  "image": true,
+  "hash": 1966698497,
+  "dlc": "Money Fronts (build 3570)"
+ },
+ {
+  "spawn": "xa21",
+  "name": "XA-21",
+  "make": "Ocelot",
+  "class": 7,
+  "image": true,
+  "hash": 917809321,
+  "dlc": "Gunrunning"
+ },
+ {
+  "spawn": "xls",
+  "name": "XLS",
+  "make": "Benefactor",
+  "class": 2,
+  "image": true,
+  "hash": 1203490606,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "xls2",
+  "name": "XLS (Armored)",
+  "make": "Benefactor",
+  "class": 2,
+  "image": true,
+  "hash": 3862958888,
+  "dlc": "Further Adventures in Finance and Felony"
+ },
+ {
+  "spawn": "xtreme",
+  "name": "X-treme",
+  "make": "Pfister",
+  "class": 7,
+  "image": true,
+  "hash": 2515968713,
+  "dlc": "A Safehouse in the Hills (build 3751)"
+ },
+ {
+  "spawn": "yosemite",
+  "name": "Yosemite",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 1871995513,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "yosemite1500",
+  "name": "Yosemite 1500",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 2398479240,
+  "dlc": "Bottom Dollar Bounties (build 3258)"
+ },
+ {
+  "spawn": "yosemite2",
+  "name": "Drift Yosemite",
+  "make": "Declasse",
+  "class": 4,
+  "image": true,
+  "hash": 1693751655,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "yosemite3",
+  "name": "Yosemite Rancher",
+  "make": "Declasse",
+  "class": 9,
+  "image": true,
+  "hash": 67753863,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "youga",
+  "name": "Youga",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 65402552,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "youga2",
+  "name": "Youga Classic",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 1026149675,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "youga3",
+  "name": "Youga Classic 4x4",
+  "make": "Bravado",
+  "class": 12,
+  "image": true,
+  "hash": 1802742206,
+  "dlc": "Los Santos Summer Special (build 2060)"
+ },
+ {
+  "spawn": "youga4",
+  "name": "Youga Custom",
+  "make": "Vapid",
+  "class": 12,
+  "image": true,
+  "hash": 1486521356,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "youga5",
+  "name": "Youga Custom",
+  "make": "Vapid",
+  "class": 12,
+  "image": true,
+  "hash": 2266063097,
+  "dlc": "Agents of Sabotage (build 3407)"
+ },
+ {
+  "spawn": "z190",
+  "name": "190z",
+  "make": "Karin",
+  "class": 5,
+  "image": true,
+  "hash": 838982985,
+  "dlc": "The Doomsday Heist"
+ },
+ {
+  "spawn": "zeno",
+  "name": "Zeno",
+  "make": "Overflod",
+  "class": 7,
+  "image": true,
+  "hash": 655665811,
+  "dlc": "The Contract (build 2545)"
+ },
+ {
+  "spawn": "zentorno",
+  "name": "Zentorno",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 2891838741,
+  "dlc": "The High Life"
+ },
+ {
+  "spawn": "zhaba",
+  "name": "Zhaba",
+  "make": "RUNE",
+  "class": 9,
+  "image": true,
+  "hash": 1284356689,
+  "dlc": "The Diamond Casino Heist (build 2060)"
+ },
+ {
+  "spawn": "zion",
+  "name": "Zion",
+  "make": "Ubermacht",
+  "class": 3,
+  "image": true,
+  "hash": 3172678083,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "zion2",
+  "name": "Zion Cabrio",
+  "make": "Ubermacht",
+  "class": 3,
+  "image": true,
+  "hash": 3101863448,
+  "dlc": "Base game"
+ },
+ {
+  "spawn": "zion3",
+  "name": "Zion Classic",
+  "make": "Ubermacht",
+  "class": 5,
+  "image": true,
+  "hash": 1862507111,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "zombiea",
+  "name": "Zombie Bobber",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 3285698347,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "zombieb",
+  "name": "Zombie Chopper",
+  "make": "Western Motorcycle Company",
+  "class": 8,
+  "image": true,
+  "hash": 3724934023,
+  "dlc": "Bikers"
+ },
+ {
+  "spawn": "zorrusso",
+  "name": "Zorrusso",
+  "make": "Pegassi",
+  "class": 7,
+  "image": true,
+  "hash": 3612858749,
+  "dlc": "The Diamond Casino &#x26; Resort (build 2060)"
+ },
+ {
+  "spawn": "zr350",
+  "name": "ZR350",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 2436313176,
+  "dlc": "Los Santos Tuners (build 2372)"
+ },
+ {
+  "spawn": "zr380",
+  "name": "Apocalypse ZR380",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 540101442,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "zr3802",
+  "name": "Future Shock ZR380",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 3188846534,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "zr3803",
+  "name": "Nightmare ZR380",
+  "make": "Annis",
+  "class": 6,
+  "image": true,
+  "hash": 2816263004,
+  "dlc": "Arena War (build 1604)"
+ },
+ {
+  "spawn": "ztype",
+  "name": "Z-Type",
+  "make": "Truffade",
+  "class": 5,
+  "image": true,
+  "hash": 758895617,
+  "dlc": "Base game"
+ }
+]

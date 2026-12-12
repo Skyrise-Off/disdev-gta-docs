@@ -1,0 +1,121 @@
+[
+ {
+  "slug": "hawk-and-little",
+  "name": "Hawk & Little",
+  "wiki": "Hawk & Little",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/49/H%26L-GTAO-Logo.png/revision/latest",
+  "vehicleBrand": null,
+  "desc": {
+   "en": "Arms maker: pistols, SMGs, bullpup rifles, grenades and launchers.",
+   "fr": "Fabricant d'armes : pistolets, mitraillettes, fusils bullpup, grenades et lanceurs."
+  },
+  "wikiWeapons": [
+   "Bullpup Rifle",
+   "Bullpup Rifle Mk II",
+   "Bullpup Shotgun",
+   "BZ Gas",
+   "Combat Pistol",
+   "Flare",
+   "Heavy Revolver",
+   "Heavy Revolver Mk II",
+   "Homing Launcher",
+   "Knife",
+   "Mini SMG",
+   "Pistol (HD Universe)",
+   "Pistol Mk II",
+   "SMG (HD Universe)",
+   "SMG Mk II",
+   "Tear Gas"
+  ],
+  "logoRatio": 1
+ },
+ {
+  "slug": "shrewsbury",
+  "name": "Shrewsbury",
+  "wiki": "Shrewsbury",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6f/Shrewsbury-GTAO-Logo.png/revision/latest",
+  "vehicleBrand": null,
+  "desc": {
+   "en": "Arms maker: assault rifles, shotguns, machine guns, rocket launchers.",
+   "fr": "Fabricant d'armes : fusils d'assaut, fusils à pompe, mitrailleuses, lance-roquettes."
+  },
+  "wikiWeapons": [
+   "Assault Rifle",
+   "Assault Rifle Mk II",
+   "Compact Rifle",
+   "Grenade Launcher",
+   "Heavy Shotgun",
+   "MG",
+   "Micro SMG (HD Universe)",
+   "Pump Shotgun",
+   "RPG (HD Universe)",
+   "Sawed-Off Shotgun",
+   "Sniper Rifle",
+   "SNS Pistol",
+   "SNS Pistol Mk II",
+   "Sweeper Shotgun"
+  ],
+  "logoRatio": 1
+ },
+ {
+  "slug": "vom-feuer",
+  "name": "Vom Feuer",
+  "wiki": "Vom Feuer",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/de/VomFeuer-GTAO-Logo.png/revision/latest",
+  "vehicleBrand": "vomfeuer",
+  "desc": {
+   "en": "Austrian arms maker: carbines, sniper rifles, shotguns, SMGs.",
+   "fr": "Fabricant d'armes autrichien : carabines, fusils de précision, fusils à pompe, mitraillettes."
+  },
+  "wikiWeapons": [
+   "Advanced Rifle",
+   "AP Pistol",
+   "Assault Shotgun",
+   "Assault SMG",
+   "Battle Rifle",
+   "Carbine Rifle",
+   "Carbine Rifle Mk II",
+   "Ceramic Pistol",
+   "Combat Shotgun",
+   "Compact Grenade Launcher",
+   "El Strickler",
+   "Flashlight",
+   "Heavy Rifle",
+   "Heavy Sniper",
+   "Heavy Sniper Mk II",
+   "Machete",
+   "Marksman Rifle",
+   "Marksman Rifle Mk II",
+   "Military Rifle",
+   "Pump Shotgun Mk II",
+   "Remote Sniper",
+   "Service Carbine",
+   "Snowball Launcher",
+   "Special Carbine",
+   "Special Carbine Mk II",
+   "Tactical SMG",
+   "Tec-9",
+   "Tec-9 (HD Universe)"
+  ],
+  "logoRatio": 1
+ },
+ {
+  "slug": "coil",
+  "name": "Coil",
+  "wiki": "Coil",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3f/Coil-GTAO-Logo.png/revision/latest",
+  "vehicleBrand": "coil",
+  "desc": {
+   "en": "Electric car maker that also makes electric and heavy weapons.",
+   "fr": "Constructeur de voitures électriques qui fabrique aussi des armes électriques et lourdes."
+  },
+  "wikiWeapons": [
+   "Combat PDW",
+   "Compact EMP Launcher",
+   "Minigun",
+   "Railgun",
+   "Stun Gun"
+  ],
+  "logoRatio": 1.778
+ }
+]

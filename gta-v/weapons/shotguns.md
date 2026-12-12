@@ -1,0 +1,26 @@
+---
+title: "Shotguns"
+parent: "Weapons"
+grand_parent: "GTA V"
+nav_order: 5
+lang: "en"
+generated: true
+---
+
+# Shotguns
+
+9 weapon(s), in alphabetical order. Each card shows the display name, hash, model, DLC, game group and the manufacturer when the GTA Wiki names one. Back to [weapons](index.md) · [manufacturers](manufacturers/index.md).
+
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="weapon_assaultshotgun"><img src="https://docs-backend.fivem.net/weapons/WEAPON_ASSAULTSHOTGUN.png" alt="Assault Shotgun" width="160" height="90" loading="lazy"><span class="vname">Assault Shotgun</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_ASSAULTSHOTGUN</code></dd><dt>Model</dt><dd><code>w_sg_assaultshotgun</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Group</dt><dd>Shotgun</dd><dt>Manufacturer</dt><dd><a href="manufacturers/vom-feuer.html">Vom Feuer</a></dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_bullpupshotgun"><img src="https://docs-backend.fivem.net/weapons/WEAPON_BULLPUPSHOTGUN.png" alt="Bullpup Shotgun" width="160" height="90" loading="lazy"><span class="vname">Bullpup Shotgun</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_BULLPUPSHOTGUN</code></dd><dt>Model</dt><dd><code>w_sg_bullpupshotgun</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Group</dt><dd>Shotgun</dd><dt>Manufacturer</dt><dd><a href="manufacturers/hawk-and-little.html">Hawk &amp; Little</a></dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_combatshotgun"><img src="https://docs-backend.fivem.net/weapons/WEAPON_COMBATSHOTGUN.png" alt="Combat Shotgun" width="160" height="90" loading="lazy"><span class="vname">Combat Shotgun</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_COMBATSHOTGUN</code></dd><dt>Model</dt><dd><code>w_sg_pumpshotgunh4</code></dd><dt>DLC</dt><dd>mpheist4</dd><dt>Group</dt><dd>Shotgun</dd><dt>Manufacturer</dt><dd><a href="manufacturers/vom-feuer.html">Vom Feuer</a></dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_dbshotgun"><img src="https://docs-backend.fivem.net/weapons/WEAPON_DBSHOTGUN.png" alt="Double Barrel Shotgun" width="160" height="90" loading="lazy"><span class="vname">Double Barrel Shotgun</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_DBSHOTGUN</code></dd><dt>Model</dt><dd><code>w_sg_doublebarrel</code></dd><dt>DLC</dt><dd>mplowrider2</dd><dt>Group</dt><dd>Shotgun</dd><dt>Manufacturer</dt><dd>Not named by the wiki</dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_heavyshotgun"><img src="https://docs-backend.fivem.net/weapons/WEAPON_HEAVYSHOTGUN.png" alt="Heavy Shotgun" width="160" height="90" loading="lazy"><span class="vname">Heavy Shotgun</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_HEAVYSHOTGUN</code></dd><dt>Model</dt><dd><code>w_sg_heavyshotgun</code></dd><dt>DLC</dt><dd>mplts</dd><dt>Group</dt><dd>Shotgun</dd><dt>Manufacturer</dt><dd><a href="manufacturers/shrewsbury.html">Shrewsbury</a></dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_pumpshotgun"><img src="https://docs-backend.fivem.net/weapons/WEAPON_PUMPSHOTGUN.png" alt="Pump Shotgun" width="160" height="90" loading="lazy"><span class="vname">Pump Shotgun</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_PUMPSHOTGUN</code></dd><dt>Model</dt><dd><code>w_sg_pumpshotgun</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Group</dt><dd>Shotgun</dd><dt>Manufacturer</dt><dd><a href="manufacturers/shrewsbury.html">Shrewsbury</a></dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_pumpshotgun_mk2"><img src="https://docs-backend.fivem.net/weapons/WEAPON_PUMPSHOTGUN_MK2.png" alt="Pump Shotgun Mk II" width="160" height="90" loading="lazy"><span class="vname">Pump Shotgun Mk II</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_PUMPSHOTGUN_MK2</code></dd><dt>Model</dt><dd><code>w_sg_pumpshotgunmk2</code></dd><dt>DLC</dt><dd>mpchristmas2017</dd><dt>Group</dt><dd>Shotgun</dd><dt>Manufacturer</dt><dd><a href="manufacturers/vom-feuer.html">Vom Feuer</a></dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_sawnoffshotgun"><img src="https://docs-backend.fivem.net/weapons/WEAPON_SAWNOFFSHOTGUN.png" alt="Sawed-Off Shotgun" width="160" height="90" loading="lazy"><span class="vname">Sawed-Off Shotgun</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_SAWNOFFSHOTGUN</code></dd><dt>Model</dt><dd><code>w_sg_sawnoff</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Group</dt><dd>Shotgun</dd><dt>Manufacturer</dt><dd><a href="manufacturers/shrewsbury.html">Shrewsbury</a></dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_autoshotgun"><img src="https://docs-backend.fivem.net/weapons/WEAPON_AUTOSHOTGUN.png" alt="Sweeper Shotgun" width="160" height="90" loading="lazy"><span class="vname">Sweeper Shotgun</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_AUTOSHOTGUN</code></dd><dt>Model</dt><dd><code>w_sg_sweeper</code></dd><dt>DLC</dt><dd>mpbiker</dd><dt>Group</dt><dd>Shotgun</dd><dt>Manufacturer</dt><dd><a href="manufacturers/shrewsbury.html">Shrewsbury</a></dd></dl></div>
+</div>
+
+Sources: [FiveM documentation, weapons](https://docs.fivem.net/docs/game-references/weapon-models/) (names, hashes, models, DLC, pictures; Rockstar Games); manufacturers: « Weapons manufactured by … » categories of the [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Consulted on 2026-12-12.

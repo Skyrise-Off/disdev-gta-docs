@@ -1,0 +1,369 @@
+// Builds the generated pages of the site, in every language of _config.yml.
+// Usage: node tools/build/build.js
+//
+// - Facts live in tools/build/data/*.json (game data, FiveM documentation, GTA Wiki facts).
+// - Texts live in tools/build/i18n/<lang>.js. Code names (classes, model names, hashes, DLC,
+//   weapon groups, file and anchor names) are never translated.
+// - The first language is written at the site root, the others under /<lang>/ with the same paths.
+// - Only files whose front matter has `generated: true` are overwritten. Hand-written pages are left alone.
+const fs = require('fs'), path = require('path');
+
+const ROOT = path.resolve(__dirname, '..', '..');
+const DATA = p => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', p), 'utf8'));
+const DATE = '2026-12-12'; // date the sources were consulted
+const LANGS = [...fs.readFileSync(path.join(ROOT, '_config.yml'), 'utf8').matchAll(/^\s+- code: (\w+)/gm)].map(m => m[1]);
+
+const vehicles = DATA('vehicles.json');
+const brands = DATA('brands.json');
+const others = DATA('other-brands.json');
+const weapons = DATA('weapons.json');
+const makers = DATA('weapon-manufacturers.json');
+
+// ---------- game constants (code names, English everywhere) ----------
+const CLASSES = ['Compacts', 'Sedans', 'SUVs', 'Coupes', 'Muscle', 'Sports Classics', 'Sports', 'Super', 'Motorcycles', 'Off-road', 'Industrial', 'Utility', 'Vans', 'Cycles', 'Boats', 'Helicopters', 'Planes', 'Service', 'Emergency', 'Military', 'Commercial', 'Trains', 'Open Wheel'];
+const CLASS_SLUG = CLASSES.map(c => c.toLowerCase().replace(/ /g, '-'));
+const CLASS_PIC = ['issi2', 'schafter2', 'baller', 'zion', 'dominator', 'ztype', 'elegy2', 'adder', 'bati', 'sandking', 'dump', 'tractor2', 'burrito', 'bmx', 'jetmax', 'maverick', 'luxor', 'bus', 'police', 'rhino', 'phantom', 'freight', 'openwheel1'];
+const KIND = c => [0, 1, 2, 3, 4, 5, 6, 7, 9, 22].includes(c) ? 'cars' : c === 8 ? 'motorcycles' : c === 13 ? 'bicycles' : c === 14 ? 'boats' : c === 15 ? 'helicopters' : c === 16 ? 'planes' : c === 21 ? 'trains' : 'utility';
+const KIND_ORDER = ['cars', 'motorcycles', 'bicycles', 'utility', 'boats', 'helicopters', 'planes', 'trains'];
+const WEAPON_CATS = [
+  ['melee', ['Melee', 'Unarmed'], 'WEAPON_BAT'],
+  ['pistols', ['Pistol', 'Stun gun'], 'WEAPON_PISTOL'],
+  ['smgs', ['SMG'], 'WEAPON_SMG'],
+  ['assault-rifles', ['Rifle'], 'WEAPON_CARBINERIFLE'],
+  ['shotguns', ['Shotgun'], 'WEAPON_PUMPSHOTGUN'],
+  ['sniper-rifles', ['Sniper'], 'WEAPON_HEAVYSNIPER'],
+  ['machine-guns', ['Machine gun'], 'WEAPON_COMBATMG'],
+  ['heavy', ['Heavy'], 'WEAPON_RPG'],
+  ['thrown', ['Thrown'], 'WEAPON_GRENADE'],
+  ['misc', ['Petrol can', 'Fire extinguisher', 'Hacking device', 'Metal detector'], 'WEAPON_PETROLCAN'],
+];
+const FIVEM_VEHICLE = s => `https://docs.fivem.net/vehicles/${s}.webp`;
+const ART = name => `/assets/images/cards/${name}.webp`;
+const wikiUrl = t => 'https://gta.fandom.com/wiki/' + encodeURI(t.replace(/ /g, '_'));
+const fileUrl = f => wikiUrl('File:' + f);
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const dlcLabel = d => !d ? '—' : d === 'core' ? 'Base game' : d;
+
+// Logo width (in % of a 16:9 frame) so that wide text logos and square badges look the same size:
+// every logo gets the same visual area, within the frame's limits.
+const logoWidth = ratio => {
+  if (!ratio) return 50;
+  let h = Math.min(Math.sqrt(40 / ratio), 6.3); // frame = 16 x 9 units, target area = 40 units²
+  const w = Math.min(ratio * h, 13.6);
+  return Math.round(w / 16 * 100);
+};
+const logoImg = (url, alt, ratio, size) => `<span class="dd-logo dd-logo--${size}"><img src="${url}" alt="${esc(alt)}" style="--logo-w: ${logoWidth(ratio)}%" loading="lazy"></span>`;
+
+// ---------- indexes ----------
+const brandByMake = Object.fromEntries(brands.filter(b => b.make).map(b => [b.make, b]));
+const bySpawn = Object.fromEntries(vehicles.map(v => [v.spawn, v]));
+const byName = (a, b) => a.name.localeCompare(b.name) || (a.spawn || a.hash).localeCompare(b.spawn || b.hash);
+const makerOf = {};
+for (const m of makers) for (const t of m.wikiWeapons) makerOf[t.replace(/ \(HD Universe\)$/, '')] = m;
+const weaponCat = w => WEAPON_CATS.find(c => c[1].includes(w.group));
+for (const w of weapons) if (!weaponCat(w)) throw new Error('no category for weapon group ' + w.group);
+
+// ---------- writing ----------
+let written = 0;
+function page(lang, rel, front, body) {
+  const file = path.join(ROOT, lang === LANGS[0] ? '' : lang, rel);
+  if (fs.existsSync(file) && !/^generated: true$/m.test(fs.readFileSync(file, 'utf8').split('\n---')[0])) return; // hand-written page
+  const fm = Object.entries({ ...front, lang, generated: true }).filter(([, v]) => v !== undefined).map(([k, v]) => {
+    if (k === 'cards') return 'cards:\n' + v.map(c => Object.entries(c).filter(([, x]) => x !== '' && x != null).map(([ck, cv], i) => (i ? '    ' : '  - ') + ck + ': ' + JSON.stringify(cv)).join('\n')).join('\n');
+    return `${k}: ${typeof v === 'string' ? JSON.stringify(v) : v}`;
+  }).join('\n');
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, `---\n${fm}\n---\n\n${body.trim()}\n`);
+  written++;
+}
+const link = (lang, p) => (lang === LANGS[0] ? '' : '/' + lang) + p; // site path for card urls
+const sourcesLine = t => `${t.words.consulted} ${DATE}.`;
+
+for (const lang of LANGS) {
+  const t = require(`./i18n/${lang}.js`);
+  const T = t.titles;
+  const n = (k, count) => t.count(count, t.words[k], t.words[k + 's']);
+  const kinds = list => KIND_ORDER.filter(k => list.some(v => KIND(v.class) === k));
+
+  // --- home and GTA V
+  page(lang, 'index.md', { title: T.home, nav_order: 1, permalink: link(lang, '/'), cards: [{ title: 'GTA V', url: link(lang, '/gta-v/'), image: ART('gta-v'), text: t.home.gtavText }] }, `
+# GTA Docs
+
+${t.home.intro}
+
+{% include cards.html items=page.cards %}
+
+${t.home.notice}
+
+${t.home.images}
+
+${t.home.contribute}
+`);
+  const C = t.gtav.cards;
+  page(lang, 'gta-v/index.md', { title: T.gtav, nav_order: 2, has_children: true, has_toc: false, cards: [
+    { title: T.vehicles, url: link(lang, '/gta-v/vehicles/'), image: ART('vehicles'), text: C.vehicles, badge: n('vehicle', vehicles.length) },
+    { title: T.places, url: link(lang, '/gta-v/places/'), image: ART('places'), text: C.places },
+    { title: T.weapons, url: link(lang, '/gta-v/weapons/'), image: ART('weapons'), text: C.weapons, badge: n('weapon', weapons.length) },
+    { title: T.characters, url: link(lang, '/gta-v/characters/'), image: ART('characters'), text: C.characters },
+    { title: T.companies, url: link(lang, '/gta-v/companies-and-brands/'), image: ART('companies'), text: C.companies },
+    { title: T.missions, url: link(lang, '/gta-v/missions-and-heists/'), image: ART('missions'), text: C.missions },
+    { title: T.natives, url: link(lang, '/gta-v/natives-and-data/'), image: ART('natives'), text: C.natives },
+  ] }, `
+# ${T.gtav}
+
+${t.gtav.intro}
+
+{% include cards.html items=page.cards %}
+`);
+
+  // --- stubs (written once, then hand-edited)
+  const stubs = [['places', T.places, 2], ['characters', T.characters, 4], ['companies-and-brands', T.companies, 5], ['missions-and-heists', T.missions, 6]];
+  const stubText = { places: t.stubs.places, characters: t.stubs.characters, 'companies-and-brands': t.stubs.companies, 'missions-and-heists': t.stubs.missions };
+  for (const [slug, title, order] of stubs) page(lang, `gta-v/${slug}/index.md`, { title, parent: T.gtav, nav_order: order }, `# ${title}\n\n${stubText[slug]}\n\n${t.stubs.todo}`);
+  page(lang, 'gta-v/natives-and-data/index.md', { title: T.natives, parent: T.gtav, nav_order: 7 }, `
+# ${T.natives}
+
+${t.stubs.natives}
+
+| ${t.stubs.nativesCols.join(' | ')} |
+|---|---|
+${t.stubs.nativesRows.map(r => `| ${r.join(' | ')} |`).join('\n')}
+`);
+
+  // --- vehicles
+  const gtavBrands = brands;
+  page(lang, 'gta-v/vehicles/index.md', { title: T.vehicles, parent: T.gtav, nav_order: 1, has_children: true, has_toc: false, cards: [
+    { title: T.catalogue, url: link(lang, '/gta-v/vehicles/catalogue/'), image: FIVEM_VEHICLE('zentorno'), text: t.vehicles.catalogueText(vehicles.length) },
+    { title: T.brands, url: link(lang, '/gta-v/vehicles/brands/'), image: brands.find(b => b.slug === 'pegassi').logo, fit: 'logo', logo_w: logoWidth(brands.find(b => b.slug === 'pegassi').logoRatio), text: t.vehicles.brandsText(gtavBrands.length) },
+    { title: T.classes, url: link(lang, '/gta-v/vehicles/classes.html'), image: FIVEM_VEHICLE('police'), text: t.vehicles.classesText(CLASSES.length) },
+  ] }, `
+# ${T.vehicles}
+
+{% include cards.html items=page.cards %}
+`);
+  page(lang, 'gta-v/vehicles/classes.md', { title: T.classes, parent: T.vehicles, grand_parent: T.gtav, nav_order: 3 }, `
+# ${T.classes}
+
+${t.classes.intro}
+
+| ${t.classes.head.join(' | ')} |
+|---|---|---|
+${CLASSES.map((c, i) => `| ${i} | [${c}](catalogue/${CLASS_SLUG[i]}.md) | ${vehicles.filter(v => v.class === i).length} |`).join('\n')}
+
+${sourcesLine(t)}
+`);
+
+  // catalogue: one page per class
+  page(lang, 'gta-v/vehicles/catalogue/index.md', { title: T.catalogue, parent: T.vehicles, grand_parent: T.gtav, nav_order: 1, has_children: true, has_toc: false,
+    cards: CLASSES.map((c, i) => ({ title: c, url: link(lang, `/gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.html`), image: FIVEM_VEHICLE(CLASS_PIC[i]), badge: n('vehicle', vehicles.filter(v => v.class === i).length) })) }, `
+# ${T.catalogue}
+
+${t.catalogue.intro(vehicles.length)}
+
+{% include cards.html items=page.cards %}
+
+${t.catalogue.noBrand(vehicles.filter(v => !v.make).length)}
+
+${t.catalogue.sources} ${sourcesLine(t)}
+`);
+  CLASSES.forEach((c, i) => {
+    const list = vehicles.filter(v => v.class === i).sort(byName);
+    const cards = list.map(v => {
+      const pic = v.image ? `<img src="${FIVEM_VEHICLE(v.spawn)}" alt="${esc(v.name)}" width="160" height="90" loading="lazy">` : `<span class="vnopic">${t.words.noImage}</span>`;
+      const b = brandByMake[v.make];
+      const brand = b ? `<a href="../brands/${b.slug}.html">${esc(b.name)}</a>` : t.words.noBrand;
+      return `<div class="vcard" id="${v.spawn}">${pic}<span class="vname">${esc(v.name)}</span><dl class="vfields"><dt>Model name</dt><dd><code>${v.spawn}</code></dd><dt>Hash</dt><dd><code>${v.hash}</code></dd><dt>DLC</dt><dd>${esc(dlcLabel(v.dlc))}</dd><dt>${t.words.brand}</dt><dd>${brand}</dd></dl></div>`;
+    });
+    page(lang, `gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.md`, { title: c, parent: T.catalogue, grand_parent: T.vehicles, nav_order: i + 1 }, `
+# ${c}
+
+${t.catalogue.classIntro(list.length, i)} ${t.catalogue.backLinks}
+
+<div class="vgrid">
+${cards.join('\n')}
+</div>
+
+${t.catalogue.sources} ${sourcesLine(t)}
+`);
+  });
+
+  // brands
+  const modelLink = (spawn, label) => { const v = bySpawn[spawn]; return `[${label || v.name}](../catalogue/${CLASS_SLUG[v.class]}.md#${spawn})`; };
+  const brandCards = brands.map(b => {
+    const list = vehicles.filter(v => v.make === b.make && b.make);
+    return { title: b.name, url: link(lang, `/gta-v/vehicles/brands/${b.slug}.html`), ...(b.logo ? { image: b.logo, fit: 'logo', logo_w: logoWidth(b.logoRatio) } : { emoji: b.name[0] }), text: kinds(list).map(k => t.kinds[k]).join(', ') || t.words.noModel, badge: list.length ? n('model', list.length) : '' };
+  });
+  const B = t.brands;
+  const pick = v => typeof v === 'object' ? v[lang] : v;
+  page(lang, 'gta-v/vehicles/brands/index.md', { title: T.brands, parent: T.vehicles, grand_parent: T.gtav, nav_order: 2, has_children: true, has_toc: false, cards: brandCards }, `
+# ${T.brands}
+
+${B.intro}
+
+## ${B.gtavHead(brands.length)}
+
+{% include cards.html items=page.cards size="small" %}
+
+${B.tableLink}
+
+${B.notes.map(x => '- ' + (typeof x === 'function' ? x(vehicles.filter(v => !v.make).length) : x)).join('\n')}
+
+## ${B.mentionedHead}
+
+${B.mentionedIntro}
+
+| ${B.mentionedCols.join(' | ')} |
+|---|---|---|
+${others.mentioned.map(o => `| ${o.name} | ${o.note[lang]} | [wiki](${o.wiki}) |`).join('\n')}
+
+## ${B.otherHead}
+
+${B.otherIntro}
+
+| ${B.otherCols.join(' | ')} |
+|---|---|---|---|
+${others.other.map(o => `| ${pick(o.name)} | ${pick(o.games)} | ${o.inspiration || '—'} | [wiki](${wikiUrl(o.wiki)}) |`).join('\n')}
+
+${B.otherNote}
+
+## ${t.words.sources}
+
+${B.sourcesList.map(x => '- ' + x).join('\n')}
+
+${sourcesLine(t)}
+`);
+  page(lang, 'gta-v/vehicles/brands/table.md', { title: T.brandsTable, parent: T.brands, grand_parent: T.vehicles, nav_order: 0 }, `
+# ${T.brandsTable}
+
+${B.tableIntro(brands.length)} ${sourcesLine(t)}
+
+| ${B.tableCols.join(' | ')} |
+|---|---|---|---|---|
+${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''} | [${b.name}](${b.slug}.md) | ${b.inspiration || '—'} | ${kinds(vehicles.filter(v => v.make === b.make && b.make)).map(k => t.kinds[k]).join(', ') || '—'} | [wiki](${wikiUrl(b.wiki)}) |`).join('\n')}
+`);
+  const Br = t.brand;
+  for (const b of brands) {
+    const list = vehicles.filter(v => v.make === b.make && b.make).sort(byName);
+    const notes = [];
+    if (b.wikiModels.length) notes.unshift(Br.wikiModels(b.wikiModels.map(m => modelLink(m.spawn, m.label)).join(', '), wikiUrl('Category:Vehicles manufactured by ' + b.wiki)));
+    if (b.slug === 'western' || b.slug === 'westerncompany') notes.push(Br.western('[Western Company](westerncompany.md)', '[Western Motorcycle Company](western.md)', ['maverick', 'cargobob', 'annihilator'].map(s => modelLink(s)).join(', ')));
+    if (b.slug === 'vomfeuer') notes.push(Br.vomfeuer);
+    if (b.slug === 'coil') notes.push(Br.coil);
+    if (b.slug === 'pedcycles') notes.push(Br.pedcycles);
+    notes.push(sourcesLine(t));
+    const models = list.length ? `${Br.modelsIntro(list.length)}
+
+${Br.imagesLine}
+
+| Image | Display name | Model name | Hash | DLC | Class |
+|---|---|---|---|---|---|
+${list.map(v => `| ${v.image ? `<img src="${FIVEM_VEHICLE(v.spawn)}" alt="${esc(v.name)}" width="160" loading="lazy">` : '—'} | ${modelLink(v.spawn)} | \`${v.spawn}\` | \`${v.hash}\` | ${dlcLabel(v.dlc)} | [${CLASSES[v.class]}](../catalogue/${CLASS_SLUG[v.class]}.md) |`).join('\n')}` : '';
+    page(lang, `gta-v/vehicles/brands/${b.slug}.md`, { title: b.name, parent: T.brands, grand_parent: T.vehicles }, `
+# ${b.name}
+
+${b.logo ? `${logoImg(b.logo, 'Logo ' + b.name, b.logoRatio, 'lg')}
+
+<small>${Br.logoSource}${lang === 'en' ? ':' : ' :'} [GTA Wiki](${fileUrl(b.logoFile)}) (Rockstar Games)</small>` : ''}
+
+${b.desc[lang]}
+
+| | |
+|---|---|
+| ${Br.info[0]} | [${b.wiki}](${wikiUrl(b.wiki)}) |
+| ${Br.info[1]} | ${b.games || '—'} |
+| ${Br.info[2]} | ${b.inspiration || '—'} |
+| ${Br.info[3]} | ${b.make ? '`' + (b.make.startsWith('Western') ? 'Western' : b.make) + '`' : Br.noData} |
+| ${Br.info[4]} | ${kinds(list).map(k => t.kinds[k]).join(', ') || '—'} |
+| ${Br.info[5]} | ${b.logoFile ? `[${b.logoFile}](${fileUrl(b.logoFile)})` : '—'} |
+
+## ${Br.modelsHead}
+
+${models}
+
+## ${t.words.notes}
+
+${notes.map(x => '- ' + x).join('\n')}
+`);
+  }
+
+  // --- weapons
+  const W = t.weapons;
+  const weaponAnchor = w => w.hash.toLowerCase();
+  const makerCards = makers.map(m => {
+    const count = weapons.filter(w => makerOf[w.name] === m).length;
+    return { title: m.name, url: link(lang, `/gta-v/weapons/manufacturers/${m.slug}.html`), image: m.logo, fit: 'logo', logo_w: logoWidth(m.logoRatio), text: m.desc[lang], badge: n('weapon', count) };
+  });
+  page(lang, 'gta-v/weapons/index.md', { title: T.weapons, parent: T.gtav, nav_order: 3, has_children: true, has_toc: false,
+    cards: WEAPON_CATS.map(([slug, groups, pic]) => ({ title: t.weaponCats[slug], url: link(lang, `/gta-v/weapons/${slug}.html`), image: weapons.find(w => w.hash === pic).img, fit: 'contain', text: groups.join(', '), badge: n('weapon', weapons.filter(w => groups.includes(w.group)).length) })) }, `
+# ${T.weapons}
+
+${W.intro(weapons.length)}
+
+{% include cards.html items=page.cards %}
+
+## ${W.manufacturersHead}
+
+{% include cards.html items=site.data.weapon_manufacturers_${lang} size="small" %}
+
+${W.directLink}
+
+${W.sources} ${sourcesLine(t)}
+`);
+  fs.mkdirSync(path.join(ROOT, '_data'), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, '_data', `weapon_manufacturers_${lang}.yml`), '# Generated by tools/build/build.js\n' + makerCards.map(c => Object.entries(c).filter(([, v]) => v !== '' && v != null).map(([k, v], i) => (i ? '  ' : '- ') + k + ': ' + JSON.stringify(v)).join('\n')).join('\n') + '\n');
+  WEAPON_CATS.forEach(([slug, groups], i) => {
+    const list = weapons.filter(w => groups.includes(w.group)).sort((a, b) => a.name.localeCompare(b.name) || a.hash.localeCompare(b.hash));
+    const cards = list.map(w => {
+      const m = makerOf[w.name];
+      const pic = w.img ? `<img src="${w.img}" alt="${esc(w.name)}" width="160" height="90" loading="lazy">` : `<span class="vnopic">${t.words.noImage}</span>`;
+      const maker = m ? `<a href="manufacturers/${m.slug}.html">${esc(m.name)}</a>` : t.words.unknownMaker;
+      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${pic}<span class="vname">${esc(w.name)}</span><dl class="vfields"><dt>Hash</dt><dd><code>${w.hash}</code></dd><dt>Model</dt><dd><code>${esc(w.model)}</code></dd><dt>DLC</dt><dd>${esc(dlcLabel(w.dlc))}</dd><dt>Group</dt><dd>${esc(w.group)}</dd><dt>${t.words.manufacturer}</dt><dd>${maker}</dd></dl></div>`;
+    });
+    page(lang, `gta-v/weapons/${slug}.md`, { title: t.weaponCats[slug], parent: T.weapons, grand_parent: T.gtav, nav_order: i + 1 }, `
+# ${t.weaponCats[slug]}
+
+${W.catIntro(list.length)} ${W.backLinks}
+
+<div class="vgrid">
+${cards.join('\n')}
+</div>
+
+${W.sources} ${sourcesLine(t)}
+`);
+  });
+  page(lang, 'gta-v/weapons/manufacturers/index.md', { title: T.manufacturers, parent: T.weapons, grand_parent: T.gtav, nav_order: 20, has_children: true, has_toc: false }, `
+# ${T.manufacturers}
+
+${W.manIntro}
+
+{% include cards.html items=site.data.weapon_manufacturers_${lang} %}
+
+${W.manOthers} ${sourcesLine(t)}
+`);
+  for (const m of makers) {
+    const list = weapons.filter(w => makerOf[w.name] === m).sort((a, b) => a.name.localeCompare(b.name));
+    const wikiOnly = m.wikiWeapons.map(x => x.replace(/ \(HD Universe\)$/, '')).filter(x => !weapons.some(w => w.name === x));
+    const vb = m.vehicleBrand ? brands.find(b => b.slug === m.vehicleBrand) : null;
+    page(lang, `gta-v/weapons/manufacturers/${m.slug}.md`, { title: W.manTitle(m.name), parent: T.manufacturers, grand_parent: T.weapons,
+      cards: list.map(w => ({ title: w.name, url: link(lang, `/gta-v/weapons/${weaponCat(w)[0]}.html#${weaponAnchor(w)}`), image: w.img, fit: 'contain', text: w.hash })) }, `
+# ${m.name}
+
+${logoImg(m.logo, 'Logo ' + m.name, m.logoRatio, 'lg')}
+
+<small>${t.brand.logoSource}${lang === 'en' ? ':' : ' :'} [GTA Wiki](${wikiUrl(m.wiki)}) (Rockstar Games)</small>
+
+${m.desc[lang]}${vb ? ` ${W.manSeeVehicle(m.name)}(../../vehicles/brands/${vb.slug}.md).` : ''}
+
+## ${W.manWeaponsHead(list.length)}
+
+{% include cards.html items=page.cards size="small" %}
+${wikiOnly.length ? '\n' + W.manWikiOnly(wikiOnly.join(', ')) + '\n' : ''}
+${t.words.sources}${lang === 'en' ? ':' : ' :'} [GTA Wiki, ${m.wiki}](${wikiUrl(m.wiki)}) ; [FiveM, weapons](https://docs.fivem.net/docs/game-references/weapon-models/). ${sourcesLine(t)}
+`);
+  }
+
+  // UI texts for the includes (search, footer, switcher)
+  fs.mkdirSync(path.join(ROOT, '_data', 'i18n'), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, '_data', 'i18n', `${lang}.yml`), '# Generated by tools/build/build.js\n' + Object.entries(t.ui).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n') + '\n');
+}
+console.log(`${written} pages written for ${LANGS.join(', ')}`);

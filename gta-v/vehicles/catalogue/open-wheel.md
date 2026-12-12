@@ -1,0 +1,21 @@
+---
+title: "Open Wheel"
+parent: "Vehicle catalogue"
+grand_parent: "Vehicles"
+nav_order: 23
+lang: "en"
+generated: true
+---
+
+# Open Wheel
+
+Game class #22: 4 vehicle(s), in alphabetical order. Back to the [catalogue](index.md) · [all brands](../brands/index.md).
+
+<div class="vgrid">
+<div class="vcard" id="openwheel1"><img src="https://docs.fivem.net/vehicles/openwheel1.webp" alt="BR8" width="160" height="90" loading="lazy"><span class="vname">BR8</span><dl class="vfields"><dt>Model name</dt><dd><code>openwheel1</code></dd><dt>Hash</dt><dd><code>1492612435</code></dd><dt>DLC</dt><dd>Los Santos Summer Special (build 2060)</dd><dt>Brand</dt><dd><a href="../brands/benefactor.html">Benefactor</a></dd></dl></div>
+<div class="vcard" id="openwheel2"><img src="https://docs.fivem.net/vehicles/openwheel2.webp" alt="DR1" width="160" height="90" loading="lazy"><span class="vname">DR1</span><dl class="vfields"><dt>Model name</dt><dd><code>openwheel2</code></dd><dt>Hash</dt><dd><code>1181339704</code></dd><dt>DLC</dt><dd>Los Santos Summer Special (build 2060)</dd><dt>Brand</dt><dd><a href="../brands/declasse.html">Declasse</a></dd></dl></div>
+<div class="vcard" id="formula"><img src="https://docs.fivem.net/vehicles/formula.webp" alt="PR4" width="160" height="90" loading="lazy"><span class="vname">PR4</span><dl class="vfields"><dt>Model name</dt><dd><code>formula</code></dd><dt>Hash</dt><dd><code>340154634</code></dd><dt>DLC</dt><dd>The Diamond Casino Heist (build 2060)</dd><dt>Brand</dt><dd><a href="../brands/progen.html">Progen</a></dd></dl></div>
+<div class="vcard" id="formula2"><img src="https://docs.fivem.net/vehicles/formula2.webp" alt="R88" width="160" height="90" loading="lazy"><span class="vname">R88</span><dl class="vfields"><dt>Model name</dt><dd><code>formula2</code></dd><dt>Hash</dt><dd><code>2334210311</code></dd><dt>DLC</dt><dd>The Diamond Casino Heist (build 2060)</dd><dt>Brand</dt><dd><a href="../brands/ocelot.html">Ocelot</a></dd></dl></div>
+</div>
+
+Sources: game vehicle list; display names, hashes, DLC and pictures from the [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Consulted on 2026-12-12.

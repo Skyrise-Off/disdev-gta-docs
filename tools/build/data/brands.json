@@ -1,0 +1,1068 @@
+[
+ {
+  "slug": "albany",
+  "name": "Albany",
+  "wiki": "Albany",
+  "make": "Albany",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Cadillac",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d1/Albany-GTAO-TextLogo.png/revision/latest?cb=20210827091242",
+  "logoFile": "Albany-GTAO-TextLogo.png",
+  "desc": {
+   "fr": "Constructeur américain connu pour ses berlines et SUV de luxe.",
+   "en": "American maker known for its luxury sedans and SUVs."
+  },
+  "wikiModels": [],
+  "logoRatio": 7.317
+ },
+ {
+  "slug": "annis",
+  "name": "Annis",
+  "wiki": "Annis",
+  "make": "Annis",
+  "games": "GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "Nissan, Mazda",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3c/Annis-Logo-GTAO.png/revision/latest?cb=20181211200139",
+  "logoFile": "Annis-Logo-GTAO.png",
+  "desc": {
+   "fr": "Constructeur japonais : coupés sportifs et berlines du quotidien.",
+   "en": "Japanese maker of sport coupes and everyday sedans."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "benefactor",
+  "name": "Benefactor",
+  "wiki": "Benefactor",
+  "make": "Benefactor",
+  "games": "GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "Mercedes-Benz",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/4a/Benefactor-GTAO-TextLogo.png/revision/latest?cb=20210827091308",
+  "logoFile": "Benefactor-GTAO-TextLogo.png",
+  "desc": {
+   "fr": "Constructeur allemand haut de gamme : berlines, SUV, sportives et supersportives.",
+   "en": "German premium maker: sedans, SUVs, sports cars and supercars."
+  },
+  "wikiModels": [],
+  "logoRatio": 5.203
+ },
+ {
+  "slug": "bf",
+  "name": "Bürgerfahrzeug (BF)",
+  "wiki": "Bürgerfahrzeug",
+  "make": "BF",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Volkswagen",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b9/BF-Logo-GTAO.png/revision/latest?cb=20181211200428",
+  "logoFile": "BF-Logo-GTAO.png",
+  "desc": {
+   "fr": "Constructeur allemand de véhicules populaires, anciens et tout-terrain. Nom affiché en jeu : BF.",
+   "en": "German maker of popular, vintage and off-road vehicles. Shown in game as BF."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "bollokan",
+  "name": "Bollokan",
+  "wiki": "Bollokan",
+  "make": "Bollokan",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Hyundai",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b7/Bollokan-GTAO-Logo.png/revision/latest?cb=20181211202513",
+  "logoFile": "Bollokan-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur sud-coréen de voitures courantes.",
+   "en": "South Korean maker of everyday cars."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.28
+ },
+ {
+  "slug": "bravado",
+  "name": "Bravado",
+  "wiki": "Bravado",
+  "make": "Bravado",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Dodge",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/ee/Bravado-GTAO-TextLogo.png/revision/latest?cb=20210827091327",
+  "logoFile": "Bravado-GTAO-TextLogo.png",
+  "desc": {
+   "fr": "Constructeur américain : pick-up, muscle cars, sportives, vans et véhicules de police.",
+   "en": "American maker: pickups, muscle cars, sports cars, vans and police vehicles."
+  },
+  "wikiModels": [],
+  "logoRatio": 4.545
+ },
+ {
+  "slug": "brute",
+  "name": "Brute",
+  "wiki": "Brute (HD Universe)",
+  "make": "Brute",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "GMC",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3c/Brute-Preview-GTAO-Logo.png/revision/latest?cb=20180802001707",
+  "logoFile": "Brute-Preview-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain de camions, vans de livraison, bus et engins.",
+   "en": "American maker of trucks, delivery vans, buses and machinery."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "buckingham",
+  "name": "Buckingham",
+  "wiki": "Buckingham",
+  "make": "Buckingham",
+  "games": "GTA V, GTA Online, GTA VI",
+  "inspiration": "Learjet, Bell, Airbus Helicopters",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/ee/Buckingham-GTAO-TextLogo.png/revision/latest?cb=20210827091343",
+  "logoFile": "Buckingham-GTAO-TextLogo.png",
+  "desc": {
+   "fr": "Constructeur aéronautique : avions et hélicoptères civils et militaires.",
+   "en": "Aircraft maker: civilian and military planes and helicopters."
+  },
+  "wikiModels": [],
+  "logoRatio": 6.883
+ },
+ {
+  "slug": "canis",
+  "name": "Canis",
+  "wiki": "Canis",
+  "make": "Canis",
+  "games": "GTA V, GTA Online, GTA VI",
+  "inspiration": "Jeep",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/ad/Canis-GTAO-Logo.png/revision/latest?cb=20180728205935",
+  "logoFile": "Canis-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain de 4x4 et de véhicules tout-terrain.",
+   "en": "American maker of 4x4s and off-road vehicles."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.037
+ },
+ {
+  "slug": "chariot",
+  "name": "Chariot",
+  "wiki": "Chariot",
+  "make": "Chariot",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Federal, Eagle Coach",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/70/Chariot-Logo-GTAO.png/revision/latest?cb=20181211193553",
+  "logoFile": "Chariot-Logo-GTAO.png",
+  "desc": {
+   "fr": "Carrossier de corbillards (un seul modèle).",
+   "en": "Hearse coachbuilder (a single model)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "cheval",
+  "name": "Cheval",
+  "wiki": "Cheval",
+  "make": "Cheval",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Holden",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/bc/Cheval-Logo-Badge-GTAO.png/revision/latest?cb=20181211210651",
+  "logoFile": "Cheval-Logo-Badge-GTAO.png",
+  "desc": {
+   "fr": "Constructeur de berlines, pick-up et sportives.",
+   "en": "Maker of sedans, pickups and sports cars."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.108
+ },
+ {
+  "slug": "classique",
+  "name": "Classique",
+  "wiki": "Classique",
+  "make": "Classique",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA Online, GTA VI",
+  "inspiration": "Oldsmobile",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/98/Classique-GTAO-TextLogo.svg/revision/latest?cb=20210922083253",
+  "logoFile": "Classique-GTAO-TextLogo.svg",
+  "desc": {
+   "fr": "Constructeur américain de coupés anciens (GTA Online).",
+   "en": "American maker of vintage coupes (GTA Online)."
+  },
+  "wikiModels": [],
+  "logoRatio": 3.704
+ },
+ {
+  "slug": "coil",
+  "name": "Coil",
+  "wiki": "Coil",
+  "make": "Coil",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Tesla, Rimac",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3f/Coil-GTAO-Logo.png/revision/latest?cb=20240514201608",
+  "logoFile": "Coil-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain de voitures électriques ; la marque fabrique aussi des armes dans l'univers du jeu.",
+   "en": "American maker of electric cars; the brand also makes weapons in the game world."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.778
+ },
+ {
+  "slug": "declasse",
+  "name": "Declasse",
+  "wiki": "Declasse",
+  "make": "Declasse",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Chevrolet",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/ec/Declasse-Logo-GTAO.png/revision/latest?cb=20181211202722",
+  "logoFile": "Declasse-Logo-GTAO.png",
+  "desc": {
+   "fr": "Constructeur américain généraliste : berlines, muscle cars, pick-up, vans, véhicules de service.",
+   "en": "American mass-market maker: sedans, muscle cars, pickups, vans, service vehicles."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "dewbauchee",
+  "name": "Dewbauchee",
+  "wiki": "Dewbauchee",
+  "make": "Dewbauchee",
+  "games": "GTA IV, Episodes from Liberty City, GTA V, GTA Online",
+  "inspiration": "Aston Martin",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/4d/Dewbauchee-GTAO-Logo.png/revision/latest?cb=20200517191224",
+  "logoFile": "Dewbauchee-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur britannique de GT de luxe et de supersportives.",
+   "en": "British maker of luxury GTs and supercars."
+  },
+  "wikiModels": [],
+  "logoRatio": 3.009
+ },
+ {
+  "slug": "dinka",
+  "name": "Dinka",
+  "wiki": "Dinka",
+  "make": "Dinka",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Honda",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e5/Dinka-GTAO-Logo.svg/revision/latest?cb=20200220175539",
+  "logoFile": "Dinka-GTAO-Logo.svg",
+  "desc": {
+   "fr": "Constructeur japonais très varié : voitures, motos, bateaux, quads.",
+   "en": "Japanese maker with a wide range: cars, motorcycles, boats, quads."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.04
+ },
+ {
+  "slug": "dundreary",
+  "name": "Dundreary",
+  "wiki": "Dundreary",
+  "make": "Dundreary",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Lincoln, Mercury",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/9d/Dundreary-GTAO-Logo.png/revision/latest?cb=20200815145011",
+  "logoFile": "Dundreary-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain de berlines, coupés et SUV de luxe.",
+   "en": "American maker of luxury sedans, coupes and SUVs."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "eberhard",
+  "name": "Eberhard",
+  "wiki": "Eberhard",
+  "make": "Eberhard",
+  "games": "GTA Online",
+  "inspiration": "Lockheed Martin",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/4b/Eberhard-GTAO-LogoOnWhite.png/revision/latest?cb=20241210132905",
+  "logoFile": "Eberhard-GTAO-LogoOnWhite.png",
+  "desc": {
+   "fr": "Constructeur aéronautique et d'armement (GTA Online, 2024).",
+   "en": "Aircraft and arms maker (GTA Online, 2024)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.851
+ },
+ {
+  "slug": "emperor",
+  "name": "Emperor",
+  "wiki": "Emperor (manufacturer)",
+  "make": "Emperor",
+  "games": "GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "Lexus",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/16/Emperor-GTAO-Logo.png/revision/latest?cb=20200419073336",
+  "logoFile": "Emperor-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur japonais de voitures de luxe et sportives.",
+   "en": "Japanese maker of luxury and sport cars."
+  },
+  "wikiModels": [],
+  "logoRatio": 0.97
+ },
+ {
+  "slug": "enus",
+  "name": "Enus",
+  "wiki": "Enus",
+  "make": "Enus",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Bentley, Rolls-Royce, Maybach",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1f/Enus-GTAO-Logo.png/revision/latest?cb=20200515065839",
+  "logoFile": "Enus-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur britannique de berlines et SUV de très grand luxe.",
+   "en": "British maker of ultra-luxury sedans and SUVs."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.856
+ },
+ {
+  "slug": "fathom",
+  "name": "Fathom",
+  "wiki": "Fathom",
+  "make": "Fathom",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Infiniti",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/ae/Fathom-GTAO-Logo.png/revision/latest?cb=20181211201002",
+  "logoFile": "Fathom-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur japonais de SUV et coupés haut de gamme.",
+   "en": "Japanese maker of premium SUVs and coupes."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.724
+ },
+ {
+  "slug": "gallivanter",
+  "name": "Gallivanter",
+  "wiki": "Gallivanter",
+  "make": "Gallivanter",
+  "games": "GTA V, GTA Online, GTA VI",
+  "inspiration": "Land Rover",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d1/Gallivanter-GTAO-Logo.png/revision/latest?cb=20200418195300",
+  "logoFile": "Gallivanter-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur britannique de SUV de luxe.",
+   "en": "British maker of luxury SUVs."
+  },
+  "wikiModels": [],
+  "logoRatio": 18.296
+ },
+ {
+  "slug": "grotti",
+  "name": "Grotti",
+  "wiki": "Grotti (HD Universe)",
+  "make": "Grotti",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Ferrari, Fiat",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/35/Grotti-GTAV-Logo.png/revision/latest?cb=20181212075006",
+  "logoFile": "Grotti-GTAV-Logo.png",
+  "desc": {
+   "fr": "Constructeur italien de sportives, supersportives et hypercars.",
+   "en": "Italian maker of sports cars, supercars and hypercars."
+  },
+  "wikiModels": [],
+  "logoRatio": 0.791
+ },
+ {
+  "slug": "hvy",
+  "name": "HVY",
+  "wiki": "HVY",
+  "make": "HVY",
+  "games": "GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "Oshkosh, CAT",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/41/HVY-GTAO-Logo.png/revision/latest?cb=20200311144627",
+  "logoFile": "HVY-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain de camions lourds, d'engins de chantier et de véhicules militaires.",
+   "en": "American maker of heavy trucks, construction machinery and military vehicles."
+  },
+  "wikiModels": [],
+  "logoRatio": 2.224
+ },
+ {
+  "slug": "hijak",
+  "name": "Hijak",
+  "wiki": "Hijak",
+  "make": "Hijak",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Fisker",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/49/Hijak-GTAV-AutoCompanyName.png/revision/latest?cb=20181211193319",
+  "logoFile": "Hijak-GTAV-AutoCompanyName.png",
+  "desc": {
+   "fr": "Constructeur américain de coupés et sportives.",
+   "en": "American maker of coupes and sports cars."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "imponte",
+  "name": "Imponte",
+  "wiki": "Imponte (HD Universe)",
+  "make": "Imponte",
+  "games": "GTA IV, Chinatown Wars, Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "Pontiac",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/78/Imponte-GTAO-Logo.png/revision/latest?cb=20200421082256",
+  "logoFile": "Imponte-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain de muscle cars classiques.",
+   "en": "American maker of classic muscle cars."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.024
+ },
+ {
+  "slug": "invetero",
+  "name": "Invetero",
+  "wiki": "Invetero",
+  "make": "Invetero",
+  "games": "GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "Corvette",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3c/Invetero-GTAO-Logo.png/revision/latest?cb=20200815154640",
+  "logoFile": "Invetero-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain de coupés sportifs (gamme Coquette).",
+   "en": "American maker of sport coupes (Coquette line)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.898
+ },
+ {
+  "slug": "jacksheepe",
+  "name": "Jack Sheepe",
+  "wiki": "Jack Sheepe",
+  "make": "",
+  "games": "GTA V, GTA Online",
+  "inspiration": "John Deere",
+  "logo": "",
+  "logoFile": "",
+  "desc": {
+   "fr": "Fabricant de matériel agricole (tondeuse, tracteur).",
+   "en": "Farm machinery maker (lawn mower, tractor)."
+  },
+  "wikiModels": [
+   {
+    "label": "Fieldmaster",
+    "spawn": "tractor2"
+   },
+   {
+    "label": "Mower",
+    "spawn": "mower"
+   }
+  ]
+ },
+ {
+  "slug": "jobuilt",
+  "name": "JoBuilt",
+  "wiki": "Jobuilt",
+  "make": "JoBuilt",
+  "games": "GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online, GTA VI",
+  "inspiration": "Peterbilt",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1b/JoBuilt-GTAO-Logo.png/revision/latest?cb=20200517173318",
+  "logoFile": "JoBuilt-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain de camions lourds et d'avions civils et militaires.",
+   "en": "American maker of heavy trucks and civilian and military aircraft."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.845
+ },
+ {
+  "slug": "karin",
+  "name": "Karin",
+  "wiki": "Karin",
+  "make": "Karin",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Toyota, Subaru",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/75/Karin-GTAO-Logo.png/revision/latest?cb=20200418190955",
+  "logoFile": "Karin-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur japonais généraliste : berlines, SUV, coupés sportifs, pick-up.",
+   "en": "Japanese mass-market maker: sedans, SUVs, sport coupes, pickups."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.002
+ },
+ {
+  "slug": "kraken",
+  "name": "Kraken",
+  "wiki": "Kraken (manufacturer)",
+  "make": "Kraken",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Triton Submarines",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1b/Kraken-Preview-GTAO-Logo.png/revision/latest?cb=20180804123054",
+  "logoFile": "Kraken-Preview-GTAO-Logo.png",
+  "desc": {
+   "fr": "Fabricant de sous-marins de poche.",
+   "en": "Maker of small submarines."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "lampadati",
+  "name": "Lampadati",
+  "wiki": "Lampadati",
+  "make": "Lampadati",
+  "games": "GTA V, GTA Online, GTA VI",
+  "inspiration": "Maserati, Alfa Romeo, Lancia, De Tomaso",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/69/Lampadati-GTAO-Logo2.png/revision/latest?cb=20200204200019",
+  "logoFile": "Lampadati-GTAO-Logo2.png",
+  "desc": {
+   "fr": "Constructeur italien de berlines, coupés et SUV de luxe.",
+   "en": "Italian maker of luxury sedans, coupes and SUVs."
+  },
+  "wikiModels": [],
+  "logoRatio": 3.306
+ },
+ {
+  "slug": "lcc",
+  "name": "Liberty City Cycles (LCC)",
+  "wiki": "Liberty City Cycles",
+  "make": "LCC",
+  "games": "Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "West Coast Choppers",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/5f/Logo2-IV-LCC.png/revision/latest?cb=20130616145923",
+  "logoFile": "Logo2-IV-LCC.png",
+  "desc": {
+   "fr": "Fabricant de motos de type chopper, basé à Liberty City. Nom affiché en jeu : LCC.",
+   "en": "Chopper motorcycle maker based in Liberty City. Shown in game as LCC."
+  },
+  "wikiModels": [],
+  "logoRatio": 0.99
+ },
+ {
+  "slug": "maibatsu",
+  "name": "Maibatsu",
+  "wiki": "Maibatsu Corporation (HD Universe)",
+  "make": "Maibatsu",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Mitsubishi",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b0/Maibatsu-GTAV-Logo.png/revision/latest?cb=20180722191815",
+  "logoFile": "Maibatsu-GTAV-Logo.png",
+  "desc": {
+   "fr": "Groupe japonais : voitures, motos, camions et hélicoptères.",
+   "en": "Japanese group: cars, motorcycles, trucks and helicopters."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.563
+ },
+ {
+  "slug": "mammoth",
+  "name": "Mammoth",
+  "wiki": "Mammoth",
+  "make": "Mammoth",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Hummer, AM General",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/dd/Mammoth-GTAO-Logo.png/revision/latest?cb=20260930174133",
+  "logoFile": "Mammoth-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain de gros SUV (gamme Patriot) et d'avions, surtout militaires.",
+   "en": "American maker of large SUVs (Patriot line) and mostly military aircraft."
+  },
+  "wikiModels": [],
+  "logoRatio": 5.207
+ },
+ {
+  "slug": "maxwell",
+  "name": "Maxwell",
+  "wiki": "Maxwell",
+  "make": "Maxwell",
+  "games": "GTA Online",
+  "inspiration": "Vauxhall, Opel, Ariel",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c0/Maxwell-GTAO-BadgeLogo.png/revision/latest?cb=20191212163154",
+  "logoFile": "Maxwell-GTAO-BadgeLogo.png",
+  "desc": {
+   "fr": "Constructeur britannique de petites voitures et de buggys (GTA Online).",
+   "en": "British maker of small cars and buggies (GTA Online)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "mtl",
+  "name": "MTL",
+  "wiki": "MTL",
+  "make": "MTL",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Mack Trucks",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6f/Logo-IV-MTL.png/revision/latest?cb=20220518142213",
+  "logoFile": "Logo-IV-MTL.png",
+  "desc": {
+   "fr": "Constructeur américain de camions lourds et d'engins.",
+   "en": "American maker of heavy trucks and machinery."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.776
+ },
+ {
+  "slug": "nagasaki",
+  "name": "Nagasaki",
+  "wiki": "Nagasaki",
+  "make": "Nagasaki",
+  "games": "GTA V, GTA Online, GTA VI",
+  "inspiration": "Kawasaki, Yamaha",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/98/Nagasaki-GTAO-Logo.svg/revision/latest?cb=20200305161334",
+  "logoFile": "Nagasaki-GTAO-Logo.svg",
+  "desc": {
+   "fr": "Groupe japonais : motos, quads, bateaux et aéronefs.",
+   "en": "Japanese group: motorcycles, quads, boats and aircraft."
+  },
+  "wikiModels": [],
+  "logoRatio": 3.125
+ },
+ {
+  "slug": "obey",
+  "name": "Obey",
+  "wiki": "Obey",
+  "make": "Obey",
+  "games": "GTA V, GTA Online, GTA VI",
+  "inspiration": "Audi",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/38/Obey-Logo-Badge-GTAO.png/revision/latest?cb=20181212073804",
+  "logoFile": "Obey-Logo-Badge-GTAO.png",
+  "desc": {
+   "fr": "Constructeur allemand de berlines et SUV haut de gamme.",
+   "en": "German maker of premium sedans and SUVs."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.712
+ },
+ {
+  "slug": "ocelot",
+  "name": "Ocelot",
+  "wiki": "Ocelot",
+  "make": "Ocelot",
+  "games": "The Ballad of Gay Tony, GTA V, GTA Online, GTA VI",
+  "inspiration": "Jaguar, Lotus",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/76/Ocelot-GTAO-Logo.png/revision/latest?cb=20200418172823",
+  "logoFile": "Ocelot-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur britannique de coupés sportifs et de supersportives.",
+   "en": "British maker of sport coupes and supercars."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "overflod",
+  "name": "Överflöd",
+  "wiki": "Överflöd",
+  "make": "Overflod",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Koenigsegg",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/59/Overflod-Logo-GTAO.png/revision/latest?cb=20181212081523",
+  "logoFile": "Overflod-Logo-GTAO.png",
+  "desc": {
+   "fr": "Constructeur suédois de supersportives et d'hypercars. Nom affiché en jeu : Overflod.",
+   "en": "Swedish maker of supercars and hypercars. Shown in game as Overflod."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "pedcycles",
+  "name": "PED Cycles",
+  "wiki": "PED Cycles",
+  "make": "",
+  "games": "GTA V, GTA Online",
+  "inspiration": "BMC Switzerland",
+  "logo": "",
+  "logoFile": "",
+  "desc": {
+   "fr": "Fabricant de vélos (marque beta selon le wiki, citée dans les données des courses).",
+   "en": "Bicycle maker (a beta brand according to the wiki, named in the race data)."
+  },
+  "wikiModels": [
+   {
+    "label": "BMX",
+    "spawn": "bmx"
+   },
+   {
+    "label": "Cruiser",
+    "spawn": "cruiser"
+   },
+   {
+    "label": "Scorcher",
+    "spawn": "scorcher"
+   }
+  ]
+ },
+ {
+  "slug": "pegassi",
+  "name": "Pegassi",
+  "wiki": "Pegassi",
+  "make": "Pegassi",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Lamborghini, Ducati, Pagani",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/42/Pegassi-GTAO-Logo.png/revision/latest?cb=20200519135219",
+  "logoFile": "Pegassi-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur italien de sportives, supersportives et motos.",
+   "en": "Italian maker of sports cars, supercars and motorcycles."
+  },
+  "wikiModels": [],
+  "logoRatio": 0.793
+ },
+ {
+  "slug": "penaud",
+  "name": "Penaud",
+  "wiki": "Penaud",
+  "make": "Penaud",
+  "games": "GTA Online",
+  "inspiration": "Renault",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1f/Penaud-GTAO-Logo.png/revision/latest?cb=20230613180036",
+  "logoFile": "Penaud-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur français, connu pour une petite voiture électrique (GTA Online).",
+   "en": "French maker, known for a small electric car (GTA Online)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.57
+ },
+ {
+  "slug": "pfister",
+  "name": "Pfister",
+  "wiki": "Pfister (HD Universe)",
+  "make": "Pfister",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Porsche",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/88/Pfister-GTAO-Logo.png/revision/latest?cb=20200205075100",
+  "logoFile": "Pfister-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur allemand de coupés sportifs (gamme Comet) et de SUV.",
+   "en": "German maker of sport coupes (Comet line) and SUVs."
+  },
+  "wikiModels": [],
+  "logoRatio": 0.935
+ },
+ {
+  "slug": "principe",
+  "name": "Principe",
+  "wiki": "Principe",
+  "make": "Principe",
+  "games": "GTA V, GTA Online, GTA VI",
+  "inspiration": "Ducati, Piaggio",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/77/Principe-GTAO-Logo.png/revision/latest?cb=20200418181722",
+  "logoFile": "Principe-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur italien de motos et de scooters.",
+   "en": "Italian maker of motorcycles and scooters."
+  },
+  "wikiModels": [],
+  "logoRatio": 5.685
+ },
+ {
+  "slug": "progen",
+  "name": "Progen",
+  "wiki": "Progen",
+  "make": "Progen",
+  "games": "GTA V, GTA Online",
+  "inspiration": "McLaren",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/9b/Progen-GTAO-Logo.png/revision/latest?cb=20200418161843",
+  "logoFile": "Progen-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur britannique de supersportives orientées circuit.",
+   "en": "British maker of track-focused supercars."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.592
+ },
+ {
+  "slug": "rune",
+  "name": "RUNE",
+  "wiki": "RUNE",
+  "make": "RUNE",
+  "games": "GTA Online",
+  "inspiration": "Lada, Sherp",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/30/RUNE-GTAO-Logo.png/revision/latest?cb=20200519135031",
+  "logoFile": "RUNE-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur russe : voitures bon marché, véhicules spéciaux, sous-marin militaire (GTA Online).",
+   "en": "Russian maker: cheap cars, special vehicles, a military submarine (GTA Online)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "schyster",
+  "name": "Schyster",
+  "wiki": "Schyster",
+  "make": "Schyster",
+  "games": "GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "Chrysler, AMC",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c2/Logo-IV-Schyster.png/revision/latest?cb=20181212080815",
+  "logoFile": "Logo-IV-Schyster.png",
+  "desc": {
+   "fr": "Constructeur américain de véhicules de milieu de gamme.",
+   "en": "American maker of mid-range vehicles."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "shitzu",
+  "name": "Shitzu",
+  "wiki": "Shitzu",
+  "make": "Shitzu",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Suzuki",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/49/Logo-IV-Shitzu.png/revision/latest?cb=20181212074216",
+  "logoFile": "Logo-IV-Shitzu.png",
+  "desc": {
+   "fr": "Groupe japonais : motos sportives et engins nautiques.",
+   "en": "Japanese group: sport bikes and watercraft."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "speedophile",
+  "name": "Speedophile",
+  "wiki": "Speedophile",
+  "make": "Speedophile",
+  "games": "GTA V, GTA Online, GTA VI",
+  "inspiration": "Sea-Doo",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/45/Speedophile-Preview-GTAO-Logo.png/revision/latest?cb=20180802004136",
+  "logoFile": "Speedophile-Preview-GTAO-Logo.png",
+  "desc": {
+   "fr": "Fabricant de jet-skis (gamme Seashark).",
+   "en": "Jet ski maker (Seashark line)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "stanley",
+  "name": "Stanley",
+  "wiki": "Stanley",
+  "make": "Stanley",
+  "games": "GTA V, GTA Online",
+  "inspiration": "John Deere, Fordson",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/69/Logo-stanley.png/revision/latest?cb=20150314235816",
+  "logoFile": "Logo-stanley.png",
+  "desc": {
+   "fr": "Fabricant américain de tracteurs.",
+   "en": "American tractor maker."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "steelhorse",
+  "name": "Steel Horse",
+  "wiki": "Steel Horse",
+  "make": "",
+  "games": "GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online",
+  "inspiration": "American IronHorse",
+  "logo": "",
+  "logoFile": "",
+  "desc": {
+   "fr": "Fabricant américain de motos chopper ; aucun logo visible sur ses modèles selon le wiki.",
+   "en": "American chopper maker; no logo is visible on its models according to the wiki."
+  },
+  "wikiModels": [
+   {
+    "label": "Hexer",
+    "spawn": "hexer"
+   },
+   {
+    "label": "Zombie",
+    "spawn": "zombiea"
+   }
+  ]
+ },
+ {
+  "slug": "toundra",
+  "name": "Toundra",
+  "wiki": "Toundra",
+  "make": "Toundra",
+  "games": "GTA Online",
+  "inspiration": "Alpine",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c5/Toundra-GTAO-Logo.png/revision/latest?cb=20221214171743",
+  "logoFile": "Toundra-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur français de coupés sportifs (GTA Online).",
+   "en": "French maker of sport coupes (GTA Online)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "truffade",
+  "name": "Truffade",
+  "wiki": "Truffade",
+  "make": "Truffade",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Bugatti",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/48/Truffade-Logo-GTAO.png/revision/latest?cb=20181211210150",
+  "logoFile": "Truffade-Logo-GTAO.png",
+  "desc": {
+   "fr": "Constructeur français de supersportives de luxe.",
+   "en": "French maker of luxury supercars."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.803
+ },
+ {
+  "slug": "ubermacht",
+  "name": "Übermacht",
+  "wiki": "Übermacht",
+  "make": "Ubermacht",
+  "games": "GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "BMW",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/9a/Ubermacht-Logo-2013.png/revision/latest?cb=20210617133101",
+  "logoFile": "Ubermacht-Logo-2013.png",
+  "desc": {
+   "fr": "Constructeur allemand de berlines, SUV et coupés sportifs haut de gamme. Nom affiché en jeu : Ubermacht.",
+   "en": "German maker of premium sedans, SUVs and sport coupes. Shown in game as Ubermacht."
+  },
+  "wikiModels": [],
+  "logoRatio": 0.855
+ },
+ {
+  "slug": "vapid",
+  "name": "Vapid",
+  "wiki": "Vapid",
+  "make": "Vapid",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Ford",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/33/Vapid-GTAO-Logo.png/revision/latest?cb=20200204100805",
+  "logoFile": "Vapid-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain généraliste : voitures, pick-up, vans, camions, véhicules de service.",
+   "en": "American mass-market maker: cars, pickups, vans, trucks, service vehicles."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.848
+ },
+ {
+  "slug": "vomfeuer",
+  "name": "Vom Feuer",
+  "wiki": "Vom Feuer",
+  "make": "Vom Feuer",
+  "games": "GTA V, GTA Online",
+  "inspiration": "",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/f3/VomFeuer-GTAO-TextLogo.png/revision/latest?cb=20210827091432",
+  "logoFile": "VomFeuer-GTAO-TextLogo.png",
+  "desc": {
+   "fr": "Fabricant d'armes autrichien ; n'apparaît comme marque que sur une remorque militaire dans les données.",
+   "en": "Austrian arms maker; appears as a vehicle brand only on a military trailer in the game data."
+  },
+  "wikiModels": [],
+  "logoRatio": 3.872
+ },
+ {
+  "slug": "vulcar",
+  "name": "Vulcar",
+  "wiki": "Vulcar",
+  "make": "Vulcar",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Volvo, Saab AB",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/68/Vulcar-GTAV-Logo.png/revision/latest?cb=20181211201331",
+  "logoFile": "Vulcar-GTAV-Logo.png",
+  "desc": {
+   "fr": "Constructeur suédois de voitures familiales (berlines, breaks).",
+   "en": "Swedish maker of family cars (sedans, wagons)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "vysser",
+  "name": "Vysser",
+  "wiki": "Vysser",
+  "make": "Vysser",
+  "games": "GTA Online",
+  "inspiration": "Spyker",
+  "logo": "",
+  "logoFile": "",
+  "desc": {
+   "fr": "Constructeur néerlandais, un coupé sportif (GTA Online).",
+   "en": "Dutch maker, one sport coupe (GTA Online)."
+  },
+  "wikiModels": []
+ },
+ {
+  "slug": "weeny",
+  "name": "Weeny",
+  "wiki": "Weeny",
+  "make": "Weeny",
+  "games": "GTA V, GTA Online",
+  "inspiration": "Mini, Morris",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3b/Weeny-GTAO-Logo.png/revision/latest?cb=20200419072057",
+  "logoFile": "Weeny-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur britannique de petites citadines (gamme Issi).",
+   "en": "British maker of small city cars (Issi line)."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.827
+ },
+ {
+  "slug": "westerncompany",
+  "name": "Western Company",
+  "wiki": "Western Company",
+  "make": "Western Company",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Boeing, Sikorsky",
+  "logo": "",
+  "logoFile": "WesternCompany-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur aéronautique américain : avions et hélicoptères militaires, de police et utilitaires.",
+   "en": "American aircraft maker: military, police and utility planes and helicopters."
+  },
+  "wikiModels": []
+ },
+ {
+  "slug": "western",
+  "name": "Western Motorcycle Company",
+  "wiki": "Western Motorcycle Company",
+  "make": "Western Motorcycle Company",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Harley-Davidson",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/68/WMC-GTAO-Logo.png/revision/latest?cb=20200205080924",
+  "logoFile": "WMC-GTAO-Logo.png",
+  "desc": {
+   "fr": "Branche moto de Western Company : choppers, cruisers et motos de route.",
+   "en": "Motorcycle branch of Western Company: choppers, cruisers and road bikes."
+  },
+  "wikiModels": [],
+  "logoRatio": 1.39
+ },
+ {
+  "slug": "willard",
+  "name": "Willard",
+  "wiki": "Willard (HD Universe manufacturer)",
+  "make": "Willard",
+  "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
+  "inspiration": "Buick",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/69/Willard-Logo-GTAO.png/revision/latest?cb=20181211201601",
+  "logoFile": "Willard-Logo-GTAO.png",
+  "desc": {
+   "fr": "Constructeur américain de berlines et coupés de luxe.",
+   "en": "American maker of luxury sedans and coupes."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ },
+ {
+  "slug": "zirconium",
+  "name": "Zirconium",
+  "wiki": "Zirconium",
+  "make": "Zirconium",
+  "games": "GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI",
+  "inspiration": "Diamond-Star Motors, Saturn, Eagle",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/78/Zirconium-Preview-GTAO-Logo.png/revision/latest?cb=20180802004510",
+  "logoFile": "Zirconium-Preview-GTAO-Logo.png",
+  "desc": {
+   "fr": "Constructeur américain : camping-cars (gamme Journey) et break.",
+   "en": "American maker: motorhomes (Journey line) and a station wagon."
+  },
+  "wikiModels": [],
+  "logoRatio": 1
+ }
+]

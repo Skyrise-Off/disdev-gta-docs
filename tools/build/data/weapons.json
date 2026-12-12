@@ -1,0 +1,904 @@
+[
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SNOWLAUNCHER.png",
+  "name": "Snowball Launcher",
+  "hash": "WEAPON_SNOWLAUNCHER",
+  "model": "W_LR_CompactSL_M32",
+  "dlc": "mp2023_02"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_COMPACTLAUNCHER.png",
+  "name": "Compact Grenade Launcher",
+  "hash": "WEAPON_COMPACTLAUNCHER",
+  "model": "w_lr_compactgl",
+  "dlc": "mpbiker"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MINIGUN.png",
+  "name": "Minigun",
+  "hash": "WEAPON_MINIGUN",
+  "model": "w_mg_minigun",
+  "dlc": "core"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_GRENADELAUNCHER_SMOKE.png",
+  "name": "Tear Gas Launcher",
+  "hash": "WEAPON_GRENADELAUNCHER_SMOKE",
+  "model": "w_lr_grenadelauncher",
+  "dlc": "core"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HOMINGLAUNCHER.png",
+  "name": "Homing Launcher",
+  "hash": "WEAPON_HOMINGLAUNCHER",
+  "model": "w_lr_homing",
+  "dlc": "mpchristmas2"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_RAILGUN.png",
+  "name": "Railgun",
+  "hash": "WEAPON_RAILGUN",
+  "model": "w_ar_railgun",
+  "dlc": "spupgrade"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_FIREWORK.png",
+  "name": "Firework Launcher",
+  "hash": "WEAPON_FIREWORK",
+  "model": "w_lr_firework",
+  "dlc": "mpindependence"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_GRENADELAUNCHER.png",
+  "name": "Grenade Launcher",
+  "hash": "WEAPON_GRENADELAUNCHER",
+  "model": "w_lr_grenadelauncher",
+  "dlc": "core"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_RPG.png",
+  "name": "RPG",
+  "hash": "WEAPON_RPG",
+  "model": "w_lr_rpg",
+  "dlc": "core"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_RAYMINIGUN.png",
+  "name": "Widowmaker",
+  "hash": "WEAPON_RAYMINIGUN",
+  "model": "w_mg_sminigun",
+  "dlc": "mpchristmas2018"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_EMPLAUNCHER.png",
+  "name": "Compact EMP Launcher",
+  "hash": "WEAPON_EMPLAUNCHER",
+  "model": "w_lr_compactml",
+  "dlc": "mpsecurity"
+ },
+ {
+  "group": "Heavy",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_RAILGUNXM3.png",
+  "name": "Railgun",
+  "hash": "WEAPON_RAILGUNXM3",
+  "model": "W_AR_RailGun_XM3",
+  "dlc": "mpchristmas3"
+ },
+ {
+  "group": "Shotgun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_COMBATSHOTGUN.png",
+  "name": "Combat Shotgun",
+  "hash": "WEAPON_COMBATSHOTGUN",
+  "model": "w_sg_pumpshotgunh4",
+  "dlc": "mpheist4"
+ },
+ {
+  "group": "Shotgun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_AUTOSHOTGUN.png",
+  "name": "Sweeper Shotgun",
+  "hash": "WEAPON_AUTOSHOTGUN",
+  "model": "w_sg_sweeper",
+  "dlc": "mpbiker"
+ },
+ {
+  "group": "Shotgun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PUMPSHOTGUN.png",
+  "name": "Pump Shotgun",
+  "hash": "WEAPON_PUMPSHOTGUN",
+  "model": "w_sg_pumpshotgun",
+  "dlc": "core"
+ },
+ {
+  "group": "Shotgun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HEAVYSHOTGUN.png",
+  "name": "Heavy Shotgun",
+  "hash": "WEAPON_HEAVYSHOTGUN",
+  "model": "w_sg_heavyshotgun",
+  "dlc": "mplts"
+ },
+ {
+  "group": "Shotgun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PUMPSHOTGUN_MK2.png",
+  "name": "Pump Shotgun Mk II",
+  "hash": "WEAPON_PUMPSHOTGUN_MK2",
+  "model": "w_sg_pumpshotgunmk2",
+  "dlc": "mpchristmas2017"
+ },
+ {
+  "group": "Shotgun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SAWNOFFSHOTGUN.png",
+  "name": "Sawed-Off Shotgun",
+  "hash": "WEAPON_SAWNOFFSHOTGUN",
+  "model": "w_sg_sawnoff",
+  "dlc": "core"
+ },
+ {
+  "group": "Shotgun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_BULLPUPSHOTGUN.png",
+  "name": "Bullpup Shotgun",
+  "hash": "WEAPON_BULLPUPSHOTGUN",
+  "model": "w_sg_bullpupshotgun",
+  "dlc": "core"
+ },
+ {
+  "group": "Shotgun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_ASSAULTSHOTGUN.png",
+  "name": "Assault Shotgun",
+  "hash": "WEAPON_ASSAULTSHOTGUN",
+  "model": "w_sg_assaultshotgun",
+  "dlc": "core"
+ },
+ {
+  "group": "Shotgun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_DBSHOTGUN.png",
+  "name": "Double Barrel Shotgun",
+  "hash": "WEAPON_DBSHOTGUN",
+  "model": "w_sg_doublebarrel",
+  "dlc": "mplowrider2"
+ },
+ {
+  "group": "Sniper",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SNIPERRIFLE.png",
+  "name": "Sniper Rifle",
+  "hash": "WEAPON_SNIPERRIFLE",
+  "model": "w_sr_sniperrifle",
+  "dlc": "core"
+ },
+ {
+  "group": "Sniper",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HEAVYSNIPER_MK2.png",
+  "name": "Heavy Sniper Mk II",
+  "hash": "WEAPON_HEAVYSNIPER_MK2",
+  "model": "w_sr_heavysnipermk2",
+  "dlc": "mpgunrunning"
+ },
+ {
+  "group": "Sniper",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HEAVYSNIPER.png",
+  "name": "Heavy Sniper",
+  "hash": "WEAPON_HEAVYSNIPER",
+  "model": "w_sr_heavysniper",
+  "dlc": "core"
+ },
+ {
+  "group": "Sniper",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MARKSMANRIFLE_MK2.png",
+  "name": "Marksman Rifle Mk II",
+  "hash": "WEAPON_MARKSMANRIFLE_MK2",
+  "model": "w_sr_marksmanriflemk2",
+  "dlc": "mpchristmas2017"
+ },
+ {
+  "group": "Sniper",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PRECISIONRIFLE.png",
+  "name": "Precision Rifle",
+  "hash": "WEAPON_PRECISIONRIFLE",
+  "model": "W_SR_PrecisionRifle_REH",
+  "dlc": "mpsum2"
+ },
+ {
+  "group": "Sniper",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MUSKET.png",
+  "name": "Musket",
+  "hash": "WEAPON_MUSKET",
+  "model": "w_ar_musket",
+  "dlc": "mpindependence"
+ },
+ {
+  "group": "Sniper",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MARKSMANRIFLE.png",
+  "name": "Marksman Rifle",
+  "hash": "WEAPON_MARKSMANRIFLE",
+  "model": "w_sr_marksmanrifle",
+  "dlc": "mplts"
+ },
+ {
+  "group": "Fire extinguisher",
+  "name": "Fire Extinguisher",
+  "hash": "WEAPON_FIREEXTINGUISHER",
+  "model": "w_am_fire_exting",
+  "dlc": "core"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SNOWBALL.png",
+  "name": "Snowball",
+  "hash": "WEAPON_SNOWBALL",
+  "model": "w_ex_snowball",
+  "dlc": "mpchristmas2"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_BALL.png",
+  "name": "Ball",
+  "hash": "WEAPON_BALL",
+  "model": "w_am_baseball",
+  "dlc": "core"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MOLOTOV.png",
+  "name": "Molotov",
+  "hash": "WEAPON_MOLOTOV",
+  "model": "w_ex_molotov",
+  "dlc": "core"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_STICKYBOMB.png",
+  "name": "Sticky Bomb",
+  "hash": "WEAPON_STICKYBOMB",
+  "model": "w_ex_pe",
+  "dlc": "core"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_FLARE.png",
+  "name": "Flare",
+  "hash": "WEAPON_FLARE",
+  "model": "w_am_flare",
+  "dlc": "core"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_GRENADE.png",
+  "name": "Grenade",
+  "hash": "WEAPON_GRENADE",
+  "model": "w_ex_grenadefrag",
+  "dlc": "core"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_BZGAS.png",
+  "name": "BZ Gas",
+  "hash": "WEAPON_BZGAS",
+  "model": "w_ex_grenadesmoke",
+  "dlc": "core"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PROXMINE.png",
+  "name": "Proximity Mine",
+  "hash": "WEAPON_PROXMINE",
+  "model": "w_ex_apmine",
+  "dlc": "mpchristmas2"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PIPEBOMB.png",
+  "name": "Pipe Bomb",
+  "hash": "WEAPON_PIPEBOMB",
+  "model": "w_ex_pipebomb",
+  "dlc": "mpbiker"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_ACIDPACKAGE.png",
+  "name": "Acid Package",
+  "hash": "WEAPON_ACIDPACKAGE",
+  "model": "W_AM_Papers_XM3",
+  "dlc": "mpchristmas3"
+ },
+ {
+  "group": "Thrown",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SMOKEGRENADE.png",
+  "name": "Tear Gas",
+  "hash": "WEAPON_SMOKEGRENADE",
+  "model": "w_ex_grenadesmoke",
+  "dlc": "core"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_VINTAGEPISTOL.png",
+  "name": "Vintage Pistol",
+  "hash": "WEAPON_VINTAGEPISTOL",
+  "model": "w_pi_vintage_pistol",
+  "dlc": "mphipster"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PISTOL.png",
+  "name": "Pistol",
+  "hash": "WEAPON_PISTOL",
+  "model": "W_PI_PISTOL",
+  "dlc": "core"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PISTOLXM3.png",
+  "name": "WM 29 Pistol",
+  "hash": "WEAPON_PISTOLXM3",
+  "model": "W_PI_Pistol_XM3",
+  "dlc": "mpchristmas3"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_APPISTOL.png",
+  "name": "AP Pistol",
+  "hash": "WEAPON_APPISTOL",
+  "model": "W_PI_APPISTOL",
+  "dlc": "core"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_CERAMICPISTOL.png",
+  "name": "Ceramic Pistol",
+  "hash": "WEAPON_CERAMICPISTOL",
+  "model": "w_pi_ceramic_pistol",
+  "dlc": "mpheist3"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_FLAREGUN.png",
+  "name": "Flare Gun",
+  "hash": "WEAPON_FLAREGUN",
+  "model": "w_pi_flaregun",
+  "dlc": "mpheist"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_GADGETPISTOL.png",
+  "name": "Perico Pistol",
+  "hash": "WEAPON_GADGETPISTOL",
+  "model": "w_pi_singleshoth4",
+  "dlc": "mpheist4"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_COMBATPISTOL.png",
+  "name": "Combat Pistol",
+  "hash": "WEAPON_COMBATPISTOL",
+  "model": "W_PI_COMBATPISTOL",
+  "dlc": "core"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SNSPISTOL_MK2.png",
+  "name": "SNS Pistol Mk II",
+  "hash": "WEAPON_SNSPISTOL_MK2",
+  "model": "w_pi_sns_pistolmk2",
+  "dlc": "mpchristmas2017"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_NAVYREVOLVER.png",
+  "name": "Navy Revolver",
+  "hash": "WEAPON_NAVYREVOLVER",
+  "model": "w_pi_wep2_gun",
+  "dlc": "mpheist3"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_DOUBLEACTION.png",
+  "name": "Double-Action Revolver",
+  "hash": "WEAPON_DOUBLEACTION",
+  "model": "w_pi_wep1_gun",
+  "dlc": "mpchristmas2017"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PISTOL50.png",
+  "name": "Pistol .50",
+  "hash": "WEAPON_PISTOL50",
+  "model": "W_PI_PISTOL50",
+  "dlc": "core"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_RAYPISTOL.png",
+  "name": "Up-n-Atomizer",
+  "hash": "WEAPON_RAYPISTOL",
+  "model": "w_pi_raygun",
+  "dlc": "mpchristmas2018"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SNSPISTOL.png",
+  "name": "SNS Pistol",
+  "hash": "WEAPON_SNSPISTOL",
+  "model": "w_pi_sns_pistol",
+  "dlc": "mpbeach"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PISTOL_MK2.png",
+  "name": "Pistol Mk II",
+  "hash": "WEAPON_PISTOL_MK2",
+  "model": "w_pi_pistolmk2",
+  "dlc": "mpgunrunning"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_REVOLVER.png",
+  "name": "Heavy Revolver",
+  "hash": "WEAPON_REVOLVER",
+  "model": "w_pi_revolver",
+  "dlc": "mpapartment"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_REVOLVER_MK2.png",
+  "name": "Heavy Revolver Mk II",
+  "hash": "WEAPON_REVOLVER_MK2",
+  "model": "w_pi_revolvermk2",
+  "dlc": "mpchristmas2017"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HEAVYPISTOL.png",
+  "name": "Heavy Pistol",
+  "hash": "WEAPON_HEAVYPISTOL",
+  "model": "w_pi_heavypistol",
+  "dlc": "mpbusiness"
+ },
+ {
+  "group": "Pistol",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MARKSMANPISTOL.png",
+  "name": "Marksman Pistol",
+  "hash": "WEAPON_MARKSMANPISTOL",
+  "model": "W_PI_SingleShot",
+  "dlc": "mpluxe2"
+ },
+ {
+  "group": "SMG",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_COMBATPDW.png",
+  "name": "Combat PDW",
+  "hash": "WEAPON_COMBATPDW",
+  "model": "W_SB_PDW",
+  "dlc": "mpluxe"
+ },
+ {
+  "group": "SMG",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MICROSMG.png",
+  "name": "Micro SMG",
+  "hash": "WEAPON_MICROSMG",
+  "model": "w_sb_microsmg",
+  "dlc": "core"
+ },
+ {
+  "group": "SMG",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_TECPISTOL.png",
+  "name": "Tactical SMG",
+  "hash": "WEAPON_TECPISTOL",
+  "model": "W_PI_PistolSMG_M31",
+  "dlc": "mp2023_01"
+ },
+ {
+  "group": "SMG",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SMG.png",
+  "name": "SMG",
+  "hash": "WEAPON_SMG",
+  "model": "w_sb_smg",
+  "dlc": "core"
+ },
+ {
+  "group": "SMG",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SMG_MK2.png",
+  "name": "SMG Mk II",
+  "hash": "WEAPON_SMG_MK2",
+  "model": "w_sb_smgmk2",
+  "dlc": "mpgunrunning"
+ },
+ {
+  "group": "SMG",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MINISMG.png",
+  "name": "Mini SMG",
+  "hash": "WEAPON_MINISMG",
+  "model": "w_sb_minismg",
+  "dlc": "mpbiker"
+ },
+ {
+  "group": "SMG",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MACHINEPISTOL.png",
+  "name": "Machine Pistol",
+  "hash": "WEAPON_MACHINEPISTOL",
+  "model": "w_sb_compactsmg",
+  "dlc": "mplowrider"
+ },
+ {
+  "group": "SMG",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_ASSAULTSMG.png",
+  "name": "Assault SMG",
+  "hash": "WEAPON_ASSAULTSMG",
+  "model": "w_sb_assaultsmg",
+  "dlc": "core"
+ },
+ {
+  "group": "Petrol can",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_FERTILIZERCAN.png",
+  "name": "Fertilizer Can",
+  "hash": "WEAPON_FERTILIZERCAN",
+  "model": "W_AM_Jerrycan_SF",
+  "dlc": "mpsecurity"
+ },
+ {
+  "group": "Petrol can",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_PETROLCAN.png",
+  "name": "Jerry Can",
+  "hash": "WEAPON_PETROLCAN",
+  "model": "w_am_jerrycan",
+  "dlc": "core"
+ },
+ {
+  "group": "Petrol can",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HAZARDCAN.png",
+  "name": "Hazardous Jerry Can",
+  "hash": "WEAPON_HAZARDCAN",
+  "model": "w_ch_jerrycan",
+  "dlc": "mpheist3"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_WRENCH.png",
+  "name": "Pipe Wrench",
+  "hash": "WEAPON_WRENCH",
+  "model": "w_me_wrench",
+  "dlc": "mpbiker"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_STONE_HATCHET.png",
+  "name": "Stone Hatchet",
+  "hash": "WEAPON_STONE_HATCHET",
+  "model": "w_me_stonehatchet",
+  "dlc": "mpbattle"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_GOLFCLUB.png",
+  "name": "Golf Club",
+  "hash": "WEAPON_GOLFCLUB",
+  "model": "w_me_gclub",
+  "dlc": "core"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HAMMER.png",
+  "name": "Hammer",
+  "hash": "WEAPON_HAMMER",
+  "model": "w_me_hammer",
+  "dlc": "core"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_CANDYCANE.png",
+  "name": "Candy Cane",
+  "hash": "WEAPON_CANDYCANE",
+  "model": "W_ME_Candy_XM3",
+  "dlc": "mpchristmas3"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_NIGHTSTICK.png",
+  "name": "Nightstick",
+  "hash": "WEAPON_NIGHTSTICK",
+  "model": "w_me_nightstick",
+  "dlc": "core"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_CROWBAR.png",
+  "name": "Crowbar",
+  "hash": "WEAPON_CROWBAR",
+  "model": "w_me_crowbar",
+  "dlc": "core"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_FLASHLIGHT.png",
+  "name": "Flashlight",
+  "hash": "WEAPON_FLASHLIGHT",
+  "model": "w_me_flashlight",
+  "dlc": "mphalloween"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_DAGGER.png",
+  "name": "Antique Cavalry Dagger",
+  "hash": "WEAPON_DAGGER",
+  "model": "w_me_dagger",
+  "dlc": "mphipster"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_POOLCUE.png",
+  "name": "Pool Cue",
+  "hash": "WEAPON_POOLCUE",
+  "model": "w_me_poolcue",
+  "dlc": "mpbiker"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_BAT.png",
+  "name": "Baseball Bat",
+  "hash": "WEAPON_BAT",
+  "model": "w_me_bat",
+  "dlc": "core"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_KNIFE.png",
+  "name": "Knife",
+  "hash": "WEAPON_KNIFE",
+  "model": "w_me_knife_01",
+  "dlc": "core"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_BATTLEAXE.png",
+  "name": "Battle Axe",
+  "hash": "WEAPON_BATTLEAXE",
+  "model": "w_me_battleaxe",
+  "dlc": "mpbiker"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_STUNROD.png",
+  "name": "The Shocker",
+  "hash": "WEAPON_STUNROD",
+  "model": "W_ME_Rod_M41",
+  "dlc": "mp2024_01"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MACHETE.png",
+  "name": "Machete",
+  "hash": "WEAPON_MACHETE",
+  "model": "w_me_machette_lr",
+  "dlc": "mplowrider"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SWITCHBLADE.png",
+  "name": "Switchblade",
+  "hash": "WEAPON_SWITCHBLADE",
+  "model": "w_me_switchblade",
+  "dlc": "mpapartment"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HATCHET.png",
+  "name": "Hatchet",
+  "hash": "WEAPON_HATCHET",
+  "model": "w_me_hatchet",
+  "dlc": "spupgrade"
+ },
+ {
+  "group": "Melee",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_BOTTLE.png",
+  "name": "Bottle",
+  "hash": "WEAPON_BOTTLE",
+  "model": "w_me_bottle",
+  "dlc": "mpbeach"
+ },
+ {
+  "group": "Hacking device",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HACKINGDEVICE.png",
+  "name": "Hacking Device",
+  "hash": "WEAPON_HACKINGDEVICE",
+  "model": "W_AM_HackDevice_M32",
+  "dlc": "mp2023_02"
+ },
+ {
+  "group": "Stun gun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_STUNGUN.png",
+  "name": "Stun Gun",
+  "hash": "WEAPON_STUNGUN",
+  "model": "w_pi_stungun",
+  "dlc": "core"
+ },
+ {
+  "group": "Stun gun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_STUNGUN_MP.png",
+  "name": "Stun Gun",
+  "hash": "WEAPON_STUNGUN_MP",
+  "model": "w_pi_stungun",
+  "dlc": "mpsecurity"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_ASSAULTRIFLE_MK2.png",
+  "name": "Assault Rifle Mk II",
+  "hash": "WEAPON_ASSAULTRIFLE_MK2",
+  "model": "w_ar_assaultriflemk2",
+  "dlc": "mpgunrunning"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_COMPACTRIFLE.png",
+  "name": "Compact Rifle",
+  "hash": "WEAPON_COMPACTRIFLE",
+  "model": "w_ar_assaultrifle_smg",
+  "dlc": "mplowrider2"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_BATTLERIFLE.png",
+  "name": "Battle Rifle",
+  "hash": "WEAPON_BATTLERIFLE",
+  "model": "W_SL_BattleRifle_M32",
+  "dlc": "mp2023_02"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_BULLPUPRIFLE.png",
+  "name": "Bullpup Rifle",
+  "hash": "WEAPON_BULLPUPRIFLE",
+  "model": "w_ar_bullpuprifle",
+  "dlc": "mpbusiness2"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_CARBINERIFLE.png",
+  "name": "Carbine Rifle",
+  "hash": "WEAPON_CARBINERIFLE",
+  "model": "W_AR_CARBINERIFLE",
+  "dlc": "core"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_BULLPUPRIFLE_MK2.png",
+  "name": "Bullpup Rifle Mk II",
+  "hash": "WEAPON_BULLPUPRIFLE_MK2",
+  "model": "w_ar_bullpupriflemk2",
+  "dlc": "mpchristmas2017"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SPECIALCARBINE_MK2.png",
+  "name": "Special Carbine Mk II",
+  "hash": "WEAPON_SPECIALCARBINE_MK2",
+  "model": "w_ar_specialcarbinemk2",
+  "dlc": "mpchristmas2017"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MILITARYRIFLE.png",
+  "name": "Military Rifle",
+  "hash": "WEAPON_MILITARYRIFLE",
+  "model": "w_ar_bullpuprifleh4",
+  "dlc": "mpheist4"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_ADVANCEDRIFLE.png",
+  "name": "Advanced Rifle",
+  "hash": "WEAPON_ADVANCEDRIFLE",
+  "model": "W_AR_ADVANCEDRIFLE",
+  "dlc": "core"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_ASSAULTRIFLE.png",
+  "name": "Assault Rifle",
+  "hash": "WEAPON_ASSAULTRIFLE",
+  "model": "W_AR_ASSAULTRIFLE",
+  "dlc": "core"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_SPECIALCARBINE.png",
+  "name": "Special Carbine",
+  "hash": "WEAPON_SPECIALCARBINE",
+  "model": "w_ar_specialcarbine",
+  "dlc": "mpbusiness"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_HEAVYRIFLE.png",
+  "name": "Heavy Rifle",
+  "hash": "WEAPON_HEAVYRIFLE",
+  "model": "w_ar_heavyrifleh",
+  "dlc": "mpsecurity"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_TACTICALRIFLE.png",
+  "name": "Service Carbine",
+  "hash": "WEAPON_TACTICALRIFLE",
+  "model": "W_AR_CARBINERIFLE_REH",
+  "dlc": "mpsum2"
+ },
+ {
+  "group": "Rifle",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_CARBINERIFLE_MK2.png",
+  "name": "Carbine Rifle Mk II",
+  "hash": "WEAPON_CARBINERIFLE_MK2",
+  "model": "w_ar_carbineriflemk2",
+  "dlc": "mpgunrunning"
+ },
+ {
+  "group": "Machine gun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_RAYCARBINE.png",
+  "name": "Unholy Hellbringer",
+  "hash": "WEAPON_RAYCARBINE",
+  "model": "w_ar_srifle",
+  "dlc": "mpchristmas2018"
+ },
+ {
+  "group": "Machine gun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_GUSENBERG.png",
+  "name": "Gusenberg Sweeper",
+  "hash": "WEAPON_GUSENBERG",
+  "model": "w_sb_gusenberg",
+  "dlc": "mpvalentines"
+ },
+ {
+  "group": "Machine gun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_COMBATMG.png",
+  "name": "Combat MG",
+  "hash": "WEAPON_COMBATMG",
+  "model": "w_mg_combatmg",
+  "dlc": "core"
+ },
+ {
+  "group": "Machine gun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_MG.png",
+  "name": "MG",
+  "hash": "WEAPON_MG",
+  "model": "w_mg_mg",
+  "dlc": "core"
+ },
+ {
+  "group": "Machine gun",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_COMBATMG_MK2.png",
+  "name": "Combat MG Mk II",
+  "hash": "WEAPON_COMBATMG_MK2",
+  "model": "w_mg_combatmgmk2",
+  "dlc": "mpgunrunning"
+ },
+ {
+  "group": "Unarmed",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_UNARMED.png",
+  "name": "Unarmed",
+  "hash": "WEAPON_UNARMED",
+  "model": "",
+  "dlc": "core"
+ },
+ {
+  "group": "Unarmed",
+  "img": "https://docs-backend.fivem.net/weapons/WEAPON_KNUCKLE.png",
+  "name": "Knuckle Duster",
+  "hash": "WEAPON_KNUCKLE",
+  "model": "W_ME_Knuckle",
+  "dlc": "mpluxe2"
+ },
+ {
+  "group": "Metal detector",
+  "name": "Metal Detector",
+  "hash": "WEAPON_METALDETECTOR",
+  "model": "w_am_digiscanner_reh",
+  "dlc": "mpsum2"
+ }
+]

@@ -1,92 +1,82 @@
----
-title: Accueil
-nav_order: 1
-permalink: /
-cards:
-  - title: GTA V
-    url: /gta-v/
-    image: https://docs.fivem.net/peds/player_one.webp
-    text: GTA V et GTA Online
----
+<div align="center">
 
-# GTA Docs
+<img src="assets/images/cards/gta-v.webp" alt="GTA Docs: a knowledge base on the GTA universe" width="100%">
 
-Base de connaissances sur l'univers Grand Theft Auto. Elle se remplit au fur et à mesure : quand on cherche une info sur le jeu, on la range ici pour la retrouver la prochaine fois.
+<br>
 
-{% include cards.html items=page.cards %}
+[![Website](https://img.shields.io/badge/website-online-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/)
+[![Languages](https://img.shields.io/badge/languages-EN%20%7C%20FR-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
+[![Vehicles](https://img.shields.io/badge/vehicles-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/vehicles/catalogue/)
+[![Weapons](https://img.shields.io/badge/weapons-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/weapons/)
 
-> **Non-affiliation.** Ce dépôt n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires. On n'y stocke aucun fichier du jeu, aucune image n'est copiée ici : seulement des faits et des liens.
+**A clean, visual knowledge base on the GTA universe. Facts and links, every source cited.**
 
-**Images.** Les logos et les photos de véhicules sont affichés depuis leurs sites d'origine (documentation FiveM, GTA Wiki). Ils appartiennent à Rockstar Games et ne sont pas stockés dans ce dépôt.
+[Website](https://skyrise-off.github.io/gta-docs/) · [What's inside](#whats-inside) · [Add a page](#add-a-page) · [Français](README.fr.md)
 
-## Organisation
+</div>
+
+> [!NOTE]
+> Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online and every name quoted belong to their owners.
+
+## What's inside
+
+Browse it on the website: every level is a grid of cards, down to the vehicle or weapon you are looking for.
+
+- **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC and brand. Every vehicle has its own anchor (`super.html#adder`).
+- **Vehicle brands.** 65 brands with logo, real-world inspiration, games and model list, plus the brands of the other GTA games.
+- **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).
+- **Everything is cross-linked.** A class, a brand, a model or a weapon always links to its page or card.
+- **English and French.** Same pages, same URLs and anchors; code names (classes, model names, hashes, DLC) stay in English everywhere.
+- **Ready for more.** Places, characters, companies, missions and natives categories are in place and filled as we go.
+
+## Website
+
+**https://skyrise-off.github.io/gta-docs/** (English) · **https://skyrise-off.github.io/gta-docs/fr/** (Français)
+
+Built with Jekyll and the [Just the Docs](https://just-the-docs.com/) theme on GitHub Pages, with search, breadcrumbs and a language switcher.
+
+## How it is organised
 
 ```
 gta-docs/
-├── README.md                  ce fichier (accueil du site)
-├── _config.yml                réglages du site GitHub Pages
-├── _includes/cards.html       grille de cartes de navigation
-├── _data/                     listes de cartes (marques, classes…)
-├── _sass/custom/custom.scss   style des cartes et du catalogue
-├── tools/check-links.js       vérification des liens et du menu
-└── gta-v/                     GTA V et GTA Online
-    ├── README.md              index
-    ├── vehicules/             classes de véhicules
-    │   ├── catalogue/         tous les véhicules avec image, une page par classe
-    │   └── marques/           toutes les marques (tableau + une page par marque)
-    ├── lieux/                 lieux, intérieurs, coordonnées
-    ├── armes/                 armes et fabricants d'armes
-    ├── personnages/           personnages et PNJ
-    ├── entreprises-et-marques/  marques fictives hors véhicules (boissons, magasins, banques…)
-    ├── missions-et-braquages/   missions, braquages, activités
-    └── natives-et-donnees/    natives, listes de données du jeu, sources techniques
+├── index.md, gta-v/        English site (default language)
+├── fr/                     French site, same paths
+├── _includes/cards.html    card grid used by every navigation page
+├── _includes/…             language switcher and per-language navigation
+├── _sass/custom/           cards, logo frames, catalogue grids
+├── assets/images/cards/    category illustrations (AI-generated, see below)
+└── tools/
+    ├── build/              build.js, data/*.json (facts), i18n/<lang>.js (texts)
+    └── check-links.js      checks links, anchors, cards, menus and languages
 ```
 
-Un autre jeu (GTA IV, GTA VI…) aura son propre dossier à côté de `gta-v/` s'il en faut un.
+## Add a page
 
-## Ajouter une page
-
-1. Choisir le dossier de la catégorie (en créer un seulement si aucune ne convient, avec son `README.md`, et l'ajouter à l'index `gta-v/README.md`).
-2. Nom de fichier en minuscules, sans accent ni espace : `mon-sujet.md`.
-3. En tête du fichier, le bloc qui place la page dans le menu du site :
+1. **Generated sections** (vehicles, brands, weapons) come from `tools/build/data/*.json` and `tools/build/i18n/<lang>.js`. Change the data or the texts, then run `node tools/build/build.js`. Pages marked `generated: true` are overwritten by the build; other pages are never touched.
+2. **A hand-written page** goes in the folder of its category, with a lower-case English file name (`my-topic.md`) and this header:
    ```yaml
    ---
-   title: Mon sujet
-   parent: Lieux          # titre de la page de la catégorie
-   grand_parent: GTA V    # seulement si la catégorie est elle-même sous une autre page
+   title: My topic
+   parent: Places          # title of the category page, in the same language
+   grand_parent: GTA V     # only when the category sits under another page
+   lang: en
    ---
    ```
-4. Une phrase qui dit ce qu'on y trouve, puis le contenu. Mettre le lien de la page dans le `README.md` du dossier (liens relatifs vers les fichiers `.md` : ils marchent sur GitHub et sur le site).
-5. **Liens croisés, partout (règle pour toutes les pages)** :
-   - chaque nom de **classe** de véhicule renvoie à sa page du catalogue : `[Supersportives](gta-v/vehicules/catalogue/super.md)` ;
-   - chaque nom de **marque** renvoie à sa page : `[Truffade](gta-v/vehicules/marques/truffade.md)` ;
-   - chaque **modèle** cité renvoie à sa fiche du catalogue, l'ancre est le nom de spawn : `[Adder](gta-v/vehicules/catalogue/super.md#adder)` ;
-   - même logique pour les futures catégories (lieu, arme, personnage… : une page ou une ancre par élément, et on la lie à chaque mention).
-6. **Navigation par cartes, à chaque niveau** : une page qui mène à d'autres pages affiche une grille de cartes (image, titre, petit texte, compteur), pas un tableau. Les tableaux restent pour les vraies données, dans les pages finales.
-   - Liste courte : la mettre dans l'en-tête de la page, puis `{% raw %}{% include cards.html items=page.cards %}{% endraw %}` dans le texte :
-     ```yaml
-     cards:
-       - title: Véhicules
-         url: /gta-v/vehicules/          # adresse du site (permalink ou chemin .html)
-         image: https://docs.fivem.net/vehicles/adder.webp   # image liée, jamais copiée
-         fit: cover                      # cover (photo), logo (fond blanc) ou icon (fond sombre)
-         text: Catalogue, marques, classes
-         badge: 921 véhicules            # facultatif
-     ```
-   - Liste longue ou générée : un fichier `_data/<nom>.yml` avec les mêmes champs, puis `{% raw %}{% include cards.html items=site.data.<nom> size="small" %}{% endraw %}`.
-   - Sans image adaptée : `emoji: <caractère>` à la place de `image`.
-7. Vérifier : `node tools/check-links.js` (liens, ancres et menu), puis un commit par sujet, message en anglais.
+   A stub page you start filling by hand: remove its `generated: true` line first.
+3. **Every page exists in every language**, at the same path: `gta-v/places/my-topic.md` and `fr/gta-v/places/my-topic.md`. Translate the prose, the titles and the labels; never translate code names (vehicle classes, model names, hashes, DLC names, weapon groups, file and anchor names).
+4. **Navigation uses cards**, not tables: put a `cards:` list in the header and `{% include cards.html items=page.cards %}` in the text. Each card takes `title`, `url` (site path), `image` (linked URL or `/assets/images/...`), `fit` (`cover`, `contain`, `logo`, `icon`), `text`, `badge`. Tables are for real data only.
+5. **Link everything**: a class name links to its catalogue page, a brand to its page, a vehicle to `catalogue/<class>.md#<model name>`, a weapon to `weapons/<category>.md#<hash in lower case>`. Same logic for future categories: one page or anchor per item, linked at every mention.
+6. **Facts only, sources always**: names, numbers, lists, in our own words, with a link and the date consulted. Never copy long texts, never store an image from Rockstar or a wiki: link it.
+7. Run `node tools/check-links.js` (links, anchors, cards, menus, both languages), then commit with an English message.
 
-## Site web
+**Add a language:** add it under `languages:` in `_config.yml`, copy `tools/build/i18n/en.js` to `<code>.js` and translate it, run the build, then translate the hand-written pages under `<code>/`.
 
-Le dépôt est prêt pour GitHub Pages : Jekyll avec le thème [Just the Docs](https://just-the-docs.com/) (`_config.yml`), menu latéral qui suit les dossiers, recherche intégrée. Les `README.md` servent de page d'accueil de chaque dossier (`permalink` dans leur en-tête). Aperçu local, si Ruby est installé : `bundle install` puis `bundle exec jekyll serve`.
+## Sources and images
 
-## Règles des sources
+- Facts: [GTA Wiki](https://gta.fandom.com/) (read through its API), [FiveM documentation](https://docs.fivem.net/docs/game-references/) and the game data. Each page cites its sources and the date they were consulted.
+- Vehicle and weapon pictures and brand logos are shown from their source sites (FiveM documentation, GTA Wiki). They belong to Rockstar Games and are not stored in this repository.
+- The category illustrations in `assets/images/cards/` were generated with AI (ChatGPT) in a loading-screen style. They are not Rockstar artwork.
 
-- **Des faits, dans nos mots.** Noms, chiffres, coordonnées, listes : oui. Jamais de long texte copié depuis le wiki ou un autre site.
-- **Toujours la source** : un lien et la **date de consultation** (AAAA-MM-JJ) pour chaque info.
-- **Aucune image copiée** dans le dépôt : on l'affiche depuis son site d'origine (balise `<img>`) avec la source à côté.
-- **Rien d'inventé.** Si une info n'est pas sûre, l'écrire (« à vérifier en jeu »).
-- Sources habituelles : [GTA Wiki (Fandom)](https://gta.fandom.com/) (via son API `https://gta.fandom.com/api.php`), les données du jeu, la documentation Cfx.re et les natives.
-
-Les textes sont en français, les noms du jeu restent en anglais.
+<div align="center">
+<sub>Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</sub>
+</div>

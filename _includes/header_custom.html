@@ -1,0 +1,20 @@
+{%- comment -%}
+Language switcher: links to the same page in every language of site.languages.
+The first language lives at the site root, the others under /<code>/ with the same paths.
+{%- endcomment -%}
+{%- assign default_lang = site.languages.first.code -%}
+{%- assign page_path = page.url -%}
+{%- if page.lang and page.lang != default_lang -%}
+  {%- assign lang_root = '/' | append: page.lang -%}
+  {%- assign page_path = page.url | remove_first: lang_root -%}
+{%- endif -%}
+<nav class="lang-switch" aria-label="{{ site.data.i18n[page.lang].language | default: 'Language' }}">
+{%- for lang in site.languages -%}
+  {%- if lang.code == default_lang -%}{%- assign lang_url = page_path -%}{%- else -%}{%- assign lang_url = '/' | append: lang.code | append: page_path -%}{%- endif -%}
+  {%- if lang.code == page.lang -%}
+  <span class="lang-switch-item is-current" aria-current="true">{{ lang.name }}</span>
+  {%- else -%}
+  <a class="lang-switch-item" href="{{ lang_url | relative_url }}" hreflang="{{ lang.code }}" lang="{{ lang.code }}">{{ lang.name }}</a>
+  {%- endif -%}
+{%- endfor -%}
+</nav>

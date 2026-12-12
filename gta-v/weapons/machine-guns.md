@@ -1,0 +1,22 @@
+---
+title: "Machine guns"
+parent: "Weapons"
+grand_parent: "GTA V"
+nav_order: 7
+lang: "en"
+generated: true
+---
+
+# Machine guns
+
+5 weapon(s), in alphabetical order. Each card shows the display name, hash, model, DLC, game group and the manufacturer when the GTA Wiki names one. Back to [weapons](index.md) · [manufacturers](manufacturers/index.md).
+
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="weapon_combatmg"><img src="https://docs-backend.fivem.net/weapons/WEAPON_COMBATMG.png" alt="Combat MG" width="160" height="90" loading="lazy"><span class="vname">Combat MG</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_COMBATMG</code></dd><dt>Model</dt><dd><code>w_mg_combatmg</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Group</dt><dd>Machine gun</dd><dt>Manufacturer</dt><dd>Not named by the wiki</dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_combatmg_mk2"><img src="https://docs-backend.fivem.net/weapons/WEAPON_COMBATMG_MK2.png" alt="Combat MG Mk II" width="160" height="90" loading="lazy"><span class="vname">Combat MG Mk II</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_COMBATMG_MK2</code></dd><dt>Model</dt><dd><code>w_mg_combatmgmk2</code></dd><dt>DLC</dt><dd>mpgunrunning</dd><dt>Group</dt><dd>Machine gun</dd><dt>Manufacturer</dt><dd>Not named by the wiki</dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_gusenberg"><img src="https://docs-backend.fivem.net/weapons/WEAPON_GUSENBERG.png" alt="Gusenberg Sweeper" width="160" height="90" loading="lazy"><span class="vname">Gusenberg Sweeper</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_GUSENBERG</code></dd><dt>Model</dt><dd><code>w_sb_gusenberg</code></dd><dt>DLC</dt><dd>mpvalentines</dd><dt>Group</dt><dd>Machine gun</dd><dt>Manufacturer</dt><dd>Not named by the wiki</dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_mg"><img src="https://docs-backend.fivem.net/weapons/WEAPON_MG.png" alt="MG" width="160" height="90" loading="lazy"><span class="vname">MG</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_MG</code></dd><dt>Model</dt><dd><code>w_mg_mg</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Group</dt><dd>Machine gun</dd><dt>Manufacturer</dt><dd><a href="manufacturers/shrewsbury.html">Shrewsbury</a></dd></dl></div>
+<div class="vcard vcard--weapon" id="weapon_raycarbine"><img src="https://docs-backend.fivem.net/weapons/WEAPON_RAYCARBINE.png" alt="Unholy Hellbringer" width="160" height="90" loading="lazy"><span class="vname">Unholy Hellbringer</span><dl class="vfields"><dt>Hash</dt><dd><code>WEAPON_RAYCARBINE</code></dd><dt>Model</dt><dd><code>w_ar_srifle</code></dd><dt>DLC</dt><dd>mpchristmas2018</dd><dt>Group</dt><dd>Machine gun</dd><dt>Manufacturer</dt><dd>Not named by the wiki</dd></dl></div>
+</div>
+
+Sources: [FiveM documentation, weapons](https://docs.fivem.net/docs/game-references/weapon-models/) (names, hashes, models, DLC, pictures; Rockstar Games); manufacturers: « Weapons manufactured by … » categories of the [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Consulted on 2026-12-12.
