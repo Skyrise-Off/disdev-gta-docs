@@ -3,6 +3,7 @@ title: "Companii și mărci"
 parent: "GTA V"
 nav_order: 5
 permalink: "/ro/gta-v/companies-and-brands/"
+icon: "building-store"
 lang: "ro"
 generated: true
 ---

@@ -14,12 +14,12 @@ generated: true
 Fabricante de maquinaria agrícola (cortacésped, tractor).
 
 <dl class="dd-facts">
-<div><dt>Página de la wiki</dt><dd><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></dd></div>
-<div><dt>Juegos (wiki)</dt><dd>GTA V, GTA Online</dd></div>
-<div><dt>Inspiración real (wiki)</dt><dd>John Deere</dd></div>
-<div><dt>Nombre en los datos del juego</dt><dd>— (ningún modelo lleva este emblema)</dd></div>
-<div><dt>Tipos de vehículo</dt><dd>—</dd></div>
-<div><dt>Logotipo (página del archivo en la wiki)</dt><dd>—</dd></div>
+<div><dt>Página de la wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></span></dd></div>
+<div><dt>Juegos (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Inspiración real (wiki)</dt><dd><span class="vval">John Deere</span></dd></div>
+<div><dt>Nombre en los datos del juego</dt><dd><span class="vval">— (ningún modelo lleva este emblema)</span></dd></div>
+<div><dt>Tipos de vehículo</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logotipo (página del archivo en la wiki)</dt><dd><span class="vval">—</span></dd></div>
 </dl>
 
 ## Modelos

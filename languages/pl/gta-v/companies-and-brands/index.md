@@ -3,6 +3,7 @@ title: "Firmy i marki"
 parent: "GTA V"
 nav_order: 5
 permalink: "/pl/gta-v/companies-and-brands/"
+icon: "building-store"
 lang: "pl"
 generated: true
 ---

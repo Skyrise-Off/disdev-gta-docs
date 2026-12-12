@@ -449,6 +449,7 @@ cards:
     text: "bilar, nyttofordon"
     badge: "3 modeller"
 permalink: "/sv/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "sv"
 generated: true
 ---

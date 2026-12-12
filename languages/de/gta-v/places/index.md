@@ -3,6 +3,7 @@ title: "Orte"
 parent: "GTA V"
 nav_order: 2
 permalink: "/de/gta-v/places/"
+icon: "map-pin"
 lang: "de"
 generated: true
 ---

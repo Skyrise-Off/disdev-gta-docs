@@ -449,6 +449,7 @@ cards:
     text: "auta, užitková vozidla"
     badge: "3 modely"
 permalink: "/cs/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "cs"
 generated: true
 ---

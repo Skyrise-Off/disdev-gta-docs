@@ -16,9 +16,9 @@ generated: true
 <div><dt>Hash</dt><dd title="WEAPON_PETROLCAN"><code>WEAPON_PETROLCAN</code><button type="button" class="vcopy" data-copy="WEAPON_PETROLCAN" data-done="Copiato" aria-label="Copia WEAPON_PETROLCAN" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="883325847"><code>883325847</code><button type="button" class="vcopy" data-copy="883325847" data-done="Copiato" aria-label="Copia 883325847" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_am_jerrycan"><code>w_am_jerrycan</code><button type="button" class="vcopy" data-copy="w_am_jerrycan" data-done="Copiato" aria-label="Copia w_am_jerrycan" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd>Base game</dd></div>
-<div><dt>Group</dt><dd><a href="../misc.html#weapon_petrolcan">Petrol can</a></dd></div>
-<div><dt>Produttore</dt><dd>Non citato dalla wiki</dd></div>
+<div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
+<div><dt>Group</dt><dd><span class="vval"><a href="../misc.html#weapon_petrolcan">Petrol can</a></span></dd></div>
+<div><dt>Produttore</dt><dd><span class="vval">Non citato dalla wiki</span></dd></div>
 </dl>
 </div>
 

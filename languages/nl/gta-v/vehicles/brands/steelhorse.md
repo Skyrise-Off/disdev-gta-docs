@@ -14,12 +14,12 @@ generated: true
 Amerikaanse chopperfabrikant; volgens de wiki is er op zijn modellen geen logo te zien.
 
 <dl class="dd-facts">
-<div><dt>Wikipagina</dt><dd><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></dd></div>
-<div><dt>Games (wiki)</dt><dd>GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</dd></div>
-<div><dt>Echte inspiratie (wiki)</dt><dd>American IronHorse</dd></div>
-<div><dt>Naam in de gamegegevens</dt><dd>— (geen model draagt dit embleem)</dd></div>
-<div><dt>Voertuigtypes</dt><dd>—</dd></div>
-<div><dt>Logo (bestandspagina op de wiki)</dt><dd>—</dd></div>
+<div><dt>Wikipagina</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></span></dd></div>
+<div><dt>Games (wiki)</dt><dd><span class="vval">GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</span></dd></div>
+<div><dt>Echte inspiratie (wiki)</dt><dd><span class="vval">American IronHorse</span></dd></div>
+<div><dt>Naam in de gamegegevens</dt><dd><span class="vval">— (geen model draagt dit embleem)</span></dd></div>
+<div><dt>Voertuigtypes</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logo (bestandspagina op de wiki)</dt><dd><span class="vval">—</span></dd></div>
 </dl>
 
 ## Modellen

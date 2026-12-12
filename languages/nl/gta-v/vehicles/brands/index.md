@@ -449,6 +449,7 @@ cards:
     text: "auto’s, bedrijfsvoertuigen"
     badge: "3 modellen"
 permalink: "/nl/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "nl"
 generated: true
 ---

@@ -3,6 +3,7 @@ title: "Firmy a značky"
 parent: "GTA V"
 nav_order: 5
 permalink: "/cs/gta-v/companies-and-brands/"
+icon: "building-store"
 lang: "cs"
 generated: true
 ---

@@ -2,6 +2,7 @@
 title: "Companies and brands"
 parent: "GTA V"
 nav_order: 5
+icon: "building-store"
 lang: "en"
 generated: true
 ---

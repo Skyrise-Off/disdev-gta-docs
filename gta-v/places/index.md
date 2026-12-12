@@ -2,6 +2,7 @@
 title: "Places"
 parent: "GTA V"
 nav_order: 2
+icon: "map-pin"
 lang: "en"
 generated: true
 ---

@@ -1,8 +1,9 @@
 ---
 title: "Native’ler ve veriler"
 parent: "GTA V"
-nav_order: 7
+nav_order: 8
 permalink: "/tr/gta-v/natives-and-data/"
+icon: "code"
 lang: "tr"
 generated: true
 ---

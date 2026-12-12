@@ -4,6 +4,7 @@ parent: "Silahlar"
 grand_parent: "GTA V"
 nav_order: 21
 permalink: "/tr/gta-v/weapons/components.html"
+icon: "puzzle"
 lang: "tr"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Araçlar"
 grand_parent: "GTA V"
 nav_order: 3
 permalink: "/tr/gta-v/vehicles/classes.html"
+icon: "list-details"
 lang: "tr"
 generated: true
 ---

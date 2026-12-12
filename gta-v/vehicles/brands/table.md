@@ -3,6 +3,7 @@ title: "Brands table"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_order: 0
+icon: "list-details"
 lang: "en"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Araç markaları"
 grand_parent: "Araçlar"
 nav_order: 0
 permalink: "/tr/gta-v/vehicles/brands/table.html"
+icon: "list-details"
 lang: "tr"
 generated: true
 ---

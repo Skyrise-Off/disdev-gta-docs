@@ -16,9 +16,9 @@ generated: true
 <div><dt>Hash</dt><dd title="WEAPON_DBSHOTGUN"><code>WEAPON_DBSHOTGUN</code><button type="button" class="vcopy" data-copy="WEAPON_DBSHOTGUN" data-done="Copiado" aria-label="Copiar WEAPON_DBSHOTGUN" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="4019527611"><code>4019527611</code><button type="button" class="vcopy" data-copy="4019527611" data-done="Copiado" aria-label="Copiar 4019527611" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_sg_doublebarrel"><code>w_sg_doublebarrel</code><button type="button" class="vcopy" data-copy="w_sg_doublebarrel" data-done="Copiado" aria-label="Copiar w_sg_doublebarrel" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd>mplowrider2</dd></div>
-<div><dt>Group</dt><dd><a href="../shotguns.html#weapon_dbshotgun">Shotgun</a></dd></div>
-<div><dt>Fabricante</dt><dd>No citado por la wiki</dd></div>
+<div><dt>DLC</dt><dd><span class="vval">mplowrider2</span></dd></div>
+<div><dt>Group</dt><dd><span class="vval"><a href="../shotguns.html#weapon_dbshotgun">Shotgun</a></span></dd></div>
+<div><dt>Fabricante</dt><dd><span class="vval">No citado por la wiki</span></dd></div>
 </dl>
 </div>
 

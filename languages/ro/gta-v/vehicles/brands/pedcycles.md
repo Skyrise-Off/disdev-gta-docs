@@ -14,12 +14,12 @@ generated: true
 Producător de biciclete (marcă beta conform wiki-ului, numită în datele curselor).
 
 <dl class="dd-facts">
-<div><dt>Pagina din wiki</dt><dd><a href="https://gta.fandom.com/wiki/PED_Cycles">PED Cycles</a></dd></div>
-<div><dt>Jocuri (wiki)</dt><dd>GTA V, GTA Online</dd></div>
-<div><dt>Inspirație reală (wiki)</dt><dd>BMC Switzerland</dd></div>
-<div><dt>Numele în datele jocului</dt><dd>— (niciun model nu poartă această emblemă)</dd></div>
-<div><dt>Tipuri de vehicule</dt><dd>—</dd></div>
-<div><dt>Logo (pagina fișierului în wiki)</dt><dd>—</dd></div>
+<div><dt>Pagina din wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/PED_Cycles">PED Cycles</a></span></dd></div>
+<div><dt>Jocuri (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Inspirație reală (wiki)</dt><dd><span class="vval">BMC Switzerland</span></dd></div>
+<div><dt>Numele în datele jocului</dt><dd><span class="vval">— (niciun model nu poartă această emblemă)</span></dd></div>
+<div><dt>Tipuri de vehicule</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval">—</span></dd></div>
 </dl>
 
 ## Modele

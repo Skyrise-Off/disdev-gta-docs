@@ -1,8 +1,9 @@
 ---
 title: "Nativy a data"
 parent: "GTA V"
-nav_order: 7
+nav_order: 8
 permalink: "/cs/gta-v/natives-and-data/"
+icon: "code"
 lang: "cs"
 generated: true
 ---

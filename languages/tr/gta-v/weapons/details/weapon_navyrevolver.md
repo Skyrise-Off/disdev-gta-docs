@@ -16,9 +16,9 @@ generated: true
 <div><dt>Hash</dt><dd title="WEAPON_NAVYREVOLVER"><code>WEAPON_NAVYREVOLVER</code><button type="button" class="vcopy" data-copy="WEAPON_NAVYREVOLVER" data-done="Kopyalandı" aria-label="Kopyala WEAPON_NAVYREVOLVER" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="2441047180"><code>2441047180</code><button type="button" class="vcopy" data-copy="2441047180" data-done="Kopyalandı" aria-label="Kopyala 2441047180" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_pi_wep2_gun"><code>w_pi_wep2_gun</code><button type="button" class="vcopy" data-copy="w_pi_wep2_gun" data-done="Kopyalandı" aria-label="Kopyala w_pi_wep2_gun" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd>mpheist3</dd></div>
-<div><dt>Group</dt><dd><a href="../pistols.html#weapon_navyrevolver">Pistol</a></dd></div>
-<div><dt>Üretici</dt><dd>Wiki tarafından adlandırılmamış</dd></div>
+<div><dt>DLC</dt><dd><span class="vval">mpheist3</span></dd></div>
+<div><dt>Group</dt><dd><span class="vval"><a href="../pistols.html#weapon_navyrevolver">Pistol</a></span></dd></div>
+<div><dt>Üretici</dt><dd><span class="vval">Wiki tarafından adlandırılmamış</span></dd></div>
 </dl>
 </div>
 

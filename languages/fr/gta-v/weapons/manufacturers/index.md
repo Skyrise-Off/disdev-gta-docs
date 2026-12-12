@@ -6,6 +6,7 @@ nav_order: 20
 has_children: true
 has_toc: false
 permalink: "/fr/gta-v/weapons/manufacturers/"
+icon: "building-factory-2"
 lang: "fr"
 generated: true
 ---

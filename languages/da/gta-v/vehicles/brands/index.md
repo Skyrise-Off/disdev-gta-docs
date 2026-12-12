@@ -449,6 +449,7 @@ cards:
     text: "biler, nyttekøretøjer"
     badge: "3 modeller"
 permalink: "/da/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "da"
 generated: true
 ---

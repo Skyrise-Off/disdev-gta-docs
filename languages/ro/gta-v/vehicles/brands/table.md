@@ -4,6 +4,7 @@ parent: "Mărci de vehicule"
 grand_parent: "Vehicule"
 nav_order: 0
 permalink: "/ro/gta-v/vehicles/brands/table.html"
+icon: "list-details"
 lang: "ro"
 generated: true
 ---

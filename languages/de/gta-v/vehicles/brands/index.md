@@ -449,6 +449,7 @@ cards:
     text: "Autos, Nutzfahrzeuge"
     badge: "3 Modelle"
 permalink: "/de/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "de"
 generated: true
 ---

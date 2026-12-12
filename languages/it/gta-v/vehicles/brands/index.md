@@ -449,6 +449,7 @@ cards:
     text: "auto, veicoli commerciali"
     badge: "3 modelli"
 permalink: "/it/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "it"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Značky vozidel"
 grand_parent: "Vozidla"
 nav_order: 0
 permalink: "/cs/gta-v/vehicles/brands/table.html"
+icon: "list-details"
 lang: "cs"
 generated: true
 ---

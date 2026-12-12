@@ -10,18 +10,22 @@ cards:
     image: "https://docs.fivem.net/vehicles/zentorno.webp"
     fit: "contain"
     text: "Toate cele 921 de vehicule, cu imagine"
+    icon: "layout-grid"
   - title: "Mărci de vehicule"
     url: "/ro/gta-v/vehicles/brands/"
     image: "https://static.wikia.nocookie.net/gtawiki/images/4/42/Pegassi-GTAO-Logo.png/revision/latest?cb=20200519135219"
     fit: "logo"
     logo_w: 31
     text: "65 de mărci, câte o pagină fiecare"
+    icon: "tag"
   - title: "Clase de vehicule"
     url: "/ro/gta-v/vehicles/classes.html"
     image: "https://docs.fivem.net/vehicles/police.webp"
     fit: "contain"
     text: "Cele 23 de clase ale jocului"
+    icon: "list-details"
 permalink: "/ro/gta-v/vehicles/"
+icon: "car"
 lang: "ro"
 generated: true
 ---

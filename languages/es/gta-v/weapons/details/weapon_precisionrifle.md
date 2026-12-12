@@ -16,9 +16,9 @@ generated: true
 <div><dt>Hash</dt><dd title="WEAPON_PRECISIONRIFLE"><code>WEAPON_PRECISIONRIFLE</code><button type="button" class="vcopy" data-copy="WEAPON_PRECISIONRIFLE" data-done="Copiado" aria-label="Copiar WEAPON_PRECISIONRIFLE" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="1853742572"><code>1853742572</code><button type="button" class="vcopy" data-copy="1853742572" data-done="Copiado" aria-label="Copiar 1853742572" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="W_SR_PrecisionRifle_REH"><code>W_SR_PrecisionRifle_REH</code><button type="button" class="vcopy" data-copy="W_SR_PrecisionRifle_REH" data-done="Copiado" aria-label="Copiar W_SR_PrecisionRifle_REH" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd>mpsum2</dd></div>
-<div><dt>Group</dt><dd><a href="../sniper-rifles.html#weapon_precisionrifle">Sniper</a></dd></div>
-<div><dt>Fabricante</dt><dd>No citado por la wiki</dd></div>
+<div><dt>DLC</dt><dd><span class="vval">mpsum2</span></dd></div>
+<div><dt>Group</dt><dd><span class="vval"><a href="../sniper-rifles.html#weapon_precisionrifle">Sniper</a></span></dd></div>
+<div><dt>Fabricante</dt><dd><span class="vval">No citado por la wiki</span></dd></div>
 </dl>
 </div>
 

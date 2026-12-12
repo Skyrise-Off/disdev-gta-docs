@@ -4,6 +4,7 @@ parent: "Fegyverek"
 grand_parent: "GTA V"
 nav_order: 21
 permalink: "/hu/gta-v/weapons/components.html"
+icon: "puzzle"
 lang: "hu"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Vozidla"
 grand_parent: "GTA V"
 nav_order: 3
 permalink: "/cs/gta-v/vehicles/classes.html"
+icon: "list-details"
 lang: "cs"
 generated: true
 ---

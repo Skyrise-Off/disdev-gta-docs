@@ -9,6 +9,8 @@
 [![Véhicules](https://img.shields.io/badge/v%C3%A9hicules-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/vehicles/catalogue/)
 [![Armes](https://img.shields.io/badge/armes-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/weapons/)
 [![Licence : CC0-1.0](https://img.shields.io/badge/licence-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-DisDev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
+[![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
 **Une base de connaissances claire et visuelle sur l'univers GTA. Des faits et des liens, chaque source citée.**
 
@@ -24,6 +26,8 @@
 - **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC et marque.
 - **Marques de véhicules** : 65 marques avec logo, inspiration réelle, jeux et modèles, plus les marques des autres GTA.
 - **Armes** : 113 armes par catégorie (hash, modèle, DLC, groupe) et leurs fabricants.
+- **Composants et teintes des armes** : une page par arme.
+- **Braquages** : les 22 braquages du mode histoire et de GTA Online, avec préparations, joueurs, lieu, approches, véhicules et armes liés.
 - **Tout est relié** : une classe, une marque, un modèle ou une arme renvoie toujours à sa page ou à sa fiche.
 - **14 langues** : anglais (par défaut), français, allemand, espagnol, portugais du Brésil, néerlandais, polonais, turc, italien, tchèque, suédois, danois, roumain, hongrois. Mêmes pages, mêmes adresses et ancres ; les noms de code restent en anglais partout. Les traductions autres que l'anglais et le français sont faites avec l'aide d'outils automatiques : les corrections sont les bienvenues (`tools/build/i18n/<code>.js`).
 

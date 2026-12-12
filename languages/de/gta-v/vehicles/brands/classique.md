@@ -16,12 +16,12 @@ generated: true
 Amerikanischer Hersteller von Oldtimer-Coupés (GTA Online).
 
 <dl class="dd-facts">
-<div><dt>Wiki-Seite</dt><dd><a href="https://gta.fandom.com/wiki/Classique">Classique</a></dd></div>
-<div><dt>Spiele (Wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA Online, GTA VI</dd></div>
-<div><dt>Reales Vorbild (Wiki)</dt><dd>Oldsmobile</dd></div>
-<div><dt>Name in den Spieldaten</dt><dd><code>Classique</code></dd></div>
-<div><dt>Fahrzeugtypen</dt><dd>Autos</dd></div>
-<div><dt>Logo (Wiki-Dateiseite)</dt><dd><a href="https://gta.fandom.com/wiki/File:Classique-GTAO-TextLogo.svg">Classique-GTAO-TextLogo.svg</a></dd></div>
+<div><dt>Wiki-Seite</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Classique">Classique</a></span></dd></div>
+<div><dt>Spiele (Wiki)</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA Online, GTA VI</span></dd></div>
+<div><dt>Reales Vorbild (Wiki)</dt><dd><span class="vval">Oldsmobile</span></dd></div>
+<div><dt>Name in den Spieldaten</dt><dd><span class="vval"><code>Classique</code></span></dd></div>
+<div><dt>Fahrzeugtypen</dt><dd><span class="vval">Autos</span></dd></div>
+<div><dt>Logo (Wiki-Dateiseite)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Classique-GTAO-TextLogo.svg">Classique-GTAO-TextLogo.svg</a></span></dd></div>
 </dl>
 
 ## Modelle
@@ -31,7 +31,7 @@ Quelle: Fahrzeugliste des Spiels (Anzeigenamen auf Englisch), mit Hash und DLC a
 Bilder: [FiveM-Dokumentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/broadway.webp" alt="Broadway" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/muscle.html#broadway" title="Broadway">Broadway</a><a class="vsub" href="classique.html"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/98/Classique-GTAO-TextLogo.svg/revision/latest?cb=20210922083253" alt="" loading="lazy"><span>Classique</span></a><dl class="vfields"><div><dt>Model</dt><dd title="broadway"><code>broadway</code><button type="button" class="vcopy" data-copy="broadway" data-done="Kopiert" aria-label="Kopieren broadway" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2361724968"><code>2361724968</code><button type="button" class="vcopy" data-copy="2361724968" data-done="Kopiert" aria-label="Kopieren 2361724968" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Los Santos Drug Wars (build 2802)">Los Santos Drug Wars (build 2802)</dd></div><div><dt>Class</dt><dd><a href="../catalogue/muscle.html">Muscle</a></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/broadway.webp" alt="Broadway" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/muscle.html#broadway" title="Broadway">Broadway</a><a class="vsub" href="classique.html"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/98/Classique-GTAO-TextLogo.svg/revision/latest?cb=20210922083253" alt="" loading="lazy"><span>Classique</span></a><dl class="vfields"><div><dt>Model</dt><dd title="broadway"><code>broadway</code><button type="button" class="vcopy" data-copy="broadway" data-done="Kopiert" aria-label="Kopieren broadway" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2361724968"><code>2361724968</code><button type="button" class="vcopy" data-copy="2361724968" data-done="Kopiert" aria-label="Kopieren 2361724968" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Los Santos Drug Wars (build 2802)"><span class="vval">Los Santos Drug Wars (build 2802)</span></dd></div><div><dt>Class</dt><dd><span class="vval"><a href="../catalogue/muscle.html">Muscle</a></span></dd></div></dl></div></div>
 </div>
 
 ## Hinweise

@@ -4,6 +4,7 @@ parent: "Járműmárkák"
 grand_parent: "Járművek"
 nav_order: 0
 permalink: "/hu/gta-v/vehicles/brands/table.html"
+icon: "list-details"
 lang: "hu"
 generated: true
 ---

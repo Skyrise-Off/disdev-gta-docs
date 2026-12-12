@@ -4,6 +4,7 @@ parent: "Fordonsmärken"
 grand_parent: "Fordon"
 nav_order: 0
 permalink: "/sv/gta-v/vehicles/brands/table.html"
+icon: "list-details"
 lang: "sv"
 generated: true
 ---

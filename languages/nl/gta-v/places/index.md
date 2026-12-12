@@ -3,6 +3,7 @@ title: "Locaties"
 parent: "GTA V"
 nav_order: 2
 permalink: "/nl/gta-v/places/"
+icon: "map-pin"
 lang: "nl"
 generated: true
 ---

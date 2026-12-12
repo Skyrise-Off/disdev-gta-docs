@@ -14,12 +14,12 @@ generated: true
 Cykelproducent (et betamærke ifølge wikien, nævnt i løbsdataene).
 
 <dl class="dd-facts">
-<div><dt>Wikiside</dt><dd><a href="https://gta.fandom.com/wiki/PED_Cycles">PED Cycles</a></dd></div>
-<div><dt>Spil (wiki)</dt><dd>GTA V, GTA Online</dd></div>
-<div><dt>Virkelig inspiration (wiki)</dt><dd>BMC Switzerland</dd></div>
-<div><dt>Navn i spildataene</dt><dd>— (ingen model bærer dette mærke)</dd></div>
-<div><dt>Køretøjstyper</dt><dd>—</dd></div>
-<div><dt>Logo (wikiens filside)</dt><dd>—</dd></div>
+<div><dt>Wikiside</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/PED_Cycles">PED Cycles</a></span></dd></div>
+<div><dt>Spil (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Virkelig inspiration (wiki)</dt><dd><span class="vval">BMC Switzerland</span></dd></div>
+<div><dt>Navn i spildataene</dt><dd><span class="vval">— (ingen model bærer dette mærke)</span></dd></div>
+<div><dt>Køretøjstyper</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logo (wikiens filside)</dt><dd><span class="vval">—</span></dd></div>
 </dl>
 
 ## Modeller

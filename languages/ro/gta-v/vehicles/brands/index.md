@@ -449,6 +449,7 @@ cards:
     text: "mașini, utilitare"
     badge: "3 modele"
 permalink: "/ro/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "ro"
 generated: true
 ---

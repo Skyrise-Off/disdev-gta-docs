@@ -4,6 +4,7 @@ parent: "Arme"
 grand_parent: "GTA V"
 nav_order: 21
 permalink: "/ro/gta-v/weapons/components.html"
+icon: "puzzle"
 lang: "ro"
 generated: true
 ---

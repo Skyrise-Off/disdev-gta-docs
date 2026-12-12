@@ -3,6 +3,7 @@ title: "Vehicle classes"
 parent: "Vehicles"
 grand_parent: "GTA V"
 nav_order: 3
+icon: "list-details"
 lang: "en"
 generated: true
 ---

@@ -1,0 +1,2125 @@
+[
+  {
+    "slug": "the-jewel-store-job",
+    "name": "The Jewel Store Job",
+    "wiki": "The Jewel Store Job",
+    "game": "GTA V",
+    "update": "Base game",
+    "year": 2013,
+    "setups": [
+      "Casing the Jewel Store",
+      "Bugstars Equipment",
+      "BZ Gas Grenades",
+      "Carbine Rifles"
+    ],
+    "players": "Michael, Franklin",
+    "location": "Vangelico, Rockford Hills, Los Santos",
+    "approaches": [
+      "Smart",
+      "Loud"
+    ],
+    "crew": [
+      "Driver",
+      "Gunman",
+      "Hacker"
+    ],
+    "planner": "Lester Crest",
+    "vehicles": [
+      "Bugstars Burrito",
+      "Burrito",
+      "Primo",
+      "Benson"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Bugstars Burrito",
+        "spawn": "burrito2"
+      },
+      {
+        "name": "Burrito",
+        "spawn": "burrito"
+      },
+      {
+        "name": "Primo",
+        "spawn": "primo"
+      },
+      {
+        "name": "Benson",
+        "spawn": "benson"
+      }
+    ],
+    "weapons": [
+      "BZ Gas",
+      "Carbine Rifle"
+    ],
+    "weaponRefs": [
+      {
+        "name": "BZ Gas",
+        "hash": "WEAPON_BZGAS"
+      },
+      {
+        "name": "Carbine Rifle",
+        "hash": "WEAPON_CARBINERIFLE"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/4/49/TheJewelStoreJob-GTAV-Montage.jpg/revision/latest?cb=20140405121255",
+    "imageFile": "TheJewelStoreJob-GTAV-Montage.jpg",
+    "summary": "Michael needs money to settle his debt with Martin Madrazo, so he and Franklin rob the Vangelico jewelry store with help from Lester and three hired specialists. The crew either gasses the shop through a roof vent (Smart) or storms it openly (Loud), then flees on motorbikes through the storm drains to a waiting truck.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Jewel_Store_Job",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_V",
+      "https://gta.fandom.com/wiki/Heist_Crew_Members_in_GTA_V"
+    ]
+  },
+  {
+    "slug": "the-merryweather-heist",
+    "name": "The Merryweather Heist",
+    "wiki": "The Merryweather Heist",
+    "game": "GTA V",
+    "update": "Base game",
+    "year": 2013,
+    "setups": [
+      "Scouting the Port",
+      "Minisub",
+      "Cargobob"
+    ],
+    "players": "Trevor, Michael, Franklin",
+    "location": "Port of Los Santos (Freighter) / Pacific Ocean near Paleto Cove (Offshore)",
+    "approaches": [
+      "Freighter",
+      "Offshore"
+    ],
+    "crew": [],
+    "planner": "Trevor Philips",
+    "vehicles": [
+      "Submersible",
+      "Cargobob",
+      "Dinghy",
+      "Bodhi",
+      "Packer"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Submersible",
+        "spawn": "submersible"
+      },
+      {
+        "name": "Cargobob",
+        "spawn": "cargobob"
+      },
+      {
+        "name": "Dinghy",
+        "spawn": "dinghy"
+      },
+      {
+        "name": "Bodhi",
+        "spawn": "bodhi2"
+      },
+      {
+        "name": "Packer",
+        "spawn": "packer"
+      }
+    ],
+    "weapons": [
+      "Sniper Rifle",
+      "Sticky Bomb"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Sniper Rifle",
+        "hash": "WEAPON_SNIPERRIFLE"
+      },
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/4/42/GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg/revision/latest?cb=20140405122351",
+    "imageFile": "GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg",
+    "summary": "Trevor, with Wade and Floyd, pulls Michael and Franklin into stealing an experimental device that Merryweather Security is moving at sea. They either sink the cargo ship carrying it and recover the device from the wreck (Freighter), or airlift a mini-sub to the offshore test site and grab it from the seabed (Offshore). Lester then tells them it is a weapon they must hand back.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Merryweather_Heist",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_V"
+    ]
+  },
+  {
+    "slug": "blitz-play",
+    "name": "Blitz Play",
+    "wiki": "Blitz Play",
+    "game": "GTA V",
+    "update": "Base game",
+    "year": 2013,
+    "setups": [
+      "Masks",
+      "Boiler Suits",
+      "Trash Truck",
+      "Tow Truck",
+      "Getaway Vehicle"
+    ],
+    "players": "Michael, Franklin, Trevor",
+    "location": "Cypress Flats, Los Santos",
+    "approaches": [],
+    "crew": [],
+    "planner": "Michael De Santa (job ordered by the FIB / Steve Haines)",
+    "vehicles": [
+      "Trashmaster",
+      "Tow Truck",
+      "Stockade",
+      "Bodhi",
+      "Buzzard"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Trashmaster",
+        "spawn": "trash"
+      },
+      {
+        "name": "Tow Truck",
+        "spawn": "towtruck"
+      },
+      {
+        "name": "Stockade",
+        "spawn": "stockade"
+      },
+      {
+        "name": "Bodhi",
+        "spawn": "bodhi2"
+      },
+      {
+        "name": "Buzzard",
+        "spawn": "buzzard2"
+      }
+    ],
+    "weapons": [
+      "Sticky Bomb"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045",
+    "imageFile": "BlitzPlay-Mission-GTAV.png",
+    "summary": "On orders from FIB agent Steve Haines, the three protagonists hit an IAA armored truck carrying drug money. A garbage truck blocks the street, a tow truck rams the van, its doors are blown open and the crew fights off police and NOOSE units before burning the garbage truck to cover their escape.",
+    "sources": [
+      "https://gta.fandom.com/wiki/Blitz_Play",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_V"
+    ]
+  },
+  {
+    "slug": "the-paleto-score",
+    "name": "The Paleto Score",
+    "wiki": "The Paleto Score",
+    "game": "GTA V",
+    "update": "Base game",
+    "year": 2013,
+    "setups": [
+      "Military Hardware"
+    ],
+    "players": "Michael, Trevor, Franklin",
+    "location": "Blaine County Savings Bank, Paleto Bay",
+    "approaches": [],
+    "crew": [
+      "Gunman"
+    ],
+    "planner": "Lester Crest (job for the FIB)",
+    "vehicles": [
+      "Dozer",
+      "Utility Truck",
+      "Police Maverick",
+      "Sheriff Cruiser",
+      "Rhino Tank"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Dozer",
+        "spawn": "bulldozer"
+      },
+      {
+        "name": "Utility Truck",
+        "spawn": "utillitruck"
+      },
+      {
+        "name": "Police Maverick",
+        "spawn": "polmav"
+      },
+      {
+        "name": "Sheriff Cruiser",
+        "spawn": "sheriff"
+      },
+      {
+        "name": "Rhino Tank",
+        "spawn": "rhino"
+      }
+    ],
+    "weapons": [
+      "Minigun"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Minigun",
+        "hash": "WEAPON_MINIGUN"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/2/20/ThePaletoScore-GTA5.png/revision/latest?cb=20131026173822",
+    "imageFile": "ThePaletoScore-GTA5.png",
+    "summary": "Michael, Trevor, a hired gunman and Franklin rob the small bank in Paleto Bay to fund a later raid for the FIB. Wearing heavy armor stolen from a military convoy, the robbers walk out through police and army units while Franklin picks them up in a bulldozer and they escape on a freight train; most of the take goes to the FIB.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Paleto_Score",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_V",
+      "https://gta.fandom.com/wiki/Heist_Crew_Members_in_GTA_V"
+    ]
+  },
+  {
+    "slug": "the-bureau-raid",
+    "name": "The Bureau Raid",
+    "wiki": "The Bureau Raid",
+    "game": "GTA V",
+    "update": "Base game",
+    "year": 2013,
+    "setups": [
+      "Architect's Plans",
+      "Fire Truck",
+      "Getaway Vehicle"
+    ],
+    "players": "Michael, Franklin",
+    "location": "FIB Headquarters, Pillbox Hill, Los Santos",
+    "approaches": [
+      "Covert",
+      "Roof"
+    ],
+    "crew": [
+      "Driver",
+      "Gunman",
+      "Hacker"
+    ],
+    "planner": "Lester Crest (job for Steve Haines)",
+    "vehicles": [
+      "Fire Truck",
+      "Ambulance",
+      "Burrito",
+      "Buzzard Attack Chopper",
+      "Police Cruiser"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Fire Truck",
+        "spawn": "firetruk"
+      },
+      {
+        "name": "Ambulance",
+        "spawn": "ambulance"
+      },
+      {
+        "name": "Burrito",
+        "spawn": "burrito"
+      },
+      {
+        "name": "Buzzard Attack Chopper",
+        "spawn": "buzzard"
+      },
+      {
+        "name": "Police Cruiser",
+        "spawn": "police"
+      }
+    ],
+    "weapons": [
+      "Sticky Bomb",
+      "Tear Gas"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      },
+      {
+        "name": "Tear Gas",
+        "hash": "WEAPON_SMOKEGRENADE"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/5/5f/TheBureauRaid-GTAV-Thumbnail.jpg/revision/latest?cb=20140715185250",
+    "imageFile": "TheBureauRaid-GTAV-Thumbnail.jpg",
+    "summary": "Michael and Franklin break into the FIB building to pull data from its servers about Steve Haines. They either start a fire and enter disguised as firefighters (Covert) or rappel in from a helicopter onto the roof (Roof), then fight their way down and out of the burning tower.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Bureau_Raid",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_V",
+      "https://gta.fandom.com/wiki/Heist_Crew_Members_in_GTA_V"
+    ]
+  },
+  {
+    "slug": "the-big-score",
+    "name": "The Big Score",
+    "wiki": "The Big Score (GTA V)",
+    "game": "GTA V",
+    "update": "Base game",
+    "year": 2013,
+    "setups": [
+      "Planning the Big Score",
+      "Stingers",
+      "Gauntlet",
+      "Driller",
+      "Sidetracked",
+      "Getaway Vehicle"
+    ],
+    "players": "Michael, Franklin, Trevor",
+    "location": "Union Depository, Los Santos",
+    "approaches": [
+      "Subtle",
+      "Obvious"
+    ],
+    "crew": [
+      "Driver",
+      "Gunman",
+      "Hacker"
+    ],
+    "planner": "Lester Crest",
+    "vehicles": [
+      "Police Transporter",
+      "Gauntlet",
+      "Stockade",
+      "Cutter",
+      "Skylift",
+      "Freight Train",
+      "Frogger",
+      "Oracle",
+      "Cavalcade",
+      "Granger",
+      "Buzzard Attack Chopper"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Police Transporter",
+        "spawn": "policet"
+      },
+      {
+        "name": "Gauntlet",
+        "spawn": "gauntlet"
+      },
+      {
+        "name": "Stockade",
+        "spawn": "stockade"
+      },
+      {
+        "name": "Cutter",
+        "spawn": "cutter"
+      },
+      {
+        "name": "Skylift",
+        "spawn": "skylift"
+      },
+      {
+        "name": "Freight Train",
+        "spawn": "freight"
+      },
+      {
+        "name": "Frogger",
+        "spawn": "frogger"
+      },
+      {
+        "name": "Oracle",
+        "spawn": "oracle2"
+      },
+      {
+        "name": "Cavalcade",
+        "spawn": "cavalcade"
+      },
+      {
+        "name": "Granger",
+        "spawn": "granger"
+      },
+      {
+        "name": "Buzzard Attack Chopper",
+        "spawn": "buzzard"
+      }
+    ],
+    "weapons": [
+      "Sticky Bomb",
+      "RPG",
+      "Grenade"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      },
+      {
+        "name": "RPG",
+        "hash": "WEAPON_RPG"
+      },
+      {
+        "name": "Grenade",
+        "hash": "WEAPON_GRENADE"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047",
+    "imageFile": "GTA5-mission-heist-thebigscore-custom.jpg",
+    "summary": "The final heist of the story targets the gold reserves of the Union Depository. The crew either hijacks armored trucks and drives the gold out in disguise before switching to tuned Gauntlets (Subtle), or drills into the vault and lifts the gold out by helicopter to a moving train (Obvious).",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Big_Score_(GTA_V)",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_V",
+      "https://gta.fandom.com/wiki/Heist_Crew_Members_in_GTA_V"
+    ]
+  },
+  {
+    "slug": "the-fleeca-job",
+    "name": "The Fleeca Job",
+    "wiki": "The Fleeca Job",
+    "game": "GTA Online",
+    "update": "Heists",
+    "year": 2015,
+    "setups": [
+      "Fleeca Job - Scope Out",
+      "Fleeca Job - Kuruma"
+    ],
+    "players": "2",
+    "location": "Fleeca Bank, Great Ocean Highway, Banham Canyon",
+    "approaches": [],
+    "crew": [
+      "Driver",
+      "Driller"
+    ],
+    "planner": "Lester Crest",
+    "vehicles": [
+      "Kuruma",
+      "Kuruma (Armored)",
+      "Cargobob"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Kuruma",
+        "spawn": "kuruma"
+      },
+      {
+        "name": "Kuruma (Armored)",
+        "spawn": "kuruma2"
+      },
+      {
+        "name": "Cargobob",
+        "spawn": "cargobob"
+      }
+    ],
+    "weapons": [
+      "Pump Shotgun"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Pump Shotgun",
+        "hash": "WEAPON_PUMPSHOTGUN"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605",
+    "imageFile": "FleecaJobandScopeOut-JobImage-GTAO.jpg",
+    "summary": "The tutorial heist of GTA Online, played by two players. The Driver brings the armored Kuruma and keeps the hostages in check while the Driller hacks the vault and drills safety deposit box 167; the pair then lose the police and are lifted away by a Cargobob.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Fleeca_Job",
+      "https://gta.fandom.com/wiki/Fleeca_Job",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-prison-break",
+    "name": "The Prison Break",
+    "wiki": "The Prison Break",
+    "game": "GTA Online",
+    "update": "Heists",
+    "year": 2015,
+    "setups": [
+      "Prison Break - Plane",
+      "Prison Break - Bus",
+      "Prison Break - Station",
+      "Prison Break - Wet Work"
+    ],
+    "players": "4",
+    "location": "Bolingbroke Penitentiary, Blaine County",
+    "approaches": [],
+    "crew": [
+      "Prison Officer",
+      "Prisoner",
+      "Demolition",
+      "Pilot"
+    ],
+    "planner": "Agent 14",
+    "vehicles": [
+      "Velum 5-Seater",
+      "Prison Bus",
+      "Police Riot",
+      "Buzzard Attack Chopper",
+      "P-996 LAZER",
+      "Casco"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Velum 5-Seater",
+        "spawn": "velum2"
+      },
+      {
+        "name": "Police Riot",
+        "spawn": "riot"
+      },
+      {
+        "name": "Buzzard Attack Chopper",
+        "spawn": "buzzard"
+      },
+      {
+        "name": "P-996 LAZER",
+        "spawn": "lazer"
+      },
+      {
+        "name": "Casco",
+        "spawn": "casco"
+      }
+    ],
+    "weapons": [
+      "AP Pistol",
+      "Special Carbine",
+      "Pump Shotgun",
+      "Pistol",
+      "Sticky Bomb"
+    ],
+    "weaponRefs": [
+      {
+        "name": "AP Pistol",
+        "hash": "WEAPON_APPISTOL"
+      },
+      {
+        "name": "Special Carbine",
+        "hash": "WEAPON_SPECIALCARBINE"
+      },
+      {
+        "name": "Pump Shotgun",
+        "hash": "WEAPON_PUMPSHOTGUN"
+      },
+      {
+        "name": "Pistol",
+        "hash": "WEAPON_PISTOL"
+      },
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254",
+    "imageFile": "PrisonBreak-JobImage-GTAO.jpg",
+    "summary": "Four players free scientist Maxim Rashkovsky from Bolingbroke. Two go inside posing as a guard and an inmate on a stolen transport bus, one destroys the real bus and provides air cover from a helicopter, and the pilot flies everyone out in a smuggling plane while evading fighter jets.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Prison_Break",
+      "https://gta.fandom.com/wiki/Prison_Break",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-humane-labs-raid",
+    "name": "The Humane Labs Raid",
+    "wiki": "The Humane Labs Raid",
+    "game": "GTA Online",
+    "update": "Heists",
+    "year": 2015,
+    "setups": [
+      "Humane Raid - Key Codes",
+      "Humane Raid - Insurgents",
+      "Humane Raid - EMP",
+      "Humane Raid - Valkyrie",
+      "Humane Raid - Deliver EMP"
+    ],
+    "players": "4",
+    "location": "Humane Labs and Research, Blaine County",
+    "approaches": [],
+    "crew": [
+      "Ground Team",
+      "Pilot",
+      "Gunner"
+    ],
+    "planner": "Agent 14",
+    "vehicles": [
+      "Valkyrie",
+      "Insurgent",
+      "Insurgent Pick-Up",
+      "Dinghy",
+      "Mesa",
+      "Buzzard Attack Chopper"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Valkyrie",
+        "spawn": "valkyrie"
+      },
+      {
+        "name": "Insurgent",
+        "spawn": "insurgent2"
+      },
+      {
+        "name": "Insurgent Pick-Up",
+        "spawn": "insurgent"
+      },
+      {
+        "name": "Dinghy",
+        "spawn": "dinghy"
+      },
+      {
+        "name": "Mesa",
+        "spawn": "mesa"
+      },
+      {
+        "name": "Buzzard Attack Chopper",
+        "spawn": "buzzard"
+      }
+    ],
+    "weapons": [
+      "Special Carbine",
+      "Pump Shotgun",
+      "Flare Gun",
+      "Grenade",
+      "Sticky Bomb"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Special Carbine",
+        "hash": "WEAPON_SPECIALCARBINE"
+      },
+      {
+        "name": "Pump Shotgun",
+        "hash": "WEAPON_PUMPSHOTGUN"
+      },
+      {
+        "name": "Flare Gun",
+        "hash": "WEAPON_FLAREGUN"
+      },
+      {
+        "name": "Grenade",
+        "hash": "WEAPON_GRENADE"
+      },
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849",
+    "imageFile": "HumaneRaid-JobImage-GTAO.jpg",
+    "summary": "After an EMP knocks out the facility power, a two-player ground team parachutes into Humane Labs, takes the research data and escapes through a flooded cooling tunnel. The other two players fly a Valkyrie gunship overhead to hold off Merryweather and then collect the ground team at the beach.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Humane_Labs_Raid",
+      "https://gta.fandom.com/wiki/Humane_Raid",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "series-a-funding",
+    "name": "Series A Funding",
+    "wiki": "Series A Funding",
+    "game": "GTA Online",
+    "update": "Heists",
+    "year": 2015,
+    "setups": [
+      "Series A - Coke",
+      "Series A - Trash Truck",
+      "Series A - Bikers",
+      "Series A - Weed",
+      "Series A - Steal Meth"
+    ],
+    "players": "4",
+    "location": "TPI warehouse, East Vinewood, to El Gordo Lighthouse, Blaine County",
+    "approaches": [],
+    "crew": [],
+    "planner": "Trevor Philips",
+    "vehicles": [
+      "Mule",
+      "Technical",
+      "Trashmaster",
+      "Baller",
+      "Slamvan",
+      "Daemon",
+      "Frogger"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Mule",
+        "spawn": "mule"
+      },
+      {
+        "name": "Technical",
+        "spawn": "technical"
+      },
+      {
+        "name": "Trashmaster",
+        "spawn": "trash"
+      },
+      {
+        "name": "Baller",
+        "spawn": "baller"
+      },
+      {
+        "name": "Slamvan",
+        "spawn": "slamvan"
+      },
+      {
+        "name": "Daemon",
+        "spawn": "daemon"
+      },
+      {
+        "name": "Frogger",
+        "spawn": "frogger"
+      }
+    ],
+    "weapons": [],
+    "weaponRefs": [],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/d/df/SeriesA-JobImage-GTAO.jpg/revision/latest?cb=20160521125359",
+    "imageFile": "SeriesA-JobImage-GTAO.jpg",
+    "summary": "The crew steals drugs from several gangs so that Trevor Philips Industries can make one big sale. In the finale they defend the stash at a warehouse, then escort the loaded trucks across the state to the buyer at El Gordo Lighthouse, who turns out to be an undercover federal agent.",
+    "sources": [
+      "https://gta.fandom.com/wiki/Series_A_Funding",
+      "https://gta.fandom.com/wiki/Series_A",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-pacific-standard-job",
+    "name": "The Pacific Standard Job",
+    "wiki": "The Pacific Standard Job",
+    "game": "GTA Online",
+    "update": "Heists",
+    "year": 2015,
+    "setups": [
+      "Pacific Standard - Vans",
+      "Pacific Standard - Signal",
+      "Pacific Standard - Hack",
+      "Pacific Standard - Convoy",
+      "Pacific Standard - Bikes"
+    ],
+    "players": "4",
+    "location": "Pacific Standard Public Deposit Bank, Downtown Vinewood",
+    "approaches": [],
+    "crew": [
+      "Hacker",
+      "Demolition",
+      "Crowd Control"
+    ],
+    "planner": "Lester Crest",
+    "vehicles": [
+      "Lectro",
+      "Boxville",
+      "Gang Burrito",
+      "Savage",
+      "Dinghy",
+      "Police Cruiser",
+      "Sheriff SUV"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Lectro",
+        "spawn": "lectro"
+      },
+      {
+        "name": "Boxville",
+        "spawn": "boxville"
+      },
+      {
+        "name": "Gang Burrito",
+        "spawn": "gburrito"
+      },
+      {
+        "name": "Savage",
+        "spawn": "savage"
+      },
+      {
+        "name": "Dinghy",
+        "spawn": "dinghy"
+      },
+      {
+        "name": "Police Cruiser",
+        "spawn": "police"
+      },
+      {
+        "name": "Sheriff SUV",
+        "spawn": "sheriff2"
+      }
+    ],
+    "weapons": [
+      "Special Carbine"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Special Carbine",
+        "hash": "WEAPON_SPECIALCARBINE"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941",
+    "imageFile": "PacificStandard-JobImage-GTAO.jpg",
+    "summary": "The last of the original heists has four players rob the main Pacific Standard branch. Two players hold the crowd while the others burn through the security gates with thermal charges and hack the vault; the crew then escapes on Lectro bikes, jumps off a canyon bridge and parachutes to a boat.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Pacific_Standard_Job",
+      "https://gta.fandom.com/wiki/Pacific_Standard",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-data-breaches",
+    "name": "The Data Breaches",
+    "wiki": "The Data Breaches",
+    "game": "GTA Online",
+    "update": "The Doomsday Heist",
+    "year": 2017,
+    "setups": [
+      "Heist Prep: Paramedic Equipment",
+      "Heist Prep: Deluxos",
+      "Heist Prep: Akula",
+      "Setup: Dead Courier",
+      "Setup: Signal Intercepts",
+      "Setup: Server Farm"
+    ],
+    "players": "2-4",
+    "location": "IAA base, Satellite Relay Station, Grand Senora Desert",
+    "approaches": [],
+    "crew": [],
+    "planner": "Lester Crest and Avon Hertz",
+    "vehicles": [
+      "Deluxo",
+      "Akula",
+      "Mesa",
+      "Brickade",
+      "Buzzard Attack Chopper"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Deluxo",
+        "spawn": "deluxo"
+      },
+      {
+        "name": "Akula",
+        "spawn": "akula"
+      },
+      {
+        "name": "Mesa",
+        "spawn": "mesa"
+      },
+      {
+        "name": "Brickade",
+        "spawn": "brickade"
+      },
+      {
+        "name": "Buzzard Attack Chopper",
+        "spawn": "buzzard"
+      }
+    ],
+    "weapons": [],
+    "weaponRefs": [],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/2/2e/TheDataBreaches-GTAO-JobImage.jpg/revision/latest?cb=20230921114030",
+    "imageFile": "TheDataBreaches-GTAO-JobImage.jpg",
+    "summary": "Act I of The Doomsday Heist. Working with Lester and Avon Hertz, the crew fights through an IAA base under attack, clears the server level and uses the base turrets to repel the assault.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Data_Breaches",
+      "https://gta.fandom.com/wiki/The_Doomsday_Heist",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-bogdan-problem",
+    "name": "The Bogdan Problem",
+    "wiki": "The Bogdan Problem",
+    "game": "GTA Online",
+    "update": "The Doomsday Heist",
+    "year": 2017,
+    "setups": [
+      "Heist Prep: Keycards",
+      "Heist Prep: ULP Intel",
+      "Heist Prep: Riot Control Van",
+      "Heist Prep: Strombergs",
+      "Heist Prep: Torpedo ECU",
+      "Setup: Avenger",
+      "Setup: Rescue ULP",
+      "Setup: Salvage Hard Drives",
+      "Setup: Submarine Recon"
+    ],
+    "players": "2-4",
+    "location": "Submarine off Paleto Cove, Blaine County",
+    "approaches": [],
+    "crew": [
+      "Submarine Team",
+      "Air Support"
+    ],
+    "planner": "Lester Crest and Avon Hertz",
+    "vehicles": [
+      "Stromberg",
+      "Avenger",
+      "RCV",
+      "Buzzard Attack Chopper",
+      "FH-1 Hunter",
+      "Savage",
+      "Dubsta 6x6",
+      "Valkyrie MOD.0"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Stromberg",
+        "spawn": "stromberg"
+      },
+      {
+        "name": "Avenger",
+        "spawn": "avenger"
+      },
+      {
+        "name": "RCV",
+        "spawn": "riot2"
+      },
+      {
+        "name": "Buzzard Attack Chopper",
+        "spawn": "buzzard"
+      },
+      {
+        "name": "FH-1 Hunter",
+        "spawn": "hunter"
+      },
+      {
+        "name": "Savage",
+        "spawn": "savage"
+      },
+      {
+        "name": "Dubsta 6x6",
+        "spawn": "dubsta3"
+      },
+      {
+        "name": "Valkyrie MOD.0",
+        "spawn": "valkyrie2"
+      }
+    ],
+    "weapons": [],
+    "weaponRefs": [],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/c/c8/TheBogdanProblem-GTAO-JobImage.jpg/revision/latest?cb=20230921114030",
+    "imageFile": "TheBogdanProblem-GTAO-JobImage.jpg",
+    "summary": "Act II of The Doomsday Heist. One team reaches a submarine in Stromberg submersible cars and storms it to confront its commander Bogdan, while the other team covers them from an Avenger. Avon then reveals his own plans, the sub is scuttled and the crew must escape.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Bogdan_Problem",
+      "https://gta.fandom.com/wiki/The_Doomsday_Heist",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-doomsday-scenario",
+    "name": "The Doomsday Scenario",
+    "wiki": "The Doomsday Scenario",
+    "game": "GTA Online",
+    "update": "The Doomsday Heist",
+    "year": 2017,
+    "setups": [
+      "Heist Prep: Marked Cash",
+      "Heist Prep: Recon",
+      "Heist Prep: Chernobog",
+      "Heist Prep: Flight Path",
+      "Heist Prep: Test Site Intel",
+      "Heist Prep: Onboard Computer",
+      "Setup: Rescue Agent 14",
+      "Setup: Escort ULP",
+      "Setup: Barrage",
+      "Setup: Khanjali",
+      "Setup: Air Defenses"
+    ],
+    "players": "2-4",
+    "location": "Launch facility under Mount Chiliad, Blaine County",
+    "approaches": [],
+    "crew": [],
+    "planner": "Lester Crest",
+    "vehicles": [
+      "Barrage",
+      "TM-02 Khanjali",
+      "Chernobog",
+      "Volatol",
+      "Thruster",
+      "Mesa",
+      "Insurgent Pick-Up",
+      "Brickade",
+      "Akula",
+      "Buzzard Attack Chopper"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Barrage",
+        "spawn": "barrage"
+      },
+      {
+        "name": "TM-02 Khanjali",
+        "spawn": "khanjali"
+      },
+      {
+        "name": "Chernobog",
+        "spawn": "chernobog"
+      },
+      {
+        "name": "Volatol",
+        "spawn": "volatol"
+      },
+      {
+        "name": "Thruster",
+        "spawn": "thruster"
+      },
+      {
+        "name": "Mesa",
+        "spawn": "mesa"
+      },
+      {
+        "name": "Insurgent Pick-Up",
+        "spawn": "insurgent"
+      },
+      {
+        "name": "Brickade",
+        "spawn": "brickade"
+      },
+      {
+        "name": "Akula",
+        "spawn": "akula"
+      },
+      {
+        "name": "Buzzard Attack Chopper",
+        "spawn": "buzzard"
+      }
+    ],
+    "weapons": [
+      "Minigun"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Minigun",
+        "hash": "WEAPON_MINIGUN"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/5/5d/TheDoomsdayScenario-GTAO-JobImage.jpg/revision/latest?cb=20230921114031",
+    "imageFile": "TheDoomsdayScenario-GTAO-JobImage.jpg",
+    "summary": "Act III and finale of The Doomsday Heist. The crew drives an armored vehicle into a secret base under Mount Chiliad, hacks consoles to stop a missile launch, destroys the AI servers with the orbital cannon and finally chases down Avon Hertz using jetpacks.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Doomsday_Scenario",
+      "https://gta.fandom.com/wiki/The_Doomsday_Heist",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-diamond-casino-heist",
+    "name": "The Diamond Casino Heist",
+    "wiki": "The Diamond Casino Heist",
+    "game": "GTA Online",
+    "update": "The Diamond Casino Heist",
+    "year": 2019,
+    "setups": [
+      "Setup: Casino Scoping",
+      "Heist Prep: Vault Contents",
+      "Heist Prep: Unmarked Weapons",
+      "Heist Prep: Getaway Vehicles",
+      "Heist Prep: Hacking Device",
+      "Heist Prep: Vault Keycards",
+      "Heist Prep: Guard Patrol Routes",
+      "Heist Prep: Duggan Shipments",
+      "Heist Prep: Security Intel",
+      "Heist Prep: Power Drills",
+      "Heist Prep: Masks",
+      "Heist Prep: Security Pass",
+      "Heist Prep: Nano Drones",
+      "Heist Prep: Vault Lasers",
+      "Heist Prep: EMP Device",
+      "Heist Prep: Infiltration Suits",
+      "Heist Prep: Gruppe Sechs Gear Part 1",
+      "Heist Prep: Gruppe Sechs Gear Part 2",
+      "Heist Prep: Bugstar Gear Part 1",
+      "Heist Prep: Bugstar Gear Part 2",
+      "Heist Prep: Maintenance Gear Part 1",
+      "Heist Prep: Maintenance Gear Part 2",
+      "Heist Prep: Vault Drills",
+      "Heist Prep: Firefighter Gear",
+      "Heist Prep: NOOSE Gear",
+      "Heist Prep: Thermal Charges",
+      "Heist Prep: Vault Explosives",
+      "Heist Prep: Reinforced Armor",
+      "Heist Prep: Tunnel Boring Machine"
+    ],
+    "players": "2-4",
+    "location": "The Diamond Casino & Resort, Vinewood, Los Santos",
+    "approaches": [
+      "Silent & Sneaky",
+      "The Big Con",
+      "Aggressive"
+    ],
+    "crew": [
+      "Gunman",
+      "Driver",
+      "Hacker"
+    ],
+    "planner": "Lester Crest (hired by Georgina Cheng)",
+    "vehicles": [
+      "Stockade",
+      "Bugstars Burrito",
+      "Trashmaster",
+      "Gauntlet Hellfire",
+      "Cargobob",
+      "Zhaba",
+      "Vagrant",
+      "Outlaw",
+      "Everon",
+      "Sultan Classic",
+      "Gauntlet Classic",
+      "Ellie",
+      "Komoda",
+      "Retinue Mk II",
+      "Drift Yosemite",
+      "Sugoi",
+      "Jugular",
+      "Manchez",
+      "Stryder",
+      "Defiler",
+      "Lectro",
+      "Issi Classic",
+      "Asbo",
+      "Blista Kanjo",
+      "Sentinel Classic"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Stockade",
+        "spawn": "stockade"
+      },
+      {
+        "name": "Bugstars Burrito",
+        "spawn": "burrito2"
+      },
+      {
+        "name": "Trashmaster",
+        "spawn": "trash"
+      },
+      {
+        "name": "Gauntlet Hellfire",
+        "spawn": "gauntlet4"
+      },
+      {
+        "name": "Cargobob",
+        "spawn": "cargobob"
+      },
+      {
+        "name": "Zhaba",
+        "spawn": "zhaba"
+      },
+      {
+        "name": "Vagrant",
+        "spawn": "vagrant"
+      },
+      {
+        "name": "Outlaw",
+        "spawn": "outlaw"
+      },
+      {
+        "name": "Everon",
+        "spawn": "everon"
+      },
+      {
+        "name": "Sultan Classic",
+        "spawn": "sultan2"
+      },
+      {
+        "name": "Gauntlet Classic",
+        "spawn": "gauntlet3"
+      },
+      {
+        "name": "Ellie",
+        "spawn": "ellie"
+      },
+      {
+        "name": "Komoda",
+        "spawn": "komoda"
+      },
+      {
+        "name": "Retinue Mk II",
+        "spawn": "retinue2"
+      },
+      {
+        "name": "Drift Yosemite",
+        "spawn": "driftyosemite"
+      },
+      {
+        "name": "Sugoi",
+        "spawn": "sugoi"
+      },
+      {
+        "name": "Jugular",
+        "spawn": "jugular"
+      },
+      {
+        "name": "Manchez",
+        "spawn": "manchez"
+      },
+      {
+        "name": "Stryder",
+        "spawn": "stryder"
+      },
+      {
+        "name": "Defiler",
+        "spawn": "defiler"
+      },
+      {
+        "name": "Lectro",
+        "spawn": "lectro"
+      },
+      {
+        "name": "Issi Classic",
+        "spawn": "issi3"
+      },
+      {
+        "name": "Asbo",
+        "spawn": "asbo"
+      },
+      {
+        "name": "Blista Kanjo",
+        "spawn": "kanjo"
+      }
+    ],
+    "weapons": [
+      "Pump Shotgun Mk II",
+      "Pistol .50",
+      "Stun Gun",
+      "Knife",
+      "SMG Mk II",
+      "Ceramic Pistol",
+      "Switchblade",
+      "Pipe Bomb",
+      "Pipe Wrench",
+      "Carbine Rifle Mk II",
+      "Bullpup Rifle Mk II",
+      "Assault Rifle Mk II",
+      "Carbine Rifle",
+      "Heavy Pistol",
+      "SMG",
+      "Proximity Mine",
+      "Machete",
+      "Assault Shotgun",
+      "Combat PDW",
+      "Sawed-Off Shotgun",
+      "Heavy Shotgun",
+      "Sticky Bomb",
+      "Crowbar",
+      "Assault Rifle",
+      "Compact Rifle",
+      "Combat MG",
+      "Assault SMG",
+      "Combat Pistol",
+      "Machine Pistol",
+      "Grenade",
+      "Hammer",
+      "Bullpup Shotgun",
+      "Sweeper Shotgun",
+      "Pump Shotgun",
+      "Micro SMG",
+      "Vintage Pistol",
+      "Molotov",
+      "Knuckle Duster",
+      "Double Barrel Shotgun",
+      "Heavy Revolver"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Pump Shotgun Mk II",
+        "hash": "WEAPON_PUMPSHOTGUN_MK2"
+      },
+      {
+        "name": "Pistol .50",
+        "hash": "WEAPON_PISTOL50"
+      },
+      {
+        "name": "Stun Gun",
+        "hash": "WEAPON_STUNGUN"
+      },
+      {
+        "name": "Knife",
+        "hash": "WEAPON_KNIFE"
+      },
+      {
+        "name": "SMG Mk II",
+        "hash": "WEAPON_SMG_MK2"
+      },
+      {
+        "name": "Ceramic Pistol",
+        "hash": "WEAPON_CERAMICPISTOL"
+      },
+      {
+        "name": "Switchblade",
+        "hash": "WEAPON_SWITCHBLADE"
+      },
+      {
+        "name": "Pipe Bomb",
+        "hash": "WEAPON_PIPEBOMB"
+      },
+      {
+        "name": "Pipe Wrench",
+        "hash": "WEAPON_WRENCH"
+      },
+      {
+        "name": "Carbine Rifle Mk II",
+        "hash": "WEAPON_CARBINERIFLE_MK2"
+      },
+      {
+        "name": "Bullpup Rifle Mk II",
+        "hash": "WEAPON_BULLPUPRIFLE_MK2"
+      },
+      {
+        "name": "Assault Rifle Mk II",
+        "hash": "WEAPON_ASSAULTRIFLE_MK2"
+      },
+      {
+        "name": "Carbine Rifle",
+        "hash": "WEAPON_CARBINERIFLE"
+      },
+      {
+        "name": "Heavy Pistol",
+        "hash": "WEAPON_HEAVYPISTOL"
+      },
+      {
+        "name": "SMG",
+        "hash": "WEAPON_SMG"
+      },
+      {
+        "name": "Proximity Mine",
+        "hash": "WEAPON_PROXMINE"
+      },
+      {
+        "name": "Machete",
+        "hash": "WEAPON_MACHETE"
+      },
+      {
+        "name": "Assault Shotgun",
+        "hash": "WEAPON_ASSAULTSHOTGUN"
+      },
+      {
+        "name": "Combat PDW",
+        "hash": "WEAPON_COMBATPDW"
+      },
+      {
+        "name": "Sawed-Off Shotgun",
+        "hash": "WEAPON_SAWNOFFSHOTGUN"
+      },
+      {
+        "name": "Heavy Shotgun",
+        "hash": "WEAPON_HEAVYSHOTGUN"
+      },
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      },
+      {
+        "name": "Crowbar",
+        "hash": "WEAPON_CROWBAR"
+      },
+      {
+        "name": "Assault Rifle",
+        "hash": "WEAPON_ASSAULTRIFLE"
+      },
+      {
+        "name": "Compact Rifle",
+        "hash": "WEAPON_COMPACTRIFLE"
+      },
+      {
+        "name": "Combat MG",
+        "hash": "WEAPON_COMBATMG"
+      },
+      {
+        "name": "Assault SMG",
+        "hash": "WEAPON_ASSAULTSMG"
+      },
+      {
+        "name": "Combat Pistol",
+        "hash": "WEAPON_COMBATPISTOL"
+      },
+      {
+        "name": "Machine Pistol",
+        "hash": "WEAPON_MACHINEPISTOL"
+      },
+      {
+        "name": "Grenade",
+        "hash": "WEAPON_GRENADE"
+      },
+      {
+        "name": "Hammer",
+        "hash": "WEAPON_HAMMER"
+      },
+      {
+        "name": "Bullpup Shotgun",
+        "hash": "WEAPON_BULLPUPSHOTGUN"
+      },
+      {
+        "name": "Sweeper Shotgun",
+        "hash": "WEAPON_AUTOSHOTGUN"
+      },
+      {
+        "name": "Pump Shotgun",
+        "hash": "WEAPON_PUMPSHOTGUN"
+      },
+      {
+        "name": "Micro SMG",
+        "hash": "WEAPON_MICROSMG"
+      },
+      {
+        "name": "Vintage Pistol",
+        "hash": "WEAPON_VINTAGEPISTOL"
+      },
+      {
+        "name": "Molotov",
+        "hash": "WEAPON_MOLOTOV"
+      },
+      {
+        "name": "Knuckle Duster",
+        "hash": "WEAPON_KNUCKLE"
+      },
+      {
+        "name": "Double Barrel Shotgun",
+        "hash": "WEAPON_DBSHOTGUN"
+      },
+      {
+        "name": "Heavy Revolver",
+        "hash": "WEAPON_REVOLVER"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022",
+    "imageFile": "TheDiamondCasinoHeist-GTAO.png",
+    "summary": "Georgina Cheng hires the player and Lester to rob the vault of The Diamond Casino & Resort, planned from an arcade used as a front. After scoping the casino and its vault, the leader picks one of three approaches, completes Freemode prep jobs and hires an NPC gunman, driver and hacker who each take a cut.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Diamond_Casino_Heist",
+      "https://gta.fandom.com/wiki/The_Diamond_Casino_Heist/Preparations",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online",
+      "https://gta.fandom.com/wiki/GTA_Online:_The_Diamond_Casino_Heist"
+    ]
+  },
+  {
+    "slug": "the-cayo-perico-heist",
+    "name": "The Cayo Perico Heist",
+    "wiki": "The Cayo Perico Heist",
+    "game": "GTA Online",
+    "update": "The Cayo Perico Heist",
+    "year": 2020,
+    "setups": [
+      "Heist Prep: Gather Intel",
+      "Heist Prep: Kosatka",
+      "Heist Prep: Alkonost",
+      "Heist Prep: Velum",
+      "Heist Prep: Stealth helicopter",
+      "Heist Prep: Patrol Boat",
+      "Heist Prep: Longfin",
+      "Heist Prep: Safe Code",
+      "Heist Prep: Plasma Cutter",
+      "Heist Prep: Fingerprint Cloner",
+      "Heist Prep: Cutting Torch",
+      "Heist Prep: Demolition Charges",
+      "Heist Prep: Unmarked Weapons",
+      "Heist Prep: Disrupt Weapons",
+      "Heist Prep: Disrupt Armor",
+      "Heist Prep: Disrupt Air Support"
+    ],
+    "players": "1-4",
+    "location": "El Rubio's Compound, Cayo Perico",
+    "approaches": [],
+    "crew": [
+      "Airstrike",
+      "Supply Drop",
+      "Sniper",
+      "Helicopter Backup",
+      "Recon Drone",
+      "Weapon Stash"
+    ],
+    "planner": "Miguel Madrazo (with Pavel)",
+    "vehicles": [
+      "Kosatka",
+      "RO-86 Alkonost",
+      "Velum 5-Seater",
+      "Annihilator Stealth",
+      "Kurtz 31 Patrol Boat",
+      "Longfin"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Kosatka",
+        "spawn": "kosatka"
+      },
+      {
+        "name": "RO-86 Alkonost",
+        "spawn": "alkonost"
+      },
+      {
+        "name": "Velum 5-Seater",
+        "spawn": "velum2"
+      },
+      {
+        "name": "Annihilator Stealth",
+        "spawn": "annihilator2"
+      },
+      {
+        "name": "Kurtz 31 Patrol Boat",
+        "spawn": "patrolboat"
+      },
+      {
+        "name": "Longfin",
+        "spawn": "longfin"
+      }
+    ],
+    "weapons": [
+      "Assault Shotgun",
+      "Machine Pistol",
+      "Machete",
+      "Grenade",
+      "Military Rifle",
+      "Pistol .50",
+      "Knuckle Duster",
+      "Sticky Bomb",
+      "Sniper Rifle",
+      "AP Pistol",
+      "Knife",
+      "Molotov",
+      "SMG Mk II",
+      "SNS Pistol Mk II",
+      "Pipe Bomb",
+      "Assault Rifle Mk II",
+      "Pistol Mk II"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Assault Shotgun",
+        "hash": "WEAPON_ASSAULTSHOTGUN"
+      },
+      {
+        "name": "Machine Pistol",
+        "hash": "WEAPON_MACHINEPISTOL"
+      },
+      {
+        "name": "Machete",
+        "hash": "WEAPON_MACHETE"
+      },
+      {
+        "name": "Grenade",
+        "hash": "WEAPON_GRENADE"
+      },
+      {
+        "name": "Military Rifle",
+        "hash": "WEAPON_MILITARYRIFLE"
+      },
+      {
+        "name": "Pistol .50",
+        "hash": "WEAPON_PISTOL50"
+      },
+      {
+        "name": "Knuckle Duster",
+        "hash": "WEAPON_KNUCKLE"
+      },
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      },
+      {
+        "name": "Sniper Rifle",
+        "hash": "WEAPON_SNIPERRIFLE"
+      },
+      {
+        "name": "AP Pistol",
+        "hash": "WEAPON_APPISTOL"
+      },
+      {
+        "name": "Knife",
+        "hash": "WEAPON_KNIFE"
+      },
+      {
+        "name": "Molotov",
+        "hash": "WEAPON_MOLOTOV"
+      },
+      {
+        "name": "SMG Mk II",
+        "hash": "WEAPON_SMG_MK2"
+      },
+      {
+        "name": "SNS Pistol Mk II",
+        "hash": "WEAPON_SNSPISTOL_MK2"
+      },
+      {
+        "name": "Pipe Bomb",
+        "hash": "WEAPON_PIPEBOMB"
+      },
+      {
+        "name": "Assault Rifle Mk II",
+        "hash": "WEAPON_ASSAULTRIFLE_MK2"
+      },
+      {
+        "name": "Pistol Mk II",
+        "hash": "WEAPON_PISTOL_MK2"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808",
+    "imageFile": "TheCayoPericoHeist-GTAO-JobImage.jpg",
+    "summary": "Planned from a Kosatka submarine, this heist sends the player to the private island of drug lord Juan Strickler (El Rubio) to steal a primary target from his compound plus any secondary loot. Unlike earlier heists it can be played entirely solo, and the island can be entered and left by several routes chosen freely during the finale.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Cayo_Perico_Heist",
+      "https://gta.fandom.com/wiki/The_Cayo_Perico_Heist/Preparations",
+      "https://gta.fandom.com/wiki/The_Cayo_Perico_Heist/Finale",
+      "https://gta.fandom.com/wiki/Heist_Prep:_Unmarked_Weapons_(The_Cayo_Perico_Heist)",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "contracts",
+    "name": "Contracts (Auto Shop Robbery Contracts)",
+    "wiki": "Contracts (mission series)",
+    "game": "GTA Online",
+    "update": "Los Santos Tuners",
+    "year": 2021,
+    "setups": [
+      "The Bank Contract",
+      "The Data Contract",
+      "The Superdollar Deal",
+      "The Prison Contract",
+      "The Agency Deal",
+      "The E.C.U Job",
+      "The Lost Contract",
+      "The Union Depository Contract"
+    ],
+    "players": "1-4",
+    "location": "Various (planned from the Auto Shop)",
+    "approaches": [],
+    "crew": [],
+    "planner": "Sessanta (with KDJ)",
+    "vehicles": [
+      "Tailgater S"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Tailgater S",
+        "spawn": "tailgater2"
+      }
+    ],
+    "weapons": [
+      "Heavy Sniper Mk II",
+      "Heavy Pistol",
+      "Mini SMG",
+      "Sticky Bomb",
+      "Knife",
+      "Bullpup Rifle Mk II",
+      "Pistol",
+      "Machine Pistol",
+      "Pipe Bomb",
+      "Switchblade",
+      "Pump Shotgun Mk II",
+      "Pistol .50",
+      "Micro SMG"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Heavy Sniper Mk II",
+        "hash": "WEAPON_HEAVYSNIPER_MK2"
+      },
+      {
+        "name": "Heavy Pistol",
+        "hash": "WEAPON_HEAVYPISTOL"
+      },
+      {
+        "name": "Mini SMG",
+        "hash": "WEAPON_MINISMG"
+      },
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      },
+      {
+        "name": "Knife",
+        "hash": "WEAPON_KNIFE"
+      },
+      {
+        "name": "Bullpup Rifle Mk II",
+        "hash": "WEAPON_BULLPUPRIFLE_MK2"
+      },
+      {
+        "name": "Pistol",
+        "hash": "WEAPON_PISTOL"
+      },
+      {
+        "name": "Machine Pistol",
+        "hash": "WEAPON_MACHINEPISTOL"
+      },
+      {
+        "name": "Pipe Bomb",
+        "hash": "WEAPON_PIPEBOMB"
+      },
+      {
+        "name": "Switchblade",
+        "hash": "WEAPON_SWITCHBLADE"
+      },
+      {
+        "name": "Pump Shotgun Mk II",
+        "hash": "WEAPON_PUMPSHOTGUN_MK2"
+      },
+      {
+        "name": "Pistol .50",
+        "hash": "WEAPON_PISTOL50"
+      },
+      {
+        "name": "Micro SMG",
+        "hash": "WEAPON_MICROSMG"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641",
+    "imageFile": "CypherWeek-GTAO-RobberyContractsAdvert.jpg",
+    "summary": "Robbery contracts taken from the job board of an Auto Shop. Each contract has two Freemode planning missions and a finale that must be driven in a Tuner-class car; there are eight in total, the Union Depository Contract being the highest-paying and added later.",
+    "sources": [
+      "https://gta.fandom.com/wiki/Contracts_(mission_series)",
+      "https://gta.fandom.com/wiki/The_Union_Depository_Contract",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "salvage-yard-robberies",
+    "name": "Salvage Yard Robberies",
+    "wiki": "Salvage Yard Robberies",
+    "game": "GTA Online",
+    "update": "The Chop Shop",
+    "year": 2023,
+    "setups": [
+      "The Duggan Robbery",
+      "The Gangbanger Robbery",
+      "The Cargo Ship Robbery",
+      "The Podium Robbery",
+      "The McTony Robbery"
+    ],
+    "players": "1-4",
+    "location": "Various (planned from the Salvage Yard)",
+    "approaches": [],
+    "crew": [],
+    "planner": "Jamal Amir",
+    "vehicles": [
+      "Kosatka"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Kosatka",
+        "spawn": "kosatka"
+      }
+    ],
+    "weapons": [],
+    "weaponRefs": [],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/d/de/SalvageYardRobberies-GTAOe-NewswirePromo.jpg/revision/latest?cb=20231212153102",
+    "imageFile": "SalvageYardRobberies-GTAOe-NewswirePromo.jpg",
+    "summary": "From a Salvage Yard planning wall, the player picks one of three target cars that rotate weekly, completes a scope-out, planning work and robbery tasks, then steals the car. It can be sold to Yusuf Amir or broken down for scrap, and some targets can later be claimed as personal vehicles.",
+    "sources": [
+      "https://gta.fandom.com/wiki/Salvage_Yard_Robberies",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-cluckin-bell-farm-raid",
+    "name": "The Cluckin' Bell Farm Raid",
+    "wiki": "The Cluckin' Bell Farm Raid",
+    "game": "GTA Online",
+    "update": "The Chop Shop",
+    "year": 2024,
+    "setups": [
+      "Slush Fund",
+      "Breaking and Entering",
+      "Concealed Weapons",
+      "Hit and Run",
+      "Disorganized Crime"
+    ],
+    "players": "1-4",
+    "location": "Cluckin' Bell factory, Paleto Bay",
+    "approaches": [
+      "Silent",
+      "Aggressive"
+    ],
+    "crew": [],
+    "planner": "Vincent Effenburger",
+    "vehicles": [
+      "Terrorbyte",
+      "Freight Train",
+      "Benson (Cluckin' Bell)",
+      "Gauntlet Interceptor"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Terrorbyte",
+        "spawn": "terbyte"
+      },
+      {
+        "name": "Freight Train",
+        "spawn": "freight"
+      },
+      {
+        "name": "Benson (Cluckin' Bell)",
+        "spawn": "benson2"
+      },
+      {
+        "name": "Gauntlet Interceptor",
+        "spawn": "polgauntlet"
+      }
+    ],
+    "weapons": [
+      "Hacking Device"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Hacking Device",
+        "hash": "WEAPON_HACKINGDEVICE"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432",
+    "imageFile": "TheCluckinBellFarmRaid-GTAO-Artwork.jpg",
+    "summary": "A heist-style strand with no rank or property requirement, given by LSPD officer Vincent Effenburger. After five setup missions the player raids a cartel cocaine operation hidden in the Cluckin' Bell factory in Paleto Bay, entering by freight train, with the approach decided in the last setup.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Cluckin'_Bell_Farm_Raid",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-fib-files",
+    "name": "The FIB Files",
+    "wiki": "The FIB Files",
+    "game": "GTA Online",
+    "update": "Agents of Sabotage",
+    "year": 2024,
+    "setups": [
+      "The Brute Force File",
+      "The Black Box File",
+      "The Fine Art File",
+      "The Project Breakaway File"
+    ],
+    "players": "1-4",
+    "location": "Various (planned from the Darnell Bros. Garment Factory)",
+    "approaches": [],
+    "crew": [],
+    "planner": "Jodi Marshall",
+    "vehicles": [],
+    "vehicleRefs": [],
+    "weapons": [],
+    "weaponRefs": [],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTA%2B-December-2024-GTAOee-TheFIBFiles.jpg/revision/latest?cb=20241210171319",
+    "imageFile": "GTA+-December-2024-GTAOee-TheFIBFiles.jpg",
+    "summary": "Four clandestine operations started from the Darnell Inc. app after buying the Garment Factory. Each file needs three preparation missions before the operation itself, and one file each week is flagged as a Priority File that pays double.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_FIB_Files",
+      "https://gta.fandom.com/wiki/GTA_Online:_Agents_of_Sabotage",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "oscar-guzman-flies-again",
+    "name": "Oscar Guzman Flies Again",
+    "wiki": "Oscar Guzman Flies Again",
+    "game": "GTA Online",
+    "update": "Agents of Sabotage",
+    "year": 2025,
+    "setups": [
+      "Up and Running",
+      "Setup: Mogul",
+      "Setup: Intel",
+      "Setup: Iron Mule",
+      "Setup: Ammunition",
+      "The Titan Job"
+    ],
+    "players": "1-4",
+    "location": "McKenzie Field, Grapeseed, Blaine County",
+    "approaches": [],
+    "crew": [],
+    "planner": "Oscar Guzman",
+    "vehicles": [
+      "Titan 250 D",
+      "Mogul",
+      "DH-7 Iron Mule",
+      "Mobile Operations Center",
+      "Kosatka",
+      "Freight Train"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Titan 250 D",
+        "spawn": "titan2"
+      },
+      {
+        "name": "Mogul",
+        "spawn": "mogul"
+      },
+      {
+        "name": "DH-7 Iron Mule",
+        "spawn": "cargobob5"
+      },
+      {
+        "name": "Mobile Operations Center",
+        "spawn": "trailerlarge"
+      },
+      {
+        "name": "Kosatka",
+        "spawn": "kosatka"
+      },
+      {
+        "name": "Freight Train",
+        "spawn": "freight"
+      }
+    ],
+    "weapons": [],
+    "weaponRefs": [],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/5/58/OscarGuzmanFliesAgain-GTAO-Artwork.jpg/revision/latest?cb=20250228154903",
+    "imageFile": "OscarGuzmanFliesAgain-GTAO-Artwork.jpg",
+    "summary": "After buying the McKenzie Field Hangar, the player helps arms smuggler Oscar Guzman steal a Titan 250 D gunship from the arms maker Eberhard. The setups gather a Mogul, signal jammers, a DH-7 Iron Mule and ammunition; the stolen gunship is then used against Eberhard targets before Oscar sells it.",
+    "sources": [
+      "https://gta.fandom.com/wiki/Oscar_Guzman_Flies_Again",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online"
+    ]
+  },
+  {
+    "slug": "the-kortz-center-heist",
+    "name": "The Kortz Center Heist",
+    "wiki": "The Kortz Center Heist",
+    "game": "GTA Online",
+    "update": "The Kortz Center Heist",
+    "year": 2026,
+    "setups": [
+      "Scope Out Kortz Center",
+      "Prep: Staff Key Card",
+      "Prep: Tactical Equipment",
+      "Prep: Alpha Mail Disguise",
+      "Prep: Hazmat Suit",
+      "Prep: Street Loadout",
+      "Prep: Security Loadout",
+      "Prep: Military Loadout",
+      "Prep: Manchez",
+      "Prep: Armored Caracara",
+      "Prep: Annihilator Stealth",
+      "Prep: Access Code",
+      "Prep: Hacking Device",
+      "Prep: Guard Shipments",
+      "Prep: Guard Routes",
+      "Prep: Glass Cutter",
+      "Prep: Power Drills",
+      "Prep: EMP Charges"
+    ],
+    "players": "1-4",
+    "location": "Kortz Center, Pacific Bluffs, Los Santos",
+    "approaches": [],
+    "crew": [],
+    "planner": "Mr. Faber (with Raf De Angelis)",
+    "vehicles": [
+      "Manchez",
+      "Caracara",
+      "Annihilator Stealth"
+    ],
+    "vehicleRefs": [
+      {
+        "name": "Manchez",
+        "spawn": "manchez"
+      },
+      {
+        "name": "Caracara",
+        "spawn": "caracara"
+      },
+      {
+        "name": "Annihilator Stealth",
+        "spawn": "annihilator2"
+      }
+    ],
+    "weapons": [
+      "Battle Rifle",
+      "Mini SMG",
+      "Pistol",
+      "Pipe Bomb",
+      "Machete",
+      "Pump Shotgun Mk II",
+      "Bullpup Rifle",
+      "Heavy Shotgun",
+      "Machine Pistol",
+      "Stun Gun",
+      "Combat Pistol",
+      "Grenade",
+      "Switchblade",
+      "Marksman Rifle Mk II",
+      "Military Rifle",
+      "Assault Shotgun",
+      "Tactical SMG",
+      "Sticky Bomb",
+      "Knife",
+      "Heavy Sniper Mk II"
+    ],
+    "weaponRefs": [
+      {
+        "name": "Battle Rifle",
+        "hash": "WEAPON_BATTLERIFLE"
+      },
+      {
+        "name": "Mini SMG",
+        "hash": "WEAPON_MINISMG"
+      },
+      {
+        "name": "Pistol",
+        "hash": "WEAPON_PISTOL"
+      },
+      {
+        "name": "Pipe Bomb",
+        "hash": "WEAPON_PIPEBOMB"
+      },
+      {
+        "name": "Machete",
+        "hash": "WEAPON_MACHETE"
+      },
+      {
+        "name": "Pump Shotgun Mk II",
+        "hash": "WEAPON_PUMPSHOTGUN_MK2"
+      },
+      {
+        "name": "Bullpup Rifle",
+        "hash": "WEAPON_BULLPUPRIFLE"
+      },
+      {
+        "name": "Heavy Shotgun",
+        "hash": "WEAPON_HEAVYSHOTGUN"
+      },
+      {
+        "name": "Machine Pistol",
+        "hash": "WEAPON_MACHINEPISTOL"
+      },
+      {
+        "name": "Stun Gun",
+        "hash": "WEAPON_STUNGUN"
+      },
+      {
+        "name": "Combat Pistol",
+        "hash": "WEAPON_COMBATPISTOL"
+      },
+      {
+        "name": "Grenade",
+        "hash": "WEAPON_GRENADE"
+      },
+      {
+        "name": "Switchblade",
+        "hash": "WEAPON_SWITCHBLADE"
+      },
+      {
+        "name": "Marksman Rifle Mk II",
+        "hash": "WEAPON_MARKSMANRIFLE_MK2"
+      },
+      {
+        "name": "Military Rifle",
+        "hash": "WEAPON_MILITARYRIFLE"
+      },
+      {
+        "name": "Assault Shotgun",
+        "hash": "WEAPON_ASSAULTSHOTGUN"
+      },
+      {
+        "name": "Tactical SMG",
+        "hash": "WEAPON_TECPISTOL"
+      },
+      {
+        "name": "Sticky Bomb",
+        "hash": "WEAPON_STICKYBOMB"
+      },
+      {
+        "name": "Knife",
+        "hash": "WEAPON_KNIFE"
+      },
+      {
+        "name": "Heavy Sniper Mk II",
+        "hash": "WEAPON_HEAVYSNIPER_MK2"
+      }
+    ],
+    "image": "https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022",
+    "imageFile": "GTAO-KortzCenterHeist.jpg",
+    "summary": "Mr. Faber hires the player to steal a valuable painting from the vault of the Kortz Center art museum, planned from the Art Studio of a mansion. Like Cayo Perico it can be done solo, entering through the staff door, skylight, loading bay or sewer, and the payout drops if CCTV footage or guard witnesses are left behind; the leader can keep the painting as decoration instead of selling it.",
+    "sources": [
+      "https://gta.fandom.com/wiki/The_Kortz_Center_Heist",
+      "https://gta.fandom.com/wiki/The_Kortz_Center_Heist/Preparations",
+      "https://gta.fandom.com/wiki/The_Kortz_Center_Heist/Finale",
+      "https://gta.fandom.com/wiki/Heists_in_GTA_Online",
+      "https://gta.fandom.com/wiki/GTA_Online:_The_Kortz_Center_Heist"
+    ]
+  }
+]

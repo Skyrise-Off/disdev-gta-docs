@@ -4,6 +4,7 @@ parent: "Våben"
 grand_parent: "GTA V"
 nav_order: 21
 permalink: "/da/gta-v/weapons/components.html"
+icon: "puzzle"
 lang: "da"
 generated: true
 ---

@@ -13,12 +13,12 @@ generated: true
 Bicycle maker (a beta brand according to the wiki, named in the race data).
 
 <dl class="dd-facts">
-<div><dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/PED_Cycles">PED Cycles</a></dd></div>
-<div><dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd></div>
-<div><dt>Real-world inspiration (wiki)</dt><dd>BMC Switzerland</dd></div>
-<div><dt>Name in the game data</dt><dd>— (no model carries this badge)</dd></div>
-<div><dt>Vehicle types</dt><dd>—</dd></div>
-<div><dt>Logo (wiki file page)</dt><dd>—</dd></div>
+<div><dt>Wiki page</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/PED_Cycles">PED Cycles</a></span></dd></div>
+<div><dt>Games (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Real-world inspiration (wiki)</dt><dd><span class="vval">BMC Switzerland</span></dd></div>
+<div><dt>Name in the game data</dt><dd><span class="vval">— (no model carries this badge)</span></dd></div>
+<div><dt>Vehicle types</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logo (wiki file page)</dt><dd><span class="vval">—</span></dd></div>
 </dl>
 
 ## Models

@@ -3,6 +3,7 @@ title: "Cégek és márkák"
 parent: "GTA V"
 nav_order: 5
 permalink: "/hu/gta-v/companies-and-brands/"
+icon: "building-store"
 lang: "hu"
 generated: true
 ---

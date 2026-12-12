@@ -15,6 +15,7 @@ const LANGS = [...fs.readFileSync(path.join(ROOT, '_config.yml'), 'utf8').matchA
 
 const vehicles = DATA('vehicles.json');
 const CARDS = require('./i18n/cards.js');
+const { buildHeists, heistTexts } = require('./heists.js');
 const COMPONENTS = DATA('weapon-components.json');
 const brands = DATA('brands.json');
 const others = DATA('other-brands.json');
@@ -64,9 +65,10 @@ const logoImg = (url, alt, ratio, size) => `<span class="dd-logo dd-logo--${size
 const joaat = key => { let h = 0; for (const ch of key.toLowerCase()) { h = (h + ch.charCodeAt(0)) >>> 0; h = (h + (h << 10)) >>> 0; h = (h ^ (h >>> 6)) >>> 0; } h = (h + (h << 3)) >>> 0; h = (h ^ (h >>> 11)) >>> 0; return (h + (h << 15)) >>> 0; };
 const COPY_ICON = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg>';
 const copyBtn = (value, L) => `<button type="button" class="vcopy" data-copy="${esc(value)}" data-done="${esc(L.copied)}" aria-label="${esc(L.copy)} ${esc(value)}" title="${esc(L.copy)}">${COPY_ICON}</button>`;
-const row = (label, html, title) => `<div><dt>${label}</dt><dd${title ? ` title="${esc(title)}"` : ''}>${html}</dd></div>`;
-const codeRow = (label, value, L) => row(label, `<code>${esc(value)}</code>${copyBtn(value, L)}`, value);
-const picture = (src, alt, noImage) => src ? `<span class="vpic"><img src="${src}" alt="${esc(alt)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
+// row: plain value wrapped in a span so a long value ends with an ellipsis; codeRow: code value with a copy button.
+const row = (label, html, title) => `<div><dt>${label}</dt><dd${title ? ` title="${esc(title)}"` : ''}><span class="vval">${html}</span></dd></div>`;
+const codeRow = (label, value, L) => `<div><dt>${label}</dt><dd title="${esc(value)}"><code>${esc(value)}</code>${copyBtn(value, L)}</dd></div>`;
+const picture = (src, alt, noImage, fit) => src ? `<span class="vpic${fit ? ' vpic--' + fit : ''}"><img src="${src}" alt="${esc(alt)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
 const cardName = (name, href) => href ? `<a class="vname" href="${href}" title="${esc(name)}">${esc(name)}</a>` : `<span class="vname" title="${esc(name)}">${esc(name)}</span>`;
 const subtitle = (label, href, logo) => href ? `<a class="vsub" href="${href}">${logo ? `<img src="${logo}" alt="" loading="lazy">` : ''}<span>${esc(label)}</span></a>` : `<span class="vsub vsub--none">${esc(label)}</span>`;
 // dirs: { brands: path to the brands folder, catalogue: path to the catalogue folder } from the current page.
@@ -107,6 +109,26 @@ for (const m of makers) for (const t of m.wikiWeapons) makerOf[t.replace(/ \(HD 
 const weaponCat = w => WEAPON_CATS.find(c => c[1].includes(w.group));
 for (const w of weapons) if (!weaponCat(w)) throw new Error('no category for weapon group ' + w.group);
 
+// ---------- icons (assets/images/icons.svg: Tabler Icons, MIT) ----------
+const CLASS_ICON = ['car', 'car', 'car-suv', 'car', 'car', 'car', 'car', 'car', 'motorbike', 'car-4wd', 'bulldozer', 'tractor', 'truck-delivery', 'bike', 'sailboat', 'helicopter', 'plane', 'bus', 'ambulance', 'tank', 'truck', 'train', 'steering-wheel'];
+const WEAPON_ICON = { melee: 'sword', pistols: 'crosshair', smgs: 'bolt', 'assault-rifles': 'target', shotguns: 'circle-dot', 'sniper-rifles': 'focus-2', 'machine-guns': 'dots', heavy: 'rocket', thrown: 'bomb', misc: 'tool' };
+const ICONS = {
+  'index.md': 'home', 'gta-v/index.md': 'device-gamepad-2', 'gta-v/vehicles/index.md': 'car', 'gta-v/vehicles/catalogue/index.md': 'layout-grid',
+  'gta-v/vehicles/brands/index.md': 'tag', 'gta-v/vehicles/brands/table.md': 'list-details', 'gta-v/vehicles/classes.md': 'list-details',
+  'gta-v/weapons/index.md': 'crosshair', 'gta-v/weapons/manufacturers/index.md': 'building-factory-2', 'gta-v/weapons/components.md': 'puzzle',
+  'gta-v/places/index.md': 'map-pin', 'gta-v/characters/index.md': 'users', 'gta-v/companies-and-brands/index.md': 'building-store',
+  'gta-v/heists/index.md': 'moneybag', 'gta-v/missions/index.md': 'flag', 'gta-v/natives-and-data/index.md': 'code',
+};
+CLASS_SLUG.forEach((c, i) => { ICONS[`gta-v/vehicles/catalogue/${c}.md`] = CLASS_ICON[i]; });
+for (const [c, ic] of Object.entries(WEAPON_ICON)) ICONS[`gta-v/weapons/${c}.md`] = ic;
+// card url (site path, any language) -> icon of the page it opens
+const iconForUrl = u => {
+  let p = u.split('#')[0];
+  for (const l of LANGS.slice(1)) if (p === '/' + l || p.startsWith('/' + l + '/')) p = p.slice(l.length + 1);
+  p = p.replace(/^\//, '');
+  return ICONS[p.endsWith('/') || p === '' ? p + 'index.md' : p.replace(/\.html$/, '.md')];
+};
+
 // ---------- writing ----------
 let written = 0;
 // The first language is written at the root; the others in languages/<code>/ with a permalink
@@ -116,6 +138,8 @@ function page(lang, rel, front, body) {
   const file = path.join(ROOT, lang === LANGS[0] ? '' : path.join('languages', lang), rel);
   if (lang !== LANGS[0] && !front.permalink) front = { ...front, permalink: '/' + lang + pageUrl(rel) };
   if (fs.existsSync(file) && !/^generated: true$/m.test(fs.readFileSync(file, 'utf8').split('\n---')[0])) return; // hand-written page
+  if (ICONS[rel] && !front.icon) front = { ...front, icon: ICONS[rel] };
+  if (front.cards) front = { ...front, cards: front.cards.map(c => c.icon || !iconForUrl(c.url) ? c : { ...c, icon: iconForUrl(c.url) }) };
   const fm = Object.entries({ ...front, lang, generated: true }).filter(([, v]) => v !== undefined).map(([k, v]) => {
     if (k === 'cards') return 'cards:\n' + v.map(c => Object.entries(c).filter(([, x]) => x !== '' && x != null).map(([ck, cv], i) => (i ? '    ' : '  - ') + ck + ': ' + JSON.stringify(cv)).join('\n')).join('\n');
     return `${k}: ${typeof v === 'string' ? JSON.stringify(v) : v}`;
@@ -129,7 +153,8 @@ const sourcesLine = t => `${t.words.consulted} ${DATE}.`;
 
 for (const lang of LANGS) {
   const t = require(`./i18n/${lang}.js`);
-  const L = CARDS[lang] || CARDS.en; // every language of _config.yml needs its file
+  const L = CARDS[lang] || CARDS.en;
+  const HX = heistTexts(lang).ui; // every language of _config.yml needs its file
   const T = t.titles;
   const n = (k, count) => t.count(count, t.words[k], t.words[k + 's']);
   const kinds = list => KIND_ORDER.filter(k => list.some(v => KIND(v.class) === k));
@@ -157,7 +182,8 @@ ${t.home.contribute}
     { title: T.weapons, url: link(lang, '/gta-v/weapons/'), image: ART('weapons'), text: C.weapons, badge: n('weapon', weapons.length) },
     { title: T.characters, url: link(lang, '/gta-v/characters/'), image: ART('characters'), text: C.characters },
     { title: T.companies, url: link(lang, '/gta-v/companies-and-brands/'), image: ART('companies'), text: C.companies },
-    { title: T.missions, url: link(lang, '/gta-v/missions-and-heists/'), image: ART('missions'), text: C.missions },
+    { title: HX.title, url: link(lang, '/gta-v/heists/'), image: ART('heists'), text: HX.cardText },
+    { title: HX.missionsTitle, url: link(lang, '/gta-v/missions/'), image: ART('missions'), text: HX.missionsCard },
     { title: T.natives, url: link(lang, '/gta-v/natives-and-data/'), image: ART('natives'), text: C.natives },
   ] }, `
 # ${T.gtav}
@@ -170,10 +196,10 @@ ${t.gtav.intro}
 `);
 
   // --- stubs (written once, then hand-edited)
-  const stubs = [['places', T.places, 2], ['characters', T.characters, 4], ['companies-and-brands', T.companies, 5], ['missions-and-heists', T.missions, 6]];
-  const stubText = { places: t.stubs.places, characters: t.stubs.characters, 'companies-and-brands': t.stubs.companies, 'missions-and-heists': t.stubs.missions };
+  const stubs = [['places', T.places, 2], ['characters', T.characters, 4], ['companies-and-brands', T.companies, 5], ['missions', HX.missionsTitle, 7]];
+  const stubText = { places: t.stubs.places, characters: t.stubs.characters, 'companies-and-brands': t.stubs.companies, missions: HX.missionsText };
   for (const [slug, title, order] of stubs) page(lang, `gta-v/${slug}/index.md`, { title, parent: T.gtav, nav_order: order }, `# ${title}\n\n${stubText[slug]}\n\n${t.stubs.todo}`);
-  page(lang, 'gta-v/natives-and-data/index.md', { title: T.natives, parent: T.gtav, nav_order: 7 }, `
+  page(lang, 'gta-v/natives-and-data/index.md', { title: T.natives, parent: T.gtav, nav_order: 8 }, `
 # ${T.natives}
 
 ${t.stubs.natives}
@@ -443,6 +469,9 @@ ${COMP_TYPES.map(ty => [ty, allComps.filter(c => compType(c.name) === ty).sort((
 
 ${W.sources} ${sourcesLine(t)}
 `);
+  buildHeists(lang, { page, link, esc, row, picture, cardName, T, L, sourcesLine: sourcesLine(t),
+    vehicleUrl: spawn => `../vehicles/catalogue/${CLASS_SLUG[bySpawn[spawn].class]}.md#${spawn}`,
+    weaponUrl: hash => `../weapons/details/${hash.toLowerCase()}.md` });
   page(lang, 'gta-v/weapons/manufacturers/index.md', { title: T.manufacturers, parent: T.weapons, grand_parent: T.gtav, nav_order: 20, has_children: true, has_toc: false }, `
 # ${T.manufacturers}
 
@@ -476,6 +505,6 @@ ${t.words.sources}${lang === 'fr' ? ' :' : ':'} [GTA Wiki, ${m.wiki}](${wikiUrl(
 
   // UI texts for the includes (search, footer, switcher)
   fs.mkdirSync(path.join(ROOT, '_data', 'i18n'), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, '_data', 'i18n', `${lang}.yml`), '# Generated by tools/build/build.js\n' + Object.entries(t.ui).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n') + '\n');
+  fs.writeFileSync(path.join(ROOT, '_data', 'i18n', `${lang}.yml`), '# Generated by tools/build/build.js\n' + Object.entries({ ...t.ui, toLight: L.toLight, toDark: L.toDark, top: L.top }).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n') + '\n');
 }
 console.log(`${written} pages written for ${LANGS.join(', ')}`);

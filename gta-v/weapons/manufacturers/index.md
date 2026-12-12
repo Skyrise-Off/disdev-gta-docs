@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 20
 has_children: true
 has_toc: false
+icon: "building-factory-2"
 lang: "en"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Marcas de veículos"
 grand_parent: "Veículos"
 nav_order: 0
 permalink: "/pt-br/gta-v/vehicles/brands/table.html"
+icon: "list-details"
 lang: "pt-br"
 generated: true
 ---

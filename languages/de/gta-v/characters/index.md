@@ -3,6 +3,7 @@ title: "Charaktere"
 parent: "GTA V"
 nav_order: 4
 permalink: "/de/gta-v/characters/"
+icon: "users"
 lang: "de"
 generated: true
 ---

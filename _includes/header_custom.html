@@ -19,3 +19,5 @@ The first language lives at the site root, the others under /<code>/ with the sa
   {%- endfor -%}
   </ul>
 </details>
+{%- assign i18n = site.data.i18n[page.lang] -%}
+<button type="button" class="theme-toggle" aria-label="{{ i18n.toLight }}" title="{{ i18n.toLight }}" data-to-light="{{ i18n.toLight }}" data-to-dark="{{ i18n.toDark }}">{%- include icon.html name="sun" -%}{%- include icon.html name="moon" -%}</button>

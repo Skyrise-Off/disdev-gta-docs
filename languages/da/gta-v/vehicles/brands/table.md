@@ -4,6 +4,7 @@ parent: "Køretøjsmærker"
 grand_parent: "Køretøjer"
 nav_order: 0
 permalink: "/da/gta-v/vehicles/brands/table.html"
+icon: "list-details"
 lang: "da"
 generated: true
 ---

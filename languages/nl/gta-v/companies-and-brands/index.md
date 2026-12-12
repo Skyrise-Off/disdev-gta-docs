@@ -3,6 +3,7 @@ title: "Bedrijven en merken"
 parent: "GTA V"
 nav_order: 5
 permalink: "/nl/gta-v/companies-and-brands/"
+icon: "building-store"
 lang: "nl"
 generated: true
 ---

@@ -10,18 +10,22 @@ cards:
     image: "https://docs.fivem.net/vehicles/zentorno.webp"
     fit: "contain"
     text: "Todos os 921 veículos com imagem"
+    icon: "layout-grid"
   - title: "Marcas de veículos"
     url: "/pt-br/gta-v/vehicles/brands/"
     image: "https://static.wikia.nocookie.net/gtawiki/images/4/42/Pegassi-GTAO-Logo.png/revision/latest?cb=20200519135219"
     fit: "logo"
     logo_w: 31
     text: "65 marcas, uma página para cada"
+    icon: "tag"
   - title: "Classes de veículos"
     url: "/pt-br/gta-v/vehicles/classes.html"
     image: "https://docs.fivem.net/vehicles/police.webp"
     fit: "contain"
     text: "As 23 classes do jogo"
+    icon: "list-details"
 permalink: "/pt-br/gta-v/vehicles/"
+icon: "car"
 lang: "pt-br"
 generated: true
 ---

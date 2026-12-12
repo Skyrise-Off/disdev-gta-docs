@@ -9,6 +9,8 @@
 [![Vehicles](https://img.shields.io/badge/vehicles-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/vehicles/catalogue/)
 [![Weapons](https://img.shields.io/badge/weapons-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/weapons/)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-DisDev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
+[![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
 **A clean, visual knowledge base on the GTA universe. Facts and links, every source cited.**
 
@@ -26,6 +28,8 @@ Browse it on the website: every level is a grid of cards, down to the vehicle or
 - **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC and brand. Every vehicle has its own anchor (`super.html#adder`).
 - **Vehicle brands.** 65 brands with logo, real-world inspiration, games and model list, plus the brands of the other GTA games.
 - **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).
+- **Weapon components and tints.** Every weapon has its own page: components by type (component name, hash, other weapons that accept it) and tints with their index.
+- **Heists.** All 22 heists of GTA V story mode and GTA Online, from The Jewel Store Job to The Kortz Center Heist: update, year, setups, players, location, approaches, crew, linked vehicles and weapons.
 - **Everything is cross-linked.** A class, a brand, a model or a weapon always links to its page or card.
 - **14 languages.** English (default), Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Same pages, same URLs and anchors; code names (classes, model names, hashes, DLC) stay in English everywhere.
 - **Ready for more.** Places, characters, companies, missions and natives categories are in place and filled as we go.
@@ -80,6 +84,7 @@ gta-docs/
 - Facts: [GTA Wiki](https://gta.fandom.com/) (read through its API), [FiveM documentation](https://docs.fivem.net/docs/game-references/) and the game data. Each page cites its sources and the date they were consulted.
 - Vehicle and weapon pictures and brand logos are shown from their source sites (FiveM documentation, GTA Wiki). They belong to Rockstar Games and are not stored in this repository.
 - The category illustrations in `assets/images/cards/` were generated with AI (ChatGPT) in a loading-screen style. They are not Rockstar artwork.
+- Icons: [Tabler Icons](https://tabler.io/icons) (MIT) and brand glyphs from [Simple Icons](https://simpleicons.org) (CC0), in `assets/images/icons.svg`. Heist pictures are shown from the GTA Wiki.
 
 ## License
 

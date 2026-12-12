@@ -10,6 +10,8 @@ cards:
     tone: "dark"
     logo_w: 45
     text: "GTA V și GTA Online"
+    icon: "device-gamepad-2"
+icon: "home"
 lang: "ro"
 generated: true
 ---

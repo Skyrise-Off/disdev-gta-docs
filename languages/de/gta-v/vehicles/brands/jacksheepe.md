@@ -14,12 +14,12 @@ generated: true
 Hersteller von Landmaschinen (Rasenmäher, Traktor).
 
 <dl class="dd-facts">
-<div><dt>Wiki-Seite</dt><dd><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></dd></div>
-<div><dt>Spiele (Wiki)</dt><dd>GTA V, GTA Online</dd></div>
-<div><dt>Reales Vorbild (Wiki)</dt><dd>John Deere</dd></div>
-<div><dt>Name in den Spieldaten</dt><dd>— (kein Modell trägt dieses Emblem)</dd></div>
-<div><dt>Fahrzeugtypen</dt><dd>—</dd></div>
-<div><dt>Logo (Wiki-Dateiseite)</dt><dd>—</dd></div>
+<div><dt>Wiki-Seite</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></span></dd></div>
+<div><dt>Spiele (Wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Reales Vorbild (Wiki)</dt><dd><span class="vval">John Deere</span></dd></div>
+<div><dt>Name in den Spieldaten</dt><dd><span class="vval">— (kein Modell trägt dieses Emblem)</span></dd></div>
+<div><dt>Fahrzeugtypen</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logo (Wiki-Dateiseite)</dt><dd><span class="vval">—</span></dd></div>
 </dl>
 
 ## Modelle

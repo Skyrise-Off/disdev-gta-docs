@@ -4,6 +4,7 @@ parent: "Vehículos"
 grand_parent: "GTA V"
 nav_order: 3
 permalink: "/es/gta-v/vehicles/classes.html"
+icon: "list-details"
 lang: "es"
 generated: true
 ---

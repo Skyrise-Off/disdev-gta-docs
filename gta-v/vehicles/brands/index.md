@@ -448,6 +448,7 @@ cards:
     logo_w: 39
     text: "cars, utility"
     badge: "3 models"
+icon: "tag"
 lang: "en"
 generated: true
 ---

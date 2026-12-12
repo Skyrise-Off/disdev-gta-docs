@@ -16,9 +16,9 @@ generated: true
 <div><dt>Hash</dt><dd title="WEAPON_TECPISTOL"><code>WEAPON_TECPISTOL</code><button type="button" class="vcopy" data-copy="WEAPON_TECPISTOL" data-done="Copiat" aria-label="Copiază WEAPON_TECPISTOL" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="350597077"><code>350597077</code><button type="button" class="vcopy" data-copy="350597077" data-done="Copiat" aria-label="Copiază 350597077" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="W_PI_PistolSMG_M31"><code>W_PI_PistolSMG_M31</code><button type="button" class="vcopy" data-copy="W_PI_PistolSMG_M31" data-done="Copiat" aria-label="Copiază W_PI_PistolSMG_M31" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd>mp2023_01</dd></div>
-<div><dt>Group</dt><dd><a href="../smgs.html#weapon_tecpistol">SMG</a></dd></div>
-<div><dt>Producător</dt><dd><a href="../manufacturers/vom-feuer.html">Vom Feuer</a></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">mp2023_01</span></dd></div>
+<div><dt>Group</dt><dd><span class="vval"><a href="../smgs.html#weapon_tecpistol">SMG</a></span></dd></div>
+<div><dt>Producător</dt><dd><span class="vval"><a href="../manufacturers/vom-feuer.html">Vom Feuer</a></span></dd></div>
 </dl>
 </div>
 

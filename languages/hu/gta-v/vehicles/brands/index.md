@@ -449,6 +449,7 @@ cards:
     text: "autók, haszonjárművek"
     badge: "3 modell"
 permalink: "/hu/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "hu"
 generated: true
 ---

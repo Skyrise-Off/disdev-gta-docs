@@ -16,9 +16,9 @@ generated: true
 <div><dt>Hash</dt><dd title="WEAPON_FLASHLIGHT"><code>WEAPON_FLASHLIGHT</code><button type="button" class="vcopy" data-copy="WEAPON_FLASHLIGHT" data-done="Kopieret" aria-label="Kopiér WEAPON_FLASHLIGHT" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="2343591895"><code>2343591895</code><button type="button" class="vcopy" data-copy="2343591895" data-done="Kopieret" aria-label="Kopiér 2343591895" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_me_flashlight"><code>w_me_flashlight</code><button type="button" class="vcopy" data-copy="w_me_flashlight" data-done="Kopieret" aria-label="Kopiér w_me_flashlight" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd>mphalloween</dd></div>
-<div><dt>Group</dt><dd><a href="../melee.html#weapon_flashlight">Melee</a></dd></div>
-<div><dt>Producent</dt><dd><a href="../manufacturers/vom-feuer.html">Vom Feuer</a></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">mphalloween</span></dd></div>
+<div><dt>Group</dt><dd><span class="vval"><a href="../melee.html#weapon_flashlight">Melee</a></span></dd></div>
+<div><dt>Producent</dt><dd><span class="vval"><a href="../manufacturers/vom-feuer.html">Vom Feuer</a></span></dd></div>
 </dl>
 </div>
 

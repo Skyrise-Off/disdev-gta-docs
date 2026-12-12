@@ -14,12 +14,12 @@ generated: true
 Amerikansk chopper-producent; ifølge wikien er der intet synligt logo på dens modeller.
 
 <dl class="dd-facts">
-<div><dt>Wikiside</dt><dd><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></dd></div>
-<div><dt>Spil (wiki)</dt><dd>GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</dd></div>
-<div><dt>Virkelig inspiration (wiki)</dt><dd>American IronHorse</dd></div>
-<div><dt>Navn i spildataene</dt><dd>— (ingen model bærer dette mærke)</dd></div>
-<div><dt>Køretøjstyper</dt><dd>—</dd></div>
-<div><dt>Logo (wikiens filside)</dt><dd>—</dd></div>
+<div><dt>Wikiside</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></span></dd></div>
+<div><dt>Spil (wiki)</dt><dd><span class="vval">GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</span></dd></div>
+<div><dt>Virkelig inspiration (wiki)</dt><dd><span class="vval">American IronHorse</span></dd></div>
+<div><dt>Navn i spildataene</dt><dd><span class="vval">— (ingen model bærer dette mærke)</span></dd></div>
+<div><dt>Køretøjstyper</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logo (wikiens filside)</dt><dd><span class="vval">—</span></dd></div>
 </dl>
 
 ## Modeller

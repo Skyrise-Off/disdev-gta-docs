@@ -449,6 +449,7 @@ cards:
     text: "otomobiller, hizmet araçları"
     badge: "3 model"
 permalink: "/tr/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "tr"
 generated: true
 ---

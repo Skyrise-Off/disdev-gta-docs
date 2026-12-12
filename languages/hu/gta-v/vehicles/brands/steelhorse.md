@@ -14,12 +14,12 @@ generated: true
 Amerikai choppergyártó; a wiki szerint modelljein nem látható logó.
 
 <dl class="dd-facts">
-<div><dt>Wikioldal</dt><dd><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></dd></div>
-<div><dt>Játékok (wiki)</dt><dd>GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</dd></div>
-<div><dt>Valós ihlet (wiki)</dt><dd>American IronHorse</dd></div>
-<div><dt>Név a játék adataiban</dt><dd>— (egyetlen modell sem viseli ezt a jelzést)</dd></div>
-<div><dt>Járműtípusok</dt><dd>—</dd></div>
-<div><dt>Logó (wikis fájloldal)</dt><dd>—</dd></div>
+<div><dt>Wikioldal</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></span></dd></div>
+<div><dt>Játékok (wiki)</dt><dd><span class="vval">GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</span></dd></div>
+<div><dt>Valós ihlet (wiki)</dt><dd><span class="vval">American IronHorse</span></dd></div>
+<div><dt>Név a játék adataiban</dt><dd><span class="vval">— (egyetlen modell sem viseli ezt a jelzést)</span></dd></div>
+<div><dt>Járműtípusok</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval">—</span></dd></div>
 </dl>
 
 ## Modellek

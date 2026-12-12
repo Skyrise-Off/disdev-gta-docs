@@ -449,6 +449,7 @@ cards:
     text: "carros, utilitários"
     badge: "3 modelos"
 permalink: "/pt-br/gta-v/vehicles/brands/"
+icon: "tag"
 lang: "pt-br"
 generated: true
 ---

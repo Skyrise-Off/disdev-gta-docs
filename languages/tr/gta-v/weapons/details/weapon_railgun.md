@@ -16,9 +16,9 @@ generated: true
 <div><dt>Hash</dt><dd title="WEAPON_RAILGUN"><code>WEAPON_RAILGUN</code><button type="button" class="vcopy" data-copy="WEAPON_RAILGUN" data-done="Kopyalandı" aria-label="Kopyala WEAPON_RAILGUN" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="1834241177"><code>1834241177</code><button type="button" class="vcopy" data-copy="1834241177" data-done="Kopyalandı" aria-label="Kopyala 1834241177" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_ar_railgun"><code>w_ar_railgun</code><button type="button" class="vcopy" data-copy="w_ar_railgun" data-done="Kopyalandı" aria-label="Kopyala w_ar_railgun" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd>spupgrade</dd></div>
-<div><dt>Group</dt><dd><a href="../heavy.html#weapon_railgun">Heavy</a></dd></div>
-<div><dt>Üretici</dt><dd><a href="../manufacturers/coil.html">Coil</a></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">spupgrade</span></dd></div>
+<div><dt>Group</dt><dd><span class="vval"><a href="../heavy.html#weapon_railgun">Heavy</a></span></dd></div>
+<div><dt>Üretici</dt><dd><span class="vval"><a href="../manufacturers/coil.html">Coil</a></span></dd></div>
 </dl>
 </div>
 

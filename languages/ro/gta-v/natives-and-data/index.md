@@ -1,8 +1,9 @@
 ---
 title: "Native și date"
 parent: "GTA V"
-nav_order: 7
+nav_order: 8
 permalink: "/ro/gta-v/natives-and-data/"
+icon: "code"
 lang: "ro"
 generated: true
 ---

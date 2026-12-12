@@ -16,9 +16,9 @@ generated: true
 <div><dt>Hash</dt><dd title="WEAPON_COMPACTLAUNCHER"><code>WEAPON_COMPACTLAUNCHER</code><button type="button" class="vcopy" data-copy="WEAPON_COMPACTLAUNCHER" data-done="Kopierat" aria-label="Kopiera WEAPON_COMPACTLAUNCHER" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="125959754"><code>125959754</code><button type="button" class="vcopy" data-copy="125959754" data-done="Kopierat" aria-label="Kopiera 125959754" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_lr_compactgl"><code>w_lr_compactgl</code><button type="button" class="vcopy" data-copy="w_lr_compactgl" data-done="Kopierat" aria-label="Kopiera w_lr_compactgl" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd>mpbiker</dd></div>
-<div><dt>Group</dt><dd><a href="../heavy.html#weapon_compactlauncher">Heavy</a></dd></div>
-<div><dt>Tillverkare</dt><dd><a href="../manufacturers/vom-feuer.html">Vom Feuer</a></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">mpbiker</span></dd></div>
+<div><dt>Group</dt><dd><span class="vval"><a href="../heavy.html#weapon_compactlauncher">Heavy</a></span></dd></div>
+<div><dt>Tillverkare</dt><dd><span class="vval"><a href="../manufacturers/vom-feuer.html">Vom Feuer</a></span></dd></div>
 </dl>
 </div>
 

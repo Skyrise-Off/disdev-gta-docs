@@ -1,0 +1,51 @@
+---
+title: "The Cluckin' Bell Farm Raid"
+parent: "Golpes"
+grand_parent: "GTA V"
+nav_order: 19
+permalink: "/pt-br/gta-v/heists/the-cluckin-bell-farm-raid.html"
+lang: "pt-br"
+generated: true
+---
+
+# The Cluckin' Bell Farm Raid
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432" alt="The Cluckin' Bell Farm Raid" width="1200" height="675" loading="lazy">
+
+<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
+
+Uma série de missões no estilo de golpe, sem exigência de nível ou de propriedade, passada pelo policial do LSPD Vincent Effenburger. Depois de cinco missões de preparação, o jogador invade uma operação de cocaína de um cartel escondida na fábrica Cluckin' Bell em Paleto Bay, entrando por um trem de carga, com a abordagem decidida na última preparação.
+
+<dl class="dd-facts">
+<div><dt>Jogo</dt><dd><span class="vval">GTA Online</span></dd></div>
+<div><dt>Atualização</dt><dd><span class="vval">The Chop Shop</span></dd></div>
+<div><dt>Ano</dt><dd><span class="vval">2024</span></dd></div>
+<div><dt>Jogadores</dt><dd><span class="vval">1-4</span></dd></div>
+<div><dt>Local</dt><dd><span class="vval">Cluckin' Bell factory, Paleto Bay</span></dd></div>
+<div><dt>Organizador</dt><dd><span class="vval">Vincent Effenburger</span></dd></div>
+<div><dt>Abordagens</dt><dd><span class="vval">Silent, Aggressive</span></dd></div>
+<div><dt>Equipe</dt><dd><span class="vval">—</span></dd></div>
+</dl>
+
+## Missões de preparação (5)
+
+- Slush Fund
+- Breaking and Entering
+- Concealed Weapons
+- Hit and Run
+- Disorganized Crime
+
+## Veículos
+
+[Terrorbyte](../vehicles/catalogue/commercial.md#terbyte), [Freight Train](../vehicles/catalogue/trains.md#freight), [Benson (Cluckin' Bell)](../vehicles/catalogue/commercial.md#benson2), [Gauntlet Interceptor](../vehicles/catalogue/emergency.md#polgauntlet)
+
+## Armas
+
+[Hacking Device](../weapons/details/weapon_hackingdevice.md)
+
+## Fontes
+
+- <https://gta.fandom.com/wiki/The_Cluckin'_Bell_Farm_Raid>
+- <https://gta.fandom.com/wiki/Heists_in_GTA_Online>
+
+Consultado em 2026-12-12.
