@@ -46,11 +46,12 @@
 
 Les règles complètes sont dans le [README anglais](README.md#add-a-page) : sections générées par `node tools/build/build.js`, une page par langue au même chemin dans `languages/<code>/` (adresse publique `/<code>/…`), navigation par cartes, liens partout, des faits avec leurs sources, puis `node tools/check-links.js`.
 
-## Sources et images
+## Crédits, sources et conformité
 
-- Faits : [GTA Wiki](https://gta.fandom.com/), [documentation FiveM](https://docs.fivem.net/docs/game-references/) et données du jeu, avec la date de consultation sur chaque page.
-- Photos de véhicules et d'armes et logos : affichés depuis leurs sites d'origine ; ils appartiennent à Rockstar Games et ne sont pas stockés ici.
-- Les illustrations des catégories (`assets/images/cards/`) ont été générées par IA (ChatGPT) : ce ne sont pas des œuvres de Rockstar.
+- Faits : [GTA Wiki](https://gta.fandom.com/) (Fandom, texte sous CC BY-SA 3.0 ; nous ne reprenons que des faits, reformulés) et [documentation FiveM](https://docs.fivem.net/docs/game-references/), avec la date de consultation sur chaque page.
+- Photos de véhicules et d'armes, logos, logo de GTA V et images des braquages : © Rockstar Games, affichés depuis leurs sites d'origine, jamais stockés ici ni couverts par notre CC0.
+- Illustrations des catégories : générées par IA (ChatGPT), CC0. Icônes : [Tabler Icons](https://tabler.io/icons) (MIT) ; logos GitHub et Discord : [Simple Icons](https://simpleicons.org), marques de leurs propriétaires. Détails : [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md).
+- Site de fan, non commercial, sans publicité : GTA Docs n'est ni affilié, ni approuvé, ni sponsorisé, ni soutenu par Rockstar Games ou Take-Two Interactive. Retrait sur demande des ayants droit (issue ou ticket Discord).
 
 ## Licence
 

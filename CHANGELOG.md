@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [1.0.0] - 2026-12-12
 
 ### Added
+- Credits, sources and compliance sections in the README, THIRD-PARTY-NOTICES (Tabler Icons MIT notice, brand glyphs, Rockstar material), fan-made non-commercial disclaimer in the site footer.
 - Website on GitHub Pages (Jekyll, Just the Docs theme) with card navigation at every level, search, breadcrumbs, dark theme by default with a light theme toggle, floating back-to-top button.
 - 14 languages: English (default), Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Same paths and anchors in every language; code names stay in English.
 - Vehicle catalogue: 921 vehicles of GTA V and GTA Online, one page per class (23 classes), each with picture, display name, model name, hash, DLC, brand and class, copy buttons for model and hash.

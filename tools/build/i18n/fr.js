@@ -3,9 +3,9 @@ module.exports = {
   ui: {
     language: 'Langue',
     search: 'Rechercher dans GTA Docs',
-    footer: 'Non affilié à Rockstar Games ni à Take-Two Interactive, ni approuvé par eux. Faits et liens uniquement ; sources citées sur chaque page.',
+    footer: 'Site de fan, non commercial. GTA Docs n’est ni affilié, ni approuvé, ni sponsorisé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V et les noms, logos et images associés sont des marques et/ou © de Take-Two Interactive / Rockstar Games.',
     nav_footer: 'Non affilié à Rockstar Games.',
-    license: 'Nos textes, données et illustrations sont sous <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> : libres d’utilisation, sans attribution. Les images liées (documentation FiveM, GTA Wiki) ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés.',
+    license: 'Nos textes, données et illustrations sont sous <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> : libres d’utilisation, sans attribution. Les images liées (documentation FiveM, GTA Wiki) ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés, pas plus que les icônes Tabler (MIT) et les logos GitHub et Discord (voir THIRD-PARTY-NOTICES).',
   },
   titles: {
     home: 'Accueil', gtav: 'GTA V', vehicles: 'Véhicules', catalogue: 'Catalogue des véhicules', brands: 'Marques de véhicules', brandsTable: 'Tableau des marques',

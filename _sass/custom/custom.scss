@@ -64,7 +64,7 @@ $dd-muted: if($dd-dark, #a3a7b3, #5c5962);
 .vsub img { flex: none; width: auto; height: 14px; max-width: 40px; object-fit: contain; }
 .vsub span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .vsub--none { color: $dd-muted; }
-@media (hover: hover) { a.vsub:hover span { text-decoration: underline; } }
+@media (hover: hover) { a.vsub:hover { opacity: 0.8; } }
 
 // Fields: inset panel, fixed label column (aligned across cards), one line per value with ellipsis.
 .main-content dl.vfields { display: block; margin: 8px 0 0; padding: 2px 10px; border-radius: $dd-radius-inner; background: $dd-panel-bg; font-size: 0.75rem; line-height: 1.4; }
@@ -79,7 +79,7 @@ $dd-muted: if($dd-dark, #a3a7b3, #5c5962);
 .vfields code, .comp-table code { min-width: 0; overflow: hidden; text-overflow: ellipsis; padding: 0; border: 0; background: none; font-size: 0.72rem; color: $body-heading-color; }
 .dd-facts dd { margin: 0; padding: 0; min-width: 0; overflow-wrap: anywhere; }
 .vmore { margin-top: auto; padding-top: 10px; font-size: 0.75rem; font-weight: 500; text-decoration: none; }
-@media (hover: hover) { .vmore:hover { text-decoration: underline; } }
+@media (hover: hover) { .vmore:hover { opacity: 0.8; } }
 
 // Copy button (script in _includes/head_custom.html)
 .vcopy { position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-left: auto; padding: 0; border: 0; border-radius: 6px; background: none; color: $dd-muted; cursor: pointer; -webkit-tap-highlight-color: transparent; }
@@ -161,3 +161,22 @@ html[data-theme="dark"] .theme-toggle .icon:last-child, html[data-theme="light"]
 // Live repository stats on the home page
 .dd-stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 1.5rem; }
 .dd-stats img { display: block; height: 20px; width: auto; }
+
+// Brand glyphs keep their permitted colours (GitHub: black/white/grey; Discord: Blurple), never the site accent.
+.icon-brand-github { color: $body-text-color; }
+.icon-brand-discord { color: #5865F2; }
+
+// Icon, brand and control links never show an underline (rest or hover): a soft colour/opacity change and a visible focus ring instead.
+// Underlines stay only on links inside running text.
+.aux-nav a, .site-title, .site-logo, .dd-footer-links a, .dd-stats a, .dd-badges a, .lang-menu a, .lang-menu button, .lang-menu summary,
+.theme-toggle, .to-top, .dd-card, .vcard a, .vsub, .vmore, .vname, .weapon-head a, .site-footer a:has(img), a:has(> img:only-child), a:has(> svg:only-child) {
+  text-decoration: none !important;
+}
+.aux-nav a, .dd-footer-links a, .dd-stats a, .lang-menu a, .vcard a, .weapon-head a { transition: opacity 0.15s ease, color 0.15s ease; }
+@media (hover: hover) {
+  .aux-nav a:hover, .dd-footer-links a:hover, .dd-stats a:hover, .site-title:hover { opacity: 0.8; }
+}
+.aux-nav a:focus-visible, .site-title:focus-visible, .dd-footer-links a:focus-visible, .dd-stats a:focus-visible, .lang-menu a:focus-visible,
+.lang-menu button:focus-visible, .lang-menu summary:focus-visible, .theme-toggle:focus-visible, .to-top:focus-visible, .vcard a:focus-visible, .vcopy:focus-visible, .weapon-head a:focus-visible {
+  outline: 2px solid $link-color; outline-offset: 2px; border-radius: 4px;
+}

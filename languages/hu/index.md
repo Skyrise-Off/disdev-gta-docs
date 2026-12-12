@@ -22,7 +22,7 @@ Tudásbázis a Grand Theft Auto univerzumról, menet közben bővítve: amikor u
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a> <a href="https://hits.sh/github.com/Skyrise-Off/gta-docs/"><img src="https://hits.sh/github.com/Skyrise-Off/gta-docs.svg?style=flat-square&amp;label=visitors&amp;color=7C3AED&amp;labelColor=2a2d36" alt="Visitors" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Nem hivatalos.** Ez az oldal nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és azok nem hagyták jóvá vagy támogatják. A Grand Theft Auto, a GTA V, a GTA Online és az említett nevek tulajdonosaikéi.
 

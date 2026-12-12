@@ -90,18 +90,33 @@ gta-docs/
 
 **Add a language:** add it under `languages:` in `_config.yml`, copy `tools/build/i18n/en.js` to `<code>.js` and translate it, run the build, then translate the hand-written pages under `languages/<code>/`.
 
-## Sources and images
+## Credits and sources
 
-- Facts: [GTA Wiki](https://gta.fandom.com/) (read through its API), [FiveM documentation](https://docs.fivem.net/docs/game-references/) and the game data. Each page cites its sources and the date they were consulted.
-- Vehicle and weapon pictures and brand logos are shown from their source sites (FiveM documentation, GTA Wiki). They belong to Rockstar Games and are not stored in this repository.
-- The category illustrations in `assets/images/cards/` were generated with AI (ChatGPT) in a loading-screen style. They are not Rockstar artwork.
-- Icons: [Tabler Icons](https://tabler.io/icons) (MIT) and brand glyphs from [Simple Icons](https://simpleicons.org) (CC0), in `assets/images/icons.svg`. Heist pictures are shown from the GTA Wiki.
+| What | Source | Terms |
+|---|---|---|
+| Facts on brands, weapons makers, heists | [GTA Wiki](https://gta.fandom.com/) (Fandom), read through its API | Wiki text is [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); we only restate facts in our own words |
+| Model names, hashes, DLC, weapon components and tints | [FiveM documentation](https://docs.fivem.net/docs/game-references/) | Facts; pictures linked, not stored |
+| Vehicle and weapon pictures | FiveM documentation (Cfx.re / Rockstar Games) | © Rockstar Games, linked from the source |
+| Brand logos, GTA V logo, heist pictures | GTA Wiki (Fandom), file pages linked on each page | © Rockstar Games, linked from the source |
+| Category illustrations | Generated with AI (ChatGPT) for this project | CC0 1.0, not Rockstar artwork |
+| Interface icons | [Tabler Icons](https://tabler.io/icons) | MIT, see [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md) |
+| GitHub and Discord glyphs | [Simple Icons](https://simpleicons.org) | Trademarks of their owners, used per their brand guidelines |
+| Badges | [shields.io](https://shields.io) (no cookies), visitor counter [hits.sh](https://hits.sh) in this README only | |
+
+Each page cites its sources and the date they were consulted.
+
+## Compliance
+
+- **Fan-made and non-commercial.** GTA Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and related names, logos and images are trademarks and/or © Take-Two Interactive / Rockstar Games. The site has no ads and sells nothing.
+- **Rockstar material** (pictures, logos) is only linked from its source sites, never stored in this repository and never covered by our CC0 licence. Rights holders can ask for removal through an issue or the Discord ticket channel; we remove on request.
+- **No story spoilers** beyond what the official mission names reveal; heist summaries describe the job, not the story ending.
+- **Hosting** follows the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) and [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) (repository and site far under 1 GB).
 
 ## License
 
 Everything we wrote is released under **[CC0 1.0 Universal](LICENSE)** (public domain dedication): the texts, the data files in `tools/build/data/`, the build and check tools, and the AI-generated card illustrations in `assets/images/cards/`. Copy, change and reuse them for any purpose, commercial or not, with no attribution needed.
 
-Not covered: the linked images (vehicle and weapon pictures from the FiveM documentation, logos from the GTA Wiki) and the names and brands of the game. They belong to Rockstar Games and their owners.
+Not covered: the linked images (vehicle and weapon pictures from the FiveM documentation, logos and pictures from the GTA Wiki), the names and brands of the game (Rockstar Games and their owners), the Tabler icons (MIT) and the GitHub and Discord logos (their owners). See [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md).
 
 <div align="center">
 <sub>Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</sub>

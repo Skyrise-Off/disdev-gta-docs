@@ -1,1 +1,1 @@
-<svg class="icon" aria-hidden="true" focusable="false"><use href="{{ '/assets/images/icons.svg' | relative_url }}#{{ include.name }}"></use></svg>
+<svg class="icon{% if include.name == 'github' or include.name == 'discord' %} icon-brand-{{ include.name }}{% endif %}" aria-hidden="true" focusable="false"><use href="{{ '/assets/images/icons.svg' | relative_url }}#{{ include.name }}"></use></svg>
