@@ -1,0 +1,18 @@
+---
+title: "Natywne funkcje i dane"
+parent: "GTA V"
+nav_order: 7
+lang: "pl"
+generated: true
+---
+
+# Natywne funkcje i dane
+
+Publiczne źródła techniczne o GTA V (natywne funkcje, listy modeli, animacje, dźwięki…).
+
+| Źródło | Zawartość |
+|---|---|
+| [Cfx.re Native Reference](https://docs.fivem.net/natives/) | Natywne funkcje GTA i CFX |
+| [Dokumentacja FiveM: modele pojazdów](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) | Nazwy modeli, hashe, DLC i obrazy pojazdów |
+| [Dokumentacja FiveM: broń](https://docs.fivem.net/docs/game-references/weapon-models/) | Hashe, modele, DLC i obrazy broni |
+| [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) | Listy wyciągnięte z gry: pojazdy, obiekty, pedy, broń, animacje, cząsteczki, dźwięki, IPL… |

@@ -1,0 +1,29 @@
+---
+title: "Startseite"
+nav_order: 1
+permalink: "/de/"
+cards:
+  - title: "GTA V"
+    url: "/de/gta-v/"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/11/GTAV-Logo.png/revision/latest?cb=20130425164709"
+    fit: "logo"
+    tone: "dark"
+    logo_w: 45
+    text: "GTA V und GTA Online"
+lang: "de"
+generated: true
+---
+
+# GTA Docs
+
+Eine Wissensdatenbank zum Grand-Theft-Auto-Universum, die nach und nach wächst: Wenn wir etwas über das Spiel nachschlagen, legen wir es hier ab, um es beim nächsten Mal wiederzufinden.
+
+{% include cards.html items=page.cards %}
+
+**Nicht verbunden.** Diese Seite ist nicht mit Rockstar Games oder Take-Two Interactive verbunden und wird von ihnen weder genehmigt noch unterstützt. Grand Theft Auto, GTA V, GTA Online und die genannten Namen gehören ihren Inhabern.
+
+**Bilder.** Fahrzeug- und Waffenbilder sowie Markenlogos werden von ihren Quellseiten (FiveM-Dokumentation, GTA Wiki) angezeigt; sie gehören Rockstar Games und werden hier nicht gespeichert. Die Illustrationen der Kategoriekarten wurden mit KI (ChatGPT) erstellt: Sie sind keine Artworks von Rockstar.
+
+**Lizenz.** Unsere Texte, Datendateien, Werkzeuge und Kartenillustrationen stehen unter [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (Public Domain): frei nutzbar, keine Namensnennung nötig. Verlinkte Bilder sowie die Namen und Marken des Spiels gehören Rockstar Games und sind davon ausgenommen.
+
+Du möchtest etwas ergänzen? Siehe [wie man eine Seite hinzufügt](https://github.com/Skyrise-Off/gta-docs#add-a-page) auf GitHub.

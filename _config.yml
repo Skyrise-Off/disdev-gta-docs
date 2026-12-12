@@ -17,9 +17,38 @@ relative_links:
 # To add a language: add it here, add tools/build/i18n/<code>.js, run node tools/build/build.js.
 languages:
   - code: en
-    name: English
+    name: "English"
   - code: fr
-    name: Français
+    name: "Français"
+  - code: de
+    name: "Deutsch"
+  - code: es
+    name: "Español"
+  - code: pt-br
+    name: "Português (Brasil)"
+  - code: nl
+    name: "Nederlands"
+  - code: pl
+    name: "Polski"
+  - code: tr
+    name: "Türkçe"
+  - code: it
+    name: "Italiano"
+  - code: cs
+    name: "Čeština"
+  - code: sv
+    name: "Svenska"
+  - code: da
+    name: "Dansk"
+  - code: ro
+    name: "Română"
+  - code: hu
+    name: "Magyar"
+
+aux_links:
+  GitHub: https://github.com/Skyrise-Off/gta-docs
+  Discord: https://discord.gg/DrSNm7w7tP
+aux_links_new_tab: true
 
 search_enabled: true
 search:

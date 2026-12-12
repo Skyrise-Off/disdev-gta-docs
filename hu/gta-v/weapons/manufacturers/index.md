@@ -1,0 +1,18 @@
+---
+title: "Fegyvergyártók"
+parent: "Fegyverek"
+grand_parent: "GTA V"
+nav_order: 20
+has_children: true
+has_toc: false
+lang: "hu"
+generated: true
+---
+
+# Fegyvergyártók
+
+A GTA Wiki által megnevezett GTA V és GTA Online fegyvergyártók, fegyvereikkel.
+
+{% include cards.html items=site.data.weapon_manufacturers_hu %}
+
+A [wiki kategóriájának](https://gta.fandom.com/wiki/Category:Weapon_manufacturers) további gyártói, amelyekhez nem kapcsolódik GTA V-fegyver: Aftermath, Black Eagle, Eberhard Munitions, Kabel (GTA Online), Power Metal (szerszámok). Megtekintve: 2026-12-12.

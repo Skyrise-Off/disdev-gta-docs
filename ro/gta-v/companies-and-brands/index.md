@@ -1,0 +1,13 @@
+---
+title: "Companii și mărci"
+parent: "GTA V"
+nav_order: 5
+lang: "ro"
+generated: true
+---
+
+# Companii și mărci
+
+Mărci și companii fictive în afară de vehicule: băuturi, magazine, bănci, media… Mărcile de vehicule sunt în [Mărci de vehicule](../vehicles/brands/index.md).
+
+De completat pe parcurs.

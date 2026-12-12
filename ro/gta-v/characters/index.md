@@ -1,0 +1,13 @@
+---
+title: "Personaje"
+parent: "GTA V"
+nav_order: 4
+lang: "ro"
+generated: true
+---
+
+# Personaje
+
+Personajele poveștii, peds și modele de ped.
+
+De completat pe parcurs.

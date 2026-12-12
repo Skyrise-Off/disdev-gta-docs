@@ -1,0 +1,13 @@
+---
+title: "Cégek és márkák"
+parent: "GTA V"
+nav_order: 5
+lang: "hu"
+generated: true
+---
+
+# Cégek és márkák
+
+Kitalált márkák és cégek a járműveken kívül: italok, üzletek, bankok, média… A járműmárkák a [Járműmárkák](../vehicles/brands/index.md) oldalon vannak.
+
+Menet közben bővül.

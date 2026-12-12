@@ -64,7 +64,7 @@ for (const [rel, text] of cardSources)
   for (const [, u] of text.matchAll(/^\s*-?\s*url:\s*"?([^"\s]+)"?/gm)) { cards++; const [p, a] = u.split('#'); if (!byUrl[p]) fail(rel, `card url not found ${u}`); else checkAnchor(rel, byUrl[p], a, u); }
 console.log(`${cards} card links checked`);
 // every page exists in every language (same path, /<lang>/ prefix for the other languages)
-const langs = [...fs.readFileSync(path.join(root, '_config.yml'), 'utf8').matchAll(/^\s+- code: (\w+)/gm)].map(m => m[1]);
+const langs = [...fs.readFileSync(path.join(root, '_config.yml'), 'utf8').matchAll(/^\s+- code: ([\w-]+)/gm)].map(m => m[1]);
 const bare = u => { for (const l of langs.slice(1)) if (u === '/' + l + '/' || u.startsWith('/' + l + '/')) return u.slice(l.length + 1); return u; };
 for (const x of Object.values(meta)) {
   if (!langs.includes(x.fm.lang)) fail(x.rel, 'missing or unknown lang');

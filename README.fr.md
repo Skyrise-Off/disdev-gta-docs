@@ -5,7 +5,7 @@
 <br>
 
 [![Site](https://img.shields.io/badge/site-en%20ligne-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
-[![Langues](https://img.shields.io/badge/langues-EN%20%7C%20FR-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
+[![Langues](https://img.shields.io/badge/langues-14-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
 [![Véhicules](https://img.shields.io/badge/v%C3%A9hicules-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/vehicles/catalogue/)
 [![Armes](https://img.shields.io/badge/armes-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/weapons/)
 [![Licence : CC0-1.0](https://img.shields.io/badge/licence-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
@@ -25,7 +25,7 @@
 - **Marques de véhicules** : 65 marques avec logo, inspiration réelle, jeux et modèles, plus les marques des autres GTA.
 - **Armes** : 113 armes par catégorie (hash, modèle, DLC, groupe) et leurs fabricants.
 - **Tout est relié** : une classe, une marque, un modèle ou une arme renvoie toujours à sa page ou à sa fiche.
-- **Anglais et français** : mêmes pages, mêmes adresses et ancres ; les noms de code restent en anglais partout.
+- **14 langues** : anglais (par défaut), français, allemand, espagnol, portugais du Brésil, néerlandais, polonais, turc, italien, tchèque, suédois, danois, roumain, hongrois. Mêmes pages, mêmes adresses et ancres ; les noms de code restent en anglais partout. Les traductions autres que l'anglais et le français sont faites avec l'aide d'outils automatiques : les corrections sont les bienvenues (`tools/build/i18n/<code>.js`).
 
 ## Ajouter une page
 

@@ -1,0 +1,29 @@
+---
+title: "Acasă"
+nav_order: 1
+permalink: "/ro/"
+cards:
+  - title: "GTA V"
+    url: "/ro/gta-v/"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/11/GTAV-Logo.png/revision/latest?cb=20130425164709"
+    fit: "logo"
+    tone: "dark"
+    logo_w: 45
+    text: "GTA V și GTA Online"
+lang: "ro"
+generated: true
+---
+
+# GTA Docs
+
+O bază de cunoștințe despre universul Grand Theft Auto, completată pe parcurs: când căutăm ceva despre joc, îl punem aici ca să-l găsim data viitoare.
+
+{% include cards.html items=page.cards %}
+
+**Fără afiliere.** Acest site nu este afiliat, aprobat sau susținut de Rockstar Games sau Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online și numele citate aparțin proprietarilor lor.
+
+**Imagini.** Imaginile vehiculelor și armelor, precum și logourile mărcilor sunt afișate de pe site-urile sursă (documentația FiveM, GTA Wiki); aparțin Rockstar Games și nu sunt stocate aici. Ilustrațiile cardurilor de categorie au fost generate cu AI (ChatGPT): nu sunt grafică Rockstar.
+
+**Licență.** Textele, fișierele de date, uneltele și ilustrațiile cardurilor noastre sunt publicate sub [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domeniu public): folosiți-le liber, fără atribuire. Imaginile legate, precum și numele și mărcile jocului aparțin Rockstar Games și nu sunt incluse.
+
+Vreți să adăugați ceva? Vedeți [cum se adaugă o pagină](https://github.com/Skyrise-Off/gta-docs#add-a-page) pe GitHub.

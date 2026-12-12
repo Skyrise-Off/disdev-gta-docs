@@ -1,0 +1,29 @@
+---
+title: "Úvod"
+nav_order: 1
+permalink: "/cs/"
+cards:
+  - title: "GTA V"
+    url: "/cs/gta-v/"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/11/GTAV-Logo.png/revision/latest?cb=20130425164709"
+    fit: "logo"
+    tone: "dark"
+    logo_w: 45
+    text: "GTA V a GTA Online"
+lang: "cs"
+generated: true
+---
+
+# GTA Docs
+
+Znalostní báze o světě Grand Theft Auto, doplňovaná průběžně: když si o hře něco dohledáme, uložíme to sem, abychom to příště našli.
+
+{% include cards.html items=page.cards %}
+
+**Bez příslušnosti.** Tento web není spojen se společnostmi Rockstar Games ani Take-Two Interactive a není jimi schválen ani podporován. Grand Theft Auto, GTA V, GTA Online a uvedené názvy patří svým vlastníkům.
+
+**Obrázky.** Obrázky vozidel a zbraní a loga značek se zobrazují z jejich zdrojových webů (dokumentace FiveM, GTA Wiki); patří společnosti Rockstar Games a nejsou zde uloženy. Ilustrace na kartách kategorií byly vytvořeny pomocí AI (ChatGPT): nejde o grafiku od Rockstaru.
+
+**Licence.** Naše texty, datové soubory, nástroje a ilustrace karet jsou zveřejněny pod licencí [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (volné dílo): používejte je volně, bez nutnosti uvádět autora. Odkazované obrázky a názvy a značky ze hry patří společnosti Rockstar Games a licence se na ně nevztahuje.
+
+Chcete něco přidat? Podívejte se na GitHubu, [jak přidat stránku](https://github.com/Skyrise-Off/gta-docs#add-a-page).

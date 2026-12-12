@@ -1,0 +1,32 @@
+---
+title: "PED Cycles"
+parent: "Voertuigmerken"
+grand_parent: "Voertuigen"
+lang: "nl"
+generated: true
+---
+
+# PED Cycles
+
+
+
+Fietsfabrikant (een betamerk volgens de wiki, genoemd in de racegegevens).
+
+<dl class="dd-facts">
+<div><dt>Wikipagina</dt><dd><a href="https://gta.fandom.com/wiki/PED_Cycles">PED Cycles</a></dd></div>
+<div><dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd></div>
+<div><dt>Echte inspiratie (wiki)</dt><dd>BMC Switzerland</dd></div>
+<div><dt>Naam in de gamegegevens</dt><dd>— (geen model draagt dit embleem)</dd></div>
+<div><dt>Voertuigtypes</dt><dd>—</dd></div>
+<div><dt>Logo (bestandspagina op de wiki)</dt><dd>—</dd></div>
+</dl>
+
+## Modellen
+
+
+
+## Opmerkingen
+
+- Geen model draagt dit embleem in de gamegegevens. De wiki koppelt het aan: [BMX](../catalogue/cycles.md#bmx), [Cruiser](../catalogue/cycles.md#cruiser), [Scorcher](../catalogue/cycles.md#scorcher) ([categorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_PED_Cycles)).
+- Een betamerk volgens de lijstpagina van de wiki.
+- Geraadpleegd op 2026-12-12.

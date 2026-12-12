@@ -5,7 +5,7 @@
 <br>
 
 [![Website](https://img.shields.io/badge/website-online-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/)
-[![Languages](https://img.shields.io/badge/languages-EN%20%7C%20FR-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
+[![Languages](https://img.shields.io/badge/languages-14-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
 [![Vehicles](https://img.shields.io/badge/vehicles-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/vehicles/catalogue/)
 [![Weapons](https://img.shields.io/badge/weapons-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/weapons/)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
@@ -27,21 +27,24 @@ Browse it on the website: every level is a grid of cards, down to the vehicle or
 - **Vehicle brands.** 65 brands with logo, real-world inspiration, games and model list, plus the brands of the other GTA games.
 - **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).
 - **Everything is cross-linked.** A class, a brand, a model or a weapon always links to its page or card.
-- **English and French.** Same pages, same URLs and anchors; code names (classes, model names, hashes, DLC) stay in English everywhere.
+- **14 languages.** English (default), Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Same pages, same URLs and anchors; code names (classes, model names, hashes, DLC) stay in English everywhere.
 - **Ready for more.** Places, characters, companies, missions and natives categories are in place and filled as we go.
 
 ## Website
 
-**https://skyrise-off.github.io/gta-docs/** (English) · **https://skyrise-off.github.io/gta-docs/fr/** (Français)
+**https://skyrise-off.github.io/gta-docs/** (English; other languages under `/<code>/`, e.g. [`/fr/`](https://skyrise-off.github.io/gta-docs/fr/), [`/de/`](https://skyrise-off.github.io/gta-docs/de/), [`/pt-br/`](https://skyrise-off.github.io/gta-docs/pt-br/))
 
-Built with Jekyll and the [Just the Docs](https://just-the-docs.com/) theme on GitHub Pages, with search, breadcrumbs and a language switcher.
+> [!NOTE]
+> The translations other than English and French are machine-assisted. Corrections are welcome: edit `tools/build/i18n/<code>.js` and open a pull request.
+
+Built with Jekyll and the [Just the Docs](https://just-the-docs.com/) theme on GitHub Pages, with search, breadcrumbs and a language menu.
 
 ## How it is organised
 
 ```
 gta-docs/
 ├── index.md, gta-v/        English site (default language)
-├── fr/                     French site, same paths
+├── fr/, de/, pt-br/ …      other languages, same paths
 ├── _includes/cards.html    card grid used by every navigation page
 ├── _includes/…             language switcher and per-language navigation
 ├── _sass/custom/           cards, logo frames, catalogue grids
@@ -64,7 +67,7 @@ gta-docs/
    ---
    ```
    A stub page you start filling by hand: remove its `generated: true` line first.
-3. **Every page exists in every language**, at the same path: `gta-v/places/my-topic.md` and `fr/gta-v/places/my-topic.md`. Translate the prose, the titles and the labels; never translate code names (vehicle classes, model names, hashes, DLC names, weapon groups, file and anchor names).
+3. **Every page exists in every language**, at the same path: `gta-v/places/my-topic.md`, `fr/gta-v/places/my-topic.md`, `de/gta-v/places/my-topic.md`… (one folder per language of `_config.yml`). Translate the prose, the titles and the labels; never translate code names (vehicle classes, model names, hashes, DLC names, weapon groups, file and anchor names).
 4. **Navigation uses cards**, not tables: put a `cards:` list in the header and `{% include cards.html items=page.cards %}` in the text. Each card takes `title`, `url` (site path), `image` (linked URL or `/assets/images/...`), `fit` (`cover`, `contain`, `logo`, `icon`), `text`, `badge`. Tables are for real data only.
 5. **Link everything**: a class name links to its catalogue page, a brand to its page, a vehicle to `catalogue/<class>.md#<model name>`, a weapon to `weapons/<category>.md#<hash in lower case>`. Same logic for future categories: one page or anchor per item, linked at every mention.
 6. **Facts only, sources always**: names, numbers, lists, in our own words, with a link and the date consulted. Never copy long texts, never store an image from Rockstar or a wiki: link it.

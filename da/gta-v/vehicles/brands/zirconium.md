@@ -1,0 +1,40 @@
+---
+title: "Zirconium"
+parent: "Køretøjsmærker"
+grand_parent: "Køretøjer"
+lang: "da"
+generated: true
+---
+
+# Zirconium
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/7/78/Zirconium-Preview-GTAO-Logo.png/revision/latest?cb=20180802004510" alt="Logo Zirconium" style="--logo-w: 39%" loading="lazy"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Zirconium-Preview-GTAO-Logo.png) (Rockstar Games)</small>
+
+Amerikansk producent: autocampere (Journey-serien) og en stationcar.
+
+<dl class="dd-facts">
+<div><dt>Wikiside</dt><dd><a href="https://gta.fandom.com/wiki/Zirconium">Zirconium</a></dd></div>
+<div><dt>Spil (wiki)</dt><dd>GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</dd></div>
+<div><dt>Virkelig inspiration (wiki)</dt><dd>Diamond-Star Motors, Saturn, Eagle</dd></div>
+<div><dt>Navn i spildataene</dt><dd><code>Zirconium</code></dd></div>
+<div><dt>Køretøjstyper</dt><dd>biler, nyttekøretøjer</dd></div>
+<div><dt>Logo (wikiens filside)</dt><dd><a href="https://gta.fandom.com/wiki/File:Zirconium-Preview-GTAO-Logo.png">Zirconium-Preview-GTAO-Logo.png</a></dd></div>
+</dl>
+
+## Modeller
+
+Kilde: spillets køretøjsliste (visningsnavne på engelsk), med hash og DLC fra FiveM-dokumentationen. 3 poster.
+
+Billeder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/journey.webp" alt="Journey" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#journey">Journey</a><dl class="vfields"><div><dt>Model name</dt><dd><code>journey</code></dd></div><div><dt>Hash</dt><dd><code>4174679674</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/journey2.webp" alt="Journey II" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#journey2">Journey II</a><dl class="vfields"><div><dt>Model name</dt><dd><code>journey2</code></dd></div><div><dt>Hash</dt><dd><code>2667889793</code></dd></div><div><dt>DLC</dt><dd>Los Santos Drug Wars (build 2802)</dd></div><div><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/stratum.webp" alt="Stratum" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#stratum">Stratum</a><dl class="vfields"><div><dt>Model name</dt><dd><code>stratum</code></dd></div><div><dt>Hash</dt><dd><code>1723137093</code></dd></div><div><dt>DLC</dt><dd>Base game</dd></div><div><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></div></dl></div></div>
+</div>
+
+## Noter
+
+- Set den 2026-12-12.

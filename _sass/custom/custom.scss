@@ -31,7 +31,7 @@ $dd-media-bg: linear-gradient(180deg, #f7f8fb, #eceef4);
 @media (prefers-reduced-motion: reduce) { .dd-card { transition: none; } .dd-card:hover { transform: none; } }
 
 // Banner image at the top of a section page
-.dd-banner { display: block; width: 100%; height: auto; max-height: 300px; margin: 0.5rem 0 1rem; border-radius: $dd-radius; aspect-ratio: 21 / 9; object-fit: cover; object-position: center 12%; }
+.dd-banner { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0.5rem 0 1.25rem; border-radius: $dd-radius; object-fit: cover; box-shadow: $dd-shadow; }
 
 // ---------- Logo frame: one class for every logo (cards, brand pages, tables) ----------
 // Every logo sits centred in the same 16:9 frame. Its width (--logo-w) is computed by the build from
@@ -54,15 +54,14 @@ $dd-media-bg: linear-gradient(180deg, #f7f8fb, #eceef4);
 .vbody { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px 12px; min-width: 0; }
 .vcard .vname { font-weight: 600; font-size: 0.95rem; line-height: 1.3; color: $body-heading-color; text-wrap: balance; }
 .vcard a.vname { color: $link-color; }
-// Fields: a two-column grid of small muted labels above their values; long values span both columns.
-.vfields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; margin: 0; font-size: 0.75rem; line-height: 1.4; }
-.vfields > div { min-width: 0; }
-.vfields > .wide { grid-column: 1 / -1; }
+// Fields: labels on the left in a fixed-width column (so they line up across cards), values on the right.
+.vfields { display: grid; grid-template-columns: 5.25rem minmax(0, 1fr); gap: 5px 8px; margin: 0; font-size: 0.75rem; line-height: 1.4; align-items: baseline; }
+.vfields > div { display: contents; }
 .vfields dt, .dd-facts dt { margin: 0; padding: 0; text-align: left; font-weight: 400; color: $grey-dk-000; }
 .vfields dt::after, .dd-facts dt::after { content: none; }
 .vfields dd, .dd-facts dd { margin: 0; padding: 0; min-width: 0; overflow-wrap: anywhere; }
-.vfields dt { font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.04em; }
-.vfields code { font-size: 0.72rem; padding: 0 4px; }
+.vfields dt { font-size: 0.7rem; }
+.vfields code { font-size: 0.68rem; padding: 0 3px; }
 .dd-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; }
 .dd-facts > div { display: contents; }
 @media (max-width: 479px) {
@@ -76,9 +75,26 @@ $dd-media-bg: linear-gradient(180deg, #f7f8fb, #eceef4);
 .dd-facts { margin: 1.25rem 0 1.5rem; padding: 14px 16px; border: 1px solid $border-color; border-radius: $dd-radius; box-shadow: $dd-shadow; font-size: 0.9rem; gap: 8px 20px; }
 @media (max-width: 479px) { .dd-facts { grid-template-columns: minmax(0, 1fr); gap: 2px; } .dd-facts > div + div dt { margin-top: 8px; } }
 
-// ---------- Language switcher (_includes/header_custom.html) ----------
+// ---------- Site title with logo (_includes/title.html) ----------
+.site-title { gap: 10px; }
+.site-logo-img { flex: none; width: 32px; height: 32px; border-radius: 8px; }
+.site-title-text { white-space: nowrap; }
+
+// ---------- Language menu (_includes/header_custom.html) ----------
 .main-header { align-items: center; }
-.lang-switch { display: flex; gap: 4px; padding: 0 1rem; white-space: nowrap; font-size: 0.85rem; }
-.lang-switch-item { padding: 2px 10px; border-radius: 999px; border: 1px solid $border-color; color: $body-text-color; text-decoration: none; }
-@media (hover: hover) { .lang-switch-item:hover { border-color: $link-color; text-decoration: none; } }
-.lang-switch-item.is-current { background: $link-color; border-color: $link-color; color: #fff; }
+.lang-menu { position: relative; flex: none; margin: 0 0.75rem; font-size: 0.85rem; }
+.lang-menu summary { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 4px 12px; border: 1px solid $border-color; border-radius: 999px; color: $body-text-color; cursor: pointer; list-style: none; white-space: nowrap; -webkit-tap-highlight-color: transparent; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary::after { content: ""; width: 6px; height: 6px; margin-left: 2px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.lang-menu[open] summary, .lang-menu summary:focus-visible { border-color: $link-color; }
+.lang-menu summary:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+@media (hover: hover) { .lang-menu summary:hover { border-color: $link-color; } }
+.lang-menu-list { position: absolute; z-index: 100; inset-inline-end: 0; top: calc(100% + 6px); min-width: 200px; max-height: min(70vh, 480px); overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 6px; list-style: none; background: $body-background-color; border: 1px solid $border-color; border-radius: $dd-radius; box-shadow: $dd-shadow-hover; }
+.lang-menu-list li { margin: 0; padding: 0; }
+.lang-menu-list li::before { content: none; }
+.lang-menu-list a { display: block; padding: 7px 10px; border-radius: $dd-radius-inner; color: $body-text-color; text-decoration: none; }
+@media (hover: hover) { .lang-menu-list a:hover { background: $grey-lt-000; } }
+.lang-menu-list a[aria-current] { font-weight: 600; color: $link-color; background: $grey-lt-000; }
+@media (max-width: 49.99rem) { .lang-menu { margin: 0.5rem 1rem; align-self: flex-start; } .lang-menu-list { inset-inline-end: auto; inset-inline-start: 0; } }
+
+.dd-footer-links { font-weight: 600; }

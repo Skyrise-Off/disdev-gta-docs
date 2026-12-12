@@ -1,0 +1,13 @@
+---
+title: "Unternehmen und Marken"
+parent: "GTA V"
+nav_order: 5
+lang: "de"
+generated: true
+---
+
+# Unternehmen und Marken
+
+Fiktive Marken und Unternehmen außer Fahrzeugen: Getränke, Läden, Banken, Medien… Fahrzeugmarken stehen unter [Fahrzeugmarken](../vehicles/brands/index.md).
+
+Wird nach und nach ergänzt.
