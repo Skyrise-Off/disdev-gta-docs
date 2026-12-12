@@ -12,6 +12,17 @@
 [![Discord](https://img.shields.io/badge/Discord-DisDev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/releases)
+[![Stars](https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/stargazers)
+[![Forks](https://img.shields.io/github/forks/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/forks)
+[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/watchers)
+[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/commits/main)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs)
+[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/issues)
+[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/graphs/contributors)
+[![Visitors](https://hits.sh/github.com/Skyrise-Off/gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/gta-docs/)
+
 **Une base de connaissances claire et visuelle sur l'univers GTA. Des faits et des liens, chaque source citée.**
 
 [Site](https://skyrise-off.github.io/gta-docs/fr/) · [Contenu](#contenu) · [Ajouter une page](#ajouter-une-page) · [Licence](#licence) · [English](README.md)

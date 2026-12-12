@@ -1,0 +1,26 @@
+name: Translation fix
+description: A wrong, unclear or missing translation.
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options: [Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar, English]
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      placeholder: https://skyrise-off.github.io/gta-docs/fr/...
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Current text and proposed text
+      description: Code names (classes, model names, hashes, DLC, heist names) stay in English in every language.
+    validations:
+      required: true

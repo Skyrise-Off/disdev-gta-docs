@@ -1,0 +1,24 @@
+name: Suggest a page
+description: Propose a new page, section or list for GTA Docs.
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should the page cover?
+      description: The topic and what a reader would find there.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources
+      description: Links where the facts can be checked (GTA Wiki, FiveM documentation, game data…).
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options: [Vehicles, Weapons, Heists, Places, Characters, Companies and brands, Missions, Natives and data, Other]

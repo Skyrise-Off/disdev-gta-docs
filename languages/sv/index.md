@@ -22,6 +22,8 @@ En kunskapsbas om Grand Theft Auto-universumet som fylls på efter hand: när vi
 
 {% include cards.html items=page.cards %}
 
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a> <a href="https://hits.sh/github.com/Skyrise-Off/gta-docs/"><img src="https://hits.sh/github.com/Skyrise-Off/gta-docs.svg?style=flat-square&amp;label=visitors&amp;color=7C3AED&amp;labelColor=2a2d36" alt="Visitors" height="20"></a></p>
+
 **Ingen anknytning.** Den här webbplatsen är inte knuten till, godkänd eller stödd av Rockstar Games eller Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online och de nämnda namnen tillhör sina ägare.
 
 **Bilder.** Bilder på fordon och vapen samt märkeslogotyper visas från sina källwebbplatser (FiveM-dokumentationen, GTA Wiki); de tillhör Rockstar Games och lagras inte här. Illustrationerna på kategorikorten har skapats med AI (ChatGPT): de är inte Rockstar-grafik.

@@ -22,6 +22,8 @@ Uma base de conhecimento sobre o universo Grand Theft Auto, preenchida aos pouco
 
 {% include cards.html items=page.cards %}
 
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a> <a href="https://hits.sh/github.com/Skyrise-Off/gta-docs/"><img src="https://hits.sh/github.com/Skyrise-Off/gta-docs.svg?style=flat-square&amp;label=visitors&amp;color=7C3AED&amp;labelColor=2a2d36" alt="Visitors" height="20"></a></p>
+
 **Sem afiliação.** Este site não é afiliado, aprovado nem endossado pela Rockstar Games ou pela Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online e os nomes citados pertencem aos seus donos.
 
 **Imagens.** As fotos de veículos e armas e os logotipos das marcas são exibidos a partir dos sites de origem (documentação do FiveM, GTA Wiki); pertencem à Rockstar Games e não ficam armazenados aqui. As ilustrações dos cartões de categoria foram geradas por IA (ChatGPT): não são arte da Rockstar.

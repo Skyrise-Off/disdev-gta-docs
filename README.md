@@ -12,6 +12,17 @@
 [![Discord](https://img.shields.io/badge/Discord-DisDev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/releases)
+[![Stars](https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/stargazers)
+[![Forks](https://img.shields.io/github/forks/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/forks)
+[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/watchers)
+[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/commits/main)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs)
+[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/issues)
+[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/graphs/contributors)
+[![Visitors](https://hits.sh/github.com/Skyrise-Off/gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/gta-docs/)
+
 **A clean, visual knowledge base on the GTA universe. Facts and links, every source cited.**
 
 [Website](https://skyrise-off.github.io/gta-docs/) · [What's inside](#whats-inside) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
@@ -75,7 +86,7 @@ gta-docs/
 4. **Navigation uses cards**, not tables: put a `cards:` list in the header and `{% include cards.html items=page.cards %}` in the text. Each card takes `title`, `url` (site path), `image` (linked URL or `/assets/images/...`), `fit` (`cover`, `contain`, `logo`, `icon`), `text`, `badge`. Tables are for real data only.
 5. **Link everything**: a class name links to its catalogue page, a brand to its page, a vehicle to `catalogue/<class>.md#<model name>`, a weapon to `weapons/<category>.md#<hash in lower case>`. Same logic for future categories: one page or anchor per item, linked at every mention.
 6. **Facts only, sources always**: names, numbers, lists, in our own words, with a link and the date consulted. Never copy long texts, never store an image from Rockstar or a wiki: link it.
-7. Run `node tools/check-links.js` (links, anchors, cards, menus, both languages), then commit with an English message.
+7. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules. Run `node tools/check-links.js` (links, anchors, cards, menus, both languages), then commit with an English message.
 
 **Add a language:** add it under `languages:` in `_config.yml`, copy `tools/build/i18n/en.js` to `<code>.js` and translate it, run the build, then translate the hand-written pages under `languages/<code>/`.
 

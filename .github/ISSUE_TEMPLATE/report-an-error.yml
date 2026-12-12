@@ -1,0 +1,26 @@
+name: Report an error / wrong data
+description: A wrong hash, name, DLC, link, picture or any other mistake.
+title: "[Error] "
+labels: ["bug"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: URL of the page with the error.
+      placeholder: https://skyrise-off.github.io/gta-docs/...
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What is correct, and the source
+      description: The right value and a public link that shows it.
+    validations:
+      required: true

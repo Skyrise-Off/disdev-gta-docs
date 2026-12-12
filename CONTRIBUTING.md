@@ -1,0 +1,48 @@
+# Contributing to GTA Docs
+
+Thanks for helping! GTA Docs is a facts-and-links knowledge base on the GTA universe. Every contribution follows the same few rules.
+
+## Ways to help
+
+- **Report wrong data** (a hash, a DLC, a name, a broken picture): open an issue with the « Report an error » template.
+- **Suggest a page** or a new section: open an issue with the « Suggest a page » template.
+- **Fix a translation**: open an issue with the « Translation fix » template, or edit `tools/build/i18n/<code>.js` (and `tools/build/i18n/heists/<code>.json`, `tools/build/i18n/cards.js`) directly in a pull request.
+
+## Rules
+
+1. **Facts only, sources always.** Names, numbers, lists, in your own words, with a link to a public source and the date you consulted it. Never copy long texts.
+2. **Images are linked, never stored**, except our own (the AI category illustrations and the icons). Pictures from Rockstar, the FiveM documentation or the GTA Wiki stay on their sites.
+3. **Link everything.** A class links to its catalogue page, a brand to its page, a vehicle to `catalogue/<class>.md#<model name>`, a weapon to `weapons/details/<hash in lower case>.md`. New sections keep the same logic: one page or anchor per item, linked at every mention.
+4. **Every page exists in every language**, at the same path: English at the root, the others in `languages/<code>/` (public URL `/<code>/…`). Translate prose, titles and labels; never translate code names (vehicle classes, model names, hashes, DLC names, weapon groups, component names, file names and anchors). Heist, mission and place names stay in English.
+5. **Navigation uses cards** (`_includes/cards.html`), tables are for real data only.
+6. **GTA only.** The content is about the game; nothing else.
+
+## Generated pages
+
+Most pages are generated. Do not edit a page whose front matter has `generated: true`: change the data or the texts instead.
+
+| What | Where |
+|---|---|
+| Facts | `tools/build/data/*.json` |
+| Texts per language | `tools/build/i18n/<code>.js`, `tools/build/i18n/cards.js`, `tools/build/i18n/heists/<code>.json` |
+| Page layout | `tools/build/build.js`, `tools/build/heists.js` |
+| Styles, theme overrides | `_sass/custom/`, `_includes/` |
+
+## Build and check
+
+You need [Node.js](https://nodejs.org) 18 or later. From the repository root:
+
+```bash
+node tools/build/build.js     # regenerates every page in every language
+node tools/check-links.js     # links, anchors, cards, menus, every page in every language
+```
+
+The check must end with `0 problem(s)`. Then commit with a short English message and open a pull request.
+
+## Code of conduct
+
+This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md). By taking part you agree to it.
+
+## Licence
+
+By contributing you agree that your contribution is released under [CC0 1.0](LICENSE), like the rest of our content.

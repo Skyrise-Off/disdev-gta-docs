@@ -157,3 +157,7 @@ html[data-theme="dark"] .theme-toggle .icon:last-child, html[data-theme="light"]
 .to-top .icon { width: 20px; height: 20px; }
 .to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
 @media (prefers-reduced-motion: reduce) { .to-top { transition: none; transform: none; } }
+
+// Live repository stats on the home page
+.dd-stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 1.5rem; }
+.dd-stats img { display: block; height: 20px; width: auto; }

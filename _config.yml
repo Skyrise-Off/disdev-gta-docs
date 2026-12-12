@@ -65,3 +65,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - tools/
+  - CHANGELOG.md
+  - CONTRIBUTING.md
+  - CODE_OF_CONDUCT.md
+  - LICENSE

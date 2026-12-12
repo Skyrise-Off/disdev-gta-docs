@@ -12,7 +12,8 @@ const pages = [];
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.name.startsWith('.') || ['_site', 'tools', 'node_modules'].includes(e.name)) continue;
     const p = path.join(dir, e.name);
-    if (e.isDirectory()) walk(p); else if (e.name.endsWith('.md') && !/^README/.test(e.name)) pages.push(p);
+    // Upper-case documents at the root (README, CHANGELOG, CONTRIBUTING…) are repository files, not site pages.
+    if (e.isDirectory()) walk(p); else if (e.name.endsWith('.md') && !(dir === root && /^[A-Z_]+(\.[a-z-]+)?\.md$/.test(e.name))) pages.push(p);
   }
 })(root);
 
