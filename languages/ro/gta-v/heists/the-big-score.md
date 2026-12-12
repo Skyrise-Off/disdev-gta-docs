@@ -1,7 +1,7 @@
 ---
 title: "The Big Score"
-parent: "Jafuri"
-grand_parent: "GTA V"
+parent: "Modul poveste GTA V"
+grand_parent: "Jafuri"
 nav_order: 6
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-big-score.html"

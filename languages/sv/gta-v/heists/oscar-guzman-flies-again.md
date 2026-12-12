@@ -1,7 +1,7 @@
 ---
 title: "Oscar Guzman Flies Again"
-parent: "Kupper"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Kupper"
 nav_order: 21
 nav_exclude: true
 permalink: "/sv/gta-v/heists/oscar-guzman-flies-again.html"

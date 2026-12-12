@@ -1,7 +1,7 @@
 ---
 title: "The Big Score"
-parent: "Golpes"
-grand_parent: "GTA V"
+parent: "Modo história do GTA V"
+grand_parent: "Golpes"
 nav_order: 6
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-big-score.html"

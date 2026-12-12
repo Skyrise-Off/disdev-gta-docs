@@ -1,7 +1,7 @@
 ---
 title: "The Kortz Center Heist"
-parent: "Braquages"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Braquages"
 nav_order: 22
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-kortz-center-heist.html"

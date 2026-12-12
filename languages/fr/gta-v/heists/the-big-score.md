@@ -1,7 +1,7 @@
 ---
 title: "The Big Score"
-parent: "Braquages"
-grand_parent: "GTA V"
+parent: "Mode histoire de GTA V"
+grand_parent: "Braquages"
 nav_order: 6
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-big-score.html"

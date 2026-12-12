@@ -1,7 +1,7 @@
 ---
 title: "The Kortz Center Heist"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 22
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-kortz-center-heist.html"

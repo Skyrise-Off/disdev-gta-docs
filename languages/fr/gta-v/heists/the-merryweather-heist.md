@@ -1,7 +1,7 @@
 ---
 title: "The Merryweather Heist"
-parent: "Braquages"
-grand_parent: "GTA V"
+parent: "Mode histoire de GTA V"
+grand_parent: "Braquages"
 nav_order: 2
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-merryweather-heist.html"

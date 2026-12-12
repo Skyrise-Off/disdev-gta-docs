@@ -1,7 +1,7 @@
 ---
 title: "The Cluckin' Bell Farm Raid"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 19
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-cluckin-bell-farm-raid.html"

@@ -1,7 +1,7 @@
 ---
 title: "Salvage Yard Robberies"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 18
 nav_exclude: true
 permalink: "/tr/gta-v/heists/salvage-yard-robberies.html"

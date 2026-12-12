@@ -1,7 +1,7 @@
 ---
 title: "The Cluckin' Bell Farm Raid"
-parent: "Braquages"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Braquages"
 nav_order: 19
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-cluckin-bell-farm-raid.html"

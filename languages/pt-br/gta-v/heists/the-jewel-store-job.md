@@ -1,7 +1,7 @@
 ---
 title: "The Jewel Store Job"
-parent: "Golpes"
-grand_parent: "GTA V"
+parent: "Modo história do GTA V"
+grand_parent: "Golpes"
 nav_order: 1
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-jewel-store-job.html"

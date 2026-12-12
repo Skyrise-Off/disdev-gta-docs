@@ -1,7 +1,7 @@
 ---
 title: "The Jewel Store Job"
-parent: "Napady"
-grand_parent: "GTA V"
+parent: "Tryb fabularny GTA V"
+grand_parent: "Napady"
 nav_order: 1
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-jewel-store-job.html"

@@ -1,7 +1,7 @@
 ---
 title: "The Cluckin' Bell Farm Raid"
-parent: "Rablások"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Rablások"
 nav_order: 19
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-cluckin-bell-farm-raid.html"

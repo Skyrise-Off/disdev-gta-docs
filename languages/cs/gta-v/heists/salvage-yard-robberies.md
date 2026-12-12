@@ -1,7 +1,7 @@
 ---
 title: "Salvage Yard Robberies"
-parent: "Loupeže"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Loupeže"
 nav_order: 18
 nav_exclude: true
 permalink: "/cs/gta-v/heists/salvage-yard-robberies.html"

@@ -1,7 +1,7 @@
 ---
 title: "Blitz Play"
-parent: "Loupeže"
-grand_parent: "GTA V"
+parent: "Příběhový režim GTA V"
+grand_parent: "Loupeže"
 nav_order: 3
 nav_exclude: true
 permalink: "/cs/gta-v/heists/blitz-play.html"

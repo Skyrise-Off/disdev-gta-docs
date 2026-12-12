@@ -1,7 +1,7 @@
 ---
 title: "The FIB Files"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 20
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-fib-files.html"

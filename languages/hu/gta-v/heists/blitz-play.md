@@ -1,7 +1,7 @@
 ---
 title: "Blitz Play"
-parent: "Rablások"
-grand_parent: "GTA V"
+parent: "GTA V történetmód"
+grand_parent: "Rablások"
 nav_order: 3
 nav_exclude: true
 permalink: "/hu/gta-v/heists/blitz-play.html"

@@ -1,7 +1,7 @@
 ---
 title: "The Bureau Raid"
-parent: "Überfälle"
-grand_parent: "GTA V"
+parent: "Storymodus von GTA V"
+grand_parent: "Überfälle"
 nav_order: 5
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-bureau-raid.html"

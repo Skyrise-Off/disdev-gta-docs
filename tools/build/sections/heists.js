@@ -26,26 +26,34 @@ function buildHeists(lang, h) {
   ].join('')}</dl></div></div>`;
   const grid = items => `<div class="vgrid">\n${items.map(card).join('\n')}\n</div>`;
 
-  h.page(lang, 'gta-v/heists/index.md', { title: U.title, parent: h.T.gtav, nav_order: 6, has_children: true, has_toc: false }, `
+  // Heists page = two cards (story mode, GTA Online); each sub-category lists its heists as cards.
+  const groups = [
+    { slug: 'story-mode', title: U.storyHead, list: heists.filter(x => x.game === 'GTA V'), cover: 'the-big-score', source: 'https://gta.fandom.com/wiki/Heists_in_GTA_V' },
+    { slug: 'gta-online', title: U.onlineHead, list: heists.filter(x => x.game !== 'GTA V'), cover: 'the-diamond-casino-heist', source: 'https://gta.fandom.com/wiki/Heists_in_GTA_Online' },
+  ];
+  const groupOf = x => groups.find(g => g.list.includes(x));
+  h.page(lang, 'gta-v/heists/index.md', { title: U.title, parent: h.T.gtav, nav_order: 6, has_children: true, has_toc: false,
+    cards: groups.map(g => ({ title: g.title, url: h.link(lang, `/gta-v/heists/${g.slug}.html`), image: heists.find(x => x.slug === g.cover).image, fit: 'cover', badge: String(g.list.length) })) }, `
 # ${U.title}
 
 ${U.intro}
 
-## ${U.storyHead}
+{% include cards.html items=page.cards %}
 
-${grid(heists.filter(x => x.game === 'GTA V'))}
-
-## ${U.onlineHead}
-
-${grid(heists.filter(x => x.game !== 'GTA V'))}
-
-${U.sources}: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_Online). ${h.sourcesLine}
+${U.sources}: ${groups.map(g => `[GTA Wiki](${g.source})`).join(', ')}. ${h.sourcesLine}
 `);
+  groups.forEach((g, i) => h.page(lang, `gta-v/heists/${g.slug}.md`, { title: g.title, parent: U.title, grand_parent: h.T.gtav, nav_order: i + 1 }, `
+# ${g.title}
+
+${grid(g.list)}
+
+${U.sources}: [GTA Wiki](${g.source}). ${h.sourcesLine}
+`));
 
   heists.forEach((x, i) => {
     const vehicles = [...x.vehicleRefs.map(r => `[${r.name}](${h.vehicleUrl(r.spawn)})`), ...x.vehicles.filter(n => !x.vehicleRefs.some(r => r.name === n)).map(n => `${n} <span class="muted">(${U.notInCatalogue})</span>`)];
     const weapons = [...x.weaponRefs.map(r => `[${r.name}](${h.weaponUrl(r.hash)})`), ...x.weapons.filter(n => !x.weaponRefs.some(r => r.name === n)).map(n => `${n} <span class="muted">(${U.notInCatalogue})</span>`)];
-    h.page(lang, `gta-v/heists/${x.slug}.md`, { title: x.name, parent: U.title, grand_parent: h.T.gtav, nav_order: i + 1, nav_exclude: true }, `
+    h.page(lang, `gta-v/heists/${x.slug}.md`, { title: x.name, parent: groupOf(x).title, grand_parent: U.title, nav_order: i + 1, nav_exclude: true }, `
 # ${x.name}
 
 ${x.image ? `<img class="dd-banner dd-banner--photo" src="${x.image}" alt="${h.esc(x.name)}" width="1200" height="675" loading="lazy">\n\n<small>${h.L.image || 'Image'}: [GTA Wiki](https://gta.fandom.com/wiki/File:${encodeURI(x.imageFile.replace(/ /g, '_'))}) (Rockstar Games)</small>` : ''}

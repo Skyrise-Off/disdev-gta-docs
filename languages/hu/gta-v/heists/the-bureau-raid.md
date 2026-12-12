@@ -1,7 +1,7 @@
 ---
 title: "The Bureau Raid"
-parent: "Rablások"
-grand_parent: "GTA V"
+parent: "GTA V történetmód"
+grand_parent: "Rablások"
 nav_order: 5
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-bureau-raid.html"

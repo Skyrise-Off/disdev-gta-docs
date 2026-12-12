@@ -1,7 +1,7 @@
 ---
 title: "The Pacific Standard Job"
-parent: "Napady"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Napady"
 nav_order: 11
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-pacific-standard-job.html"

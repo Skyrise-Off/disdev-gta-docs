@@ -1,7 +1,7 @@
 ---
 title: "The Bureau Raid"
-parent: "Jafuri"
-grand_parent: "GTA V"
+parent: "Modul poveste GTA V"
+grand_parent: "Jafuri"
 nav_order: 5
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-bureau-raid.html"

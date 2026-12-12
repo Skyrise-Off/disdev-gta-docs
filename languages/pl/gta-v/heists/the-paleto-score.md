@@ -1,7 +1,7 @@
 ---
 title: "The Paleto Score"
-parent: "Napady"
-grand_parent: "GTA V"
+parent: "Tryb fabularny GTA V"
+grand_parent: "Napady"
 nav_order: 4
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-paleto-score.html"

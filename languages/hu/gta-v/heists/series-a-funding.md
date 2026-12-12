@@ -1,7 +1,7 @@
 ---
 title: "Series A Funding"
-parent: "Rablások"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Rablások"
 nav_order: 10
 nav_exclude: true
 permalink: "/hu/gta-v/heists/series-a-funding.html"

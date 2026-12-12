@@ -1,7 +1,7 @@
 ---
 title: "The Doomsday Scenario"
-parent: "Kupper"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Kupper"
 nav_order: 14
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-doomsday-scenario.html"

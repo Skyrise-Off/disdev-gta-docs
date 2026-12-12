@@ -1,7 +1,7 @@
 ---
 title: "The Pacific Standard Job"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 11
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-pacific-standard-job.html"

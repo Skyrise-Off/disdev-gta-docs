@@ -1,7 +1,7 @@
 ---
 title: "The Bogdan Problem"
-parent: "Napady"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Napady"
 nav_order: 13
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-bogdan-problem.html"

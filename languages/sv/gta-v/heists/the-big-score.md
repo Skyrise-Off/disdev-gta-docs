@@ -1,7 +1,7 @@
 ---
 title: "The Big Score"
-parent: "Kupper"
-grand_parent: "GTA V"
+parent: "Storyläget i GTA V"
+grand_parent: "Kupper"
 nav_order: 6
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-big-score.html"

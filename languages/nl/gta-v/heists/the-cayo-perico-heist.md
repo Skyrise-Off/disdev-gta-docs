@@ -1,7 +1,7 @@
 ---
 title: "The Cayo Perico Heist"
-parent: "Overvallen"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Overvallen"
 nav_order: 16
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-cayo-perico-heist.html"

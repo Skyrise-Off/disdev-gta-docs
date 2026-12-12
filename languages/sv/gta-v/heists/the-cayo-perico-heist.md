@@ -1,7 +1,7 @@
 ---
 title: "The Cayo Perico Heist"
-parent: "Kupper"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Kupper"
 nav_order: 16
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-cayo-perico-heist.html"

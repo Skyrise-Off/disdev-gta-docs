@@ -1,7 +1,7 @@
 ---
 title: "The Merryweather Heist"
-parent: "Kupper"
-grand_parent: "GTA V"
+parent: "Storyläget i GTA V"
+grand_parent: "Kupper"
 nav_order: 2
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-merryweather-heist.html"

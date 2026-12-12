@@ -1,7 +1,7 @@
 ---
 title: "The Merryweather Heist"
-parent: "Rablások"
-grand_parent: "GTA V"
+parent: "GTA V történetmód"
+grand_parent: "Rablások"
 nav_order: 2
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-merryweather-heist.html"

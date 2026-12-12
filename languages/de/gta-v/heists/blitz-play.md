@@ -1,7 +1,7 @@
 ---
 title: "Blitz Play"
-parent: "Überfälle"
-grand_parent: "GTA V"
+parent: "Storymodus von GTA V"
+grand_parent: "Überfälle"
 nav_order: 3
 nav_exclude: true
 permalink: "/de/gta-v/heists/blitz-play.html"

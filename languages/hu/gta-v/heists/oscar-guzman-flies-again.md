@@ -1,7 +1,7 @@
 ---
 title: "Oscar Guzman Flies Again"
-parent: "Rablások"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Rablások"
 nav_order: 21
 nav_exclude: true
 permalink: "/hu/gta-v/heists/oscar-guzman-flies-again.html"

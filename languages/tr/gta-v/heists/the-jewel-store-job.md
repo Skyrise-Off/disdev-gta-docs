@@ -1,7 +1,7 @@
 ---
 title: "The Jewel Store Job"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA V hikâye modu"
+grand_parent: "Soygunlar"
 nav_order: 1
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-jewel-store-job.html"

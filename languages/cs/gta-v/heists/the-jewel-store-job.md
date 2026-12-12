@@ -1,7 +1,7 @@
 ---
 title: "The Jewel Store Job"
-parent: "Loupeže"
-grand_parent: "GTA V"
+parent: "Příběhový režim GTA V"
+grand_parent: "Loupeže"
 nav_order: 1
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-jewel-store-job.html"

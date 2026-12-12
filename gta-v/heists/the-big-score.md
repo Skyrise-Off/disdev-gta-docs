@@ -1,7 +1,7 @@
 ---
 title: "The Big Score"
-parent: "Heists"
-grand_parent: "GTA V"
+parent: "GTA V story mode"
+grand_parent: "Heists"
 nav_order: 6
 nav_exclude: true
 lang: "en"

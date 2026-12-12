@@ -1,7 +1,7 @@
 ---
 title: "The Doomsday Scenario"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 14
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-doomsday-scenario.html"

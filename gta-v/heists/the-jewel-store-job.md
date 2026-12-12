@@ -1,7 +1,7 @@
 ---
 title: "The Jewel Store Job"
-parent: "Heists"
-grand_parent: "GTA V"
+parent: "GTA V story mode"
+grand_parent: "Heists"
 nav_order: 1
 nav_exclude: true
 lang: "en"

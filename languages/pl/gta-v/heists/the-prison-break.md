@@ -1,7 +1,7 @@
 ---
 title: "The Prison Break"
-parent: "Napady"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Napady"
 nav_order: 8
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-prison-break.html"

@@ -1,7 +1,7 @@
 ---
 title: "The Doomsday Scenario"
-parent: "Rablások"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Rablások"
 nav_order: 14
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-doomsday-scenario.html"

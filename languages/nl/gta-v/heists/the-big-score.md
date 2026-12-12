@@ -1,7 +1,7 @@
 ---
 title: "The Big Score"
-parent: "Overvallen"
-grand_parent: "GTA V"
+parent: "Verhaalmodus van GTA V"
+grand_parent: "Overvallen"
 nav_order: 6
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-big-score.html"

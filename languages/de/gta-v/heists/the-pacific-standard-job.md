@@ -1,7 +1,7 @@
 ---
 title: "The Pacific Standard Job"
-parent: "Überfälle"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Überfälle"
 nav_order: 11
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-pacific-standard-job.html"

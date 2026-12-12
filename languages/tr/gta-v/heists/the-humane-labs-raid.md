@@ -1,7 +1,7 @@
 ---
 title: "The Humane Labs Raid"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 9
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-humane-labs-raid.html"

@@ -1,7 +1,7 @@
 ---
 title: "Blitz Play"
-parent: "Jafuri"
-grand_parent: "GTA V"
+parent: "Modul poveste GTA V"
+grand_parent: "Jafuri"
 nav_order: 3
 nav_exclude: true
 permalink: "/ro/gta-v/heists/blitz-play.html"

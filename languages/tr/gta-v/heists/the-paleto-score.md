@@ -1,7 +1,7 @@
 ---
 title: "The Paleto Score"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA V hikâye modu"
+grand_parent: "Soygunlar"
 nav_order: 4
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-paleto-score.html"

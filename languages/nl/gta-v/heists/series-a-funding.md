@@ -1,7 +1,7 @@
 ---
 title: "Series A Funding"
-parent: "Overvallen"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Overvallen"
 nav_order: 10
 nav_exclude: true
 permalink: "/nl/gta-v/heists/series-a-funding.html"

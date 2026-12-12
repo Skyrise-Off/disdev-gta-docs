@@ -1,7 +1,7 @@
 ---
 title: "The Data Breaches"
-parent: "Napady"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Napady"
 nav_order: 12
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-data-breaches.html"

@@ -1,7 +1,7 @@
 ---
 title: "The Humane Labs Raid"
-parent: "Kup"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Kup"
 nav_order: 9
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-humane-labs-raid.html"

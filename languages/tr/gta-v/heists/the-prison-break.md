@@ -1,7 +1,7 @@
 ---
 title: "The Prison Break"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 8
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-prison-break.html"

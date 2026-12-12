@@ -1,7 +1,7 @@
 ---
 title: "The FIB Files"
-parent: "Overvallen"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Overvallen"
 nav_order: 20
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-fib-files.html"

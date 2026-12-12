@@ -1,7 +1,7 @@
 ---
 title: "Blitz Play"
-parent: "Golpes"
-grand_parent: "GTA V"
+parent: "Modo historia de GTA V"
+grand_parent: "Golpes"
 nav_order: 3
 nav_exclude: true
 permalink: "/es/gta-v/heists/blitz-play.html"

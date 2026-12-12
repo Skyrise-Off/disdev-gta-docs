@@ -1,7 +1,7 @@
 ---
 title: "Series A Funding"
-parent: "Jafuri"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Jafuri"
 nav_order: 10
 nav_exclude: true
 permalink: "/ro/gta-v/heists/series-a-funding.html"

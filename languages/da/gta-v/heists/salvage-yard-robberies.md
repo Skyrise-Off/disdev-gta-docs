@@ -1,7 +1,7 @@
 ---
 title: "Salvage Yard Robberies"
-parent: "Kup"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Kup"
 nav_order: 18
 nav_exclude: true
 permalink: "/da/gta-v/heists/salvage-yard-robberies.html"

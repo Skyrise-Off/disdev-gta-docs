@@ -1,7 +1,7 @@
 ---
 title: "The Fleeca Job"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 7
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-fleeca-job.html"

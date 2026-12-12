@@ -1,7 +1,7 @@
 ---
 title: "The Fleeca Job"
-parent: "Loupeže"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Loupeže"
 nav_order: 7
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-fleeca-job.html"

@@ -1,7 +1,7 @@
 ---
 title: "The Prison Break"
-parent: "Braquages"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Braquages"
 nav_order: 8
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-prison-break.html"

@@ -1,7 +1,7 @@
 ---
 title: "Series A Funding"
-parent: "Überfälle"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Überfälle"
 nav_order: 10
 nav_exclude: true
 permalink: "/de/gta-v/heists/series-a-funding.html"

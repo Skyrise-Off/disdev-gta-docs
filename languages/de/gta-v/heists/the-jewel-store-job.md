@@ -1,7 +1,7 @@
 ---
 title: "The Jewel Store Job"
-parent: "Überfälle"
-grand_parent: "GTA V"
+parent: "Storymodus von GTA V"
+grand_parent: "Überfälle"
 nav_order: 1
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-jewel-store-job.html"

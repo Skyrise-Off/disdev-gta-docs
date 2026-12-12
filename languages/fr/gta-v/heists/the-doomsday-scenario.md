@@ -1,7 +1,7 @@
 ---
 title: "The Doomsday Scenario"
-parent: "Braquages"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Braquages"
 nav_order: 14
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-doomsday-scenario.html"

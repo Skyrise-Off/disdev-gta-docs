@@ -1,7 +1,7 @@
 ---
 title: "The Jewel Store Job"
-parent: "Colpi"
-grand_parent: "GTA V"
+parent: "Modalità storia di GTA V"
+grand_parent: "Colpi"
 nav_order: 1
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-jewel-store-job.html"

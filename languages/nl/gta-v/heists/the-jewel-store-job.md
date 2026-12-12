@@ -1,7 +1,7 @@
 ---
 title: "The Jewel Store Job"
-parent: "Overvallen"
-grand_parent: "GTA V"
+parent: "Verhaalmodus van GTA V"
+grand_parent: "Overvallen"
 nav_order: 1
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-jewel-store-job.html"

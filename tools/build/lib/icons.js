@@ -9,7 +9,7 @@ const ICONS = {
   'gta-v/vehicles/brands/index.md': 'tag', 'gta-v/vehicles/brands/table.md': 'list-details', 'gta-v/vehicles/classes.md': 'list-details',
   'gta-v/weapons/index.md': 'crosshair', 'gta-v/weapons/manufacturers/index.md': 'building-factory-2', 'gta-v/weapons/components.md': 'puzzle',
   'gta-v/places/index.md': 'map-pin', 'gta-v/characters/index.md': 'users', 'gta-v/companies-and-brands/index.md': 'building-store',
-  'gta-v/heists/index.md': 'moneybag', 'gta-v/missions/index.md': 'flag', 'gta-v/natives-and-data/index.md': 'code',
+  'gta-v/heists/index.md': 'moneybag', 'gta-v/heists/story-mode.md': 'device-gamepad-2', 'gta-v/heists/gta-online.md': 'world', 'gta-v/missions/index.md': 'flag', 'gta-v/natives-and-data/index.md': 'code',
 };
 CLASS_SLUG.forEach((c, i) => { ICONS[`gta-v/vehicles/catalogue/${c}.md`] = CLASS_ICON[i]; });
 for (const [c, ic] of Object.entries(WEAPON_ICON)) ICONS[`gta-v/weapons/${c}.md`] = ic;

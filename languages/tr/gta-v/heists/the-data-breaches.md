@@ -1,7 +1,7 @@
 ---
 title: "The Data Breaches"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 12
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-data-breaches.html"

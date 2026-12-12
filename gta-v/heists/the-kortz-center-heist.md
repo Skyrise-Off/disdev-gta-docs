@@ -1,7 +1,7 @@
 ---
 title: "The Kortz Center Heist"
-parent: "Heists"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Heists"
 nav_order: 22
 nav_exclude: true
 lang: "en"

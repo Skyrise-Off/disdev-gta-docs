@@ -1,7 +1,7 @@
 ---
 title: "The FIB Files"
-parent: "Colpi"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Colpi"
 nav_order: 20
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-fib-files.html"

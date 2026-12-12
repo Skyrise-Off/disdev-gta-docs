@@ -1,7 +1,7 @@
 ---
 title: "The Bureau Raid"
-parent: "Napady"
-grand_parent: "GTA V"
+parent: "Tryb fabularny GTA V"
+grand_parent: "Napady"
 nav_order: 5
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-bureau-raid.html"

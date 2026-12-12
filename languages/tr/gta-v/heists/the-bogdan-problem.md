@@ -1,7 +1,7 @@
 ---
 title: "The Bogdan Problem"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Soygunlar"
 nav_order: 13
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-bogdan-problem.html"

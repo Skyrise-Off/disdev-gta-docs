@@ -1,7 +1,7 @@
 ---
 title: "The Paleto Score"
-parent: "Golpes"
-grand_parent: "GTA V"
+parent: "Modo historia de GTA V"
+grand_parent: "Golpes"
 nav_order: 4
 nav_exclude: true
 permalink: "/es/gta-v/heists/the-paleto-score.html"

@@ -1,7 +1,7 @@
 ---
 title: "Blitz Play"
-parent: "Kup"
-grand_parent: "GTA V"
+parent: "Historietilstanden i GTA V"
+grand_parent: "Kup"
 nav_order: 3
 nav_exclude: true
 permalink: "/da/gta-v/heists/blitz-play.html"

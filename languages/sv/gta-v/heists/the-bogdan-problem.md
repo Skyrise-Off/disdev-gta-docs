@@ -1,7 +1,7 @@
 ---
 title: "The Bogdan Problem"
-parent: "Kupper"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Kupper"
 nav_order: 13
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-bogdan-problem.html"

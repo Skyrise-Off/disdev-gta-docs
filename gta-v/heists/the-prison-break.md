@@ -1,7 +1,7 @@
 ---
 title: "The Prison Break"
-parent: "Heists"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Heists"
 nav_order: 8
 nav_exclude: true
 lang: "en"

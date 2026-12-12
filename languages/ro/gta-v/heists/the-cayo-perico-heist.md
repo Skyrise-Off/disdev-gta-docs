@@ -1,7 +1,7 @@
 ---
 title: "The Cayo Perico Heist"
-parent: "Jafuri"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Jafuri"
 nav_order: 16
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-cayo-perico-heist.html"

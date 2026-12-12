@@ -1,7 +1,7 @@
 ---
 title: "The Fleeca Job"
-parent: "Braquages"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Braquages"
 nav_order: 7
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-fleeca-job.html"

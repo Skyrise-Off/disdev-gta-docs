@@ -1,7 +1,7 @@
 ---
 title: "Blitz Play"
-parent: "Napady"
-grand_parent: "GTA V"
+parent: "Tryb fabularny GTA V"
+grand_parent: "Napady"
 nav_order: 3
 nav_exclude: true
 permalink: "/pl/gta-v/heists/blitz-play.html"

@@ -1,7 +1,7 @@
 ---
 title: "The Merryweather Heist"
-parent: "Colpi"
-grand_parent: "GTA V"
+parent: "Modalità storia di GTA V"
+grand_parent: "Colpi"
 nav_order: 2
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-merryweather-heist.html"

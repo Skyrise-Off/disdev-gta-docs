@@ -1,7 +1,7 @@
 ---
 title: "The Paleto Score"
-parent: "Loupeže"
-grand_parent: "GTA V"
+parent: "Příběhový režim GTA V"
+grand_parent: "Loupeže"
 nav_order: 4
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-paleto-score.html"

@@ -1,7 +1,7 @@
 ---
 title: "The Big Score"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA V hikâye modu"
+grand_parent: "Soygunlar"
 nav_order: 6
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-big-score.html"

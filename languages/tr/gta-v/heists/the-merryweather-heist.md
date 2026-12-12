@@ -1,7 +1,7 @@
 ---
 title: "The Merryweather Heist"
-parent: "Soygunlar"
-grand_parent: "GTA V"
+parent: "GTA V hikâye modu"
+grand_parent: "Soygunlar"
 nav_order: 2
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-merryweather-heist.html"

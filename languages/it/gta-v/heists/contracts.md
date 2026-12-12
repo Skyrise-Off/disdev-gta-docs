@@ -1,7 +1,7 @@
 ---
 title: "Contracts (Auto Shop Robbery Contracts)"
-parent: "Colpi"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Colpi"
 nav_order: 17
 nav_exclude: true
 permalink: "/it/gta-v/heists/contracts.html"

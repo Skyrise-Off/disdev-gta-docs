@@ -1,7 +1,7 @@
 ---
 title: "The Big Score"
-parent: "Rablások"
-grand_parent: "GTA V"
+parent: "GTA V történetmód"
+grand_parent: "Rablások"
 nav_order: 6
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-big-score.html"

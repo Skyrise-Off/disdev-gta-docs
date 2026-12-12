@@ -1,7 +1,7 @@
 ---
 title: "Contracts (Auto Shop Robbery Contracts)"
-parent: "Jafuri"
-grand_parent: "GTA V"
+parent: "GTA Online"
+grand_parent: "Jafuri"
 nav_order: 17
 nav_exclude: true
 permalink: "/ro/gta-v/heists/contracts.html"
