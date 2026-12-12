@@ -5,7 +5,10 @@ permalink: "/"
 cards:
   - title: "GTA V"
     url: "/gta-v/"
-    image: "/assets/images/cards/gta-v.webp"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/11/GTAV-Logo.png/revision/latest?cb=20130425164709"
+    fit: "logo"
+    tone: "dark"
+    logo_w: 45
     text: "GTA V and GTA Online"
 lang: "en"
 generated: true

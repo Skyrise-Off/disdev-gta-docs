@@ -14,14 +14,14 @@ generated: true
 
 Constructeur allemand de berlines et SUV haut de gamme.
 
-| | |
-|---|---|
-| Page du wiki | [Obey](https://gta.fandom.com/wiki/Obey) |
-| Jeux (selon le wiki) | GTA V, GTA Online, GTA VI |
-| Inspiration réelle (selon le wiki) | Audi |
-| Nom dans les données du jeu | `Obey` |
-| Types de véhicules | voitures |
-| Logo (page du fichier sur le wiki) | [Obey-Logo-Badge-GTAO.png](https://gta.fandom.com/wiki/File:Obey-Logo-Badge-GTAO.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Obey">Obey</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online, GTA VI</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Audi</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Obey</code></dd>
+<dt>Types de véhicules</dt><dd>voitures</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Obey-Logo-Badge-GTAO.png">Obey-Logo-Badge-GTAO.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,19 +29,19 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/tenf.webp" alt="10F" width="160" loading="lazy"> | [10F](../catalogue/sports.md#tenf) | `tenf` | `3400983137` | The Criminal Enterprises (build 2699) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/tenf2.webp" alt="10F Widebody" width="160" loading="lazy"> | [10F Widebody](../catalogue/sports.md#tenf2) | `tenf2` | `274946574` | The Criminal Enterprises (build 2699) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/drafter.webp" alt="8F Drafter" width="160" loading="lazy"> | [8F Drafter](../catalogue/sports.md#drafter) | `drafter` | `686471183` | The Diamond Casino & Resort (build 2060) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/ninef.webp" alt="9F" width="160" loading="lazy"> | [9F](../catalogue/sports.md#ninef) | `ninef` | `1032823388` | Base game | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/ninef2.webp" alt="9F Cabrio" width="160" loading="lazy"> | [9F Cabrio](../catalogue/sports.md#ninef2) | `ninef2` | `2833484545` | Base game | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/iwagen.webp" alt="I-Wagen" width="160" loading="lazy"> | [I-Wagen](../catalogue/suvs.md#iwagen) | `iwagen` | `662793086` | The Contract (build 2545) | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/omnis.webp" alt="Omnis" width="160" loading="lazy"> | [Omnis](../catalogue/sports.md#omnis) | `omnis` | `3517794615` | Cunning Stunts | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/omnisegt.webp" alt="Omnis e-GT" width="160" loading="lazy"> | [Omnis e-GT](../catalogue/sports.md#omnisegt) | `omnisegt` | `3789743831` | The Criminal Enterprises (build 2699) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/rocoto.webp" alt="Rocoto" width="160" loading="lazy"> | [Rocoto](../catalogue/suvs.md#rocoto) | `rocoto` | `2136773105` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/tailgater.webp" alt="Tailgater" width="160" loading="lazy"> | [Tailgater](../catalogue/sedans.md#tailgater) | `tailgater` | `3286105550` | Base game | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/tailgater2.webp" alt="Tailgater S" width="160" loading="lazy"> | [Tailgater S](../catalogue/sedans.md#tailgater2) | `tailgater2` | `3050505892` | Los Santos Tuners (build 2372) | [Sedans](../catalogue/sedans.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tenf.webp" alt="10F" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#tenf">10F</a><dl class="vfields"><dt>Model name</dt><dd><code>tenf</code></dd><dt>Hash</dt><dd><code>3400983137</code></dd><dt>DLC</dt><dd>The Criminal Enterprises (build 2699)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tenf2.webp" alt="10F Widebody" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#tenf2">10F Widebody</a><dl class="vfields"><dt>Model name</dt><dd><code>tenf2</code></dd><dt>Hash</dt><dd><code>274946574</code></dd><dt>DLC</dt><dd>The Criminal Enterprises (build 2699)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/drafter.webp" alt="8F Drafter" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#drafter">8F Drafter</a><dl class="vfields"><dt>Model name</dt><dd><code>drafter</code></dd><dt>Hash</dt><dd><code>686471183</code></dd><dt>DLC</dt><dd>The Diamond Casino &amp; Resort (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/ninef.webp" alt="9F" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#ninef">9F</a><dl class="vfields"><dt>Model name</dt><dd><code>ninef</code></dd><dt>Hash</dt><dd><code>1032823388</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/ninef2.webp" alt="9F Cabrio" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#ninef2">9F Cabrio</a><dl class="vfields"><dt>Model name</dt><dd><code>ninef2</code></dd><dt>Hash</dt><dd><code>2833484545</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/iwagen.webp" alt="I-Wagen" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#iwagen">I-Wagen</a><dl class="vfields"><dt>Model name</dt><dd><code>iwagen</code></dd><dt>Hash</dt><dd><code>662793086</code></dd><dt>DLC</dt><dd>The Contract (build 2545)</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/omnis.webp" alt="Omnis" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#omnis">Omnis</a><dl class="vfields"><dt>Model name</dt><dd><code>omnis</code></dd><dt>Hash</dt><dd><code>3517794615</code></dd><dt>DLC</dt><dd>Cunning Stunts</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/omnisegt.webp" alt="Omnis e-GT" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#omnisegt">Omnis e-GT</a><dl class="vfields"><dt>Model name</dt><dd><code>omnisegt</code></dd><dt>Hash</dt><dd><code>3789743831</code></dd><dt>DLC</dt><dd>The Criminal Enterprises (build 2699)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/rocoto.webp" alt="Rocoto" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#rocoto">Rocoto</a><dl class="vfields"><dt>Model name</dt><dd><code>rocoto</code></dd><dt>Hash</dt><dd><code>2136773105</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tailgater.webp" alt="Tailgater" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#tailgater">Tailgater</a><dl class="vfields"><dt>Model name</dt><dd><code>tailgater</code></dd><dt>Hash</dt><dd><code>3286105550</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tailgater2.webp" alt="Tailgater S" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#tailgater2">Tailgater S</a><dl class="vfields"><dt>Model name</dt><dd><code>tailgater2</code></dd><dt>Hash</dt><dd><code>3050505892</code></dd><dt>DLC</dt><dd>Los Santos Tuners (build 2372)</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

@@ -14,14 +14,14 @@ generated: true
 
 Swedish maker of family cars (sedans, wagons).
 
-| | |
-|---|---|
-| Wiki page | [Vulcar](https://gta.fandom.com/wiki/Vulcar) |
-| Games (wiki) | GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Volvo, Saab AB |
-| Name in the game data | `Vulcar` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Vulcar-GTAV-Logo.png](https://gta.fandom.com/wiki/File:Vulcar-GTAV-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Vulcar">Vulcar</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Volvo, Saab AB</dd>
+<dt>Name in the game data</dt><dd><code>Vulcar</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Vulcar-GTAV-Logo.png">Vulcar-GTAV-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,14 +29,14 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/fagaloa.webp" alt="Fagaloa" width="160" loading="lazy"> | [Fagaloa](../catalogue/sports-classics.md#fagaloa) | `fagaloa` | `1617472902` | Southern San Andreas Super Sport Series | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/ingot.webp" alt="Ingot" width="160" loading="lazy"> | [Ingot](../catalogue/sedans.md#ingot) | `ingot` | `3005245074` | Base game | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/driftnebula.webp" alt="Nebula Turbo" width="160" loading="lazy"> | [Nebula Turbo](../catalogue/sports-classics.md#driftnebula) | `driftnebula` | `1690421418` | Bottom Dollar Bounties (build 3258) | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/nebula.webp" alt="Nebula Turbo" width="160" loading="lazy"> | [Nebula Turbo](../catalogue/sports-classics.md#nebula) | `nebula` | `3412338231` | The Diamond Casino & Resort (build 2060) | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/warrener.webp" alt="Warrener" width="160" loading="lazy"> | [Warrener](../catalogue/sedans.md#warrener) | `warrener` | `1373123368` | I'm Not a Hipster | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/warrener2.webp" alt="Warrener HKR" width="160" loading="lazy"> | [Warrener HKR](../catalogue/sedans.md#warrener2) | `warrener2` | `579912970` | Los Santos Tuners (build 2372) | [Sedans](../catalogue/sedans.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/fagaloa.webp" alt="Fagaloa" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#fagaloa">Fagaloa</a><dl class="vfields"><dt>Model name</dt><dd><code>fagaloa</code></dd><dt>Hash</dt><dd><code>1617472902</code></dd><dt>DLC</dt><dd>Southern San Andreas Super Sport Series</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/ingot.webp" alt="Ingot" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#ingot">Ingot</a><dl class="vfields"><dt>Model name</dt><dd><code>ingot</code></dd><dt>Hash</dt><dd><code>3005245074</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/driftnebula.webp" alt="Nebula Turbo" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#driftnebula">Nebula Turbo</a><dl class="vfields"><dt>Model name</dt><dd><code>driftnebula</code></dd><dt>Hash</dt><dd><code>1690421418</code></dd><dt>DLC</dt><dd>Bottom Dollar Bounties (build 3258)</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/nebula.webp" alt="Nebula Turbo" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#nebula">Nebula Turbo</a><dl class="vfields"><dt>Model name</dt><dd><code>nebula</code></dd><dt>Hash</dt><dd><code>3412338231</code></dd><dt>DLC</dt><dd>The Diamond Casino &amp; Resort (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/warrener.webp" alt="Warrener" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#warrener">Warrener</a><dl class="vfields"><dt>Model name</dt><dd><code>warrener</code></dd><dt>Hash</dt><dd><code>1373123368</code></dd><dt>DLC</dt><dd>I'm Not a Hipster</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/warrener2.webp" alt="Warrener HKR" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#warrener2">Warrener HKR</a><dl class="vfields"><dt>Model name</dt><dd><code>warrener2</code></dd><dt>Hash</dt><dd><code>579912970</code></dd><dt>DLC</dt><dd>Los Santos Tuners (build 2372)</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

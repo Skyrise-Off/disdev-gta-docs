@@ -14,14 +14,14 @@ generated: true
 
 Austrian arms maker; appears as a vehicle brand only on a military trailer in the game data.
 
-| | |
-|---|---|
-| Wiki page | [Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer) |
-| Games (wiki) | GTA V, GTA Online |
-| Real-world inspiration (wiki) | — |
-| Name in the game data | `Vom Feuer` |
-| Vehicle types | utility |
-| Logo (wiki file page) | [VomFeuer-GTAO-TextLogo.png](https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>—</dd>
+<dt>Name in the game data</dt><dd><code>Vom Feuer</code></dd>
+<dt>Vehicle types</dt><dd>utility</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,9 +29,9 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/trailersmall2.webp" alt="Anti-Aircraft Trailer" width="160" loading="lazy"> | [Anti-Aircraft Trailer](../catalogue/military.md#trailersmall2) | `trailersmall2` | `2413121211` | Gunrunning | [Military](../catalogue/military.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/trailersmall2.webp" alt="Anti-Aircraft Trailer" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/military.html#trailersmall2">Anti-Aircraft Trailer</a><dl class="vfields"><dt>Model name</dt><dd><code>trailersmall2</code></dd><dt>Hash</dt><dd><code>2413121211</code></dd><dt>DLC</dt><dd>Gunrunning</dd><dt>Class</dt><dd><a href="../catalogue/military.html">Military</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

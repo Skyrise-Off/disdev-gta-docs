@@ -12,14 +12,14 @@ generated: true
 
 Fabricant de vélos (marque beta selon le wiki, citée dans les données des courses).
 
-| | |
-|---|---|
-| Page du wiki | [PED Cycles](https://gta.fandom.com/wiki/PED_Cycles) |
-| Jeux (selon le wiki) | GTA V, GTA Online |
-| Inspiration réelle (selon le wiki) | BMC Switzerland |
-| Nom dans les données du jeu | — (aucun modèle ne porte cette marque) |
-| Types de véhicules | — |
-| Logo (page du fichier sur le wiki) | — |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/PED_Cycles">PED Cycles</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>BMC Switzerland</dd>
+<dt>Nom dans les données du jeu</dt><dd>— (aucun modèle ne porte cette marque)</dd>
+<dt>Types de véhicules</dt><dd>—</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd>—</dd>
+</dl>
 
 ## Modèles
 

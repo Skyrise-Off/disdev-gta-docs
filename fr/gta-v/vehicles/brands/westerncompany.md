@@ -12,14 +12,14 @@ generated: true
 
 Constructeur aéronautique américain : avions et hélicoptères militaires, de police et utilitaires.
 
-| | |
-|---|---|
-| Page du wiki | [Western Company](https://gta.fandom.com/wiki/Western_Company) |
-| Jeux (selon le wiki) | GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI |
-| Inspiration réelle (selon le wiki) | Boeing, Sikorsky |
-| Nom dans les données du jeu | `Western` |
-| Types de véhicules | avions |
-| Logo (page du fichier sur le wiki) | [WesternCompany-GTAO-Logo.png](https://gta.fandom.com/wiki/File:WesternCompany-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Western_Company">Western Company</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Boeing, Sikorsky</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Western</code></dd>
+<dt>Types de véhicules</dt><dd>avions</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:WesternCompany-GTAO-Logo.png">WesternCompany-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -27,12 +27,12 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/besra.webp" alt="Besra" width="160" loading="lazy"> | [Besra](../catalogue/planes.md#besra) | `besra` | `1824333165` | San Andreas Flight School | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/duster2.webp" alt="Duster 300-H" width="160" loading="lazy"> | [Duster 300-H](../catalogue/planes.md#duster2) | `duster2` | `84351789` | Agents of Sabotage (build 3407) | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/rogue.webp" alt="Rogue" width="160" loading="lazy"> | [Rogue](../catalogue/planes.md#rogue) | `rogue` | `3319621991` | Smuggler's Run | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/seabreeze.webp" alt="Seabreeze" width="160" loading="lazy"> | [Seabreeze](../catalogue/planes.md#seabreeze) | `seabreeze` | `3902291871` | Smuggler's Run | [Planes](../catalogue/planes.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/besra.webp" alt="Besra" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#besra">Besra</a><dl class="vfields"><dt>Model name</dt><dd><code>besra</code></dd><dt>Hash</dt><dd><code>1824333165</code></dd><dt>DLC</dt><dd>San Andreas Flight School</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/duster2.webp" alt="Duster 300-H" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#duster2">Duster 300-H</a><dl class="vfields"><dt>Model name</dt><dd><code>duster2</code></dd><dt>Hash</dt><dd><code>84351789</code></dd><dt>DLC</dt><dd>Agents of Sabotage (build 3407)</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/rogue.webp" alt="Rogue" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#rogue">Rogue</a><dl class="vfields"><dt>Model name</dt><dd><code>rogue</code></dd><dt>Hash</dt><dd><code>3319621991</code></dd><dt>DLC</dt><dd>Smuggler's Run</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/seabreeze.webp" alt="Seabreeze" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#seabreeze">Seabreeze</a><dl class="vfields"><dt>Model name</dt><dd><code>seabreeze</code></dd><dt>Hash</dt><dd><code>3902291871</code></dd><dt>DLC</dt><dd>Smuggler's Run</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

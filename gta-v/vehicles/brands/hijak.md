@@ -14,14 +14,14 @@ generated: true
 
 American maker of coupes and sports cars.
 
-| | |
-|---|---|
-| Wiki page | [Hijak](https://gta.fandom.com/wiki/Hijak) |
-| Games (wiki) | GTA V, GTA Online |
-| Real-world inspiration (wiki) | Fisker |
-| Name in the game data | `Hijak` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Hijak-GTAV-AutoCompanyName.png](https://gta.fandom.com/wiki/File:Hijak-GTAV-AutoCompanyName.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Hijak">Hijak</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Fisker</dd>
+<dt>Name in the game data</dt><dd><code>Hijak</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Hijak-GTAV-AutoCompanyName.png">Hijak-GTAV-AutoCompanyName.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,10 +29,10 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/khamelion.webp" alt="Khamelion" width="160" loading="lazy"> | [Khamelion](../catalogue/sports.md#khamelion) | `khamelion` | `544021352` | Base game | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/ruston.webp" alt="Ruston" width="160" loading="lazy"> | [Ruston](../catalogue/sports.md#ruston) | `ruston` | `719660200` | Cunning Stunts: Special Vehicle Circuit | [Sports](../catalogue/sports.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/khamelion.webp" alt="Khamelion" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#khamelion">Khamelion</a><dl class="vfields"><dt>Model name</dt><dd><code>khamelion</code></dd><dt>Hash</dt><dd><code>544021352</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/ruston.webp" alt="Ruston" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#ruston">Ruston</a><dl class="vfields"><dt>Model name</dt><dd><code>ruston</code></dd><dt>Hash</dt><dd><code>719660200</code></dd><dt>DLC</dt><dd>Cunning Stunts: Special Vehicle Circuit</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

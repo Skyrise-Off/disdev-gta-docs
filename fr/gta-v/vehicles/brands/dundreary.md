@@ -14,14 +14,14 @@ generated: true
 
 Constructeur américain de berlines, coupés et SUV de luxe.
 
-| | |
-|---|---|
-| Page du wiki | [Dundreary](https://gta.fandom.com/wiki/Dundreary) |
-| Jeux (selon le wiki) | GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI |
-| Inspiration réelle (selon le wiki) | Lincoln, Mercury |
-| Nom dans les données du jeu | `Dundreary` |
-| Types de véhicules | voitures |
-| Logo (page du fichier sur le wiki) | [Dundreary-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Dundreary-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Dundreary">Dundreary</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Lincoln, Mercury</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Dundreary</code></dd>
+<dt>Types de véhicules</dt><dd>voitures</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Dundreary-GTAO-Logo.png">Dundreary-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,14 +29,14 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/landstalker.webp" alt="Landstalker" width="160" loading="lazy"> | [Landstalker](../catalogue/suvs.md#landstalker) | `landstalker` | `1269098716` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/landstalker2.webp" alt="Landstalker XL" width="160" loading="lazy"> | [Landstalker XL](../catalogue/suvs.md#landstalker2) | `landstalker2` | `3456868130` | Los Santos Summer Special (build 2060) | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/regina.webp" alt="Regina" width="160" loading="lazy"> | [Regina](../catalogue/sedans.md#regina) | `regina` | `4280472072` | Base game | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/stretch.webp" alt="Stretch" width="160" loading="lazy"> | [Stretch](../catalogue/sedans.md#stretch) | `stretch` | `2333339779` | Base game | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/virgo3.webp" alt="Virgo Classic" width="160" loading="lazy"> | [Virgo Classic](../catalogue/muscle.md#virgo3) | `virgo3` | `16646064` | Lowriders: Custom Classics | [Muscle](../catalogue/muscle.md) |
-| <img src="https://docs.fivem.net/vehicles/virgo2.webp" alt="Virgo Classic Custom" width="160" loading="lazy"> | [Virgo Classic Custom](../catalogue/muscle.md#virgo2) | `virgo2` | `3395457658` | Lowriders: Custom Classics | [Muscle](../catalogue/muscle.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/landstalker.webp" alt="Landstalker" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#landstalker">Landstalker</a><dl class="vfields"><dt>Model name</dt><dd><code>landstalker</code></dd><dt>Hash</dt><dd><code>1269098716</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/landstalker2.webp" alt="Landstalker XL" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#landstalker2">Landstalker XL</a><dl class="vfields"><dt>Model name</dt><dd><code>landstalker2</code></dd><dt>Hash</dt><dd><code>3456868130</code></dd><dt>DLC</dt><dd>Los Santos Summer Special (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/regina.webp" alt="Regina" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#regina">Regina</a><dl class="vfields"><dt>Model name</dt><dd><code>regina</code></dd><dt>Hash</dt><dd><code>4280472072</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/stretch.webp" alt="Stretch" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#stretch">Stretch</a><dl class="vfields"><dt>Model name</dt><dd><code>stretch</code></dd><dt>Hash</dt><dd><code>2333339779</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/virgo3.webp" alt="Virgo Classic" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/muscle.html#virgo3">Virgo Classic</a><dl class="vfields"><dt>Model name</dt><dd><code>virgo3</code></dd><dt>Hash</dt><dd><code>16646064</code></dd><dt>DLC</dt><dd>Lowriders: Custom Classics</dd><dt>Class</dt><dd><a href="../catalogue/muscle.html">Muscle</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/virgo2.webp" alt="Virgo Classic Custom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/muscle.html#virgo2">Virgo Classic Custom</a><dl class="vfields"><dt>Model name</dt><dd><code>virgo2</code></dd><dt>Hash</dt><dd><code>3395457658</code></dd><dt>DLC</dt><dd>Lowriders: Custom Classics</dd><dt>Class</dt><dd><a href="../catalogue/muscle.html">Muscle</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

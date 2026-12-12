@@ -14,14 +14,14 @@ generated: true
 
 American maker of mid-range vehicles.
 
-| | |
-|---|---|
-| Wiki page | [Schyster](https://gta.fandom.com/wiki/Schyster) |
-| Games (wiki) | GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Chrysler, AMC |
-| Name in the game data | `Schyster` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Logo-IV-Schyster.png](https://gta.fandom.com/wiki/File:Logo-IV-Schyster.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Schyster">Schyster</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Chrysler, AMC</dd>
+<dt>Name in the game data</dt><dd><code>Schyster</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Logo-IV-Schyster.png">Logo-IV-Schyster.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,10 +29,10 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/deviant.webp" alt="Deviant" width="160" loading="lazy"> | [Deviant](../catalogue/muscle.md#deviant) | `deviant` | `1279262537` | Arena War (build 1604) | [Muscle](../catalogue/muscle.md) |
-| <img src="https://docs.fivem.net/vehicles/fusilade.webp" alt="Fusilade" width="160" loading="lazy"> | [Fusilade](../catalogue/sports.md#fusilade) | `fusilade` | `499169875` | Base game | [Sports](../catalogue/sports.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/deviant.webp" alt="Deviant" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/muscle.html#deviant">Deviant</a><dl class="vfields"><dt>Model name</dt><dd><code>deviant</code></dd><dt>Hash</dt><dd><code>1279262537</code></dd><dt>DLC</dt><dd>Arena War (build 1604)</dd><dt>Class</dt><dd><a href="../catalogue/muscle.html">Muscle</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/fusilade.webp" alt="Fusilade" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#fusilade">Fusilade</a><dl class="vfields"><dt>Model name</dt><dd><code>fusilade</code></dd><dt>Hash</dt><dd><code>499169875</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

@@ -14,14 +14,14 @@ generated: true
 
 British maker of ultra-luxury sedans and SUVs.
 
-| | |
-|---|---|
-| Wiki page | [Enus](https://gta.fandom.com/wiki/Enus) |
-| Games (wiki) | GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Bentley, Rolls-Royce, Maybach |
-| Name in the game data | `Enus` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Enus-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Enus-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Enus">Enus</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Bentley, Rolls-Royce, Maybach</dd>
+<dt>Name in the game data</dt><dd><code>Enus</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Enus-GTAO-Logo.png">Enus-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,23 +29,23 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/cognoscenti.webp" alt="Cognoscenti" width="160" loading="lazy"> | [Cognoscenti](../catalogue/sedans.md#cognoscenti) | `cognoscenti` | `2264796000` | Executives and Other Criminals | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/cognoscenti2.webp" alt="Cognoscenti (Armored)" width="160" loading="lazy"> | [Cognoscenti (Armored)](../catalogue/sedans.md#cognoscenti2) | `cognoscenti2` | `3690124666` | Executives and Other Criminals | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/cog55.webp" alt="Cognoscenti 55" width="160" loading="lazy"> | [Cognoscenti 55](../catalogue/sedans.md#cog55) | `cog55` | `906642318` | Executives and Other Criminals | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/cog552.webp" alt="Cognoscenti 55 (Armored)" width="160" loading="lazy"> | [Cognoscenti 55 (Armored)](../catalogue/sedans.md#cog552) | `cog552` | `704435172` | Executives and Other Criminals | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/cogcabrio.webp" alt="Cognoscenti Cabrio" width="160" loading="lazy"> | [Cognoscenti Cabrio](../catalogue/coupes.md#cogcabrio) | `cogcabrio` | `330661258` | Base game | [Coupes](../catalogue/coupes.md) |
-| <img src="https://docs.fivem.net/vehicles/deity.webp" alt="Deity" width="160" loading="lazy"> | [Deity](../catalogue/sedans.md#deity) | `deity` | `1532171089` | The Contract (build 2545) | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/huntley.webp" alt="Huntley S" width="160" loading="lazy"> | [Huntley S](../catalogue/suvs.md#huntley) | `huntley` | `486987393` | The High Life | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/jubilee.webp" alt="Jubilee" width="160" loading="lazy"> | [Jubilee](../catalogue/suvs.md#jubilee) | `jubilee` | `461465043` | The Contract (build 2545) | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/paragon.webp" alt="Paragon R" width="160" loading="lazy"> | [Paragon R](../catalogue/sports.md#paragon) | `paragon` | `3847255899` | The Diamond Casino & Resort (build 2060) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/paragon2.webp" alt="Paragon R (Armored)" width="160" loading="lazy"> | [Paragon R (Armored)](../catalogue/sports.md#paragon2) | `paragon2` | `1416466158` | The Diamond Casino & Resort (build 2060) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/paragon3.webp" alt="Paragon S" width="160" loading="lazy"> | [Paragon S](../catalogue/sports.md#paragon3) | `paragon3` | `3348919626` | Bottom Dollar Bounties (build 3258) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/stafford.webp" alt="Stafford" width="160" loading="lazy"> | [Stafford](../catalogue/sedans.md#stafford) | `stafford` | `321186144` | After Hours | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/superd.webp" alt="Super Diamond" width="160" loading="lazy"> | [Super Diamond](../catalogue/sedans.md#superd) | `superd` | `1123216662` | Base game | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/windsor.webp" alt="Windsor" width="160" loading="lazy"> | [Windsor](../catalogue/coupes.md#windsor) | `windsor` | `1581459400` | Ill-Gotten Gains Part 1 | [Coupes](../catalogue/coupes.md) |
-| <img src="https://docs.fivem.net/vehicles/windsor2.webp" alt="Windsor Drop" width="160" loading="lazy"> | [Windsor Drop](../catalogue/coupes.md#windsor2) | `windsor2` | `2364918497` | Further Adventures in Finance and Felony | [Coupes](../catalogue/coupes.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cognoscenti.webp" alt="Cognoscenti" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#cognoscenti">Cognoscenti</a><dl class="vfields"><dt>Model name</dt><dd><code>cognoscenti</code></dd><dt>Hash</dt><dd><code>2264796000</code></dd><dt>DLC</dt><dd>Executives and Other Criminals</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cognoscenti2.webp" alt="Cognoscenti (Armored)" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#cognoscenti2">Cognoscenti (Armored)</a><dl class="vfields"><dt>Model name</dt><dd><code>cognoscenti2</code></dd><dt>Hash</dt><dd><code>3690124666</code></dd><dt>DLC</dt><dd>Executives and Other Criminals</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cog55.webp" alt="Cognoscenti 55" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#cog55">Cognoscenti 55</a><dl class="vfields"><dt>Model name</dt><dd><code>cog55</code></dd><dt>Hash</dt><dd><code>906642318</code></dd><dt>DLC</dt><dd>Executives and Other Criminals</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cog552.webp" alt="Cognoscenti 55 (Armored)" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#cog552">Cognoscenti 55 (Armored)</a><dl class="vfields"><dt>Model name</dt><dd><code>cog552</code></dd><dt>Hash</dt><dd><code>704435172</code></dd><dt>DLC</dt><dd>Executives and Other Criminals</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cogcabrio.webp" alt="Cognoscenti Cabrio" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/coupes.html#cogcabrio">Cognoscenti Cabrio</a><dl class="vfields"><dt>Model name</dt><dd><code>cogcabrio</code></dd><dt>Hash</dt><dd><code>330661258</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/coupes.html">Coupes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/deity.webp" alt="Deity" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#deity">Deity</a><dl class="vfields"><dt>Model name</dt><dd><code>deity</code></dd><dt>Hash</dt><dd><code>1532171089</code></dd><dt>DLC</dt><dd>The Contract (build 2545)</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/huntley.webp" alt="Huntley S" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#huntley">Huntley S</a><dl class="vfields"><dt>Model name</dt><dd><code>huntley</code></dd><dt>Hash</dt><dd><code>486987393</code></dd><dt>DLC</dt><dd>The High Life</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/jubilee.webp" alt="Jubilee" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#jubilee">Jubilee</a><dl class="vfields"><dt>Model name</dt><dd><code>jubilee</code></dd><dt>Hash</dt><dd><code>461465043</code></dd><dt>DLC</dt><dd>The Contract (build 2545)</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/paragon.webp" alt="Paragon R" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#paragon">Paragon R</a><dl class="vfields"><dt>Model name</dt><dd><code>paragon</code></dd><dt>Hash</dt><dd><code>3847255899</code></dd><dt>DLC</dt><dd>The Diamond Casino &amp; Resort (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/paragon2.webp" alt="Paragon R (Armored)" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#paragon2">Paragon R (Armored)</a><dl class="vfields"><dt>Model name</dt><dd><code>paragon2</code></dd><dt>Hash</dt><dd><code>1416466158</code></dd><dt>DLC</dt><dd>The Diamond Casino &amp; Resort (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/paragon3.webp" alt="Paragon S" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#paragon3">Paragon S</a><dl class="vfields"><dt>Model name</dt><dd><code>paragon3</code></dd><dt>Hash</dt><dd><code>3348919626</code></dd><dt>DLC</dt><dd>Bottom Dollar Bounties (build 3258)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/stafford.webp" alt="Stafford" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#stafford">Stafford</a><dl class="vfields"><dt>Model name</dt><dd><code>stafford</code></dd><dt>Hash</dt><dd><code>321186144</code></dd><dt>DLC</dt><dd>After Hours</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/superd.webp" alt="Super Diamond" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#superd">Super Diamond</a><dl class="vfields"><dt>Model name</dt><dd><code>superd</code></dd><dt>Hash</dt><dd><code>1123216662</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/windsor.webp" alt="Windsor" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/coupes.html#windsor">Windsor</a><dl class="vfields"><dt>Model name</dt><dd><code>windsor</code></dd><dt>Hash</dt><dd><code>1581459400</code></dd><dt>DLC</dt><dd>Ill-Gotten Gains Part 1</dd><dt>Class</dt><dd><a href="../catalogue/coupes.html">Coupes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/windsor2.webp" alt="Windsor Drop" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/coupes.html#windsor2">Windsor Drop</a><dl class="vfields"><dt>Model name</dt><dd><code>windsor2</code></dd><dt>Hash</dt><dd><code>2364918497</code></dd><dt>DLC</dt><dd>Further Adventures in Finance and Felony</dd><dt>Class</dt><dd><a href="../catalogue/coupes.html">Coupes</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

@@ -14,14 +14,14 @@ generated: true
 
 Japanese maker of premium SUVs and coupes.
 
-| | |
-|---|---|
-| Wiki page | [Fathom](https://gta.fandom.com/wiki/Fathom) |
-| Games (wiki) | GTA V, GTA Online |
-| Real-world inspiration (wiki) | Infiniti |
-| Name in the game data | `Fathom` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Fathom-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Fathom-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Fathom">Fathom</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Infiniti</dd>
+<dt>Name in the game data</dt><dd><code>Fathom</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Fathom-GTAO-Logo.png">Fathom-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,11 +29,11 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/fq2.webp" alt="FQ 2" width="160" loading="lazy"> | [FQ 2](../catalogue/suvs.md#fq2) | `fq2` | `3157435195` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/driftfr36.webp" alt="FR36" width="160" loading="lazy"> | [FR36](../catalogue/coupes.md#driftfr36) | `driftfr36` | `2815031719` | The Chop Shop (build 3095) | [Coupes](../catalogue/coupes.md) |
-| <img src="https://docs.fivem.net/vehicles/fr36.webp" alt="FR36" width="160" loading="lazy"> | [FR36](../catalogue/coupes.md#fr36) | `fr36` | `3829141989` | The Chop Shop (build 3095) | [Coupes](../catalogue/coupes.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/fq2.webp" alt="FQ 2" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#fq2">FQ 2</a><dl class="vfields"><dt>Model name</dt><dd><code>fq2</code></dd><dt>Hash</dt><dd><code>3157435195</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/driftfr36.webp" alt="FR36" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/coupes.html#driftfr36">FR36</a><dl class="vfields"><dt>Model name</dt><dd><code>driftfr36</code></dd><dt>Hash</dt><dd><code>2815031719</code></dd><dt>DLC</dt><dd>The Chop Shop (build 3095)</dd><dt>Class</dt><dd><a href="../catalogue/coupes.html">Coupes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/fr36.webp" alt="FR36" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/coupes.html#fr36">FR36</a><dl class="vfields"><dt>Model name</dt><dd><code>fr36</code></dd><dt>Hash</dt><dd><code>3829141989</code></dd><dt>DLC</dt><dd>The Chop Shop (build 3095)</dd><dt>Class</dt><dd><a href="../catalogue/coupes.html">Coupes</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

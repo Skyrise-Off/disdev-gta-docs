@@ -40,6 +40,8 @@ generated: true
 
 # GTA V
 
+<img class="dd-banner" src="{{ '/assets/images/cards/gta-v.webp' | relative_url }}" alt="" width="1200" height="675">
+
 Pick a category.
 
 {% include cards.html items=page.cards %}

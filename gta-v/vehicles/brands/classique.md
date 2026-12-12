@@ -14,14 +14,14 @@ generated: true
 
 American maker of vintage coupes (GTA Online).
 
-| | |
-|---|---|
-| Wiki page | [Classique](https://gta.fandom.com/wiki/Classique) |
-| Games (wiki) | GTA IV, Episodes from Liberty City, Chinatown Wars, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Oldsmobile |
-| Name in the game data | `Classique` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Classique-GTAO-TextLogo.svg](https://gta.fandom.com/wiki/File:Classique-GTAO-TextLogo.svg) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Classique">Classique</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Oldsmobile</dd>
+<dt>Name in the game data</dt><dd><code>Classique</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Classique-GTAO-TextLogo.svg">Classique-GTAO-TextLogo.svg</a></dd>
+</dl>
 
 ## Models
 
@@ -29,9 +29,9 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/broadway.webp" alt="Broadway" width="160" loading="lazy"> | [Broadway](../catalogue/muscle.md#broadway) | `broadway` | `2361724968` | Los Santos Drug Wars (build 2802) | [Muscle](../catalogue/muscle.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/broadway.webp" alt="Broadway" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/muscle.html#broadway">Broadway</a><dl class="vfields"><dt>Model name</dt><dd><code>broadway</code></dd><dt>Hash</dt><dd><code>2361724968</code></dd><dt>DLC</dt><dd>Los Santos Drug Wars (build 2802)</dd><dt>Class</dt><dd><a href="../catalogue/muscle.html">Muscle</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

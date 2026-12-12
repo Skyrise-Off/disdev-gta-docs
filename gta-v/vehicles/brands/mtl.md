@@ -14,14 +14,14 @@ generated: true
 
 American maker of heavy trucks and machinery.
 
-| | |
-|---|---|
-| Wiki page | [MTL](https://gta.fandom.com/wiki/MTL) |
-| Games (wiki) | GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Mack Trucks |
-| Name in the game data | `MTL` |
-| Vehicle types | utility |
-| Logo (wiki file page) | [Logo-IV-MTL.png](https://gta.fandom.com/wiki/File:Logo-IV-MTL.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/MTL">MTL</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Mack Trucks</dd>
+<dt>Name in the game data</dt><dd><code>MTL</code></dd>
+<dt>Vehicle types</dt><dd>utility</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Logo-IV-MTL.png">Logo-IV-MTL.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,21 +29,21 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/cerberus.webp" alt="Apocalypse Cerberus" width="160" loading="lazy"> | [Apocalypse Cerberus](../catalogue/commercial.md#cerberus) | `cerberus` | `3493417227` | Arena War (build 1604) | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/brickade.webp" alt="Brickade" width="160" loading="lazy"> | [Brickade](../catalogue/service.md#brickade) | `brickade` | `3989239879` | Further Adventures in Finance and Felony | [Service](../catalogue/service.md) |
-| <img src="https://docs.fivem.net/vehicles/brickade2.webp" alt="Brickade 6x6" width="160" loading="lazy"> | [Brickade 6x6](../catalogue/service.md#brickade2) | `brickade2` | `2718380883` | Los Santos Drug Wars (build 2802) | [Service](../catalogue/service.md) |
-| <img src="https://docs.fivem.net/vehicles/flatbed2.webp" alt="Custom Flatbed" width="160" loading="lazy"> | [Custom Flatbed](../catalogue/industrial.md#flatbed2) | `flatbed2` | `2412056353` | Money Fronts (build 3570) | [Industrial](../catalogue/industrial.md) |
-| <img src="https://docs.fivem.net/vehicles/rallytruck.webp" alt="Dune" width="160" loading="lazy"> | [Dune](../catalogue/service.md#rallytruck) | `rallytruck` | `2191146052` | Cunning Stunts | [Service](../catalogue/service.md) |
-| <img src="https://docs.fivem.net/vehicles/firetruk.webp" alt="Fire Truck" width="160" loading="lazy"> | [Fire Truck](../catalogue/emergency.md#firetruk) | `firetruk` | `1938952078` | Base game | [Emergency](../catalogue/emergency.md) |
-| <img src="https://docs.fivem.net/vehicles/flatbed.webp" alt="Flatbed" width="160" loading="lazy"> | [Flatbed](../catalogue/industrial.md#flatbed) | `flatbed` | `1353720154` | Base game | [Industrial](../catalogue/industrial.md) |
-| <img src="https://docs.fivem.net/vehicles/cerberus2.webp" alt="Future Shock Cerberus" width="160" loading="lazy"> | [Future Shock Cerberus](../catalogue/commercial.md#cerberus2) | `cerberus2` | `679453769` | Arena War (build 1604) | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/cerberus3.webp" alt="Nightmare Cerberus" width="160" loading="lazy"> | [Nightmare Cerberus](../catalogue/commercial.md#cerberus3) | `cerberus3` | `1909700336` | Arena War (build 1604) | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/packer.webp" alt="Packer" width="160" loading="lazy"> | [Packer](../catalogue/commercial.md#packer) | `packer` | `569305213` | Base game | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/pounder.webp" alt="Pounder" width="160" loading="lazy"> | [Pounder](../catalogue/commercial.md#pounder) | `pounder` | `2112052861` | Base game | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/pounder2.webp" alt="Pounder Custom" width="160" loading="lazy"> | [Pounder Custom](../catalogue/commercial.md#pounder2) | `pounder2` | `1653666139` | After Hours | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/wastelander.webp" alt="Wastelander" width="160" loading="lazy"> | [Wastelander](../catalogue/service.md#wastelander) | `wastelander` | `2382949506` | Import/Export | [Service](../catalogue/service.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cerberus.webp" alt="Apocalypse Cerberus" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#cerberus">Apocalypse Cerberus</a><dl class="vfields"><dt>Model name</dt><dd><code>cerberus</code></dd><dt>Hash</dt><dd><code>3493417227</code></dd><dt>DLC</dt><dd>Arena War (build 1604)</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/brickade.webp" alt="Brickade" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/service.html#brickade">Brickade</a><dl class="vfields"><dt>Model name</dt><dd><code>brickade</code></dd><dt>Hash</dt><dd><code>3989239879</code></dd><dt>DLC</dt><dd>Further Adventures in Finance and Felony</dd><dt>Class</dt><dd><a href="../catalogue/service.html">Service</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/brickade2.webp" alt="Brickade 6x6" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/service.html#brickade2">Brickade 6x6</a><dl class="vfields"><dt>Model name</dt><dd><code>brickade2</code></dd><dt>Hash</dt><dd><code>2718380883</code></dd><dt>DLC</dt><dd>Los Santos Drug Wars (build 2802)</dd><dt>Class</dt><dd><a href="../catalogue/service.html">Service</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/flatbed2.webp" alt="Custom Flatbed" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/industrial.html#flatbed2">Custom Flatbed</a><dl class="vfields"><dt>Model name</dt><dd><code>flatbed2</code></dd><dt>Hash</dt><dd><code>2412056353</code></dd><dt>DLC</dt><dd>Money Fronts (build 3570)</dd><dt>Class</dt><dd><a href="../catalogue/industrial.html">Industrial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/rallytruck.webp" alt="Dune" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/service.html#rallytruck">Dune</a><dl class="vfields"><dt>Model name</dt><dd><code>rallytruck</code></dd><dt>Hash</dt><dd><code>2191146052</code></dd><dt>DLC</dt><dd>Cunning Stunts</dd><dt>Class</dt><dd><a href="../catalogue/service.html">Service</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/firetruk.webp" alt="Fire Truck" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/emergency.html#firetruk">Fire Truck</a><dl class="vfields"><dt>Model name</dt><dd><code>firetruk</code></dd><dt>Hash</dt><dd><code>1938952078</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/emergency.html">Emergency</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/flatbed.webp" alt="Flatbed" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/industrial.html#flatbed">Flatbed</a><dl class="vfields"><dt>Model name</dt><dd><code>flatbed</code></dd><dt>Hash</dt><dd><code>1353720154</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/industrial.html">Industrial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cerberus2.webp" alt="Future Shock Cerberus" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#cerberus2">Future Shock Cerberus</a><dl class="vfields"><dt>Model name</dt><dd><code>cerberus2</code></dd><dt>Hash</dt><dd><code>679453769</code></dd><dt>DLC</dt><dd>Arena War (build 1604)</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cerberus3.webp" alt="Nightmare Cerberus" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#cerberus3">Nightmare Cerberus</a><dl class="vfields"><dt>Model name</dt><dd><code>cerberus3</code></dd><dt>Hash</dt><dd><code>1909700336</code></dd><dt>DLC</dt><dd>Arena War (build 1604)</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/packer.webp" alt="Packer" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#packer">Packer</a><dl class="vfields"><dt>Model name</dt><dd><code>packer</code></dd><dt>Hash</dt><dd><code>569305213</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pounder.webp" alt="Pounder" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#pounder">Pounder</a><dl class="vfields"><dt>Model name</dt><dd><code>pounder</code></dd><dt>Hash</dt><dd><code>2112052861</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pounder2.webp" alt="Pounder Custom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#pounder2">Pounder Custom</a><dl class="vfields"><dt>Model name</dt><dd><code>pounder2</code></dd><dt>Hash</dt><dd><code>1653666139</code></dd><dt>DLC</dt><dd>After Hours</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/wastelander.webp" alt="Wastelander" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/service.html#wastelander">Wastelander</a><dl class="vfields"><dt>Model name</dt><dd><code>wastelander</code></dd><dt>Hash</dt><dd><code>2382949506</code></dd><dt>DLC</dt><dd>Import/Export</dd><dt>Class</dt><dd><a href="../catalogue/service.html">Service</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

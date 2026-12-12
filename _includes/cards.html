@@ -2,7 +2,7 @@
 Card grid used for every navigation page.
 Usage: {% include cards.html items=page.cards %}  (add size="small" for long lists)
 Each item: title (required), url (site path, e.g. /gta-v/vehicles/), and optionally
-image (a site path like /assets/images/cards/x.webp, or a linked URL), fit ("cover" default, "contain" for objects on a plain background, "logo" for brand logos with logo_w = width in % computed by the build, "icon"),
+image (a site path like /assets/images/cards/x.webp, or a linked URL), fit ("cover" default, "contain" for objects on a plain background, "logo" for brand logos with logo_w = width in % computed by the build, "icon"), tone ("dark" for a logo drawn for dark backgrounds),
 emoji (when there is no image), text, badge.
 {%- endcomment -%}
 <div class="dd-cards{% if include.size == 'small' %} dd-cards--small{% endif %}">
@@ -10,7 +10,7 @@ emoji (when there is no image), text, badge.
 {%- assign card_img = item.image -%}
 {%- if card_img and card_img contains '://' -%}{%- else -%}{%- assign card_img = card_img | relative_url -%}{%- endif -%}
 <a class="dd-card" href="{{ item.url | relative_url }}">
-<span class="dd-card-media dd-card-media--{{ item.fit | default: 'cover' }}{% if item.fit == 'logo' %} dd-logo{% endif %}">
+<span class="dd-card-media dd-card-media--{{ item.fit | default: 'cover' }}{% if item.fit == 'logo' %} dd-logo{% endif %}{% if item.tone == 'dark' %} dd-logo--dark{% endif %}">
 {%- if item.image -%}<img src="{{ card_img }}" alt=""{% if item.fit == 'logo' %} style="--logo-w: {{ item.logo_w | default: 50 }}%"{% endif %} loading="lazy">{%- else -%}<span class="dd-card-emoji" aria-hidden="true">{{ item.emoji }}</span>{%- endif -%}
 </span>
 <span class="dd-card-body"><span class="dd-card-title">{{ item.title }}</span>

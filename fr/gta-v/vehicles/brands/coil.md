@@ -14,14 +14,14 @@ generated: true
 
 Constructeur américain de voitures électriques ; la marque fabrique aussi des armes dans l'univers du jeu.
 
-| | |
-|---|---|
-| Page du wiki | [Coil](https://gta.fandom.com/wiki/Coil) |
-| Jeux (selon le wiki) | GTA V, GTA Online |
-| Inspiration réelle (selon le wiki) | Tesla, Rimac |
-| Nom dans les données du jeu | `Coil` |
-| Types de véhicules | voitures |
-| Logo (page du fichier sur le wiki) | [Coil-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Coil-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Coil">Coil</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Tesla, Rimac</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Coil</code></dd>
+<dt>Types de véhicules</dt><dd>voitures</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Coil-GTAO-Logo.png">Coil-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,14 +29,14 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/brawler.webp" alt="Brawler" width="160" loading="lazy"> | [Brawler](../catalogue/off-road.md#brawler) | `brawler` | `2815302597` | Ill-Gotten Gains Part 2 | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/cyclone.webp" alt="Cyclone" width="160" loading="lazy"> | [Cyclone](../catalogue/super.md#cyclone) | `cyclone` | `1392481335` | Smuggler's Run | [Super](../catalogue/super.md) |
-| — | [Cyclone II](../catalogue/super.md#cyclone2) | `cyclone2` | `386089410` | — | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/raiden.webp" alt="Raiden" width="160" loading="lazy"> | [Raiden](../catalogue/sports.md#raiden) | `raiden` | `2765724541` | The Doomsday Heist | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/voltic2.webp" alt="Rocket Voltic" width="160" loading="lazy"> | [Rocket Voltic](../catalogue/super.md#voltic2) | `voltic2` | `989294410` | Import/Export | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/voltic.webp" alt="Voltic" width="160" loading="lazy"> | [Voltic](../catalogue/super.md#voltic) | `voltic` | `2672523198` | Base game | [Super](../catalogue/super.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/brawler.webp" alt="Brawler" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#brawler">Brawler</a><dl class="vfields"><dt>Model name</dt><dd><code>brawler</code></dd><dt>Hash</dt><dd><code>2815302597</code></dd><dt>DLC</dt><dd>Ill-Gotten Gains Part 2</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cyclone.webp" alt="Cyclone" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#cyclone">Cyclone</a><dl class="vfields"><dt>Model name</dt><dd><code>cyclone</code></dd><dt>Hash</dt><dd><code>1392481335</code></dd><dt>DLC</dt><dd>Smuggler's Run</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic vnopic">Pas d'image</span><div class="vbody"><a class="vname" href="../catalogue/super.html#cyclone2">Cyclone II</a><dl class="vfields"><dt>Model name</dt><dd><code>cyclone2</code></dd><dt>Hash</dt><dd><code>386089410</code></dd><dt>DLC</dt><dd>—</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/raiden.webp" alt="Raiden" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#raiden">Raiden</a><dl class="vfields"><dt>Model name</dt><dd><code>raiden</code></dd><dt>Hash</dt><dd><code>2765724541</code></dd><dt>DLC</dt><dd>The Doomsday Heist</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/voltic2.webp" alt="Rocket Voltic" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#voltic2">Rocket Voltic</a><dl class="vfields"><dt>Model name</dt><dd><code>voltic2</code></dd><dt>Hash</dt><dd><code>989294410</code></dd><dt>DLC</dt><dd>Import/Export</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/voltic.webp" alt="Voltic" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#voltic">Voltic</a><dl class="vfields"><dt>Model name</dt><dd><code>voltic</code></dd><dt>Hash</dt><dd><code>2672523198</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

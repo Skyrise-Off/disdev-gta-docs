@@ -12,14 +12,14 @@ generated: true
 
 Farm machinery maker (lawn mower, tractor).
 
-| | |
-|---|---|
-| Wiki page | [Jack Sheepe](https://gta.fandom.com/wiki/Jack_Sheepe) |
-| Games (wiki) | GTA V, GTA Online |
-| Real-world inspiration (wiki) | John Deere |
-| Name in the game data | — (no model carries this badge) |
-| Vehicle types | — |
-| Logo (wiki file page) | — |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>John Deere</dd>
+<dt>Name in the game data</dt><dd>— (no model carries this badge)</dd>
+<dt>Vehicle types</dt><dd>—</dd>
+<dt>Logo (wiki file page)</dt><dd>—</dd>
+</dl>
 
 ## Models
 

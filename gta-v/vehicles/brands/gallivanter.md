@@ -14,14 +14,14 @@ generated: true
 
 British maker of luxury SUVs.
 
-| | |
-|---|---|
-| Wiki page | [Gallivanter](https://gta.fandom.com/wiki/Gallivanter) |
-| Games (wiki) | GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Land Rover |
-| Name in the game data | `Gallivanter` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Gallivanter-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Gallivanter-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Gallivanter">Gallivanter</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Land Rover</dd>
+<dt>Name in the game data</dt><dd><code>Gallivanter</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Gallivanter-GTAO-Logo.png">Gallivanter-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,16 +29,16 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/baller.webp" alt="Baller" width="160" loading="lazy"> | [Baller](../catalogue/suvs.md#baller) | `baller` | `3486135912` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/baller2.webp" alt="Baller" width="160" loading="lazy"> | [Baller](../catalogue/suvs.md#baller2) | `baller2` | `142944341` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/baller3.webp" alt="Baller LE" width="160" loading="lazy"> | [Baller LE](../catalogue/suvs.md#baller3) | `baller3` | `1878062887` | Executives and Other Criminals | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/baller5.webp" alt="Baller LE (Armored)" width="160" loading="lazy"> | [Baller LE (Armored)](../catalogue/suvs.md#baller5) | `baller5` | `470404958` | Executives and Other Criminals | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/baller4.webp" alt="Baller LE LWB" width="160" loading="lazy"> | [Baller LE LWB](../catalogue/suvs.md#baller4) | `baller4` | `634118882` | Executives and Other Criminals | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/baller6.webp" alt="Baller LE LWB (Armored)" width="160" loading="lazy"> | [Baller LE LWB (Armored)](../catalogue/suvs.md#baller6) | `baller6` | `666166960` | Executives and Other Criminals | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/baller7.webp" alt="Baller ST" width="160" loading="lazy"> | [Baller ST](../catalogue/suvs.md#baller7) | `baller7` | `359875117` | The Contract (build 2545) | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/baller8.webp" alt="Baller ST-D" width="160" loading="lazy"> | [Baller ST-D](../catalogue/suvs.md#baller8) | `baller8` | `3431608412` | The Chop Shop (build 3095) | [SUVs](../catalogue/suvs.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/baller.webp" alt="Baller" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#baller">Baller</a><dl class="vfields"><dt>Model name</dt><dd><code>baller</code></dd><dt>Hash</dt><dd><code>3486135912</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/baller2.webp" alt="Baller" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#baller2">Baller</a><dl class="vfields"><dt>Model name</dt><dd><code>baller2</code></dd><dt>Hash</dt><dd><code>142944341</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/baller3.webp" alt="Baller LE" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#baller3">Baller LE</a><dl class="vfields"><dt>Model name</dt><dd><code>baller3</code></dd><dt>Hash</dt><dd><code>1878062887</code></dd><dt>DLC</dt><dd>Executives and Other Criminals</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/baller5.webp" alt="Baller LE (Armored)" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#baller5">Baller LE (Armored)</a><dl class="vfields"><dt>Model name</dt><dd><code>baller5</code></dd><dt>Hash</dt><dd><code>470404958</code></dd><dt>DLC</dt><dd>Executives and Other Criminals</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/baller4.webp" alt="Baller LE LWB" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#baller4">Baller LE LWB</a><dl class="vfields"><dt>Model name</dt><dd><code>baller4</code></dd><dt>Hash</dt><dd><code>634118882</code></dd><dt>DLC</dt><dd>Executives and Other Criminals</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/baller6.webp" alt="Baller LE LWB (Armored)" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#baller6">Baller LE LWB (Armored)</a><dl class="vfields"><dt>Model name</dt><dd><code>baller6</code></dd><dt>Hash</dt><dd><code>666166960</code></dd><dt>DLC</dt><dd>Executives and Other Criminals</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/baller7.webp" alt="Baller ST" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#baller7">Baller ST</a><dl class="vfields"><dt>Model name</dt><dd><code>baller7</code></dd><dt>Hash</dt><dd><code>359875117</code></dd><dt>DLC</dt><dd>The Contract (build 2545)</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/baller8.webp" alt="Baller ST-D" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#baller8">Baller ST-D</a><dl class="vfields"><dt>Model name</dt><dd><code>baller8</code></dd><dt>Hash</dt><dd><code>3431608412</code></dd><dt>DLC</dt><dd>The Chop Shop (build 3095)</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

@@ -14,14 +14,14 @@ generated: true
 
 Constructeur américain de camions lourds et d'avions civils et militaires.
 
-| | |
-|---|---|
-| Page du wiki | [Jobuilt](https://gta.fandom.com/wiki/Jobuilt) |
-| Jeux (selon le wiki) | GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online, GTA VI |
-| Inspiration réelle (selon le wiki) | Peterbilt |
-| Nom dans les données du jeu | `JoBuilt` |
-| Types de véhicules | utilitaires |
-| Logo (page du fichier sur le wiki) | [JoBuilt-GTAO-Logo.png](https://gta.fandom.com/wiki/File:JoBuilt-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Jobuilt">Jobuilt</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online, GTA VI</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Peterbilt</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>JoBuilt</code></dd>
+<dt>Types de véhicules</dt><dd>utilitaires</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:JoBuilt-GTAO-Logo.png">JoBuilt-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,15 +29,15 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/hauler.webp" alt="Hauler" width="160" loading="lazy"> | [Hauler](../catalogue/commercial.md#hauler) | `hauler` | `1518533038` | Base game | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/hauler2.webp" alt="Hauler Custom" width="160" loading="lazy"> | [Hauler Custom](../catalogue/commercial.md#hauler2) | `hauler2` | `387748548` | Gunrunning | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/phantom.webp" alt="Phantom" width="160" loading="lazy"> | [Phantom](../catalogue/commercial.md#phantom) | `phantom` | `2157618379` | Base game | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/phantom4.webp" alt="Phantom" width="160" loading="lazy"> | [Phantom](../catalogue/commercial.md#phantom4) | `phantom4` | `4165683409` | The Chop Shop (build 3095) | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/phantom3.webp" alt="Phantom Custom" width="160" loading="lazy"> | [Phantom Custom](../catalogue/commercial.md#phantom3) | `phantom3` | `177270108` | Gunrunning | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/phantom2.webp" alt="Phantom Wedge" width="160" loading="lazy"> | [Phantom Wedge](../catalogue/commercial.md#phantom2) | `phantom2` | `2645431192` | Import/Export | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/rubble.webp" alt="Rubble" width="160" loading="lazy"> | [Rubble](../catalogue/industrial.md#rubble) | `rubble` | `2589662668` | Base game | [Industrial](../catalogue/industrial.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/hauler.webp" alt="Hauler" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#hauler">Hauler</a><dl class="vfields"><dt>Model name</dt><dd><code>hauler</code></dd><dt>Hash</dt><dd><code>1518533038</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/hauler2.webp" alt="Hauler Custom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#hauler2">Hauler Custom</a><dl class="vfields"><dt>Model name</dt><dd><code>hauler2</code></dd><dt>Hash</dt><dd><code>387748548</code></dd><dt>DLC</dt><dd>Gunrunning</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/phantom.webp" alt="Phantom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#phantom">Phantom</a><dl class="vfields"><dt>Model name</dt><dd><code>phantom</code></dd><dt>Hash</dt><dd><code>2157618379</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/phantom4.webp" alt="Phantom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#phantom4">Phantom</a><dl class="vfields"><dt>Model name</dt><dd><code>phantom4</code></dd><dt>Hash</dt><dd><code>4165683409</code></dd><dt>DLC</dt><dd>The Chop Shop (build 3095)</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/phantom3.webp" alt="Phantom Custom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#phantom3">Phantom Custom</a><dl class="vfields"><dt>Model name</dt><dd><code>phantom3</code></dd><dt>Hash</dt><dd><code>177270108</code></dd><dt>DLC</dt><dd>Gunrunning</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/phantom2.webp" alt="Phantom Wedge" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#phantom2">Phantom Wedge</a><dl class="vfields"><dt>Model name</dt><dd><code>phantom2</code></dd><dt>Hash</dt><dd><code>2645431192</code></dd><dt>DLC</dt><dd>Import/Export</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/rubble.webp" alt="Rubble" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/industrial.html#rubble">Rubble</a><dl class="vfields"><dt>Model name</dt><dd><code>rubble</code></dd><dt>Hash</dt><dd><code>2589662668</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/industrial.html">Industrial</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

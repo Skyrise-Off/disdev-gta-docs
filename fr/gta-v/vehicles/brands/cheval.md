@@ -14,14 +14,14 @@ generated: true
 
 Constructeur de berlines, pick-up et sportives.
 
-| | |
-|---|---|
-| Page du wiki | [Cheval](https://gta.fandom.com/wiki/Cheval) |
-| Jeux (selon le wiki) | GTA V, GTA Online |
-| Inspiration réelle (selon le wiki) | Holden |
-| Nom dans les données du jeu | `Cheval` |
-| Types de véhicules | voitures |
-| Logo (page du fichier sur le wiki) | [Cheval-Logo-Badge-GTAO.png](https://gta.fandom.com/wiki/File:Cheval-Logo-Badge-GTAO.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Cheval">Cheval</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Holden</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Cheval</code></dd>
+<dt>Types de véhicules</dt><dd>voitures</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Cheval-Logo-Badge-GTAO.png">Cheval-Logo-Badge-GTAO.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,13 +29,13 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/fugitive.webp" alt="Fugitive" width="160" loading="lazy"> | [Fugitive](../catalogue/sedans.md#fugitive) | `fugitive` | `1909141499` | Base game | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/marshall.webp" alt="Marshall" width="160" loading="lazy"> | [Marshall](../catalogue/off-road.md#marshall) | `marshall` | `1233534620` | Base game (2014 re-release) | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/picador.webp" alt="Picador" width="160" loading="lazy"> | [Picador](../catalogue/muscle.md#picador) | `picador` | `1507916787` | Base game | [Muscle](../catalogue/muscle.md) |
-| <img src="https://docs.fivem.net/vehicles/surge.webp" alt="Surge" width="160" loading="lazy"> | [Surge](../catalogue/sedans.md#surge) | `surge` | `2400073108` | Base game | [Sedans](../catalogue/sedans.md) |
-| <img src="https://docs.fivem.net/vehicles/taipan.webp" alt="Taipan" width="160" loading="lazy"> | [Taipan](../catalogue/super.md#taipan) | `taipan` | `3160260734` | Southern San Andreas Super Sport Series | [Super](../catalogue/super.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/fugitive.webp" alt="Fugitive" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#fugitive">Fugitive</a><dl class="vfields"><dt>Model name</dt><dd><code>fugitive</code></dd><dt>Hash</dt><dd><code>1909141499</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/marshall.webp" alt="Marshall" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#marshall">Marshall</a><dl class="vfields"><dt>Model name</dt><dd><code>marshall</code></dd><dt>Hash</dt><dd><code>1233534620</code></dd><dt>DLC</dt><dd>Base game (2014 re-release)</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/picador.webp" alt="Picador" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/muscle.html#picador">Picador</a><dl class="vfields"><dt>Model name</dt><dd><code>picador</code></dd><dt>Hash</dt><dd><code>1507916787</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/muscle.html">Muscle</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/surge.webp" alt="Surge" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#surge">Surge</a><dl class="vfields"><dt>Model name</dt><dd><code>surge</code></dd><dt>Hash</dt><dd><code>2400073108</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/taipan.webp" alt="Taipan" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#taipan">Taipan</a><dl class="vfields"><dt>Model name</dt><dd><code>taipan</code></dd><dt>Hash</dt><dd><code>3160260734</code></dd><dt>DLC</dt><dd>Southern San Andreas Super Sport Series</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

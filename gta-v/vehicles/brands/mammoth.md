@@ -14,14 +14,14 @@ generated: true
 
 American maker of large SUVs (Patriot line) and mostly military aircraft.
 
-| | |
-|---|---|
-| Wiki page | [Mammoth](https://gta.fandom.com/wiki/Mammoth) |
-| Games (wiki) | GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Hummer, AM General |
-| Name in the game data | `Mammoth` |
-| Vehicle types | cars, utility, planes |
-| Logo (wiki file page) | [Mammoth-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Mammoth-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Mammoth">Mammoth</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Hummer, AM General</dd>
+<dt>Name in the game data</dt><dd><code>Mammoth</code></dd>
+<dt>Vehicle types</dt><dd>cars, utility, planes</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Mammoth-GTAO-Logo.png">Mammoth-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,22 +29,22 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/avenger.webp" alt="Avenger" width="160" loading="lazy"> | [Avenger](../catalogue/planes.md#avenger) | `avenger` | `2176659152` | The Doomsday Heist | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/avenger2.webp" alt="Avenger" width="160" loading="lazy"> | [Avenger](../catalogue/planes.md#avenger2) | `avenger2` | `408970549` | The Doomsday Heist | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/avenger3.webp" alt="Avenger" width="160" loading="lazy"> | [Avenger](../catalogue/planes.md#avenger3) | `avenger3` | `3868033424` | San Andreas Mercenaries (build 2944) | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/avenger4.webp" alt="Avenger" width="160" loading="lazy"> | [Avenger](../catalogue/planes.md#avenger4) | `avenger4` | `4225674290` | San Andreas Mercenaries (build 2944) | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/dodo.webp" alt="Dodo" width="160" loading="lazy"> | [Dodo](../catalogue/planes.md#dodo) | `dodo` | `3393804037` | Base game (2014 re-release) | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/hydra.webp" alt="Hydra" width="160" loading="lazy"> | [Hydra](../catalogue/planes.md#hydra) | `hydra` | `970385471` | Heists | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/mogul.webp" alt="Mogul" width="160" loading="lazy"> | [Mogul](../catalogue/planes.md#mogul) | `mogul` | `3545667823` | Smuggler's Run | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/patriot.webp" alt="Patriot" width="160" loading="lazy"> | [Patriot](../catalogue/suvs.md#patriot) | `patriot` | `3486509883` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/patriot3.webp" alt="Patriot Mil-Spec" width="160" loading="lazy"> | [Patriot Mil-Spec](../catalogue/off-road.md#patriot3) | `patriot3` | `3624880708` | The Contract (build 2545) | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/patriot2.webp" alt="Patriot Stretch" width="160" loading="lazy"> | [Patriot Stretch](../catalogue/suvs.md#patriot2) | `patriot2` | `3874056184` | After Hours | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/squaddie.webp" alt="Squaddie" width="160" loading="lazy"> | [Squaddie](../catalogue/suvs.md#squaddie) | `squaddie` | `4192631813` | Cayo Perico Heist (build 2189) | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/streamer216.webp" alt="Streamer216" width="160" loading="lazy"> | [Streamer216](../catalogue/planes.md#streamer216) | `streamer216` | `191916658` | San Andreas Mercenaries (build 2944) | [Planes](../catalogue/planes.md) |
-| <img src="https://docs.fivem.net/vehicles/thruster.webp" alt="Thruster" width="160" loading="lazy"> | [Thruster](../catalogue/military.md#thruster) | `thruster` | `1489874736` | The Doomsday Heist | [Military](../catalogue/military.md) |
-| <img src="https://docs.fivem.net/vehicles/tula.webp" alt="Tula" width="160" loading="lazy"> | [Tula](../catalogue/planes.md#tula) | `tula` | `1043222410` | Smuggler's Run | [Planes](../catalogue/planes.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/avenger.webp" alt="Avenger" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#avenger">Avenger</a><dl class="vfields"><dt>Model name</dt><dd><code>avenger</code></dd><dt>Hash</dt><dd><code>2176659152</code></dd><dt>DLC</dt><dd>The Doomsday Heist</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/avenger2.webp" alt="Avenger" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#avenger2">Avenger</a><dl class="vfields"><dt>Model name</dt><dd><code>avenger2</code></dd><dt>Hash</dt><dd><code>408970549</code></dd><dt>DLC</dt><dd>The Doomsday Heist</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/avenger3.webp" alt="Avenger" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#avenger3">Avenger</a><dl class="vfields"><dt>Model name</dt><dd><code>avenger3</code></dd><dt>Hash</dt><dd><code>3868033424</code></dd><dt>DLC</dt><dd>San Andreas Mercenaries (build 2944)</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/avenger4.webp" alt="Avenger" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#avenger4">Avenger</a><dl class="vfields"><dt>Model name</dt><dd><code>avenger4</code></dd><dt>Hash</dt><dd><code>4225674290</code></dd><dt>DLC</dt><dd>San Andreas Mercenaries (build 2944)</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/dodo.webp" alt="Dodo" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#dodo">Dodo</a><dl class="vfields"><dt>Model name</dt><dd><code>dodo</code></dd><dt>Hash</dt><dd><code>3393804037</code></dd><dt>DLC</dt><dd>Base game (2014 re-release)</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/hydra.webp" alt="Hydra" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#hydra">Hydra</a><dl class="vfields"><dt>Model name</dt><dd><code>hydra</code></dd><dt>Hash</dt><dd><code>970385471</code></dd><dt>DLC</dt><dd>Heists</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/mogul.webp" alt="Mogul" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#mogul">Mogul</a><dl class="vfields"><dt>Model name</dt><dd><code>mogul</code></dd><dt>Hash</dt><dd><code>3545667823</code></dd><dt>DLC</dt><dd>Smuggler's Run</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/patriot.webp" alt="Patriot" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#patriot">Patriot</a><dl class="vfields"><dt>Model name</dt><dd><code>patriot</code></dd><dt>Hash</dt><dd><code>3486509883</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/patriot3.webp" alt="Patriot Mil-Spec" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#patriot3">Patriot Mil-Spec</a><dl class="vfields"><dt>Model name</dt><dd><code>patriot3</code></dd><dt>Hash</dt><dd><code>3624880708</code></dd><dt>DLC</dt><dd>The Contract (build 2545)</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/patriot2.webp" alt="Patriot Stretch" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#patriot2">Patriot Stretch</a><dl class="vfields"><dt>Model name</dt><dd><code>patriot2</code></dd><dt>Hash</dt><dd><code>3874056184</code></dd><dt>DLC</dt><dd>After Hours</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/squaddie.webp" alt="Squaddie" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#squaddie">Squaddie</a><dl class="vfields"><dt>Model name</dt><dd><code>squaddie</code></dd><dt>Hash</dt><dd><code>4192631813</code></dd><dt>DLC</dt><dd>Cayo Perico Heist (build 2189)</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/streamer216.webp" alt="Streamer216" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#streamer216">Streamer216</a><dl class="vfields"><dt>Model name</dt><dd><code>streamer216</code></dd><dt>Hash</dt><dd><code>191916658</code></dd><dt>DLC</dt><dd>San Andreas Mercenaries (build 2944)</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/thruster.webp" alt="Thruster" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/military.html#thruster">Thruster</a><dl class="vfields"><dt>Model name</dt><dd><code>thruster</code></dd><dt>Hash</dt><dd><code>1489874736</code></dd><dt>DLC</dt><dd>The Doomsday Heist</dd><dt>Class</dt><dd><a href="../catalogue/military.html">Military</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tula.webp" alt="Tula" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#tula">Tula</a><dl class="vfields"><dt>Model name</dt><dd><code>tula</code></dd><dt>Hash</dt><dd><code>1043222410</code></dd><dt>DLC</dt><dd>Smuggler's Run</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

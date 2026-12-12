@@ -14,14 +14,14 @@ generated: true
 
 American tractor maker.
 
-| | |
-|---|---|
-| Wiki page | [Stanley](https://gta.fandom.com/wiki/Stanley) |
-| Games (wiki) | GTA V, GTA Online |
-| Real-world inspiration (wiki) | John Deere, Fordson |
-| Name in the game data | `Stanley` |
-| Vehicle types | utility |
-| Logo (wiki file page) | [Logo-stanley.png](https://gta.fandom.com/wiki/File:Logo-stanley.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Stanley">Stanley</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>John Deere, Fordson</dd>
+<dt>Name in the game data</dt><dd><code>Stanley</code></dd>
+<dt>Vehicle types</dt><dd>utility</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Logo-stanley.png">Logo-stanley.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,10 +29,10 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/tractor2.webp" alt="Fieldmaster" width="160" loading="lazy"> | [Fieldmaster](../catalogue/utility.md#tractor2) | `tractor2` | `2218488798` | Base game | [Utility](../catalogue/utility.md) |
-| <img src="https://docs.fivem.net/vehicles/tractor3.webp" alt="Fieldmaster" width="160" loading="lazy"> | [Fieldmaster](../catalogue/utility.md#tractor3) | `tractor3` | `1445631933` | Base game | [Utility](../catalogue/utility.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tractor2.webp" alt="Fieldmaster" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/utility.html#tractor2">Fieldmaster</a><dl class="vfields"><dt>Model name</dt><dd><code>tractor2</code></dd><dt>Hash</dt><dd><code>2218488798</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/utility.html">Utility</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tractor3.webp" alt="Fieldmaster" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/utility.html#tractor3">Fieldmaster</a><dl class="vfields"><dt>Model name</dt><dd><code>tractor3</code></dd><dt>Hash</dt><dd><code>1445631933</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/utility.html">Utility</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

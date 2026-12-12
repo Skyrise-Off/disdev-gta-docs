@@ -14,14 +14,14 @@ generated: true
 
 Constructeur britannique de petites voitures et de buggys (GTA Online).
 
-| | |
-|---|---|
-| Page du wiki | [Maxwell](https://gta.fandom.com/wiki/Maxwell) |
-| Jeux (selon le wiki) | GTA Online |
-| Inspiration réelle (selon le wiki) | Vauxhall, Opel, Ariel |
-| Nom dans les données du jeu | `Maxwell` |
-| Types de véhicules | voitures |
-| Logo (page du fichier sur le wiki) | [Maxwell-GTAO-BadgeLogo.png](https://gta.fandom.com/wiki/File:Maxwell-GTAO-BadgeLogo.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Maxwell">Maxwell</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA Online</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Vauxhall, Opel, Ariel</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Maxwell</code></dd>
+<dt>Types de véhicules</dt><dd>voitures</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Maxwell-GTAO-BadgeLogo.png">Maxwell-GTAO-BadgeLogo.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,10 +29,10 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/asbo.webp" alt="Asbo" width="160" loading="lazy"> | [Asbo](../catalogue/compacts.md#asbo) | `asbo` | `1118611807` | The Diamond Casino Heist (build 2060) | [Compacts](../catalogue/compacts.md) |
-| <img src="https://docs.fivem.net/vehicles/vagrant.webp" alt="Vagrant" width="160" loading="lazy"> | [Vagrant](../catalogue/off-road.md#vagrant) | `vagrant` | `740289177` | The Diamond Casino Heist (build 2060) | [Off-road](../catalogue/off-road.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/asbo.webp" alt="Asbo" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/compacts.html#asbo">Asbo</a><dl class="vfields"><dt>Model name</dt><dd><code>asbo</code></dd><dt>Hash</dt><dd><code>1118611807</code></dd><dt>DLC</dt><dd>The Diamond Casino Heist (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/compacts.html">Compacts</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/vagrant.webp" alt="Vagrant" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#vagrant">Vagrant</a><dl class="vfields"><dt>Model name</dt><dd><code>vagrant</code></dd><dt>Hash</dt><dd><code>740289177</code></dd><dt>DLC</dt><dd>The Diamond Casino Heist (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

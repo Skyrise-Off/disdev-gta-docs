@@ -14,14 +14,14 @@ generated: true
 
 Aircraft and arms maker (GTA Online, 2024).
 
-| | |
-|---|---|
-| Wiki page | [Eberhard](https://gta.fandom.com/wiki/Eberhard) |
-| Games (wiki) | GTA Online |
-| Real-world inspiration (wiki) | Lockheed Martin |
-| Name in the game data | `Eberhard` |
-| Vehicle types | planes |
-| Logo (wiki file page) | [Eberhard-GTAO-LogoOnWhite.png](https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Eberhard">Eberhard</a></dd>
+<dt>Games (wiki)</dt><dd>GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Lockheed Martin</dd>
+<dt>Name in the game data</dt><dd><code>Eberhard</code></dd>
+<dt>Vehicle types</dt><dd>planes</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png">Eberhard-GTAO-LogoOnWhite.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,9 +29,9 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/titan2.webp" alt="Titan 250 D" width="160" loading="lazy"> | [Titan 250 D](../catalogue/planes.md#titan2) | `titan2` | `858355070` | Agents of Sabotage (build 3407) | [Planes](../catalogue/planes.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/titan2.webp" alt="Titan 250 D" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#titan2">Titan 250 D</a><dl class="vfields"><dt>Model name</dt><dd><code>titan2</code></dd><dt>Hash</dt><dd><code>858355070</code></dd><dt>DLC</dt><dd>Agents of Sabotage (build 3407)</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

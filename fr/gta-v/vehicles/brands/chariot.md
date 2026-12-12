@@ -14,14 +14,14 @@ generated: true
 
 Carrossier de corbillards (un seul modèle).
 
-| | |
-|---|---|
-| Page du wiki | [Chariot](https://gta.fandom.com/wiki/Chariot) |
-| Jeux (selon le wiki) | GTA V, GTA Online |
-| Inspiration réelle (selon le wiki) | Federal, Eagle Coach |
-| Nom dans les données du jeu | `Chariot` |
-| Types de véhicules | voitures |
-| Logo (page du fichier sur le wiki) | [Chariot-Logo-GTAO.png](https://gta.fandom.com/wiki/File:Chariot-Logo-GTAO.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Chariot">Chariot</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Federal, Eagle Coach</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Chariot</code></dd>
+<dt>Types de véhicules</dt><dd>voitures</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Chariot-Logo-GTAO.png">Chariot-Logo-GTAO.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,9 +29,9 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/romero.webp" alt="Romero Hearse" width="160" loading="lazy"> | [Romero Hearse](../catalogue/sedans.md#romero) | `romero` | `627094268` | Base game | [Sedans](../catalogue/sedans.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/romero.webp" alt="Romero Hearse" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#romero">Romero Hearse</a><dl class="vfields"><dt>Model name</dt><dd><code>romero</code></dd><dt>Hash</dt><dd><code>627094268</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

@@ -14,14 +14,14 @@ generated: true
 
 Constructeur américain de camions, vans de livraison, bus et engins.
 
-| | |
-|---|---|
-| Page du wiki | [Brute (HD Universe)](https://gta.fandom.com/wiki/Brute_(HD_Universe)) |
-| Jeux (selon le wiki) | GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI |
-| Inspiration réelle (selon le wiki) | GMC |
-| Nom dans les données du jeu | `Brute` |
-| Types de véhicules | utilitaires |
-| Logo (page du fichier sur le wiki) | [Brute-Preview-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Brute-Preview-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Brute_(HD_Universe)">Brute (HD Universe)</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>GMC</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Brute</code></dd>
+<dt>Types de véhicules</dt><dd>utilitaires</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Brute-Preview-GTAO-Logo.png">Brute-Preview-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,20 +29,20 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/stockade4.webp" alt="Bobcat Security Stockade" width="160" loading="lazy"> | [Bobcat Security Stockade](../catalogue/commercial.md#stockade4) | `stockade4` | `1089816240` | Money Fronts (build 3570) | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/boxville.webp" alt="Boxville" width="160" loading="lazy"> | [Boxville](../catalogue/vans.md#boxville) | `boxville` | `2307837162` | Base game | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/boxville3.webp" alt="Boxville" width="160" loading="lazy"> | [Boxville](../catalogue/vans.md#boxville3) | `boxville3` | `121658888` | Base game | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/boxville4.webp" alt="Boxville" width="160" loading="lazy"> | [Boxville](../catalogue/vans.md#boxville4) | `boxville4` | `444171386` | Heists | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/boxville6.webp" alt="Boxville (LSDS)" width="160" loading="lazy"> | [Boxville (LSDS)](../catalogue/vans.md#boxville6) | `boxville6` | `3452201761` | The Chop Shop (build 3095) | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/camper.webp" alt="Camper" width="160" loading="lazy"> | [Camper](../catalogue/vans.md#camper) | `camper` | `1876516712` | Base game | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/pony.webp" alt="Pony" width="160" loading="lazy"> | [Pony](../catalogue/vans.md#pony) | `pony` | `4175309224` | Base game | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/pony2.webp" alt="Pony" width="160" loading="lazy"> | [Pony](../catalogue/vans.md#pony2) | `pony2` | `943752001` | Base game | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/stockade.webp" alt="Stockade" width="160" loading="lazy"> | [Stockade](../catalogue/commercial.md#stockade) | `stockade` | `1747439474` | Base game | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/stockade3.webp" alt="Stockade" width="160" loading="lazy"> | [Stockade](../catalogue/commercial.md#stockade3) | `stockade3` | `4080511798` | Base game | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/taco.webp" alt="Taco Van" width="160" loading="lazy"> | [Taco Van](../catalogue/vans.md#taco) | `taco` | `1951180813` | Base game | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/tiptruck.webp" alt="Tipper" width="160" loading="lazy"> | [Tipper](../catalogue/industrial.md#tiptruck) | `tiptruck` | `48339065` | Base game | [Industrial](../catalogue/industrial.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/stockade4.webp" alt="Bobcat Security Stockade" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#stockade4">Bobcat Security Stockade</a><dl class="vfields"><dt>Model name</dt><dd><code>stockade4</code></dd><dt>Hash</dt><dd><code>1089816240</code></dd><dt>DLC</dt><dd>Money Fronts (build 3570)</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/boxville.webp" alt="Boxville" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#boxville">Boxville</a><dl class="vfields"><dt>Model name</dt><dd><code>boxville</code></dd><dt>Hash</dt><dd><code>2307837162</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/boxville3.webp" alt="Boxville" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#boxville3">Boxville</a><dl class="vfields"><dt>Model name</dt><dd><code>boxville3</code></dd><dt>Hash</dt><dd><code>121658888</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/boxville4.webp" alt="Boxville" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#boxville4">Boxville</a><dl class="vfields"><dt>Model name</dt><dd><code>boxville4</code></dd><dt>Hash</dt><dd><code>444171386</code></dd><dt>DLC</dt><dd>Heists</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/boxville6.webp" alt="Boxville (LSDS)" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#boxville6">Boxville (LSDS)</a><dl class="vfields"><dt>Model name</dt><dd><code>boxville6</code></dd><dt>Hash</dt><dd><code>3452201761</code></dd><dt>DLC</dt><dd>The Chop Shop (build 3095)</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/camper.webp" alt="Camper" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#camper">Camper</a><dl class="vfields"><dt>Model name</dt><dd><code>camper</code></dd><dt>Hash</dt><dd><code>1876516712</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pony.webp" alt="Pony" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#pony">Pony</a><dl class="vfields"><dt>Model name</dt><dd><code>pony</code></dd><dt>Hash</dt><dd><code>4175309224</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pony2.webp" alt="Pony" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#pony2">Pony</a><dl class="vfields"><dt>Model name</dt><dd><code>pony2</code></dd><dt>Hash</dt><dd><code>943752001</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/stockade.webp" alt="Stockade" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#stockade">Stockade</a><dl class="vfields"><dt>Model name</dt><dd><code>stockade</code></dd><dt>Hash</dt><dd><code>1747439474</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/stockade3.webp" alt="Stockade" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#stockade3">Stockade</a><dl class="vfields"><dt>Model name</dt><dd><code>stockade3</code></dd><dt>Hash</dt><dd><code>4080511798</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/taco.webp" alt="Taco Van" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#taco">Taco Van</a><dl class="vfields"><dt>Model name</dt><dd><code>taco</code></dd><dt>Hash</dt><dd><code>1951180813</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tiptruck.webp" alt="Tipper" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/industrial.html#tiptruck">Tipper</a><dl class="vfields"><dt>Model name</dt><dd><code>tiptruck</code></dd><dt>Hash</dt><dd><code>48339065</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/industrial.html">Industrial</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

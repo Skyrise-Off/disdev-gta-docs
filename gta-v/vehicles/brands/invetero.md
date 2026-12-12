@@ -14,14 +14,14 @@ generated: true
 
 American maker of sport coupes (Coquette line).
 
-| | |
-|---|---|
-| Wiki page | [Invetero](https://gta.fandom.com/wiki/Invetero) |
-| Games (wiki) | GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Corvette |
-| Name in the game data | `Invetero` |
-| Vehicle types | cars, utility |
-| Logo (wiki file page) | [Invetero-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Invetero-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Invetero">Invetero</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Corvette</dd>
+<dt>Name in the game data</dt><dd><code>Invetero</code></dd>
+<dt>Vehicle types</dt><dd>cars, utility</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Invetero-GTAO-Logo.png">Invetero-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,15 +29,15 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/coquette.webp" alt="Coquette" width="160" loading="lazy"> | [Coquette](../catalogue/sports.md#coquette) | `coquette` | `108773431` | Base game | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/coquette3.webp" alt="Coquette BlackFin" width="160" loading="lazy"> | [Coquette BlackFin](../catalogue/muscle.md#coquette3) | `coquette3` | `784565758` | Ill-Gotten Gains Part 2 | [Muscle](../catalogue/muscle.md) |
-| <img src="https://docs.fivem.net/vehicles/coquette2.webp" alt="Coquette Classic" width="160" loading="lazy"> | [Coquette Classic](../catalogue/sports-classics.md#coquette2) | `coquette2` | `1011753235` | San Andreas Flight School | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/coquette5.webp" alt="Coquette D1" width="160" loading="lazy"> | [Coquette D1](../catalogue/sports-classics.md#coquette5) | `coquette5` | `2336538363` | Bottom Dollar Bounties (build 3258) | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/coquette4.webp" alt="Coquette D10" width="160" loading="lazy"> | [Coquette D10](../catalogue/sports.md#coquette4) | `coquette4` | `2566281822` | Los Santos Summer Special (build 2060) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/polcoquette4.webp" alt="Coquette D10 Pursuit" width="160" loading="lazy"> | [Coquette D10 Pursuit](../catalogue/emergency.md#polcoquette4) | `polcoquette4` | `2042703219` | Agents of Sabotage (build 3407) | [Emergency](../catalogue/emergency.md) |
-| <img src="https://docs.fivem.net/vehicles/coquette6.webp" alt="Coquette D5" width="160" loading="lazy"> | [Coquette D5](../catalogue/sports.md#coquette6) | `coquette6` | `127317925` | Agents of Sabotage (build 3407) | [Sports](../catalogue/sports.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/coquette.webp" alt="Coquette" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#coquette">Coquette</a><dl class="vfields"><dt>Model name</dt><dd><code>coquette</code></dd><dt>Hash</dt><dd><code>108773431</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/coquette3.webp" alt="Coquette BlackFin" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/muscle.html#coquette3">Coquette BlackFin</a><dl class="vfields"><dt>Model name</dt><dd><code>coquette3</code></dd><dt>Hash</dt><dd><code>784565758</code></dd><dt>DLC</dt><dd>Ill-Gotten Gains Part 2</dd><dt>Class</dt><dd><a href="../catalogue/muscle.html">Muscle</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/coquette2.webp" alt="Coquette Classic" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#coquette2">Coquette Classic</a><dl class="vfields"><dt>Model name</dt><dd><code>coquette2</code></dd><dt>Hash</dt><dd><code>1011753235</code></dd><dt>DLC</dt><dd>San Andreas Flight School</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/coquette5.webp" alt="Coquette D1" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#coquette5">Coquette D1</a><dl class="vfields"><dt>Model name</dt><dd><code>coquette5</code></dd><dt>Hash</dt><dd><code>2336538363</code></dd><dt>DLC</dt><dd>Bottom Dollar Bounties (build 3258)</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/coquette4.webp" alt="Coquette D10" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#coquette4">Coquette D10</a><dl class="vfields"><dt>Model name</dt><dd><code>coquette4</code></dd><dt>Hash</dt><dd><code>2566281822</code></dd><dt>DLC</dt><dd>Los Santos Summer Special (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/polcoquette4.webp" alt="Coquette D10 Pursuit" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/emergency.html#polcoquette4">Coquette D10 Pursuit</a><dl class="vfields"><dt>Model name</dt><dd><code>polcoquette4</code></dd><dt>Hash</dt><dd><code>2042703219</code></dd><dt>DLC</dt><dd>Agents of Sabotage (build 3407)</dd><dt>Class</dt><dd><a href="../catalogue/emergency.html">Emergency</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/coquette6.webp" alt="Coquette D5" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#coquette6">Coquette D5</a><dl class="vfields"><dt>Model name</dt><dd><code>coquette6</code></dd><dt>Hash</dt><dd><code>127317925</code></dd><dt>DLC</dt><dd>Agents of Sabotage (build 3407)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

@@ -14,14 +14,14 @@ generated: true
 
 South Korean maker of everyday cars.
 
-| | |
-|---|---|
-| Wiki page | [Bollokan](https://gta.fandom.com/wiki/Bollokan) |
-| Games (wiki) | GTA V, GTA Online |
-| Real-world inspiration (wiki) | Hyundai |
-| Name in the game data | `Bollokan` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Bollokan-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Bollokan-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Bollokan">Bollokan</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Hyundai</dd>
+<dt>Name in the game data</dt><dd><code>Bollokan</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Bollokan-GTAO-Logo.png">Bollokan-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,10 +29,10 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/envisage.webp" alt="Envisage" width="160" loading="lazy"> | [Envisage](../catalogue/sports.md#envisage) | `envisage` | `1121330119` | Bottom Dollar Bounties (build 3258) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/prairie.webp" alt="Prairie" width="160" loading="lazy"> | [Prairie](../catalogue/compacts.md#prairie) | `prairie` | `2844316578` | Base game | [Compacts](../catalogue/compacts.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/envisage.webp" alt="Envisage" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#envisage">Envisage</a><dl class="vfields"><dt>Model name</dt><dd><code>envisage</code></dd><dt>Hash</dt><dd><code>1121330119</code></dd><dt>DLC</dt><dd>Bottom Dollar Bounties (build 3258)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/prairie.webp" alt="Prairie" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/compacts.html#prairie">Prairie</a><dl class="vfields"><dt>Model name</dt><dd><code>prairie</code></dd><dt>Hash</dt><dd><code>2844316578</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/compacts.html">Compacts</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

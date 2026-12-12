@@ -14,14 +14,14 @@ generated: true
 
 Swedish maker of supercars and hypercars. Shown in game as Overflod.
 
-| | |
-|---|---|
-| Wiki page | [Överflöd](https://gta.fandom.com/wiki/%C3%96verfl%C3%B6d) |
-| Games (wiki) | GTA V, GTA Online |
-| Real-world inspiration (wiki) | Koenigsegg |
-| Name in the game data | `Overflod` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Overflod-Logo-GTAO.png](https://gta.fandom.com/wiki/File:Overflod-Logo-GTAO.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/%C3%96verfl%C3%B6d">Överflöd</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Koenigsegg</dd>
+<dt>Name in the game data</dt><dd><code>Overflod</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Overflod-Logo-GTAO.png">Overflod-Logo-GTAO.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,17 +29,17 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/autarch.webp" alt="Autarch" width="160" loading="lazy"> | [Autarch](../catalogue/super.md#autarch) | `autarch` | `3981782132` | The Doomsday Heist | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/entity3.webp" alt="Entity MT" width="160" loading="lazy"> | [Entity MT](../catalogue/super.md#entity3) | `entity3` | `1748565021` | Los Santos Drug Wars (build 2802) | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/entityxf.webp" alt="Entity XF" width="160" loading="lazy"> | [Entity XF](../catalogue/super.md#entityxf) | `entityxf` | `3003014393` | Base game | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/entity2.webp" alt="Entity XXR" width="160" loading="lazy"> | [Entity XXR](../catalogue/super.md#entity2) | `entity2` | `2174267100` | Southern San Andreas Super Sport Series | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/imorgon.webp" alt="Imorgon" width="160" loading="lazy"> | [Imorgon](../catalogue/sports.md#imorgon) | `imorgon` | `3162245632` | The Diamond Casino Heist (build 2060) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/pipistrello.webp" alt="Pipistrello" width="160" loading="lazy"> | [Pipistrello](../catalogue/super.md#pipistrello) | `pipistrello` | `4071505793` | Bottom Dollar Bounties (build 3258) | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/suzume.webp" alt="Suzume" width="160" loading="lazy"> | [Suzume](../catalogue/super.md#suzume) | `suzume` | `687627128` | Money Fronts (build 3570) | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/tyrant.webp" alt="Tyrant" width="160" loading="lazy"> | [Tyrant](../catalogue/super.md#tyrant) | `tyrant` | `3918533058` | Southern San Andreas Super Sport Series | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/zeno.webp" alt="Zeno" width="160" loading="lazy"> | [Zeno](../catalogue/super.md#zeno) | `zeno` | `655665811` | The Contract (build 2545) | [Super](../catalogue/super.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/autarch.webp" alt="Autarch" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#autarch">Autarch</a><dl class="vfields"><dt>Model name</dt><dd><code>autarch</code></dd><dt>Hash</dt><dd><code>3981782132</code></dd><dt>DLC</dt><dd>The Doomsday Heist</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/entity3.webp" alt="Entity MT" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#entity3">Entity MT</a><dl class="vfields"><dt>Model name</dt><dd><code>entity3</code></dd><dt>Hash</dt><dd><code>1748565021</code></dd><dt>DLC</dt><dd>Los Santos Drug Wars (build 2802)</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/entityxf.webp" alt="Entity XF" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#entityxf">Entity XF</a><dl class="vfields"><dt>Model name</dt><dd><code>entityxf</code></dd><dt>Hash</dt><dd><code>3003014393</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/entity2.webp" alt="Entity XXR" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#entity2">Entity XXR</a><dl class="vfields"><dt>Model name</dt><dd><code>entity2</code></dd><dt>Hash</dt><dd><code>2174267100</code></dd><dt>DLC</dt><dd>Southern San Andreas Super Sport Series</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/imorgon.webp" alt="Imorgon" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#imorgon">Imorgon</a><dl class="vfields"><dt>Model name</dt><dd><code>imorgon</code></dd><dt>Hash</dt><dd><code>3162245632</code></dd><dt>DLC</dt><dd>The Diamond Casino Heist (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pipistrello.webp" alt="Pipistrello" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#pipistrello">Pipistrello</a><dl class="vfields"><dt>Model name</dt><dd><code>pipistrello</code></dd><dt>Hash</dt><dd><code>4071505793</code></dd><dt>DLC</dt><dd>Bottom Dollar Bounties (build 3258)</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/suzume.webp" alt="Suzume" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#suzume">Suzume</a><dl class="vfields"><dt>Model name</dt><dd><code>suzume</code></dd><dt>Hash</dt><dd><code>687627128</code></dd><dt>DLC</dt><dd>Money Fronts (build 3570)</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/tyrant.webp" alt="Tyrant" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#tyrant">Tyrant</a><dl class="vfields"><dt>Model name</dt><dd><code>tyrant</code></dd><dt>Hash</dt><dd><code>3918533058</code></dd><dt>DLC</dt><dd>Southern San Andreas Super Sport Series</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/zeno.webp" alt="Zeno" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#zeno">Zeno</a><dl class="vfields"><dt>Model name</dt><dd><code>zeno</code></dd><dt>Hash</dt><dd><code>655665811</code></dd><dt>DLC</dt><dd>The Contract (build 2545)</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

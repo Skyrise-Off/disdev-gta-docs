@@ -14,14 +14,14 @@ generated: true
 
 German maker of popular, vintage and off-road vehicles. Shown in game as BF.
 
-| | |
-|---|---|
-| Wiki page | [Bürgerfahrzeug](https://gta.fandom.com/wiki/B%C3%BCrgerfahrzeug) |
-| Games (wiki) | GTA V, GTA Online |
-| Real-world inspiration (wiki) | Volkswagen |
-| Name in the game data | `BF` |
-| Vehicle types | cars, utility |
-| Logo (wiki file page) | [BF-Logo-GTAO.png](https://gta.fandom.com/wiki/File:BF-Logo-GTAO.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/B%C3%BCrgerfahrzeug">Bürgerfahrzeug</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Volkswagen</dd>
+<dt>Name in the game data</dt><dd><code>BF</code></dd>
+<dt>Vehicle types</dt><dd>cars, utility</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:BF-Logo-GTAO.png">BF-Logo-GTAO.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,19 +29,19 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/bifta.webp" alt="Bifta" width="160" loading="lazy"> | [Bifta](../catalogue/off-road.md#bifta) | `bifta` | `3945366167` | Beach Bum | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/club.webp" alt="Club" width="160" loading="lazy"> | [Club](../catalogue/compacts.md#club) | `club` | `2196012677` | Los Santos Summer Special (build 2060) | [Compacts](../catalogue/compacts.md) |
-| <img src="https://docs.fivem.net/vehicles/dune.webp" alt="Dune Buggy" width="160" loading="lazy"> | [Dune Buggy](../catalogue/off-road.md#dune) | `dune` | `2633113103` | Base game | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/dune3.webp" alt="Dune FAV" width="160" loading="lazy"> | [Dune FAV](../catalogue/off-road.md#dune3) | `dune3` | `1897744184` | Gunrunning | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/bfinjection.webp" alt="Injection" width="160" loading="lazy"> | [Injection](../catalogue/off-road.md#bfinjection) | `bfinjection` | `1126868326` | Base game | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/raptor.webp" alt="Raptor" width="160" loading="lazy"> | [Raptor](../catalogue/sports.md#raptor) | `raptor` | `3620039993` | Bikers | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/surfer.webp" alt="Surfer" width="160" loading="lazy"> | [Surfer](../catalogue/vans.md#surfer) | `surfer` | `699456151` | Base game | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/surfer2.webp" alt="Surfer" width="160" loading="lazy"> | [Surfer](../catalogue/vans.md#surfer2) | `surfer2` | `2983726598` | Base game | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/surfer3.webp" alt="Surfer Custom" width="160" loading="lazy"> | [Surfer Custom](../catalogue/vans.md#surfer3) | `surfer3` | `3259477733` | Los Santos Drug Wars (build 2802) | [Vans](../catalogue/vans.md) |
-| <img src="https://docs.fivem.net/vehicles/weevil.webp" alt="Weevil" width="160" loading="lazy"> | [Weevil](../catalogue/compacts.md#weevil) | `weevil` | `1644055914` | Cayo Perico Heist (build 2189) | [Compacts](../catalogue/compacts.md) |
-| <img src="https://docs.fivem.net/vehicles/weevil2.webp" alt="Weevil Custom" width="160" loading="lazy"> | [Weevil Custom](../catalogue/muscle.md#weevil2) | `weevil2` | `3300595976` | The Criminal Enterprises (build 2699) | [Muscle](../catalogue/muscle.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/bifta.webp" alt="Bifta" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#bifta">Bifta</a><dl class="vfields"><dt>Model name</dt><dd><code>bifta</code></dd><dt>Hash</dt><dd><code>3945366167</code></dd><dt>DLC</dt><dd>Beach Bum</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/club.webp" alt="Club" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/compacts.html#club">Club</a><dl class="vfields"><dt>Model name</dt><dd><code>club</code></dd><dt>Hash</dt><dd><code>2196012677</code></dd><dt>DLC</dt><dd>Los Santos Summer Special (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/compacts.html">Compacts</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/dune.webp" alt="Dune Buggy" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#dune">Dune Buggy</a><dl class="vfields"><dt>Model name</dt><dd><code>dune</code></dd><dt>Hash</dt><dd><code>2633113103</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/dune3.webp" alt="Dune FAV" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#dune3">Dune FAV</a><dl class="vfields"><dt>Model name</dt><dd><code>dune3</code></dd><dt>Hash</dt><dd><code>1897744184</code></dd><dt>DLC</dt><dd>Gunrunning</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/bfinjection.webp" alt="Injection" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#bfinjection">Injection</a><dl class="vfields"><dt>Model name</dt><dd><code>bfinjection</code></dd><dt>Hash</dt><dd><code>1126868326</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/raptor.webp" alt="Raptor" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#raptor">Raptor</a><dl class="vfields"><dt>Model name</dt><dd><code>raptor</code></dd><dt>Hash</dt><dd><code>3620039993</code></dd><dt>DLC</dt><dd>Bikers</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/surfer.webp" alt="Surfer" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#surfer">Surfer</a><dl class="vfields"><dt>Model name</dt><dd><code>surfer</code></dd><dt>Hash</dt><dd><code>699456151</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/surfer2.webp" alt="Surfer" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#surfer2">Surfer</a><dl class="vfields"><dt>Model name</dt><dd><code>surfer2</code></dd><dt>Hash</dt><dd><code>2983726598</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/surfer3.webp" alt="Surfer Custom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/vans.html#surfer3">Surfer Custom</a><dl class="vfields"><dt>Model name</dt><dd><code>surfer3</code></dd><dt>Hash</dt><dd><code>3259477733</code></dd><dt>DLC</dt><dd>Los Santos Drug Wars (build 2802)</dd><dt>Class</dt><dd><a href="../catalogue/vans.html">Vans</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/weevil.webp" alt="Weevil" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/compacts.html#weevil">Weevil</a><dl class="vfields"><dt>Model name</dt><dd><code>weevil</code></dd><dt>Hash</dt><dd><code>1644055914</code></dd><dt>DLC</dt><dd>Cayo Perico Heist (build 2189)</dd><dt>Class</dt><dd><a href="../catalogue/compacts.html">Compacts</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/weevil2.webp" alt="Weevil Custom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/muscle.html#weevil2">Weevil Custom</a><dl class="vfields"><dt>Model name</dt><dd><code>weevil2</code></dd><dt>Hash</dt><dd><code>3300595976</code></dd><dt>DLC</dt><dd>The Criminal Enterprises (build 2699)</dd><dt>Class</dt><dd><a href="../catalogue/muscle.html">Muscle</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

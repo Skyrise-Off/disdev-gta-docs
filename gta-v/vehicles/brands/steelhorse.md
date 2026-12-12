@@ -12,14 +12,14 @@ generated: true
 
 American chopper maker; no logo is visible on its models according to the wiki.
 
-| | |
-|---|---|
-| Wiki page | [Steel Horse](https://gta.fandom.com/wiki/Steel_Horse) |
-| Games (wiki) | GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online |
-| Real-world inspiration (wiki) | American IronHorse |
-| Name in the game data | — (no model carries this badge) |
-| Vehicle types | — |
-| Logo (wiki file page) | — |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>American IronHorse</dd>
+<dt>Name in the game data</dt><dd>— (no model carries this badge)</dd>
+<dt>Vehicle types</dt><dd>—</dd>
+<dt>Logo (wiki file page)</dt><dd>—</dd>
+</dl>
 
 ## Models
 

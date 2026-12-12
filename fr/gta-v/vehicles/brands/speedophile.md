@@ -14,14 +14,14 @@ generated: true
 
 Fabricant de jet-skis (gamme Seashark).
 
-| | |
-|---|---|
-| Page du wiki | [Speedophile](https://gta.fandom.com/wiki/Speedophile) |
-| Jeux (selon le wiki) | GTA V, GTA Online, GTA VI |
-| Inspiration réelle (selon le wiki) | Sea-Doo |
-| Nom dans les données du jeu | `Speedophile` |
-| Types de véhicules | bateaux |
-| Logo (page du fichier sur le wiki) | [Speedophile-Preview-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online, GTA VI</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Sea-Doo</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Speedophile</code></dd>
+<dt>Types de véhicules</dt><dd>bateaux</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,11 +29,11 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/seashark.webp" alt="Seashark" width="160" loading="lazy"> | [Seashark](../catalogue/boats.md#seashark) | `seashark` | `3264692260` | Base game | [Boats](../catalogue/boats.md) |
-| <img src="https://docs.fivem.net/vehicles/seashark2.webp" alt="Seashark" width="160" loading="lazy"> | [Seashark](../catalogue/boats.md#seashark2) | `seashark2` | `3678636260` | Base game | [Boats](../catalogue/boats.md) |
-| <img src="https://docs.fivem.net/vehicles/seashark3.webp" alt="Seashark" width="160" loading="lazy"> | [Seashark](../catalogue/boats.md#seashark3) | `seashark3` | `3983945033` | Executives and Other Criminals | [Boats](../catalogue/boats.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/seashark.webp" alt="Seashark" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/boats.html#seashark">Seashark</a><dl class="vfields"><dt>Model name</dt><dd><code>seashark</code></dd><dt>Hash</dt><dd><code>3264692260</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/boats.html">Boats</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/seashark2.webp" alt="Seashark" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/boats.html#seashark2">Seashark</a><dl class="vfields"><dt>Model name</dt><dd><code>seashark2</code></dd><dt>Hash</dt><dd><code>3678636260</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/boats.html">Boats</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/seashark3.webp" alt="Seashark" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/boats.html#seashark3">Seashark</a><dl class="vfields"><dt>Model name</dt><dd><code>seashark3</code></dd><dt>Hash</dt><dd><code>3983945033</code></dd><dt>DLC</dt><dd>Executives and Other Criminals</dd><dt>Class</dt><dd><a href="../catalogue/boats.html">Boats</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

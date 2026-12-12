@@ -8,6 +8,7 @@ cards:
   - title: "Vehicle catalogue"
     url: "/gta-v/vehicles/catalogue/"
     image: "https://docs.fivem.net/vehicles/zentorno.webp"
+    fit: "contain"
     text: "All 921 vehicles with a picture"
   - title: "Vehicle brands"
     url: "/gta-v/vehicles/brands/"
@@ -18,6 +19,7 @@ cards:
   - title: "Vehicle classes"
     url: "/gta-v/vehicles/classes.html"
     image: "https://docs.fivem.net/vehicles/police.webp"
+    fit: "contain"
     text: "The 23 classes of the game"
 lang: "en"
 generated: true

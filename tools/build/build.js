@@ -38,6 +38,8 @@ const WEAPON_CATS = [
   ['misc', ['Petrol can', 'Fire extinguisher', 'Hacking device', 'Metal detector'], 'WEAPON_PETROLCAN'],
 ];
 const FIVEM_VEHICLE = s => `https://docs.fivem.net/vehicles/${s}.webp`;
+// Official GTA V logo, linked from the GTA Wiki (file page: https://gta.fandom.com/wiki/File:GTAV-Logo.png), never copied.
+const GTAV_LOGO = 'https://static.wikia.nocookie.net/gtawiki/images/1/11/GTAV-Logo.png/revision/latest?cb=20130425164709';
 const ART = name => `/assets/images/cards/${name}.webp`;
 const wikiUrl = t => 'https://gta.fandom.com/wiki/' + encodeURI(t.replace(/ /g, '_'));
 const fileUrl = f => wikiUrl('File:' + f);
@@ -53,6 +55,15 @@ const logoWidth = ratio => {
   return Math.round(w / 16 * 100);
 };
 const logoImg = (url, alt, ratio, size) => `<span class="dd-logo dd-logo--${size}"><img src="${url}" alt="${esc(alt)}" style="--logo-w: ${logoWidth(ratio)}%" loading="lazy"></span>`;
+
+// One vehicle card: picture, display name, then the 4 FiveM fields and one link field (brand or class).
+// nameHref: optional link on the name; extra: [label, html].
+const field = (label, html) => `<dt>${label}</dt><dd>${html}</dd>`;
+const vehicleCard = (v, noImage, extra, nameHref, withId) => {
+  const pic = v.image ? `<span class="vpic"><img src="${FIVEM_VEHICLE(v.spawn)}" alt="${esc(v.name)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
+  const name = nameHref ? `<a class="vname" href="${nameHref}">${esc(v.name)}</a>` : `<span class="vname">${esc(v.name)}</span>`;
+  return `<div class="vcard"${withId ? ` id="${v.spawn}"` : ''}>${pic}<div class="vbody">${name}<dl class="vfields">${field('Model name', `<code>${v.spawn}</code>`)}${field('Hash', `<code>${v.hash}</code>`)}${field('DLC', esc(dlcLabel(v.dlc)))}${field(extra[0], extra[1])}</dl></div></div>`;
+};
 
 // ---------- indexes ----------
 const brandByMake = Object.fromEntries(brands.filter(b => b.make).map(b => [b.make, b]));
@@ -86,7 +97,7 @@ for (const lang of LANGS) {
   const kinds = list => KIND_ORDER.filter(k => list.some(v => KIND(v.class) === k));
 
   // --- home and GTA V
-  page(lang, 'index.md', { title: T.home, nav_order: 1, permalink: link(lang, '/'), cards: [{ title: 'GTA V', url: link(lang, '/gta-v/'), image: ART('gta-v'), text: t.home.gtavText }] }, `
+  page(lang, 'index.md', { title: T.home, nav_order: 1, permalink: link(lang, '/'), cards: [{ title: 'GTA V', url: link(lang, '/gta-v/'), image: GTAV_LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(674 / 515), text: t.home.gtavText }] }, `
 # GTA Docs
 
 ${t.home.intro}
@@ -113,6 +124,8 @@ ${t.home.contribute}
   ] }, `
 # ${T.gtav}
 
+<img class="dd-banner" src="{{ '/assets/images/cards/gta-v.webp' | relative_url }}" alt="" width="1200" height="675">
+
 ${t.gtav.intro}
 
 {% include cards.html items=page.cards %}
@@ -135,9 +148,9 @@ ${t.stubs.nativesRows.map(r => `| ${r.join(' | ')} |`).join('\n')}
   // --- vehicles
   const gtavBrands = brands;
   page(lang, 'gta-v/vehicles/index.md', { title: T.vehicles, parent: T.gtav, nav_order: 1, has_children: true, has_toc: false, cards: [
-    { title: T.catalogue, url: link(lang, '/gta-v/vehicles/catalogue/'), image: FIVEM_VEHICLE('zentorno'), text: t.vehicles.catalogueText(vehicles.length) },
+    { title: T.catalogue, url: link(lang, '/gta-v/vehicles/catalogue/'), image: FIVEM_VEHICLE('zentorno'), fit: 'contain', text: t.vehicles.catalogueText(vehicles.length) },
     { title: T.brands, url: link(lang, '/gta-v/vehicles/brands/'), image: brands.find(b => b.slug === 'pegassi').logo, fit: 'logo', logo_w: logoWidth(brands.find(b => b.slug === 'pegassi').logoRatio), text: t.vehicles.brandsText(gtavBrands.length) },
-    { title: T.classes, url: link(lang, '/gta-v/vehicles/classes.html'), image: FIVEM_VEHICLE('police'), text: t.vehicles.classesText(CLASSES.length) },
+    { title: T.classes, url: link(lang, '/gta-v/vehicles/classes.html'), image: FIVEM_VEHICLE('police'), fit: 'contain', text: t.vehicles.classesText(CLASSES.length) },
   ] }, `
 # ${T.vehicles}
 
@@ -157,7 +170,7 @@ ${sourcesLine(t)}
 
   // catalogue: one page per class
   page(lang, 'gta-v/vehicles/catalogue/index.md', { title: T.catalogue, parent: T.vehicles, grand_parent: T.gtav, nav_order: 1, has_children: true, has_toc: false,
-    cards: CLASSES.map((c, i) => ({ title: c, url: link(lang, `/gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.html`), image: FIVEM_VEHICLE(CLASS_PIC[i]), badge: n('vehicle', vehicles.filter(v => v.class === i).length) })) }, `
+    cards: CLASSES.map((c, i) => ({ title: c, url: link(lang, `/gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.html`), image: FIVEM_VEHICLE(CLASS_PIC[i]), fit: 'contain', badge: n('vehicle', vehicles.filter(v => v.class === i).length) })) }, `
 # ${T.catalogue}
 
 ${t.catalogue.intro(vehicles.length)}
@@ -171,10 +184,8 @@ ${t.catalogue.sources} ${sourcesLine(t)}
   CLASSES.forEach((c, i) => {
     const list = vehicles.filter(v => v.class === i).sort(byName);
     const cards = list.map(v => {
-      const pic = v.image ? `<img src="${FIVEM_VEHICLE(v.spawn)}" alt="${esc(v.name)}" width="160" height="90" loading="lazy">` : `<span class="vnopic">${t.words.noImage}</span>`;
       const b = brandByMake[v.make];
-      const brand = b ? `<a href="../brands/${b.slug}.html">${esc(b.name)}</a>` : t.words.noBrand;
-      return `<div class="vcard" id="${v.spawn}">${pic}<span class="vname">${esc(v.name)}</span><dl class="vfields"><dt>Model name</dt><dd><code>${v.spawn}</code></dd><dt>Hash</dt><dd><code>${v.hash}</code></dd><dt>DLC</dt><dd>${esc(dlcLabel(v.dlc))}</dd><dt>${t.words.brand}</dt><dd>${brand}</dd></dl></div>`;
+      return vehicleCard(v, t.words.noImage, [t.words.brand, b ? `<a href="../brands/${b.slug}.html">${esc(b.name)}</a>` : t.words.noBrand], null, true);
     });
     page(lang, `gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.md`, { title: c, parent: T.catalogue, grand_parent: T.vehicles, nav_order: i + 1 }, `
 # ${c}
@@ -257,9 +268,9 @@ ${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''}
 
 ${Br.imagesLine}
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-${list.map(v => `| ${v.image ? `<img src="${FIVEM_VEHICLE(v.spawn)}" alt="${esc(v.name)}" width="160" loading="lazy">` : '—'} | ${modelLink(v.spawn)} | \`${v.spawn}\` | \`${v.hash}\` | ${dlcLabel(v.dlc)} | [${CLASSES[v.class]}](../catalogue/${CLASS_SLUG[v.class]}.md) |`).join('\n')}` : '';
+<div class="vgrid">
+${list.map(v => vehicleCard(v, t.words.noImage, ['Class', `<a href="../catalogue/${CLASS_SLUG[v.class]}.html">${CLASSES[v.class]}</a>`], `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}`)).join('\n')}
+</div>` : '';
     page(lang, `gta-v/vehicles/brands/${b.slug}.md`, { title: b.name, parent: T.brands, grand_parent: T.vehicles }, `
 # ${b.name}
 
@@ -269,14 +280,16 @@ ${b.logo ? `${logoImg(b.logo, 'Logo ' + b.name, b.logoRatio, 'lg')}
 
 ${b.desc[lang]}
 
-| | |
-|---|---|
-| ${Br.info[0]} | [${b.wiki}](${wikiUrl(b.wiki)}) |
-| ${Br.info[1]} | ${b.games || '—'} |
-| ${Br.info[2]} | ${b.inspiration || '—'} |
-| ${Br.info[3]} | ${b.make ? '`' + (b.make.startsWith('Western') ? 'Western' : b.make) + '`' : Br.noData} |
-| ${Br.info[4]} | ${kinds(list).map(k => t.kinds[k]).join(', ') || '—'} |
-| ${Br.info[5]} | ${b.logoFile ? `[${b.logoFile}](${fileUrl(b.logoFile)})` : '—'} |
+<dl class="dd-facts">
+${[
+  [Br.info[0], `<a href="${wikiUrl(b.wiki)}">${esc(b.wiki)}</a>`],
+  [Br.info[1], esc(b.games || '—')],
+  [Br.info[2], esc(b.inspiration || '—')],
+  [Br.info[3], b.make ? `<code>${b.make.startsWith('Western') ? 'Western' : b.make}</code>` : Br.noData],
+  [Br.info[4], kinds(list).map(k => t.kinds[k]).join(', ') || '—'],
+  [Br.info[5], b.logoFile ? `<a href="${fileUrl(b.logoFile)}">${esc(b.logoFile)}</a>` : '—'],
+].map(([k, v]) => field(k, v)).join('\n')}
+</dl>
 
 ## ${Br.modelsHead}
 
@@ -317,9 +330,9 @@ ${W.sources} ${sourcesLine(t)}
     const list = weapons.filter(w => groups.includes(w.group)).sort((a, b) => a.name.localeCompare(b.name) || a.hash.localeCompare(b.hash));
     const cards = list.map(w => {
       const m = makerOf[w.name];
-      const pic = w.img ? `<img src="${w.img}" alt="${esc(w.name)}" width="160" height="90" loading="lazy">` : `<span class="vnopic">${t.words.noImage}</span>`;
+      const pic = w.img ? `<span class="vpic"><img src="${w.img}" alt="${esc(w.name)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${t.words.noImage}</span>`;
       const maker = m ? `<a href="manufacturers/${m.slug}.html">${esc(m.name)}</a>` : t.words.unknownMaker;
-      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${pic}<span class="vname">${esc(w.name)}</span><dl class="vfields"><dt>Hash</dt><dd><code>${w.hash}</code></dd><dt>Model</dt><dd><code>${esc(w.model)}</code></dd><dt>DLC</dt><dd>${esc(dlcLabel(w.dlc))}</dd><dt>Group</dt><dd>${esc(w.group)}</dd><dt>${t.words.manufacturer}</dt><dd>${maker}</dd></dl></div>`;
+      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${pic}<div class="vbody"><span class="vname">${esc(w.name)}</span><dl class="vfields"><dt>Hash</dt><dd><code>${w.hash}</code></dd><dt>Model</dt><dd><code>${esc(w.model)}</code></dd><dt>DLC</dt><dd>${esc(dlcLabel(w.dlc))}</dd><dt>Group</dt><dd>${esc(w.group)}</dd><dt>${t.words.manufacturer}</dt><dd>${maker}</dd></dl></div></div>`;
     });
     page(lang, `gta-v/weapons/${slug}.md`, { title: t.weaponCats[slug], parent: T.weapons, grand_parent: T.gtav, nav_order: i + 1 }, `
 # ${t.weaponCats[slug]}

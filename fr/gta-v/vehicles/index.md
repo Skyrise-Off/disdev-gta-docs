@@ -8,6 +8,7 @@ cards:
   - title: "Catalogue des véhicules"
     url: "/fr/gta-v/vehicles/catalogue/"
     image: "https://docs.fivem.net/vehicles/zentorno.webp"
+    fit: "contain"
     text: "Les 921 véhicules avec leur image"
   - title: "Marques de véhicules"
     url: "/fr/gta-v/vehicles/brands/"
@@ -18,6 +19,7 @@ cards:
   - title: "Classes de véhicules"
     url: "/fr/gta-v/vehicles/classes.html"
     image: "https://docs.fivem.net/vehicles/police.webp"
+    fit: "contain"
     text: "Les 23 classes du jeu"
 lang: "fr"
 generated: true

@@ -14,14 +14,14 @@ generated: true
 
 Japanese group: cars, motorcycles, trucks and helicopters.
 
-| | |
-|---|---|
-| Wiki page | [Maibatsu Corporation (HD Universe)](https://gta.fandom.com/wiki/Maibatsu_Corporation_(HD_Universe)) |
-| Games (wiki) | GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Mitsubishi |
-| Name in the game data | `Maibatsu` |
-| Vehicle types | cars, motorcycles, utility |
-| Logo (wiki file page) | [Maibatsu-GTAV-Logo.png](https://gta.fandom.com/wiki/File:Maibatsu-GTAV-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Maibatsu_Corporation_(HD_Universe)">Maibatsu Corporation (HD Universe)</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Mitsubishi</dd>
+<dt>Name in the game data</dt><dd><code>Maibatsu</code></dd>
+<dt>Vehicle types</dt><dd>cars, motorcycles, utility</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Maibatsu-GTAV-Logo.png">Maibatsu-GTAV-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,21 +29,21 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/manchez.webp" alt="Manchez" width="160" loading="lazy"> | [Manchez](../catalogue/motorcycles.md#manchez) | `manchez` | `2771538552` | Bikers | [Motorcycles](../catalogue/motorcycles.md) |
-| <img src="https://docs.fivem.net/vehicles/manchez2.webp" alt="Manchez Scout" width="160" loading="lazy"> | [Manchez Scout](../catalogue/motorcycles.md#manchez2) | `manchez2` | `1086534307` | Cayo Perico Heist (build 2189) | [Motorcycles](../catalogue/motorcycles.md) |
-| <img src="https://docs.fivem.net/vehicles/manchez3.webp" alt="Manchez Scout C" width="160" loading="lazy"> | [Manchez Scout C](../catalogue/motorcycles.md#manchez3) | `manchez3` | `1384502824` | Los Santos Drug Wars (build 2802) | [Motorcycles](../catalogue/motorcycles.md) |
-| <img src="https://docs.fivem.net/vehicles/monstrociti.webp" alt="MonstroCiti" width="160" loading="lazy"> | [MonstroCiti](../catalogue/off-road.md#monstrociti) | `monstrociti` | `802856453` | San Andreas Mercenaries (build 2944) | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/mule.webp" alt="Mule" width="160" loading="lazy"> | [Mule](../catalogue/commercial.md#mule) | `mule` | `904750859` | Base game | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/mule2.webp" alt="Mule" width="160" loading="lazy"> | [Mule](../catalogue/commercial.md#mule2) | `mule2` | `3244501995` | Base game | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/mule3.webp" alt="Mule" width="160" loading="lazy"> | [Mule](../catalogue/commercial.md#mule3) | `mule3` | `2242229361` | Heists | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/mule5.webp" alt="Mule" width="160" loading="lazy"> | [Mule](../catalogue/commercial.md#mule5) | `mule5` | `1343932732` | The Contract (build 2545) | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/mule4.webp" alt="Mule Custom" width="160" loading="lazy"> | [Mule Custom](../catalogue/commercial.md#mule4) | `mule4` | `1945374990` | After Hours | [Commercial](../catalogue/commercial.md) |
-| <img src="https://docs.fivem.net/vehicles/penumbra.webp" alt="Penumbra" width="160" loading="lazy"> | [Penumbra](../catalogue/sports.md#penumbra) | `penumbra` | `3917501776` | Base game | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/penumbra2.webp" alt="Penumbra FF" width="160" loading="lazy"> | [Penumbra FF](../catalogue/sports.md#penumbra2) | `penumbra2` | `3663644634` | Los Santos Summer Special (build 2060) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/sanchez2.webp" alt="Sanchez" width="160" loading="lazy"> | [Sanchez](../catalogue/motorcycles.md#sanchez2) | `sanchez2` | `2841686334` | Base game | [Motorcycles](../catalogue/motorcycles.md) |
-| <img src="https://docs.fivem.net/vehicles/sanchez.webp" alt="Sanchez (livery)" width="160" loading="lazy"> | [Sanchez (livery)](../catalogue/motorcycles.md#sanchez) | `sanchez` | `788045382` | Base game | [Motorcycles](../catalogue/motorcycles.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/manchez.webp" alt="Manchez" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/motorcycles.html#manchez">Manchez</a><dl class="vfields"><dt>Model name</dt><dd><code>manchez</code></dd><dt>Hash</dt><dd><code>2771538552</code></dd><dt>DLC</dt><dd>Bikers</dd><dt>Class</dt><dd><a href="../catalogue/motorcycles.html">Motorcycles</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/manchez2.webp" alt="Manchez Scout" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/motorcycles.html#manchez2">Manchez Scout</a><dl class="vfields"><dt>Model name</dt><dd><code>manchez2</code></dd><dt>Hash</dt><dd><code>1086534307</code></dd><dt>DLC</dt><dd>Cayo Perico Heist (build 2189)</dd><dt>Class</dt><dd><a href="../catalogue/motorcycles.html">Motorcycles</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/manchez3.webp" alt="Manchez Scout C" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/motorcycles.html#manchez3">Manchez Scout C</a><dl class="vfields"><dt>Model name</dt><dd><code>manchez3</code></dd><dt>Hash</dt><dd><code>1384502824</code></dd><dt>DLC</dt><dd>Los Santos Drug Wars (build 2802)</dd><dt>Class</dt><dd><a href="../catalogue/motorcycles.html">Motorcycles</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/monstrociti.webp" alt="MonstroCiti" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#monstrociti">MonstroCiti</a><dl class="vfields"><dt>Model name</dt><dd><code>monstrociti</code></dd><dt>Hash</dt><dd><code>802856453</code></dd><dt>DLC</dt><dd>San Andreas Mercenaries (build 2944)</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/mule.webp" alt="Mule" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#mule">Mule</a><dl class="vfields"><dt>Model name</dt><dd><code>mule</code></dd><dt>Hash</dt><dd><code>904750859</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/mule2.webp" alt="Mule" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#mule2">Mule</a><dl class="vfields"><dt>Model name</dt><dd><code>mule2</code></dd><dt>Hash</dt><dd><code>3244501995</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/mule3.webp" alt="Mule" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#mule3">Mule</a><dl class="vfields"><dt>Model name</dt><dd><code>mule3</code></dd><dt>Hash</dt><dd><code>2242229361</code></dd><dt>DLC</dt><dd>Heists</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/mule5.webp" alt="Mule" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#mule5">Mule</a><dl class="vfields"><dt>Model name</dt><dd><code>mule5</code></dd><dt>Hash</dt><dd><code>1343932732</code></dd><dt>DLC</dt><dd>The Contract (build 2545)</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/mule4.webp" alt="Mule Custom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/commercial.html#mule4">Mule Custom</a><dl class="vfields"><dt>Model name</dt><dd><code>mule4</code></dd><dt>Hash</dt><dd><code>1945374990</code></dd><dt>DLC</dt><dd>After Hours</dd><dt>Class</dt><dd><a href="../catalogue/commercial.html">Commercial</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/penumbra.webp" alt="Penumbra" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#penumbra">Penumbra</a><dl class="vfields"><dt>Model name</dt><dd><code>penumbra</code></dd><dt>Hash</dt><dd><code>3917501776</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/penumbra2.webp" alt="Penumbra FF" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#penumbra2">Penumbra FF</a><dl class="vfields"><dt>Model name</dt><dd><code>penumbra2</code></dd><dt>Hash</dt><dd><code>3663644634</code></dd><dt>DLC</dt><dd>Los Santos Summer Special (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/sanchez2.webp" alt="Sanchez" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/motorcycles.html#sanchez2">Sanchez</a><dl class="vfields"><dt>Model name</dt><dd><code>sanchez2</code></dd><dt>Hash</dt><dd><code>2841686334</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/motorcycles.html">Motorcycles</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/sanchez.webp" alt="Sanchez (livery)" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/motorcycles.html#sanchez">Sanchez (livery)</a><dl class="vfields"><dt>Model name</dt><dd><code>sanchez</code></dd><dt>Hash</dt><dd><code>788045382</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/motorcycles.html">Motorcycles</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

@@ -14,14 +14,14 @@ generated: true
 
 Constructeur français de supersportives de luxe.
 
-| | |
-|---|---|
-| Page du wiki | [Truffade](https://gta.fandom.com/wiki/Truffade) |
-| Jeux (selon le wiki) | GTA V, GTA Online |
-| Inspiration réelle (selon le wiki) | Bugatti |
-| Nom dans les données du jeu | `Truffade` |
-| Types de véhicules | voitures |
-| Logo (page du fichier sur le wiki) | [Truffade-Logo-GTAO.png](https://gta.fandom.com/wiki/File:Truffade-Logo-GTAO.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Truffade">Truffade</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Bugatti</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Truffade</code></dd>
+<dt>Types de véhicules</dt><dd>voitures</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Truffade-Logo-GTAO.png">Truffade-Logo-GTAO.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,13 +29,13 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/adder.webp" alt="Adder" width="160" loading="lazy"> | [Adder](../catalogue/super.md#adder) | `adder` | `3078201489` | Base game | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/nero.webp" alt="Nero" width="160" loading="lazy"> | [Nero](../catalogue/super.md#nero) | `nero` | `1034187331` | Import/Export | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/nero2.webp" alt="Nero Custom" width="160" loading="lazy"> | [Nero Custom](../catalogue/super.md#nero2) | `nero2` | `1093792632` | Import/Export | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/thrax.webp" alt="Thrax" width="160" loading="lazy"> | [Thrax](../catalogue/super.md#thrax) | `thrax` | `1044193113` | The Diamond Casino & Resort (build 2060) | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/ztype.webp" alt="Z-Type" width="160" loading="lazy"> | [Z-Type](../catalogue/sports-classics.md#ztype) | `ztype` | `758895617` | Base game | [Sports Classics](../catalogue/sports-classics.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/adder.webp" alt="Adder" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#adder">Adder</a><dl class="vfields"><dt>Model name</dt><dd><code>adder</code></dd><dt>Hash</dt><dd><code>3078201489</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/nero.webp" alt="Nero" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#nero">Nero</a><dl class="vfields"><dt>Model name</dt><dd><code>nero</code></dd><dt>Hash</dt><dd><code>1034187331</code></dd><dt>DLC</dt><dd>Import/Export</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/nero2.webp" alt="Nero Custom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#nero2">Nero Custom</a><dl class="vfields"><dt>Model name</dt><dd><code>nero2</code></dd><dt>Hash</dt><dd><code>1093792632</code></dd><dt>DLC</dt><dd>Import/Export</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/thrax.webp" alt="Thrax" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#thrax">Thrax</a><dl class="vfields"><dt>Model name</dt><dd><code>thrax</code></dd><dt>Hash</dt><dd><code>1044193113</code></dd><dt>DLC</dt><dd>The Diamond Casino &amp; Resort (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/ztype.webp" alt="Z-Type" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#ztype">Z-Type</a><dl class="vfields"><dt>Model name</dt><dd><code>ztype</code></dd><dt>Hash</dt><dd><code>758895617</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

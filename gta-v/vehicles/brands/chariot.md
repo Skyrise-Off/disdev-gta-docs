@@ -14,14 +14,14 @@ generated: true
 
 Hearse coachbuilder (a single model).
 
-| | |
-|---|---|
-| Wiki page | [Chariot](https://gta.fandom.com/wiki/Chariot) |
-| Games (wiki) | GTA V, GTA Online |
-| Real-world inspiration (wiki) | Federal, Eagle Coach |
-| Name in the game data | `Chariot` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Chariot-Logo-GTAO.png](https://gta.fandom.com/wiki/File:Chariot-Logo-GTAO.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Chariot">Chariot</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Federal, Eagle Coach</dd>
+<dt>Name in the game data</dt><dd><code>Chariot</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Chariot-Logo-GTAO.png">Chariot-Logo-GTAO.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,9 +29,9 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/romero.webp" alt="Romero Hearse" width="160" loading="lazy"> | [Romero Hearse](../catalogue/sedans.md#romero) | `romero` | `627094268` | Base game | [Sedans](../catalogue/sedans.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/romero.webp" alt="Romero Hearse" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sedans.html#romero">Romero Hearse</a><dl class="vfields"><dt>Model name</dt><dd><code>romero</code></dd><dt>Hash</dt><dd><code>627094268</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sedans.html">Sedans</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

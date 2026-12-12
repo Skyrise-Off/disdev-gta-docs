@@ -14,14 +14,14 @@ generated: true
 
 Constructeur aéronautique et d'armement (GTA Online, 2024).
 
-| | |
-|---|---|
-| Page du wiki | [Eberhard](https://gta.fandom.com/wiki/Eberhard) |
-| Jeux (selon le wiki) | GTA Online |
-| Inspiration réelle (selon le wiki) | Lockheed Martin |
-| Nom dans les données du jeu | `Eberhard` |
-| Types de véhicules | avions |
-| Logo (page du fichier sur le wiki) | [Eberhard-GTAO-LogoOnWhite.png](https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Eberhard">Eberhard</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA Online</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Lockheed Martin</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Eberhard</code></dd>
+<dt>Types de véhicules</dt><dd>avions</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png">Eberhard-GTAO-LogoOnWhite.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,9 +29,9 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/titan2.webp" alt="Titan 250 D" width="160" loading="lazy"> | [Titan 250 D](../catalogue/planes.md#titan2) | `titan2` | `858355070` | Agents of Sabotage (build 3407) | [Planes](../catalogue/planes.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/titan2.webp" alt="Titan 250 D" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/planes.html#titan2">Titan 250 D</a><dl class="vfields"><dt>Model name</dt><dd><code>titan2</code></dd><dt>Hash</dt><dd><code>858355070</code></dd><dt>DLC</dt><dd>Agents of Sabotage (build 3407)</dd><dt>Class</dt><dd><a href="../catalogue/planes.html">Planes</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

@@ -14,14 +14,14 @@ generated: true
 
 Fabricant de sous-marins de poche.
 
-| | |
-|---|---|
-| Page du wiki | [Kraken (manufacturer)](https://gta.fandom.com/wiki/Kraken_(manufacturer)) |
-| Jeux (selon le wiki) | GTA V, GTA Online |
-| Inspiration réelle (selon le wiki) | Triton Submarines |
-| Nom dans les données du jeu | `Kraken` |
-| Types de véhicules | bateaux |
-| Logo (page du fichier sur le wiki) | [Kraken-Preview-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Kraken-Preview-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Kraken_(manufacturer)">Kraken (manufacturer)</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA V, GTA Online</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Triton Submarines</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Kraken</code></dd>
+<dt>Types de véhicules</dt><dd>bateaux</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Kraken-Preview-GTAO-Logo.png">Kraken-Preview-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,9 +29,9 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/avisa.webp" alt="Avisa" width="160" loading="lazy"> | [Avisa](../catalogue/boats.md#avisa) | `avisa` | `2588363614` | Cayo Perico Heist (build 2189) | [Boats](../catalogue/boats.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/avisa.webp" alt="Avisa" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/boats.html#avisa">Avisa</a><dl class="vfields"><dt>Model name</dt><dd><code>avisa</code></dd><dt>Hash</dt><dd><code>2588363614</code></dd><dt>DLC</dt><dd>Cayo Perico Heist (build 2189)</dd><dt>Class</dt><dd><a href="../catalogue/boats.html">Boats</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

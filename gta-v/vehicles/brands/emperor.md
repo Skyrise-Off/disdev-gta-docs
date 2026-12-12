@@ -14,14 +14,14 @@ generated: true
 
 Japanese maker of luxury and sport cars.
 
-| | |
-|---|---|
-| Wiki page | [Emperor (manufacturer)](https://gta.fandom.com/wiki/Emperor_(manufacturer)) |
-| Games (wiki) | GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Lexus |
-| Name in the game data | `Emperor` |
-| Vehicle types | cars |
-| Logo (wiki file page) | [Emperor-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Emperor-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Emperor_(manufacturer)">Emperor (manufacturer)</a></dd>
+<dt>Games (wiki)</dt><dd>GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Lexus</dd>
+<dt>Name in the game data</dt><dd><code>Emperor</code></dd>
+<dt>Vehicle types</dt><dd>cars</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Emperor-GTAO-Logo.png">Emperor-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,11 +29,11 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/sheava.webp" alt="ETR1" width="160" loading="lazy"> | [ETR1](../catalogue/super.md#sheava) | `sheava` | `819197656` | Cunning Stunts | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/habanero.webp" alt="Habanero" width="160" loading="lazy"> | [Habanero](../catalogue/suvs.md#habanero) | `habanero` | `884422927` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/vectre.webp" alt="Vectre" width="160" loading="lazy"> | [Vectre](../catalogue/sports.md#vectre) | `vectre` | `2754593701` | Los Santos Tuners (build 2372) | [Sports](../catalogue/sports.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/sheava.webp" alt="ETR1" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#sheava">ETR1</a><dl class="vfields"><dt>Model name</dt><dd><code>sheava</code></dd><dt>Hash</dt><dd><code>819197656</code></dd><dt>DLC</dt><dd>Cunning Stunts</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/habanero.webp" alt="Habanero" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#habanero">Habanero</a><dl class="vfields"><dt>Model name</dt><dd><code>habanero</code></dd><dt>Hash</dt><dd><code>884422927</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/vectre.webp" alt="Vectre" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#vectre">Vectre</a><dl class="vfields"><dt>Model name</dt><dd><code>vectre</code></dd><dt>Hash</dt><dd><code>2754593701</code></dd><dt>DLC</dt><dd>Los Santos Tuners (build 2372)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

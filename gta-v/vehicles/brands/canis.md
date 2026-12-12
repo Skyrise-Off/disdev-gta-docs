@@ -14,14 +14,14 @@ generated: true
 
 American maker of 4x4s and off-road vehicles.
 
-| | |
-|---|---|
-| Wiki page | [Canis](https://gta.fandom.com/wiki/Canis) |
-| Games (wiki) | GTA V, GTA Online, GTA VI |
-| Real-world inspiration (wiki) | Jeep |
-| Name in the game data | `Canis` |
-| Vehicle types | cars, utility |
-| Logo (wiki file page) | [Canis-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Canis-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/Canis">Canis</a></dd>
+<dt>Games (wiki)</dt><dd>GTA V, GTA Online, GTA VI</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Jeep</dd>
+<dt>Name in the game data</dt><dd><code>Canis</code></dd>
+<dt>Vehicle types</dt><dd>cars, utility</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:Canis-GTAO-Logo.png">Canis-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,21 +29,21 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/bodhi2.webp" alt="Bodhi" width="160" loading="lazy"> | [Bodhi](../catalogue/off-road.md#bodhi2) | `bodhi2` | `2859047862` | Base game | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/castigator.webp" alt="Castigator" width="160" loading="lazy"> | [Castigator](../catalogue/suvs.md#castigator) | `castigator` | `1307736079` | Bottom Dollar Bounties (build 3258) | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/crusader.webp" alt="Crusader" width="160" loading="lazy"> | [Crusader](../catalogue/military.md#crusader) | `crusader` | `321739290` | Base game | [Military](../catalogue/military.md) |
-| <img src="https://docs.fivem.net/vehicles/freecrawler.webp" alt="Freecrawler" width="160" loading="lazy"> | [Freecrawler](../catalogue/off-road.md#freecrawler) | `freecrawler` | `4240635011` | After Hours | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/kalahari.webp" alt="Kalahari" width="160" loading="lazy"> | [Kalahari](../catalogue/off-road.md#kalahari) | `kalahari` | `92612664` | Beach Bum | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/kamacho.webp" alt="Kamacho" width="160" loading="lazy"> | [Kamacho](../catalogue/off-road.md#kamacho) | `kamacho` | `4173521127` | The Doomsday Heist | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/mesa.webp" alt="Mesa" width="160" loading="lazy"> | [Mesa](../catalogue/suvs.md#mesa) | `mesa` | `914654722` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/mesa2.webp" alt="Mesa" width="160" loading="lazy"> | [Mesa](../catalogue/suvs.md#mesa2) | `mesa2` | `3546958660` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/mesa3.webp" alt="Mesa" width="160" loading="lazy"> | [Mesa](../catalogue/off-road.md#mesa3) | `mesa3` | `2230595153` | Base game | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/seminole.webp" alt="Seminole" width="160" loading="lazy"> | [Seminole](../catalogue/suvs.md#seminole) | `seminole` | `1221512915` | Base game | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/seminole2.webp" alt="Seminole Frontier" width="160" loading="lazy"> | [Seminole Frontier](../catalogue/suvs.md#seminole2) | `seminole2` | `2484160806` | Los Santos Summer Special (build 2060) | [SUVs](../catalogue/suvs.md) |
-| <img src="https://docs.fivem.net/vehicles/terminus.webp" alt="Terminus" width="160" loading="lazy"> | [Terminus](../catalogue/off-road.md#terminus) | `terminus` | `167522317` | The Chop Shop (build 3095) | [Off-road](../catalogue/off-road.md) |
-| <img src="https://docs.fivem.net/vehicles/polterminus.webp" alt="Terminus Patrol" width="160" loading="lazy"> | [Terminus Patrol](../catalogue/emergency.md#polterminus) | `polterminus` | `2973836112` | Agents of Sabotage (build 3407) | [Emergency](../catalogue/emergency.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/bodhi2.webp" alt="Bodhi" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#bodhi2">Bodhi</a><dl class="vfields"><dt>Model name</dt><dd><code>bodhi2</code></dd><dt>Hash</dt><dd><code>2859047862</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/castigator.webp" alt="Castigator" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#castigator">Castigator</a><dl class="vfields"><dt>Model name</dt><dd><code>castigator</code></dd><dt>Hash</dt><dd><code>1307736079</code></dd><dt>DLC</dt><dd>Bottom Dollar Bounties (build 3258)</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/crusader.webp" alt="Crusader" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/military.html#crusader">Crusader</a><dl class="vfields"><dt>Model name</dt><dd><code>crusader</code></dd><dt>Hash</dt><dd><code>321739290</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/military.html">Military</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/freecrawler.webp" alt="Freecrawler" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#freecrawler">Freecrawler</a><dl class="vfields"><dt>Model name</dt><dd><code>freecrawler</code></dd><dt>Hash</dt><dd><code>4240635011</code></dd><dt>DLC</dt><dd>After Hours</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/kalahari.webp" alt="Kalahari" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#kalahari">Kalahari</a><dl class="vfields"><dt>Model name</dt><dd><code>kalahari</code></dd><dt>Hash</dt><dd><code>92612664</code></dd><dt>DLC</dt><dd>Beach Bum</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/kamacho.webp" alt="Kamacho" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#kamacho">Kamacho</a><dl class="vfields"><dt>Model name</dt><dd><code>kamacho</code></dd><dt>Hash</dt><dd><code>4173521127</code></dd><dt>DLC</dt><dd>The Doomsday Heist</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/mesa.webp" alt="Mesa" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#mesa">Mesa</a><dl class="vfields"><dt>Model name</dt><dd><code>mesa</code></dd><dt>Hash</dt><dd><code>914654722</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/mesa2.webp" alt="Mesa" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#mesa2">Mesa</a><dl class="vfields"><dt>Model name</dt><dd><code>mesa2</code></dd><dt>Hash</dt><dd><code>3546958660</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/mesa3.webp" alt="Mesa" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#mesa3">Mesa</a><dl class="vfields"><dt>Model name</dt><dd><code>mesa3</code></dd><dt>Hash</dt><dd><code>2230595153</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/seminole.webp" alt="Seminole" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#seminole">Seminole</a><dl class="vfields"><dt>Model name</dt><dd><code>seminole</code></dd><dt>Hash</dt><dd><code>1221512915</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/seminole2.webp" alt="Seminole Frontier" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/suvs.html#seminole2">Seminole Frontier</a><dl class="vfields"><dt>Model name</dt><dd><code>seminole2</code></dd><dt>Hash</dt><dd><code>2484160806</code></dd><dt>DLC</dt><dd>Los Santos Summer Special (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/suvs.html">SUVs</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/terminus.webp" alt="Terminus" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#terminus">Terminus</a><dl class="vfields"><dt>Model name</dt><dd><code>terminus</code></dd><dt>Hash</dt><dd><code>167522317</code></dd><dt>DLC</dt><dd>The Chop Shop (build 3095)</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/polterminus.webp" alt="Terminus Patrol" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/emergency.html#polterminus">Terminus Patrol</a><dl class="vfields"><dt>Model name</dt><dd><code>polterminus</code></dd><dt>Hash</dt><dd><code>2973836112</code></dd><dt>DLC</dt><dd>Agents of Sabotage (build 3407)</dd><dt>Class</dt><dd><a href="../catalogue/emergency.html">Emergency</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

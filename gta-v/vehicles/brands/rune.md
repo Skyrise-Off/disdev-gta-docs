@@ -14,14 +14,14 @@ generated: true
 
 Russian maker: cheap cars, special vehicles, a military submarine (GTA Online).
 
-| | |
-|---|---|
-| Wiki page | [RUNE](https://gta.fandom.com/wiki/RUNE) |
-| Games (wiki) | GTA Online |
-| Real-world inspiration (wiki) | Lada, Sherp |
-| Name in the game data | `RUNE` |
-| Vehicle types | cars, boats |
-| Logo (wiki file page) | [RUNE-GTAO-Logo.png](https://gta.fandom.com/wiki/File:RUNE-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Wiki page</dt><dd><a href="https://gta.fandom.com/wiki/RUNE">RUNE</a></dd>
+<dt>Games (wiki)</dt><dd>GTA Online</dd>
+<dt>Real-world inspiration (wiki)</dt><dd>Lada, Sherp</dd>
+<dt>Name in the game data</dt><dd><code>RUNE</code></dd>
+<dt>Vehicle types</dt><dd>cars, boats</dd>
+<dt>Logo (wiki file page)</dt><dd><a href="https://gta.fandom.com/wiki/File:RUNE-GTAO-Logo.png">RUNE-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Models
 
@@ -29,12 +29,12 @@ Source: game vehicle list (display names in English), with hash and DLC from the
 
 Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/cheburek.webp" alt="Cheburek" width="160" loading="lazy"> | [Cheburek](../catalogue/sports-classics.md#cheburek) | `cheburek` | `3306466016` | Southern San Andreas Super Sport Series | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/driftcheburek.webp" alt="Cheburek" width="160" loading="lazy"> | [Cheburek](../catalogue/sports-classics.md#driftcheburek) | `driftcheburek` | `2828274931` | Agents of Sabotage (build 3407) | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/kosatka.webp" alt="Kosatka" width="160" loading="lazy"> | [Kosatka](../catalogue/boats.md#kosatka) | `kosatka` | `1336872304` | Cayo Perico Heist (build 2189) | [Boats](../catalogue/boats.md) |
-| <img src="https://docs.fivem.net/vehicles/zhaba.webp" alt="Zhaba" width="160" loading="lazy"> | [Zhaba](../catalogue/off-road.md#zhaba) | `zhaba` | `1284356689` | The Diamond Casino Heist (build 2060) | [Off-road](../catalogue/off-road.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cheburek.webp" alt="Cheburek" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#cheburek">Cheburek</a><dl class="vfields"><dt>Model name</dt><dd><code>cheburek</code></dd><dt>Hash</dt><dd><code>3306466016</code></dd><dt>DLC</dt><dd>Southern San Andreas Super Sport Series</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/driftcheburek.webp" alt="Cheburek" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#driftcheburek">Cheburek</a><dl class="vfields"><dt>Model name</dt><dd><code>driftcheburek</code></dd><dt>Hash</dt><dd><code>2828274931</code></dd><dt>DLC</dt><dd>Agents of Sabotage (build 3407)</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/kosatka.webp" alt="Kosatka" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/boats.html#kosatka">Kosatka</a><dl class="vfields"><dt>Model name</dt><dd><code>kosatka</code></dd><dt>Hash</dt><dd><code>1336872304</code></dd><dt>DLC</dt><dd>Cayo Perico Heist (build 2189)</dd><dt>Class</dt><dd><a href="../catalogue/boats.html">Boats</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/zhaba.webp" alt="Zhaba" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/off-road.html#zhaba">Zhaba</a><dl class="vfields"><dt>Model name</dt><dd><code>zhaba</code></dd><dt>Hash</dt><dd><code>1284356689</code></dd><dt>DLC</dt><dd>The Diamond Casino Heist (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/off-road.html">Off-road</a></dd></dl></div></div>
+</div>
 
 ## Notes
 

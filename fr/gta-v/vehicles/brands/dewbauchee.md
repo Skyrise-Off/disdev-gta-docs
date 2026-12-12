@@ -14,14 +14,14 @@ generated: true
 
 Constructeur britannique de GT de luxe et de supersportives.
 
-| | |
-|---|---|
-| Page du wiki | [Dewbauchee](https://gta.fandom.com/wiki/Dewbauchee) |
-| Jeux (selon le wiki) | GTA IV, Episodes from Liberty City, GTA V, GTA Online |
-| Inspiration réelle (selon le wiki) | Aston Martin |
-| Nom dans les données du jeu | `Dewbauchee` |
-| Types de véhicules | voitures |
-| Logo (page du fichier sur le wiki) | [Dewbauchee-GTAO-Logo.png](https://gta.fandom.com/wiki/File:Dewbauchee-GTAO-Logo.png) |
+<dl class="dd-facts">
+<dt>Page du wiki</dt><dd><a href="https://gta.fandom.com/wiki/Dewbauchee">Dewbauchee</a></dd>
+<dt>Jeux (selon le wiki)</dt><dd>GTA IV, Episodes from Liberty City, GTA V, GTA Online</dd>
+<dt>Inspiration réelle (selon le wiki)</dt><dd>Aston Martin</dd>
+<dt>Nom dans les données du jeu</dt><dd><code>Dewbauchee</code></dd>
+<dt>Types de véhicules</dt><dd>voitures</dd>
+<dt>Logo (page du fichier sur le wiki)</dt><dd><a href="https://gta.fandom.com/wiki/File:Dewbauchee-GTAO-Logo.png">Dewbauchee-GTAO-Logo.png</a></dd>
+</dl>
 
 ## Modèles
 
@@ -29,22 +29,22 @@ Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de
 
 Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
 
-| Image | Display name | Model name | Hash | DLC | Class |
-|---|---|---|---|---|---|
-| <img src="https://docs.fivem.net/vehicles/champion.webp" alt="Champion" width="160" loading="lazy"> | [Champion](../catalogue/super.md#champion) | `champion` | `3379732821` | The Contract (build 2545) | [Super](../catalogue/super.md) |
-| <img src="https://docs.fivem.net/vehicles/exemplar.webp" alt="Exemplar" width="160" loading="lazy"> | [Exemplar](../catalogue/coupes.md#exemplar) | `exemplar` | `4289813342` | Base game | [Coupes](../catalogue/coupes.md) |
-| <img src="https://docs.fivem.net/vehicles/jb700.webp" alt="JB 700" width="160" loading="lazy"> | [JB 700](../catalogue/sports-classics.md#jb700) | `jb700` | `1051415893` | Base game | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/jb7002.webp" alt="JB 700W" width="160" loading="lazy"> | [JB 700W](../catalogue/sports-classics.md#jb7002) | `jb7002` | `394110044` | The Diamond Casino Heist (build 2060) | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/massacro.webp" alt="Massacro" width="160" loading="lazy"> | [Massacro](../catalogue/sports.md#massacro) | `massacro` | `4152024626` | The High Life | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/massacro2.webp" alt="Massacro (Racecar)" width="160" loading="lazy"> | [Massacro (Racecar)](../catalogue/sports.md#massacro2) | `massacro2` | `3663206819` | Festive Surprise 2014 | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/rapidgt.webp" alt="Rapid GT" width="160" loading="lazy"> | [Rapid GT](../catalogue/sports.md#rapidgt) | `rapidgt` | `2360515092` | Base game | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/rapidgt2.webp" alt="Rapid GT" width="160" loading="lazy"> | [Rapid GT](../catalogue/sports.md#rapidgt2) | `rapidgt2` | `1737773231` | Base game | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/rapidgt3.webp" alt="Rapid GT Classic" width="160" loading="lazy"> | [Rapid GT Classic](../catalogue/sports-classics.md#rapidgt3) | `rapidgt3` | `2049897956` | Smuggler's Run | [Sports Classics](../catalogue/sports-classics.md) |
-| <img src="https://docs.fivem.net/vehicles/rapidgt4.webp" alt="Rapid GT X" width="160" loading="lazy"> | [Rapid GT X](../catalogue/sports.md#rapidgt4) | `rapidgt4` | `1761301369` | Money Fronts (build 3570) | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/seven70.webp" alt="Seven-70" width="160" loading="lazy"> | [Seven-70](../catalogue/sports.md#seven70) | `seven70` | `2537130571` | Further Adventures in Finance and Felony | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/specter.webp" alt="Specter" width="160" loading="lazy"> | [Specter](../catalogue/sports.md#specter) | `specter` | `1886268224` | Import/Export | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/specter2.webp" alt="Specter Custom" width="160" loading="lazy"> | [Specter Custom](../catalogue/sports.md#specter2) | `specter2` | `1074745671` | Import/Export | [Sports](../catalogue/sports.md) |
-| <img src="https://docs.fivem.net/vehicles/vagner.webp" alt="Vagner" width="160" loading="lazy"> | [Vagner](../catalogue/super.md#vagner) | `vagner` | `1939284556` | Gunrunning | [Super](../catalogue/super.md) |
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/champion.webp" alt="Champion" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#champion">Champion</a><dl class="vfields"><dt>Model name</dt><dd><code>champion</code></dd><dt>Hash</dt><dd><code>3379732821</code></dd><dt>DLC</dt><dd>The Contract (build 2545)</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/exemplar.webp" alt="Exemplar" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/coupes.html#exemplar">Exemplar</a><dl class="vfields"><dt>Model name</dt><dd><code>exemplar</code></dd><dt>Hash</dt><dd><code>4289813342</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/coupes.html">Coupes</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/jb700.webp" alt="JB 700" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#jb700">JB 700</a><dl class="vfields"><dt>Model name</dt><dd><code>jb700</code></dd><dt>Hash</dt><dd><code>1051415893</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/jb7002.webp" alt="JB 700W" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#jb7002">JB 700W</a><dl class="vfields"><dt>Model name</dt><dd><code>jb7002</code></dd><dt>Hash</dt><dd><code>394110044</code></dd><dt>DLC</dt><dd>The Diamond Casino Heist (build 2060)</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/massacro.webp" alt="Massacro" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#massacro">Massacro</a><dl class="vfields"><dt>Model name</dt><dd><code>massacro</code></dd><dt>Hash</dt><dd><code>4152024626</code></dd><dt>DLC</dt><dd>The High Life</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/massacro2.webp" alt="Massacro (Racecar)" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#massacro2">Massacro (Racecar)</a><dl class="vfields"><dt>Model name</dt><dd><code>massacro2</code></dd><dt>Hash</dt><dd><code>3663206819</code></dd><dt>DLC</dt><dd>Festive Surprise 2014</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/rapidgt.webp" alt="Rapid GT" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#rapidgt">Rapid GT</a><dl class="vfields"><dt>Model name</dt><dd><code>rapidgt</code></dd><dt>Hash</dt><dd><code>2360515092</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/rapidgt2.webp" alt="Rapid GT" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#rapidgt2">Rapid GT</a><dl class="vfields"><dt>Model name</dt><dd><code>rapidgt2</code></dd><dt>Hash</dt><dd><code>1737773231</code></dd><dt>DLC</dt><dd>Base game</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/rapidgt3.webp" alt="Rapid GT Classic" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports-classics.html#rapidgt3">Rapid GT Classic</a><dl class="vfields"><dt>Model name</dt><dd><code>rapidgt3</code></dd><dt>Hash</dt><dd><code>2049897956</code></dd><dt>DLC</dt><dd>Smuggler's Run</dd><dt>Class</dt><dd><a href="../catalogue/sports-classics.html">Sports Classics</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/rapidgt4.webp" alt="Rapid GT X" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#rapidgt4">Rapid GT X</a><dl class="vfields"><dt>Model name</dt><dd><code>rapidgt4</code></dd><dt>Hash</dt><dd><code>1761301369</code></dd><dt>DLC</dt><dd>Money Fronts (build 3570)</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/seven70.webp" alt="Seven-70" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#seven70">Seven-70</a><dl class="vfields"><dt>Model name</dt><dd><code>seven70</code></dd><dt>Hash</dt><dd><code>2537130571</code></dd><dt>DLC</dt><dd>Further Adventures in Finance and Felony</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/specter.webp" alt="Specter" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#specter">Specter</a><dl class="vfields"><dt>Model name</dt><dd><code>specter</code></dd><dt>Hash</dt><dd><code>1886268224</code></dd><dt>DLC</dt><dd>Import/Export</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/specter2.webp" alt="Specter Custom" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/sports.html#specter2">Specter Custom</a><dl class="vfields"><dt>Model name</dt><dd><code>specter2</code></dd><dt>Hash</dt><dd><code>1074745671</code></dd><dt>DLC</dt><dd>Import/Export</dd><dt>Class</dt><dd><a href="../catalogue/sports.html">Sports</a></dd></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/vagner.webp" alt="Vagner" width="160" height="90" loading="lazy"></span><div class="vbody"><a class="vname" href="../catalogue/super.html#vagner">Vagner</a><dl class="vfields"><dt>Model name</dt><dd><code>vagner</code></dd><dt>Hash</dt><dd><code>1939284556</code></dd><dt>DLC</dt><dd>Gunrunning</dd><dt>Class</dt><dd><a href="../catalogue/super.html">Super</a></dd></dl></div></div>
+</div>
 
 ## Notes
 
