@@ -1,0 +1,61 @@
+---
+title: Accueil
+nav_order: 1
+permalink: /
+---
+
+# GTA Docs (DisDev)
+
+Base de connaissances du studio DisDev sur l'univers Grand Theft Auto. Elle se remplit au fur et à mesure des besoins des scripts : quand on cherche une info sur le jeu, on la range ici pour la retrouver la prochaine fois.
+
+> **Non-affiliation.** Ce dépôt n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires. On n'y stocke aucun fichier du jeu, aucune image de Rockstar ni du wiki : seulement des faits et des liens.
+
+## Organisation
+
+```
+gta-docs/
+├── README.md                  ce fichier (accueil du site)
+├── _config.yml                réglages du site GitHub Pages
+├── tools/check-links.js       vérification des liens et du menu
+└── gta-v/                     GTA V et GTA Online
+    ├── README.md              index
+    ├── vehicules/             classes de véhicules
+    │   └── marques/           toutes les marques (tableau + une page par marque)
+    ├── lieux/                 lieux, intérieurs, coordonnées
+    ├── armes/                 armes et fabricants d'armes
+    ├── personnages/           personnages et PNJ
+    ├── entreprises-et-marques/  marques fictives hors véhicules (boissons, magasins, banques…)
+    ├── missions-et-braquages/   missions, braquages, activités
+    └── natives-et-donnees/    natives, listes de données du jeu, sources techniques
+```
+
+Un autre jeu (GTA IV, GTA VI…) aura son propre dossier à côté de `gta-v/` s'il en faut un.
+
+## Ajouter une page
+
+1. Choisir le dossier de la catégorie (en créer un seulement si aucune ne convient, avec son `README.md`, et l'ajouter à l'index `gta-v/README.md`).
+2. Nom de fichier en minuscules, sans accent ni espace : `mon-sujet.md`.
+3. En tête du fichier, le bloc qui place la page dans le menu du site :
+   ```yaml
+   ---
+   title: Mon sujet
+   parent: Lieux          # titre de la page de la catégorie
+   grand_parent: GTA V    # seulement si la catégorie est elle-même sous une autre page
+   ---
+   ```
+4. Une phrase qui dit ce qu'on y trouve, puis le contenu. Mettre le lien de la page dans le `README.md` du dossier (liens relatifs vers les fichiers `.md` : ils marchent sur GitHub et sur le site).
+5. Vérifier : `node tools/check-links.js` (liens et menu), puis un commit par sujet, message en anglais.
+
+## Site web
+
+Le dépôt est prêt pour GitHub Pages : Jekyll avec le thème [Just the Docs](https://just-the-docs.com/) (`_config.yml`), menu latéral qui suit les dossiers, recherche intégrée. Les `README.md` servent de page d'accueil de chaque dossier (`permalink` dans leur en-tête). Aperçu local, si Ruby est installé : `bundle install` puis `bundle exec jekyll serve`.
+
+## Règles des sources
+
+- **Des faits, dans nos mots.** Noms, chiffres, coordonnées, listes : oui. Jamais de long texte copié depuis le wiki ou un autre site.
+- **Toujours la source** : un lien et la **date de consultation** (AAAA-MM-JJ) pour chaque info.
+- **Aucune image** de Rockstar ou du wiki dans le dépôt : un lien vers la page du fichier suffit.
+- **Rien d'inventé.** Si une info n'est pas sûre, l'écrire (« à vérifier en jeu »).
+- Sources habituelles : [GTA Wiki (Fandom)](https://gta.fandom.com/) (via son API `https://gta.fandom.com/api.php`), les données du jeu, la documentation Cfx.re et les natives.
+
+Les textes sont en français, les noms du jeu restent en anglais.

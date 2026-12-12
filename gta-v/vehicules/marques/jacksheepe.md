@@ -1,0 +1,27 @@
+---
+title: "Jack Sheepe"
+parent: Marques de véhicules
+grand_parent: Véhicules
+---
+
+# Jack Sheepe
+
+Fabricant de matériel agricole (tondeuse, tracteur).
+
+| | |
+|---|---|
+| Page du wiki | [Jack Sheepe](https://gta.fandom.com/wiki/Jack_Sheepe) |
+| Jeux (selon le wiki) | GTA V, GTA Online |
+| Inspiration réelle (selon le wiki) | John Deere |
+| Nom dans les données du jeu | — (aucun modèle ne porte cette marque) |
+| Types de véhicules | — |
+| Logo (page du fichier sur le wiki) | — |
+| Image de clé DisDev (slug) | — |
+
+## Modèles
+
+Aucun modèle ne porte cette marque dans les données du jeu. Le wiki lui rattache : Fieldmaster, Mower ([catégorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Jack_Sheepe)).
+
+## Notes
+
+- Source consultée le 2026-12-12.
