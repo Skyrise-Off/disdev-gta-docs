@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [1.0.0] - 2026-12-12
 
 ### Added
+- Purple accent in both themes (one token set per theme, AA contrast): links, active menu item, buttons, focus ring, card hover, toggles, back-to-top.
+- `npm run build` rebuilds every page and runs the checks; build tools split into small modules (tools/build/lib, tools/build/sections).
 - Picture lightbox: click a vehicle, weapon, heist picture or logo to open it larger with its name, key fields (copy buttons) and source credit; Esc, click outside or the close button to close, arrow keys to browse the page.
 - Fast page changes: one small search index per language loaded on first use of the search box (was one 8 MB index parsed on every page), leaf pages (brands, classes, heists, manufacturers) reached through cards and breadcrumbs instead of the sidebar, deferred interface script, prefetch on hover, card artworks under 100 KB.
 - Credits, sources and compliance sections in the README, THIRD-PARTY-NOTICES (Tabler Icons MIT notice, brand glyphs, Rockstar material), fan-made non-commercial disclaimer in the site footer.

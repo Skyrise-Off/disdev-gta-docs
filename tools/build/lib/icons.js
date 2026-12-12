@@ -1,0 +1,24 @@
+// Page icons (assets/images/icons.svg: Tabler Icons, MIT) and the card url -> icon lookup.
+const { LANGS, CLASS_SLUG } = require('./data.js');
+
+// ---------- icons (assets/images/icons.svg: Tabler Icons, MIT) ----------
+const CLASS_ICON = ['car', 'car', 'car-suv', 'car', 'car', 'car', 'car', 'car', 'motorbike', 'car-4wd', 'bulldozer', 'tractor', 'truck-delivery', 'bike', 'sailboat', 'helicopter', 'plane', 'bus', 'ambulance', 'tank', 'truck', 'train', 'steering-wheel'];
+const WEAPON_ICON = { melee: 'sword', pistols: 'crosshair', smgs: 'bolt', 'assault-rifles': 'target', shotguns: 'circle-dot', 'sniper-rifles': 'focus-2', 'machine-guns': 'dots', heavy: 'rocket', thrown: 'bomb', misc: 'tool' };
+const ICONS = {
+  'index.md': 'home', 'gta-v/index.md': 'device-gamepad-2', 'gta-v/vehicles/index.md': 'car', 'gta-v/vehicles/catalogue/index.md': 'layout-grid',
+  'gta-v/vehicles/brands/index.md': 'tag', 'gta-v/vehicles/brands/table.md': 'list-details', 'gta-v/vehicles/classes.md': 'list-details',
+  'gta-v/weapons/index.md': 'crosshair', 'gta-v/weapons/manufacturers/index.md': 'building-factory-2', 'gta-v/weapons/components.md': 'puzzle',
+  'gta-v/places/index.md': 'map-pin', 'gta-v/characters/index.md': 'users', 'gta-v/companies-and-brands/index.md': 'building-store',
+  'gta-v/heists/index.md': 'moneybag', 'gta-v/missions/index.md': 'flag', 'gta-v/natives-and-data/index.md': 'code',
+};
+CLASS_SLUG.forEach((c, i) => { ICONS[`gta-v/vehicles/catalogue/${c}.md`] = CLASS_ICON[i]; });
+for (const [c, ic] of Object.entries(WEAPON_ICON)) ICONS[`gta-v/weapons/${c}.md`] = ic;
+// card url (site path, any language) -> icon of the page it opens
+const iconForUrl = u => {
+  let p = u.split('#')[0];
+  for (const l of LANGS.slice(1)) if (p === '/' + l || p.startsWith('/' + l + '/')) p = p.slice(l.length + 1);
+  p = p.replace(/^\//, '');
+  return ICONS[p.endsWith('/') || p === '' ? p + 'index.md' : p.replace(/\.html$/, '.md')];
+};
+
+module.exports = { CLASS_ICON, WEAPON_ICON, ICONS, iconForUrl };

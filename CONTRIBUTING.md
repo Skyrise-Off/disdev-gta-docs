@@ -25,7 +25,7 @@ Most pages are generated. Do not edit a page whose front matter has `generated: 
 |---|---|
 | Facts | `tools/build/data/*.json` |
 | Texts per language | `tools/build/i18n/<code>.js`, `tools/build/i18n/cards.js`, `tools/build/i18n/heists/<code>.json` |
-| Page layout | `tools/build/build.js`, `tools/build/heists.js` |
+| Page layout | `tools/build/sections/*.js`, shared pieces in `tools/build/lib/` |
 | Styles, theme overrides | `_sass/custom/`, `_includes/` |
 
 ## Build and check
@@ -33,8 +33,7 @@ Most pages are generated. Do not edit a page whose front matter has `generated: 
 You need [Node.js](https://nodejs.org) 18 or later. From the repository root:
 
 ```bash
-node tools/build/build.js     # regenerates every page in every language
-node tools/check-links.js     # links, anchors, cards, menus, every page in every language
+npm run build                 # regenerates every page in every language, then checks links, anchors, cards, menus
 ```
 
 The check must end with `0 problem(s)`. Then commit with a short English message and open a pull request.

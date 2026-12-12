@@ -216,3 +216,13 @@ html.lb-open, html.lb-open body { overflow: hidden; }
   .lb-next { left: auto; right: 10px; }
   .lb-close { z-index: 1; }
 }
+
+// ---------- accent: one purple token set per theme (_sass/color_schemes/{dark,light}.scss) ----------
+.site-nav .nav-list-link.active, .site-nav .nav-list-link:hover { color: $link-color; }
+.main-content a:not([class]):focus-visible, .site-nav a:focus-visible, .search-input:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.search-input:focus { box-shadow: inset 0 -2px 0 $link-color; }
+::selection { background: rgba($dd-accent-strong, 0.35); }
+@media (hover: hover) { .theme-toggle:hover { border-color: $link-color; color: $link-color; } }
+.to-top { border-color: $dd-accent-strong; background: $dd-accent-strong; color: #fff; }
+@media (hover: hover) { .to-top:hover { background: darken($dd-accent-strong, 6%); } }
+.lb-btn:focus-visible, .lb-zoomable:focus-visible { outline-color: $link-color; }

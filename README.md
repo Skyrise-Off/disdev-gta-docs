@@ -58,20 +58,27 @@ Built with Jekyll and the [Just the Docs](https://just-the-docs.com/) theme on G
 
 ```
 gta-docs/
-├── index.md, gta-v/        English site (default language)
-├── languages/<code>/       other languages (fr, de, pt-br…), same paths; public URL /<code>/…
-├── _includes/cards.html    card grid used by every navigation page
-├── _includes/…             language switcher and per-language navigation
-├── _sass/custom/           cards, logo frames, catalogue grids
-├── assets/images/cards/    category illustrations (AI-generated, see below)
-└── tools/
-    ├── build/              build.js, data/*.json (facts), i18n/<lang>.js (texts)
-    └── check-links.js      checks links, anchors, cards, menus and languages
+├── index.md, gta-v/            English site (default language)
+├── languages/<code>/           the 13 other languages, same paths; public URL /<code>/…
+├── _includes/                  cards.html (card grid), language switcher, per-language navigation, theme overrides
+├── _sass/                      custom/custom.scss (cards, logos, lightbox…), color_schemes/ (purple accent per theme)
+├── assets/js/                  gtadocs.js (copy, theme, lightbox, prefetch), search-<lang>.json, theme script override
+├── assets/images/              cards/ (AI illustrations, CC0), brand/ (site logo), icons.svg (Tabler, MIT)
+├── tools/
+│   ├── build/build.js          entry point: runs every section for every language
+│   ├── build/lib/              data.js (facts, constants, indexes), html.js (cards, logos), icons.js, writer.js (pages, search)
+│   ├── build/sections/         home.js, vehicles.js, weapons.js, heists.js, uitexts.js
+│   ├── build/data/             facts (*.json)
+│   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), heists/<lang>.json
+│   ├── build/templates/        search-data.json (per-language search index template)
+│   └── check-links.js          links, anchors, cards, menus, every page in every language
+├── CHANGELOG.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, THIRD-PARTY-NOTICES.md, LICENSE
+└── package.json                npm run build = build + check (no dependencies)
 ```
 
 ## Add a page
 
-1. **Generated sections** (vehicles, brands, weapons) come from `tools/build/data/*.json` and `tools/build/i18n/<lang>.js`. Change the data or the texts, then run `node tools/build/build.js`. Pages marked `generated: true` are overwritten by the build; other pages are never touched.
+1. **Generated sections** (vehicles, brands, weapons) come from `tools/build/data/*.json` and `tools/build/i18n/<lang>.js`. Change the data or the texts, then run `npm run build` (build + checks). Pages marked `generated: true` are overwritten by the build; other pages are never touched.
 2. **A hand-written page** goes in the folder of its category, with a lower-case English file name (`my-topic.md`) and this header:
    ```yaml
    ---

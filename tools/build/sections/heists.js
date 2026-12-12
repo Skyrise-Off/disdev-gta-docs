@@ -3,10 +3,10 @@
 // Heist, mission, place and approach names stay in English in every language.
 const fs = require('fs'), path = require('path');
 
-const heists = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'heists.json'), 'utf8'));
+const heists = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'heists.json'), 'utf8'));
 const texts = lang => {
-  const file = path.join(__dirname, 'i18n', 'heists', `${lang}.json`);
-  const en = JSON.parse(fs.readFileSync(path.join(__dirname, 'i18n', 'heists', 'en.json'), 'utf8'));
+  const file = path.join(__dirname, '..', 'i18n', 'heists', `${lang}.json`);
+  const en = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'i18n', 'heists', 'en.json'), 'utf8'));
   if (!fs.existsSync(file)) return en;
   const t = JSON.parse(fs.readFileSync(file, 'utf8'));
   return { ui: { ...en.ui, ...t.ui }, summaries: { ...en.summaries, ...t.summaries } };
