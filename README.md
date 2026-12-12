@@ -2,11 +2,18 @@
 title: Accueil
 nav_order: 1
 permalink: /
+cards:
+  - title: GTA V
+    url: /gta-v/
+    image: https://docs.fivem.net/peds/player_one.webp
+    text: GTA V et GTA Online
 ---
 
 # GTA Docs
 
 Base de connaissances sur l'univers Grand Theft Auto. Elle se remplit au fur et à mesure : quand on cherche une info sur le jeu, on la range ici pour la retrouver la prochaine fois.
+
+{% include cards.html items=page.cards %}
 
 > **Non-affiliation.** Ce dépôt n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires. On n'y stocke aucun fichier du jeu, aucune image n'est copiée ici : seulement des faits et des liens.
 
@@ -18,6 +25,9 @@ Base de connaissances sur l'univers Grand Theft Auto. Elle se remplit au fur et 
 gta-docs/
 ├── README.md                  ce fichier (accueil du site)
 ├── _config.yml                réglages du site GitHub Pages
+├── _includes/cards.html       grille de cartes de navigation
+├── _data/                     listes de cartes (marques, classes…)
+├── _sass/custom/custom.scss   style des cartes et du catalogue
 ├── tools/check-links.js       vérification des liens et du menu
 └── gta-v/                     GTA V et GTA Online
     ├── README.md              index
@@ -52,7 +62,20 @@ Un autre jeu (GTA IV, GTA VI…) aura son propre dossier à côté de `gta-v/` s
    - chaque nom de **marque** renvoie à sa page : `[Truffade](gta-v/vehicules/marques/truffade.md)` ;
    - chaque **modèle** cité renvoie à sa fiche du catalogue, l'ancre est le nom de spawn : `[Adder](gta-v/vehicules/catalogue/super.md#adder)` ;
    - même logique pour les futures catégories (lieu, arme, personnage… : une page ou une ancre par élément, et on la lie à chaque mention).
-6. Vérifier : `node tools/check-links.js` (liens, ancres et menu), puis un commit par sujet, message en anglais.
+6. **Navigation par cartes, à chaque niveau** : une page qui mène à d'autres pages affiche une grille de cartes (image, titre, petit texte, compteur), pas un tableau. Les tableaux restent pour les vraies données, dans les pages finales.
+   - Liste courte : la mettre dans l'en-tête de la page, puis `{% raw %}{% include cards.html items=page.cards %}{% endraw %}` dans le texte :
+     ```yaml
+     cards:
+       - title: Véhicules
+         url: /gta-v/vehicules/          # adresse du site (permalink ou chemin .html)
+         image: https://docs.fivem.net/vehicles/adder.webp   # image liée, jamais copiée
+         fit: cover                      # cover (photo), logo (fond blanc) ou icon (fond sombre)
+         text: Catalogue, marques, classes
+         badge: 921 véhicules            # facultatif
+     ```
+   - Liste longue ou générée : un fichier `_data/<nom>.yml` avec les mêmes champs, puis `{% raw %}{% include cards.html items=site.data.<nom> size="small" %}{% endraw %}`.
+   - Sans image adaptée : `emoji: <caractère>` à la place de `image`.
+7. Vérifier : `node tools/check-links.js` (liens, ancres et menu), puis un commit par sujet, message en anglais.
 
 ## Site web
 

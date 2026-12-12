@@ -3,20 +3,44 @@ title: GTA V
 nav_order: 2
 has_children: true
 permalink: /gta-v/
+cards:
+  - title: Véhicules
+    url: /gta-v/vehicules/
+    image: https://docs.fivem.net/vehicles/adder.webp
+    text: Catalogue, marques, classes
+  - title: Lieux
+    url: /gta-v/lieux/
+    image: https://docs.fivem.net/blips/radar_safehouse.png
+    fit: icon
+    text: Lieux, intérieurs, coordonnées
+  - title: Armes
+    url: /gta-v/armes/
+    image: https://docs.fivem.net/weapons/WEAPON_CARBINERIFLE.png
+    fit: logo
+    text: Armes et fabricants
+  - title: Personnages
+    url: /gta-v/personnages/
+    image: https://docs.fivem.net/peds/player_zero.webp
+    text: Personnages et PNJ
+  - title: Entreprises et marques
+    url: /gta-v/entreprises-et-marques/
+    image: https://docs.fivem.net/blips/radar_business.png
+    fit: icon
+    text: Marques fictives hors véhicules
+  - title: Missions et braquages
+    url: /gta-v/missions-et-braquages/
+    image: https://docs.fivem.net/blips/radar_heist.png
+    fit: icon
+    text: Missions, braquages, activités
+  - title: Natives et données
+    url: /gta-v/natives-et-donnees/
+    image: https://docs.fivem.net/blips/radar_laptop.png
+    fit: icon
+    text: Natives et listes de données du jeu
 ---
 
 # GTA V et GTA Online
 
-Index des catégories.
+Choisir une catégorie.
 
-| Dossier | Contenu | État |
-|---|---|---|
-| [vehicules/](vehicules/README.md) | Classes de véhicules | Classes |
-| [vehicules/catalogue/](vehicules/catalogue/README.md) | Tous les véhicules avec image, par classe | 921 véhicules |
-| [vehicules/marques/](vehicules/marques/README.md) | Toutes les marques de véhicules, une page par marque avec ses modèles | 65 marques GTA V + autres jeux |
-| [lieux/](lieux/README.md) | Lieux, intérieurs, coordonnées | À remplir |
-| [armes/](armes/README.md) | Armes et fabricants d'armes | À remplir |
-| [personnages/](personnages/README.md) | Personnages et PNJ | À remplir |
-| [entreprises-et-marques/](entreprises-et-marques/README.md) | Marques fictives hors véhicules | À remplir |
-| [missions-et-braquages/](missions-et-braquages/README.md) | Missions, braquages, activités | À remplir |
-| [natives-et-donnees/](natives-et-donnees/README.md) | Natives, listes de données du jeu | Sources publiques |
+{% include cards.html items=page.cards %}

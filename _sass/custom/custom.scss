@@ -7,3 +7,24 @@
 .vcard code { align-self: flex-start; }
 .vnopic { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; color: $grey-dk-000; background: $grey-lt-000; }
 .vnomake { color: $grey-dk-000; }
+
+// Navigation cards (_includes/cards.html)
+.dd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; margin: 1.5rem 0 2rem; }
+.dd-cards--small { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.dd-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid $border-color; border-radius: 12px; background: $body-background-color; color: $body-text-color; text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; }
+.dd-card:hover, .dd-card:focus-visible { transform: translateY(-3px); border-color: $link-color; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12); text-decoration: none; }
+.dd-card:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.dd-card-media { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; background: linear-gradient(180deg, #f6f7fb, #e8eaf2); }
+.dd-card-media img { width: 100%; height: 100%; object-fit: contain; }
+.dd-card-media--cover img { object-fit: cover; }
+.dd-card-media--logo { background: #fff; }
+.dd-card-media--logo img { width: 72%; height: 72%; }
+.dd-card-media--icon { background: linear-gradient(180deg, #2b3245, #1b2030); }
+.dd-card-media--icon img { width: 34%; height: auto; }
+.dd-card-emoji { font-size: 2.6rem; font-weight: 700; color: $grey-dk-000; }
+.dd-card-body { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px 12px; }
+.dd-card-title { font-weight: 600; font-size: 1rem; color: $link-color; }
+.dd-cards--small .dd-card-title { font-size: 0.9rem; }
+.dd-card-text { font-size: 0.8rem; color: $grey-dk-000; }
+.dd-card-badge { align-self: flex-start; margin-top: 4px; padding: 1px 8px; border-radius: 999px; font-size: 0.7rem; background: $grey-lt-100; color: $grey-dk-200; }
+@media (prefers-reduced-motion: reduce) { .dd-card { transition: none; } .dd-card:hover { transform: none; } }

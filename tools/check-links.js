@@ -54,5 +54,13 @@ for (const p of pages) {
     if (!target) fail(rel, `broken HTML link ${href}`); else checkAnchor(rel, target, anchor, href);
   }
 }
+// card urls (front matter cards: and _data/*.yml) must be site pages
+const cardSources = pages.map(p => [meta[p].rel, (fs.readFileSync(p, 'utf8').replace(/\r\n/g, '\n').match(/^---\n([\s\S]*?)\n---\n/) || ['', ''])[1]]);
+const dataDir = path.join(root, '_data');
+if (fs.existsSync(dataDir)) for (const f of fs.readdirSync(dataDir)) cardSources.push(['_data/' + f, fs.readFileSync(path.join(dataDir, f), 'utf8')]);
+let cards = 0;
+for (const [rel, text] of cardSources)
+  for (const [, u] of text.matchAll(/^\s*-?\s*url:\s*"?([^"\s]+)"?/gm)) { cards++; if (!byUrl[u]) fail(rel, `card url not found ${u}`); }
+console.log(`${cards} card links checked`);
 console.log(`${pages.length} pages, ${errors} problem(s)`);
 process.exit(errors ? 1 : 0);

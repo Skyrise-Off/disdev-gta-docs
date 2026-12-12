@@ -1,5 +1,7 @@
 # GitHub Pages site (Jekyll + Just the Docs theme)
 title: GTA Docs
+baseurl: /gta-docs
+url: https://skyrise-off.github.io
 description: Base de connaissances sur l'univers GTA (faits et liens, non affilié à Rockstar Games).
 lang: fr
 remote_theme: just-the-docs/just-the-docs@v0.12.0
