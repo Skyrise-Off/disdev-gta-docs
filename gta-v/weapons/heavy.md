@@ -8,6 +8,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Heavy weapons
 
 12 weapon(s), in alphabetical order. Each card shows the display name, hash, model, DLC, game group and the manufacturer when the GTA Wiki names one. Back to [weapons](index.md) · [manufacturers](manufacturers/index.md).

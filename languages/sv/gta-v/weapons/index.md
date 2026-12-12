@@ -81,6 +81,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Vapen
 
 Alla 113 vapen i spelet, per kategori, och deras tillverkare.

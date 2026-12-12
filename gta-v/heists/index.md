@@ -22,6 +22,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Heists
 
 Every heist of GTA V story mode and GTA Online, with its setups, crew and approaches. Heist names, mission names, places and approaches stay in English, as in the game.

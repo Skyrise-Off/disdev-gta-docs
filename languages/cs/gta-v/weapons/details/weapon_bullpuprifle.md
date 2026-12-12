@@ -9,6 +9,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Bullpup Rifle
 
 <div class="weapon-head">

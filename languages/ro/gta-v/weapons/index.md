@@ -81,6 +81,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Arme
 
 Toate cele 113 arme ale jocului, pe categorii, și producătorii lor.

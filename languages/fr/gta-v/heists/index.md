@@ -23,6 +23,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Braquages
 
 Tous les braquages du mode histoire de GTA V et de GTA Online, avec leurs préparatifs, leur équipe et leurs approches. Les noms des braquages, des missions, des lieux et des approches restent en anglais, comme dans le jeu.

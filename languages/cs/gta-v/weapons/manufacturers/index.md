@@ -11,6 +11,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Výrobci zbraní
 
 Výrobci zbraní z GTA V a GTA Online uvedení na GTA Wiki, s jejich zbraněmi.

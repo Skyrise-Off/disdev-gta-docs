@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Vom Feuer
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/VomFeuer-GTAO-TextLogo.png/revision/latest?cb=20210827091432" alt="Logo Vom Feuer" style="--logo-w: 78%" loading="lazy" decoding="async"></span>

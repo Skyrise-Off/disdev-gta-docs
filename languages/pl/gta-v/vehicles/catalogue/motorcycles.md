@@ -10,6 +10,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Motorcycles
 
 Klasa gry nr 8: liczba pojazdów: 59, w kolejności alfabetycznej. Powrót do [katalogu](index.md) · [wszystkie marki](../brands/index.md).

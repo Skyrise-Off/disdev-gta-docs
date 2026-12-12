@@ -8,6 +8,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # JoBuilt
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/JoBuilt-GTAO-Logo.png/revision/latest?cb=20200517173318" alt="Logo JoBuilt" style="--logo-w: 54%" loading="lazy" decoding="async"></span>

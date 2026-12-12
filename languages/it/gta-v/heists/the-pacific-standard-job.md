@@ -9,6 +9,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # The Pacific Standard Job
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">

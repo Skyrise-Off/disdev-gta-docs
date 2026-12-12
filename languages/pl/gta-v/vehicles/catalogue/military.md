@@ -10,6 +10,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Military
 
 Klasa gry nr 19: liczba pojazdów: 17, w kolejności alfabetycznej. Powrót do [katalogu](index.md) · [wszystkie marki](../brands/index.md).

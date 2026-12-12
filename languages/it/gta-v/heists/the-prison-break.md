@@ -9,6 +9,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # The Prison Break
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254" alt="The Prison Break" width="1200" height="675" loading="lazy">

@@ -9,6 +9,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Egyéb
 
 6 fegyver, ábécérendben. Minden kártya mutatja a megjelenített nevet, a hasht, a modellt, a DLC-t, a játékbeli csoportot és a gyártót, ha a GTA Wiki megnevez egyet. Vissza a [fegyverekhez](index.md) · [gyártók](manufacturers/index.md).

@@ -8,6 +8,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Emperor
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/16/Emperor-GTAO-Logo.png/revision/latest?cb=20200419073336" alt="Logo Emperor" style="--logo-w: 38%" loading="lazy" decoding="async"></span>

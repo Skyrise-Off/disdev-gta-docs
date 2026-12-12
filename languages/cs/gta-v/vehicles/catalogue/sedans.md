@@ -10,6 +10,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Sedans
 
 Herní třída č. 1: 47 vozidel, v abecedním pořadí. Zpět na [katalog](index.md) · [všechny značky](../brands/index.md).

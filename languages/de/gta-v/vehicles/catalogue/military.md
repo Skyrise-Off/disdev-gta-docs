@@ -10,6 +10,8 @@ lang: "de"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Military
 
 Spielklasse #19: 17 Fahrzeug(e), alphabetisch sortiert. Zurück zum [Katalog](index.md) · [alle Marken](../brands/index.md).

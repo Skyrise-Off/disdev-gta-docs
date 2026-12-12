@@ -10,6 +10,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Open Wheel
 
 Herní třída č. 22: 4 vozidla, v abecedním pořadí. Zpět na [katalog](index.md) · [všechny značky](../brands/index.md).

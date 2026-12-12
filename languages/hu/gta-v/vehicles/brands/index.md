@@ -454,6 +454,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Járműmárkák
 
 A GTA univerzum összes járműmárkája, amely a [GTA Wiki „Vehicle manufacturers” kategóriájában](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), annak [listaoldalán](https://gta.fandom.com/wiki/Vehicle_Manufacturers) és a játék adataiban szerepel.

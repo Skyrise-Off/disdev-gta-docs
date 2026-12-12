@@ -8,6 +8,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Principe
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/7/77/Principe-GTAO-Logo.png/revision/latest?cb=20200418181722" alt="Logo Principe" style="--logo-w: 85%" loading="lazy" decoding="async"></span>

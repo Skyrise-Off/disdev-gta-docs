@@ -150,6 +150,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Araç kataloğu
 
 Oyunun 921 aracının tamamı, her sınıf için bir sayfa. Her araçta resmi, görünen adı, model adı, hash’i, DLC’si ve markası yer alır.

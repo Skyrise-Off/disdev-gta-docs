@@ -9,6 +9,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # All components
 
 The 455 weapon components of the game, by type, with the weapons that accept each one.

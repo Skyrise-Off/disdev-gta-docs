@@ -10,6 +10,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Sports Classics
 
 Oyun sınıfı #5: 54 araç, alfabetik sırayla. [Kataloğa](index.md) · [tüm markalara](../brands/index.md) geri dön.

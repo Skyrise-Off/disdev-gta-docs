@@ -9,6 +9,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Clase de vehicule
 
 Numere returnate de nativa `GET_VEHICLE_CLASS`. Fiecare clasă deschide pagina sa din catalog. Numărătorile provin din lista de vehicule a jocului.

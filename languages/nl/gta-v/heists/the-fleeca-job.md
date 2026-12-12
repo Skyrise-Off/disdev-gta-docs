@@ -9,6 +9,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # The Fleeca Job
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">

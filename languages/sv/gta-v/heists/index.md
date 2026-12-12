@@ -23,6 +23,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Kupper
 
 Varje kupp i storyläget i GTA V och i GTA Online, med förberedelser, team och tillvägagångssätt. Namn på kupper, uppdrag, platser och tillvägagångssätt står kvar på engelska, som i spelet.

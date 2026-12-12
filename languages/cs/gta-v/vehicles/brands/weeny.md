@@ -8,6 +8,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Weeny
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/3b/Weeny-GTAO-Logo.png/revision/latest?cb=20200419072057" alt="Logo Weeny" style="--logo-w: 53%" loading="lazy" decoding="async"></span>

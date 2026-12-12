@@ -10,6 +10,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Muscle
 
 #4 játékosztály: 96 jármű, ábécérendben. Vissza a [katalógushoz](index.md) · [összes márka](../brands/index.md).

@@ -8,6 +8,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Blitz Play
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">

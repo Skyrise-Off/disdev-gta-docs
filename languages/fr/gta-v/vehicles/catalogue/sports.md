@@ -10,6 +10,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Sports
 
 Classe n° 6 du jeu : 123 véhicule(s), par ordre alphabétique. Retour au [catalogue](index.md) · [toutes les marques](../brands/index.md).

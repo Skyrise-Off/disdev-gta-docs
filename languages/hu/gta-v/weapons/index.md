@@ -81,6 +81,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Fegyverek
 
 A játék összes fegyvere (113) kategóriánként, és gyártóik.

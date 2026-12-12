@@ -8,6 +8,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Native-ok és adatok
 
 Nyilvános műszaki források a GTA V-ről (native-ok, modellisták, animációk, hangok…).

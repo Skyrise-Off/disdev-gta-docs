@@ -23,6 +23,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Napady
 
 Wszystkie napady z trybu fabularnego GTA V i z GTA Online, z przygotowaniami, ekipą i sposobami wykonania. Nazwy napadów, misji, miejsc i sposobów wykonania pozostają po angielsku, tak jak w grze.

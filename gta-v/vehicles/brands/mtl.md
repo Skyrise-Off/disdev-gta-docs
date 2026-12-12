@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # MTL
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/6f/Logo-IV-MTL.png/revision/latest?cb=20220518142213" alt="Logo MTL" style="--logo-w: 53%" loading="lazy" decoding="async"></span>

@@ -454,6 +454,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Mărci de vehicule
 
 Toate mărcile de vehicule din universul GTA găsite în [categoria „Vehicle manufacturers” de pe GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), în [pagina sa de listă](https://gta.fandom.com/wiki/Vehicle_Manufacturers) și în datele jocului.

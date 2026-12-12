@@ -10,6 +10,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Alle komponenter
 
 Spillets 455 våbenkomponenter, efter type, med de våben der tager dem.

@@ -16,6 +16,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # GTA Docs
 
 En kunskapsbas om Grand Theft Auto-universumet som fylls på efter hand: när vi slår upp något om spelet sparar vi det här för att hitta det nästa gång.

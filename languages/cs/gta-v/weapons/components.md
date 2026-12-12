@@ -10,6 +10,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Všechny součásti
 
 Součásti zbraní ve hře podle typu (455), se zbraněmi, které je přijímají.

@@ -10,6 +10,8 @@ lang: "pt-br"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # SUVs
 
 Classe #2 do jogo: 49 veículo(s), em ordem alfabética. Voltar para o [catálogo](index.md) · [todas as marcas](../brands/index.md).

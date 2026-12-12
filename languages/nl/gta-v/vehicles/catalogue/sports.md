@@ -10,6 +10,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Sports
 
 Gameklasse #6: 123 voertuig(en), in alfabetische volgorde. Terug naar de [catalogus](index.md) · [alle merken](../brands/index.md).

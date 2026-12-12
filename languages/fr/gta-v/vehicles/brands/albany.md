@@ -8,6 +8,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Albany
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/d1/Albany-GTAO-TextLogo.png/revision/latest?cb=20210827091242" alt="Logo Albany" style="--logo-w: 85%" loading="lazy" decoding="async"></span>

@@ -8,6 +8,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Obey
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/38/Obey-Logo-Badge-GTAO.png/revision/latest?cb=20181212073804" alt="Logo Obey" style="--logo-w: 52%" loading="lazy" decoding="async"></span>

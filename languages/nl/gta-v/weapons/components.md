@@ -10,6 +10,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Alle onderdelen
 
 De 455 wapenonderdelen van het spel, per type, met de wapens die ze accepteren.

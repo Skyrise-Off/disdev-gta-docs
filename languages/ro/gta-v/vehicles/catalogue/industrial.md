@@ -10,6 +10,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Industrial
 
 Clasa de joc nr. 10: 12 vehicule, în ordine alfabetică. Înapoi la [catalog](index.md) · [toate mărcile](../brands/index.md).

@@ -8,6 +8,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Stanley
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/69/Logo-stanley.png/revision/latest?cb=20150314235816" alt="Logo Stanley" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

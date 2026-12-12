@@ -9,6 +9,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Classi di veicoli
 
 Numeri restituiti dalla native `GET_VEHICLE_CLASS`. Ogni classe apre la sua pagina del catalogo. I conteggi provengono dalla lista dei veicoli del gioco.

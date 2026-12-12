@@ -9,6 +9,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # The Bureau Raid
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/TheBureauRaid-GTAV-Thumbnail.jpg/revision/latest?cb=20140715185250" alt="The Bureau Raid" width="1200" height="675" loading="lazy">

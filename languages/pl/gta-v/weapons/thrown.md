@@ -9,6 +9,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Broń miotana
 
 Liczba broni: 11, w kolejności alfabetycznej. Każda karta pokazuje wyświetlaną nazwę, hash, model, DLC, grupę w grze i producenta, jeśli GTA Wiki go podaje. Powrót do [broni](index.md) · [producenci](manufacturers/index.md).

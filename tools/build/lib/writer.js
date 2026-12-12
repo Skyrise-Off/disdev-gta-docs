@@ -20,7 +20,9 @@ function page(lang, rel, front, body) {
     return `${k}: ${typeof v === 'string' ? JSON.stringify(v) : v}`;
   }).join('\n');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, `---\n${fm}\n---\n\n${body.trim()}\n`);
+  // Phones: theme switch and language menu at the top of the page, as in DisDev Item Images (the header tools are hidden there).
+  const tools = '<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>';
+  fs.writeFileSync(file, `---\n${fm}\n---\n\n${tools}\n\n${body.trim()}\n`);
   written++;
 }
 const link = (lang, p) => (lang === LANGS[0] ? '' : '/' + lang) + p; // site path for card urls

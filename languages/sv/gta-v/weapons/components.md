@@ -10,6 +10,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Alla komponenter
 
 Spelets 455 vapenkomponenter, per typ, med vapnen som tar emot dem.

@@ -9,6 +9,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Heavy Shotgun
 
 <div class="weapon-head">

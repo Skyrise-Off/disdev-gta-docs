@@ -9,6 +9,8 @@ lang: "pt-br"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Arremessáveis
 
 11 arma(s), em ordem alfabética. Cada cartão mostra o nome exibido, hash, modelo, DLC, grupo do jogo e o fabricante quando a GTA Wiki cita um. Voltar para [armas](index.md) · [fabricantes](manufacturers/index.md).

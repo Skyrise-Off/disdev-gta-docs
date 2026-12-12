@@ -8,6 +8,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Liberty City Cycles (LCC)
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/Logo2-IV-LCC.png/revision/latest?cb=20130616145923" alt="Logo Liberty City Cycles (LCC)" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

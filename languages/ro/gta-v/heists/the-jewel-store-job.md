@@ -9,6 +9,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # The Jewel Store Job
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/49/TheJewelStoreJob-GTAV-Montage.jpg/revision/latest?cb=20140405121255" alt="The Jewel Store Job" width="1200" height="675" loading="lazy">

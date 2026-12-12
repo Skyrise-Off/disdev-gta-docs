@@ -8,6 +8,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Fathom
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/ae/Fathom-GTAO-Logo.png/revision/latest?cb=20181211201002" alt="Logo Fathom" style="--logo-w: 52%" loading="lazy" decoding="async"></span>

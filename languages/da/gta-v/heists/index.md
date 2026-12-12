@@ -23,6 +23,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Kup
 
 Alle kup i historietilstanden i GTA V og i GTA Online, med forberedelser, hold og fremgangsmåder. Navne på kup, missioner, steder og fremgangsmåder forbliver på engelsk, som i spillet.

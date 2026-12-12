@@ -9,6 +9,8 @@ lang: "de"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # The Bogdan Problem
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/c/c8/TheBogdanProblem-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Bogdan Problem" width="1200" height="675" loading="lazy">

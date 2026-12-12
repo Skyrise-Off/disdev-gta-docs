@@ -9,6 +9,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Contracts (Auto Shop Robbery Contracts)
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641" alt="Contracts (Auto Shop Robbery Contracts)" width="1200" height="675" loading="lazy">

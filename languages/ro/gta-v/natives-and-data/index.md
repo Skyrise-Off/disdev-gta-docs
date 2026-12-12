@@ -8,6 +8,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Native și date
 
 Surse tehnice publice despre GTA V (native, liste de modele, animații, sunete…).

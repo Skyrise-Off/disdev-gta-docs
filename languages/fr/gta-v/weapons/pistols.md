@@ -9,6 +9,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Pistolets
 
 21 arme(s), par ordre alphabétique. Chaque fiche donne le nom affiché, le hash, le modèle, le DLC, le groupe du jeu et le fabricant quand le GTA Wiki en cite un. Retour aux [armes](index.md) · [fabricants](manufacturers/index.md).

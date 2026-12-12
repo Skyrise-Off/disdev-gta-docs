@@ -10,6 +10,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Commercial
 
 Classe di gioco #20: 24 veicolo/i, in ordine alfabetico. Torna al [catalogo](index.md) · [tutte le marche](../brands/index.md).

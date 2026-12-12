@@ -10,6 +10,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Muscle
 
 Clasa de joc nr. 4: 96 de vehicule, în ordine alfabetică. Înapoi la [catalog](index.md) · [toate mărcile](../brands/index.md).

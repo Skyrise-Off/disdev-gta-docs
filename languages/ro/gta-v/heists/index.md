@@ -23,6 +23,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Jafuri
 
 Toate jafurile din modul poveste al GTA V și din GTA Online, cu pregătirile, echipa și abordările lor. Numele jafurilor, ale misiunilor, ale locurilor și ale abordărilor rămân în engleză, ca în joc.

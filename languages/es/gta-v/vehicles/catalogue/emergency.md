@@ -10,6 +10,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Emergency
 
 Clase del juego #18: 34 vehículo(s), en orden alfabético. Volver al [catálogo](index.md) · [todas las marcas](../brands/index.md).

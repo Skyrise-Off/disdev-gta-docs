@@ -10,6 +10,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Wszystkie komponenty
 
 Komponenty broni w grze według typu (455), z broniami, które je przyjmują.

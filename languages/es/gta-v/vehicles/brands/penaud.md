@@ -8,6 +8,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Penaud
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/1f/Penaud-GTAO-Logo.png/revision/latest?cb=20230613180036" alt="Logo Penaud" style="--logo-w: 50%" loading="lazy" decoding="async"></span>

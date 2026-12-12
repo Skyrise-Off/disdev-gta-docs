@@ -10,6 +10,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Helicopters
 
 Klasa gry nr 15: liczba pojazdów: 31, w kolejności alfabetycznej. Powrót do [katalogu](index.md) · [wszystkie marki](../brands/index.md).

@@ -11,6 +11,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Wapenfabrikanten
 
 Wapenfabrikanten van GTA V en GTA Online die de GTA Wiki noemt, met hun wapens.

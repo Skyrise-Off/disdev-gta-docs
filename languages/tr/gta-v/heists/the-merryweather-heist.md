@@ -9,6 +9,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # The Merryweather Heist
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/42/GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg/revision/latest?cb=20140405122351" alt="The Merryweather Heist" width="1200" height="675" loading="lazy">

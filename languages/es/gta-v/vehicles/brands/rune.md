@@ -8,6 +8,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # RUNE
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/30/RUNE-GTAO-Logo.png/revision/latest?cb=20200519135031" alt="Logo RUNE" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

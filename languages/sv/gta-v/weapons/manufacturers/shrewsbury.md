@@ -93,6 +93,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Shrewsbury
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/6f/Shrewsbury-GTAO-Logo.png/revision/latest" alt="Logo Shrewsbury" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

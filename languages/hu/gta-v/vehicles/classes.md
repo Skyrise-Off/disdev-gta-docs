@@ -9,6 +9,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Járműosztályok
 
 A `GET_VEHICLE_CLASS` native által visszaadott számok. Minden osztály a saját katalógusoldalára visz. A darabszámok a játék járműlistájából származnak.

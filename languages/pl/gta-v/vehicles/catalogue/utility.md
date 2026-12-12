@@ -10,6 +10,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Utility
 
 Klasa gry nr 11: liczba pojazdów: 52, w kolejności alfabetycznej. Powrót do [katalogu](index.md) · [wszystkie marki](../brands/index.md).

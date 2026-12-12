@@ -8,6 +8,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Nagasaki
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/98/Nagasaki-GTAO-Logo.svg/revision/latest?cb=20200305161334" alt="Logo Nagasaki" style="--logo-w: 70%" loading="lazy" decoding="async"></span>

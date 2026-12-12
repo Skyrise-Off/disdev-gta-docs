@@ -11,6 +11,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Silah üreticileri
 
 GTA Wiki’nin adını verdiği GTA V ve GTA Online silah üreticileri ve silahları.

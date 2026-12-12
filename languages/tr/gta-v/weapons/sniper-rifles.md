@@ -9,6 +9,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Keskin nişancı tüfekleri
 
 7 silah, alfabetik sırayla. Her kartta görünen ad, hash, model, DLC, oyundaki grup ve GTA Wiki bir üretici adı veriyorsa üretici yer alır. [Silahlara](index.md) · [üreticilere](manufacturers/index.md) geri dön.

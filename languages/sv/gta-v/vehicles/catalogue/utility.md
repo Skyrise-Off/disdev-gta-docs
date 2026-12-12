@@ -10,6 +10,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Utility
 
 Spelklass nr 11: 52 fordon, i alfabetisk ordning. Tillbaka till [katalogen](index.md) · [alla märken](../brands/index.md).

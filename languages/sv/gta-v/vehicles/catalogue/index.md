@@ -150,6 +150,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Fordonskatalog
 
 Alla 921 fordon i spelet, en sida per klass. Varje fordon visar bild, visningsnamn, modellnamn, hash, DLC och märke.

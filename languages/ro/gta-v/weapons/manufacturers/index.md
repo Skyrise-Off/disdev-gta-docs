@@ -11,6 +11,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Producători de arme
 
 Producătorii de arme din GTA V și GTA Online numiți de GTA Wiki, cu armele lor.

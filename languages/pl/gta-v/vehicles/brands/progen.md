@@ -8,6 +8,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Progen
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/9b/Progen-GTAO-Logo.png/revision/latest?cb=20200418161843" alt="Logo Progen" style="--logo-w: 50%" loading="lazy" decoding="async"></span>

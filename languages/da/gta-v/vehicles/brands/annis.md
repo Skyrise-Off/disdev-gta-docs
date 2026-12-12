@@ -8,6 +8,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Annis
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/3c/Annis-Logo-GTAO.png/revision/latest?cb=20181211200139" alt="Logo Annis" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

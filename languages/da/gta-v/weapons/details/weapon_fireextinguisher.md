@@ -9,6 +9,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Fire Extinguisher
 
 <div class="weapon-head">

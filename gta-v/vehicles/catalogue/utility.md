@@ -9,6 +9,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Utility
 
 Game class #11: 52 vehicle(s), in alphabetical order. Back to the [catalogue](index.md) · [all brands](../brands/index.md).

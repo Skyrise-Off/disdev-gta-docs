@@ -11,6 +11,8 @@ lang: "pt-br"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Fabricantes de armas
 
 Fabricantes de armas de GTA V e GTA Online citados pela GTA Wiki, com suas armas.

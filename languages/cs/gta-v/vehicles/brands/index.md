@@ -454,6 +454,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Značky vozidel
 
 Všechny značky vozidel ze světa GTA nalezené v [kategorii „Vehicle manufacturers“ na GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), na její [stránce se seznamem](https://gta.fandom.com/wiki/Vehicle_Manufacturers) a v herních datech.

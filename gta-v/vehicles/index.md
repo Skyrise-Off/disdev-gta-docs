@@ -29,6 +29,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Vehicles
 
 {% include cards.html items=page.cards %}

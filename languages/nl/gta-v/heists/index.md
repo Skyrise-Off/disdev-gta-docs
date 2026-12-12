@@ -23,6 +23,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Overvallen
 
 Alle overvallen uit de verhaalmodus van GTA V en uit GTA Online, met hun voorbereidingen, crew en aanpakken. Namen van overvallen, missies, locaties en aanpakken blijven in het Engels, zoals in het spel.

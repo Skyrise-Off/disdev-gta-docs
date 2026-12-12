@@ -150,6 +150,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Voertuigcatalogus
 
 Alle 921 voertuigen van de game, één pagina per klasse. Elk voertuig toont afbeelding, weergavenaam, modelnaam, hash, DLC en merk.

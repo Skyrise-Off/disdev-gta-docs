@@ -11,6 +11,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Fegyvergyártók
 
 A GTA Wiki által megnevezett GTA V és GTA Online fegyvergyártók, fegyvereikkel.

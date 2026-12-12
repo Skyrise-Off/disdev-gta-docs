@@ -16,6 +16,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # GTA Docs
 
 Grand Theft Auto evreni üzerine, ilerledikçe doldurulan bir bilgi bankası: oyunla ilgili bir şey araştırdığımızda, bir dahaki sefere bulmak için buraya kaydediyoruz.

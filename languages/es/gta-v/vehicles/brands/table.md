@@ -9,6 +9,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Tabla de marcas
 
 Las 65 marcas de GTA V y GTA Online en una tabla. *Inspiración real* = inspiración principal según la [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Tipos* = a partir de las clases de los modelos. Volver a las [marcas](index.md). Consultado el 2026-12-12.

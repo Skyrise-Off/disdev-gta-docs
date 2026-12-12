@@ -10,6 +10,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Motorcycles
 
 Clase del juego #8: 59 vehículo(s), en orden alfabético. Volver al [catálogo](index.md) · [todas las marcas](../brands/index.md).

@@ -10,6 +10,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Modo historia de GTA V
 
 <div class="vgrid">

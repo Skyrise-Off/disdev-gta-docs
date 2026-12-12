@@ -9,6 +9,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Maskingeværer
 
 5 våben, i alfabetisk rækkefølge. Hvert kort viser visningsnavn, hash, model, DLC, spilgruppe og producenten, når GTA Wiki nævner en. Tilbage til [våben](index.md) · [producenter](manufacturers/index.md).

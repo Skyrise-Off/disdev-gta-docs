@@ -8,6 +8,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Brute
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/3c/Brute-Preview-GTAO-Logo.png/revision/latest?cb=20180802001707" alt="Logo Brute" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

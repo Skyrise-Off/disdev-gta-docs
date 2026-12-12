@@ -8,6 +8,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Eberhard
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/Eberhard-GTAO-LogoOnWhite.png/revision/latest?cb=20241210132905" alt="Logo Eberhard" style="--logo-w: 54%" loading="lazy" decoding="async"></span>

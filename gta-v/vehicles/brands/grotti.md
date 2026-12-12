@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Grotti
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/35/Grotti-GTAV-Logo.png/revision/latest?cb=20181212075006" alt="Logo Grotti" style="--logo-w: 31%" loading="lazy" decoding="async"></span>

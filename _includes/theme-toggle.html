@@ -1,0 +1,3 @@
+{%- comment -%} Dark / light switch (assets/js/gtadocs.js). The icon shows the theme you switch to. Same markup as DisDev Item Images. {%- endcomment -%}
+{%- assign i18n = site.data.i18n[page.lang] -%}
+<button type="button" class="theme-toggle" aria-label="{{ i18n.toLight }}" title="{{ i18n.toLight }}" data-to-light="{{ i18n.toLight }}" data-to-dark="{{ i18n.toDark }}"><svg class="icon theme-icon-sun" aria-hidden="true"><use href="{{ '/assets/images/icons.svg' | relative_url }}#sun"></use></svg><svg class="icon theme-icon-moon" aria-hidden="true"><use href="{{ '/assets/images/icons.svg' | relative_url }}#moon"></use></svg></button>

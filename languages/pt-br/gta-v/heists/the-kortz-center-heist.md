@@ -9,6 +9,8 @@ lang: "pt-br"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # The Kortz Center Heist
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">

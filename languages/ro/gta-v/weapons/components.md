@@ -10,6 +10,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Toate componentele
 
 Componentele de arme din joc (455), pe tipuri, cu armele care le acceptă.

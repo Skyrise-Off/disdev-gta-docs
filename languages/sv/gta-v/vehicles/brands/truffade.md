@@ -8,6 +8,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Truffade
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/48/Truffade-Logo-GTAO.png/revision/latest?cb=20181211210150" alt="Logo Truffade" style="--logo-w: 53%" loading="lazy" decoding="async"></span>

@@ -9,6 +9,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Tabelul mărcilor
 
 Cele 65 de mărci din GTA V și GTA Online într-un singur tabel. *Inspirație reală* = inspirația principală conform [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Tipuri* = după clasele modelelor. Înapoi la [mărci](index.md). Consultat la 2026-12-12.

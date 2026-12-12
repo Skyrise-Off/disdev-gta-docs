@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Bollokan
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b7/Bollokan-GTAO-Logo.png/revision/latest?cb=20181211202513" alt="Logo Bollokan" style="--logo-w: 45%" loading="lazy" decoding="async"></span>

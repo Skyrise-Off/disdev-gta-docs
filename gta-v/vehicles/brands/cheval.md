@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Cheval
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/Cheval-Logo-Badge-GTAO.png/revision/latest?cb=20181211210651" alt="Logo Cheval" style="--logo-w: 42%" loading="lazy" decoding="async"></span>

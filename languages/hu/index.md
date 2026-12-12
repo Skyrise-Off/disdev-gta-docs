@@ -16,6 +16,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # GTA Docs
 
 Tudásbázis a Grand Theft Auto univerzumról, menet közben bővítve: amikor utánanézünk valaminek a játékkal kapcsolatban, ide tesszük, hogy legközelebb megtaláljuk.

@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Dundreary
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/9d/Dundreary-GTAO-Logo.png/revision/latest?cb=20200815145011" alt="Logo Dundreary" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

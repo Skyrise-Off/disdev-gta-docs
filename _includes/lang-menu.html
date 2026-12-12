@@ -1,0 +1,21 @@
+{%- comment -%}
+Language menu: a compact dropdown (no JavaScript) linking to the same page in every language of site.languages.
+The first language lives at the site root, the others under /<code>/ with the same paths.
+{%- endcomment -%}
+{%- assign default_lang = site.languages.first.code -%}
+{%- assign page_path = page.url -%}
+{%- assign current = site.languages.first -%}
+{%- for lang in site.languages -%}{%- if lang.code == page.lang -%}{%- assign current = lang -%}{%- endif -%}{%- endfor -%}
+{%- if page.lang and page.lang != default_lang -%}
+  {%- assign lang_root = '/' | append: page.lang -%}
+  {%- assign page_path = page.url | remove_first: lang_root -%}
+{%- endif -%}
+<details class="lang-menu{% if include.inline %} lang-menu--inline{% endif %}">
+  <summary aria-label="{{ site.data.i18n[page.lang].language | default: 'Language' }}: {{ current.name }}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0 0c2.2-2.4 3.3-5.4 3.3-9S14.2 5.4 12 3m0 18c-2.2-2.4-3.3-5.4-3.3-9S9.8 5.4 12 3M3.5 9h17M3.5 15h17"/></svg><span>{{ current.name }}</span></summary>
+  <ul class="lang-menu-list" lang="">
+  {%- for lang in site.languages -%}
+    {%- if lang.code == default_lang -%}{%- assign lang_url = page_path -%}{%- else -%}{%- assign lang_url = '/' | append: lang.code | append: page_path -%}{%- endif -%}
+    <li><a href="{{ lang_url | relative_url }}" hreflang="{{ lang.code }}" lang="{{ lang.code }}"{% if lang.code == page.lang %} aria-current="true"{% endif %}>{{ lang.name }}</a></li>
+  {%- endfor -%}
+  </ul>
+</details>

@@ -8,6 +8,8 @@ lang: "pt-br"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Coil
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/3f/Coil-GTAO-Logo.png/revision/latest?cb=20240514201608" alt="Logo Coil" style="--logo-w: 53%" loading="lazy" decoding="async"></span>

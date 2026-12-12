@@ -1,64 +1,54 @@
-// ---------- Shared surface values ----------
-$dd-radius: 12px;
-$dd-radius-inner: 8px;
-$dd-shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 1px 1px rgba(0, 0, 0, 0.04);
-$dd-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.10), 0 10px 24px rgba(0, 0, 0, 0.18);
-// The same file is compiled for the dark (default) and light themes: values follow the theme colours.
-$dd-dark: lightness($body-background-color) < 50%;
-$dd-media-bg: if($dd-dark, linear-gradient(180deg, #3a3d48, #2c2f38), linear-gradient(180deg, #f7f8fb, #eceef4));
-$dd-panel-bg: rgba($body-text-color, 0.06);
-$dd-line: rgba($body-text-color, 0.1);
-$dd-muted: if($dd-dark, #a3a7b3, #5c5962);
+// GTA Docs on top of Just the Docs. Same tokens, header, footer, cards, lightbox and back-to-top as DisDev Item Images
+// (item-images/_sass/custom/custom.scss): keep the shared blocks marked "shared" identical in both sites.
+// Compiled once per colour scheme (dd-dark = default, dd-light = switch in the header). Text pairs meet WCAG AA in both.
+// Surfaces: radius 16 outside, 8 inside with an 8 px inset (16 = 8 + 8). One soft shadow for raised cards.
 
-// ---------- Navigation cards (_includes/cards.html) ----------
-// Every card of a row has the same height (grid stretch + flex column), the media area is always 16:9,
-// the badge sits at the bottom so badges line up across a row.
-.dd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; margin: 1.5rem 0 2rem; }
-.dd-cards--small { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
-.dd-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid $border-color; border-radius: $dd-radius; background: $body-background-color; color: $body-text-color; text-decoration: none; box-shadow: $dd-shadow; transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; -webkit-tap-highlight-color: transparent; }
-@media (hover: hover) {
-  .dd-card:hover { transform: translateY(-2px); border-color: $link-color; box-shadow: $dd-shadow-hover; text-decoration: none; }
-}
-.dd-card:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; text-decoration: none; }
-.dd-card-media { position: relative; flex: none; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; background: $dd-media-bg; }
+// ---- Tokens (shared) ----
+$dd-light: variable-exists(color-scheme) and $color-scheme == light;
+$dd-surface: if($dd-light, #ffffff, #23252f);
+$dd-surface-hover: if($dd-light, #f6f6fa, #292c38);
+$dd-edge: if($dd-light, rgba(0, 0, 0, 0.1), rgba(255, 255, 255, 0.08));
+$dd-edge-strong: if($dd-light, rgba(0, 0, 0, 0.22), rgba(255, 255, 255, 0.22));
+$dd-strong: if($dd-light, #1f1e24, #ffffff);
+$dd-muted: if($dd-light, #5c5962, #e6e1e8);
+$dd-soft: if($dd-light, rgba(0, 0, 0, 0.05), rgba(255, 255, 255, 0.06));
+$dd-media: if($dd-light, radial-gradient(circle at 50% 42%, #f4f5f9 0%, #e3e5ec 70%, #d9dce5 100%), radial-gradient(circle at 50% 42%, #454b5e 0%, #2a2e3b 62%, #20232d 100%));
+$dd-shadow: if($dd-light, (0 1px 2px rgba(0, 0, 0, 0.06), 0 4px 14px rgba(0, 0, 0, 0.06)), (0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.22)));
+$dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba(0, 0, 0, 0.12)), (0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 32px rgba(0, 0, 0, 0.35)));
+
+// ---- Navigation cards (_includes/cards.html; shared look) ----
+.dd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: 16px; margin: 1.5rem 0 2rem; }
+.dd-cards--small { grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 12px; }
+.dd-card { display: flex; flex-direction: column; padding: 8px; border: 1px solid $dd-edge; border-radius: 16px; background: $dd-surface; box-shadow: $dd-shadow; color: $body-text-color; text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, background-color 0.15s ease; -webkit-tap-highlight-color: transparent; }
+.dd-card:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.dd-card-media { position: relative; flex: none; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; background: $dd-media; }
 .dd-card-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .dd-card-media--cover img { object-fit: cover; object-position: center 35%; }
-.dd-card-media--contain img { inset: 8% 8%; width: 84%; height: 84%; }
-.dd-card-media--icon { background: linear-gradient(180deg, #2b3245, #1b2030); }
+.dd-card-media--contain img { inset: 8% 8%; width: 84%; height: 84%; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); }
 .dd-card-media--icon img { inset: 22% 0; height: 56%; }
 .dd-card-emoji { font-size: 2.6rem; font-weight: 700; color: $dd-muted; }
-.dd-card-body { flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 14px; }
-.dd-card-title { font-weight: 600; font-size: 1rem; line-height: 1.3; color: $link-color; text-wrap: balance; }
-.dd-cards--small .dd-card-body { padding: 10px 12px 12px; }
+.dd-card-body { flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 10px 6px 6px; }
+.dd-card-title { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 1rem; line-height: 1.3; color: $dd-strong; }
 .dd-cards--small .dd-card-title { font-size: 0.9rem; }
-.dd-card-text { font-size: 0.8rem; line-height: 1.45; color: $dd-muted; }
-.dd-card-badge { align-self: flex-start; margin-top: auto; padding: 2px 8px; border-radius: 999px; font-size: 0.7rem; background: $dd-panel-bg; color: $body-text-color; }
-@media (prefers-reduced-motion: reduce) { .dd-card { transition: none; } .dd-card:hover { transform: none; } }
+.dd-card-text { font-size: 0.8rem; line-height: 1.4; color: $dd-muted; }
+.dd-card-badge { align-self: flex-start; margin-top: auto; padding: 2px 8px; border-radius: 999px; font-size: 0.7rem; background: $dd-soft; color: $body-text-color; }
+@media (hover: hover) {
+  .dd-card:hover { transform: translateY(-2px); border-color: rgba($link-color, 0.6); background: $dd-surface-hover; box-shadow: $dd-shadow-hover; text-decoration: none; }
+  .dd-card:hover .dd-card-title { color: $link-color; }
+}
 
-// Banner image at the top of a section page
-.dd-banner { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0.5rem 0 1.25rem; border-radius: $dd-radius; object-fit: cover; box-shadow: $dd-shadow; }
-
-// ---------- Logo frame: one class for every logo (cards, brand pages, tables) ----------
-// Every logo sits centred in the same 16:9 frame. Its width (--logo-w) is computed by the build from
-// the logo's own ratio so that wide text logos and square badges cover the same visual area.
-.dd-logo { position: relative; display: inline-flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; background: #fff; vertical-align: middle; }
-.dd-logo img, .dd-card-media.dd-logo img { position: static; inset: auto; width: var(--logo-w, 50%); height: auto; max-width: 86%; max-height: 72%; object-fit: contain; }
-.dd-card-media.dd-logo { display: flex; border-bottom: 1px solid $border-color; }
-.dd-logo--dark, .dd-card-media.dd-logo--dark { background: radial-gradient(ellipse at center, #2a2f3d, #12141b 75%); border-bottom-color: transparent; }
-.dd-logo--lg { width: 280px; max-width: 100%; border: 1px solid $border-color; border-radius: $dd-radius; }
-.dd-logo--sm { width: 96px; border: 1px solid $border-color; border-radius: 6px; }
-
-// ---------- Catalogue cards (vehicles and weapons) ----------
-// 3 per row on desktop, 2 on tablet, 1 on phones (horizontal card: picture left, fields right).
-.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 16px; margin: 1rem 0 1.5rem; }
-.vcard { display: flex; flex-direction: column; overflow: hidden; border: 1px solid $border-color; border-radius: $dd-radius; background: $body-background-color; box-shadow: $dd-shadow; scroll-margin-top: 4rem; }
+// ---- Catalogue cards (vehicles, weapons, heists): same surface as the Item Images item cards ----
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(215px, 100%), 1fr)); gap: 16px; margin: 1rem 0 1.5rem; }
+.vcard { display: flex; flex-direction: column; min-width: 0; padding: 8px; border: 1px solid $dd-edge; border-radius: 16px; background: $dd-surface; box-shadow: $dd-shadow; scroll-margin-top: 4rem; transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease; }
+.vgrid .vcard { content-visibility: auto; contain-intrinsic-size: auto 330px; }
 .vcard:target { border-color: $link-color; box-shadow: 0 0 0 2px $link-color; }
-.vpic { position: relative; flex: none; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; background: $dd-media-bg; }
-.vpic img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; }
+@media (hover: hover) { .vcard:hover { border-color: rgba($link-color, 0.55); background: $dd-surface-hover; box-shadow: $dd-shadow-hover; } }
+.vpic { position: relative; flex: none; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; background: $dd-media; }
+.vpic img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.35)); transition: transform 0.15s ease; }
+@media (hover: hover) { .vcard:hover .vpic img { transform: scale(1.04); } }
 .vnopic { color: $dd-muted; font-size: 0.8rem; }
-.vbody { flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 14px; min-width: 0; }
-.vcard .vname { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 600; font-size: 0.95rem; line-height: 1.35; color: $body-heading-color; text-decoration: none; }
-.vcard a.vname { color: $body-heading-color; }
+.vbody { flex: 1; display: flex; flex-direction: column; gap: 4px; padding: 10px 6px 6px; min-width: 0; }
+.vcard .vname, .vcard a.vname { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-weight: 600; font-size: 0.95rem; line-height: 1.35; color: $dd-strong; text-decoration: none; }
 @media (hover: hover) { .vcard a.vname:hover { color: $link-color; } }
 .vsub { display: flex; align-items: center; gap: 6px; min-width: 0; font-size: 0.75rem; line-height: 1.3; color: $link-color; text-decoration: none; }
 .vsub img { flex: none; width: auto; height: 14px; max-width: 40px; object-fit: contain; }
@@ -66,10 +56,23 @@ $dd-muted: if($dd-dark, #a3a7b3, #5c5962);
 .vsub--none { color: $dd-muted; }
 @media (hover: hover) { a.vsub:hover { opacity: 0.8; } }
 
+// Banner image at the top of a section page
+.dd-banner { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0.5rem 0 1.25rem; border-radius: 16px; object-fit: cover; box-shadow: $dd-shadow; }
+
+// ---------- Logo frame: one class for every logo (cards, brand pages, tables) ----------
+// Every logo sits centred in the same 16:9 frame. Its width (--logo-w) is computed by the build from
+// the logo's own ratio so that wide text logos and square badges cover the same visual area.
+.dd-logo { position: relative; display: inline-flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; overflow: hidden; background: #fff; vertical-align: middle; }
+.dd-logo img, .dd-card-media.dd-logo img { position: static; inset: auto; width: var(--logo-w, 50%); height: auto; max-width: 86%; max-height: 72%; object-fit: contain; }
+.dd-card-media.dd-logo { display: flex; }
+.dd-logo--dark, .dd-card-media.dd-logo--dark { background: radial-gradient(ellipse at center, #2a2f3d, #12141b 75%); border-bottom-color: transparent; }
+.dd-logo--lg { width: 280px; max-width: 100%; border: 1px solid $dd-edge; border-radius: 16px; }
+.dd-logo--sm { width: 96px; border: 1px solid $dd-edge; border-radius: 6px; }
+
 // Fields: inset panel, fixed label column (aligned across cards), one line per value with ellipsis.
-.main-content dl.vfields { display: block; margin: 8px 0 0; padding: 2px 10px; border-radius: $dd-radius-inner; background: $dd-panel-bg; font-size: 0.75rem; line-height: 1.4; }
+.main-content dl.vfields { display: block; margin: 8px 0 0; padding: 2px 10px; border-radius: 8px; background: $dd-soft; font-size: 0.75rem; line-height: 1.4; }
 .vfields > div { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: center; gap: 8px; min-height: 28px; }
-.vfields > div + div { border-top: 1px solid $dd-line; }
+.vfields > div + div { border-top: 1px solid $dd-edge; }
 .vfields dt, .dd-facts dt { margin: 0; padding: 0; text-align: left; font-weight: 400; color: $dd-muted; }
 .vfields dt::after, .dd-facts dt::after { content: none; }
 .vfields dt { font-size: 0.62rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
@@ -81,11 +84,11 @@ $dd-muted: if($dd-dark, #a3a7b3, #5c5962);
 .vmore { margin-top: auto; padding-top: 10px; font-size: 0.75rem; font-weight: 500; text-decoration: none; }
 @media (hover: hover) { .vmore:hover { opacity: 0.8; } }
 
-// Copy button (script in _includes/head_custom.html)
+// Copy button (assets/js/gtadocs.js)
 .vcopy { position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-left: auto; padding: 0; border: 0; border-radius: 6px; background: none; color: $dd-muted; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-@media (hover: hover) { .vcopy:hover { color: $link-color; background: $dd-panel-bg; } }
+@media (hover: hover) { .vcopy:hover { color: $link-color; background: $dd-soft; } }
 .vcopy:focus-visible { outline: 2px solid $link-color; outline-offset: 1px; }
-.vcopy.is-copied { color: if($dd-dark, #4ade80, #1a7f37); }
+.vcopy.is-copied { color: if($dd-light, #1a7f37, #4ade80); }
 .vcopy.is-copied::after { content: attr(data-done); position: absolute; bottom: calc(100% + 4px); right: 0; padding: 2px 6px; border-radius: 4px; background: #1f2328; color: #fff; font-size: 0.65rem; white-space: nowrap; pointer-events: none; }
 .comp-table td { vertical-align: middle; }
 .comp-table td:nth-child(2), .comp-table td:nth-child(3) { white-space: nowrap; }
@@ -94,143 +97,148 @@ $dd-muted: if($dd-dark, #a3a7b3, #5c5962);
 .muted { color: $dd-muted; }
 .tint-swatch { display: inline-block; width: 14px; height: 14px; margin-right: 8px; border-radius: 4px; vertical-align: -2px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.15); }
 .weapon-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; margin: 1rem 0; }
-.weapon-head .vpic { border-radius: $dd-radius; }
+.weapon-head .vpic { border-radius: 16px; }
 .main-content dl.vfields--page { margin: 0; font-size: 0.85rem; }
 .vfields--page > div { grid-template-columns: 5.5rem minmax(0, 1fr); min-height: 34px; }
 @media (max-width: 599px) { .weapon-head { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 479px) {
-  .vgrid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
-  .vcard { flex-direction: row; align-items: stretch; }
-  .vpic { flex: 0 0 38%; aspect-ratio: auto; min-height: 96px; }
-  .vbody { flex: 1; padding: 10px 12px; }
-}
 
 // Facts list of a brand page (replaces a two-column table with an empty header)
-.main-content dl.dd-facts { margin: 1.25rem 0 1.5rem; padding: 14px 16px; border: 1px solid $border-color; border-radius: $dd-radius; box-shadow: $dd-shadow; font-size: 0.9rem; gap: 8px 20px; }
+.main-content dl.dd-facts { margin: 1.25rem 0 1.5rem; padding: 14px 16px; border: 1px solid $dd-edge; border-radius: 16px; box-shadow: $dd-shadow; font-size: 0.9rem; gap: 8px 20px; }
 @media (max-width: 479px) { .main-content dl.dd-facts { grid-template-columns: minmax(0, 1fr); gap: 2px; } .dd-facts > div + div dt { margin-top: 8px; } }
 
-// ---------- Site title with logo (_includes/title.html) ----------
-.site-title { gap: 10px; }
-.site-logo-img { flex: none; width: 32px; height: 32px; border-radius: 8px; }
-.site-title-text { white-space: nowrap; }
-
-// ---------- Language menu (_includes/header_custom.html) ----------
-.main-header { align-items: center; }
-.lang-menu { position: relative; flex: none; margin: 0 0.75rem; font-size: 0.85rem; }
-.lang-menu summary { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 4px 12px; border: 1px solid $border-color; border-radius: 999px; color: $body-text-color; cursor: pointer; list-style: none; white-space: nowrap; -webkit-tap-highlight-color: transparent; }
-.lang-menu summary::-webkit-details-marker { display: none; }
-.lang-menu summary::after { content: ""; width: 6px; height: 6px; margin-left: 2px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); }
-.lang-menu[open] summary, .lang-menu summary:focus-visible { border-color: $link-color; }
-.lang-menu summary:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
-@media (hover: hover) { .lang-menu summary:hover { border-color: $link-color; } }
-.lang-menu-list { position: absolute; z-index: 100; inset-inline-end: 0; top: calc(100% + 6px); min-width: 200px; max-height: min(70vh, 480px); overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 6px; list-style: none; background: $body-background-color; border: 1px solid $border-color; border-radius: $dd-radius; box-shadow: $dd-shadow-hover; }
-.lang-menu-list li { margin: 0; padding: 0; }
-.lang-menu-list li::before { content: none; }
-.lang-menu-list a { display: block; padding: 7px 10px; border-radius: $dd-radius-inner; color: $body-text-color; text-decoration: none; }
-@media (hover: hover) { .lang-menu-list a:hover { background: $dd-panel-bg; } }
-.lang-menu-list a[aria-current] { font-weight: 600; color: $link-color; background: $dd-panel-bg; }
-@media (max-width: 49.99rem) { .lang-menu { margin: 0.5rem 1rem; align-self: flex-start; } .lang-menu-list { inset-inline-end: auto; inset-inline-start: 0; } }
-
-.dd-footer-links { font-weight: 600; }
-
 // ---------- Heists ----------
-.vpic--cover img { inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.vpic--cover img { inset: 0; width: 100%; height: 100%; object-fit: cover; filter: none; }
 .vfields--wide > div { grid-template-columns: 5.6rem minmax(0, 1fr); }
 
-// ---------- Icons (assets/images/icons.svg) ----------
-.icon { flex: none; width: 1em; height: 1em; vertical-align: -0.125em; }
-.nav-list-link .icon { width: 16px; height: 16px; margin-right: 8px; vertical-align: -3px; opacity: 0.8; }
-.dd-card-title .icon { width: 18px; height: 18px; margin-right: 6px; vertical-align: -3px; }
-.dd-footer-links .icon, .site-footer .icon, .nav-footer .icon { margin-right: 4px; }
-.aux-link { display: inline-flex; align-items: center; gap: 6px; }
-.aux-link .icon { width: 18px; height: 18px; }
-@media (max-width: 49.99rem) { .aux-link-text { display: none; } }
+.comp-table td:last-child { min-width: 18rem; } // weapon lists wrap less on phones (the table scrolls sideways)
 
-// ---------- Theme toggle and back-to-top button ----------
-.theme-toggle, .to-top { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; padding: 0; border: 1px solid $border-color; border-radius: 999px; background: $body-background-color; color: $body-text-color; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.theme-toggle { flex: none; margin-right: 0.5rem; }
-.theme-toggle .icon { width: 18px; height: 18px; }
-html[data-theme="dark"] .theme-toggle .icon:last-child, html[data-theme="light"] .theme-toggle .icon:first-child { display: none; }
-@media (hover: hover) { .theme-toggle:hover, .to-top:hover { border-color: $link-color; color: $link-color; } }
-.theme-toggle:focus-visible, .to-top:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
-.to-top { position: fixed; z-index: 50; right: calc(16px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); width: 44px; height: 44px; box-shadow: $dd-shadow-hover; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s; }
-.to-top .icon { width: 20px; height: 20px; }
-.to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
-@media (prefers-reduced-motion: reduce) { .to-top { transition: none; transform: none; } }
-
-// Live repository stats on the home page
-.dd-stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 1.5rem; }
-.dd-stats img { display: block; height: 20px; width: auto; }
-
-// Brand glyphs keep their permitted colours (GitHub: black/white/grey; Discord: Blurple), never the site accent.
-.icon-brand-github { color: $body-text-color; }
-.icon-brand-discord { color: #5865F2; }
-
-// Icon, brand and control links never show an underline (rest or hover): a soft colour/opacity change and a visible focus ring instead.
-// Underlines stay only on links inside running text.
-.aux-nav a, .site-title, .site-logo, .dd-footer-links a, .dd-stats a, .dd-badges a, .lang-menu a, .lang-menu button, .lang-menu summary,
-.theme-toggle, .to-top, .dd-card, .vcard a, .vsub, .vmore, .vname, .weapon-head a, .site-footer a:has(img), a:has(> img:only-child), a:has(> svg:only-child) {
-  text-decoration: none !important;
-}
-.aux-nav a, .dd-footer-links a, .dd-stats a, .lang-menu a, .vcard a, .weapon-head a { transition: opacity 0.15s ease, color 0.15s ease; }
-@media (hover: hover) {
-  .aux-nav a:hover, .dd-footer-links a:hover, .dd-stats a:hover, .site-title:hover { opacity: 0.8; }
-}
-.aux-nav a:focus-visible, .site-title:focus-visible, .dd-footer-links a:focus-visible, .dd-stats a:focus-visible, .lang-menu a:focus-visible,
-.lang-menu button:focus-visible, .lang-menu summary:focus-visible, .theme-toggle:focus-visible, .to-top:focus-visible, .vcard a:focus-visible, .vcopy:focus-visible, .weapon-head a:focus-visible {
-  outline: 2px solid $link-color; outline-offset: 2px; border-radius: 4px;
-}
-
-// ---------- picture lightbox (assets/js/gtadocs.js) ----------
-// Centered modal on a darkened backdrop, no slide animation; the page behind stays still.
+// ---- Lightbox (shared look): centered, darkened backdrop, fade only, the page behind does not move ----
 .lb-zoomable { cursor: zoom-in; }
-.lb-zoomable:focus-visible { outline: 2px solid $link-color; outline-offset: -2px; }
+.lb-zoomable:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
 html.lb-open, html.lb-open body { overflow: hidden; }
-.lb { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); }
+.lb { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 16px; animation: lightbox-fade 0.12s ease-out; }
 .lb[hidden] { display: none; }
-.lb-backdrop { position: absolute; inset: 0; background: rgba(8, 9, 12, 0.78); }
-.lb-panel { position: relative; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); width: min(980px, 100%); max-height: calc(100vh - 32px); overflow: auto; border: 1px solid $border-color; border-radius: $dd-radius; background: $body-background-color; color: $body-text-color; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45); }
-.lb-media { display: flex; align-items: center; justify-content: center; min-height: 280px; padding: 24px; background: $dd-media-bg; }
-.lb-media img { max-width: 100%; max-height: 60vh; object-fit: contain; }
-.lb-media.is-logo { background: #f4f5f7; }
-.lb-info { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 48px 20px 20px; }
-.lb-title { margin: 0 !important; font-size: 1.15rem !important; line-height: 1.3; color: $body-heading-color; overflow-wrap: anywhere; }
-.lb-sub { font-size: 0.8rem; color: $link-color; }
+.lb-backdrop { position: absolute; inset: 0; background: if($dd-light, rgba(20, 22, 30, 0.6), rgba(5, 6, 10, 0.8)); }
+.lb-panel { position: relative; display: flex; flex-direction: column; width: min(680px, 100%); max-height: calc(100dvh - 32px); overflow: auto; overscroll-behavior: contain; padding: 8px; border: 1px solid $dd-edge; border-radius: 20px; background: $dd-surface; box-shadow: 0 24px 64px rgba(0, 0, 0, if($dd-light, 0.3, 0.55)); }
+.lb-media { position: relative; flex: none; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; max-height: 60dvh; border-radius: 12px; background: radial-gradient(circle at 50% 45%, #9aa0ab 0%, #7d828e 70%, #727782 100%); }
+.lb-media img { width: 84%; height: 84%; object-fit: contain; filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.28)); }
+.lb-media.is-logo { background: #ffffff; }
+.lb-media.is-logo img { width: 60%; height: 60%; filter: none; }
+.lb-btn { display: flex; align-items: center; justify-content: center; padding: 0; border: 0; background: rgba(15, 17, 24, 0.55); color: #fff; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.lb-close { position: absolute; top: 16px; right: 16px; z-index: 1; width: 40px; height: 40px; border-radius: 50%; }
+.lb-prev, .lb-next { position: absolute; top: 50%; width: 44px; height: 44px; margin-top: -22px; border-radius: 50%; }
+.lb-prev { left: 10px; }
+.lb-next { right: 10px; }
+.lb--single .lb-prev, .lb--single .lb-next { display: none; }
+.lb-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (hover: hover) { .lb-btn:hover { background: rgba(15, 17, 24, 0.8); } }
+.lb-info { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 14px 8px 10px; min-width: 0; }
+.main-content .lb-title, .lb-title { margin: 0 !important; padding: 0; color: $dd-strong; font-size: 1rem !important; line-height: 1.3; text-align: center; overflow-wrap: anywhere; }
+.lb-sub { margin-top: -8px; font-size: 0.8rem; color: $link-color; text-align: center; }
 .lb-sub:empty, .lb-credit:empty { display: none; }
-.lb dl.vfields { display: block; margin: 0; padding: 2px 12px; border-radius: $dd-radius-inner; background: $dd-panel-bg; font-size: 0.85rem; line-height: 1.4; }
+.lb-fields { width: 100%; }
+.lb dl.vfields { display: block; margin: 0; padding: 2px 12px; border-radius: 8px; background: $dd-soft; font-size: 0.85rem; line-height: 1.4; }
 .lb .vfields > div { grid-template-columns: 5.6rem minmax(0, 1fr); min-height: 34px; }
 .lb .vfields dd, .lb .vfields .vval { white-space: normal; overflow-wrap: anywhere; }
 .lb .vfields code { font-size: 0.8rem; }
 .lb .vfields a { text-decoration: none; }
-.lb-credit { margin: auto 0 0 !important; font-size: 0.72rem; color: $dd-muted; }
-.lb-btn { position: absolute; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 1px solid $border-color; border-radius: 50%; background: $body-background-color; color: $body-text-color; cursor: pointer; transition: opacity 0.15s ease; }
-@media (hover: hover) { .lb-btn:hover { opacity: 0.8; } }
-.lb-btn:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
-.lb-close { top: 10px; right: 10px; }
-.lb-prev, .lb-next { top: calc(50% - 18px); }
-.lb-prev { left: 10px; }
-.lb-next { left: calc(60% - 46px); }
-.lb--single .lb-prev, .lb--single .lb-next { display: none; }
-@media (max-width: 719px) {
-  .lb-panel { grid-template-columns: 1fr; }
-  .lb-media { min-height: 200px; }
-  .lb-media img { max-height: 40vh; }
-  .lb-info { padding-top: 16px; }
-  .lb-prev, .lb-next { top: 100px; }
-  .lb-next { left: auto; right: 10px; }
-  .lb-close { z-index: 1; }
-}
+.lb-credit { width: 100%; margin: 0 !important; padding-top: 12px; border-top: 1px solid $dd-edge; font-size: 0.75rem; color: $dd-muted; text-align: center; }
+@keyframes lightbox-fade { from { opacity: 0; } to { opacity: 1; } }
 
-// ---------- accent: one purple token set per theme (_sass/color_schemes/{dark,light}.scss) ----------
-.site-nav .nav-list-link.active, .site-nav .nav-list-link:hover { color: $link-color; }
-.main-content a:not([class]):focus-visible, .site-nav a:focus-visible, .search-input:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
-.search-input:focus { box-shadow: inset 0 -2px 0 $link-color; }
-::selection { background: rgba($dd-accent-strong, 0.35); }
-@media (hover: hover) { .theme-toggle:hover { border-color: $link-color; color: $link-color; } }
-.to-top { border-color: $dd-accent-strong; background: $dd-accent-strong; color: #fff; }
-@media (hover: hover) { .to-top:hover { background: darken($dd-accent-strong, 6%); } }
-.lb-btn:focus-visible, .lb-zoomable:focus-visible { outline-color: $link-color; }
+// ---- Logo and site title (shared) ----
+.site-title { display: flex; align-items: center; gap: 10px; }
+.site-logo-img { flex: none; width: 32px; height: 32px; }
+.site-title-text { font-size: 1.05rem; font-weight: 600; line-height: 1.2; white-space: nowrap; }
 
+// ---- Language menu (shared) ----
+.lang-menu { position: relative; align-self: center; }
+.lang-menu summary { display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 0.2em 0.8em; border: 1px solid $dd-edge-strong; border-radius: 999px; color: $link-color; font-size: 0.8rem; white-space: nowrap; cursor: pointer; list-style: none; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary::after { content: ""; width: 6px; height: 6px; margin-left: 2px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.lang-menu summary:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.lang-menu-list { position: absolute; right: 0; z-index: 20; min-width: 190px; max-height: min(420px, 70dvh); overflow: auto; overscroll-behavior: contain; margin: 6px 0 0; padding: 6px; border: 1px solid $dd-edge; border-radius: 12px; background: $dd-surface; box-shadow: $dd-shadow-hover; list-style: none; }
+.lang-menu-list li { margin: 0; padding: 0; }
+.lang-menu-list li::before { content: none; }
+.lang-menu-list a { display: block; padding: 6px 10px; border-radius: 6px; color: $body-text-color; font-size: 0.85rem; text-decoration: none; }
+.lang-menu-list a[aria-current] { background: rgba($link-color, 0.14); color: $dd-strong; font-weight: 600; }
+@media (hover: hover) { .lang-menu-list a:hover { background: $dd-soft; color: $dd-strong; } }
+.inline-tools { display: none; }
+
+// ---- Repository stats on the home page (shields.io badges) ----
+.dd-stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 1.25rem; }
+.dd-stats a { display: inline-flex; border-radius: 4px; }
+.dd-stats img { display: block; height: 20px; width: auto; }
+.dd-stats a:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+
+// ---- Icons (assets/images/icons.svg: Tabler Icons, MIT; Simple Icons, CC0) ----
+.icon { flex: none; width: 16px; height: 16px; vertical-align: -0.15em; }
+.dd-card-title .icon { width: 18px; height: 18px; color: $link-color; }
+// Sidebar: icon in a reserved column, as in Item Images.
+.site-nav .nav-list .nav-list-item > .nav-list-link { position: relative; padding-left: 2.6rem; }
+.site-nav .nav-list .nav-list .nav-list-item > .nav-list-link { padding-left: 2.6rem; }
+.site-nav .nav-list-link > .icon { position: absolute; left: 1.1rem; top: 50%; width: 16px; height: 16px; margin-top: -8px; opacity: 0.85; }
+.breadcrumb-nav-list-item a .icon { width: 14px; height: 14px; margin-right: 5px; }
 // Sidebar: no expander arrow on a section whose children are all reached through cards (nav_exclude).
 .site-nav .nav-list-item:not(:has(> .nav-list > .nav-list-item)) > .nav-list-expander { display: none; }
-.comp-table td:last-child { min-width: 18rem; } // weapon lists wrap less on phones (the table scrolls sideways)
+
+// ---- Header tools (shared): theme switch, language menu, GitHub and Discord ----
+.head-tools { display: flex; align-items: center; gap: 8px; margin-left: auto; padding-right: 1rem; }
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 34px; height: 34px; padding: 0; border: 1px solid $dd-edge-strong; border-radius: 50%; background: transparent; color: $link-color; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.theme-toggle:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.theme-icon-moon, .theme-light .theme-icon-sun { display: none; }
+.theme-light .theme-icon-moon { display: block; }
+.head-link { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 8px; border-radius: 8px; color: $link-color; font-size: 0.8rem; text-decoration: none; white-space: nowrap; }
+// GitHub and Discord marks: unmodified, in their black or white version, next to their names, linking to them only.
+.dd-mark { color: if($dd-light, #000000, #ffffff); }
+.head-link:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+@media (hover: hover) {
+  .theme-toggle:hover { border-color: $link-color; }
+  .head-link:hover { background: $dd-soft; text-decoration: none; }
+}
+
+// ---- Footer and the floating back-to-top button (shared) ----
+.foot-links { display: flex; flex-wrap: wrap; gap: 16px; }
+.foot-links a { display: inline-flex; align-items: center; gap: 6px; }
+.to-top { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 50; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid $dd-edge-strong; border-radius: 50%; background: $dd-surface; box-shadow: $dd-shadow-hover; color: $link-color; cursor: pointer; animation: lightbox-fade 0.15s ease-out; -webkit-tap-highlight-color: transparent; }
+.to-top[hidden], .lightbox-open .to-top { display: none; }
+.to-top .icon { width: 20px; height: 20px; }
+.to-top:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+@media (hover: hover) { .to-top:hover { border-color: $link-color; background: $dd-surface-hover; } }
+
+// ---- Small screens: two columns of navigation cards, visible theme and language switch (shared) ----
+@media (max-width: 49.99rem) {
+  .inline-tools { position: relative; z-index: 5; display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin: 0 0 0.75rem; }
+  .dd-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .dd-card-title { font-size: 0.9rem; }
+  .dd-card-text { font-size: 0.75rem; }
+}
+@media (max-width: 479px) {
+  .vgrid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .vcard { flex-direction: row; align-items: stretch; gap: 8px; }
+  .vpic { flex: 0 0 38%; aspect-ratio: auto; min-height: 96px; }
+  .vbody { flex: 1; padding: 2px 4px 2px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dd-card, .vcard, .vpic img { transition: none; }
+  .dd-card:hover { transform: none; }
+  .vcard:hover .vpic img { transform: none; }
+  .lb, .to-top { animation: none; }
+}
+
+// ---- Accent and focus on theme parts ----
+.site-nav .nav-list-link.active, .site-nav .nav-list-link:hover { color: $link-color; }
+.main-content a:not([class]):focus-visible, .site-nav a:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+::selection { background: rgba($btn-primary-color, 0.35); }
+
+// ---- Icon, brand, badge and button links (shared rule): never underlined; colour or opacity on hover, ring on focus ----
+.head-link, .foot-links a, .dd-stats a, .dd-card, .btn, .lang-menu-list a, .vcard a, .vsub, .vname, .weapon-head a, a:has(> img:only-child),
+.head-link:hover, .foot-links a:hover, .dd-stats a:hover, .dd-card:hover, .btn:hover, .lang-menu-list a:hover, .vcard a:hover {
+  text-decoration: none;
+  background-image: none;
+}
+.foot-links a:focus-visible, .lang-menu-list a:focus-visible, .vcard a:focus-visible, .weapon-head a:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; border-radius: 4px; }
+@media (hover: hover) {
+  .foot-links a:hover { opacity: 0.8; }
+  .dd-stats a:hover { opacity: 0.85; }
+}

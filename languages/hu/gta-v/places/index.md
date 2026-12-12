@@ -8,6 +8,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Helyszínek
 
 A térkép helyszínei, belső terek, scriptekhez hasznos koordináták.

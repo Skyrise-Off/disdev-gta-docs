@@ -9,6 +9,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Fusiles de asalto
 
 14 arma(s), en orden alfabético. Cada tarjeta muestra el nombre visible, hash, modelo, DLC, grupo del juego y el fabricante cuando la GTA Wiki lo nombra. Volver a [armas](index.md) · [fabricantes](manufacturers/index.md).

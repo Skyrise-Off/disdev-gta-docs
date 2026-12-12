@@ -150,6 +150,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Járműkatalógus
 
 A játék összes járműve (921), osztályonként egy oldalon. Minden járműnél látható a kép, a megjelenített név, a modellnév, a hash, a DLC és a márka.

@@ -8,6 +8,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Maibatsu
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b0/Maibatsu-GTAV-Logo.png/revision/latest?cb=20180722191815" alt="Logo Maibatsu" style="--logo-w: 49%" loading="lazy" decoding="async"></span>

@@ -9,6 +9,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Třídy vozidel
 
 Čísla vracená nativem `GET_VEHICLE_CLASS`. Každá třída otevírá svou stránku katalogu. Počty pocházejí ze seznamu vozidel hry.

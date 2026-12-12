@@ -10,6 +10,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Cycles
 
 Clase del juego #13: 9 vehículo(s), en orden alfabético. Volver al [catálogo](index.md) · [todas las marcas](../brands/index.md).

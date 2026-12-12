@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Shitzu
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/49/Logo-IV-Shitzu.png/revision/latest?cb=20181212074216" alt="Logo Shitzu" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

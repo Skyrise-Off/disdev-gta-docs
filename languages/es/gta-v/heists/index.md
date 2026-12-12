@@ -23,6 +23,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Golpes
 
 Todos los golpes del modo historia de GTA V y de GTA Online, con sus preparativos, su equipo y sus enfoques. Los nombres de golpes, misiones, lugares y enfoques se mantienen en inglés, como en el juego.

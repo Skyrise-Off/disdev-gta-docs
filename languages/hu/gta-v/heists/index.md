@@ -23,6 +23,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Rablások
 
 A GTA V történetmódjának és a GTA Online-nak minden rablása, az előkészületekkel, a csapattal és a megközelítésekkel. A rablások, küldetések, helyszínek és megközelítések nevei angolul maradnak, ahogy a játékban.

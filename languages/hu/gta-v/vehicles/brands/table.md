@@ -9,6 +9,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Márkák táblázata
 
 A GTA V és a GTA Online márkái (65) egyetlen táblázatban. *Valós ihlet* = fő ihletforrás a [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers) szerint; *Típusok* = a modellek osztályai alapján. Vissza a [márkákhoz](index.md). Megtekintve: 2026-12-12.

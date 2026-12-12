@@ -9,6 +9,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Overig
 
 6 wapen(s), in alfabetische volgorde. Elke kaart toont de weergavenaam, hash, model, DLC, gamegroep en de fabrikant als de GTA Wiki er een noemt. Terug naar [wapens](index.md) · [fabrikanten](manufacturers/index.md).

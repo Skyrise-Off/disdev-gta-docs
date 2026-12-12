@@ -11,6 +11,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Vapentillverkare
 
 Vapentillverkare i GTA V och GTA Online som namnges av GTA Wiki, med deras vapen.

@@ -8,6 +8,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Dewbauchee
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/4d/Dewbauchee-GTAO-Logo.png/revision/latest?cb=20200517191224" alt="Logo Dewbauchee" style="--logo-w: 69%" loading="lazy" decoding="async"></span>

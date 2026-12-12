@@ -8,6 +8,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Special Carbine Mk II
 
 <div class="weapon-head">

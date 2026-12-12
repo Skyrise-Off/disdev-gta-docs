@@ -8,6 +8,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Natives et données
 
 Sources techniques publiques sur GTA V (natives, listes de modèles, animations, sons…).

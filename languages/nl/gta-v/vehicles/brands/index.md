@@ -454,6 +454,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Voertuigmerken
 
 Alle voertuigmerken uit het GTA-universum die te vinden zijn in de [categorie “Vehicle manufacturers” van de GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), op de [lijstpagina](https://gta.fandom.com/wiki/Vehicle_Manufacturers) en in de gamegegevens.

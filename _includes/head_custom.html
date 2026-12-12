@@ -1,13 +1,14 @@
 {%- assign i18n = site.data.i18n[page.lang] -%}
 <script>
-/* Theme: dark by default (color_scheme: dark); a saved choice wins, applied before the first paint. Block comments only: the theme compresses HTML onto one line. */
-(function () {
-  var saved = null;
-  try { saved = localStorage.getItem('gtadocs-theme'); } catch (e) {}
-  if (saved === 'light') document.write('<link rel="stylesheet" id="gtadocs-light" href="{{ "/assets/css/just-the-docs-light.css" | relative_url }}">');
-  document.documentElement.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
-  document.documentElement.lang = '{{ page.lang | default: site.lang }}';
-})();
+  /* Page language and saved theme, applied before the first paint (no flash). Dark is the default. Same key as DisDev Item Images (same site origin), so the choice is shared. No // comments: the theme puts the page on one line. */
+  document.documentElement.lang = "{{ page.lang | default: site.lang }}";
+  try {
+    if (localStorage.getItem("dd-theme") === "light") {
+      document.documentElement.classList.add("theme-light");
+      var css = document.querySelector('link[rel="stylesheet"][href*="just-the-docs-default"]');
+      if (css) css.href = css.href.replace(/just-the-docs-[a-z]+\.css/, "just-the-docs-dd-light.css");
+    }
+  } catch (e) {}
 window.GTADOCS_LANG = '{{ page.lang | default: site.lang }}';
 window.GTADOCS = { lbClose: {{ i18n.lbClose | jsonify }}, lbPrev: {{ i18n.lbPrev | jsonify }}, lbNext: {{ i18n.lbNext | jsonify }}, lbOpen: {{ i18n.lbOpen | jsonify }}, lbImage: {{ i18n.lbImage | jsonify }} };
 </script>

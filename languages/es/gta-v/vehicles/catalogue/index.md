@@ -150,6 +150,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Catálogo de vehículos
 
 Los 921 vehículos del juego, una página por clase. Cada vehículo muestra su imagen, nombre visible, nombre de modelo, hash, DLC y marca.

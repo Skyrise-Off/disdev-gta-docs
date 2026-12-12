@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Mammoth
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/dd/Mammoth-GTAO-Logo.png/revision/latest?cb=20260930174133" alt="Logo Mammoth" style="--logo-w: 85%" loading="lazy" decoding="async"></span>

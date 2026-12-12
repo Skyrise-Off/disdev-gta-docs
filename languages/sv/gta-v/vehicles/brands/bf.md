@@ -8,6 +8,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Bürgerfahrzeug (BF)
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b9/BF-Logo-GTAO.png/revision/latest?cb=20181211200428" alt="Logo Bürgerfahrzeug (BF)" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

@@ -8,6 +8,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Invetero
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/3c/Invetero-GTAO-Logo.png/revision/latest?cb=20200815154640" alt="Logo Invetero" style="--logo-w: 54%" loading="lazy" decoding="async"></span>

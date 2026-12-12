@@ -8,6 +8,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Schyster
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/c/c2/Logo-IV-Schyster.png/revision/latest?cb=20181212080815" alt="Logo Schyster" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

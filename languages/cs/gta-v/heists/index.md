@@ -23,6 +23,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Loupeže
 
 Všechny loupeže z příběhového režimu GTA V a z GTA Online, s přípravami, týmem a přístupy. Názvy loupeží, misí, míst a přístupů zůstávají v angličtině, stejně jako ve hře.

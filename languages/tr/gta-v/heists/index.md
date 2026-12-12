@@ -23,6 +23,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Soygunlar
 
 GTA V hikâye modunun ve GTA Online'ın tüm soygunları; hazırlıkları, ekibi ve yaklaşımlarıyla. Soygun, görev, yer ve yaklaşım adları oyundaki gibi İngilizce kalır.

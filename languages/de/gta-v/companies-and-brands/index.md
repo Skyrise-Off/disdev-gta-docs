@@ -8,6 +8,8 @@ lang: "de"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Unternehmen und Marken
 
 Fiktive Marken und Unternehmen außer Fahrzeugen: Getränke, Läden, Banken, Medien… Fahrzeugmarken stehen unter [Fahrzeugmarken](../vehicles/brands/index.md).

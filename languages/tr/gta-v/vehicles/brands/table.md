@@ -9,6 +9,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Marka tablosu
 
 GTA V ve GTA Online’ın 65 markası tek tabloda. *Gerçek dünyadaki ilham kaynağı* = [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers)’ye göre ana ilham kaynağı; *Türler* = modellerin sınıflarından. [Markalara](index.md) geri dön. Erişim tarihi: 2026-12-12.

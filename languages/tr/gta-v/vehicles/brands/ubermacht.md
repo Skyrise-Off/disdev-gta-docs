@@ -8,6 +8,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Übermacht
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/9a/Ubermacht-Logo-2013.png/revision/latest?cb=20210617133101" alt="Logo Übermacht" style="--logo-w: 34%" loading="lazy" decoding="async"></span>

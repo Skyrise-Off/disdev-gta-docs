@@ -9,6 +9,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Muscle
 
 Game class #4: 96 vehicle(s), in alphabetical order. Back to the [catalogue](index.md) · [all brands](../brands/index.md).

@@ -454,6 +454,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Fordonsmärken
 
 Alla fordonsmärken i GTA-universumet som finns i [kategorin ”Vehicle manufacturers” på GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), dess [listsida](https://gta.fandom.com/wiki/Vehicle_Manufacturers) och speldatan.

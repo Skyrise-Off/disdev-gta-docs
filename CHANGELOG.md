@@ -5,6 +5,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-12
+
+### Changed
+- Layout and theme aligned with DisDev Item Images: same colour schemes (dd-dark, dd-light), header order (theme, language, GitHub, Discord), footer, cards, lightbox, back-to-top and sidebar; theme and language switch at the top of each page on phones; the theme choice is shared between both sites.
+- Heists split in two sub-categories (GTA V story mode, GTA Online), each a card page.
+- Search engine (lunr) now also loads only when the search field is used.
+
+### Fixed
+- The light theme choice is kept from page to page (the inline head script was cut by the HTML compression).
+- Polish: one clean cover per heist group, named sources, no empty sidebar expanders, no table of contents on heist groups, component tables easier to read on phones.
+
 ## [1.0.0] - 2026-12-12
 
 ### Added
@@ -24,5 +35,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/gta-docs/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/gta-docs/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/Skyrise-Off/gta-docs/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/Skyrise-Off/gta-docs/releases/tag/v1.0.0

@@ -453,6 +453,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Vehicle brands
 
 Every vehicle brand of the GTA universe found in the [« Vehicle manufacturers » category of the GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), its [list page](https://gta.fandom.com/wiki/Vehicle_Manufacturers) and the game data.

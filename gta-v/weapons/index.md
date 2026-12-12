@@ -80,6 +80,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Weapons
 
 All 113 weapons of the game, by category, and their manufacturers.

@@ -9,6 +9,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Motorcycles
 
 Game class #8: 59 vehicle(s), in alphabetical order. Back to the [catalogue](index.md) · [all brands](../brands/index.md).

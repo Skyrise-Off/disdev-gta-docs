@@ -150,6 +150,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Katalog vozidel
 
 Všechna vozidla hry (921), jedna stránka na třídu. U každého vozidla je obrázek, zobrazovaný název, název modelu, hash, DLC a značka.

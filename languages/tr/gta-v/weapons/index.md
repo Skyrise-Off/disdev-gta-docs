@@ -81,6 +81,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Silahlar
 
 Oyunun 113 silahının tamamı, kategorilere göre, üreticileriyle birlikte.

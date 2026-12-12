@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Vulcar
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/68/Vulcar-GTAV-Logo.png/revision/latest?cb=20181211201331" alt="Logo Vulcar" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

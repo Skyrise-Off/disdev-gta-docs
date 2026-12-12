@@ -45,10 +45,6 @@ languages:
   - code: hu
     name: "Magyar"
 
-aux_links:
-  GitHub: https://github.com/Skyrise-Off/gta-docs
-  Discord: https://discord.gg/DrSNm7w7tP
-aux_links_new_tab: true
 
 search_enabled: true
 search:
@@ -57,7 +53,7 @@ search:
 nav_sort: case_insensitive
 heading_anchors: true
 back_to_top: false
-color_scheme: dark
+color_scheme: dd-dark
 
 exclude:
   - README.md

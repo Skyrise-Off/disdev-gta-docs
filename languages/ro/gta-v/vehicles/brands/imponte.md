@@ -8,6 +8,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Imponte
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/7/78/Imponte-GTAO-Logo.png/revision/latest?cb=20200421082256" alt="Logo Imponte" style="--logo-w: 40%" loading="lazy" decoding="async"></span>

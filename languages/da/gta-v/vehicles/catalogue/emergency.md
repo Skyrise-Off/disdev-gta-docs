@@ -10,6 +10,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Emergency
 
 Spilklasse #18: 34 køretøjer, i alfabetisk rækkefølge. Tilbage til [kataloget](index.md) · [alle mærker](../brands/index.md).

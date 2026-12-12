@@ -23,13 +23,13 @@
     });
   }
 
+  // Same theme switch as DisDev Item Images: class on <html>, colour schemes dd-dark / dd-light, key "dd-theme".
   function toggleTheme() {
-    var light = document.documentElement.getAttribute('data-theme') !== 'light';
-    var extra = document.getElementById('gtadocs-light');
-    if (extra) extra.parentNode.removeChild(extra);
-    jtd.setTheme(light ? 'light' : 'dark');
-    document.documentElement.setAttribute('data-theme', light ? 'light' : 'dark');
-    try { localStorage.setItem('gtadocs-theme', light ? 'light' : 'dark'); } catch (err) {}
+    var root = document.documentElement;
+    var light = !root.classList.contains('theme-light');
+    root.classList.toggle('theme-light', light);
+    window.jtd.setTheme(light ? 'dd-light' : 'dd-dark');
+    try { localStorage.setItem('dd-theme', light ? 'light' : 'dark'); } catch (err) {}
     updateToggleLabel();
   }
 
@@ -37,7 +37,9 @@
   function updateToggleLabel() {
     var button = document.querySelector('.theme-toggle');
     if (!button) return;
-    var label = button.getAttribute(document.documentElement.getAttribute('data-theme') === 'light' ? 'data-to-dark' : 'data-to-light');
+    var light = document.documentElement.classList.contains('theme-light');
+    var label = button.getAttribute(light ? 'data-to-dark' : 'data-to-light');
+    button.setAttribute('aria-pressed', String(light));
     button.setAttribute('aria-label', label);
     button.setAttribute('title', label);
   }
@@ -45,7 +47,9 @@
 
   var toTop = document.querySelector('.to-top');
   if (toTop) {
-    window.addEventListener('scroll', function () { toTop.classList.toggle('is-visible', window.scrollY > window.innerHeight); }, { passive: true });
+    var updateTop = function () { toTop.hidden = window.scrollY < window.innerHeight * 0.9; };
+    window.addEventListener('scroll', updateTop, { passive: true });
+    updateTop();
   }
 
   // ---------- instant navigation: prefetch a page when the pointer rests on its link ----------
@@ -96,10 +100,11 @@
       '<div class="lb-backdrop" data-close></div>' +
       '<div class="lb-panel">' +
         '<button type="button" class="lb-btn lb-close" data-close aria-label="' + (T.lbClose || 'Close') + '"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>' +
-        '<div class="lb-media"><img alt=""></div>' +
+        '<div class="lb-media"><img alt="">' +
+          '<button type="button" class="lb-btn lb-prev" aria-label="' + (T.lbPrev || 'Previous') + '"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+          '<button type="button" class="lb-btn lb-next" aria-label="' + (T.lbNext || 'Next') + '"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+        '</div>' +
         '<div class="lb-info"><h2 id="lb-title" class="lb-title"></h2><div class="lb-sub"></div><div class="lb-fields"></div><p class="lb-credit"></p></div>' +
-        '<button type="button" class="lb-btn lb-prev" aria-label="' + (T.lbPrev || 'Previous') + '"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
-        '<button type="button" class="lb-btn lb-next" aria-label="' + (T.lbNext || 'Next') + '"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
       '</div>';
     document.body.appendChild(box);
     box.addEventListener('click', function (e) {
@@ -147,7 +152,7 @@
     show(i);
     // Lock the page behind without moving it (the scrollbar's width is kept as padding).
     var bar = window.innerWidth - document.documentElement.clientWidth;
-    document.documentElement.classList.add('lb-open');
+    document.documentElement.classList.add('lb-open', 'lightbox-open');
     if (bar > 0) document.documentElement.style.paddingRight = bar + 'px';
     box.hidden = false;
     box.querySelector('.lb-close').focus();
@@ -155,7 +160,7 @@
 
   function close() {
     box.hidden = true;
-    document.documentElement.classList.remove('lb-open');
+    document.documentElement.classList.remove('lb-open', 'lightbox-open');
     document.documentElement.style.paddingRight = '';
     if (lastFocus) lastFocus.focus();
   }

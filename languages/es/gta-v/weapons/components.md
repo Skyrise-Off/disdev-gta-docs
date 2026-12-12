@@ -10,6 +10,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Todos los componentes
 
 Los 455 componentes de armas del juego, por tipo, con las armas que admiten cada uno.

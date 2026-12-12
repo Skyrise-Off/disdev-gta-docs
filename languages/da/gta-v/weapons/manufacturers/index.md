@@ -11,6 +11,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Våbenproducenter
 
 Våbenproducenter i GTA V og GTA Online nævnt af GTA Wiki, med deres våben.

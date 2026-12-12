@@ -10,6 +10,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Open Wheel
 
 Gameklasse #22: 4 voertuig(en), in alfabetische volgorde. Terug naar de [catalogus](index.md) · [alle merken](../brands/index.md).

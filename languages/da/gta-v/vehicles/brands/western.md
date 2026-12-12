@@ -8,6 +8,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Western Motorcycle Company
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/68/WMC-GTAO-Logo.png/revision/latest?cb=20200205080924" alt="Logo Western Motorcycle Company" style="--logo-w: 47%" loading="lazy" decoding="async"></span>

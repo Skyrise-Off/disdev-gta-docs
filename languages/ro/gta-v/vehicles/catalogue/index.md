@@ -150,6 +150,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Catalog de vehicule
 
 Toate cele 921 de vehicule ale jocului, câte o pagină pe clasă. Fiecare vehicul are imagine, nume afișat, nume de model, hash, DLC și marcă.

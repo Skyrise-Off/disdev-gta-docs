@@ -105,6 +105,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Hawk & Little
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/49/H%26L-GTAO-Logo.png/revision/latest" alt="Logo Hawk &amp; Little" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

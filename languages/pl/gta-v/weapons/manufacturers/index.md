@@ -11,6 +11,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Producenci broni
 
 Producenci broni z GTA V i GTA Online wymienieni przez GTA Wiki, wraz z ich bronią.

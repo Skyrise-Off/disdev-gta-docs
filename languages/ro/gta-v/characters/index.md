@@ -8,6 +8,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Personaje
 
 Personajele poveștii, peds și modele de ped.

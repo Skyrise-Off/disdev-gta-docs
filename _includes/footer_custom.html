@@ -1,5 +1,5 @@
 {%- assign i18n = site.data.i18n[page.lang] -%}
-<p class="dd-footer-links"><a href="https://github.com/Skyrise-Off/gta-docs">{%- include icon.html name="github" -%}GitHub</a> · <a href="https://discord.gg/DrSNm7w7tP">{%- include icon.html name="discord" -%}Discord DisDev</a></p>
+<p class="foot-links"><a href="https://discord.gg/DrSNm7w7tP">{%- include icon.html name="discord" -%}Discord</a><a href="https://github.com/Skyrise-Off/gta-docs">{%- include icon.html name="github" -%}GitHub</a></p>
 <p>{{ i18n.footer }}</p>
 <p>{{ i18n.license }}</p>
-<button type="button" class="to-top" aria-label="{{ i18n.top }}" title="{{ i18n.top }}">{%- include icon.html name="arrow-up" -%}</button>
+<button type="button" class="to-top" aria-label="{{ i18n.top }}" title="{{ i18n.top }}" hidden>{%- include icon.html name="arrow-up" -%}</button>

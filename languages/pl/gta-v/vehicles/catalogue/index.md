@@ -150,6 +150,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Katalog pojazdów
 
 Wszystkie pojazdy z gry (921), jedna strona na klasę. Każdy pojazd ma obraz, wyświetlaną nazwę, nazwę modelu, hash, DLC i markę.

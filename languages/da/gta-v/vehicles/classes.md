@@ -9,6 +9,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Køretøjsklasser
 
 Tal returneret af native-funktionen `GET_VEHICLE_CLASS`. Hver klasse åbner sin katalogside. Antallene stammer fra spillets køretøjsliste.

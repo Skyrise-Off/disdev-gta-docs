@@ -8,6 +8,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Missies
 
 Verhaalmissies en activiteiten in GTA Online buiten de overvallen. Overvallen hebben een eigen sectie: [Overvallen](../heists/index.md).

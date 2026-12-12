@@ -45,3 +45,7 @@ This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md). By taking p
 ## Licence
 
 By contributing you agree that your contribution is released under [CC0 1.0](LICENSE), like the rest of our content.
+
+## Shared look with DisDev Item Images
+
+GTA Docs and [DisDev Item Images](https://github.com/Skyrise-Off/disdev-item-images) share one layout and theme. These files must stay identical in both repositories (copy them over when one changes): `_sass/color_schemes/dd-dark.scss`, `_sass/color_schemes/dd-light.scss`, `assets/css/just-the-docs-dd-dark.scss`, `assets/css/just-the-docs-dd-light.scss`, `_includes/head.html`. In `_sass/custom/custom.scss`, the blocks marked "shared" (tokens, cards, header tools, language menu, footer, back-to-top, lightbox, small screens, link rule) use the same values as Item Images. Both sites save the theme under the same key (`dd-theme`), so the choice follows the visitor from one site to the other.

@@ -454,6 +454,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Marques de véhicules
 
 Toutes les marques de véhicules de l'univers GTA trouvées dans la [catégorie « Vehicle manufacturers » du GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), sur sa [page de liste](https://gta.fandom.com/wiki/Vehicle_Manufacturers) et dans les données du jeu.

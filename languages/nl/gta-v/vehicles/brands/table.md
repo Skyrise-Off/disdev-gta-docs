@@ -9,6 +9,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Merkentabel
 
 De 65 merken van GTA V en GTA Online in één tabel. *Echte inspiratie* = belangrijkste inspiratie volgens de [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Types* = afgeleid van de klassen van de modellen. Terug naar de [merken](index.md). Geraadpleegd op 2026-12-12.

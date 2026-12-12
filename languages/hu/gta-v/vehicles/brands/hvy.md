@@ -8,6 +8,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # HVY
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/41/HVY-GTAO-Logo.png/revision/latest?cb=20200311144627" alt="Logo HVY" style="--logo-w: 59%" loading="lazy" decoding="async"></span>

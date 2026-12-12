@@ -8,6 +8,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Declasse
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/ec/Declasse-Logo-GTAO.png/revision/latest?cb=20181211202722" alt="Logo Declasse" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

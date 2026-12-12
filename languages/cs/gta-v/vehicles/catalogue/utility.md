@@ -10,6 +10,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Utility
 
 Herní třída č. 11: 52 vozidel, v abecedním pořadí. Zpět na [katalog](index.md) · [všechny značky](../brands/index.md).

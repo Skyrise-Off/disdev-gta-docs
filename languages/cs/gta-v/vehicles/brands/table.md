@@ -9,6 +9,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Tabulka značek
 
 Značky GTA V a GTA Online (65) v jedné tabulce. *Předloha ze skutečného světa* = hlavní předloha podle [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Typy* = podle tříd modelů. Zpět na [značky](index.md). Navštíveno 2026-12-12.

@@ -8,6 +8,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Brands table
 
 The 65 GTA V and GTA Online brands in one table. *Real-world inspiration* = main inspiration according to the [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Types* = from the classes of the models. Back to the [brands](index.md). Consulted on 2026-12-12.

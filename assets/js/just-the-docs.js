@@ -584,12 +584,19 @@ jtd.onReady(function(){
     scrollNav();
   }
   {%- if site.search_enabled != false %}
-  // Load the index only when the search box is first used, so page changes stay instant.
+  // The search engine (lunr) and this language's index load the first time the search field is used,
+  // not on every page, so pages are ready to use at once (same approach as DisDev Item Images).
   var searchInput = document.getElementById('search-input');
   if (searchInput) {
-    var startSearch = function () { searchInput.removeEventListener('focus', startSearch); searchInput.removeEventListener('pointerenter', startSearch); initSearch(); };
-    searchInput.addEventListener('focus', startSearch);
-    searchInput.addEventListener('pointerenter', startSearch);
+    var events = ['focus', 'pointerdown', 'keydown'];
+    var startSearch = function() {
+      events.forEach(function(type) { searchInput.removeEventListener(type, startSearch); });
+      var script = document.createElement('script');
+      script.src = '{{ "assets/js/vendor/lunr.min.js" | relative_url }}';
+      script.onload = function() { initSearch(); };
+      document.head.appendChild(script);
+    };
+    events.forEach(function(type) { searchInput.addEventListener(type, startSearch); });
   }
   {%- endif %}
 });

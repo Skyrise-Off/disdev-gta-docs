@@ -9,6 +9,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Brokovnice
 
 9 zbraní, v abecedním pořadí. Každá karta ukazuje zobrazovaný název, hash, model, DLC, herní skupinu a výrobce, pokud ho GTA Wiki uvádí. Zpět na [zbraně](index.md) · [výrobce](manufacturers/index.md).

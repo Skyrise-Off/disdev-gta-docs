@@ -9,6 +9,8 @@ lang: "de"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Markentabelle
 
 Die 65 Marken von GTA V und GTA Online in einer Tabelle. *Reales Vorbild* = wichtigstes Vorbild laut [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Typen* = aus den Klassen der Modelle. Zurück zu den [Marken](index.md). Abgerufen am 2026-12-12.

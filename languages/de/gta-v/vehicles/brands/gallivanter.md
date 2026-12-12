@@ -8,6 +8,8 @@ lang: "de"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Gallivanter
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/d1/Gallivanter-GTAO-Logo.png/revision/latest?cb=20200418195300" alt="Logo Gallivanter" style="--logo-w: 85%" loading="lazy" decoding="async"></span>

@@ -9,6 +9,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Märkestabell
 
 De 65 märkena i GTA V och GTA Online i en tabell. *Verklig förebild* = huvudsaklig förebild enligt [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Typer* = utifrån modellernas klasser. Tillbaka till [märkena](index.md). Hämtad 2026-12-12.

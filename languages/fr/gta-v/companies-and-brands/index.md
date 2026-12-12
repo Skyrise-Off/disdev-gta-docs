@@ -8,6 +8,8 @@ lang: "fr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Entreprises et marques
 
 Marques et entreprises fictives hors véhicules : boissons, magasins, banques, médias… Les marques de véhicules sont dans [Marques de véhicules](../vehicles/brands/index.md).

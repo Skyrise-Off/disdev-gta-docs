@@ -8,6 +8,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Vapid
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/33/Vapid-GTAO-Logo.png/revision/latest?cb=20200204100805" alt="Logo Vapid" style="--logo-w: 54%" loading="lazy" decoding="async"></span>

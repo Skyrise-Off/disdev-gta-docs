@@ -16,6 +16,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # GTA Docs
 
 Een kennisbank over het Grand Theft Auto-universum, die gaandeweg groeit: als we iets over de game opzoeken, leggen we het hier vast om het de volgende keer terug te vinden.

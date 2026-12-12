@@ -8,6 +8,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Uppdrag
 
 Storyuppdrag och aktiviteter i GTA Online utöver kupperna. Kupperna har en egen avdelning: [Kupper](../heists/index.md).

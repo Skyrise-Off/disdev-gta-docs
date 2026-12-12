@@ -81,6 +81,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Armi
 
 Tutte le 113 armi del gioco, per categoria, e i loro produttori.

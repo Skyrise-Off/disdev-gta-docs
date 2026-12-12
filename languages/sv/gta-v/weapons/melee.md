@@ -9,6 +9,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Närstrid
 
 20 vapen, i alfabetisk ordning. Varje kort visar visningsnamn, hash, modell, DLC, spelgrupp och tillverkaren när GTA Wiki namnger en. Tillbaka till [vapen](index.md) · [tillverkare](manufacturers/index.md).

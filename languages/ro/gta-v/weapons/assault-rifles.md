@@ -9,6 +9,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Puști de asalt
 
 14 arme, în ordine alfabetică. Fiecare card arată numele afișat, hash-ul, modelul, DLC-ul, grupul din joc și producătorul, când GTA Wiki îl numește. Înapoi la [arme](index.md) · [producători](manufacturers/index.md).

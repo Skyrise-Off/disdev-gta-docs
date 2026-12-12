@@ -30,6 +30,8 @@ lang: "hu"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Járművek
 
 {% include cards.html items=page.cards %}

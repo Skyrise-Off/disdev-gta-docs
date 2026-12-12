@@ -81,6 +81,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Armas
 
 Las 113 armas del juego, por categoría, y sus fabricantes.

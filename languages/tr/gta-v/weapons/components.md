@@ -10,6 +10,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Tüm parçalar
 
 Oyundaki 455 silah parçası, türe göre, her birini kabul eden silahlarla.

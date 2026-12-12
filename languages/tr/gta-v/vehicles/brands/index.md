@@ -454,6 +454,8 @@ lang: "tr"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Araç markaları
 
 GTA evreninin, [GTA Wiki’nin “Vehicle manufacturers” kategorisinde](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), [liste sayfasında](https://gta.fandom.com/wiki/Vehicle_Manufacturers) ve oyun verilerinde bulunan tüm araç markaları.

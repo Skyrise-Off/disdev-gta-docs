@@ -8,6 +8,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Ocelot
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/7/76/Ocelot-GTAO-Logo.png/revision/latest?cb=20200418172823" alt="Logo Ocelot" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

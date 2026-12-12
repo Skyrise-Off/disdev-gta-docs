@@ -9,6 +9,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Tabel over mærker
 
 De 65 mærker fra GTA V og GTA Online i én tabel. *Virkelig inspiration* = vigtigste inspiration ifølge [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Typer* = ud fra modellernes klasser. Tilbage til [mærkerne](index.md). Set den 2026-12-12.

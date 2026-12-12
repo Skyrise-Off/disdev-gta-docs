@@ -8,6 +8,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Bravado
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/ee/Bravado-GTAO-TextLogo.png/revision/latest?cb=20210827091327" alt="Logo Bravado" style="--logo-w: 84%" loading="lazy" decoding="async"></span>

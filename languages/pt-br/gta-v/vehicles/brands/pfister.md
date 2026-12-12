@@ -8,6 +8,8 @@ lang: "pt-br"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Pfister
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/88/Pfister-GTAO-Logo.png/revision/latest?cb=20200205075100" alt="Logo Pfister" style="--logo-w: 37%" loading="lazy" decoding="async"></span>

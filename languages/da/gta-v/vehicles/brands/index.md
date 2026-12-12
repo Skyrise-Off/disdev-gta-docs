@@ -454,6 +454,8 @@ lang: "da"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Køretøjsmærker
 
 Alle køretøjsmærker i GTA-universet fundet i [kategorien »Vehicle manufacturers« på GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), dens [listeside](https://gta.fandom.com/wiki/Vehicle_Manufacturers) og spildataene.

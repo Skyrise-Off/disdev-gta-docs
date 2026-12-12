@@ -16,6 +16,8 @@ lang: "ro"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # GTA Docs
 
 O bază de cunoștințe despre universul Grand Theft Auto, completată pe parcurs: când căutăm ceva despre joc, îl punem aici ca să-l găsim data viitoare.

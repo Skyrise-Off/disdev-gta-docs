@@ -23,6 +23,8 @@ lang: "de"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Überfälle
 
 Alle Überfälle aus dem Storymodus von GTA V und aus GTA Online, mit Vorbereitungen, Crew und Vorgehensweisen. Namen von Überfällen, Missionen, Orten und Vorgehensweisen bleiben wie im Spiel auf Englisch.

@@ -8,6 +8,8 @@ lang: "es"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Kraken
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/Kraken-Preview-GTAO-Logo.png/revision/latest?cb=20180804123054" alt="Logo Kraken" style="--logo-w: 39%" loading="lazy" decoding="async"></span>

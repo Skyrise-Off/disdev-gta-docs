@@ -9,6 +9,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Varie
 
 6 arma/i, in ordine alfabetico. Ogni scheda mostra nome visualizzato, hash, modello, DLC, gruppo di gioco e il produttore quando la GTA Wiki ne nomina uno. Torna alle [armi](index.md) · [produttori](manufacturers/index.md).

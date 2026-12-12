@@ -23,6 +23,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Colpi
 
 Tutti i colpi della modalità storia di GTA V e di GTA Online, con preparativi, squadra e approcci. I nomi dei colpi, delle missioni, dei luoghi e degli approcci restano in inglese, come nel gioco.

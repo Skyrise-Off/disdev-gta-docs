@@ -9,6 +9,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Fordonsklasser
 
 Nummer som returneras av native-funktionen `GET_VEHICLE_CLASS`. Varje klass öppnar sin katalogsida. Antalen kommer från spelets fordonslista.

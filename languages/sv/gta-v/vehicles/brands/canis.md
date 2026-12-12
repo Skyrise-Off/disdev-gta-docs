@@ -8,6 +8,8 @@ lang: "sv"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Canis
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/ad/Canis-GTAO-Logo.png/revision/latest?cb=20180728205935" alt="Logo Canis" style="--logo-w: 40%" loading="lazy" decoding="async"></span>

@@ -11,6 +11,8 @@ lang: "de"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Waffenhersteller
 
 Waffenhersteller aus GTA V und GTA Online, die das GTA Wiki nennt, mit ihren Waffen.

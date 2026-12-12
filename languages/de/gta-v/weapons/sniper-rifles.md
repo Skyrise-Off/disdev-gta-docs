@@ -9,6 +9,8 @@ lang: "de"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Scharfschützengewehre
 
 7 Waffe(n), alphabetisch sortiert. Jede Karte zeigt Anzeigename, Hash, Modell, DLC, Spielgruppe und den Hersteller, sofern das GTA Wiki einen nennt. Zurück zu [Waffen](index.md) · [Hersteller](manufacturers/index.md).

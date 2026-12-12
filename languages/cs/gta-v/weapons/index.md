@@ -81,6 +81,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Zbraně
 
 Všechny zbraně hry (113) podle kategorií a jejich výrobci.

@@ -81,6 +81,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Wapens
 
 Alle 113 wapens van de game, per categorie, en hun fabrikanten.

@@ -8,6 +8,8 @@ lang: "de"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Buckingham
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/ee/Buckingham-GTAO-TextLogo.png/revision/latest?cb=20210827091343" alt="Logo Buckingham" style="--logo-w: 85%" loading="lazy" decoding="async"></span>

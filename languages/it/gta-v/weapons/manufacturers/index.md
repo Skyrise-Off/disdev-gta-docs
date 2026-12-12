@@ -11,6 +11,8 @@ lang: "it"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Produttori di armi
 
 Produttori di armi di GTA V e GTA Online nominati dalla GTA Wiki, con le loro armi.

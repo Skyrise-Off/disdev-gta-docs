@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Classique
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/98/Classique-GTAO-TextLogo.svg/revision/latest?cb=20210922083253" alt="Logo Classique" style="--logo-w: 76%" loading="lazy" decoding="async"></span>

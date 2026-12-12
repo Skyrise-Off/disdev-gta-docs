@@ -10,6 +10,8 @@ lang: "cs"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Helicopters
 
 Herní třída č. 15: 31 vozidel, v abecedním pořadí. Zpět na [katalog](index.md) · [všechny značky](../brands/index.md).

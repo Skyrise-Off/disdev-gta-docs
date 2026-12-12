@@ -10,6 +10,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Emergency
 
 Gameklasse #18: 34 voertuig(en), in alfabetische volgorde. Terug naar de [catalogus](index.md) · [alle merken](../brands/index.md).

@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Dinka
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/e5/Dinka-GTAO-Logo.svg/revision/latest?cb=20200220175539" alt="Logo Dinka" style="--logo-w: 40%" loading="lazy" decoding="async"></span>

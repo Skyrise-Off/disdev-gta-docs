@@ -10,6 +10,8 @@ lang: "nl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Utility
 
 Gameklasse #11: 52 voertuig(en), in alfabetische volgorde. Terug naar de [catalogus](index.md) · [alle merken](../brands/index.md).

@@ -9,6 +9,8 @@ lang: "pl"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Klasy pojazdów
 
 Numery zwracane przez natywną funkcję `GET_VEHICLE_CLASS`. Każda klasa otwiera swoją stronę katalogu. Liczby pochodzą z listy pojazdów gry.

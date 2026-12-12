@@ -7,6 +7,8 @@ lang: "en"
 generated: true
 ---
 
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
 # Maxwell
 
 <span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/c/c0/Maxwell-GTAO-BadgeLogo.png/revision/latest?cb=20191212163154" alt="Logo Maxwell" style="--logo-w: 39%" loading="lazy" decoding="async"></span>
