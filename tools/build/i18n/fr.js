@@ -5,6 +5,7 @@ module.exports = {
     search: 'Rechercher dans GTA Docs',
     footer: 'Non affilié à Rockstar Games ni à Take-Two Interactive, ni approuvé par eux. Faits et liens uniquement ; sources citées sur chaque page.',
     nav_footer: 'Non affilié à Rockstar Games.',
+    license: 'Nos textes, données et illustrations sont sous <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> : libres d’utilisation, sans attribution. Les images liées (documentation FiveM, GTA Wiki) ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés.',
   },
   titles: {
     home: 'Accueil', gtav: 'GTA V', vehicles: 'Véhicules', catalogue: 'Catalogue des véhicules', brands: 'Marques de véhicules', brandsTable: 'Tableau des marques',
@@ -19,6 +20,7 @@ module.exports = {
     intro: "Base de connaissances sur l'univers Grand Theft Auto, remplie au fur et à mesure : quand on cherche une info sur le jeu, on la range ici pour la retrouver la prochaine fois.",
     notice: "**Non-affiliation.** Ce site n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires.",
     images: "**Images.** Les photos de véhicules et d'armes et les logos des marques sont affichés depuis leurs sites d'origine (documentation FiveM, GTA Wiki) ; ils appartiennent à Rockstar Games et ne sont pas stockés ici. Les illustrations des cartes de catégories ont été générées par IA (ChatGPT) : ce ne sont pas des œuvres de Rockstar.",
+    license: "**Licence.** Nos textes, fichiers de données, outils et illustrations des cartes sont sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domaine public) : libres d'utilisation, sans attribution. Les images liées ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés.",
     contribute: 'Envie d’ajouter quelque chose ? Voir [comment ajouter une page](https://github.com/Skyrise-Off/gta-docs#add-a-page) sur GitHub.',
     gtavText: 'GTA V et GTA Online',
   },

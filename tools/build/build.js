@@ -97,6 +97,8 @@ ${t.home.notice}
 
 ${t.home.images}
 
+${t.home.license}
+
 ${t.home.contribute}
 `);
   const C = t.gtav.cards;

@@ -21,4 +21,6 @@ A knowledge base on the Grand Theft Auto universe, filled as we go: when we look
 
 **Images.** Vehicle and weapon pictures and brand logos are shown from their source sites (FiveM documentation, GTA Wiki); they belong to Rockstar Games and are not stored here. The illustrations of the category cards were generated with AI (ChatGPT): they are not Rockstar artwork.
 
+**License.** Our texts, data files, tools and card illustrations are released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain): use them freely, no attribution needed. Linked images and the game names and brands belong to Rockstar Games and are not covered.
+
 Want to add something? See [how to add a page](https://github.com/Skyrise-Off/gta-docs#add-a-page) on GitHub.

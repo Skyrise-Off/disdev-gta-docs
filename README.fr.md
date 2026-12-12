@@ -8,10 +8,11 @@
 [![Langues](https://img.shields.io/badge/langues-EN%20%7C%20FR-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
 [![Véhicules](https://img.shields.io/badge/v%C3%A9hicules-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/vehicles/catalogue/)
 [![Armes](https://img.shields.io/badge/armes-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/weapons/)
+[![Licence : CC0-1.0](https://img.shields.io/badge/licence-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 
 **Une base de connaissances claire et visuelle sur l'univers GTA. Des faits et des liens, chaque source citée.**
 
-[Site](https://skyrise-off.github.io/gta-docs/fr/) · [Contenu](#contenu) · [Ajouter une page](#ajouter-une-page) · [English](README.md)
+[Site](https://skyrise-off.github.io/gta-docs/fr/) · [Contenu](#contenu) · [Ajouter une page](#ajouter-une-page) · [Licence](#licence) · [English](README.md)
 
 </div>
 
@@ -35,3 +36,9 @@ Les règles complètes sont dans le [README anglais](README.md#add-a-page) : sec
 - Faits : [GTA Wiki](https://gta.fandom.com/), [documentation FiveM](https://docs.fivem.net/docs/game-references/) et données du jeu, avec la date de consultation sur chaque page.
 - Photos de véhicules et d'armes et logos : affichés depuis leurs sites d'origine ; ils appartiennent à Rockstar Games et ne sont pas stockés ici.
 - Les illustrations des catégories (`assets/images/cards/`) ont été générées par IA (ChatGPT) : ce ne sont pas des œuvres de Rockstar.
+
+## Licence
+
+Tout ce que nous avons écrit est sous **[CC0 1.0 Universal](LICENSE)** (dédicace au domaine public) : les textes, les fichiers de données de `tools/build/data/`, les outils de génération et de vérification, et les illustrations des cartes générées par IA (`assets/images/cards/`). Copiez, modifiez et réutilisez-les librement, pour tout usage, commercial ou non, sans attribution.
+
+Non concernés : les images liées (photos de véhicules et d'armes de la documentation FiveM, logos du GTA Wiki) ainsi que les noms et marques du jeu. Ils appartiennent à Rockstar Games et à leurs propriétaires.

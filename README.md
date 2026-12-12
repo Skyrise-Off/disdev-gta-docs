@@ -8,10 +8,11 @@
 [![Languages](https://img.shields.io/badge/languages-EN%20%7C%20FR-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
 [![Vehicles](https://img.shields.io/badge/vehicles-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/vehicles/catalogue/)
 [![Weapons](https://img.shields.io/badge/weapons-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/weapons/)
+[![License: CC0-1.0](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 
 **A clean, visual knowledge base on the GTA universe. Facts and links, every source cited.**
 
-[Website](https://skyrise-off.github.io/gta-docs/) · [What's inside](#whats-inside) · [Add a page](#add-a-page) · [Français](README.fr.md)
+[Website](https://skyrise-off.github.io/gta-docs/) · [What's inside](#whats-inside) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
 
 </div>
 
@@ -76,6 +77,12 @@ gta-docs/
 - Facts: [GTA Wiki](https://gta.fandom.com/) (read through its API), [FiveM documentation](https://docs.fivem.net/docs/game-references/) and the game data. Each page cites its sources and the date they were consulted.
 - Vehicle and weapon pictures and brand logos are shown from their source sites (FiveM documentation, GTA Wiki). They belong to Rockstar Games and are not stored in this repository.
 - The category illustrations in `assets/images/cards/` were generated with AI (ChatGPT) in a loading-screen style. They are not Rockstar artwork.
+
+## License
+
+Everything we wrote is released under **[CC0 1.0 Universal](LICENSE)** (public domain dedication): the texts, the data files in `tools/build/data/`, the build and check tools, and the AI-generated card illustrations in `assets/images/cards/`. Copy, change and reuse them for any purpose, commercial or not, with no attribution needed.
+
+Not covered: the linked images (vehicle and weapon pictures from the FiveM documentation, logos from the GTA Wiki) and the names and brands of the game. They belong to Rockstar Games and their owners.
 
 <div align="center">
 <sub>Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</sub>
