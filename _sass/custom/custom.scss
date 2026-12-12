@@ -55,14 +55,14 @@ $dd-media-bg: linear-gradient(180deg, #f7f8fb, #eceef4);
 .vcard .vname { font-weight: 600; font-size: 0.95rem; line-height: 1.3; color: $body-heading-color; text-wrap: balance; }
 .vcard a.vname { color: $link-color; }
 // Fields: labels on the left in a fixed-width column (so they line up across cards), values on the right.
-.vfields { display: grid; grid-template-columns: 5.25rem minmax(0, 1fr); gap: 5px 8px; margin: 0; font-size: 0.75rem; line-height: 1.4; align-items: baseline; }
+.main-content dl.vfields { display: grid; grid-template: none; grid-template-columns: 4.75rem minmax(0, 1fr); gap: 5px 8px; margin: 0; font-size: 0.75rem; line-height: 1.4; align-items: baseline; }
 .vfields > div { display: contents; }
 .vfields dt, .dd-facts dt { margin: 0; padding: 0; text-align: left; font-weight: 400; color: $grey-dk-000; }
 .vfields dt::after, .dd-facts dt::after { content: none; }
 .vfields dd, .dd-facts dd { margin: 0; padding: 0; min-width: 0; overflow-wrap: anywhere; }
 .vfields dt { font-size: 0.7rem; }
 .vfields code { font-size: 0.68rem; padding: 0 3px; }
-.dd-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; }
+.main-content dl.dd-facts { display: grid; grid-template: none; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; }
 .dd-facts > div { display: contents; }
 @media (max-width: 479px) {
   .vgrid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
@@ -72,8 +72,8 @@ $dd-media-bg: linear-gradient(180deg, #f7f8fb, #eceef4);
 }
 
 // Facts list of a brand page (replaces a two-column table with an empty header)
-.dd-facts { margin: 1.25rem 0 1.5rem; padding: 14px 16px; border: 1px solid $border-color; border-radius: $dd-radius; box-shadow: $dd-shadow; font-size: 0.9rem; gap: 8px 20px; }
-@media (max-width: 479px) { .dd-facts { grid-template-columns: minmax(0, 1fr); gap: 2px; } .dd-facts > div + div dt { margin-top: 8px; } }
+.main-content dl.dd-facts { margin: 1.25rem 0 1.5rem; padding: 14px 16px; border: 1px solid $border-color; border-radius: $dd-radius; box-shadow: $dd-shadow; font-size: 0.9rem; gap: 8px 20px; }
+@media (max-width: 479px) { .main-content dl.dd-facts { grid-template-columns: minmax(0, 1fr); gap: 2px; } .dd-facts > div + div dt { margin-top: 8px; } }
 
 // ---------- Site title with logo (_includes/title.html) ----------
 .site-title { gap: 10px; }
