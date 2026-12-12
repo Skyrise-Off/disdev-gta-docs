@@ -332,7 +332,7 @@ ${W.sources} ${sourcesLine(t)}
       const m = makerOf[w.name];
       const pic = w.img ? `<span class="vpic"><img src="${w.img}" alt="${esc(w.name)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${t.words.noImage}</span>`;
       const maker = m ? `<a href="manufacturers/${m.slug}.html">${esc(m.name)}</a>` : t.words.unknownMaker;
-      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${pic}<div class="vbody"><span class="vname">${esc(w.name)}</span><dl class="vfields">${field('Hash', `<code>${w.hash}</code>`, true)}${field('Model', `<code>${esc(w.model)}</code>`)}${field('DLC', esc(dlcLabel(w.dlc)))}${field('Group', esc(w.group))}${field(t.words.manufacturer, maker)}</dl></div></div>`;
+      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${pic}<div class="vbody"><span class="vname">${esc(w.name)}</span><dl class="vfields">${field('Hash', `<code>${w.hash}</code>`, true)}${field('Model', `<code>${esc(w.model)}</code>`, true)}${field('DLC', esc(dlcLabel(w.dlc)))}${field('Group', esc(w.group))}${field(t.words.manufacturer, maker, true)}</dl></div></div>`;
     });
     page(lang, `gta-v/weapons/${slug}.md`, { title: t.weaponCats[slug], parent: T.weapons, grand_parent: T.gtav, nav_order: i + 1 }, `
 # ${t.weaponCats[slug]}

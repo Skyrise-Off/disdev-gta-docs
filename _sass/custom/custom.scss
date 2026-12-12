@@ -48,8 +48,8 @@ $dd-media-bg: linear-gradient(180deg, #f7f8fb, #eceef4);
 .vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 16px; margin: 1rem 0 1.5rem; }
 .vcard { display: flex; flex-direction: column; overflow: hidden; border: 1px solid $border-color; border-radius: $dd-radius; background: $body-background-color; box-shadow: $dd-shadow; scroll-margin-top: 4rem; }
 .vcard:target { border-color: $link-color; box-shadow: 0 0 0 2px $link-color; }
-.vpic { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; padding: 6% 8%; background: $dd-media-bg; }
-.vpic img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.vpic { position: relative; flex: none; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; background: $dd-media-bg; }
+.vpic img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; }
 .vnopic { color: $grey-dk-000; font-size: 0.8rem; }
 .vbody { display: flex; flex-direction: column; gap: 8px; padding: 10px 12px 12px; min-width: 0; }
 .vcard .vname { font-weight: 600; font-size: 0.95rem; line-height: 1.3; color: $body-heading-color; text-wrap: balance; }
@@ -68,7 +68,7 @@ $dd-media-bg: linear-gradient(180deg, #f7f8fb, #eceef4);
 @media (max-width: 479px) {
   .vgrid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .vcard { flex-direction: row; align-items: stretch; }
-  .vpic { flex: 0 0 38%; aspect-ratio: auto; padding: 8px; }
+  .vpic { flex: 0 0 38%; aspect-ratio: auto; min-height: 96px; }
   .vbody { flex: 1; padding: 10px 12px; }
 }
 
