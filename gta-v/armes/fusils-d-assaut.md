@@ -1,0 +1,29 @@
+---
+title: "Fusils d'assaut"
+parent: Armes
+grand_parent: GTA V
+nav_order: 4
+---
+
+# Fusils d'assaut
+
+14 arme(s), par ordre alphabétique. Chaque fiche donne le nom, le nom technique (hash), le groupe du jeu, le DLC qui l'a ajoutée et le fabricant quand le GTA Wiki en cite un. Retour aux [armes](README.md) · [fabricants](fabricants/README.md).
+
+<div class="vgrid">
+<div class="vcard" id="weapon_advancedrifle"><img src="https://docs-backend.fivem.net/weapons/WEAPON_ADVANCEDRIFLE.png" alt="Advanced Rifle" width="160" height="90" loading="lazy"><span class="vname">Advanced Rifle</span><code>WEAPON_ADVANCEDRIFLE</code><span class="vmeta">Fusil d'assaut · DLC : jeu de base</span><a href="fabricants/vom-feuer.html">Vom Feuer</a></div>
+<div class="vcard" id="weapon_assaultrifle"><img src="https://docs-backend.fivem.net/weapons/WEAPON_ASSAULTRIFLE.png" alt="Assault Rifle" width="160" height="90" loading="lazy"><span class="vname">Assault Rifle</span><code>WEAPON_ASSAULTRIFLE</code><span class="vmeta">Fusil d'assaut · DLC : jeu de base</span><a href="fabricants/shrewsbury.html">Shrewsbury</a></div>
+<div class="vcard" id="weapon_assaultrifle_mk2"><img src="https://docs-backend.fivem.net/weapons/WEAPON_ASSAULTRIFLE_MK2.png" alt="Assault Rifle Mk II" width="160" height="90" loading="lazy"><span class="vname">Assault Rifle Mk II</span><code>WEAPON_ASSAULTRIFLE_MK2</code><span class="vmeta">Fusil d'assaut · DLC : mpgunrunning</span><a href="fabricants/shrewsbury.html">Shrewsbury</a></div>
+<div class="vcard" id="weapon_battlerifle"><img src="https://docs-backend.fivem.net/weapons/WEAPON_BATTLERIFLE.png" alt="Battle Rifle" width="160" height="90" loading="lazy"><span class="vname">Battle Rifle</span><code>WEAPON_BATTLERIFLE</code><span class="vmeta">Fusil d'assaut · DLC : mp2023_02</span><a href="fabricants/vom-feuer.html">Vom Feuer</a></div>
+<div class="vcard" id="weapon_bullpuprifle"><img src="https://docs-backend.fivem.net/weapons/WEAPON_BULLPUPRIFLE.png" alt="Bullpup Rifle" width="160" height="90" loading="lazy"><span class="vname">Bullpup Rifle</span><code>WEAPON_BULLPUPRIFLE</code><span class="vmeta">Fusil d'assaut · DLC : mpbusiness2</span><a href="fabricants/hawk-and-little.html">Hawk &amp; Little</a></div>
+<div class="vcard" id="weapon_bullpuprifle_mk2"><img src="https://docs-backend.fivem.net/weapons/WEAPON_BULLPUPRIFLE_MK2.png" alt="Bullpup Rifle Mk II" width="160" height="90" loading="lazy"><span class="vname">Bullpup Rifle Mk II</span><code>WEAPON_BULLPUPRIFLE_MK2</code><span class="vmeta">Fusil d'assaut · DLC : mpchristmas2017</span><a href="fabricants/hawk-and-little.html">Hawk &amp; Little</a></div>
+<div class="vcard" id="weapon_carbinerifle"><img src="https://docs-backend.fivem.net/weapons/WEAPON_CARBINERIFLE.png" alt="Carbine Rifle" width="160" height="90" loading="lazy"><span class="vname">Carbine Rifle</span><code>WEAPON_CARBINERIFLE</code><span class="vmeta">Fusil d'assaut · DLC : jeu de base</span><a href="fabricants/vom-feuer.html">Vom Feuer</a></div>
+<div class="vcard" id="weapon_carbinerifle_mk2"><img src="https://docs-backend.fivem.net/weapons/WEAPON_CARBINERIFLE_MK2.png" alt="Carbine Rifle Mk II" width="160" height="90" loading="lazy"><span class="vname">Carbine Rifle Mk II</span><code>WEAPON_CARBINERIFLE_MK2</code><span class="vmeta">Fusil d'assaut · DLC : mpgunrunning</span><a href="fabricants/vom-feuer.html">Vom Feuer</a></div>
+<div class="vcard" id="weapon_compactrifle"><img src="https://docs-backend.fivem.net/weapons/WEAPON_COMPACTRIFLE.png" alt="Compact Rifle" width="160" height="90" loading="lazy"><span class="vname">Compact Rifle</span><code>WEAPON_COMPACTRIFLE</code><span class="vmeta">Fusil d'assaut · DLC : mplowrider2</span><a href="fabricants/shrewsbury.html">Shrewsbury</a></div>
+<div class="vcard" id="weapon_heavyrifle"><img src="https://docs-backend.fivem.net/weapons/WEAPON_HEAVYRIFLE.png" alt="Heavy Rifle" width="160" height="90" loading="lazy"><span class="vname">Heavy Rifle</span><code>WEAPON_HEAVYRIFLE</code><span class="vmeta">Fusil d'assaut · DLC : mpsecurity</span><a href="fabricants/vom-feuer.html">Vom Feuer</a></div>
+<div class="vcard" id="weapon_militaryrifle"><img src="https://docs-backend.fivem.net/weapons/WEAPON_MILITARYRIFLE.png" alt="Military Rifle" width="160" height="90" loading="lazy"><span class="vname">Military Rifle</span><code>WEAPON_MILITARYRIFLE</code><span class="vmeta">Fusil d'assaut · DLC : mpheist4</span><a href="fabricants/vom-feuer.html">Vom Feuer</a></div>
+<div class="vcard" id="weapon_tacticalrifle"><img src="https://docs-backend.fivem.net/weapons/WEAPON_TACTICALRIFLE.png" alt="Service Carbine" width="160" height="90" loading="lazy"><span class="vname">Service Carbine</span><code>WEAPON_TACTICALRIFLE</code><span class="vmeta">Fusil d'assaut · DLC : mpsum2</span><a href="fabricants/vom-feuer.html">Vom Feuer</a></div>
+<div class="vcard" id="weapon_specialcarbine"><img src="https://docs-backend.fivem.net/weapons/WEAPON_SPECIALCARBINE.png" alt="Special Carbine" width="160" height="90" loading="lazy"><span class="vname">Special Carbine</span><code>WEAPON_SPECIALCARBINE</code><span class="vmeta">Fusil d'assaut · DLC : mpbusiness</span><a href="fabricants/vom-feuer.html">Vom Feuer</a></div>
+<div class="vcard" id="weapon_specialcarbine_mk2"><img src="https://docs-backend.fivem.net/weapons/WEAPON_SPECIALCARBINE_MK2.png" alt="Special Carbine Mk II" width="160" height="90" loading="lazy"><span class="vname">Special Carbine Mk II</span><code>WEAPON_SPECIALCARBINE_MK2</code><span class="vmeta">Fusil d'assaut · DLC : mpchristmas2017</span><a href="fabricants/vom-feuer.html">Vom Feuer</a></div>
+</div>
+
+Sources : [documentation FiveM, armes](https://docs.fivem.net/docs/game-references/weapon-models/) (noms, hash, DLC, images ; Rockstar Games) ; fabricants : catégories « Weapons manufactured by … » du [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Consulté le 2026-12-12.

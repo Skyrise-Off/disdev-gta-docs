@@ -28,3 +28,4 @@
 .dd-card-text { font-size: 0.8rem; color: $grey-dk-000; }
 .dd-card-badge { align-self: flex-start; margin-top: 4px; padding: 1px 8px; border-radius: 999px; font-size: 0.7rem; background: $grey-lt-100; color: $grey-dk-200; }
 @media (prefers-reduced-motion: reduce) { .dd-card { transition: none; } .dd-card:hover { transform: none; } }
+.vcard .vmeta { font-size: 0.75rem; color: $grey-dk-000; }

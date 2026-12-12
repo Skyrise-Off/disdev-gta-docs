@@ -38,4 +38,5 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 ## Notes
 
+- Coil fabrique aussi des armes : voir [ses armes](../../armes/fabricants/coil.md).
 - Source consultée le 2026-12-12.

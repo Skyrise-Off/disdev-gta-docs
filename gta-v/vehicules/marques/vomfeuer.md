@@ -33,5 +33,5 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 ## Notes
 
-- Absente de la catégorie des constructeurs du wiki : c'est d'abord un fabricant d'armes.
+- Absente de la catégorie des constructeurs du wiki : c'est d'abord un fabricant d'armes, voir [ses armes](../../armes/fabricants/vom-feuer.md).
 - Source consultée le 2026-12-12.

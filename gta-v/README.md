@@ -18,7 +18,7 @@ cards:
     url: /gta-v/armes/
     image: https://docs.fivem.net/weapons/WEAPON_CARBINERIFLE.png
     fit: logo
-    text: Armes et fabricants
+    text: 113 armes par catégorie, fabricants
   - title: Personnages
     url: /gta-v/personnages/
     image: https://docs.fivem.net/peds/player_zero.webp

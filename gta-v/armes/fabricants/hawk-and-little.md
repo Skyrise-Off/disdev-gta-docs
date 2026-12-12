@@ -1,0 +1,100 @@
+---
+title: "Hawk & Little (armes)"
+parent: Fabricants d'armes
+grand_parent: Armes
+cards:
+  - title: "Bullpup Rifle"
+    url: "/gta-v/armes/fusils-d-assaut.html#weapon_bullpuprifle"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_BULLPUPRIFLE.png"
+    fit: "logo"
+    text: "WEAPON_BULLPUPRIFLE"
+  - title: "Bullpup Rifle Mk II"
+    url: "/gta-v/armes/fusils-d-assaut.html#weapon_bullpuprifle_mk2"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_BULLPUPRIFLE_MK2.png"
+    fit: "logo"
+    text: "WEAPON_BULLPUPRIFLE_MK2"
+  - title: "Bullpup Shotgun"
+    url: "/gta-v/armes/fusils-a-pompe.html#weapon_bullpupshotgun"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_BULLPUPSHOTGUN.png"
+    fit: "logo"
+    text: "WEAPON_BULLPUPSHOTGUN"
+  - title: "BZ Gas"
+    url: "/gta-v/armes/projectiles.html#weapon_bzgas"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_BZGAS.png"
+    fit: "logo"
+    text: "WEAPON_BZGAS"
+  - title: "Combat Pistol"
+    url: "/gta-v/armes/pistolets.html#weapon_combatpistol"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_COMBATPISTOL.png"
+    fit: "logo"
+    text: "WEAPON_COMBATPISTOL"
+  - title: "Flare"
+    url: "/gta-v/armes/projectiles.html#weapon_flare"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_FLARE.png"
+    fit: "logo"
+    text: "WEAPON_FLARE"
+  - title: "Heavy Revolver"
+    url: "/gta-v/armes/pistolets.html#weapon_revolver"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_REVOLVER.png"
+    fit: "logo"
+    text: "WEAPON_REVOLVER"
+  - title: "Heavy Revolver Mk II"
+    url: "/gta-v/armes/pistolets.html#weapon_revolver_mk2"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_REVOLVER_MK2.png"
+    fit: "logo"
+    text: "WEAPON_REVOLVER_MK2"
+  - title: "Homing Launcher"
+    url: "/gta-v/armes/armes-lourdes.html#weapon_hominglauncher"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_HOMINGLAUNCHER.png"
+    fit: "logo"
+    text: "WEAPON_HOMINGLAUNCHER"
+  - title: "Knife"
+    url: "/gta-v/armes/melee.html#weapon_knife"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_KNIFE.png"
+    fit: "logo"
+    text: "WEAPON_KNIFE"
+  - title: "Mini SMG"
+    url: "/gta-v/armes/mitraillettes.html#weapon_minismg"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_MINISMG.png"
+    fit: "logo"
+    text: "WEAPON_MINISMG"
+  - title: "Pistol"
+    url: "/gta-v/armes/pistolets.html#weapon_pistol"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_PISTOL.png"
+    fit: "logo"
+    text: "WEAPON_PISTOL"
+  - title: "Pistol Mk II"
+    url: "/gta-v/armes/pistolets.html#weapon_pistol_mk2"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_PISTOL_MK2.png"
+    fit: "logo"
+    text: "WEAPON_PISTOL_MK2"
+  - title: "SMG"
+    url: "/gta-v/armes/mitraillettes.html#weapon_smg"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_SMG.png"
+    fit: "logo"
+    text: "WEAPON_SMG"
+  - title: "SMG Mk II"
+    url: "/gta-v/armes/mitraillettes.html#weapon_smg_mk2"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_SMG_MK2.png"
+    fit: "logo"
+    text: "WEAPON_SMG_MK2"
+  - title: "Tear Gas"
+    url: "/gta-v/armes/projectiles.html#weapon_smokegrenade"
+    image: "https://docs-backend.fivem.net/weapons/WEAPON_SMOKEGRENADE.png"
+    fit: "logo"
+    text: "WEAPON_SMOKEGRENADE"
+---
+
+# Hawk & Little
+
+<img src="https://static.wikia.nocookie.net/gtawiki/images/4/49/H%26L-GTAO-Logo.png/revision/latest" alt="Logo Hawk &amp; Little" height="64">
+
+<small>Logo : [GTA Wiki](https://gta.fandom.com/wiki/Hawk_&_Little) (Rockstar Games)</small>
+
+Fabricant d'armes : pistolets, mitraillettes, fusils bullpup, grenades et lanceurs.
+
+## Armes (16)
+
+{% include cards.html items=page.cards size="small" %}
+
+Sources : [GTA Wiki, Hawk & Little](https://gta.fandom.com/wiki/Hawk_&_Little) et sa catégorie d'armes ; [documentation FiveM, armes](https://docs.fivem.net/docs/game-references/weapon-models/). Consulté le 2026-12-12.

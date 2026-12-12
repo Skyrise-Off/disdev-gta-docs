@@ -60,7 +60,7 @@ const dataDir = path.join(root, '_data');
 if (fs.existsSync(dataDir)) for (const f of fs.readdirSync(dataDir)) cardSources.push(['_data/' + f, fs.readFileSync(path.join(dataDir, f), 'utf8')]);
 let cards = 0;
 for (const [rel, text] of cardSources)
-  for (const [, u] of text.matchAll(/^\s*-?\s*url:\s*"?([^"\s]+)"?/gm)) { cards++; if (!byUrl[u]) fail(rel, `card url not found ${u}`); }
+  for (const [, u] of text.matchAll(/^\s*-?\s*url:\s*"?([^"\s]+)"?/gm)) { cards++; const [p, a] = u.split('#'); if (!byUrl[p]) fail(rel, `card url not found ${u}`); else checkAnchor(rel, byUrl[p], a, u); }
 console.log(`${cards} card links checked`);
 console.log(`${pages.length} pages, ${errors} problem(s)`);
 process.exit(errors ? 1 : 0);
