@@ -3,6 +3,7 @@ title: Véhicules
 parent: GTA V
 nav_order: 1
 has_children: true
+has_toc: false
 permalink: /gta-v/vehicules/
 cards:
   - title: Catalogue par classe

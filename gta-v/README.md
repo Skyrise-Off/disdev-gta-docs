@@ -2,6 +2,7 @@
 title: GTA V
 nav_order: 2
 has_children: true
+has_toc: false
 permalink: /gta-v/
 cards:
   - title: Véhicules
