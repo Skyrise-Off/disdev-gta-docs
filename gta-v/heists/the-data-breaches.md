@@ -3,6 +3,7 @@ title: "The Data Breaches"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 12
+nav_exclude: true
 lang: "en"
 generated: true
 ---

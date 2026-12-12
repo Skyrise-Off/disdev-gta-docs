@@ -2,6 +2,7 @@
 title: "Vom Feuer (vapen)"
 parent: "Vapentillverkare"
 grand_parent: "Vapen"
+nav_exclude: true
 cards:
   - title: "Advanced Rifle"
     url: "/sv/gta-v/weapons/assault-rifles.html#weapon_advancedrifle"
@@ -154,7 +155,7 @@ generated: true
 
 # Vom Feuer
 
-<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/de/VomFeuer-GTAO-Logo.png/revision/latest" alt="Logo Vom Feuer" style="--logo-w: 39%" loading="lazy"></span>
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/de/VomFeuer-GTAO-Logo.png/revision/latest" alt="Logo Vom Feuer" style="--logo-w: 39%" loading="lazy" decoding="async"></span>
 
 <small>Logotyp: [GTA Wiki](https://gta.fandom.com/wiki/Vom_Feuer) (Rockstar Games)</small>
 

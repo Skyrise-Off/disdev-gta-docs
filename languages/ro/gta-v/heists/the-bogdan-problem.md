@@ -3,6 +3,7 @@ title: "The Bogdan Problem"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 13
+nav_exclude: true
 permalink: "/ro/gta-v/heists/the-bogdan-problem.html"
 lang: "ro"
 generated: true

@@ -3,6 +3,7 @@ title: "The Diamond Casino Heist"
 parent: "Loupeže"
 grand_parent: "GTA V"
 nav_order: 15
+nav_exclude: true
 permalink: "/cs/gta-v/heists/the-diamond-casino-heist.html"
 lang: "cs"
 generated: true

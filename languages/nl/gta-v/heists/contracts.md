@@ -3,6 +3,7 @@ title: "Contracts (Auto Shop Robbery Contracts)"
 parent: "Overvallen"
 grand_parent: "GTA V"
 nav_order: 17
+nav_exclude: true
 permalink: "/nl/gta-v/heists/contracts.html"
 lang: "nl"
 generated: true

@@ -3,6 +3,7 @@ title: "Oscar Guzman Flies Again"
 parent: "Golpes"
 grand_parent: "GTA V"
 nav_order: 21
+nav_exclude: true
 permalink: "/es/gta-v/heists/oscar-guzman-flies-again.html"
 lang: "es"
 generated: true

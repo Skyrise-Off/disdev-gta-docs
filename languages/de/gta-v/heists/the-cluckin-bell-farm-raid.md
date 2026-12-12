@@ -3,6 +3,7 @@ title: "The Cluckin' Bell Farm Raid"
 parent: "Überfälle"
 grand_parent: "GTA V"
 nav_order: 19
+nav_exclude: true
 permalink: "/de/gta-v/heists/the-cluckin-bell-farm-raid.html"
 lang: "de"
 generated: true

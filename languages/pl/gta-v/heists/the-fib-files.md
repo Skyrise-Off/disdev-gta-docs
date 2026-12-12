@@ -3,6 +3,7 @@ title: "The FIB Files"
 parent: "Napady"
 grand_parent: "GTA V"
 nav_order: 20
+nav_exclude: true
 permalink: "/pl/gta-v/heists/the-fib-files.html"
 lang: "pl"
 generated: true

@@ -3,6 +3,7 @@ title: "Blitz Play"
 parent: "Kupper"
 grand_parent: "GTA V"
 nav_order: 3
+nav_exclude: true
 permalink: "/sv/gta-v/heists/blitz-play.html"
 lang: "sv"
 generated: true

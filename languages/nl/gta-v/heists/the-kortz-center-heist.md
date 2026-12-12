@@ -3,6 +3,7 @@ title: "The Kortz Center Heist"
 parent: "Overvallen"
 grand_parent: "GTA V"
 nav_order: 22
+nav_exclude: true
 permalink: "/nl/gta-v/heists/the-kortz-center-heist.html"
 lang: "nl"
 generated: true

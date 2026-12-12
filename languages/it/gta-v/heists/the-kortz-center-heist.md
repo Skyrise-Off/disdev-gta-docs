@@ -3,6 +3,7 @@ title: "The Kortz Center Heist"
 parent: "Colpi"
 grand_parent: "GTA V"
 nav_order: 22
+nav_exclude: true
 permalink: "/it/gta-v/heists/the-kortz-center-heist.html"
 lang: "it"
 generated: true

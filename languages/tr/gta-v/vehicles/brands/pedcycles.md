@@ -2,6 +2,7 @@
 title: "PED Cycles"
 parent: "Araç markaları"
 grand_parent: "Araçlar"
+nav_exclude: true
 permalink: "/tr/gta-v/vehicles/brands/pedcycles.html"
 lang: "tr"
 generated: true

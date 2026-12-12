@@ -3,6 +3,7 @@ title: "The Paleto Score"
 parent: "Überfälle"
 grand_parent: "GTA V"
 nav_order: 4
+nav_exclude: true
 permalink: "/de/gta-v/heists/the-paleto-score.html"
 lang: "de"
 generated: true

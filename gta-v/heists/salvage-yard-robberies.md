@@ -3,6 +3,7 @@ title: "Salvage Yard Robberies"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 18
+nav_exclude: true
 lang: "en"
 generated: true
 ---

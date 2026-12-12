@@ -8,3 +8,8 @@ license: "Szövegeink, adataink és illusztrációink a <a href=\"https://creati
 toLight: "Váltás világos témára"
 toDark: "Váltás sötét témára"
 top: "Vissza a tetejére"
+lbClose: "Bezárás"
+lbPrev: "Előző"
+lbNext: "Következő"
+lbOpen: "Kép nagyítása"
+lbImage: "Kép"

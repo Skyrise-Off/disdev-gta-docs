@@ -54,7 +54,7 @@ generated: true
 
 # GTA V
 
-<img class="dd-banner" src="{{ '/assets/images/cards/gta-v.webp' | relative_url }}" alt="" width="1200" height="675">
+<img class="dd-banner" src="{{ '/assets/images/cards/gta-v.webp' | relative_url }}" alt="" width="960" height="540">
 
 Scegli una categoria.
 

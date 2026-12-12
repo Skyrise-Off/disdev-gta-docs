@@ -2,6 +2,7 @@
 title: "Shrewsbury (vapen)"
 parent: "Vapentillverkare"
 grand_parent: "Vapen"
+nav_exclude: true
 cards:
   - title: "Assault Rifle"
     url: "/sv/gta-v/weapons/assault-rifles.html#weapon_assaultrifle"
@@ -94,7 +95,7 @@ generated: true
 
 # Shrewsbury
 
-<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/6f/Shrewsbury-GTAO-Logo.png/revision/latest" alt="Logo Shrewsbury" style="--logo-w: 39%" loading="lazy"></span>
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/6f/Shrewsbury-GTAO-Logo.png/revision/latest" alt="Logo Shrewsbury" style="--logo-w: 39%" loading="lazy" decoding="async"></span>
 
 <small>Logotyp: [GTA Wiki](https://gta.fandom.com/wiki/Shrewsbury) (Rockstar Games)</small>
 

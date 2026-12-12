@@ -3,6 +3,7 @@ title: "The Big Score"
 parent: "Überfälle"
 grand_parent: "GTA V"
 nav_order: 6
+nav_exclude: true
 permalink: "/de/gta-v/heists/the-big-score.html"
 lang: "de"
 generated: true

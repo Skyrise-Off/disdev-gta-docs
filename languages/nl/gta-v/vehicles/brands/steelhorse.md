@@ -2,6 +2,7 @@
 title: "Steel Horse"
 parent: "Voertuigmerken"
 grand_parent: "Voertuigen"
+nav_exclude: true
 permalink: "/nl/gta-v/vehicles/brands/steelhorse.html"
 lang: "nl"
 generated: true

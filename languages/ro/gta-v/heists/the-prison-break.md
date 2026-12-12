@@ -3,6 +3,7 @@ title: "The Prison Break"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 8
+nav_exclude: true
 permalink: "/ro/gta-v/heists/the-prison-break.html"
 lang: "ro"
 generated: true

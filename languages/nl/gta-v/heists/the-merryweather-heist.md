@@ -3,6 +3,7 @@ title: "The Merryweather Heist"
 parent: "Overvallen"
 grand_parent: "GTA V"
 nav_order: 2
+nav_exclude: true
 permalink: "/nl/gta-v/heists/the-merryweather-heist.html"
 lang: "nl"
 generated: true

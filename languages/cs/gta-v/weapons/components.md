@@ -3,6 +3,7 @@ title: "Všechny součásti"
 parent: "Zbraně"
 grand_parent: "GTA V"
 nav_order: 21
+search_exclude: true
 permalink: "/cs/gta-v/weapons/components.html"
 icon: "puzzle"
 lang: "cs"

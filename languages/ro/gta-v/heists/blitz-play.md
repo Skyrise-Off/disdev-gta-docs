@@ -3,6 +3,7 @@ title: "Blitz Play"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 3
+nav_exclude: true
 permalink: "/ro/gta-v/heists/blitz-play.html"
 lang: "ro"
 generated: true

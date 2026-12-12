@@ -3,6 +3,7 @@ title: "The Merryweather Heist"
 parent: "Soygunlar"
 grand_parent: "GTA V"
 nav_order: 2
+nav_exclude: true
 permalink: "/tr/gta-v/heists/the-merryweather-heist.html"
 lang: "tr"
 generated: true

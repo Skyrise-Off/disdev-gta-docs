@@ -3,6 +3,7 @@ title: "The Humane Labs Raid"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 9
+nav_exclude: true
 permalink: "/ro/gta-v/heists/the-humane-labs-raid.html"
 lang: "ro"
 generated: true

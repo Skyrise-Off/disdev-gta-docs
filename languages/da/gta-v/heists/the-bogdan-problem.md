@@ -3,6 +3,7 @@ title: "The Bogdan Problem"
 parent: "Kup"
 grand_parent: "GTA V"
 nav_order: 13
+nav_exclude: true
 permalink: "/da/gta-v/heists/the-bogdan-problem.html"
 lang: "da"
 generated: true

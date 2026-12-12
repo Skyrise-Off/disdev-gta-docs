@@ -3,6 +3,7 @@ title: "The Paleto Score"
 parent: "Kup"
 grand_parent: "GTA V"
 nav_order: 4
+nav_exclude: true
 permalink: "/da/gta-v/heists/the-paleto-score.html"
 lang: "da"
 generated: true

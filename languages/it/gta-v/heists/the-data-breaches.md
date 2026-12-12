@@ -3,6 +3,7 @@ title: "The Data Breaches"
 parent: "Colpi"
 grand_parent: "GTA V"
 nav_order: 12
+nav_exclude: true
 permalink: "/it/gta-v/heists/the-data-breaches.html"
 lang: "it"
 generated: true

@@ -3,6 +3,7 @@ title: "The Doomsday Scenario"
 parent: "Golpes"
 grand_parent: "GTA V"
 nav_order: 14
+nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-doomsday-scenario.html"
 lang: "pt-br"
 generated: true

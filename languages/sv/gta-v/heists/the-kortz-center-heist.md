@@ -3,6 +3,7 @@ title: "The Kortz Center Heist"
 parent: "Kupper"
 grand_parent: "GTA V"
 nav_order: 22
+nav_exclude: true
 permalink: "/sv/gta-v/heists/the-kortz-center-heist.html"
 lang: "sv"
 generated: true

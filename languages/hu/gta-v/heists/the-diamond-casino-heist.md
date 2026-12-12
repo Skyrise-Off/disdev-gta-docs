@@ -3,6 +3,7 @@ title: "The Diamond Casino Heist"
 parent: "Rablások"
 grand_parent: "GTA V"
 nav_order: 15
+nav_exclude: true
 permalink: "/hu/gta-v/heists/the-diamond-casino-heist.html"
 lang: "hu"
 generated: true

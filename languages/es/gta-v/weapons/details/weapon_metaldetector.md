@@ -3,6 +3,7 @@ title: "Metal Detector"
 parent: "Varios"
 grand_parent: "Armas"
 nav_exclude: true
+search_exclude: true
 permalink: "/es/gta-v/weapons/details/weapon_metaldetector.html"
 lang: "es"
 generated: true

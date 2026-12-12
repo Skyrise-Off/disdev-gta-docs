@@ -3,6 +3,7 @@ title: "The Jewel Store Job"
 parent: "Rablások"
 grand_parent: "GTA V"
 nav_order: 1
+nav_exclude: true
 permalink: "/hu/gta-v/heists/the-jewel-store-job.html"
 lang: "hu"
 generated: true

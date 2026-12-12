@@ -2,6 +2,7 @@
 title: "Jack Sheepe"
 parent: "Fordonsmärken"
 grand_parent: "Fordon"
+nav_exclude: true
 permalink: "/sv/gta-v/vehicles/brands/jacksheepe.html"
 lang: "sv"
 generated: true

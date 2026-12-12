@@ -3,6 +3,7 @@ title: "The Paleto Score"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 4
+nav_exclude: true
 permalink: "/ro/gta-v/heists/the-paleto-score.html"
 lang: "ro"
 generated: true

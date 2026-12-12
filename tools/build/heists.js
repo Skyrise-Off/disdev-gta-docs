@@ -45,7 +45,7 @@ ${U.sources}: [GTA Wiki](https://gta.fandom.com/wiki/Heists_in_GTA_V), [GTA Wiki
   heists.forEach((x, i) => {
     const vehicles = [...x.vehicleRefs.map(r => `[${r.name}](${h.vehicleUrl(r.spawn)})`), ...x.vehicles.filter(n => !x.vehicleRefs.some(r => r.name === n)).map(n => `${n} <span class="muted">(${U.notInCatalogue})</span>`)];
     const weapons = [...x.weaponRefs.map(r => `[${r.name}](${h.weaponUrl(r.hash)})`), ...x.weapons.filter(n => !x.weaponRefs.some(r => r.name === n)).map(n => `${n} <span class="muted">(${U.notInCatalogue})</span>`)];
-    h.page(lang, `gta-v/heists/${x.slug}.md`, { title: x.name, parent: U.title, grand_parent: h.T.gtav, nav_order: i + 1 }, `
+    h.page(lang, `gta-v/heists/${x.slug}.md`, { title: x.name, parent: U.title, grand_parent: h.T.gtav, nav_order: i + 1, nav_exclude: true }, `
 # ${x.name}
 
 ${x.image ? `<img class="dd-banner dd-banner--photo" src="${x.image}" alt="${h.esc(x.name)}" width="1200" height="675" loading="lazy">\n\n<small>${h.L.image || 'Image'}: [GTA Wiki](https://gta.fandom.com/wiki/File:${encodeURI(x.imageFile.replace(/ /g, '_'))}) (Rockstar Games)</small>` : ''}

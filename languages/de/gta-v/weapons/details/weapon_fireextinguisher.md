@@ -3,6 +3,7 @@ title: "Fire Extinguisher"
 parent: "Sonstiges"
 grand_parent: "Waffen"
 nav_exclude: true
+search_exclude: true
 permalink: "/de/gta-v/weapons/details/weapon_fireextinguisher.html"
 lang: "de"
 generated: true

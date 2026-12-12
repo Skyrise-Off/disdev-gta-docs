@@ -3,6 +3,7 @@ title: "The Kortz Center Heist"
 parent: "Napady"
 grand_parent: "GTA V"
 nav_order: 22
+nav_exclude: true
 permalink: "/pl/gta-v/heists/the-kortz-center-heist.html"
 lang: "pl"
 generated: true

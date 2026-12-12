@@ -3,6 +3,7 @@ title: "Fire Extinguisher"
 parent: "Miscellaneous"
 grand_parent: "Weapons"
 nav_exclude: true
+search_exclude: true
 lang: "en"
 generated: true
 ---

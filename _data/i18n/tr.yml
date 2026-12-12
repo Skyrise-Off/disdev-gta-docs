@@ -8,3 +8,8 @@ license: "Metinlerimiz, verilerimiz ve çizimlerimiz <a href=\"https://creativec
 toLight: "Açık temaya geç"
 toDark: "Koyu temaya geç"
 top: "Başa dön"
+lbClose: "Kapat"
+lbPrev: "Önceki"
+lbNext: "Sonraki"
+lbOpen: "Resmi büyüt"
+lbImage: "Resim"

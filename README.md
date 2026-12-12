@@ -109,7 +109,6 @@ Each page cites its sources and the date they were consulted.
 
 - **Fan-made and non-commercial.** GTA Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and related names, logos and images are trademarks and/or © Take-Two Interactive / Rockstar Games. The site has no ads and sells nothing.
 - **Rockstar material** (pictures, logos) is only linked from its source sites, never stored in this repository and never covered by our CC0 licence. Rights holders can ask for removal through an issue or the Discord ticket channel; we remove on request.
-- **No story spoilers** beyond what the official mission names reveal; heist summaries describe the job, not the story ending.
 - **Hosting** follows the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) and [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) (repository and site far under 1 GB).
 
 ## License

@@ -3,6 +3,7 @@ title: "Tüm parçalar"
 parent: "Silahlar"
 grand_parent: "GTA V"
 nav_order: 21
+search_exclude: true
 permalink: "/tr/gta-v/weapons/components.html"
 icon: "puzzle"
 lang: "tr"

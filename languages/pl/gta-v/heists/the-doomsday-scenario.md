@@ -3,6 +3,7 @@ title: "The Doomsday Scenario"
 parent: "Napady"
 grand_parent: "GTA V"
 nav_order: 14
+nav_exclude: true
 permalink: "/pl/gta-v/heists/the-doomsday-scenario.html"
 lang: "pl"
 generated: true

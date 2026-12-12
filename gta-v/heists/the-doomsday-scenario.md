@@ -3,6 +3,7 @@ title: "The Doomsday Scenario"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 14
+nav_exclude: true
 lang: "en"
 generated: true
 ---

@@ -3,6 +3,7 @@ title: "Contracts (Auto Shop Robbery Contracts)"
 parent: "Golpes"
 grand_parent: "GTA V"
 nav_order: 17
+nav_exclude: true
 permalink: "/es/gta-v/heists/contracts.html"
 lang: "es"
 generated: true

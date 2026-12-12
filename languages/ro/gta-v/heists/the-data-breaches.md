@@ -3,6 +3,7 @@ title: "The Data Breaches"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 12
+nav_exclude: true
 permalink: "/ro/gta-v/heists/the-data-breaches.html"
 lang: "ro"
 generated: true

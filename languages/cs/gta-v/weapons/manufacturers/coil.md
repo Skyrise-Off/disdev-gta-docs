@@ -2,6 +2,7 @@
 title: "Coil (zbraně)"
 parent: "Výrobci zbraní"
 grand_parent: "Zbraně"
+nav_exclude: true
 cards:
   - title: "Combat PDW"
     url: "/cs/gta-v/weapons/smgs.html#weapon_combatpdw"
@@ -52,7 +53,7 @@ generated: true
 
 # Coil
 
-<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/3f/Coil-GTAO-Logo.png/revision/latest" alt="Logo Coil" style="--logo-w: 53%" loading="lazy"></span>
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/3f/Coil-GTAO-Logo.png/revision/latest" alt="Logo Coil" style="--logo-w: 53%" loading="lazy" decoding="async"></span>
 
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/Coil) (Rockstar Games)</small>
 

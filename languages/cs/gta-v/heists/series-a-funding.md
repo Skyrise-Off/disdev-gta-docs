@@ -3,6 +3,7 @@ title: "Series A Funding"
 parent: "Loupeže"
 grand_parent: "GTA V"
 nav_order: 10
+nav_exclude: true
 permalink: "/cs/gta-v/heists/series-a-funding.html"
 lang: "cs"
 generated: true

@@ -3,6 +3,7 @@ title: "The Humane Labs Raid"
 parent: "Braquages"
 grand_parent: "GTA V"
 nav_order: 9
+nav_exclude: true
 permalink: "/fr/gta-v/heists/the-humane-labs-raid.html"
 lang: "fr"
 generated: true

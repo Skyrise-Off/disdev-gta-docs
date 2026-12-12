@@ -3,6 +3,7 @@ title: "The Jewel Store Job"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 1
+nav_exclude: true
 lang: "en"
 generated: true
 ---

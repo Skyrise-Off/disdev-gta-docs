@@ -3,6 +3,7 @@ title: "Oscar Guzman Flies Again"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 21
+nav_exclude: true
 lang: "en"
 generated: true
 ---

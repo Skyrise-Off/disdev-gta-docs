@@ -3,6 +3,7 @@ title: "The Cayo Perico Heist"
 parent: "Braquages"
 grand_parent: "GTA V"
 nav_order: 16
+nav_exclude: true
 permalink: "/fr/gta-v/heists/the-cayo-perico-heist.html"
 lang: "fr"
 generated: true

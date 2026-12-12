@@ -3,6 +3,7 @@ title: "The Cayo Perico Heist"
 parent: "Loupeže"
 grand_parent: "GTA V"
 nav_order: 16
+nav_exclude: true
 permalink: "/cs/gta-v/heists/the-cayo-perico-heist.html"
 lang: "cs"
 generated: true

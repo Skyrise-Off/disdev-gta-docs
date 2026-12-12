@@ -3,6 +3,7 @@ title: "The Pacific Standard Job"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 11
+nav_exclude: true
 lang: "en"
 generated: true
 ---

@@ -3,6 +3,7 @@ title: "The Humane Labs Raid"
 parent: "Napady"
 grand_parent: "GTA V"
 nav_order: 9
+nav_exclude: true
 permalink: "/pl/gta-v/heists/the-humane-labs-raid.html"
 lang: "pl"
 generated: true

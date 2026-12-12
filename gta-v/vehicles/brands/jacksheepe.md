@@ -2,6 +2,7 @@
 title: "Jack Sheepe"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
+nav_exclude: true
 lang: "en"
 generated: true
 ---

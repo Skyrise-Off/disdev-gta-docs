@@ -3,6 +3,7 @@ title: "The Cayo Perico Heist"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 16
+nav_exclude: true
 lang: "en"
 generated: true
 ---

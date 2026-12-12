@@ -3,6 +3,7 @@ title: "Contracts (Auto Shop Robbery Contracts)"
 parent: "Soygunlar"
 grand_parent: "GTA V"
 nav_order: 17
+nav_exclude: true
 permalink: "/tr/gta-v/heists/contracts.html"
 lang: "tr"
 generated: true

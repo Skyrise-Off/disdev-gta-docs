@@ -3,6 +3,7 @@ title: "The Jewel Store Job"
 parent: "Braquages"
 grand_parent: "GTA V"
 nav_order: 1
+nav_exclude: true
 permalink: "/fr/gta-v/heists/the-jewel-store-job.html"
 lang: "fr"
 generated: true

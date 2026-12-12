@@ -3,6 +3,7 @@ title: "The Pacific Standard Job"
 parent: "Colpi"
 grand_parent: "GTA V"
 nav_order: 11
+nav_exclude: true
 permalink: "/it/gta-v/heists/the-pacific-standard-job.html"
 lang: "it"
 generated: true

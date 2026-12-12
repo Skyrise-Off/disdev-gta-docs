@@ -3,6 +3,7 @@ title: "Series A Funding"
 parent: "Napady"
 grand_parent: "GTA V"
 nav_order: 10
+nav_exclude: true
 permalink: "/pl/gta-v/heists/series-a-funding.html"
 lang: "pl"
 generated: true

@@ -3,6 +3,7 @@ title: "The Humane Labs Raid"
 parent: "Kupper"
 grand_parent: "GTA V"
 nav_order: 9
+nav_exclude: true
 permalink: "/sv/gta-v/heists/the-humane-labs-raid.html"
 lang: "sv"
 generated: true

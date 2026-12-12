@@ -3,6 +3,7 @@ title: "The Pacific Standard Job"
 parent: "Loupeže"
 grand_parent: "GTA V"
 nav_order: 11
+nav_exclude: true
 permalink: "/cs/gta-v/heists/the-pacific-standard-job.html"
 lang: "cs"
 generated: true

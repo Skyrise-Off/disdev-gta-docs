@@ -3,6 +3,7 @@ title: "The Merryweather Heist"
 parent: "Loupeže"
 grand_parent: "GTA V"
 nav_order: 2
+nav_exclude: true
 permalink: "/cs/gta-v/heists/the-merryweather-heist.html"
 lang: "cs"
 generated: true

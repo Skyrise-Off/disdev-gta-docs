@@ -3,6 +3,7 @@ title: "Blitz Play"
 parent: "Rablások"
 grand_parent: "GTA V"
 nav_order: 3
+nav_exclude: true
 permalink: "/hu/gta-v/heists/blitz-play.html"
 lang: "hu"
 generated: true

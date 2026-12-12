@@ -3,6 +3,7 @@ title: "Salvage Yard Robberies"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 18
+nav_exclude: true
 permalink: "/ro/gta-v/heists/salvage-yard-robberies.html"
 lang: "ro"
 generated: true

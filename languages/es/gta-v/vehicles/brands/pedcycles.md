@@ -2,6 +2,7 @@
 title: "PED Cycles"
 parent: "Marcas de vehículos"
 grand_parent: "Vehículos"
+nav_exclude: true
 permalink: "/es/gta-v/vehicles/brands/pedcycles.html"
 lang: "es"
 generated: true

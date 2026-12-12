@@ -2,6 +2,7 @@
 title: "PED Cycles"
 parent: "Fordonsmärken"
 grand_parent: "Fordon"
+nav_exclude: true
 permalink: "/sv/gta-v/vehicles/brands/pedcycles.html"
 lang: "sv"
 generated: true

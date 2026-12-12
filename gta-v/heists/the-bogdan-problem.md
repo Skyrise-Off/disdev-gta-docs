@@ -3,6 +3,7 @@ title: "The Bogdan Problem"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 13
+nav_exclude: true
 lang: "en"
 generated: true
 ---

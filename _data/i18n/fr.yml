@@ -7,3 +7,8 @@ license: "Nos textes, données et illustrations sont sous <a href=\"https://crea
 toLight: "Passer au thème clair"
 toDark: "Passer au thème sombre"
 top: "Retour en haut"
+lbClose: "Fermer"
+lbPrev: "Précédent"
+lbNext: "Suivant"
+lbOpen: "Agrandir l’image"
+lbImage: "Image"

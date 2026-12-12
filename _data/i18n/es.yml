@@ -8,3 +8,8 @@ license: "Nuestros textos, datos e ilustraciones se publican bajo <a href=\"http
 toLight: "Cambiar al tema claro"
 toDark: "Cambiar al tema oscuro"
 top: "Volver arriba"
+lbClose: "Cerrar"
+lbPrev: "Anterior"
+lbNext: "Siguiente"
+lbOpen: "Ampliar imagen"
+lbImage: "Imagen"

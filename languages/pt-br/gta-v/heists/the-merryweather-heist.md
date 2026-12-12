@@ -3,6 +3,7 @@ title: "The Merryweather Heist"
 parent: "Golpes"
 grand_parent: "GTA V"
 nav_order: 2
+nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-merryweather-heist.html"
 lang: "pt-br"
 generated: true

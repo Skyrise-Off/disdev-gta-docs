@@ -3,6 +3,7 @@ title: "The Diamond Casino Heist"
 parent: "Napady"
 grand_parent: "GTA V"
 nav_order: 15
+nav_exclude: true
 permalink: "/pl/gta-v/heists/the-diamond-casino-heist.html"
 lang: "pl"
 generated: true

@@ -3,6 +3,7 @@ title: "The Big Score"
 parent: "Loupeže"
 grand_parent: "GTA V"
 nav_order: 6
+nav_exclude: true
 permalink: "/cs/gta-v/heists/the-big-score.html"
 lang: "cs"
 generated: true

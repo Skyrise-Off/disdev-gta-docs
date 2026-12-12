@@ -3,6 +3,7 @@ title: "Összes alkatrész"
 parent: "Fegyverek"
 grand_parent: "GTA V"
 nav_order: 21
+search_exclude: true
 permalink: "/hu/gta-v/weapons/components.html"
 icon: "puzzle"
 lang: "hu"

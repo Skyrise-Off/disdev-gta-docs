@@ -3,6 +3,7 @@ title: "The FIB Files"
 parent: "Rablások"
 grand_parent: "GTA V"
 nav_order: 20
+nav_exclude: true
 permalink: "/hu/gta-v/heists/the-fib-files.html"
 lang: "hu"
 generated: true

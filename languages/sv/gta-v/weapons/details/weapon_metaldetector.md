@@ -3,6 +3,7 @@ title: "Metal Detector"
 parent: "Övrigt"
 grand_parent: "Vapen"
 nav_exclude: true
+search_exclude: true
 permalink: "/sv/gta-v/weapons/details/weapon_metaldetector.html"
 lang: "sv"
 generated: true

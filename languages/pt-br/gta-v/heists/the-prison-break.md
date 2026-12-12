@@ -3,6 +3,7 @@ title: "The Prison Break"
 parent: "Golpes"
 grand_parent: "GTA V"
 nav_order: 8
+nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-prison-break.html"
 lang: "pt-br"
 generated: true

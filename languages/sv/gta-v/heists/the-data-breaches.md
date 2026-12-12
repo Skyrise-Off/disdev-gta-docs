@@ -3,6 +3,7 @@ title: "The Data Breaches"
 parent: "Kupper"
 grand_parent: "GTA V"
 nav_order: 12
+nav_exclude: true
 permalink: "/sv/gta-v/heists/the-data-breaches.html"
 lang: "sv"
 generated: true

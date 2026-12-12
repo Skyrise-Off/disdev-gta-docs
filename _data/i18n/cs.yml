@@ -8,3 +8,8 @@ license: "Naše texty, data a ilustrace jsou zveřejněny pod licencí <a href=\
 toLight: "Přepnout na světlý motiv"
 toDark: "Přepnout na tmavý motiv"
 top: "Zpět nahoru"
+lbClose: "Zavřít"
+lbPrev: "Předchozí"
+lbNext: "Další"
+lbOpen: "Zvětšit obrázek"
+lbImage: "Obrázek"

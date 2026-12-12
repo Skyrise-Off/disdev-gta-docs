@@ -2,6 +2,7 @@
 title: "Jack Sheepe"
 parent: "Voertuigmerken"
 grand_parent: "Voertuigen"
+nav_exclude: true
 permalink: "/nl/gta-v/vehicles/brands/jacksheepe.html"
 lang: "nl"
 generated: true

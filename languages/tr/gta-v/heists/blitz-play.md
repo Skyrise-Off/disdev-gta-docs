@@ -3,6 +3,7 @@ title: "Blitz Play"
 parent: "Soygunlar"
 grand_parent: "GTA V"
 nav_order: 3
+nav_exclude: true
 permalink: "/tr/gta-v/heists/blitz-play.html"
 lang: "tr"
 generated: true

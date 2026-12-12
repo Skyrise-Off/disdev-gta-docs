@@ -3,6 +3,7 @@ title: "The Humane Labs Raid"
 parent: "Rablások"
 grand_parent: "GTA V"
 nav_order: 9
+nav_exclude: true
 permalink: "/hu/gta-v/heists/the-humane-labs-raid.html"
 lang: "hu"
 generated: true

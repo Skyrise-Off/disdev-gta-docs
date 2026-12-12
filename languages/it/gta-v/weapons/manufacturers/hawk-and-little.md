@@ -2,6 +2,7 @@
 title: "Hawk & Little (armi)"
 parent: "Produttori di armi"
 grand_parent: "Armi"
+nav_exclude: true
 cards:
   - title: "Bullpup Rifle"
     url: "/it/gta-v/weapons/assault-rifles.html#weapon_bullpuprifle"
@@ -106,7 +107,7 @@ generated: true
 
 # Hawk & Little
 
-<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/49/H%26L-GTAO-Logo.png/revision/latest" alt="Logo Hawk &amp; Little" style="--logo-w: 39%" loading="lazy"></span>
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/49/H%26L-GTAO-Logo.png/revision/latest" alt="Logo Hawk &amp; Little" style="--logo-w: 39%" loading="lazy" decoding="async"></span>
 
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/Hawk_&_Little) (Rockstar Games)</small>
 

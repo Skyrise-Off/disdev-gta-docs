@@ -3,6 +3,7 @@ title: "The Jewel Store Job"
 parent: "Colpi"
 grand_parent: "GTA V"
 nav_order: 1
+nav_exclude: true
 permalink: "/it/gta-v/heists/the-jewel-store-job.html"
 lang: "it"
 generated: true

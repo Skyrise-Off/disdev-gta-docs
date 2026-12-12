@@ -3,6 +3,7 @@ title: "The Bureau Raid"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 5
+nav_exclude: true
 permalink: "/ro/gta-v/heists/the-bureau-raid.html"
 lang: "ro"
 generated: true

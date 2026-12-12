@@ -2,6 +2,7 @@
 title: "PED Cycles"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
+nav_exclude: true
 lang: "en"
 generated: true
 ---

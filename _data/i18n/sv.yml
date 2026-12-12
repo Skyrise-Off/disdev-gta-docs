@@ -8,3 +8,8 @@ license: "Våra texter, data och illustrationer släpps under <a href=\"https://
 toLight: "Byt till ljust tema"
 toDark: "Byt till mörkt tema"
 top: "Till toppen"
+lbClose: "Stäng"
+lbPrev: "Föregående"
+lbNext: "Nästa"
+lbOpen: "Förstora bilden"
+lbImage: "Bild"

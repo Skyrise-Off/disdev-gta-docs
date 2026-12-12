@@ -3,6 +3,7 @@ title: "The Cluckin' Bell Farm Raid"
 parent: "Colpi"
 grand_parent: "GTA V"
 nav_order: 19
+nav_exclude: true
 permalink: "/it/gta-v/heists/the-cluckin-bell-farm-raid.html"
 lang: "it"
 generated: true

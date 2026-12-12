@@ -2,6 +2,7 @@
 title: "Steel Horse"
 parent: "Fordonsmärken"
 grand_parent: "Fordon"
+nav_exclude: true
 permalink: "/sv/gta-v/vehicles/brands/steelhorse.html"
 lang: "sv"
 generated: true

@@ -3,6 +3,7 @@ title: "The Paleto Score"
 parent: "Loupeže"
 grand_parent: "GTA V"
 nav_order: 4
+nav_exclude: true
 permalink: "/cs/gta-v/heists/the-paleto-score.html"
 lang: "cs"
 generated: true

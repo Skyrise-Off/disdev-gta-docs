@@ -2,6 +2,7 @@
 title: "Jack Sheepe"
 parent: "Járműmárkák"
 grand_parent: "Járművek"
+nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/jacksheepe.html"
 lang: "hu"
 generated: true

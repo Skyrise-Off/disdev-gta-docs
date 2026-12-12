@@ -2,6 +2,7 @@
 title: "Steel Horse"
 parent: "Járműmárkák"
 grand_parent: "Járművek"
+nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/steelhorse.html"
 lang: "hu"
 generated: true

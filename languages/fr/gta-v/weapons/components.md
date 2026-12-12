@@ -3,6 +3,7 @@ title: "Tous les composants"
 parent: "Armes"
 grand_parent: "GTA V"
 nav_order: 21
+search_exclude: true
 permalink: "/fr/gta-v/weapons/components.html"
 icon: "puzzle"
 lang: "fr"

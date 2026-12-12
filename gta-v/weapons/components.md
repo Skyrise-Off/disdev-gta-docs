@@ -3,6 +3,7 @@ title: "All components"
 parent: "Weapons"
 grand_parent: "GTA V"
 nav_order: 21
+search_exclude: true
 icon: "puzzle"
 lang: "en"
 generated: true

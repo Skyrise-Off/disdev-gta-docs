@@ -3,6 +3,7 @@ title: "The Prison Break"
 parent: "Rablások"
 grand_parent: "GTA V"
 nav_order: 8
+nav_exclude: true
 permalink: "/hu/gta-v/heists/the-prison-break.html"
 lang: "hu"
 generated: true

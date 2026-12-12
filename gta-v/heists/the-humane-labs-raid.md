@@ -3,6 +3,7 @@ title: "The Humane Labs Raid"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 9
+nav_exclude: true
 lang: "en"
 generated: true
 ---

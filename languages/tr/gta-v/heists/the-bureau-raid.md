@@ -3,6 +3,7 @@ title: "The Bureau Raid"
 parent: "Soygunlar"
 grand_parent: "GTA V"
 nav_order: 5
+nav_exclude: true
 permalink: "/tr/gta-v/heists/the-bureau-raid.html"
 lang: "tr"
 generated: true

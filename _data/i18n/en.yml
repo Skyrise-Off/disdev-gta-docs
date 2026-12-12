@@ -7,3 +7,8 @@ license: "Our texts, data and illustrations are released under <a href=\"https:/
 toLight: "Switch to light theme"
 toDark: "Switch to dark theme"
 top: "Back to top"
+lbClose: "Close"
+lbPrev: "Previous"
+lbNext: "Next"
+lbOpen: "Enlarge picture"
+lbImage: "Picture"

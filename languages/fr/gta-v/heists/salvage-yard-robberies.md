@@ -3,6 +3,7 @@ title: "Salvage Yard Robberies"
 parent: "Braquages"
 grand_parent: "GTA V"
 nav_order: 18
+nav_exclude: true
 permalink: "/fr/gta-v/heists/salvage-yard-robberies.html"
 lang: "fr"
 generated: true

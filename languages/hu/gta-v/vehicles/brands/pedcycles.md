@@ -2,6 +2,7 @@
 title: "PED Cycles"
 parent: "Járműmárkák"
 grand_parent: "Járművek"
+nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/pedcycles.html"
 lang: "hu"
 generated: true

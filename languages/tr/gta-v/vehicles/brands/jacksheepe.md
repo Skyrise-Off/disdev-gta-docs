@@ -2,6 +2,7 @@
 title: "Jack Sheepe"
 parent: "Araç markaları"
 grand_parent: "Araçlar"
+nav_exclude: true
 permalink: "/tr/gta-v/vehicles/brands/jacksheepe.html"
 lang: "tr"
 generated: true

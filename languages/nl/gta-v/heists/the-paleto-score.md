@@ -3,6 +3,7 @@ title: "The Paleto Score"
 parent: "Overvallen"
 grand_parent: "GTA V"
 nav_order: 4
+nav_exclude: true
 permalink: "/nl/gta-v/heists/the-paleto-score.html"
 lang: "nl"
 generated: true

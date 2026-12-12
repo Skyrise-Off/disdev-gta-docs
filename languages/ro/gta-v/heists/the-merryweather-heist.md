@@ -3,6 +3,7 @@ title: "The Merryweather Heist"
 parent: "Jafuri"
 grand_parent: "GTA V"
 nav_order: 2
+nav_exclude: true
 permalink: "/ro/gta-v/heists/the-merryweather-heist.html"
 lang: "ro"
 generated: true

@@ -3,6 +3,7 @@ title: "Metal Detector"
 parent: "Ostatní"
 grand_parent: "Zbraně"
 nav_exclude: true
+search_exclude: true
 permalink: "/cs/gta-v/weapons/details/weapon_metaldetector.html"
 lang: "cs"
 generated: true

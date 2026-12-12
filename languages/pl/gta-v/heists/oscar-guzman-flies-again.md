@@ -3,6 +3,7 @@ title: "Oscar Guzman Flies Again"
 parent: "Napady"
 grand_parent: "GTA V"
 nav_order: 21
+nav_exclude: true
 permalink: "/pl/gta-v/heists/oscar-guzman-flies-again.html"
 lang: "pl"
 generated: true

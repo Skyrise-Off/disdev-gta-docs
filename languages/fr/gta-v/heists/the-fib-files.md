@@ -3,6 +3,7 @@ title: "The FIB Files"
 parent: "Braquages"
 grand_parent: "GTA V"
 nav_order: 20
+nav_exclude: true
 permalink: "/fr/gta-v/heists/the-fib-files.html"
 lang: "fr"
 generated: true

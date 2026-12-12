@@ -3,6 +3,7 @@ title: "The Bureau Raid"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 5
+nav_exclude: true
 lang: "en"
 generated: true
 ---

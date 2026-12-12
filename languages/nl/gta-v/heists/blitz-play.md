@@ -3,6 +3,7 @@ title: "Blitz Play"
 parent: "Overvallen"
 grand_parent: "GTA V"
 nav_order: 3
+nav_exclude: true
 permalink: "/nl/gta-v/heists/blitz-play.html"
 lang: "nl"
 generated: true

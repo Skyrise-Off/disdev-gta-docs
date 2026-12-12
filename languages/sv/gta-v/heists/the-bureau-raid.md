@@ -3,6 +3,7 @@ title: "The Bureau Raid"
 parent: "Kupper"
 grand_parent: "GTA V"
 nav_order: 5
+nav_exclude: true
 permalink: "/sv/gta-v/heists/the-bureau-raid.html"
 lang: "sv"
 generated: true

@@ -3,6 +3,7 @@ title: "The Fleeca Job"
 parent: "Kup"
 grand_parent: "GTA V"
 nav_order: 7
+nav_exclude: true
 permalink: "/da/gta-v/heists/the-fleeca-job.html"
 lang: "da"
 generated: true

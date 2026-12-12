@@ -3,6 +3,7 @@ title: "Series A Funding"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 10
+nav_exclude: true
 lang: "en"
 generated: true
 ---

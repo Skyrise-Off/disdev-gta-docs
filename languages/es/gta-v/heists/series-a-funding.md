@@ -3,6 +3,7 @@ title: "Series A Funding"
 parent: "Golpes"
 grand_parent: "GTA V"
 nav_order: 10
+nav_exclude: true
 permalink: "/es/gta-v/heists/series-a-funding.html"
 lang: "es"
 generated: true

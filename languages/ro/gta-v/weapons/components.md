@@ -3,6 +3,7 @@ title: "Toate componentele"
 parent: "Arme"
 grand_parent: "GTA V"
 nav_order: 21
+search_exclude: true
 permalink: "/ro/gta-v/weapons/components.html"
 icon: "puzzle"
 lang: "ro"

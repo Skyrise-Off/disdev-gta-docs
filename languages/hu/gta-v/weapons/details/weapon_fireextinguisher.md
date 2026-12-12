@@ -3,6 +3,7 @@ title: "Fire Extinguisher"
 parent: "Egyéb"
 grand_parent: "Fegyverek"
 nav_exclude: true
+search_exclude: true
 permalink: "/hu/gta-v/weapons/details/weapon_fireextinguisher.html"
 lang: "hu"
 generated: true

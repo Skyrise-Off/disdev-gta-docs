@@ -3,6 +3,7 @@ title: "Unholy Hellbringer"
 parent: "Machinegeweren"
 grand_parent: "Wapens"
 nav_exclude: true
+search_exclude: true
 permalink: "/nl/gta-v/weapons/details/weapon_raycarbine.html"
 lang: "nl"
 generated: true
@@ -11,7 +12,7 @@ generated: true
 # Unholy Hellbringer
 
 <div class="weapon-head">
-<span class="vpic"><img src="https://docs-backend.fivem.net/weapons/WEAPON_RAYCARBINE.png" alt="Unholy Hellbringer" width="160" height="90" loading="lazy"></span>
+<span class="vpic"><img src="https://docs-backend.fivem.net/weapons/WEAPON_RAYCARBINE.png" alt="Unholy Hellbringer" width="160" height="90" loading="lazy" decoding="async"></span>
 <dl class="vfields vfields--page">
 <div><dt>Hash</dt><dd title="WEAPON_RAYCARBINE"><code>WEAPON_RAYCARBINE</code><button type="button" class="vcopy" data-copy="WEAPON_RAYCARBINE" data-done="Gekopieerd" aria-label="Kopiëren WEAPON_RAYCARBINE" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="1198256469"><code>1198256469</code><button type="button" class="vcopy" data-copy="1198256469" data-done="Gekopieerd" aria-label="Kopiëren 1198256469" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>

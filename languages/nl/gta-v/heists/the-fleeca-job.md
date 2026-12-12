@@ -3,6 +3,7 @@ title: "The Fleeca Job"
 parent: "Overvallen"
 grand_parent: "GTA V"
 nav_order: 7
+nav_exclude: true
 permalink: "/nl/gta-v/heists/the-fleeca-job.html"
 lang: "nl"
 generated: true

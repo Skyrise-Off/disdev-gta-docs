@@ -3,6 +3,7 @@ title: "Fire Extinguisher"
 parent: "Overig"
 grand_parent: "Wapens"
 nav_exclude: true
+search_exclude: true
 permalink: "/nl/gta-v/weapons/details/weapon_fireextinguisher.html"
 lang: "nl"
 generated: true

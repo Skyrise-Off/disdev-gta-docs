@@ -3,6 +3,7 @@ title: "The Bureau Raid"
 parent: "Golpes"
 grand_parent: "GTA V"
 nav_order: 5
+nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-bureau-raid.html"
 lang: "pt-br"
 generated: true

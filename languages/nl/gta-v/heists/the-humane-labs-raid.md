@@ -3,6 +3,7 @@ title: "The Humane Labs Raid"
 parent: "Overvallen"
 grand_parent: "GTA V"
 nav_order: 9
+nav_exclude: true
 permalink: "/nl/gta-v/heists/the-humane-labs-raid.html"
 lang: "nl"
 generated: true

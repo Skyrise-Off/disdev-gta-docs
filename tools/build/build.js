@@ -57,7 +57,14 @@ const logoWidth = ratio => {
   const w = Math.min(ratio * h, 13.6);
   return Math.round(w / 16 * 100);
 };
-const logoImg = (url, alt, ratio, size) => `<span class="dd-logo dd-logo--${size}"><img src="${url}" alt="${esc(alt)}" style="--logo-w: ${logoWidth(ratio)}%" loading="lazy"></span>`;
+const logoImg = (url, alt, ratio, size) => `<span class="dd-logo dd-logo--${size}"><img src="${url}" alt="${esc(alt)}" style="--logo-w: ${logoWidth(ratio)}%" loading="lazy" decoding="async"></span>`;
+
+// ---------- search: one small index per language (Just the Docs builds one index for the whole site) ----------
+// tools/build/templates/search-data.json is the theme's v0.12.0 template filtered on page.lang.
+function writeSearchData() {
+  const tpl = fs.readFileSync(path.join(__dirname, 'templates', 'search-data.json'), 'utf8');
+  for (const lang of LANGS) fs.writeFileSync(path.join(ROOT, 'assets', 'js', `search-${lang}.json`), tpl.replace(/__LANG__/g, lang));
+}
 
 // ---------- catalogue cards (vehicles and weapons share one component) ----------
 // Card = picture, name (one line, full name in title), subtitle (brand or maker with its mini logo),
@@ -68,9 +75,9 @@ const copyBtn = (value, L) => `<button type="button" class="vcopy" data-copy="${
 // row: plain value wrapped in a span so a long value ends with an ellipsis; codeRow: code value with a copy button.
 const row = (label, html, title) => `<div><dt>${label}</dt><dd${title ? ` title="${esc(title)}"` : ''}><span class="vval">${html}</span></dd></div>`;
 const codeRow = (label, value, L) => `<div><dt>${label}</dt><dd title="${esc(value)}"><code>${esc(value)}</code>${copyBtn(value, L)}</dd></div>`;
-const picture = (src, alt, noImage, fit) => src ? `<span class="vpic${fit ? ' vpic--' + fit : ''}"><img src="${src}" alt="${esc(alt)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
+const picture = (src, alt, noImage, fit) => src ? `<span class="vpic${fit ? ' vpic--' + fit : ''}"><img src="${src}" alt="${esc(alt)}" width="160" height="90" loading="lazy" decoding="async"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
 const cardName = (name, href) => href ? `<a class="vname" href="${href}" title="${esc(name)}">${esc(name)}</a>` : `<span class="vname" title="${esc(name)}">${esc(name)}</span>`;
-const subtitle = (label, href, logo) => href ? `<a class="vsub" href="${href}">${logo ? `<img src="${logo}" alt="" loading="lazy">` : ''}<span>${esc(label)}</span></a>` : `<span class="vsub vsub--none">${esc(label)}</span>`;
+const subtitle = (label, href, logo) => href ? `<a class="vsub" href="${href}">${logo ? `<img src="${logo}" alt="" loading="lazy" decoding="async">` : ''}<span>${esc(label)}</span></a>` : `<span class="vsub vsub--none">${esc(label)}</span>`;
 // dirs: { brands: path to the brands folder, catalogue: path to the catalogue folder } from the current page.
 const vehicleCard = (v, t, L, dirs, opts = {}) => {
   const b = brandByMake[v.make];
@@ -190,7 +197,7 @@ ${t.home.contribute}
   ] }, `
 # ${T.gtav}
 
-<img class="dd-banner" src="{{ '/assets/images/cards/gta-v.webp' | relative_url }}" alt="" width="1200" height="675">
+<img class="dd-banner" src="{{ '/assets/images/cards/gta-v.webp' | relative_url }}" alt="" width="960" height="540">
 
 ${t.gtav.intro}
 
@@ -250,7 +257,7 @@ ${t.catalogue.sources} ${sourcesLine(t)}
   CLASSES.forEach((c, i) => {
     const list = vehicles.filter(v => v.class === i).sort(byName);
     const cards = list.map(v => vehicleCard(v, t, L, { brands: '../brands/', catalogue: '' }, { withId: true }));
-    page(lang, `gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.md`, { title: c, parent: T.catalogue, grand_parent: T.vehicles, nav_order: i + 1 }, `
+    page(lang, `gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.md`, { title: c, parent: T.catalogue, grand_parent: T.vehicles, nav_order: i + 1, nav_exclude: true }, `
 # ${c}
 
 ${t.catalogue.classIntro(list.length, i)} ${t.catalogue.backLinks}
@@ -334,7 +341,7 @@ ${Br.imagesLine}
 <div class="vgrid">
 ${list.map(v => vehicleCard(v, t, L, { brands: '', catalogue: '../catalogue/' }, { nameHref: `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}` })).join('\n')}
 </div>` : '';
-    page(lang, `gta-v/vehicles/brands/${b.slug}.md`, { title: b.name, parent: T.brands, grand_parent: T.vehicles }, `
+    page(lang, `gta-v/vehicles/brands/${b.slug}.md`, { title: b.name, parent: T.brands, grand_parent: T.vehicles, nav_exclude: true }, `
 # ${b.name}
 
 ${b.logo ? `${logoImg(b.logo, 'Logo ' + b.name, b.logoRatio, 'lg')}
@@ -433,7 +440,7 @@ ${tints.map((x, i) => `<tr><td><code>${i}</code></td><td>${swatch(x)}${esc(x)}</
     const d = COMPONENTS[w.hash] || { components: [], tints: [] };
     const cat = weaponCat(w)[0], m = makerOf[w.name];
     const groups = COMP_TYPES.map(ty => [ty, d.components.filter(c => compType(c.name) === ty)]).filter(([, l]) => l.length);
-    page(lang, `gta-v/weapons/details/${weaponAnchor(w)}.md`, { title: w.name, parent: t.weaponCats[cat], grand_parent: T.weapons, nav_exclude: true }, `
+    page(lang, `gta-v/weapons/details/${weaponAnchor(w)}.md`, { title: w.name, parent: t.weaponCats[cat], grand_parent: T.weapons, nav_exclude: true, search_exclude: true }, `
 # ${w.name}
 
 <div class="weapon-head">
@@ -462,7 +469,7 @@ ${W.sources} ${sourcesLine(t)}
 `);
   }
   const allComps = Object.values(compIndex);
-  page(lang, 'gta-v/weapons/components.md', { title: L.allComponents, parent: T.weapons, grand_parent: T.gtav, nav_order: 21 }, `
+  page(lang, 'gta-v/weapons/components.md', { title: L.allComponents, parent: T.weapons, grand_parent: T.gtav, nav_order: 21, search_exclude: true }, `
 # ${L.allComponents}
 
 ${L.componentsIntro(allComps.length)}
@@ -487,7 +494,7 @@ ${W.manOthers} ${sourcesLine(t)}
     const list = weapons.filter(w => makerOf[w.name] === m).sort((a, b) => a.name.localeCompare(b.name));
     const wikiOnly = m.wikiWeapons.map(x => x.replace(/ \(HD Universe\)$/, '')).filter(x => !weapons.some(w => w.name === x));
     const vb = m.vehicleBrand ? brands.find(b => b.slug === m.vehicleBrand) : null;
-    page(lang, `gta-v/weapons/manufacturers/${m.slug}.md`, { title: W.manTitle(m.name), parent: T.manufacturers, grand_parent: T.weapons,
+    page(lang, `gta-v/weapons/manufacturers/${m.slug}.md`, { title: W.manTitle(m.name), parent: T.manufacturers, grand_parent: T.weapons, nav_exclude: true,
       cards: list.map(w => ({ title: w.name, url: link(lang, `/gta-v/weapons/${weaponCat(w)[0]}.html#${weaponAnchor(w)}`), image: w.img, fit: 'contain', text: w.hash })) }, `
 # ${m.name}
 
@@ -507,6 +514,7 @@ ${t.words.sources}${lang === 'fr' ? ' :' : ':'} [GTA Wiki, ${m.wiki}](${wikiUrl(
 
   // UI texts for the includes (search, footer, switcher)
   fs.mkdirSync(path.join(ROOT, '_data', 'i18n'), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, '_data', 'i18n', `${lang}.yml`), '# Generated by tools/build/build.js\n' + Object.entries({ ...t.ui, toLight: L.toLight, toDark: L.toDark, top: L.top }).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n') + '\n');
+  fs.writeFileSync(path.join(ROOT, '_data', 'i18n', `${lang}.yml`), '# Generated by tools/build/build.js\n' + Object.entries({ ...t.ui, toLight: L.toLight, toDark: L.toDark, top: L.top, lbClose: L.lbClose, lbPrev: L.lbPrev, lbNext: L.lbNext, lbOpen: L.lbOpen, lbImage: L.lbImage }).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n') + '\n');
 }
+writeSearchData();
 console.log(`${written} pages written for ${LANGS.join(', ')}`);

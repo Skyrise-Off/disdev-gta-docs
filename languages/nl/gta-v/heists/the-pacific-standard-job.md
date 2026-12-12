@@ -3,6 +3,7 @@ title: "The Pacific Standard Job"
 parent: "Overvallen"
 grand_parent: "GTA V"
 nav_order: 11
+nav_exclude: true
 permalink: "/nl/gta-v/heists/the-pacific-standard-job.html"
 lang: "nl"
 generated: true

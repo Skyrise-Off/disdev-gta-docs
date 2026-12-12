@@ -1,54 +1,14 @@
+{%- assign i18n = site.data.i18n[page.lang] -%}
 <script>
 // Theme: dark by default (color_scheme: dark); a saved choice wins, applied before the first paint.
 (function () {
   var saved = null;
   try { saved = localStorage.getItem('gtadocs-theme'); } catch (e) {}
-  if (saved === 'light') {
-    document.write('<link rel="stylesheet" id="gtadocs-light" href="{{ "/assets/css/just-the-docs-light.css" | relative_url }}">');
-    document.documentElement.setAttribute('data-theme', 'light');
-  } else {
-    document.documentElement.setAttribute('data-theme', 'dark');
-  }
+  if (saved === 'light') document.write('<link rel="stylesheet" id="gtadocs-light" href="{{ "/assets/css/just-the-docs-light.css" | relative_url }}">');
+  document.documentElement.setAttribute('data-theme', saved === 'light' ? 'light' : 'dark');
+  document.documentElement.lang = '{{ page.lang | default: site.lang }}';
 })();
-document.addEventListener('click', function (e) {
-  if (!e.target.closest) return;
-  // Copy buttons of the catalogue cards and tables
-  var b = e.target.closest('.vcopy');
-  if (b && navigator.clipboard) {
-    navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
-      b.classList.add('is-copied');
-      clearTimeout(b._t);
-      b._t = setTimeout(function () { b.classList.remove('is-copied'); }, 1500);
-    });
-    return;
-  }
-  // Theme toggle
-  if (e.target.closest('.theme-toggle')) {
-    var btn = e.target.closest('.theme-toggle');
-    var light = document.documentElement.getAttribute('data-theme') !== 'light';
-    var extra = document.getElementById('gtadocs-light');
-    if (extra) extra.parentNode.removeChild(extra);
-    jtd.setTheme(light ? 'light' : 'dark');
-    document.documentElement.setAttribute('data-theme', light ? 'light' : 'dark');
-    try { localStorage.setItem('gtadocs-theme', light ? 'light' : 'dark'); } catch (err) {}
-    gtadocsToggleLabel();
-    return;
-  }
-  // Back to top
-  if (e.target.closest('.to-top')) {
-    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-  }
-});
-// The toggle's label names the theme it switches to.
-function gtadocsToggleLabel() {
-  var btn = document.querySelector('.theme-toggle');
-  if (!btn) return;
-  var label = btn.getAttribute(document.documentElement.getAttribute('data-theme') === 'light' ? 'data-to-dark' : 'data-to-light');
-  btn.setAttribute('aria-label', label); btn.setAttribute('title', label);
-}
-document.addEventListener('DOMContentLoaded', gtadocsToggleLabel);
-window.addEventListener('scroll', function () {
-  var t = document.querySelector('.to-top');
-  if (t) t.classList.toggle('is-visible', window.scrollY > window.innerHeight);
-}, { passive: true });
+window.GTADOCS_LANG = '{{ page.lang | default: site.lang }}';
+window.GTADOCS = { lbClose: {{ i18n.lbClose | jsonify }}, lbPrev: {{ i18n.lbPrev | jsonify }}, lbNext: {{ i18n.lbNext | jsonify }}, lbOpen: {{ i18n.lbOpen | jsonify }}, lbImage: {{ i18n.lbImage | jsonify }} };
 </script>
+<script src="{{ '/assets/js/gtadocs.js' | relative_url }}" defer></script>

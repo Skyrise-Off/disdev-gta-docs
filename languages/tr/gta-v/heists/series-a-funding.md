@@ -3,6 +3,7 @@ title: "Series A Funding"
 parent: "Soygunlar"
 grand_parent: "GTA V"
 nav_order: 10
+nav_exclude: true
 permalink: "/tr/gta-v/heists/series-a-funding.html"
 lang: "tr"
 generated: true

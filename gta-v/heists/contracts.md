@@ -3,6 +3,7 @@ title: "Contracts (Auto Shop Robbery Contracts)"
 parent: "Heists"
 grand_parent: "GTA V"
 nav_order: 17
+nav_exclude: true
 lang: "en"
 generated: true
 ---

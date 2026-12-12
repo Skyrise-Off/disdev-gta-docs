@@ -3,6 +3,7 @@ title: "Blitz Play"
 parent: "Braquages"
 grand_parent: "GTA V"
 nav_order: 3
+nav_exclude: true
 permalink: "/fr/gta-v/heists/blitz-play.html"
 lang: "fr"
 generated: true
