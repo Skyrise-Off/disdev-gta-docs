@@ -82,4 +82,6 @@ Všechny zbraně hry (113) podle kategorií a jejich výrobci.
 
 Přímý odkaz na zbraň: `<category>.md#<hash in lower case>` (např. [Pistol](pistols.md#weapon_pistol)). Padák není v seznamu zbraní dokumentace FiveM.
 
+[Všechny součásti →](components.md)
+
 Zdroje: [dokumentace FiveM, zbraně](https://docs.fivem.net/docs/game-references/weapon-models/) (názvy, hashe, modely, DLC, obrázky; Rockstar Games); výrobci: kategorie „Weapons manufactured by …“ na [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Navštíveno 2026-12-12.

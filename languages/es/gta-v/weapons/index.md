@@ -82,4 +82,6 @@ Las 113 armas del juego, por categoría, y sus fabricantes.
 
 Enlace directo a un arma: `<category>.md#<hash in lower case>` (p. ej. [Pistol](pistols.md#weapon_pistol)). El paracaídas no está en la lista de armas de la documentación de FiveM.
 
+[Todos los componentes →](components.md)
+
 Fuentes: [documentación de FiveM, armas](https://docs.fivem.net/docs/game-references/weapon-models/) (nombres, hashes, modelos, DLC, imágenes; Rockstar Games); fabricantes: categorías «Weapons manufactured by …» de la [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Consultado el 2026-12-12.

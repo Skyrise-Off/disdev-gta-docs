@@ -82,4 +82,6 @@ Alle 113 Waffen des Spiels nach Kategorie sowie ihre Hersteller.
 
 Direktlink zu einer Waffe: `<category>.md#<hash in lower case>` (z. B. [Pistol](pistols.md#weapon_pistol)). Der Fallschirm ist nicht in der Waffenliste der FiveM-Dokumentation.
 
+[Alle Komponenten →](components.md)
+
 Quellen: [FiveM-Dokumentation, Waffen](https://docs.fivem.net/docs/game-references/weapon-models/) (Namen, Hashes, Modelle, DLC, Bilder; Rockstar Games); Hersteller: Kategorien „Weapons manufactured by …“ des [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Abgerufen am 2026-12-12.

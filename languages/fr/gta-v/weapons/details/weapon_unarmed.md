@@ -1,0 +1,35 @@
+---
+title: "Unarmed"
+parent: "Mêlée"
+grand_parent: "Armes"
+nav_exclude: true
+permalink: "/fr/gta-v/weapons/details/weapon_unarmed.html"
+lang: "fr"
+generated: true
+---
+
+# Unarmed
+
+<div class="weapon-head">
+<span class="vpic"><img src="https://docs-backend.fivem.net/weapons/WEAPON_UNARMED.png" alt="Unarmed" width="160" height="90" loading="lazy"></span>
+<dl class="vfields vfields--page">
+<div><dt>Hash</dt><dd title="WEAPON_UNARMED"><code>WEAPON_UNARMED</code><button type="button" class="vcopy" data-copy="WEAPON_UNARMED" data-done="Copié" aria-label="Copier WEAPON_UNARMED" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
+<div><dt>Hash key</dt><dd title="2725352035"><code>2725352035</code><button type="button" class="vcopy" data-copy="2725352035" data-done="Copié" aria-label="Copier 2725352035" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
+<div><dt>Model</dt><dd><code></code><button type="button" class="vcopy" data-copy="" data-done="Copié" aria-label="Copier " title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
+<div><dt>DLC</dt><dd>Base game</dd></div>
+<div><dt>Group</dt><dd><a href="../melee.html#weapon_unarmed">Unarmed</a></dd></div>
+<div><dt>Fabricant</dt><dd>Non cité par le wiki</dd></div>
+</dl>
+</div>
+
+Composants et teintes tels que listés par la documentation FiveM.
+
+## Composants (0)
+
+Aucun composant.
+
+## Teintes (0)
+
+Aucune teinte.
+
+Sources : [documentation FiveM, armes](https://docs.fivem.net/docs/game-references/weapon-models/) (noms, hash, modèles, DLC, images ; Rockstar Games) ; fabricants : catégories « Weapons manufactured by … » du [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Consulté le 2026-12-12.

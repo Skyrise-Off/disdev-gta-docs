@@ -1,0 +1,35 @@
+---
+title: "Acid Package"
+parent: "Kastvapen"
+grand_parent: "Vapen"
+nav_exclude: true
+permalink: "/sv/gta-v/weapons/details/weapon_acidpackage.html"
+lang: "sv"
+generated: true
+---
+
+# Acid Package
+
+<div class="weapon-head">
+<span class="vpic"><img src="https://docs-backend.fivem.net/weapons/WEAPON_ACIDPACKAGE.png" alt="Acid Package" width="160" height="90" loading="lazy"></span>
+<dl class="vfields vfields--page">
+<div><dt>Hash</dt><dd title="WEAPON_ACIDPACKAGE"><code>WEAPON_ACIDPACKAGE</code><button type="button" class="vcopy" data-copy="WEAPON_ACIDPACKAGE" data-done="Kopierat" aria-label="Kopiera WEAPON_ACIDPACKAGE" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
+<div><dt>Hash key</dt><dd title="4159824478"><code>4159824478</code><button type="button" class="vcopy" data-copy="4159824478" data-done="Kopierat" aria-label="Kopiera 4159824478" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
+<div><dt>Model</dt><dd title="W_AM_Papers_XM3"><code>W_AM_Papers_XM3</code><button type="button" class="vcopy" data-copy="W_AM_Papers_XM3" data-done="Kopierat" aria-label="Kopiera W_AM_Papers_XM3" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
+<div><dt>DLC</dt><dd>mpchristmas3</dd></div>
+<div><dt>Group</dt><dd><a href="../thrown.html#weapon_acidpackage">Thrown</a></dd></div>
+<div><dt>Tillverkare</dt><dd>Inte namngiven av wikin</dd></div>
+</dl>
+</div>
+
+Komponenter och färger enligt FiveM-dokumentationen.
+
+## Komponenter (0)
+
+Inga komponenter.
+
+## Färger (0)
+
+Inga färger.
+
+Källor: [FiveM-dokumentationen, vapen](https://docs.fivem.net/docs/game-references/weapon-models/) (namn, hashar, modeller, DLC, bilder; Rockstar Games); tillverkare: kategorierna ”Weapons manufactured by …” på [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Hämtad 2026-12-12.

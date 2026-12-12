@@ -82,4 +82,6 @@ Les 113 armes du jeu, par catégorie, et leurs fabricants.
 
 Lien direct vers une arme : `<catégorie>.md#<hash en minuscules>` (ex. [Pistol](pistols.md#weapon_pistol)). Le parachute n'est pas dans la liste des armes de la documentation FiveM.
 
+[Tous les composants →](components.md)
+
 Sources : [documentation FiveM, armes](https://docs.fivem.net/docs/game-references/weapon-models/) (noms, hash, modèles, DLC, images ; Rockstar Games) ; fabricants : catégories « Weapons manufactured by … » du [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Consulté le 2026-12-12.

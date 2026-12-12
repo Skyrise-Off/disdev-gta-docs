@@ -1,0 +1,12 @@
+<script>
+// Copy buttons of the catalogue cards and tables: copies data-copy, shows data-done for 1.5 s.
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('.vcopy');
+  if (!b || !navigator.clipboard) return;
+  navigator.clipboard.writeText(b.getAttribute('data-copy')).then(function () {
+    b.classList.add('is-copied');
+    clearTimeout(b._t);
+    b._t = setTimeout(function () { b.classList.remove('is-copied'); }, 1500);
+  });
+});
+</script>

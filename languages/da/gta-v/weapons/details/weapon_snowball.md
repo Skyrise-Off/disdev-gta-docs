@@ -1,0 +1,35 @@
+---
+title: "Snowball"
+parent: "Kastevåben"
+grand_parent: "Våben"
+nav_exclude: true
+permalink: "/da/gta-v/weapons/details/weapon_snowball.html"
+lang: "da"
+generated: true
+---
+
+# Snowball
+
+<div class="weapon-head">
+<span class="vpic"><img src="https://docs-backend.fivem.net/weapons/WEAPON_SNOWBALL.png" alt="Snowball" width="160" height="90" loading="lazy"></span>
+<dl class="vfields vfields--page">
+<div><dt>Hash</dt><dd title="WEAPON_SNOWBALL"><code>WEAPON_SNOWBALL</code><button type="button" class="vcopy" data-copy="WEAPON_SNOWBALL" data-done="Kopieret" aria-label="Kopiér WEAPON_SNOWBALL" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
+<div><dt>Hash key</dt><dd title="126349499"><code>126349499</code><button type="button" class="vcopy" data-copy="126349499" data-done="Kopieret" aria-label="Kopiér 126349499" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
+<div><dt>Model</dt><dd title="w_ex_snowball"><code>w_ex_snowball</code><button type="button" class="vcopy" data-copy="w_ex_snowball" data-done="Kopieret" aria-label="Kopiér w_ex_snowball" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
+<div><dt>DLC</dt><dd>mpchristmas2</dd></div>
+<div><dt>Group</dt><dd><a href="../thrown.html#weapon_snowball">Thrown</a></dd></div>
+<div><dt>Producent</dt><dd>Ikke nævnt af wikien</dd></div>
+</dl>
+</div>
+
+Komponenter og farver ifølge FiveM-dokumentationen.
+
+## Komponenter (0)
+
+Ingen komponenter.
+
+## Farver (0)
+
+Ingen farver.
+
+Kilder: [FiveM-dokumentationen, våben](https://docs.fivem.net/docs/game-references/weapon-models/) (navne, hashes, modeller, DLC, billeder; Rockstar Games); producenter: kategorierne »Weapons manufactured by …« på [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Set den 2026-12-12.

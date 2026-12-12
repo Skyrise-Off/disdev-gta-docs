@@ -1,0 +1,3975 @@
+{
+ "WEAPON_SNOWLAUNCHER": {
+  "components": [],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_COMPACTLAUNCHER": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_COMPACTLAUNCHER_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_MINIGUN": {
+  "components": [
+   {
+    "label": "N/A",
+    "name": "COMPONENT_MINIGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_GRENADELAUNCHER_SMOKE": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_HOMINGLAUNCHER": {
+  "components": [
+   {
+    "label": "N/A",
+    "name": "COMPONENT_HOMINGLAUNCHER_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_RAILGUN": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_RAILGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_FIREWORK": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_FIREWORK_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Default tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_GRENADELAUNCHER": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "N/A",
+    "name": "COMPONENT_GRENADELAUNCHER_CLIP_01"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_RPG": {
+  "components": [
+   {
+    "label": "N/A",
+    "name": "COMPONENT_RPG_CLIP_01"
+   },
+   {
+    "label": "Uncle T Finish",
+    "name": "COMPONENT_RPG_VARMOD_TVR"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_RAYMINIGUN": {
+  "components": [
+   {
+    "label": "N/A",
+    "name": "COMPONENT_MINIGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Space Ranger tint",
+   "Purple tint",
+   "Green tint",
+   "Orange tint",
+   "Pink tint",
+   "Gold tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_EMPLAUNCHER": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_EMPLAUNCHER_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_RAILGUNXM3": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_RAILGUNXM3_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_COMBATSHOTGUN": {
+  "components": [
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Default Shells",
+    "name": "COMPONENT_COMBATSHOTGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_AUTOSHOTGUN": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_AUTOSHOTGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_PUMPSHOTGUN": {
+  "components": [
+   {
+    "label": "Dildodude Camo",
+    "name": "COMPONENT_PUMPSHOTGUN_VARMOD_XM3"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_PUMPSHOTGUN_VARMOD_LOWRIDER"
+   },
+   {
+    "label": "N/A",
+    "name": "COMPONENT_PUMPSHOTGUN_CLIP_01"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_SR_SUPP"
+   },
+   {
+    "label": "Bone Finish",
+    "name": "COMPONENT_PUMPSHOTGUN_VARMOD_SECURITY"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_HEAVYSHOTGUN": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_HEAVYSHOTGUN_CLIP_01"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Drum Magazine",
+    "name": "COMPONENT_HEAVYSHOTGUN_CLIP_03"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_HEAVYSHOTGUN_CLIP_02"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_PUMPSHOTGUN_MK2": {
+  "components": [
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_05"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO_MK2"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_02"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_03"
+   },
+   {
+    "label": "Explosive Slugs",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CLIP_EXPLOSIVE"
+   },
+   {
+    "label": "Medium Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL_MK2"
+   },
+   {
+    "label": "Holographic Sight",
+    "name": "COMPONENT_AT_SIGHTS"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Steel Buckshot Shells",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CLIP_ARMORPIERCING"
+   },
+   {
+    "label": "Squared Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_08"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_10"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_SR_SUPP_03"
+   },
+   {
+    "label": "Default Shells",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CLIP_01"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_08"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_06"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_07"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO"
+   },
+   {
+    "label": "Flechette Shells",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CLIP_HOLLOWPOINT"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_09"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_PUMPSHOTGUN_MK2_CAMO_04"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_SAWNOFFSHOTGUN": {
+  "components": [
+   {
+    "label": "Gilded Gun Metal Finish",
+    "name": "COMPONENT_SAWNOFFSHOTGUN_VARMOD_LUXE"
+   },
+   {
+    "label": "N/A",
+    "name": "COMPONENT_SAWNOFFSHOTGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_BULLPUPSHOTGUN": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   },
+   {
+    "label": "N/A",
+    "name": "COMPONENT_BULLPUPSHOTGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_ASSAULTSHOTGUN": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_ASSAULTSHOTGUN_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_ASSAULTSHOTGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_DBSHOTGUN": {
+  "components": [
+   {
+    "label": "N/A",
+    "name": "COMPONENT_DBSHOTGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Default tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_SNIPERRIFLE": {
+  "components": [
+   {
+    "label": "Etched Wood Grip Finish",
+    "name": "COMPONENT_SNIPERRIFLE_VARMOD_LUXE"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_SNIPERRIFLE_CLIP_01"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   },
+   {
+    "label": "Advanced Scope",
+    "name": "COMPONENT_AT_SCOPE_MAX"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_LARGE"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_HEAVYSNIPER_MK2": {
+  "components": [
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Heavy Barrel",
+    "name": "COMPONENT_AT_SR_BARREL_02"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_04"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_05"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CLIP_02"
+   },
+   {
+    "label": "Thermal Scope",
+    "name": "COMPONENT_AT_SCOPE_THERMAL"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_06"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Squared Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_08"
+   },
+   {
+    "label": "Bell-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_09"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Zoom Scope",
+    "name": "COMPONENT_AT_SCOPE_LARGE_MK2"
+   },
+   {
+    "label": "Explosive Rounds",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CLIP_EXPLOSIVE"
+   },
+   {
+    "label": "Default Barrel",
+    "name": "COMPONENT_AT_SR_BARREL_01"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_10"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_SR_SUPP_03"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_07"
+   },
+   {
+    "label": "Night Vision Scope",
+    "name": "COMPONENT_AT_SCOPE_NV"
+   },
+   {
+    "label": "Advanced Scope",
+    "name": "COMPONENT_AT_SCOPE_MAX"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_08"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_02"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_09"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO_03"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CAMO"
+   },
+   {
+    "label": "Armor Piercing Rounds",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CLIP_ARMORPIERCING"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_HEAVYSNIPER_MK2_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_HEAVYSNIPER": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_HEAVYSNIPER_CLIP_01"
+   },
+   {
+    "label": "Advanced Scope",
+    "name": "COMPONENT_AT_SCOPE_MAX"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_LARGE"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_MARKSMANRIFLE_MK2": {
+  "components": [
+   {
+    "label": "Heavy Duty Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_05"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_07"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_06"
+   },
+   {
+    "label": "Slanted Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_06"
+   },
+   {
+    "label": "Default Barrel",
+    "name": "COMPONENT_AT_MRFL_BARREL_01"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_10"
+   },
+   {
+    "label": "Holographic Sight",
+    "name": "COMPONENT_AT_SIGHTS"
+   },
+   {
+    "label": "Split-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_07"
+   },
+   {
+    "label": "Zoom Scope",
+    "name": "COMPONENT_AT_SCOPE_LARGE_FIXED_ZOOM_MK2"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_03"
+   },
+   {
+    "label": "Heavy Barrel",
+    "name": "COMPONENT_AT_MRFL_BARREL_02"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_02"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CLIP_01"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_09"
+   },
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP_02"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Flat Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_01"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_08"
+   },
+   {
+    "label": "Large Scope",
+    "name": "COMPONENT_AT_SCOPE_MEDIUM_MK2"
+   },
+   {
+    "label": "Tactical Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_02"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CLIP_TRACER"
+   },
+   {
+    "label": "Fat-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_03"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CLIP_02"
+   },
+   {
+    "label": "Precision Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_04"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_05"
+   },
+   {
+    "label": "Armor Piercing Rounds",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CLIP_ARMORPIERCING"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_MARKSMANRIFLE_MK2_CAMO_04"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_PRECISIONRIFLE": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_PRECISIONRIFLE_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_MUSKET": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_MUSKET_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Default tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_MARKSMANRIFLE": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_MARKSMANRIFLE_VARMOD_LUXE"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_LARGE_FIXED_ZOOM"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_MARKSMANRIFLE_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_MARKSMANRIFLE_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_FIREEXTINGUISHER": {
+  "components": [],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_SNOWBALL": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_BALL": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_MOLOTOV": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_STICKYBOMB": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_FLARE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_GRENADE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_BZGAS": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_PROXMINE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_PIPEBOMB": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_ACIDPACKAGE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_SMOKEGRENADE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_VINTAGEPISTOL": {
+  "components": [
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_VINTAGEPISTOL_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_VINTAGEPISTOL_CLIP_01"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_PISTOL": {
+  "components": [
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_PI_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP_02"
+   },
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_PISTOL_VARMOD_LUXE"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_PISTOL_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_PISTOL_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_PISTOLXM3": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_PISTOLXM3_CLIP_01"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_PISTOLXM3_SUPP"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_APPISTOL": {
+  "components": [
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_APPISTOL_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_APPISTOL_CLIP_01"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_PI_FLSH"
+   },
+   {
+    "label": "Record A Finish",
+    "name": "COMPONENT_APPISTOL_VARMOD_SECURITY"
+   },
+   {
+    "label": "Gilded Gun Metal Finish",
+    "name": "COMPONENT_APPISTOL_VARMOD_LUXE"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_CERAMICPISTOL": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_CERAMICPISTOL_CLIP_01"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_CERAMICPISTOL_CLIP_02"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_CERAMICPISTOL_SUPP"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_FLAREGUN": {
+  "components": [
+   {
+    "label": "N/A",
+    "name": "COMPONENT_FLAREGUN_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Default tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_GADGETPISTOL": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_GADGETPISTOL_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_COMBATPISTOL": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_COMBATPISTOL_CLIP_01"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_PI_FLSH"
+   },
+   {
+    "label": "Snowman Finish",
+    "name": "COMPONENT_COMBATPISTOL_VARMOD_XMAS23"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP"
+   },
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_COMBATPISTOL_VARMOD_LOWRIDER"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_COMBATPISTOL_CLIP_02"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_SNSPISTOL_MK2": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_SNSPISTOL_MK2_CLIP_01"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_09"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_IND_01_SLIDE"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_09_SLIDE"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_10"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_02_SLIDE"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_08_SLIDE"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_03_SLIDE"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_07"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Mounted Scope",
+    "name": "COMPONENT_AT_PI_RAIL_02"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_PI_FLSH_03"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_06"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_08"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP_02"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_03"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_02"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_10_SLIDE"
+   },
+   {
+    "label": "Hollow Point Rounds",
+    "name": "COMPONENT_SNSPISTOL_MK2_CLIP_HOLLOWPOINT"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_SNSPISTOL_MK2_CLIP_TRACER"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_05"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_04"
+   },
+   {
+    "label": "Compensator",
+    "name": "COMPONENT_AT_PI_COMP_02"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_SNSPISTOL_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_05_SLIDE"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_SNSPISTOL_MK2_CLIP_02"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_07_SLIDE"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_04_SLIDE"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_SNSPISTOL_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_SLIDE"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_SNSPISTOL_MK2_CAMO_06_SLIDE"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_NAVYREVOLVER": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_NAVYREVOLVER_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Default tint"
+  ]
+ },
+ "WEAPON_DOUBLEACTION": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_DOUBLEACTION_CLIP_01"
+   }
+  ],
+  "tints": []
+ },
+ "WEAPON_PISTOL50": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_PISTOL50_CLIP_01"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_PI_FLSH"
+   },
+   {
+    "label": "Platinum Pearl Deluxe Finish",
+    "name": "COMPONENT_PISTOL50_VARMOD_LUXE"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_PISTOL50_CLIP_02"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_RAYPISTOL": {
+  "components": [
+   {
+    "label": "Festive tint",
+    "name": "COMPONENT_RAYPISTOL_VARMOD_XMAS18"
+   }
+  ],
+  "tints": [
+   "Blue tint",
+   "Purple tint",
+   "Green tint",
+   "Orange tint",
+   "Pink tint",
+   "Gold tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_SNSPISTOL": {
+  "components": [
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_SNSPISTOL_CLIP_02"
+   },
+   {
+    "label": "Etched Wood Grip Finish",
+    "name": "COMPONENT_SNSPISTOL_VARMOD_LOWRIDER"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_SNSPISTOL_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_PISTOL_MK2": {
+  "components": [
+   {
+    "label": "Skull",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_04"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_02"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_02_SLIDE"
+   },
+   {
+    "label": "Compensator",
+    "name": "COMPONENT_AT_PI_COMP"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_PISTOL_MK2_CLIP_TRACER"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_PISTOL_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_04_SLIDE"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_10_SLIDE"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_PI_FLSH_02"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_IND_01_SLIDE"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_08"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_PISTOL_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_PISTOL_MK2_CLIP_02"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_09"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP_02"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_10"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_06_SLIDE"
+   },
+   {
+    "label": "Hollow Point Rounds",
+    "name": "COMPONENT_PISTOL_MK2_CLIP_HOLLOWPOINT"
+   },
+   {
+    "label": "Mounted Scope",
+    "name": "COMPONENT_AT_PI_RAIL"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_PISTOL_MK2_CLIP_01"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_03"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_07_SLIDE"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_08_SLIDE"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_SLIDE"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_07"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_09_SLIDE"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_06"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_05_SLIDE"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_03_SLIDE"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_PISTOL_MK2_CAMO_05"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_REVOLVER": {
+  "components": [
+   {
+    "label": "VIP Variant",
+    "name": "COMPONENT_REVOLVER_VARMOD_BOSS"
+   },
+   {
+    "label": "Bodyguard Variant",
+    "name": "COMPONENT_REVOLVER_VARMOD_GOON"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_REVOLVER_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_REVOLVER_MK2": {
+  "components": [
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_02"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_REVOLVER_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO_MK2"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_03"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_REVOLVER_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Hollow Point Rounds",
+    "name": "COMPONENT_REVOLVER_MK2_CLIP_HOLLOWPOINT"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_05"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_06"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_10"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_07"
+   },
+   {
+    "label": "Compensator",
+    "name": "COMPONENT_AT_PI_COMP_03"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_PI_FLSH"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_08"
+   },
+   {
+    "label": "Holographic Sight",
+    "name": "COMPONENT_AT_SIGHTS"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_09"
+   },
+   {
+    "label": "Default Rounds",
+    "name": "COMPONENT_REVOLVER_MK2_CLIP_01"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_REVOLVER_MK2_CLIP_TRACER"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_REVOLVER_MK2_CAMO_04"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_HEAVYPISTOL": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_HEAVYPISTOL_CLIP_01"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_PI_FLSH"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_HEAVYPISTOL_CLIP_02"
+   },
+   {
+    "label": "Etched Wood Grip Finish",
+    "name": "COMPONENT_HEAVYPISTOL_VARMOD_LUXE"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_MARKSMANPISTOL": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_MARKSMANPISTOL_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Default tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_COMBATPDW": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_COMBATPDW_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_COMBATPDW_CLIP_01"
+   },
+   {
+    "label": "Drum Magazine",
+    "name": "COMPONENT_COMBATPDW_CLIP_03"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_MICROSMG": {
+  "components": [
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_MICROSMG_CLIP_02"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_PI_FLSH"
+   },
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_MICROSMG_VARMOD_LUXE"
+   },
+   {
+    "label": "Employee of the Month Finish",
+    "name": "COMPONENT_MICROSMG_VARMOD_FRN"
+   },
+   {
+    "label": "Organics Finish",
+    "name": "COMPONENT_MICROSMG_VARMOD_SECURITY"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO"
+   },
+   {
+    "label": "Dildodude Camo",
+    "name": "COMPONENT_MICROSMG_VARMOD_XM3"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_MICROSMG_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_TECPISTOL": {
+  "components": [
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_TECPISTOL_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_TECPISTOL_CLIP_01"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_SMG": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_SMG_CLIP_01"
+   },
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_SMG_VARMOD_LUXE"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_SMG_CLIP_02"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO_02"
+   },
+   {
+    "label": "Drum Magazine",
+    "name": "COMPONENT_SMG_CLIP_03"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_SMG_MK2": {
+  "components": [
+   {
+    "label": "Heavy Duty Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_05"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_SMG_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_SMG_MK2_CAMO_09"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_SMG_MK2_CAMO_07"
+   },
+   {
+    "label": "Slanted Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_06"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_SMG_MK2_CAMO_06"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_SMG_MK2_CAMO_02"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_SMG_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Hollow Point Rounds",
+    "name": "COMPONENT_SMG_MK2_CLIP_HOLLOWPOINT"
+   },
+   {
+    "label": "Medium Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL_SMG_MK2"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_SMG_MK2_CAMO_10"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_SMG_MK2_CAMO_05"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_SMG_MK2_CAMO_03"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_SMG_MK2_CLIP_01"
+   },
+   {
+    "label": "Split-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_07"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_SMG_MK2_CLIP_TRACER"
+   },
+   {
+    "label": "Holographic Sight",
+    "name": "COMPONENT_AT_SIGHTS_SMG"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_SMG_MK2_CAMO_08"
+   },
+   {
+    "label": "Heavy Barrel",
+    "name": "COMPONENT_AT_SB_BARREL_02"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_SMG_MK2_CLIP_02"
+   },
+   {
+    "label": "Flat Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_01"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_SMG_MK2_CAMO"
+   },
+   {
+    "label": "Tactical Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_02"
+   },
+   {
+    "label": "Default Barrel",
+    "name": "COMPONENT_AT_SB_BARREL_01"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_SMG_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Fat-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_03"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO_02_SMG_MK2"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_SMG_MK2_CAMO_04"
+   },
+   {
+    "label": "Precision Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_04"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_MINISMG": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_MINISMG_CLIP_01"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_MINISMG_CLIP_02"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_MACHINEPISTOL": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_MACHINEPISTOL_CLIP_01"
+   },
+   {
+    "label": "Drum Magazine",
+    "name": "COMPONENT_MACHINEPISTOL_CLIP_03"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_MACHINEPISTOL_CLIP_02"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_PI_SUPP"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_ASSAULTSMG": {
+  "components": [
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_ASSAULTSMG_VARMOD_LOWRIDER"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_ASSAULTSMG_CLIP_01"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_ASSAULTSMG_CLIP_02"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_FERTILIZERCAN": {
+  "components": [],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_PETROLCAN": {
+  "components": [],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_HAZARDCAN": {
+  "components": [],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_WRENCH": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_STONE_HATCHET": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_GOLFCLUB": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_HAMMER": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_CANDYCANE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_NIGHTSTICK": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_CROWBAR": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_FLASHLIGHT": {
+  "components": [
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_FLASHLIGHT_LIGHT"
+   }
+  ],
+  "tints": []
+ },
+ "WEAPON_DAGGER": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_POOLCUE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_BAT": {
+  "components": [
+   {
+    "label": "Trippy",
+    "name": "COMPONENT_BAT_VARMOD_XM3_07"
+   },
+   {
+    "label": "Spatter",
+    "name": "COMPONENT_BAT_VARMOD_XM3_01"
+   },
+   {
+    "label": "Blagueurs",
+    "name": "COMPONENT_BAT_VARMOD_XM3"
+   },
+   {
+    "label": "Bullet Holes",
+    "name": "COMPONENT_BAT_VARMOD_XM3_02"
+   },
+   {
+    "label": "Burger Shot",
+    "name": "COMPONENT_BAT_VARMOD_XM3_03"
+   },
+   {
+    "label": "Wall",
+    "name": "COMPONENT_BAT_VARMOD_XM3_09"
+   },
+   {
+    "label": "Tie-Dye",
+    "name": "COMPONENT_BAT_VARMOD_XM3_08"
+   },
+   {
+    "label": "Fatal Incursion",
+    "name": "COMPONENT_BAT_VARMOD_XM3_05"
+   },
+   {
+    "label": "Lucha Libre",
+    "name": "COMPONENT_BAT_VARMOD_XM3_06"
+   }
+  ],
+  "tints": []
+ },
+ "WEAPON_KNIFE": {
+  "components": [
+   {
+    "label": "Eyes",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3"
+   },
+   {
+    "label": "Spatter",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3_01"
+   },
+   {
+    "label": "Lightning",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3_03"
+   },
+   {
+    "label": "Flames",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3_02"
+   },
+   {
+    "label": "Trippy",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3_07"
+   },
+   {
+    "label": "Lucha Libre",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3_06"
+   },
+   {
+    "label": "Pills",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3_04"
+   },
+   {
+    "label": "Snakeskin",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3_05"
+   },
+   {
+    "label": "Tequilya",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3_08"
+   },
+   {
+    "label": "Orang-O-Tang",
+    "name": "COMPONENT_KNIFE_VARMOD_XM3_09"
+   }
+  ],
+  "tints": []
+ },
+ "WEAPON_BATTLEAXE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_STUNROD": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_MACHETE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_SWITCHBLADE": {
+  "components": [
+   {
+    "label": "VIP Variant",
+    "name": "COMPONENT_SWITCHBLADE_VARMOD_VAR1"
+   },
+   {
+    "label": "Default Handle",
+    "name": "COMPONENT_SWITCHBLADE_VARMOD_BASE"
+   },
+   {
+    "label": "Bodyguard Variant",
+    "name": "COMPONENT_SWITCHBLADE_VARMOD_VAR2"
+   }
+  ],
+  "tints": []
+ },
+ "WEAPON_HATCHET": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_BOTTLE": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_HACKINGDEVICE": {
+  "components": [],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_STUNGUN": {
+  "components": [],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_STUNGUN_MP": {
+  "components": [
+   {
+    "label": "Bottom Dollar Bail Enforcement",
+    "name": "COMPONENT_STUNGUN_VARMOD_BAIL"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_ASSAULTRIFLE_MK2": {
+  "components": [
+   {
+    "label": "Heavy Duty Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_05"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO_MK2"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_04"
+   },
+   {
+    "label": "Slanted Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_06"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_02"
+   },
+   {
+    "label": "Holographic Sight",
+    "name": "COMPONENT_AT_SIGHTS"
+   },
+   {
+    "label": "Default Barrel",
+    "name": "COMPONENT_AT_AR_BARREL_01"
+   },
+   {
+    "label": "Split-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_07"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_03"
+   },
+   {
+    "label": "Heavy Barrel",
+    "name": "COMPONENT_AT_AR_BARREL_02"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_09"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CLIP_01"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO"
+   },
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP_02"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_10"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   },
+   {
+    "label": "Armor Piercing Rounds",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CLIP_ARMORPIERCING"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_07"
+   },
+   {
+    "label": "Flat Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_01"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_05"
+   },
+   {
+    "label": "Large Scope",
+    "name": "COMPONENT_AT_SCOPE_MEDIUM_MK2"
+   },
+   {
+    "label": "Tactical Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_02"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_06"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CLIP_02"
+   },
+   {
+    "label": "Fat-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_03"
+   },
+   {
+    "label": "Precision Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_04"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CLIP_TRACER"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_ASSAULTRIFLE_MK2_CAMO_08"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_COMPACTRIFLE": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_COMPACTRIFLE_CLIP_01"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_COMPACTRIFLE_CLIP_02"
+   },
+   {
+    "label": "Drum Magazine",
+    "name": "COMPONENT_COMPACTRIFLE_CLIP_03"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_BATTLERIFLE": {
+  "components": [
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_BATTLERIFLE_CLIP_02"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_BATTLERIFLE_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_BULLPUPRIFLE": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Gilded Gun Metal Finish",
+    "name": "COMPONENT_BULLPUPRIFLE_VARMOD_LOW"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_BULLPUPRIFLE_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_BULLPUPRIFLE_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_CARBINERIFLE": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Suede Bucks Finish",
+    "name": "COMPONENT_CARBINERIFLE_VARMOD_MICH"
+   },
+   {
+    "label": "N/A",
+    "name": "COMPONENT_AT_RAILCOVER_01"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_CARBINERIFLE_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_CARBINERIFLE_CLIP_01"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_MEDIUM"
+   },
+   {
+    "label": "Box Magazine",
+    "name": "COMPONENT_CARBINERIFLE_CLIP_03"
+   },
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_CARBINERIFLE_VARMOD_LUXE"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_BULLPUPRIFLE_MK2": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CLIP_01"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_06"
+   },
+   {
+    "label": "Heavy Duty Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_05"
+   },
+   {
+    "label": "Slanted Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_06"
+   },
+   {
+    "label": "Heavy Barrel",
+    "name": "COMPONENT_AT_BP_BARREL_02"
+   },
+   {
+    "label": "Medium Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL_MK2"
+   },
+   {
+    "label": "Holographic Sight",
+    "name": "COMPONENT_AT_SIGHTS"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Split-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_07"
+   },
+   {
+    "label": "Default Barrel",
+    "name": "COMPONENT_AT_BP_BARREL_01"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CLIP_TRACER"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_05"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_04"
+   },
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP_02"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_03"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_10"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_02"
+   },
+   {
+    "label": "Flat Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_01"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO_02_MK2"
+   },
+   {
+    "label": "Tactical Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_02"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_09"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_08"
+   },
+   {
+    "label": "Fat-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_03"
+   },
+   {
+    "label": "Precision Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_04"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CLIP_02"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CAMO_07"
+   },
+   {
+    "label": "Armor Piercing Rounds",
+    "name": "COMPONENT_BULLPUPRIFLE_MK2_CLIP_ARMORPIERCING"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_SPECIALCARBINE_MK2": {
+  "components": [
+   {
+    "label": "Heavy Duty Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_05"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO_MK2"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_07"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CLIP_01"
+   },
+   {
+    "label": "Slanted Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_06"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_03"
+   },
+   {
+    "label": "Holographic Sight",
+    "name": "COMPONENT_AT_SIGHTS"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_02"
+   },
+   {
+    "label": "Split-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_07"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Armor Piercing Rounds",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CLIP_ARMORPIERCING"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_09"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CLIP_TRACER"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_10"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_08"
+   },
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP_02"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_04"
+   },
+   {
+    "label": "Flat Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_01"
+   },
+   {
+    "label": "Large Scope",
+    "name": "COMPONENT_AT_SCOPE_MEDIUM_MK2"
+   },
+   {
+    "label": "Tactical Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_02"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Fat-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_03"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CLIP_02"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_06"
+   },
+   {
+    "label": "Default Barrel",
+    "name": "COMPONENT_AT_SC_BARREL_01"
+   },
+   {
+    "label": "Precision Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_04"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_SPECIALCARBINE_MK2_CAMO_05"
+   },
+   {
+    "label": "Heavy Barrel",
+    "name": "COMPONENT_AT_SC_BARREL_02"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_MILITARYRIFLE": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_MILITARYRIFLE_CLIP_01"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_MILITARYRIFLE_CLIP_02"
+   },
+   {
+    "label": "Iron Sights",
+    "name": "COMPONENT_MILITARYRIFLE_SIGHT_01"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_ADVANCEDRIFLE": {
+  "components": [
+   {
+    "label": "Gilded Gun Metal Finish",
+    "name": "COMPONENT_ADVANCEDRIFLE_VARMOD_LUXE"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_ADVANCEDRIFLE_CLIP_02"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_ADVANCEDRIFLE_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_ASSAULTRIFLE": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_ASSAULTRIFLE_VARMOD_LUXE"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_ASSAULTRIFLE_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_ASSAULTRIFLE_CLIP_01"
+   },
+   {
+    "label": "Drum Magazine",
+    "name": "COMPONENT_ASSAULTRIFLE_CLIP_03"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_SPECIALCARBINE": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Skull Santa Finish",
+    "name": "COMPONENT_SPECIALCARBINE_VARMOD_XMAS23"
+   },
+   {
+    "label": "Drum Magazine",
+    "name": "COMPONENT_SPECIALCARBINE_CLIP_03"
+   },
+   {
+    "label": "Etched Gun Metal Finish",
+    "name": "COMPONENT_SPECIALCARBINE_VARMOD_LOWRIDER"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_SPECIALCARBINE_CLIP_02"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_MEDIUM"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_SPECIALCARBINE_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_HEAVYRIFLE": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_HEAVYRIFLE_CLIP_01"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_HEAVYRIFLE_CLIP_02"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_MEDIUM"
+   },
+   {
+    "label": "Iron Sights",
+    "name": "COMPONENT_HEAVYRIFLE_SIGHT_01"
+   },
+   {
+    "label": "Families Finish",
+    "name": "COMPONENT_HEAVYRIFLE_CAMO1"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_TACTICALRIFLE": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_TACTICALRIFLE_CLIP_01"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_TACTICALRIFLE_CLIP_02"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH_REH"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP_02"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_CARBINERIFLE_MK2": {
+  "components": [
+   {
+    "label": "Heavy Duty Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_05"
+   },
+   {
+    "label": "Small Scope",
+    "name": "COMPONENT_AT_SCOPE_MACRO_MK2"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CLIP_TRACER"
+   },
+   {
+    "label": "Armor Piercing Rounds",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CLIP_ARMORPIERCING"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_03"
+   },
+   {
+    "label": "Slanted Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_06"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_02"
+   },
+   {
+    "label": "Holographic Sight",
+    "name": "COMPONENT_AT_SIGHTS"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CLIP_01"
+   },
+   {
+    "label": "Split-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_07"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CLIP_02"
+   },
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_10"
+   },
+   {
+    "label": "Flashlight",
+    "name": "COMPONENT_AT_AR_FLSH"
+   },
+   {
+    "label": "Default Barrel",
+    "name": "COMPONENT_AT_CR_BARREL_01"
+   },
+   {
+    "label": "Suppressor",
+    "name": "COMPONENT_AT_AR_SUPP"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_06"
+   },
+   {
+    "label": "Heavy Barrel",
+    "name": "COMPONENT_AT_CR_BARREL_02"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_09"
+   },
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP_02"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_08"
+   },
+   {
+    "label": "Flat Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_01"
+   },
+   {
+    "label": "Large Scope",
+    "name": "COMPONENT_AT_SCOPE_MEDIUM_MK2"
+   },
+   {
+    "label": "Tactical Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_02"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_05"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Fat-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_03"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_04"
+   },
+   {
+    "label": "Precision Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_04"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_CARBINERIFLE_MK2_CAMO_07"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_RAYCARBINE": {
+  "components": [],
+  "tints": [
+   "Space Ranger tint",
+   "Purple tint",
+   "Green tint",
+   "Orange tint",
+   "Pink tint",
+   "Gold tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_GUSENBERG": {
+  "components": [
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_GUSENBERG_CLIP_01"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_GUSENBERG_CLIP_02"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_COMBATMG": {
+  "components": [
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP"
+   },
+   {
+    "label": "Etched Gun Metal Finish",
+    "name": "COMPONENT_COMBATMG_VARMOD_LOWRIDER"
+   },
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_MEDIUM"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_COMBATMG_CLIP_02"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_COMBATMG_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_MG": {
+  "components": [
+   {
+    "label": "Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL_02"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_MG_CLIP_02"
+   },
+   {
+    "label": "Yusuf Amir Luxury Finish",
+    "name": "COMPONENT_MG_VARMOD_LOWRIDER"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_MG_CLIP_01"
+   }
+  ],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ },
+ "WEAPON_COMBATMG_MK2": {
+  "components": [
+   {
+    "label": "Boom!",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_10"
+   },
+   {
+    "label": "Heavy Duty Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_05"
+   },
+   {
+    "label": "Geometric",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_09"
+   },
+   {
+    "label": "Extended Clip",
+    "name": "COMPONENT_COMBATMG_MK2_CLIP_02"
+   },
+   {
+    "label": "Zebra",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_08"
+   },
+   {
+    "label": "Armor Piercing Rounds",
+    "name": "COMPONENT_COMBATMG_MK2_CLIP_ARMORPIERCING"
+   },
+   {
+    "label": "Slanted Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_06"
+   },
+   {
+    "label": "Medium Scope",
+    "name": "COMPONENT_AT_SCOPE_SMALL_MK2"
+   },
+   {
+    "label": "Holographic Sight",
+    "name": "COMPONENT_AT_SIGHTS"
+   },
+   {
+    "label": "Sessanta Nove",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_05"
+   },
+   {
+    "label": "Default Clip",
+    "name": "COMPONENT_COMBATMG_MK2_CLIP_01"
+   },
+   {
+    "label": "Digital Camo",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO"
+   },
+   {
+    "label": "Split-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_07"
+   },
+   {
+    "label": "Full Metal Jacket Rounds",
+    "name": "COMPONENT_COMBATMG_MK2_CLIP_FMJ"
+   },
+   {
+    "label": "Skull",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_04"
+   },
+   {
+    "label": "Leopard",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_07"
+   },
+   {
+    "label": "Perseus",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_06"
+   },
+   {
+    "label": "Grip",
+    "name": "COMPONENT_AT_AR_AFGRIP_02"
+   },
+   {
+    "label": "Heavy Barrel",
+    "name": "COMPONENT_AT_MG_BARREL_02"
+   },
+   {
+    "label": "Flat Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_01"
+   },
+   {
+    "label": "Woodland Camo",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_03"
+   },
+   {
+    "label": "Incendiary Rounds",
+    "name": "COMPONENT_COMBATMG_MK2_CLIP_INCENDIARY"
+   },
+   {
+    "label": "Default Barrel",
+    "name": "COMPONENT_AT_MG_BARREL_01"
+   },
+   {
+    "label": "Large Scope",
+    "name": "COMPONENT_AT_SCOPE_MEDIUM_MK2"
+   },
+   {
+    "label": "Tactical Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_02"
+   },
+   {
+    "label": "Brushstroke Camo",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_02"
+   },
+   {
+    "label": "Patriotic",
+    "name": "COMPONENT_COMBATMG_MK2_CAMO_IND_01"
+   },
+   {
+    "label": "Fat-End Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_03"
+   },
+   {
+    "label": "Precision Muzzle Brake",
+    "name": "COMPONENT_AT_MUZZLE_04"
+   },
+   {
+    "label": "Tracer Rounds",
+    "name": "COMPONENT_COMBATMG_MK2_CLIP_TRACER"
+   }
+  ],
+  "tints": [
+   "Classic Black",
+   "Classic Gray",
+   "Classic Two-Tone",
+   "Classic White",
+   "Classic Beige",
+   "Classic Green",
+   "Classic Blue",
+   "Classic Earth",
+   "Classic Brown & Black",
+   "Red Contrast",
+   "Blue Contrast",
+   "Yellow Contrast",
+   "Orange Contrast",
+   "Bold Pink",
+   "Bold Purple & Yellow",
+   "Bold Orange",
+   "Bold Green & Purple",
+   "Bold Red Features",
+   "Bold Green Features",
+   "Bold Cyan Features",
+   "Bold Yellow Features",
+   "Bold Red & White",
+   "Bold Blue & White",
+   "Metallic Gold",
+   "Metallic Platinum",
+   "Metallic Gray & Lilac",
+   "Metallic Purple & Lime",
+   "Metallic Red",
+   "Metallic Green",
+   "Metallic Blue",
+   "Metallic White & Aqua",
+   "Metallic Red & Yellow"
+  ]
+ },
+ "WEAPON_UNARMED": {
+  "components": [],
+  "tints": []
+ },
+ "WEAPON_KNUCKLE": {
+  "components": [
+   {
+    "label": "The Player",
+    "name": "COMPONENT_KNUCKLE_VARMOD_PLAYER"
+   },
+   {
+    "label": "The Lover",
+    "name": "COMPONENT_KNUCKLE_VARMOD_LOVE"
+   },
+   {
+    "label": "The Hustler",
+    "name": "COMPONENT_KNUCKLE_VARMOD_DOLLAR"
+   },
+   {
+    "label": "The Vagos",
+    "name": "COMPONENT_KNUCKLE_VARMOD_VAGOS"
+   },
+   {
+    "label": "The Hater",
+    "name": "COMPONENT_KNUCKLE_VARMOD_HATE"
+   },
+   {
+    "label": "The Rock",
+    "name": "COMPONENT_KNUCKLE_VARMOD_DIAMOND"
+   },
+   {
+    "label": "The Pimp",
+    "name": "COMPONENT_KNUCKLE_VARMOD_PIMP"
+   },
+   {
+    "label": "The King",
+    "name": "COMPONENT_KNUCKLE_VARMOD_KING"
+   },
+   {
+    "label": "The Ballas",
+    "name": "COMPONENT_KNUCKLE_VARMOD_BALLAS"
+   },
+   {
+    "label": "Base Model",
+    "name": "COMPONENT_KNUCKLE_VARMOD_BASE"
+   }
+  ],
+  "tints": []
+ },
+ "WEAPON_METALDETECTOR": {
+  "components": [],
+  "tints": [
+   "Black tint",
+   "Green tint",
+   "Gold tint",
+   "Pink tint",
+   "Army tint",
+   "LSPD tint",
+   "Orange tint",
+   "Platinum tint"
+  ]
+ }
+}

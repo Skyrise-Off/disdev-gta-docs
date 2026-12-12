@@ -82,4 +82,6 @@ Alle spillets 113 våben, efter kategori, og deres producenter.
 
 Direkte link til et våben: `<category>.md#<hash in lower case>` (f.eks. [Pistol](pistols.md#weapon_pistol)). Faldskærmen er ikke på våbenlisten i FiveM-dokumentationen.
 
+[Alle komponenter →](components.md)
+
 Kilder: [FiveM-dokumentationen, våben](https://docs.fivem.net/docs/game-references/weapon-models/) (navne, hashes, modeller, DLC, billeder; Rockstar Games); producenter: kategorierne »Weapons manufactured by …« på [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Set den 2026-12-12.

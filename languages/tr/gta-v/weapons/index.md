@@ -82,4 +82,6 @@ Oyunun 113 silahının tamamı, kategorilere göre, üreticileriyle birlikte.
 
 Bir silaha doğrudan bağlantı: `<category>.md#<hash in lower case>` (ör. [Pistol](pistols.md#weapon_pistol)). Paraşüt, FiveM belgelerinin silah listesinde yoktur.
 
+[Tüm parçalar →](components.md)
+
 Kaynaklar: [FiveM belgeleri, silahlar](https://docs.fivem.net/docs/game-references/weapon-models/) (adlar, hash’ler, modeller, DLC’ler, resimler; Rockstar Games); üreticiler: [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers)’nin “Weapons manufactured by …” kategorileri. Erişim tarihi: 2026-12-12.

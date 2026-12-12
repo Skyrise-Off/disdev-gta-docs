@@ -82,4 +82,6 @@ Cała broń w grze (113), według kategorii, oraz jej producenci.
 
 Bezpośredni link do broni: `<category>.md#<hash in lower case>` (np. [Pistol](pistols.md#weapon_pistol)). Spadochronu nie ma na liście broni w dokumentacji FiveM.
 
+[Wszystkie komponenty →](components.md)
+
 Źródła: [dokumentacja FiveM, broń](https://docs.fivem.net/docs/game-references/weapon-models/) (nazwy, hashe, modele, DLC, obrazy; Rockstar Games); producenci: kategorie „Weapons manufactured by …” na [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Sprawdzono 2026-12-12.

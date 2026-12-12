@@ -82,4 +82,6 @@ Alla 113 vapen i spelet, per kategori, och deras tillverkare.
 
 Direktlänk till ett vapen: `<category>.md#<hash in lower case>` (t.ex. [Pistol](pistols.md#weapon_pistol)). Fallskärmen finns inte i vapenlistan i FiveM-dokumentationen.
 
+[Alla komponenter →](components.md)
+
 Källor: [FiveM-dokumentationen, vapen](https://docs.fivem.net/docs/game-references/weapon-models/) (namn, hashar, modeller, DLC, bilder; Rockstar Games); tillverkare: kategorierna ”Weapons manufactured by …” på [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Hämtad 2026-12-12.

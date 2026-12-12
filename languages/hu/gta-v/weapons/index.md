@@ -82,4 +82,6 @@ A játék összes fegyvere (113) kategóriánként, és gyártóik.
 
 Közvetlen link egy fegyverhez: `<category>.md#<hash in lower case>` (pl. [Pistol](pistols.md#weapon_pistol)). Az ejtőernyő nem szerepel a FiveM-dokumentáció fegyverlistáján.
 
+[Összes alkatrész →](components.md)
+
 Források: [FiveM-dokumentáció, fegyverek](https://docs.fivem.net/docs/game-references/weapon-models/) (nevek, hashek, modellek, DLC-k, képek; Rockstar Games); gyártók: a [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers) „Weapons manufactured by …” kategóriái. Megtekintve: 2026-12-12.

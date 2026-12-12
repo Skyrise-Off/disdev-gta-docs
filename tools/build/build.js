@@ -14,6 +14,8 @@ const DATE = '2026-12-12'; // date the sources were consulted
 const LANGS = [...fs.readFileSync(path.join(ROOT, '_config.yml'), 'utf8').matchAll(/^\s+- code: ([\w-]+)/gm)].map(m => m[1]);
 
 const vehicles = DATA('vehicles.json');
+const CARDS = require('./i18n/cards.js');
+const COMPONENTS = DATA('weapon-components.json');
 const brands = DATA('brands.json');
 const others = DATA('other-brands.json');
 const weapons = DATA('weapons.json');
@@ -56,15 +58,44 @@ const logoWidth = ratio => {
 };
 const logoImg = (url, alt, ratio, size) => `<span class="dd-logo dd-logo--${size}"><img src="${url}" alt="${esc(alt)}" style="--logo-w: ${logoWidth(ratio)}%" loading="lazy"></span>`;
 
-// One vehicle card: picture, display name, then the 4 FiveM fields and one link field (brand or class).
-// nameHref: optional link on the name; extra: [label, html].
-// <wbr> after underscores lets long code names (WEAPON_COMBATPISTOL) break at a natural place.
-const wbr = c => String(c).replace(/_/g, '_<wbr>');
-const field = (label, html, wide) => `<div${wide ? ' class="wide"' : ''}><dt>${label}</dt><dd>${html}</dd></div>`;
-const vehicleCard = (v, noImage, extra, nameHref, withId) => {
-  const pic = v.image ? `<span class="vpic"><img src="${FIVEM_VEHICLE(v.spawn)}" alt="${esc(v.name)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
-  const name = nameHref ? `<a class="vname" href="${nameHref}">${esc(v.name)}</a>` : `<span class="vname">${esc(v.name)}</span>`;
-  return `<div class="vcard"${withId ? ` id="${v.spawn}"` : ''}>${pic}<div class="vbody">${name}<dl class="vfields">${field('Model name', `<code>${v.spawn}</code>`)}${field('Hash', `<code>${v.hash}</code>`)}${field('DLC', esc(dlcLabel(v.dlc)))}${field(extra[0], extra[1])}</dl></div></div>`;
+// ---------- catalogue cards (vehicles and weapons share one component) ----------
+// Card = picture, name (one line, full name in title), subtitle (brand or maker with its mini logo),
+// then a compact list of fields in an inset panel. Model and hash values get a copy button.
+const joaat = key => { let h = 0; for (const ch of key.toLowerCase()) { h = (h + ch.charCodeAt(0)) >>> 0; h = (h + (h << 10)) >>> 0; h = (h ^ (h >>> 6)) >>> 0; } h = (h + (h << 3)) >>> 0; h = (h ^ (h >>> 11)) >>> 0; return (h + (h << 15)) >>> 0; };
+const COPY_ICON = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg>';
+const copyBtn = (value, L) => `<button type="button" class="vcopy" data-copy="${esc(value)}" data-done="${esc(L.copied)}" aria-label="${esc(L.copy)} ${esc(value)}" title="${esc(L.copy)}">${COPY_ICON}</button>`;
+const row = (label, html, title) => `<div><dt>${label}</dt><dd${title ? ` title="${esc(title)}"` : ''}>${html}</dd></div>`;
+const codeRow = (label, value, L) => row(label, `<code>${esc(value)}</code>${copyBtn(value, L)}`, value);
+const picture = (src, alt, noImage) => src ? `<span class="vpic"><img src="${src}" alt="${esc(alt)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
+const cardName = (name, href) => href ? `<a class="vname" href="${href}" title="${esc(name)}">${esc(name)}</a>` : `<span class="vname" title="${esc(name)}">${esc(name)}</span>`;
+const subtitle = (label, href, logo) => href ? `<a class="vsub" href="${href}">${logo ? `<img src="${logo}" alt="" loading="lazy">` : ''}<span>${esc(label)}</span></a>` : `<span class="vsub vsub--none">${esc(label)}</span>`;
+// dirs: { brands: path to the brands folder, catalogue: path to the catalogue folder } from the current page.
+const vehicleCard = (v, t, L, dirs, opts = {}) => {
+  const b = brandByMake[v.make];
+  const sub = b ? subtitle(b.name, `${dirs.brands}${b.slug}.html`, b.logo) : subtitle(t.words.noBrand);
+  const cls = `<a href="${dirs.catalogue}${CLASS_SLUG[v.class]}.html">${CLASSES[v.class]}</a>`;
+  return `<div class="vcard"${opts.withId ? ` id="${v.spawn}"` : ''}>${picture(v.image && FIVEM_VEHICLE(v.spawn), v.name, t.words.noImage)}<div class="vbody">${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row('Class', cls)}</dl></div></div>`;
+};
+
+// ---------- weapon components and tints (FiveM documentation) ----------
+const COMP_TYPES = ['clip', 'scope', 'suppressor', 'flashlight', 'grip', 'barrel', 'muzzle', 'finish', 'other'];
+const compType = n => /CLIP/.test(n) ? 'clip' : /SCOPE|SIGHT/.test(n) ? 'scope' : /SUPP/.test(n) ? 'suppressor' : /FLSH|FLASHLIGHT/.test(n) ? 'flashlight' : /AFGRIP/.test(n) ? 'grip' : /BARREL/.test(n) ? 'barrel' : /MUZZLE|_COMP(_|$)/.test(n) ? 'muzzle' : /VARMOD|CAMO|LUXE|LIVERY/.test(n) ? 'finish' : 'other';
+const compAnchor = n => n.toLowerCase();
+// component name -> { label, weapons: [hash] }
+const compIndex = {};
+for (const [hash, d] of Object.entries(COMPONENTS)) for (const c of d.components) {
+  const e = compIndex[c.name] || (compIndex[c.name] = { name: c.name, labels: {}, weapons: [] });
+  e.labels[c.label] = (e.labels[c.label] || 0) + 1; e.weapons.push(hash);
+}
+for (const e of Object.values(compIndex)) e.label = Object.entries(e.labels).sort((a, b) => b[1] - a[1])[0][0];
+// Indicative colour swatches drawn from the tint names (no official colour values exist in the source).
+const TINT_COLORS = [['black', '#1f1f22'], ['gray', '#8a8d93'], ['grey', '#8a8d93'], ['white', '#f3f3f3'], ['beige', '#d9c8a3'], ['green', '#3f7f3b'], ['blue', '#2f62b6'], ['earth', '#7b6446'], ['brown', '#6c4a2c'], ['red', '#c0392b'], ['yellow', '#f1c40f'], ['orange', '#e67e22'], ['pink', '#e85d9a'], ['purple', '#7d4bb3'], ['cyan', '#1fb5c8'], ['gold', '#d4af37'], ['platinum', '#dcdcd8'], ['lilac', '#b9a3d8'], ['lime', '#9bd13a'], ['aqua', '#5fd3d0'], ['army', '#4b5320'], ['lspd', '#1f3a6b'], ['two-tone', '#1f1f22,#8a8d93']];
+const swatch = name => {
+  const low = name.toLowerCase();
+  const cols = TINT_COLORS.filter(([k]) => low.includes(k)).flatMap(([, c]) => c.split(','));
+  if (!cols.length) return '';
+  const bg = cols.length === 1 ? cols[0] : `linear-gradient(135deg, ${cols[0]} 50%, ${cols[1]} 50%)`;
+  return `<span class="tint-swatch" style="background: ${bg}" aria-hidden="true"></span>`;
 };
 
 // ---------- indexes ----------
@@ -97,7 +128,8 @@ const link = (lang, p) => (lang === LANGS[0] ? '' : '/' + lang) + p; // site pat
 const sourcesLine = t => `${t.words.consulted} ${DATE}.`;
 
 for (const lang of LANGS) {
-  const t = require(`./i18n/${lang}.js`); // every language of _config.yml needs its file
+  const t = require(`./i18n/${lang}.js`);
+  const L = CARDS[lang] || CARDS.en; // every language of _config.yml needs its file
   const T = t.titles;
   const n = (k, count) => t.count(count, t.words[k], t.words[k + 's']);
   const kinds = list => KIND_ORDER.filter(k => list.some(v => KIND(v.class) === k));
@@ -189,10 +221,7 @@ ${t.catalogue.sources} ${sourcesLine(t)}
 `);
   CLASSES.forEach((c, i) => {
     const list = vehicles.filter(v => v.class === i).sort(byName);
-    const cards = list.map(v => {
-      const b = brandByMake[v.make];
-      return vehicleCard(v, t.words.noImage, [t.words.brand, b ? `<a href="../brands/${b.slug}.html">${esc(b.name)}</a>` : t.words.noBrand], null, true);
-    });
+    const cards = list.map(v => vehicleCard(v, t, L, { brands: '../brands/', catalogue: '' }, { withId: true }));
     page(lang, `gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.md`, { title: c, parent: T.catalogue, grand_parent: T.vehicles, nav_order: i + 1 }, `
 # ${c}
 
@@ -275,7 +304,7 @@ ${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''}
 ${Br.imagesLine}
 
 <div class="vgrid">
-${list.map(v => vehicleCard(v, t.words.noImage, ['Class', `<a href="../catalogue/${CLASS_SLUG[v.class]}.html">${CLASSES[v.class]}</a>`], `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}`)).join('\n')}
+${list.map(v => vehicleCard(v, t, L, { brands: '', catalogue: '../catalogue/' }, { nameHref: `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}` })).join('\n')}
 </div>` : '';
     page(lang, `gta-v/vehicles/brands/${b.slug}.md`, { title: b.name, parent: T.brands, grand_parent: T.vehicles }, `
 # ${b.name}
@@ -294,7 +323,7 @@ ${[
   [Br.info[3], b.make ? `<code>${b.make.startsWith('Western') ? 'Western' : b.make}</code>` : Br.noData],
   [Br.info[4], kinds(list).map(k => t.kinds[k]).join(', ') || '—'],
   [Br.info[5], b.logoFile ? `<a href="${fileUrl(b.logoFile)}">${esc(b.logoFile)}</a>` : '—'],
-].map(([k, v]) => field(k, v)).join('\n')}
+].map(([k, v]) => row(k, v)).join('\n')}
 </dl>
 
 ## ${Br.modelsHead}
@@ -328,6 +357,8 @@ ${W.intro(weapons.length)}
 
 ${W.directLink}
 
+[${L.allComponents} →](components.md)
+
 ${W.sources} ${sourcesLine(t)}
 `);
   fs.mkdirSync(path.join(ROOT, '_data'), { recursive: true });
@@ -336,9 +367,10 @@ ${W.sources} ${sourcesLine(t)}
     const list = weapons.filter(w => groups.includes(w.group)).sort((a, b) => a.name.localeCompare(b.name) || a.hash.localeCompare(b.hash));
     const cards = list.map(w => {
       const m = makerOf[w.name];
-      const pic = w.img ? `<span class="vpic"><img src="${w.img}" alt="${esc(w.name)}" width="160" height="90" loading="lazy"></span>` : `<span class="vpic vnopic">${t.words.noImage}</span>`;
-      const maker = m ? `<a href="manufacturers/${m.slug}.html">${esc(m.name)}</a>` : t.words.unknownMaker;
-      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${pic}<div class="vbody"><span class="vname">${esc(w.name)}</span><dl class="vfields">${field('Hash', `<code>${wbr(w.hash)}</code>`, true)}${field('Model', `<code>${wbr(esc(w.model))}</code>`, true)}${field('DLC', esc(dlcLabel(w.dlc)))}${field('Group', esc(w.group))}${field(t.words.manufacturer, maker, true)}</dl></div></div>`;
+      const d = COMPONENTS[w.hash] || { components: [], tints: [] };
+      const sub = m ? subtitle(m.name, `manufacturers/${m.slug}.html`, m.logo) : subtitle(t.words.unknownMaker);
+      const more = `<a class="vmore" href="details/${weaponAnchor(w)}.html">${L.components} (${d.components.length}) · ${L.tints} (${d.tints.length})</a>`;
+      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${picture(w.img, w.name, t.words.noImage)}<div class="vbody">${cardName(w.name, `details/${weaponAnchor(w)}.html`)}${sub}<dl class="vfields">${codeRow('Hash', w.hash, L)}${codeRow('Model', w.model, L)}${row('DLC', esc(dlcLabel(w.dlc)), dlcLabel(w.dlc))}${row('Group', esc(w.group))}</dl>${more}</div></div>`;
     });
     page(lang, `gta-v/weapons/${slug}.md`, { title: t.weaponCats[slug], parent: T.weapons, grand_parent: T.gtav, nav_order: i + 1 }, `
 # ${t.weaponCats[slug]}
@@ -352,6 +384,65 @@ ${cards.join('\n')}
 ${W.sources} ${sourcesLine(t)}
 `);
   });
+  // one page per weapon: facts, components by type, tints (not in the menu, reached from the cards)
+  const weaponByHash = Object.fromEntries(weapons.map(w => [w.hash, w]));
+  const compTable = (list, toWeapon, self) => `<div class="table-wrapper"><table class="comp-table">
+<thead><tr><th>${L.name}</th><th>Component</th><th>Hash</th><th>${self ? L.alsoUsedBy : L.weapons}</th></tr></thead>
+<tbody>
+${list.map(c => {
+    const e = compIndex[c.name];
+    const others = e.weapons.filter(h => h !== self);
+    const users = others.length ? others.map(h => `<a href="${toWeapon(h)}">${esc(weaponByHash[h].name)}</a>`).join(', ') : `<span class="muted">${L.onlyThis}</span>`;
+    return `<tr id="${compAnchor(c.name)}"><td>${esc(c.label)}</td><td><code>${c.name}</code>${copyBtn(c.name, L)}</td><td><code>${joaat(c.name)}</code>${copyBtn(String(joaat(c.name)), L)}</td><td>${self ? `${users}${others.length ? ` · <a href="${self ? '../components.html' : ''}#${compAnchor(c.name)}">${L.allComponents.toLowerCase()}</a>` : ''}` : users}</td></tr>`;
+  }).join('\n')}
+</tbody></table></div>`;
+  const tintTable = tints => `<div class="table-wrapper"><table class="tint-table">
+<thead><tr><th>${L.index}</th><th>${L.name}</th></tr></thead>
+<tbody>
+${tints.map((x, i) => `<tr><td><code>${i}</code></td><td>${swatch(x)}${esc(x)}</td></tr>`).join('\n')}
+</tbody></table></div>`;
+  for (const w of weapons) {
+    const d = COMPONENTS[w.hash] || { components: [], tints: [] };
+    const cat = weaponCat(w)[0], m = makerOf[w.name];
+    const groups = COMP_TYPES.map(ty => [ty, d.components.filter(c => compType(c.name) === ty)]).filter(([, l]) => l.length);
+    page(lang, `gta-v/weapons/details/${weaponAnchor(w)}.md`, { title: w.name, parent: t.weaponCats[cat], grand_parent: T.weapons, nav_exclude: true }, `
+# ${w.name}
+
+<div class="weapon-head">
+${picture(w.img, w.name, t.words.noImage)}
+<dl class="vfields vfields--page">
+${codeRow('Hash', w.hash, L)}
+${codeRow('Hash key', String(joaat(w.hash)), L)}
+${codeRow('Model', w.model, L)}
+${row('DLC', esc(dlcLabel(w.dlc)))}
+${row('Group', `<a href="../${cat}.html#${weaponAnchor(w)}">${esc(w.group)}</a>`)}
+${row(t.words.manufacturer, m ? `<a href="../manufacturers/${m.slug}.html">${esc(m.name)}</a>` : t.words.unknownMaker)}
+</dl>
+</div>
+
+${L.weaponIntro}
+
+## ${L.components} (${d.components.length})
+
+${groups.length ? groups.map(([ty, l]) => `### ${L.types[ty]}\n\n${compTable(l, h => `${weaponAnchor(weaponByHash[h])}.html`, w.hash)}`).join('\n\n') : L.noComponents}
+
+## ${d.tints.length > 8 ? L.mk2 : L.normal} (${d.tints.length})
+
+${d.tints.length ? tintTable(d.tints) + '\n\n' + L.swatches : L.noTints}
+
+${W.sources} ${sourcesLine(t)}
+`);
+  }
+  const allComps = Object.values(compIndex);
+  page(lang, 'gta-v/weapons/components.md', { title: L.allComponents, parent: T.weapons, grand_parent: T.gtav, nav_order: 21 }, `
+# ${L.allComponents}
+
+${L.componentsIntro(allComps.length)}
+
+${COMP_TYPES.map(ty => [ty, allComps.filter(c => compType(c.name) === ty).sort((a, b) => a.label.localeCompare(b.label) || a.name.localeCompare(b.name))]).filter(([, l]) => l.length).map(([ty, l]) => `## ${L.types[ty]} (${l.length})\n\n${compTable(l, h => `details/${weaponAnchor(weaponByHash[h])}.html`, null)}`).join('\n\n')}
+
+${W.sources} ${sourcesLine(t)}
+`);
   page(lang, 'gta-v/weapons/manufacturers/index.md', { title: T.manufacturers, parent: T.weapons, grand_parent: T.gtav, nav_order: 20, has_children: true, has_toc: false }, `
 # ${T.manufacturers}
 

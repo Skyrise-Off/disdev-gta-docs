@@ -82,4 +82,6 @@ Toate cele 113 arme ale jocului, pe categorii, și producătorii lor.
 
 Link direct către o armă: `<category>.md#<hash in lower case>` (de ex. [Pistol](pistols.md#weapon_pistol)). Parașuta nu se află în lista de arme a documentației FiveM.
 
+[Toate componentele →](components.md)
+
 Surse: [documentația FiveM, arme](https://docs.fivem.net/docs/game-references/weapon-models/) (nume, hash-uri, modele, DLC, imagini; Rockstar Games); producători: categoriile „Weapons manufactured by …” de pe [GTA Wiki](https://gta.fandom.com/wiki/Category:Weapon_manufacturers). Consultat la 2026-12-12.
