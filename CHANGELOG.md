@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Fixed
 - Left menu: on a page that is not listed in the menu (weapon, vehicle, brand, character, mission or company detail pages, IPL group pages, manufacturers…) the sidebar collapsed and highlighted nothing. Each such page now carries `nav_url` (written by the generator: the URL of its nearest ancestor listed in the menu), and the sidebar stays expanded down to that ancestor and marks it as the current section, with and without JavaScript, in the 14 languages. The breadcrumb at the top is unchanged.
+- Mini map of the IPL and interior tables (2.4.0): the Markdown processor turned its `<details>` into stray text inside table cells. The pin is now a button that shows or hides the map (a few lines in `assets/js/gtadocs.js`); the map still loads only when opened.
 
 ## [2.4.0] - 2026-12-13
 

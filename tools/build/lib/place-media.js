@@ -21,7 +21,7 @@ const thumb = (p, blank, end) => p
   ? `<a class="dd-pthumb${end ? ' dd-pthumb--end' : ''}" href="${wikiUrl(p.page)}" target="_blank" rel="noopener" title="${esc(p.page)} (GTA Wiki)"><img src="${wikiImg(p.file, 160)}" alt="${esc(p.name)}" width="56" height="36" loading="lazy" decoding="async"></a>`
   : blank ? '<span class="dd-pthumb dd-pthumb--none" aria-hidden="true"></span>' : '';
 
-// Mini map: <details> so nothing is loaded until the reader opens it; returns '' when the position is outside the map.
+// Mini map: a pin button (assets/js/gtadocs.js shows the hidden map), so nothing is loaded until the reader opens it (not <details>: kramdown breaks it inside a table cell); returns '' when the position is outside the map.
 const M = PP.map;
 const onMap = pos => {
   if (!pos || pos.length < 2) return null;
@@ -31,7 +31,7 @@ const onMap = pos => {
 const whereMap = (pos, name, T) => {
   const p = onMap(pos);
   if (!p) return '';
-  return `<details class="dd-where"><summary title="${esc(T.showMap)}" aria-label="${esc(T.showMap)}: ${esc(name)}">${T.pin}</summary><span class="dd-map"><img src="${wikiImg(M.file, 480)}" alt="${esc(T.mapAlt(name))}" width="240" height="240" loading="lazy" decoding="async"><i style="left:${(p.u * 100).toFixed(2)}%;top:${(p.v * 100).toFixed(2)}%"></i></span></details>`;
+  return `<span class="dd-where"><button type="button" class="dd-pin" aria-expanded="false" title="${esc(T.showMap)}" aria-label="${esc(T.showMap)}: ${esc(name)}">${T.pin}</button><span class="dd-map" hidden><img src="${wikiImg(M.file, 480)}" alt="${esc(T.mapAlt(name))}" width="240" height="240" loading="lazy" decoding="async"><i style="left:${(p.u * 100).toFixed(2)}%;top:${(p.v * 100).toFixed(2)}%"></i></span></span>`;
 };
 const PIN = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 0 0-9 0c0 3.5 4.5 7.7 4.5 7.7Z"/><circle cx="8" cy="6.6" r="1.6" fill="currentColor"/></svg>';
 

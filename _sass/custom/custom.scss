@@ -271,13 +271,12 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .dd-pthumb--none { background: none; }
 .dd-pthumb--end { float: right; margin: 0 0 0 8px; }
 .dd-where { display: inline-block; margin-left: 4px; vertical-align: middle; }
-.dd-where summary { display: block; width: max-content; padding: 3px; border-radius: 6px; list-style: none; cursor: pointer; color: $dd-muted; }
-.dd-where summary::marker { content: ""; }
-.dd-where summary svg { display: block; }
-.dd-where summary::-webkit-details-marker { display: none; }
-.dd-where summary:hover, .dd-where[open] summary { color: $dd-strong; background: $dd-soft; }
-.dd-where summary:focus-visible { outline: 2px solid $dd-edge-strong; }
-.dd-where[open] { display: block; margin: 6px 0 2px; }
-.dd-map { position: relative; display: block; width: 240px; height: 240px; max-width: 100%; border-radius: 8px; overflow: hidden; background: $dd-media; }
+.dd-where.is-open { display: block; margin: 6px 0 2px; }
+.dd-pin { display: block; padding: 3px; border: 0; border-radius: 6px; background: none; cursor: pointer; color: $dd-muted; }
+.dd-pin svg { display: block; }
+.dd-pin:hover, .is-open > .dd-pin { color: $dd-strong; background: $dd-soft; }
+.dd-pin:focus-visible { outline: 2px solid $dd-edge-strong; }
+.dd-map { position: relative; display: block; width: 240px; height: 240px; max-width: 100%; margin-top: 4px; border-radius: 8px; overflow: hidden; background: $dd-media; }
+.dd-map[hidden] { display: none; }
 .dd-map img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .dd-map i { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: #e5194a; border: 2px solid #fff; box-shadow: 0 0 0 4px rgba(229, 25, 74, 0.35); }

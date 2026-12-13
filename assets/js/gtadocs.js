@@ -10,9 +10,19 @@
   document.addEventListener('click', function (e) {
     var copy = e.target.closest('.vcopy');
     if (copy) { copyValue(copy); return; }
+    var pin = e.target.closest('.dd-pin');
+    if (pin) { toggleMap(pin); return; }
     if (e.target.closest('.theme-toggle')) { toggleTheme(); return; }
     if (e.target.closest('.to-top')) window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
   });
+
+  // Mini map of the places tables: the pin button shows or hides the map (its picture loads on first show).
+  function toggleMap(button) {
+    var box = button.parentNode, map = box.querySelector('.dd-map'), open = map.hidden;
+    map.hidden = !open;
+    box.classList.toggle('is-open', open);
+    button.setAttribute('aria-expanded', String(open));
+  }
 
   function copyValue(button) {
     if (!navigator.clipboard) return;
