@@ -71,3 +71,6 @@ exclude:
   - SECURITY.md
   - docs/
   - package.json
+  - vendor/
+  - .bundle/
+  - node_modules/
