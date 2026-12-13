@@ -10,15 +10,10 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "A térkép 97 zónája és nevük"
     icon: "world"
-  - title: "Belső terek"
-    url: "/hu/gta-v/places/interiors.html"
-    image: "/assets/images/cards/places.webp"
-    text: "385 belső tér a pozíciójával"
-    icon: "home"
   - title: "IPL-ek"
     url: "/hu/gta-v/places/ipls/"
     image: "/assets/images/cards/places.webp"
-    text: "895 IPL: igény szerint betöltött térképrészek"
+    text: "1191 IPL: igény szerint betöltött térképrészek"
     icon: "list-details"
 permalink: "/hu/gta-v/places/"
 icon: "map-pin"
@@ -30,6 +25,6 @@ generated: true
 
 # Helyszínek
 
-A GTA V térképzónái és belső terei, koordinátákkal szkriptekhez.
+A GTA V térképzónái és IPL-jei (térképrészek és belső terek), koordinátákkal szkriptekhez.
 
 {% include cards.html items=page.cards %}

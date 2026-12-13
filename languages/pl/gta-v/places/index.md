@@ -10,15 +10,10 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "Strefy mapy (97) i ich nazwy"
     icon: "world"
-  - title: "Wnętrza"
-    url: "/pl/gta-v/places/interiors.html"
-    image: "/assets/images/cards/places.webp"
-    text: "Wnętrza (385) z pozycjami"
-    icon: "home"
   - title: "IPL"
     url: "/pl/gta-v/places/ipls/"
     image: "/assets/images/cards/places.webp"
-    text: "895 IPL: części mapy ładowane na żądanie"
+    text: "1191 IPL: części mapy ładowane na żądanie"
     icon: "list-details"
 permalink: "/pl/gta-v/places/"
 icon: "map-pin"
@@ -30,6 +25,6 @@ generated: true
 
 # Miejsca
 
-Strefy mapy i wnętrza GTA V, ze współrzędnymi do skryptów.
+Strefy mapy i IPL-e (fragmenty mapy i wnętrza) GTA V, ze współrzędnymi dla skryptów.
 
 {% include cards.html items=page.cards %}

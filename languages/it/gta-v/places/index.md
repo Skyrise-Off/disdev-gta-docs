@@ -10,15 +10,10 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "Le 97 zone della mappa e i loro nomi"
     icon: "world"
-  - title: "Interni"
-    url: "/it/gta-v/places/interiors.html"
-    image: "/assets/images/cards/places.webp"
-    text: "385 interni con la loro posizione"
-    icon: "home"
   - title: "IPL"
     url: "/it/gta-v/places/ipls/"
     image: "/assets/images/cards/places.webp"
-    text: "895 IPL: parti della mappa caricate su richiesta"
+    text: "1191 IPL: parti della mappa caricate su richiesta"
     icon: "list-details"
 permalink: "/it/gta-v/places/"
 icon: "map-pin"
@@ -30,6 +25,6 @@ generated: true
 
 # Luoghi
 
-Zone della mappa e interni di GTA V, con coordinate per gli script.
+Zone della mappa e IPL (parti della mappa e interni) di GTA V, con le coordinate per gli script.
 
 {% include cards.html items=page.cards %}

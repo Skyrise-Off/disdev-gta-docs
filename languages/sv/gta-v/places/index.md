@@ -10,15 +10,10 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "Kartans 97 zoner och deras namn"
     icon: "world"
-  - title: "Interiörer"
-    url: "/sv/gta-v/places/interiors.html"
-    image: "/assets/images/cards/places.webp"
-    text: "385 interiörer med position"
-    icon: "home"
   - title: "IPL"
     url: "/sv/gta-v/places/ipls/"
     image: "/assets/images/cards/places.webp"
-    text: "895 IPL: kartdelar som laddas vid behov"
+    text: "1191 IPL: kartdelar som laddas vid behov"
     icon: "list-details"
 permalink: "/sv/gta-v/places/"
 icon: "map-pin"
@@ -30,6 +25,6 @@ generated: true
 
 # Platser
 
-Kartzoner och interiörer i GTA V, med koordinater för skript.
+Kartzoner och IPL (kartdelar och interiörer) i GTA V, med koordinater för skript.
 
 {% include cards.html items=page.cards %}

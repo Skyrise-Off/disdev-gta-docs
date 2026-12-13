@@ -59,7 +59,7 @@ Browse it on the website: every level is a grid of cards, down to the vehicle or
 - **Heists.** All 22 heists of GTA V story mode and GTA Online, from The Jewel Store Job to The Kortz Center Heist: update, year, setups, players, location, approaches, crew, linked vehicles and weapons.
 - **Everything is cross-linked.** A class, a brand, a model or a weapon always links to its page or card.
 - **14 languages.** English (default), Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Same pages, same URLs and anchors; code names (classes, model names, hashes, DLC) stay in English everywhere.
-- **Places.** The 97 map zones (name returned by `GET_NAME_OF_ZONE`, display name, centre), 385 interiors with their DLC pack and position, and the 895 IPLs by update (name and position with copy buttons, interior, DLC pack) with how to load them (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
+- **Places.** The 97 map zones (name returned by `GET_NAME_OF_ZONE`, display name, centre), the 895 IPLs by update, with the 296 interiors no IPL holds (cards with a picture of the place when known, name and position with copy buttons, interior, DLC pack, and a small map of the position) with how to load them (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
 - **Characters.** The three protagonists and the 1,109 ped models of the game by group, with hash, ped type, DLC pack and picture.
 - **Missions.** One page per GTA V story mission (73), side mission (12) and Strangers and Freaks mission (66): giver, characters, location, unlock, rewards, gold medal objectives and the game script name (`armenian1`…, checked in the decompiled scripts); the 234 GTA Online contact missions by contact.
 - **Companies.** 605 in-game businesses in 64 single categories (banks, restaurants, gas stations, airlines…), as cards with logo, type, games, locations, real-world parody and stock ticker; a page for the 68 companies with a ticker or a known model.
@@ -85,7 +85,7 @@ Every fact of the site comes from plain JSON files in [`tools/build/data/`](tool
 | `weapons.json` | 113 weapons | `hash` (`WEAPON_…`), `name`, `group`, `model`, `dlc`, `img` (picture URL; `imgFile` when it comes from the GTA Wiki) |
 | `weapon-components.json` | components and tints, keyed by weapon hash | `components`, `tints` (index = position in the list) |
 | `zones.json` | 97 map zones | `name` (`GET_NAME_OF_ZONE`), `label`, `center` |
-| `interiors.json`, `ipls.json` | 385 interiors, 895 IPLs | `name`, `dlc`, `positions` / `position` [x, y, z]; IPLs also `group`, `interior` |
+| `interiors.json`, `ipls.json` | 385 interiors (89 held by an IPL), 895 IPLs | `name`, `dlc`, `positions` / `position` [x, y, z]; IPLs also `group`, `interior` |
 | `peds.json` | 1,109 ped models | `model`, `hash`, `type`, `dlc`, `name`, `image` (true when the FiveM documentation has a picture), else `imageUrl` and `imageFile` (GTA Wiki) |
 | `missions.json` | story, side, Strangers and Freaks, contact missions | `story`, `side`, `strangers`, `online` lists |
 | `heists.json` | 22 heists | `slug`, `name`, `game`, `update`, `year`, `setups`, `players`, `location` |

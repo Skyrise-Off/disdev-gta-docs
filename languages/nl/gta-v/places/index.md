@@ -10,15 +10,10 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "De 97 kaartzones en hun namen"
     icon: "world"
-  - title: "Interieurs"
-    url: "/nl/gta-v/places/interiors.html"
-    image: "/assets/images/cards/places.webp"
-    text: "385 interieurs met hun positie"
-    icon: "home"
   - title: "IPL's"
     url: "/nl/gta-v/places/ipls/"
     image: "/assets/images/cards/places.webp"
-    text: "895 IPL's: kaartdelen die op verzoek laden"
+    text: "1191 IPL's: kaartdelen die op verzoek laden"
     icon: "list-details"
 permalink: "/nl/gta-v/places/"
 icon: "map-pin"
@@ -30,6 +25,6 @@ generated: true
 
 # Locaties
 
-Kaartzones en interieurs van GTA V, met coördinaten voor scripts.
+Kaartzones en IPL’s (kaartdelen en interieurs) van GTA V, met coördinaten voor scripts.
 
 {% include cards.html items=page.cards %}

@@ -67,4 +67,13 @@ function writeSearchData() {
   for (const lang of LANGS) fs.writeFileSync(path.join(ROOT, 'assets', 'js', `search-${lang}.json`), tpl.replace(/__LANG__/g, lang));
 }
 
-module.exports = { written, pageUrl, page, flushPages, link, sourcesLine, writeSearchData, pageCount };
+// Redirect page for a removed page: same address, meta refresh to `to` (a site path), canonical link and a visible link. Never listed in the menu or the search.
+function redirectPage(lang, rel, title, to) {
+  const file = path.join(ROOT, lang === LANGS[0] ? '' : path.join('languages', lang), rel);
+  const permalink = lang === LANGS[0] ? '' : `permalink: ${JSON.stringify('/' + lang + pageUrl(rel))}\n`;
+  const dest = '{{ ' + JSON.stringify(to) + ' | relative_url }}';
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, `---\nlayout: null\ntitle: ${JSON.stringify(title)}\n${permalink}lang: ${JSON.stringify(lang)}\nnav_exclude: true\nsearch_exclude: true\nsitemap: false\ngenerated: true\n---\n<!doctype html>\n<meta charset="utf-8">\n<title>${title}</title>\n<link rel="canonical" href='${dest}'>\n<meta http-equiv="refresh" content="0; url=${dest}">\n<p><a href='${dest}'>${title}</a></p>\n`);
+  written++;
+}
+module.exports = { written, pageUrl, page, flushPages, redirectPage, link, sourcesLine, writeSearchData, pageCount };

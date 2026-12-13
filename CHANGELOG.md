@@ -8,7 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [2.4.1] - 2026-12-14
 
 ### Changed
-- IPL pages (by update and "known purpose") and the interiors page: the tables are replaced by cards, the same card as vehicles and weapons: picture of the place (or the update artwork, or the no-picture glyph), name, area, pills (kind, DLC pack, number of places), the IPL or interior name and the position each with a copy button, and the pin that opens the mini map inside the card. Light and dark themes, 14 languages. There are no detail pages for IPLs and interiors, so the cards do not link anywhere.
+- IPL pages (by update and "known purpose"): the tables are replaced by cards, the same card as vehicles and weapons: picture of the place (or the update artwork, or the no-picture glyph), name, area, pills (kind, DLC pack, number of places), the IPL or interior name and the position each with a copy button, and the pin that opens the mini map inside the card. Light and dark themes, 14 languages. There are no detail pages for IPLs and interiors, so the cards do not link anywhere.
+
+### Removed
+- The Interiors page and its entry in the menu and in the Places cards: interiors and IPLs showed the same things twice. The 89 interiors that an IPL holds stay in the card of that IPL (Interior line); the 296 that no IPL holds are cards of the IPL pages, grouped by update like the IPLs, with an Interior pill. The old address (all 14 languages) redirects to the IPL index.
 
 ### Fixed
 - Left menu: on a page that is not listed in the menu (weapon, vehicle, brand, character, mission or company detail pages, IPL group pages, manufacturers…) the sidebar collapsed and highlighted nothing. Each such page now carries `nav_url` (written by the generator: the URL of its nearest ancestor listed in the menu), and the sidebar stays expanded down to that ancestor and marks it as the current section, with and without JavaScript, in the 14 languages. The breadcrumb at the top is unchanged.

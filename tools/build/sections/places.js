@@ -1,17 +1,20 @@
-// Places: section page, map zones, interiors and IPLs (game data dumps).
+// Places: section page, map zones and IPLs (game data dumps). The interiors that no IPL holds are listed with the IPLs (one section, no separate Interiors page).
 // IPLs: one page for the IPLs with a known purpose (by kind), then one page per update that adds IPLs.
 const { zones, interiors, ipls, dlcPacks, esc, DATE_2, GTAV_LOGO } = require('../lib/data.js');
 const { dlcArt, placeFor, placePic, whereMap, PIN } = require('../lib/place-media.js');
 const PLACE_UI = require('../i18n/place-ui.js');
 const { copyBtn, row, codeRow, picture, cardName } = require('../lib/html.js');
-const { page, link, sourcesLine } = require('../lib/writer.js');
+const { page, link, sourcesLine, redirectPage } = require('../lib/writer.js');
 
 // pack code -> group of the IPL pages: base game, title updates, one page per update with 5 IPLs or more, the rest together.
 const packBase = p => p.replace(/_g9ec$/, '');
+// Interiors held by an IPL appear inside the IPL's card; the others become cards of their own (kind: 'interior').
+const heldInteriors = new Set(ipls.filter(i => i.interior).map(i => i.interior));
+const ALL = [...ipls, ...interiors.filter(i => !heldInteriors.has(i.name)).map(i => ({ ...i, kind: 'interior' }))];
 const packCount = {};
-for (const i of ipls) packCount[packBase(i.dlc)] = (packCount[packBase(i.dlc)] || 0) + 1;
+for (const i of ALL) packCount[packBase(i.dlc)] = (packCount[packBase(i.dlc)] || 0) + 1;
 const groupOf = i => { const p = packBase(i.dlc); return p === 'basegame' ? 'base-game' : /^patchday/.test(p) ? 'title-updates' : packCount[p] >= 5 && dlcPacks[p] ? p : 'other-updates'; };
-const GROUPS = [...new Set(['base-game', 'title-updates', ...ipls.map(groupOf).filter(g => !['base-game', 'title-updates', 'other-updates'].includes(g)).sort((a, b) => ipls.findIndex(i => groupOf(i) === a) - ipls.findIndex(i => groupOf(i) === b)), 'other-updates'])].filter(g => ipls.some(i => groupOf(i) === g));
+const GROUPS = [...new Set(['base-game', 'title-updates', ...ALL.map(groupOf).filter(g => !['base-game', 'title-updates', 'other-updates'].includes(g)).sort((a, b) => ALL.findIndex(i => groupOf(i) === a) - ALL.findIndex(i => groupOf(i) === b)), 'other-updates'])].filter(g => ALL.some(i => groupOf(i) === g));
 const CATEGORIES = [...new Set(ipls.filter(i => i.category).map(i => i.category))].sort();
 
 module.exports = function buildPlaces(lang, s) {
@@ -22,12 +25,11 @@ module.exports = function buildPlaces(lang, s) {
   const pageTitle = g => `${X.ipls}: ${groupTitle(g)}`;
   page(lang, 'gta-v/places/index.md', { title: X.places, parent: T.gtav, nav_order: 2, has_children: true, has_toc: false, cards: [
     { title: X.zones, url: link(lang, '/gta-v/places/zones.html'), image: '/assets/images/cards/places.webp', text: P.zonesText(zones.length) },
-    { title: X.interiors, url: link(lang, '/gta-v/places/interiors.html'), image: '/assets/images/cards/places.webp', text: P.interiorsText(interiors.length) },
-    { title: X.ipls, url: link(lang, '/gta-v/places/ipls/'), image: '/assets/images/cards/places.webp', text: I.cardText(ipls.length) },
+    { title: X.ipls, url: link(lang, '/gta-v/places/ipls/'), image: '/assets/images/cards/places.webp', text: I.cardText(ALL.length) },
   ] }, `
 # ${X.places}
 
-${P.intro}
+${U.intro}
 
 {% include cards.html items=page.cards %}
 `);
@@ -51,21 +53,12 @@ ${P.sources}
   const posRow = (label, pos, w) => `<div><dt>${esc(label)}</dt><dd title="${esc(pos.join(', '))}"><code>${esc(pos.join(', '))}</code>${copyBtn(pos.join(', '), L)}${w.pin}</dd></div>`;
   const card = (pic, title, area, pills, rows, map) => `<div class="vcard dd-place-card">${pic}<div class="vbody">${cardName(title)}<span class="vsub vsub--none">${area ? esc(area) : '&nbsp;'}</span>${pills ? `<span class="dd-pills">${pills}</span>` : ''}<dl class="vfields">${rows}</dl>${map}</div></div>`;
   const interiorCard = i => {
-    const pl = placeFor(null, i.name), w = whereMap(i.positions[0], pl ? pl.name : i.name, U);
-    return card(cardPic(pl, packBase(i.dlc), pl ? pl.name : i.name), pl ? pl.name : i.name, pl ? i.name : '', pill(i.dlc) + pill(`${short(P.interiorsCols[3])}: ${i.positions.length}`),
+    const w = whereMap(i.positions[0], i.name, U);
+    return card(cardPic(null, packBase(i.dlc), i.name), i.name, '', pill(short(I.cols.interior)) + pill(i.dlc, I.cols.dlc) + pill(`${short(P.interiorsCols[3])}: ${i.positions.length}`),
       codeRow(short(P.interiorsCols[0]), i.name, L) + (i.positions.length ? posRow(short(P.interiorsCols[2]), i.positions[0], w) : ''), w.map);
   };
-  page(lang, 'gta-v/places/interiors.md', { title: X.interiors, parent: X.places, grand_parent: T.gtav, nav_order: 2 }, `
-# ${X.interiors}
-
-${P.interiorsIntro(interiors.length)}
-
-<div class="vgrid dd-pgrid">
-${interiors.map(interiorCard).join('\n')}
-</div>
-
-${P.sources} ${U.credit}
-`);
+  // The old Interiors page is gone: its address redirects to the IPL index (no 404 for existing links).
+  redirectPage(lang, 'gta-v/places/interiors.md', X.interiors, link(lang, '/gta-v/places/ipls/'));
 
   // ---------- IPLs ----------
   const areaOf = i => i.label && i.group && !/^Auto YMAP Group/.test(i.group) ? i.group : '';
@@ -75,17 +68,17 @@ ${P.sources} ${U.credit}
     return card(cardPic(pl, packBase(i.dlc), title), title, areaOf(i), (withKind && i.category ? pill(i.category, I.cols.kind) : '') + pill(i.dlc, I.cols.dlc),
       codeRow(I.cols.name, i.name, L) + posRow(short(I.cols.position), i.position, w) + (i.interior ? codeRow(short(I.cols.interior), i.interior, L) : ''), w.map);
   };
-  const grid = (list, withKind) => `<div class="vgrid dd-pgrid">\n${list.map(i => iplCard(i, withKind)).join('\n')}\n</div>`;
+  const grid = (list, withKind) => `<div class="vgrid dd-pgrid">\n${list.map(i => i.kind === 'interior' ? interiorCard(i) : iplCard(i, withKind)).join('\n')}\n</div>`;
   const named = ipls.filter(i => i.category);
   // Card picture of an update: its official artwork from the GTA Wiki; the base game shows the GTA V logo; otherwise the generic picture.
   const groupArt = g => { const a = dlcArt(g); return a ? { image: a.url } : g === 'base-game' ? { image: GTAV_LOGO, fit: 'logo', logo_w: 46 } : { image: '/assets/images/cards/places.webp' }; };
   page(lang, 'gta-v/places/ipls/index.md', { title: X.ipls, parent: X.places, grand_parent: T.gtav, nav_order: 3, has_children: false, has_toc: false, cards: [
     { title: I.namedTitle, url: link(lang, '/gta-v/places/ipls/named.html'), image: '/assets/images/cards/places.webp', badge: String(named.length) },
-    ...GROUPS.map(g => ({ title: groupTitle(g), url: link(lang, `/gta-v/places/ipls/${g}.html`), ...groupArt(g), badge: String(ipls.filter(i => groupOf(i) === g).length) })),
+    ...GROUPS.map(g => ({ title: groupTitle(g), url: link(lang, `/gta-v/places/ipls/${g}.html`), ...groupArt(g), badge: String(ALL.filter(i => groupOf(i) === g).length) })),
   ] }, `
 # ${X.ipls}
 
-${I.intro(ipls.length)}
+${I.intro(ipls.length)} ${U.interiorNote}
 
 ## ${I.nativesHead}
 
@@ -115,7 +108,7 @@ ${I.sources} ${sourcesLine(t, DATE_2)}
 ${U.credit}
 `);
   GROUPS.forEach(g => {
-    const list = ipls.filter(i => groupOf(i) === g).sort(byName);
+    const list = ALL.filter(i => groupOf(i) === g).sort(byName);
     page(lang, `gta-v/places/ipls/${g}.md`, { title: pageTitle(g), parent: X.ipls, grand_parent: X.places, nav_exclude: true }, `
 # ${esc(groupTitle(g))}
 

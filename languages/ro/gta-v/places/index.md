@@ -10,15 +10,10 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "Cele 97 zone ale hărții și numele lor"
     icon: "world"
-  - title: "Interioare"
-    url: "/ro/gta-v/places/interiors.html"
-    image: "/assets/images/cards/places.webp"
-    text: "385 interioare cu poziția lor"
-    icon: "home"
   - title: "IPL"
     url: "/ro/gta-v/places/ipls/"
     image: "/assets/images/cards/places.webp"
-    text: "895 IPL: părți ale hărții încărcate la cerere"
+    text: "1191 IPL: părți ale hărții încărcate la cerere"
     icon: "list-details"
 permalink: "/ro/gta-v/places/"
 icon: "map-pin"
@@ -30,6 +25,6 @@ generated: true
 
 # Locuri
 
-Zonele hărții și interioarele din GTA V, cu coordonate pentru scripturi.
+Zonele hărții și IPL-urile (părți de hartă și interioare) din GTA V, cu coordonate pentru scripturi.
 
 {% include cards.html items=page.cards %}

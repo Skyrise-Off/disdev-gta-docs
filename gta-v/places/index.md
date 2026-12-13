@@ -10,15 +10,10 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "The 97 map zones and their names"
     icon: "world"
-  - title: "Interiors"
-    url: "/gta-v/places/interiors.html"
-    image: "/assets/images/cards/places.webp"
-    text: "385 interiors with their positions"
-    icon: "home"
   - title: "IPLs"
     url: "/gta-v/places/ipls/"
     image: "/assets/images/cards/places.webp"
-    text: "895 IPLs: map parts loaded on demand"
+    text: "1191 IPLs: map parts loaded on demand"
     icon: "list-details"
 icon: "map-pin"
 lang: "en"
@@ -29,6 +24,6 @@ generated: true
 
 # Places
 
-Map zones and interiors of GTA V, with coordinates for scripts.
+Map zones and IPLs (map parts and interiors) of GTA V, with coordinates for scripts.
 
 {% include cards.html items=page.cards %}

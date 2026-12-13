@@ -10,15 +10,10 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "97 harita bölgesi ve adları"
     icon: "world"
-  - title: "İç mekânlar"
-    url: "/tr/gta-v/places/interiors.html"
-    image: "/assets/images/cards/places.webp"
-    text: "Konumlarıyla 385 iç mekân"
-    icon: "home"
   - title: "IPL’ler"
     url: "/tr/gta-v/places/ipls/"
     image: "/assets/images/cards/places.webp"
-    text: "895 IPL: istendiğinde yüklenen harita parçaları"
+    text: "1191 IPL: istendiğinde yüklenen harita parçaları"
     icon: "list-details"
 permalink: "/tr/gta-v/places/"
 icon: "map-pin"
@@ -30,6 +25,6 @@ generated: true
 
 # Yerler
 
-GTA V harita bölgeleri ve iç mekânları, betikler için koordinatlarıyla.
+GTA V harita bölgeleri ve IPL’ler (harita parçaları ve iç mekânlar), betikler için koordinatlarla.
 
 {% include cards.html items=page.cards %}

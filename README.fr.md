@@ -42,7 +42,7 @@
 - **Armes** : 113 armes par catégorie (hash, modèle, DLC, groupe) et leurs fabricants.
 - **Composants et teintes des armes** : une page par arme.
 - **Braquages** : les 22 braquages du mode histoire et de GTA Online, avec préparations, joueurs, lieu, approches, véhicules et armes liés.
-- **Lieux** : les 97 zones de la carte (nom renvoyé par `GET_NAME_OF_ZONE`, nom affiché, centre), 385 intérieurs avec leur pack DLC et leur position, et les 895 IPL par mise à jour (nom et position avec boutons copier, intérieur, pack DLC) avec la façon de les charger (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
+- **Lieux** : les 97 zones de la carte (nom renvoyé par `GET_NAME_OF_ZONE`, nom affiché, centre), les 895 IPL par mise à jour, avec les 296 intérieurs qu’aucun IPL ne contient (cartes avec l’image du lieu quand on la connaît, nom et position avec boutons copier, intérieur, pack DLC, et une petite carte de la position) avec la façon de les charger (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
 - **Personnages** : les trois protagonistes et les 1 109 modèles de PNJ du jeu par groupe, avec hash, type, pack DLC et image.
 - **Missions** : une page par mission de l'histoire (73), mission secondaire (12) et mission Strangers and Freaks (66) : donneur, personnages, lieu, déblocage, récompenses, objectifs de médaille d'or et nom du script du jeu (`armenian1`…, vérifié dans les scripts décompilés) ; les 234 missions de contact de GTA Online par contact.
 - **Entreprises** : 605 entreprises du jeu en 64 catégories simples (banques, restaurants, stations-service, compagnies aériennes…), en cartes avec logo, type, jeux, lieux, parodie réelle et code boursier ; une page pour les 68 entreprises qui ont un code boursier ou un modèle connu.
