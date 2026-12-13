@@ -163,8 +163,8 @@ De 156 voertuigen zonder merk staan in hun klasse met het label “Geen merk”.
 ## Kofferbakgegevens
 
 - **Kofferbak**: waar de kofferbak zit (voor, achter, voor en achter, geen). „Onbekend” als geen bron het bevestigt: we gokken nooit.
-- **Bronnen**: waarneming in het spel; de flags `FLAG_BOOT_IN_FRONT` en `FLAG_FRONT_BOOT` (kofferbak voorin) en `FLAG_NO_BOOT` (geen kofferbak achterin, alleen auto’s) van de speldata; het voertuigtype (motoren en fietsen hebben geen kofferbak; vliegtuigen, boten, treinen en aanhangers vallen erbuiten).
-- Het databestand [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) geeft elk voertuig een veld `trunk` voor scripts: `location`, `front`, `rear` (`null` = onbekend), de kleppen van het model (`lids`: bones `bonnet`, `boot`, `boot2`), de kofferbak-flags en de bronnen.
+- **Bronnen**: waarneming in het spel; de flags `FLAG_BOOT_IN_FRONT` en `FLAG_FRONT_BOOT` (kofferbak voorin) en `FLAG_NO_BOOT` (geen kofferbak achterin, alleen auto’s) van de speldata; het voertuigtype (motoren en fietsen hebben geen kofferbak; vliegtuigen, boten, treinen en aanhangers vallen erbuiten). Gemeten in het spel (build 3889): positie van de bones `boot`, `bonnet` en `engine` en van de achterste laaddeuren.
+- Het databestand [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) geeft elk voertuig een veld `trunk` voor scripts: `location`, `front`, `rear` (`null` = onbekend), de kleppen van het model (`lids`: bones `bonnet`, `boot`, `boot2`), de kofferbak-flags en de bronnen.
 
 ## Alleen Expanded & Enhanced
 

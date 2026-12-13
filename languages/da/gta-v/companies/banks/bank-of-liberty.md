@@ -1,6 +1,6 @@
 ---
 title: "Bank of Liberty"
-parent: "Banker, finans og forsikring"
+parent: "Banker"
 grand_parent: "Virksomheder"
 nav_exclude: true
 permalink: "/da/gta-v/companies/banks/bank-of-liberty.html"

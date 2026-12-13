@@ -2,7 +2,7 @@
 title: "Tobacco"
 parent: "Brands"
 grand_parent: "GTA V"
-nav_order: 6
+nav_order: 10
 has_toc: false
 icon: "tag"
 lang: "en"

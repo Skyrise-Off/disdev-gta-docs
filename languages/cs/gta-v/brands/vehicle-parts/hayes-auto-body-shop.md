@@ -1,6 +1,6 @@
 ---
 title: "Hayes Auto Body Shop"
-parent: "Díly a tuning"
+parent: "Díly vozidel"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/vehicle-parts/hayes-auto-body-shop.html"

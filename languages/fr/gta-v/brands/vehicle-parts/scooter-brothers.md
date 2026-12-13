@@ -1,6 +1,6 @@
 ---
 title: "Scooter Brothers"
-parent: "Pièces et préparation auto"
+parent: "Pièces de véhicules"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/vehicle-parts/scooter-brothers.html"

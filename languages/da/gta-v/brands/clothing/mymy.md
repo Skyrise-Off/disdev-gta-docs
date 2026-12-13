@@ -1,0 +1,40 @@
+---
+title: "MyMy"
+parent: "Tøjmærker"
+grand_parent: "Mærker"
+nav_exclude: true
+permalink: "/da/gta-v/brands/clothing/mymy.html"
+lang: "da"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# MyMy
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/e6/MyMy-GTAV-Logo-Texture.png/revision/latest?cb=20200116090434" alt="Logo MyMy" style="--logo-w: 56%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:MyMy-GTAV-Logo-Texture.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Type</dt><dd><span class="vval">Fashion brand</span></dd></div>
+<div><dt>Spil</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Børskode</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Logofil</dt><dd><span class="vval"><code>MyMy-GTAV-Logo-Texture.png</code></span></dd></div>
+</dl>
+
+## Steder
+
+- Rockford Hills, San Andreas
+
+Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her.
+
+## Produkter
+
+- Merchandise
+
+
+<small>Kilder: GTA Wiki ([MyMy](https://gta.fandom.com/wiki/MyMy)). Set den 2026-12-13.</small>

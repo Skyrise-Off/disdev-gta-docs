@@ -32,7 +32,7 @@ module.exports = {
     notice: '**Brak powiązań.** Ta strona nie jest powiązana z Rockstar Games ani Take-Two Interactive, ani przez nie zatwierdzona czy wspierana. Grand Theft Auto, GTA V, GTA Online i wymienione nazwy należą do ich właścicieli.',
     images: '**Obrazy.** Zdjęcia pojazdów i broni oraz logo marek są wyświetlane z ich stron źródłowych (dokumentacja FiveM, GTA Wiki); należą do Rockstar Games i nie są tu przechowywane. Ilustracje kart kategorii wygenerowano za pomocą AI (ChatGPT): nie są to grafiki Rockstar.',
     license: '**Licencja.** Nasze teksty, pliki danych, narzędzia i ilustracje kart udostępniamy na licencji [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domena publiczna): korzystaj swobodnie, bez podawania autora. Podlinkowane obrazy oraz nazwy i marki z gry należą do Rockstar Games i nie są nią objęte.',
-    contribute: 'Chcesz coś dodać? Zobacz, [jak dodać stronę](https://github.com/Skyrise-Off/gta-docs#add-a-page) na GitHubie.',
+    contribute: 'Chcesz coś dodać? Zobacz, [jak dodać stronę](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) na GitHubie.',
     gtavText: 'GTA V i GTA Online',
   },
   gtav: { intro: 'Wybierz kategorię.', cards: { vehicles: 'Katalog, marki, klasy', weapons: 'Broń i jej producenci', natives: 'Natywne funkcje i listy danych gry' } },

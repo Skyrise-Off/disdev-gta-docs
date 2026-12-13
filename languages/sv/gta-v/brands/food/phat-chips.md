@@ -1,6 +1,6 @@
 ---
 title: "Phat Chips"
-parent: "Mat och andra produkter"
+parent: "Mat"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/food/phat-chips.html"

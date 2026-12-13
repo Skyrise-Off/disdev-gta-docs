@@ -1,6 +1,6 @@
 ---
 title: "Tenshun"
-parent: "Elektronika"
+parent: "Marki elektroniki"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/electronics/tenshun.html"

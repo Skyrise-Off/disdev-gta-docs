@@ -1,6 +1,6 @@
 ---
 title: "Ego Chaser Energy Bars"
-parent: "Mâncare și alte produse"
+parent: "Alimente"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/food/ego-chaser-energy-bars.html"

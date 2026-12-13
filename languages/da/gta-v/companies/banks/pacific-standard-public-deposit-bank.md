@@ -1,6 +1,6 @@
 ---
 title: "Pacific Standard Public Deposit Bank"
-parent: "Banker, finans og forsikring"
+parent: "Banker"
 grand_parent: "Virksomheder"
 nav_exclude: true
 permalink: "/da/gta-v/companies/banks/pacific-standard-public-deposit-bank.html"

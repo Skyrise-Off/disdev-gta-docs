@@ -1,6 +1,6 @@
 ---
 title: "Pacific Standard Public Deposit Bank"
-parent: "Banky, finance a pojištění"
+parent: "Banky"
 grand_parent: "Firmy"
 nav_exclude: true
 permalink: "/cs/gta-v/companies/banks/pacific-standard-public-deposit-bank.html"

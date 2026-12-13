@@ -1,6 +1,6 @@
 ---
 title: "Four Wheel Rotation System"
-parent: "Járműalkatrészek és tuning"
+parent: "Járműalkatrészek"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/vehicle-parts/four-wheel-rotation-system.html"

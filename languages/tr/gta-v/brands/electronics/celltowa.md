@@ -1,6 +1,6 @@
 ---
 title: "Celltowa"
-parent: "Elektronik"
+parent: "Elektronik markaları"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/electronics/celltowa.html"

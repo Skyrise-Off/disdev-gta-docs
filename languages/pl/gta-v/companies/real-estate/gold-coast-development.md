@@ -1,0 +1,37 @@
+---
+title: "Gold Coast Development"
+parent: "Nieruchomości"
+grand_parent: "Firmy"
+nav_exclude: true
+permalink: "/pl/gta-v/companies/real-estate/gold-coast-development.html"
+lang: "pl"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Gold Coast Development
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/99/GoldCoastDevelopment-GTAV-Logo.png/revision/latest?cb=20150524205239" alt="Logo Gold Coast Development" style="--logo-w: 85%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:GoldCoastDevelopment-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Rodzaj</dt><dd><span class="vval">Real Estate Developer</span></dd></div>
+<div><dt>Gry</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodia</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Założona</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Symbol giełdowy</dt><dd><span class="vval"><code>LCN: GCD</code></span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Plik logo</dt><dd><span class="vval"><code>GoldCoastDevelopment-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Miejsca
+
+- Los Santos
+
+Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane.
+
+
+
+<small>Źródła: GTA Wiki ([Gold Coast Development](https://gta.fandom.com/wiki/Gold_Coast_Development)). Sprawdzono 2026-12-13.</small>

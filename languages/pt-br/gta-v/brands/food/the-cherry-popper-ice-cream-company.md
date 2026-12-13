@@ -1,6 +1,6 @@
 ---
 title: "The Cherry Popper Ice Cream Company"
-parent: "Comida e outros produtos"
+parent: "Alimentos"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/pt-br/gta-v/brands/food/the-cherry-popper-ice-cream-company.html"

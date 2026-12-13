@@ -1,6 +1,6 @@
 ---
 title: "Ego Chaser Energy Bars"
-parent: "Mad og andre produkter"
+parent: "Mad"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/food/ego-chaser-energy-bars.html"

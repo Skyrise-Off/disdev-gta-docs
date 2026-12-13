@@ -1,6 +1,6 @@
 ---
 title: "The Nut House"
-parent: "Comida e outros produtos"
+parent: "Alimentos"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/pt-br/gta-v/brands/food/the-nut-house.html"

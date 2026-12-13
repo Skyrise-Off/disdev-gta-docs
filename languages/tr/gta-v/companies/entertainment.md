@@ -1,0 +1,29 @@
+---
+title: "Eğlence"
+parent: "Şirketler"
+grand_parent: "GTA V"
+nav_order: 19
+has_toc: false
+permalink: "/tr/gta-v/companies/entertainment.html"
+icon: "building-store"
+lang: "tr"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Eğlence
+
+7 işletme, alfabetik sırayla. Borsa kodu veya bilinen gerçek bir örneği olan şirketlerin kendi sayfası vardır.
+
+<div class="vgrid">
+<div class="vcard" id="cunning-stunt-academy"><span class="vpic vnopic">Logo yok</span><div class="vbody"><span class="vname" title="Cunning Stunt Academy">Cunning Stunt Academy</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tür</dt><dd><span class="vval">—</span></dd></div><div><dt>Oyunlar</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Yerler</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+<div class="vcard" id="hung-drawn-and-quarters"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/35/HungDrawnAndQuarters-GTAVe-Logo.png/revision/latest?cb=20220222054056" alt="Hung Drawn &amp; Quarters" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Hung Drawn &amp; Quarters">Hung Drawn &amp; Quarters</span><span class="vsub vsub--none" title="Arcade">Arcade</span><dl class="vfields"><div><dt>Tür</dt><dd title="Arcade"><span class="vval">Arcade</span></dd></div><div><dt>Oyunlar</dt><dd title="GTA V, GTA Online"><span class="vval">GTA V, GTA Online</span></dd></div><div><dt>Yerler</dt><dd title="Del Perro Pier, Del Perro, Los Santos"><span class="vval">Del Perro Pier, Del Perro, Los Santos</span></dd></div></dl></div></div>
+<div class="vcard" id="san-andreas-lotto"><span class="vpic vnopic">Logo yok</span><div class="vbody"><span class="vname" title="San Andreas Lotto">San Andreas Lotto</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tür</dt><dd><span class="vval">—</span></dd></div><div><dt>Oyunlar</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Yerler</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+<div class="vcard" id="seaton-sands-monster-trucks-festival"><span class="vpic vnopic">Logo yok</span><div class="vbody"><span class="vname" title="Seaton Sands Monster Trucks Festival">Seaton Sands Monster Trucks Festival</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tür</dt><dd><span class="vval">—</span></dd></div><div><dt>Oyunlar</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Yerler</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+<div class="vcard" id="vespucci-beach-recreation-center"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/6d/VespucciBeachRC-Logo-GTAV.png/revision/latest?cb=20151221211217" alt="Vespucci Beach Recreation Center" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Vespucci Beach Recreation Center">Vespucci Beach Recreation Center</span><span class="vsub vsub--none" title="Recreation Center">Recreation Center</span><dl class="vfields"><div><dt>Tür</dt><dd title="Recreation Center"><span class="vval">Recreation Center</span></dd></div><div><dt>Oyunlar</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Yerler</dt><dd title="Vespucci Beach"><span class="vval">Vespucci Beach</span></dd></div></dl></div></div>
+<div class="vcard" id="with-a-paddle-white-water-activity-center"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b1/TongvaValley-GTAV.jpg/revision/latest?cb=20131010191928" alt="With a Paddle White Water Activity Center" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="With a Paddle White Water Activity Center">With a Paddle White Water Activity Center</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tür</dt><dd><span class="vval">—</span></dd></div><div><dt>Oyunlar</dt><dd title="GTA V, GTA Online"><span class="vval">GTA V, GTA Online</span></dd></div><div><dt>Yerler</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+<div class="vcard" id="world-independent-film-awards"><span class="vpic vnopic">Logo yok</span><div class="vbody"><span class="vname" title="World Independent Film Awards">World Independent Film Awards</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tür</dt><dd><span class="vval">—</span></dd></div><div><dt>Oyunlar</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Yerler</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+</div>
+
+Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi ve her sayfanın tür kategorileri, MediaWiki API ile okundu. Erişim tarihi: 2026-12-13.

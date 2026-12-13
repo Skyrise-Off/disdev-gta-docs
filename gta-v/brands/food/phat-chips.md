@@ -1,6 +1,6 @@
 ---
 title: "Phat Chips"
-parent: "Food and other products"
+parent: "Food"
 grand_parent: "Brands"
 nav_exclude: true
 lang: "en"

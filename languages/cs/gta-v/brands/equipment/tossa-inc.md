@@ -1,6 +1,6 @@
 ---
 title: "Tossa Inc."
-parent: "Nářadí a vybavení"
+parent: "Vybavení"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/equipment/tossa-inc.html"

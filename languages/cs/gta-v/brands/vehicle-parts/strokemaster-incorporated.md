@@ -1,6 +1,6 @@
 ---
 title: "Strokemaster Incorporated"
-parent: "Díly a tuning"
+parent: "Díly vozidel"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/vehicle-parts/strokemaster-incorporated.html"

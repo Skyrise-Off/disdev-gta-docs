@@ -1,6 +1,6 @@
 ---
 title: "Bufties Car Wax"
-parent: "Peças e tuning"
+parent: "Peças de veículos"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/pt-br/gta-v/brands/vehicle-parts/bufties-car-wax.html"

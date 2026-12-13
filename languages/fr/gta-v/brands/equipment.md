@@ -1,8 +1,8 @@
 ---
-title: "Outils et équipement"
+title: "Équipement"
 parent: "Marques"
 grand_parent: "GTA V"
-nav_order: 10
+nav_order: 15
 has_toc: false
 permalink: "/fr/gta-v/brands/equipment.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Outils et équipement
+# Équipement
 
 5 marques, par ordre alphabétique. Chaque marque a sa page.
 

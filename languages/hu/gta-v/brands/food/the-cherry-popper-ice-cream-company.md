@@ -1,6 +1,6 @@
 ---
 title: "The Cherry Popper Ice Cream Company"
-parent: "Étel és egyéb termékek"
+parent: "Élelmiszer"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/food/the-cherry-popper-ice-cream-company.html"

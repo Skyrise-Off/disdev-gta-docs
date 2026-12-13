@@ -1,6 +1,6 @@
 ---
 title: "Bank of Liberty"
-parent: "Bankalar, finans ve sigorta"
+parent: "Bankalar"
 grand_parent: "Şirketler"
 nav_exclude: true
 permalink: "/tr/gta-v/companies/banks/bank-of-liberty.html"

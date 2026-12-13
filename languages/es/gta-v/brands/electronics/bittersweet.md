@@ -1,6 +1,6 @@
 ---
 title: "BitterSweet"
-parent: "Electrónica"
+parent: "Marcas de electrónica"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/es/gta-v/brands/electronics/bittersweet.html"

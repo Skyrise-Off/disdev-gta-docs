@@ -10,9 +10,9 @@ const root = path.resolve(__dirname, '..');
 const pages = [];
 (function walk(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (e.name.startsWith('.') || ['_site', 'tools', 'node_modules'].includes(e.name)) continue;
+    if (e.name.startsWith('.') || ['_site', 'tools', 'node_modules', 'docs'].includes(e.name)) continue;
     const p = path.join(dir, e.name);
-    // Upper-case documents at the root (README, CHANGELOG, CONTRIBUTING…) are repository files, not site pages.
+    // Upper-case documents at the root (README, CHANGELOG, CONTRIBUTING…) and docs/ (release notes) are repository files, not site pages.
     if (e.isDirectory()) walk(p); else if (e.name.endsWith('.md') && !(dir === root && /^[A-Z_-]+(\.[a-z-]+)?\.md$/.test(e.name))) pages.push(p);
   }
 })(root);

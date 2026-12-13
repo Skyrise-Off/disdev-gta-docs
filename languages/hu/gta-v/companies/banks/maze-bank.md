@@ -1,6 +1,6 @@
 ---
 title: "Maze Bank"
-parent: "Bankok, pénzügy és biztosítás"
+parent: "Bankok"
 grand_parent: "Cégek"
 nav_exclude: true
 permalink: "/hu/gta-v/companies/banks/maze-bank.html"

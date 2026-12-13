@@ -1,6 +1,6 @@
 ---
 title: "Vitreous"
-parent: "Værktøj og udstyr"
+parent: "Udstyr"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/equipment/vitreous.html"

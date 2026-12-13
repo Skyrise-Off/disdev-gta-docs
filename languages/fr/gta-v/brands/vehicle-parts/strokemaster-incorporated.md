@@ -1,6 +1,6 @@
 ---
 title: "Strokemaster Incorporated"
-parent: "Pièces et préparation auto"
+parent: "Pièces de véhicules"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/vehicle-parts/strokemaster-incorporated.html"

@@ -1,8 +1,8 @@
 ---
-title: "Ricambi e tuning"
+title: "Ricambi per veicoli"
 parent: "Marchi"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 permalink: "/it/gta-v/brands/vehicle-parts.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Ricambi e tuning
+# Ricambi per veicoli
 
 23 marchi, in ordine alfabetico. Ogni marchio ha una pagina propria.
 

@@ -1,6 +1,6 @@
 ---
 title: "Pacific Standard Public Deposit Bank"
-parent: "Banks, finance and insurance"
+parent: "Banks"
 grand_parent: "Companies"
 nav_exclude: true
 lang: "en"

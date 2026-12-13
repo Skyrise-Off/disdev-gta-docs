@@ -1,8 +1,8 @@
 ---
-title: "Fahrzeugteile und Tuning"
+title: "Fahrzeugteile"
 parent: "Marken"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 permalink: "/de/gta-v/brands/vehicle-parts.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Fahrzeugteile und Tuning
+# Fahrzeugteile
 
 23 Marken, alphabetisch. Jede Marke hat eine eigene Seite.
 

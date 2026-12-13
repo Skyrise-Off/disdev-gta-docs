@@ -1,6 +1,6 @@
 ---
 title: "Heavy Flow Exhaust Systems Co."
-parent: "Fahrzeugteile und Tuning"
+parent: "Fahrzeugteile"
 grand_parent: "Marken"
 nav_exclude: true
 permalink: "/de/gta-v/brands/vehicle-parts/heavy-flow-exhaust-systems-co.html"

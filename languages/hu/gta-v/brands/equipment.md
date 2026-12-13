@@ -1,8 +1,8 @@
 ---
-title: "Szerszámok és felszerelés"
+title: "Felszerelés"
 parent: "Márkák"
 grand_parent: "GTA V"
-nav_order: 10
+nav_order: 15
 has_toc: false
 permalink: "/hu/gta-v/brands/equipment.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Szerszámok és felszerelés
+# Felszerelés
 
 5 márka, ábécérendben. Minden márkának külön oldala van.
 

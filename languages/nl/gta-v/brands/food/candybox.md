@@ -1,6 +1,6 @@
 ---
 title: "Candybox"
-parent: "Eten en andere producten"
+parent: "Voeding"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/food/candybox.html"

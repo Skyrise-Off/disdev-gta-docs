@@ -1,6 +1,6 @@
 ---
 title: "The Nut House"
-parent: "Jídlo a další výrobky"
+parent: "Potraviny"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/food/the-nut-house.html"

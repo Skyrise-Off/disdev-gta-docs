@@ -1,6 +1,6 @@
 ---
 title: "Meinmacht"
-parent: "Elektronik"
+parent: "Elektronikmärken"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/electronics/meinmacht.html"

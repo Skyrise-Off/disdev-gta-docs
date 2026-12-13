@@ -1,6 +1,6 @@
 ---
 title: "Otto's Auto Parts"
-parent: "Fordonsdelar och trimning"
+parent: "Fordonsdelar"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/vehicle-parts/ottos-auto-parts.html"

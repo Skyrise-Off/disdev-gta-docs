@@ -1,6 +1,6 @@
 ---
 title: "Sentinel Tuning Division"
-parent: "Díly a tuning"
+parent: "Díly vozidel"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/vehicle-parts/sentinel-tuning-division.html"

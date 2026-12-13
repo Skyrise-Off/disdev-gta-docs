@@ -1,6 +1,6 @@
 ---
 title: "Snapper's Delight"
-parent: "Elektronik"
+parent: "Elektronikmärken"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/electronics/snappers-delight.html"

@@ -1,6 +1,6 @@
 ---
 title: "Bitch'n' Dog Food"
-parent: "Jídlo a další výrobky"
+parent: "Potraviny"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/food/bitchn-dog-food.html"

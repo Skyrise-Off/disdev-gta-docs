@@ -9,4 +9,4 @@
 - [ ] Every mention links to its page or anchor
 - [ ] Generated pages changed through `tools/build/data` or `tools/build/i18n`, then `node tools/build/build.js`
 - [ ] Every page exists in every language; code names left in English
-- [ ] `node tools/check-links.js` ends with `0 problem(s)`
+- [ ] `npm run build` (build + checks) ends with `0 problem(s)`

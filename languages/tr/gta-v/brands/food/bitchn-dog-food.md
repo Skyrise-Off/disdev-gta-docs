@@ -1,6 +1,6 @@
 ---
 title: "Bitch'n' Dog Food"
-parent: "Yiyecek ve diğer ürünler"
+parent: "Gıda"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/food/bitchn-dog-food.html"

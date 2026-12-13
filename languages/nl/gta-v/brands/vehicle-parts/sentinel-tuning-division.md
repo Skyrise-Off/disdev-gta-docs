@@ -1,6 +1,6 @@
 ---
 title: "Sentinel Tuning Division"
-parent: "Auto-onderdelen en tuning"
+parent: "Voertuigonderdelen"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/vehicle-parts/sentinel-tuning-division.html"

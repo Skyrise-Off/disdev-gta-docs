@@ -1,0 +1,37 @@
+---
+title: "Ponsonbys"
+parent: "Ruhaüzletek"
+grand_parent: "Cégek"
+nav_exclude: true
+permalink: "/hu/gta-v/companies/clothing/ponsonbys.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Ponsonbys
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/19/Ponsonbys-GTAV-Logo.png/revision/latest?cb=20141222211011" alt="Logo Ponsonbys" style="--logo-w: 85%" loading="lazy" decoding="async"></span>
+
+<small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:Ponsonbys-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Típus</dt><dd><span class="vval">Clothing retailer &amp; fashion brand</span></dd></div>
+<div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Tőzsdei jel</dt><dd><span class="vval"><code>BAWSAQ: PON</code></span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Logófájl</dt><dd><span class="vval"><code>Ponsonbys-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Helyszínek
+
+- Los Santos, San Andreas
+
+A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak.
+
+
+
+<small>Források: GTA Wiki ([Ponsonbys](https://gta.fandom.com/wiki/Ponsonbys)). Megtekintve: 2026-12-13.</small>

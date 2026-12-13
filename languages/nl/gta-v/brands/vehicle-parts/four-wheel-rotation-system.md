@@ -1,6 +1,6 @@
 ---
 title: "Four Wheel Rotation System"
-parent: "Auto-onderdelen en tuning"
+parent: "Voertuigonderdelen"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/vehicle-parts/four-wheel-rotation-system.html"

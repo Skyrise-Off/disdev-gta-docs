@@ -1,6 +1,6 @@
 ---
 title: "Bitch'n' Dog Food"
-parent: "Lebensmittel und andere Produkte"
+parent: "Lebensmittel"
 grand_parent: "Marken"
 nav_exclude: true
 permalink: "/de/gta-v/brands/food/bitchn-dog-food.html"

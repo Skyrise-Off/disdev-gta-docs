@@ -1,0 +1,42 @@
+---
+title: "FiveM"
+nav_order: 3
+has_children: true
+has_toc: false
+cards:
+  - title: "FiveM alapok"
+    url: "/hu/fivem/basics/"
+    emoji: "{ }"
+    text: "Manifest, erőforrás felépítése, state bagek, OneSync, NUI, server.cfg, játékbuildek, Asset Escrow"
+    icon: "list-details"
+  - title: "Keretrendszerek"
+    url: "/hu/fivem/frameworks/"
+    emoji: "FW"
+    text: "ESX Legacy, QBCore, Qbox, ox_core: játékos, munkák, pénz, tárgyak, callbackek, eventek"
+    badge: "4"
+    icon: "layout-grid"
+  - title: "Könyvtárak és erőforrások"
+    url: "/hu/fivem/libraries.html"
+    emoji: "ox"
+    text: "ox_lib, oxmysql, ox_inventory, ox_target és más gyakori erőforrások"
+    badge: "10"
+    icon: "puzzle"
+  - title: "Fejlesztői eszközök"
+    url: "/hu/fivem/tools.html"
+    emoji: "⚒"
+    text: "Kereső oldalak, térkép- és fájlszerkesztők, szerverpanel, kézikönyvek"
+    badge: "10"
+    icon: "tool"
+permalink: "/hu/fivem/"
+icon: "code"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# FiveM
+
+Kézikönyv FiveM-fejlesztőknek: hogyan működik egy erőforrás, a fő keretrendszerek és könyvtárak, és a közösség eszközei. Minden oldal megnevezi a forrásait.
+
+{% include cards.html items=page.cards %}

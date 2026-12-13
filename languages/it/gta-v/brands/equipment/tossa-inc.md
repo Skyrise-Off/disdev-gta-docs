@@ -1,6 +1,6 @@
 ---
 title: "Tossa Inc."
-parent: "Attrezzi e attrezzatura"
+parent: "Attrezzatura"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/equipment/tossa-inc.html"

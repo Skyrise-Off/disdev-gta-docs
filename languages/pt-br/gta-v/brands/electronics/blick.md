@@ -1,6 +1,6 @@
 ---
 title: "Blick"
-parent: "Eletrônicos"
+parent: "Marcas de eletrônicos"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/pt-br/gta-v/brands/electronics/blick.html"

@@ -1,6 +1,6 @@
 ---
 title: "Diego's Garage"
-parent: "Ricambi e tuning"
+parent: "Ricambi per veicoli"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/vehicle-parts/diegos-garage.html"

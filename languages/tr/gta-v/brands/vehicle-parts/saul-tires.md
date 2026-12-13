@@ -1,6 +1,6 @@
 ---
 title: "Saul Tires"
-parent: "Araç parçaları ve modifiye"
+parent: "Araç parçaları"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/vehicle-parts/saul-tires.html"

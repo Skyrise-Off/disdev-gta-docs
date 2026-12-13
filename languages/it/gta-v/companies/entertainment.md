@@ -1,0 +1,29 @@
+---
+title: "Intrattenimento"
+parent: "Aziende"
+grand_parent: "GTA V"
+nav_order: 19
+has_toc: false
+permalink: "/it/gta-v/companies/entertainment.html"
+icon: "building-store"
+lang: "it"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Intrattenimento
+
+7 aziende, in ordine alfabetico. Quelle con un simbolo di borsa o un modello reale noto hanno una pagina propria.
+
+<div class="vgrid">
+<div class="vcard" id="cunning-stunt-academy"><span class="vpic vnopic">Nessun logo</span><div class="vbody"><span class="vname" title="Cunning Stunt Academy">Cunning Stunt Academy</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tipo</dt><dd><span class="vval">—</span></dd></div><div><dt>Giochi</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Luoghi</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+<div class="vcard" id="hung-drawn-and-quarters"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/35/HungDrawnAndQuarters-GTAVe-Logo.png/revision/latest?cb=20220222054056" alt="Hung Drawn &amp; Quarters" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Hung Drawn &amp; Quarters">Hung Drawn &amp; Quarters</span><span class="vsub vsub--none" title="Arcade">Arcade</span><dl class="vfields"><div><dt>Tipo</dt><dd title="Arcade"><span class="vval">Arcade</span></dd></div><div><dt>Giochi</dt><dd title="GTA V, GTA Online"><span class="vval">GTA V, GTA Online</span></dd></div><div><dt>Luoghi</dt><dd title="Del Perro Pier, Del Perro, Los Santos"><span class="vval">Del Perro Pier, Del Perro, Los Santos</span></dd></div></dl></div></div>
+<div class="vcard" id="san-andreas-lotto"><span class="vpic vnopic">Nessun logo</span><div class="vbody"><span class="vname" title="San Andreas Lotto">San Andreas Lotto</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tipo</dt><dd><span class="vval">—</span></dd></div><div><dt>Giochi</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Luoghi</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+<div class="vcard" id="seaton-sands-monster-trucks-festival"><span class="vpic vnopic">Nessun logo</span><div class="vbody"><span class="vname" title="Seaton Sands Monster Trucks Festival">Seaton Sands Monster Trucks Festival</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tipo</dt><dd><span class="vval">—</span></dd></div><div><dt>Giochi</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Luoghi</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+<div class="vcard" id="vespucci-beach-recreation-center"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/6d/VespucciBeachRC-Logo-GTAV.png/revision/latest?cb=20151221211217" alt="Vespucci Beach Recreation Center" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Vespucci Beach Recreation Center">Vespucci Beach Recreation Center</span><span class="vsub vsub--none" title="Recreation Center">Recreation Center</span><dl class="vfields"><div><dt>Tipo</dt><dd title="Recreation Center"><span class="vval">Recreation Center</span></dd></div><div><dt>Giochi</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Luoghi</dt><dd title="Vespucci Beach"><span class="vval">Vespucci Beach</span></dd></div></dl></div></div>
+<div class="vcard" id="with-a-paddle-white-water-activity-center"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b1/TongvaValley-GTAV.jpg/revision/latest?cb=20131010191928" alt="With a Paddle White Water Activity Center" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="With a Paddle White Water Activity Center">With a Paddle White Water Activity Center</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tipo</dt><dd><span class="vval">—</span></dd></div><div><dt>Giochi</dt><dd title="GTA V, GTA Online"><span class="vval">GTA V, GTA Online</span></dd></div><div><dt>Luoghi</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+<div class="vcard" id="world-independent-film-awards"><span class="vpic vnopic">Nessun logo</span><div class="vbody"><span class="vname" title="World Independent Film Awards">World Independent Film Awards</span><span class="vsub vsub--none" title="">—</span><dl class="vfields"><div><dt>Tipo</dt><dd><span class="vval">—</span></dd></div><div><dt>Giochi</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Luoghi</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
+</div>
+
+Fonte: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sul GTA Wiki e le categorie di tipo di ogni pagina, lette tramite l’API MediaWiki. Consultato il 2026-12-13.

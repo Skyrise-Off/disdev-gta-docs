@@ -1,8 +1,8 @@
 ---
-title: "Narzędzia i sprzęt"
+title: "Sprzęt"
 parent: "Marki"
 grand_parent: "GTA V"
-nav_order: 10
+nav_order: 15
 has_toc: false
 permalink: "/pl/gta-v/brands/equipment.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Narzędzia i sprzęt
+# Sprzęt
 
 5 marek, alfabetycznie. Każda marka ma własną stronę.
 

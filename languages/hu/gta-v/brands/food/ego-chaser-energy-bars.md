@@ -1,6 +1,6 @@
 ---
 title: "Ego Chaser Energy Bars"
-parent: "Étel és egyéb termékek"
+parent: "Élelmiszer"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/food/ego-chaser-energy-bars.html"

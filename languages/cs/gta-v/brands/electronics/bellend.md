@@ -1,6 +1,6 @@
 ---
 title: "Bellend"
-parent: "Elektronika"
+parent: "Značky elektroniky"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/electronics/bellend.html"

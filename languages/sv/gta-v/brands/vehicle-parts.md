@@ -1,8 +1,8 @@
 ---
-title: "Fordonsdelar och trimning"
+title: "Fordonsdelar"
 parent: "Märken"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 permalink: "/sv/gta-v/brands/vehicle-parts.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Fordonsdelar och trimning
+# Fordonsdelar
 
 23 märken, i bokstavsordning. Varje märke har en egen sida.
 

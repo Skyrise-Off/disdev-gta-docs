@@ -1,6 +1,6 @@
 ---
 title: "Heavy Flow Exhaust Systems Co."
-parent: "Ricambi e tuning"
+parent: "Ricambi per veicoli"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/vehicle-parts/heavy-flow-exhaust-systems-co.html"

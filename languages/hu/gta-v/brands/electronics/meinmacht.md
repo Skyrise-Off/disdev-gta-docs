@@ -1,6 +1,6 @@
 ---
 title: "Meinmacht"
-parent: "Elektronika"
+parent: "Elektronikai márkák"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/electronics/meinmacht.html"

@@ -1,6 +1,6 @@
 ---
 title: "Strokemaster Incorporated"
-parent: "Bildele og tuning"
+parent: "Køretøjsdele"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/vehicle-parts/strokemaster-incorporated.html"

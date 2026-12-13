@@ -1,0 +1,37 @@
+---
+title: "Down & Out"
+parent: "Software"
+grand_parent: "Mărci"
+nav_exclude: true
+permalink: "/ro/gta-v/brands/software/down-and-out.html"
+lang: "ro"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Down &amp; Out
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/62/Down%26Out-GTAV-PosterLogo.png/revision/latest?cb=20200604134315" alt="Logo Down &amp; Out" style="--logo-w: 37%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Down&Out-GTAV-PosterLogo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tip</dt><dd><span class="vval">File storage software</span></dd></div>
+<div><dt>Jocuri</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Simbol bursier</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fișierul logoului</dt><dd><span class="vval"><code>Down&amp;Out-GTAV-PosterLogo.png</code></span></dd></div>
+</dl>
+
+## Locuri
+
+Wiki-ul nu dă niciun loc.
+
+Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute.
+
+
+
+<small>Surse: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Consultat la 2026-12-13.</small>

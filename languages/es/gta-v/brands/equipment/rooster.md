@@ -1,6 +1,6 @@
 ---
 title: "Rooster"
-parent: "Herramientas y equipo"
+parent: "Equipamiento"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/es/gta-v/brands/equipment/rooster.html"

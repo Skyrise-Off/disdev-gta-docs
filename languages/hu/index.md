@@ -11,6 +11,12 @@ cards:
     logo_w: 45
     text: "GTA V és GTA Online"
     icon: "device-gamepad-2"
+  - title: "FiveM"
+    url: "/hu/fivem/"
+    image: "https://github.com/citizenfx.png?size=160"
+    fit: "contain"
+    text: "Keretrendszerek, könyvtárak, eszközök és a FiveM-erőforrások alapjai"
+    icon: "code"
 icon: "home"
 lang: "hu"
 generated: true
@@ -24,7 +30,7 @@ Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról,
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Nem hivatalos.** Ez az oldal nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és azok nem hagyták jóvá vagy támogatják. A Grand Theft Auto, a GTA V, a GTA Online és az említett nevek tulajdonosaikéi.
 
@@ -32,4 +38,4 @@ Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról,
 
 **Licenc.** Szövegeink, adatfájljaink, eszközeink és kártyaillusztrációink a [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (közkincs) alatt jelennek meg: szabadon használhatók, forrásmegjelölés nélkül. A linkelt képek, valamint a játék nevei és márkái a Rockstar Games tulajdonát képezik, és nem tartoznak ide.
 
-Szeretnél hozzáadni valamit? Lásd: [hogyan adj hozzá egy oldalt](https://github.com/Skyrise-Off/gta-docs#add-a-page) a GitHubon.
+Szeretnél hozzáadni valamit? Lásd: [hogyan adj hozzá egy oldalt](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) a GitHubon.

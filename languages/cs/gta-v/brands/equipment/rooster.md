@@ -1,6 +1,6 @@
 ---
 title: "Rooster"
-parent: "Nářadí a vybavení"
+parent: "Vybavení"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/equipment/rooster.html"

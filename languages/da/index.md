@@ -11,6 +11,12 @@ cards:
     logo_w: 45
     text: "GTA V og GTA Online"
     icon: "device-gamepad-2"
+  - title: "FiveM"
+    url: "/da/fivem/"
+    image: "https://github.com/citizenfx.png?size=160"
+    fit: "contain"
+    text: "Frameworks, biblioteker, værktøjer og det grundlæggende i FiveM-ressourcer"
+    icon: "code"
 icon: "home"
 lang: "da"
 generated: true
@@ -24,7 +30,7 @@ Dokumentation til udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begynd
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Ikke tilknyttet.** Dette websted er ikke tilknyttet, godkendt eller støttet af Rockstar Games eller Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online og de nævnte navne tilhører deres ejere.
 
@@ -32,4 +38,4 @@ Dokumentation til udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begynd
 
 **Licens.** Vores tekster, datafiler, værktøjer og kortillustrationer udgives under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain): brug dem frit, ingen kildeangivelse nødvendig. Linkede billeder samt spillets navne og mærker tilhører Rockstar Games og er ikke omfattet.
 
-Vil du tilføje noget? Se [hvordan man tilføjer en side](https://github.com/Skyrise-Off/gta-docs#add-a-page) på GitHub.
+Vil du tilføje noget? Se [hvordan man tilføjer en side](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) på GitHub.

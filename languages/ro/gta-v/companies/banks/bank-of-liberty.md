@@ -1,6 +1,6 @@
 ---
 title: "Bank of Liberty"
-parent: "Bănci, finanțe și asigurări"
+parent: "Bănci"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/banks/bank-of-liberty.html"

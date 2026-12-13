@@ -1,6 +1,6 @@
 ---
 title: "Diego's Garage"
-parent: "Części i tuning"
+parent: "Części pojazdów"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/vehicle-parts/diegos-garage.html"

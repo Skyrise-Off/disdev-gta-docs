@@ -1,8 +1,8 @@
 ---
-title: "Araç parçaları ve modifiye"
+title: "Araç parçaları"
 parent: "Markalar"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 permalink: "/tr/gta-v/brands/vehicle-parts.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Araç parçaları ve modifiye
+# Araç parçaları
 
 23 marka, alfabetik sırayla. Her markanın kendi sayfası vardır.
 

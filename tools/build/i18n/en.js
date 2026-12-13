@@ -20,7 +20,7 @@ module.exports = {
     notice: '**Not affiliated.** This site is not affiliated with, approved or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online and the names quoted belong to their owners.',
     images: '**Images.** Vehicle and weapon pictures and brand logos are shown from their source sites (FiveM documentation, GTA Wiki); they belong to Rockstar Games and are not stored here. The illustrations of the category cards were generated with AI (ChatGPT): they are not Rockstar artwork.',
     license: '**License.** Our texts, data files, tools and card illustrations are released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain): use them freely, no attribution needed. Linked images and the game names and brands belong to Rockstar Games and are not covered.',
-    contribute: 'Want to add something? See [how to add a page](https://github.com/Skyrise-Off/gta-docs#add-a-page) on GitHub.',
+    contribute: 'Want to add something? See [how to add a page](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) on GitHub.',
     gtavText: 'GTA V and GTA Online',
   },
   gtav: { intro: 'Pick a category.', cards: { vehicles: 'Catalogue, brands, classes', weapons: 'Weapons and their manufacturers', natives: 'Natives and game data lists' } },

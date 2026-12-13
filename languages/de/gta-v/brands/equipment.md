@@ -1,8 +1,8 @@
 ---
-title: "Werkzeug und Ausrüstung"
+title: "Ausrüstung"
 parent: "Marken"
 grand_parent: "GTA V"
-nav_order: 10
+nav_order: 15
 has_toc: false
 permalink: "/de/gta-v/brands/equipment.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Werkzeug und Ausrüstung
+# Ausrüstung
 
 5 Marken, alphabetisch. Jede Marke hat eine eigene Seite.
 

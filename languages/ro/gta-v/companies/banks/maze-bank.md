@@ -1,6 +1,6 @@
 ---
 title: "Maze Bank"
-parent: "Bănci, finanțe și asigurări"
+parent: "Bănci"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/banks/maze-bank.html"

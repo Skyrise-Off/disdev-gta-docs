@@ -1,0 +1,26 @@
+name: Missing data
+description: A vehicle, weapon, ped, IPL, mission, company or field the site does not have yet (or marks as unknown).
+title: "[Missing] "
+labels: ["data"]
+body:
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options: [Vehicles, Trunk facts, Weapons, Heists, Places and IPLs, Characters and peds, Missions, Companies and brands, FiveM, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is missing?
+      description: The item and the field (for example "trunk location of the t20" or "weapon component COMPONENT_…").
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public sources
+      description: Links where the fact can be checked (game data dump, FiveM documentation, GTA Wiki, a measurement in game with the game build…). Unknown stays unknown without a source.
+    validations:
+      required: true

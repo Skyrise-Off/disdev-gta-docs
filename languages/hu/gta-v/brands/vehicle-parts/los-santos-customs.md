@@ -1,6 +1,6 @@
 ---
 title: "Los Santos Customs"
-parent: "Járműalkatrészek és tuning"
+parent: "Járműalkatrészek"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/vehicle-parts/los-santos-customs.html"

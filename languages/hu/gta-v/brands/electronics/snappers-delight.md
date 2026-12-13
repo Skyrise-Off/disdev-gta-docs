@@ -1,6 +1,6 @@
 ---
 title: "Snapper's Delight"
-parent: "Elektronika"
+parent: "Elektronikai márkák"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/electronics/snappers-delight.html"

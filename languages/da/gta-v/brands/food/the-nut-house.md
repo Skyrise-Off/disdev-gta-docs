@@ -1,6 +1,6 @@
 ---
 title: "The Nut House"
-parent: "Mad og andre produkter"
+parent: "Mad"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/food/the-nut-house.html"

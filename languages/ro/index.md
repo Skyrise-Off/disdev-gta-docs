@@ -11,6 +11,12 @@ cards:
     logo_w: 45
     text: "GTA V și GTA Online"
     icon: "device-gamepad-2"
+  - title: "FiveM"
+    url: "/ro/fivem/"
+    image: "https://github.com/citizenfx.png?size=160"
+    fit: "contain"
+    text: "Frameworkuri, biblioteci, unelte și bazele resurselor FiveM"
+    icon: "code"
 icon: "home"
 lang: "ro"
 generated: true
@@ -24,7 +30,7 @@ Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocu
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Fără afiliere.** Acest site nu este afiliat, aprobat sau susținut de Rockstar Games sau Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online și numele citate aparțin proprietarilor lor.
 
@@ -32,4 +38,4 @@ Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocu
 
 **Licență.** Textele, fișierele de date, uneltele și ilustrațiile cardurilor noastre sunt publicate sub [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domeniu public): folosiți-le liber, fără atribuire. Imaginile legate, precum și numele și mărcile jocului aparțin Rockstar Games și nu sunt incluse.
 
-Vreți să adăugați ceva? Vedeți [cum se adaugă o pagină](https://github.com/Skyrise-Off/gta-docs#add-a-page) pe GitHub.
+Vreți să adăugați ceva? Vedeți [cum se adaugă o pagină](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) pe GitHub.

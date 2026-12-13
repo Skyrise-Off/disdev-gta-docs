@@ -4,39 +4,54 @@
 
 <br>
 
-[![Website](https://img.shields.io/badge/website-online-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/)
-[![Languages](https://img.shields.io/badge/languages-14-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
-[![Vehicles](https://img.shields.io/badge/vehicles-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/vehicles/catalogue/)
-[![Weapons](https://img.shields.io/badge/weapons-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/gta-v/weapons/)
+# GTA Dev Docs
+
+[![Website](https://img.shields.io/badge/website-online-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/)
+[![Languages](https://img.shields.io/badge/languages-14-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/fr/)
+[![Vehicles](https://img.shields.io/badge/vehicles-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/gta-v/vehicles/catalogue/)
+[![Weapons](https://img.shields.io/badge/weapons-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/gta-v/weapons/)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-DisDev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
-[![Release](https://img.shields.io/github/v/release/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/releases)
-[![Stars](https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/stargazers)
-[![Forks](https://img.shields.io/github/forks/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/forks)
-[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/watchers)
-[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/commits/main)
-[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs)
-[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/issues)
-[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/graphs/contributors)
-[![Visitors](https://hits.sh/github.com/Skyrise-Off/gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/gta-docs/)
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/releases)
+[![Stars](https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/stargazers)
+[![Forks](https://img.shields.io/github/forks/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/forks)
+[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/watchers)
+[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/commits/main)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs)
+[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/issues)
+[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/graphs/contributors)
+[![Visitors](https://hits.sh/github.com/Skyrise-Off/gta-dev-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/gta-dev-docs/)
 
-**Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V. Facts and links, every source cited.**
+**GTA Dev Docs — documentation for FiveM developers.** Game data of GTA V (vehicles, weapons, places, peds, IPLs, missions, companies) and the FiveM essentials (frameworks, libraries, tools, fxmanifest, state bags, OneSync, game builds). Facts and links, every source cited, free to reuse (CC0).
 
-[Website](https://skyrise-off.github.io/gta-docs/) · [What's inside](#whats-inside) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
+[Website](https://skyrise-off.github.io/gta-dev-docs/) · [What's inside](#whats-inside) · [Use the data](#use-the-data) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
 
 </div>
 
 > [!NOTE]
 > Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online and every name quoted belong to their owners.
 
+## Contents
+
+- [What's inside](#whats-inside)
+- [Website](#website)
+- [Use the data](#use-the-data)
+- [How it is organised](#how-it-is-organised)
+- [Add a page](#add-a-page)
+- [Credits and sources](#credits-and-sources)
+- [Compliance](#compliance)
+- [Security](#security)
+- [License](#license)
+
 ## What's inside
 
 Browse it on the website: every level is a grid of cards, down to the vehicle or weapon you are looking for.
 
-- **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC, brand and trunk facts (front, rear or no trunk; `trunk` field of `vehicles.json` for scripts). Every vehicle has its own anchor (`super.html#adder`).
+- **FiveM.** The frameworks (ESX Legacy, QBCore, Qbox, ox_core, with ND and vRP in short) side by side with their API, accounts, events and tables; the core libraries (ox_lib, oxmysql, ox_inventory, ox_target…); developer tools; the basics (resource structure, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, game builds, Asset Escrow).
+- **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC, brand and trunk facts (front, rear or no trunk, measured in game on build 3889; `trunk` field of `vehicles.json` for scripts). Every vehicle has its own anchor (`super.html#adder`).
 - **Vehicle brands.** 65 brands with logo, real-world inspiration, games and model list, plus the brands of the other GTA games.
 - **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).
 - **Weapon components and tints.** Every weapon has its own page: components by type (component name, hash, other weapons that accept it) and tints with their index.
@@ -46,23 +61,50 @@ Browse it on the website: every level is a grid of cards, down to the vehicle or
 - **Places.** The 97 map zones (name returned by `GET_NAME_OF_ZONE`, display name, centre), 385 interiors with their DLC pack and position, and the 895 IPLs by update (name and position with copy buttons, interior, DLC pack) with how to load them (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
 - **Characters.** The three protagonists and the 1,109 ped models of the game by group, with hash, ped type, DLC pack and picture.
 - **Missions.** One page per GTA V story mission (73), side mission (12) and Strangers and Freaks mission (66): giver, characters, location, unlock, rewards, gold medal objectives and the game script name (`armenian1`…, checked in the decompiled scripts); the 234 GTA Online contact missions by contact.
-- **Companies.** 605 in-game businesses by kind, as cards with logo, type, games, locations, real-world parody and stock ticker; a page for the 68 companies with a ticker or a known model.
-- **Brands.** Vehicle brands, weapon manufacturers and 183 product brands by kind (fashion, drinks, food, tobacco, electronics, tuning…), one page per brand.
+- **Companies.** 605 in-game businesses in 64 single categories (banks, restaurants, gas stations, airlines…), as cards with logo, type, games, locations, real-world parody and stock ticker; a page for the 68 companies with a ticker or a known model.
+- **Brands.** Vehicle brands, weapon manufacturers and 183 product brands in 14 kinds (clothing, jewelry and watches, cosmetics, food, soft drinks, alcohol, tobacco, electronics, vehicle parts…), one page per brand.
 
 ## Website
 
-**https://skyrise-off.github.io/gta-docs/** (English; other languages under `/<code>/`, e.g. [`/fr/`](https://skyrise-off.github.io/gta-docs/fr/), [`/de/`](https://skyrise-off.github.io/gta-docs/de/), [`/pt-br/`](https://skyrise-off.github.io/gta-docs/pt-br/))
+**https://skyrise-off.github.io/gta-dev-docs/** (English; other languages under `/<code>/`, e.g. [`/fr/`](https://skyrise-off.github.io/gta-dev-docs/fr/), [`/de/`](https://skyrise-off.github.io/gta-dev-docs/de/), [`/pt-br/`](https://skyrise-off.github.io/gta-dev-docs/pt-br/))
 
 > [!NOTE]
 > The translations other than English and French are machine-assisted. Corrections are welcome: edit `tools/build/i18n/<code>.js` and open a pull request.
 
 Built with Jekyll and the [Just the Docs](https://just-the-docs.com/) theme on GitHub Pages, with search, breadcrumbs and a language menu.
 
+## Use the data
+
+Every fact of the site comes from plain JSON files in [`tools/build/data/`](tools/build/data). Read them straight from GitHub (raw URL) or copy them into your resource: they are CC0, no credit needed.
+
+| File | Content | Main fields |
+|---|---|---|
+| `vehicles.json` | 921 vehicles | `spawn` (model name), `name`, `make`, `class` (0-22), `hash`, `dlc`, `trunk` |
+| `brands.json` | 65 vehicle brands | `slug`, `name`, `make`, `games`, `inspiration`, `logo`, `related` |
+| `weapons.json` | 113 weapons | `hash` (`WEAPON_…`), `name`, `group`, `model`, `dlc`, `img` |
+| `weapon-components.json` | components and tints, keyed by weapon hash | `components`, `tints` (index = position in the list) |
+| `zones.json` | 97 map zones | `name` (`GET_NAME_OF_ZONE`), `label`, `center` |
+| `interiors.json`, `ipls.json` | 385 interiors, 895 IPLs | `name`, `dlc`, `positions` / `position` [x, y, z]; IPLs also `group`, `interior` |
+| `peds.json` | 1,109 ped models | `model`, `hash`, `type`, `dlc`, `name` |
+| `missions.json` | story, side, Strangers and Freaks, contact missions | `story`, `side`, `strangers`, `online` lists |
+| `heists.json` | 22 heists | `slug`, `name`, `game`, `update`, `year`, `setups`, `players`, `location` |
+| `companies.json`, `product-brands.json` | 605 companies, 183 product brands | `groups`: [{ `id`, `items` }] |
+| `fivem.js` | frameworks, libraries, tools, game builds | CommonJS module (`require`) |
+
+The `trunk` field of a vehicle:
+
+```json
+{ "location": "rear", "front": false, "rear": true, "engine": "front", "person": null,
+  "lids": ["bonnet", "boot"], "flags": [], "src": ["measured"] }
+```
+
+`location` is `front`, `rear`, `both`, `none`, `n/a` (aircraft, boats, trains, trailers) or `unknown`; `null` always means unknown, never guessed. `src` says where the answer comes from: `observed` (in-game observation), `measured` (bone positions measured in game, build 3889), `flags` (vehicles.meta), `type` (vehicle type).
+
 ## How it is organised
 
 ```
-gta-docs/
-├── index.md, gta-v/            English site (default language)
+gta-dev-docs/
+├── index.md, gta-v/, fivem/    English site (default language)
 ├── languages/<code>/           the 13 other languages, same paths; public URL /<code>/…
 ├── _includes/                  cards.html (card grid), language switcher, per-language navigation, theme overrides
 ├── _sass/                      custom/custom.scss (cards, logos, lightbox…), color_schemes/ (purple accent per theme)
@@ -71,12 +113,14 @@ gta-docs/
 ├── tools/
 │   ├── build/build.js          entry point: runs every section for every language
 │   ├── build/lib/              data.js (facts, constants, indexes), html.js (cards, logos), icons.js, writer.js (pages, search)
-│   ├── build/sections/         home.js, vehicles.js, weapons.js, heists.js, places.js, characters.js, missions.js, companies.js, uitexts.js
+│   ├── build/sections/         home.js, vehicles.js, weapons.js, heists.js, places.js, characters.js, missions.js, companies.js, fivem.js, uitexts.js
 │   ├── build/data/             facts (*.json)
 │   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), sections.js (places, characters, companies, brands, trunk facts), pages.js (mission, company, brand and IPL pages), heists/<lang>.json
 │   ├── build/templates/        search-data.json (per-language search index template)
 │   └── check-links.js          links, anchors, cards, menus, every page in every language
-├── CHANGELOG.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, THIRD-PARTY-NOTICES.md, LICENSE
+├── .github/                    Pages workflow, issue and PR templates, funding
+├── docs/                       release notes (not part of the site)
+├── CHANGELOG.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, THIRD-PARTY-NOTICES.md, LICENSE
 └── package.json                npm run build = build + check (no dependencies)
 ```
 
@@ -121,6 +165,10 @@ Each page cites its sources and the date they were consulted.
 - **Fan-made and non-commercial.** GTA Dev Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and related names, logos and images are trademarks and/or © Take-Two Interactive / Rockstar Games. The site has no ads and sells nothing.
 - **Rockstar material** (pictures, logos) is only linked from its source sites, never stored in this repository and never covered by our CC0 licence. Rights holders can ask for removal through an issue or the Discord ticket channel; we remove on request.
 - **Hosting** follows the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) and [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) (repository and site far under 1 GB).
+
+## Security
+
+The site is static (GitHub Pages) and stores no data about its readers. To report a problem privately, see [SECURITY.md](SECURITY.md).
 
 ## License
 

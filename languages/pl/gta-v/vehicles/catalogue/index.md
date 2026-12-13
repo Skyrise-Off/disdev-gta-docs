@@ -163,8 +163,8 @@ Pojazdy bez marki (156) znajdują się w swojej klasie z oznaczeniem „Bez mark
 ## Dane bagażnika
 
 - **Bagażnik**: gdzie jest bagażnik (z przodu, z tyłu, z przodu i z tyłu, brak). „Nieznane”, gdy żadne źródło tego nie potwierdza: nigdy nie zgadujemy.
-- **Źródła**: obserwacja w grze; flagi `FLAG_BOOT_IN_FRONT` i `FLAG_FRONT_BOOT` (bagażnik z przodu) oraz `FLAG_NO_BOOT` (brak bagażnika z tyłu, tylko samochody) z danych gry; typ pojazdu (motocykle i rowery nie mają bagażnika; samoloty, łodzie, pociągi i przyczepy nie dotyczą).
-- Plik danych [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) daje każdemu pojazdowi pole `trunk` dla skryptów: `location`, `front`, `rear` (`null` = nieznane), otwierane klapy modelu (`lids`: kości `bonnet`, `boot`, `boot2`), flagi bagażnika i źródła.
+- **Źródła**: obserwacja w grze; flagi `FLAG_BOOT_IN_FRONT` i `FLAG_FRONT_BOOT` (bagażnik z przodu) oraz `FLAG_NO_BOOT` (brak bagażnika z tyłu, tylko samochody) z danych gry; typ pojazdu (motocykle i rowery nie mają bagażnika; samoloty, łodzie, pociągi i przyczepy nie dotyczą). Zmierzone w grze (build 3889): położenie kości `boot`, `bonnet` i `engine` oraz tylnych drzwi ładunkowych.
+- Plik danych [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) daje każdemu pojazdowi pole `trunk` dla skryptów: `location`, `front`, `rear` (`null` = nieznane), otwierane klapy modelu (`lids`: kości `bonnet`, `boot`, `boot2`), flagi bagażnika i źródła.
 
 ## Tylko Expanded & Enhanced
 

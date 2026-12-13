@@ -1,8 +1,8 @@
 ---
-title: "Pièces et préparation auto"
+title: "Pièces de véhicules"
 parent: "Marques"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 permalink: "/fr/gta-v/brands/vehicle-parts.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Pièces et préparation auto
+# Pièces de véhicules
 
 23 marques, par ordre alphabétique. Chaque marque a sa page.
 

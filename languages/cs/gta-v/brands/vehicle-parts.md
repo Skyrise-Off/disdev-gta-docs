@@ -1,8 +1,8 @@
 ---
-title: "Díly a tuning"
+title: "Díly vozidel"
 parent: "Značky"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 permalink: "/cs/gta-v/brands/vehicle-parts.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Díly a tuning
+# Díly vozidel
 
 23 značek, abecedně. Každá značka má vlastní stránku.
 

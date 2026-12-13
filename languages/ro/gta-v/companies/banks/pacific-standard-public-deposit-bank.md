@@ -1,6 +1,6 @@
 ---
 title: "Pacific Standard Public Deposit Bank"
-parent: "Bănci, finanțe și asigurări"
+parent: "Bănci"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/banks/pacific-standard-public-deposit-bank.html"

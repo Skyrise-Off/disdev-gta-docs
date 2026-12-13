@@ -1,6 +1,6 @@
 ---
 title: "Phat Chips"
-parent: "Cibo e altri prodotti"
+parent: "Alimentari"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/food/phat-chips.html"

@@ -1,6 +1,6 @@
 ---
 title: "ThriftEX"
-parent: "Elettronica"
+parent: "Marchi di elettronica"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/electronics/thriftex.html"

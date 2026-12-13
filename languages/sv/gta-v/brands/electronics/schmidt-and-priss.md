@@ -1,6 +1,6 @@
 ---
 title: "Schmidt & Priss"
-parent: "Elektronik"
+parent: "Elektronikmärken"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/electronics/schmidt-and-priss.html"

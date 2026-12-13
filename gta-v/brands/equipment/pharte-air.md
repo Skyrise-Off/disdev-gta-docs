@@ -1,6 +1,6 @@
 ---
 title: "Pharte Air"
-parent: "Tools and equipment"
+parent: "Equipment"
 grand_parent: "Brands"
 nav_exclude: true
 lang: "en"

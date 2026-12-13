@@ -1,6 +1,6 @@
 ---
 title: "Bullshot Dartboards"
-parent: "Szerszámok és felszerelés"
+parent: "Felszerelés"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/equipment/bullshot-dartboards.html"

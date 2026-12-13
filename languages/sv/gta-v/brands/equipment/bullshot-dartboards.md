@@ -1,6 +1,6 @@
 ---
 title: "Bullshot Dartboards"
-parent: "Verktyg och utrustning"
+parent: "Utrustning"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/equipment/bullshot-dartboards.html"

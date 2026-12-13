@@ -1,6 +1,6 @@
 ---
 title: "Heavy Flow Exhaust Systems Co."
-parent: "Fordonsdelar och trimning"
+parent: "Fordonsdelar"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/vehicle-parts/heavy-flow-exhaust-systems-co.html"

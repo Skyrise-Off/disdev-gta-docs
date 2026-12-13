@@ -1,6 +1,6 @@
 ---
 title: "Ego Chaser Energy Bars"
-parent: "Jídlo a další výrobky"
+parent: "Potraviny"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/food/ego-chaser-energy-bars.html"

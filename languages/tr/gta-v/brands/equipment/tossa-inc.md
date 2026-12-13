@@ -1,6 +1,6 @@
 ---
 title: "Tossa Inc."
-parent: "Alet ve ekipman"
+parent: "Ekipman"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/equipment/tossa-inc.html"

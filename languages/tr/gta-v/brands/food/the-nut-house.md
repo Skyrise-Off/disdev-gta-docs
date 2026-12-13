@@ -1,6 +1,6 @@
 ---
 title: "The Nut House"
-parent: "Yiyecek ve diğer ürünler"
+parent: "Gıda"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/food/the-nut-house.html"

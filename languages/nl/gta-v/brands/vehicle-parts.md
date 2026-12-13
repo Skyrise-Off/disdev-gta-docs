@@ -1,8 +1,8 @@
 ---
-title: "Auto-onderdelen en tuning"
+title: "Voertuigonderdelen"
 parent: "Merken"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 permalink: "/nl/gta-v/brands/vehicle-parts.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Auto-onderdelen en tuning
+# Voertuigonderdelen
 
 23 merken, alfabetisch. Elk merk heeft een eigen pagina.
 

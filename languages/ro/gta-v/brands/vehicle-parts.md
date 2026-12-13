@@ -1,8 +1,8 @@
 ---
-title: "Piese auto și tuning"
+title: "Piese auto"
 parent: "Mărci"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 permalink: "/ro/gta-v/brands/vehicle-parts.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Piese auto și tuning
+# Piese auto
 
 23 mărci, în ordine alfabetică. Fiecare marcă are pagina ei.
 

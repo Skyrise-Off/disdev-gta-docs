@@ -1,6 +1,6 @@
 ---
 title: "Bullshot Dartboards"
-parent: "Alet ve ekipman"
+parent: "Ekipman"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/equipment/bullshot-dartboards.html"

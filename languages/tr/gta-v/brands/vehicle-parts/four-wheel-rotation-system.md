@@ -1,6 +1,6 @@
 ---
 title: "Four Wheel Rotation System"
-parent: "Araç parçaları ve modifiye"
+parent: "Araç parçaları"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/vehicle-parts/four-wheel-rotation-system.html"

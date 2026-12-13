@@ -11,6 +11,12 @@ cards:
     logo_w: 45
     text: "GTA V et GTA Online"
     icon: "device-gamepad-2"
+  - title: "FiveM"
+    url: "/fr/fivem/"
+    image: "https://github.com/citizenfx.png?size=160"
+    fit: "contain"
+    text: "Frameworks, bibliothèques, outils et bases des ressources FiveM"
+    icon: "code"
 icon: "home"
 lang: "fr"
 generated: true
@@ -24,7 +30,7 @@ La documentation des développeurs de scripts FiveM et de mods GTA sur les jeux 
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Non-affiliation.** Ce site n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires.
 
@@ -32,4 +38,4 @@ La documentation des développeurs de scripts FiveM et de mods GTA sur les jeux 
 
 **Licence.** Nos textes, fichiers de données, outils et illustrations des cartes sont sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domaine public) : libres d'utilisation, sans attribution. Les images liées ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés.
 
-Envie d’ajouter quelque chose ? Voir [comment ajouter une page](https://github.com/Skyrise-Off/gta-docs#add-a-page) sur GitHub.
+Envie d’ajouter quelque chose ? Voir [comment ajouter une page](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) sur GitHub.

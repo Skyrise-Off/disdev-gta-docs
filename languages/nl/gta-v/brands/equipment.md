@@ -1,8 +1,8 @@
 ---
-title: "Gereedschap en uitrusting"
+title: "Uitrusting"
 parent: "Merken"
 grand_parent: "GTA V"
-nav_order: 10
+nav_order: 15
 has_toc: false
 permalink: "/nl/gta-v/brands/equipment.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Gereedschap en uitrusting
+# Uitrusting
 
 5 merken, alfabetisch. Elk merk heeft een eigen pagina.
 

@@ -2,7 +2,7 @@
 title: "Tabaco"
 parent: "Marcas"
 grand_parent: "GTA V"
-nav_order: 6
+nav_order: 10
 has_toc: false
 permalink: "/es/gta-v/brands/tobacco.html"
 icon: "tag"

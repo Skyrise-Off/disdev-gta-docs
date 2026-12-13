@@ -1,6 +1,6 @@
 ---
 title: "Tossa Inc."
-parent: "Gereedschap en uitrusting"
+parent: "Uitrusting"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/equipment/tossa-inc.html"

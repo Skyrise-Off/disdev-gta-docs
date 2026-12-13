@@ -253,3 +253,7 @@ html.lb-open, html.lb-open body { overflow: hidden; }
   .foot-links a:hover { opacity: 0.8; }
   .dd-stats a:hover { opacity: 0.85; }
 }
+
+// ---- FiveM cards: project avatar (linked from GitHub) and a short description ----
+.vpic--avatar img { position: relative; inset: auto; width: auto; height: 62%; aspect-ratio: 1; border-radius: 14px; filter: none; }
+.vcard .vdesc { margin: 2px 0 6px; font-size: 0.8rem; line-height: 1.45; color: $dd-muted; }

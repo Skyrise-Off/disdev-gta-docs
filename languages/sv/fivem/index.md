@@ -1,0 +1,42 @@
+---
+title: "FiveM"
+nav_order: 3
+has_children: true
+has_toc: false
+cards:
+  - title: "Grunderna i FiveM"
+    url: "/sv/fivem/basics/"
+    emoji: "{ }"
+    text: "Manifest, resursens uppbyggnad, state bags, OneSync, NUI, server.cfg, spelbyggen, Asset Escrow"
+    icon: "list-details"
+  - title: "Ramverk"
+    url: "/sv/fivem/frameworks/"
+    emoji: "FW"
+    text: "ESX Legacy, QBCore, Qbox, ox_core: spelare, jobb, pengar, föremål, callbacks, events"
+    badge: "4"
+    icon: "layout-grid"
+  - title: "Bibliotek och resurser"
+    url: "/sv/fivem/libraries.html"
+    emoji: "ox"
+    text: "ox_lib, oxmysql, ox_inventory, ox_target och andra vanliga resurser"
+    badge: "10"
+    icon: "puzzle"
+  - title: "Utvecklarverktyg"
+    url: "/sv/fivem/tools.html"
+    emoji: "⚒"
+    text: "Söksajter, kart- och filredigerare, serverpanel, referenser"
+    badge: "10"
+    icon: "tool"
+permalink: "/sv/fivem/"
+icon: "code"
+lang: "sv"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# FiveM
+
+Referens för FiveM-utvecklare: hur en resurs fungerar, de viktigaste ramverken och biblioteken och communityns verktyg. Varje sida anger sina källor.
+
+{% include cards.html items=page.cards %}

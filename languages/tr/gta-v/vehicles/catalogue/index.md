@@ -163,8 +163,8 @@ Markası olmayan 156 araç, kendi sınıflarında “Markasız” etiketiyle yer
 ## Bagaj bilgileri
 
 - **Bagaj**: bagajın yeri (önde, arkada, önde ve arkada, yok). Hiçbir kaynak doğrulamıyorsa «Bilinmiyor»: asla tahmin etmeyiz.
-- **Kaynaklar**: oyun içi gözlem; oyun verilerindeki `FLAG_BOOT_IN_FRONT` ve `FLAG_FRONT_BOOT` (bagaj önde) ile `FLAG_NO_BOOT` (arkada bagaj yok, yalnızca otomobiller) bayrakları; araç türü (motosiklet ve bisikletlerde bagaj yoktur; uçak, tekne, tren ve römorklar kapsam dışıdır).
-- [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) veri dosyası her araca betikler için bir `trunk` alanı verir: `location`, `front`, `rear` (`null` = bilinmiyor), modelin açılan kapakları (`lids`: `bonnet`, `boot`, `boot2` kemikleri), bagaj bayrakları ve kaynaklar.
+- **Kaynaklar**: oyun içi gözlem; oyun verilerindeki `FLAG_BOOT_IN_FRONT` ve `FLAG_FRONT_BOOT` (bagaj önde) ile `FLAG_NO_BOOT` (arkada bagaj yok, yalnızca otomobiller) bayrakları; araç türü (motosiklet ve bisikletlerde bagaj yoktur; uçak, tekne, tren ve römorklar kapsam dışıdır). Oyunda ölçüldü (build 3889): `boot`, `bonnet` ve `engine` kemiklerinin ve arka yük kapılarının konumu.
+- [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) veri dosyası her araca betikler için bir `trunk` alanı verir: `location`, `front`, `rear` (`null` = bilinmiyor), modelin açılan kapakları (`lids`: `bonnet`, `boot`, `boot2` kemikleri), bagaj bayrakları ve kaynaklar.
 
 ## Yalnızca Expanded & Enhanced
 

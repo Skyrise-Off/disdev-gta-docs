@@ -1,7 +1,7 @@
 # GitHub Pages site (Jekyll + Just the Docs theme)
 title: GTA Dev Docs
 description: Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games).
-baseurl: /gta-docs
+baseurl: /gta-dev-docs
 url: https://skyrise-off.github.io
 lang: en
 remote_theme: just-the-docs/just-the-docs@v0.12.0
@@ -9,6 +9,7 @@ plugins:
   - jekyll-remote-theme
   - jekyll-relative-links
   - jekyll-seo-tag
+  - jekyll-include-cache
 relative_links:
   enabled: true
   collections: false
@@ -52,6 +53,7 @@ search:
   previews: 2
 nav_sort: case_insensitive
 heading_anchors: true
+enable_copy_code_button: true
 back_to_top: false
 color_scheme: dd-dark
 
@@ -66,4 +68,6 @@ exclude:
   - CODE_OF_CONDUCT.md
   - LICENSE
   - THIRD-PARTY-NOTICES.md
+  - SECURITY.md
+  - docs/
   - package.json

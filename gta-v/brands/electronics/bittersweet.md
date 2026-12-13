@@ -1,6 +1,6 @@
 ---
 title: "BitterSweet"
-parent: "Electronics"
+parent: "Electronics brands"
 grand_parent: "Brands"
 nav_exclude: true
 lang: "en"

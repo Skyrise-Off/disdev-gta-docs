@@ -1,6 +1,6 @@
 ---
 title: "Bitch'n' Dog Food"
-parent: "Mâncare și alte produse"
+parent: "Alimente"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/food/bitchn-dog-food.html"

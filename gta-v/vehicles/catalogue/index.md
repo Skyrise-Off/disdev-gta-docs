@@ -162,8 +162,8 @@ The 156 vehicles without a brand are in their class with the label « No brand �
 ## Trunk facts
 
 - **Trunk**: where the trunk is (front, rear, front and rear, none). « Unknown » when no source settles it: we never guess.
-- **Sources**: in-game observation; the flags `FLAG_BOOT_IN_FRONT` and `FLAG_FRONT_BOOT` (trunk at the front) and `FLAG_NO_BOOT` (no trunk at the rear, cars only) of the game data; the vehicle type (motorcycles and bicycles have no trunk; aircraft, boats, trains and trailers are not concerned).
-- The data file [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) gives each vehicle a `trunk` field for scripts: `location`, `front`, `rear` (`null` = unknown), the opening lids of the model (`lids`: bones `bonnet`, `boot`, `boot2`), the boot flags and the sources.
+- **Sources**: in-game observation; the flags `FLAG_BOOT_IN_FRONT` and `FLAG_FRONT_BOOT` (trunk at the front) and `FLAG_NO_BOOT` (no trunk at the rear, cars only) of the game data; the vehicle type (motorcycles and bicycles have no trunk; aircraft, boats, trains and trailers are not concerned). Measured in game (build 3889): position of the `boot`, `bonnet` and `engine` bones and of the rear cargo doors.
+- The data file [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) gives each vehicle a `trunk` field for scripts: `location`, `front`, `rear` (`null` = unknown), the opening lids of the model (`lids`: bones `bonnet`, `boot`, `boot2`), the boot flags and the sources.
 
 ## Expanded & Enhanced only
 

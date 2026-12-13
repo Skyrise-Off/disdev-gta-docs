@@ -1,6 +1,6 @@
 ---
 title: "Bufties Car Wax"
-parent: "Járműalkatrészek és tuning"
+parent: "Járműalkatrészek"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/vehicle-parts/bufties-car-wax.html"

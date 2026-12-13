@@ -11,6 +11,12 @@ cards:
     logo_w: 45
     text: "GTA V und GTA Online"
     icon: "device-gamepad-2"
+  - title: "FiveM"
+    url: "/de/fivem/"
+    image: "https://github.com/citizenfx.png?size=160"
+    fit: "contain"
+    text: "Frameworks, Bibliotheken, Werkzeuge und Grundlagen von FiveM-Ressourcen"
+    icon: "code"
 icon: "home"
 lang: "de"
 generated: true
@@ -24,7 +30,7 @@ Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spie
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Nicht verbunden.** Diese Seite ist nicht mit Rockstar Games oder Take-Two Interactive verbunden und wird von ihnen weder genehmigt noch unterstützt. Grand Theft Auto, GTA V, GTA Online und die genannten Namen gehören ihren Inhabern.
 
@@ -32,4 +38,4 @@ Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spie
 
 **Lizenz.** Unsere Texte, Datendateien, Werkzeuge und Kartenillustrationen stehen unter [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (Public Domain): frei nutzbar, keine Namensnennung nötig. Verlinkte Bilder sowie die Namen und Marken des Spiels gehören Rockstar Games und sind davon ausgenommen.
 
-Du möchtest etwas ergänzen? Siehe [wie man eine Seite hinzufügt](https://github.com/Skyrise-Off/gta-docs#add-a-page) auf GitHub.
+Du möchtest etwas ergänzen? Siehe [wie man eine Seite hinzufügt](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) auf GitHub.

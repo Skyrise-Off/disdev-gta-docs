@@ -11,6 +11,12 @@ cards:
     logo_w: 45
     text: "GTA V y GTA Online"
     icon: "device-gamepad-2"
+  - title: "FiveM"
+    url: "/es/fivem/"
+    image: "https://github.com/citizenfx.png?size=160"
+    fit: "contain"
+    text: "Frameworks, bibliotecas, herramientas y bases de los recursos de FiveM"
+    icon: "code"
 icon: "home"
 lang: "es"
 generated: true
@@ -24,7 +30,7 @@ Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los 
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Sin afiliación.** Este sitio no está afiliado, aprobado ni respaldado por Rockstar Games ni Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online y los nombres citados pertenecen a sus propietarios.
 
@@ -32,4 +38,4 @@ Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los 
 
 **Licencia.** Nuestros textos, archivos de datos, herramientas e ilustraciones de tarjetas se publican bajo [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (dominio público): úsalos libremente, sin necesidad de atribución. Las imágenes enlazadas y los nombres y marcas del juego pertenecen a Rockstar Games y quedan excluidos.
 
-¿Quieres añadir algo? Consulta [cómo añadir una página](https://github.com/Skyrise-Off/gta-docs#add-a-page) en GitHub.
+¿Quieres añadir algo? Consulta [cómo añadir una página](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) en GitHub.

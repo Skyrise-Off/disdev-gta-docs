@@ -4,28 +4,30 @@
 
 <br>
 
-[![Site](https://img.shields.io/badge/site-en%20ligne-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
-[![Langues](https://img.shields.io/badge/langues-14-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/)
-[![Véhicules](https://img.shields.io/badge/v%C3%A9hicules-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/vehicles/catalogue/)
-[![Armes](https://img.shields.io/badge/armes-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-docs/fr/gta-v/weapons/)
+# GTA Dev Docs
+
+[![Site](https://img.shields.io/badge/site-en%20ligne-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/fr/)
+[![Langues](https://img.shields.io/badge/langues-14-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/fr/)
+[![Véhicules](https://img.shields.io/badge/v%C3%A9hicules-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/fr/gta-v/vehicles/catalogue/)
+[![Armes](https://img.shields.io/badge/armes-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/fr/gta-v/weapons/)
 [![Licence : CC0-1.0](https://img.shields.io/badge/licence-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-DisDev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
-[![Release](https://img.shields.io/github/v/release/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/releases)
-[![Stars](https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/stargazers)
-[![Forks](https://img.shields.io/github/forks/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/forks)
-[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/watchers)
-[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/commits/main)
-[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs)
-[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/issues)
-[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/graphs/contributors)
-[![Visitors](https://hits.sh/github.com/Skyrise-Off/gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/gta-docs/)
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/releases)
+[![Stars](https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/stargazers)
+[![Forks](https://img.shields.io/github/forks/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/forks)
+[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/watchers)
+[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/commits/main)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs)
+[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/issues)
+[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/graphs/contributors)
+[![Visitors](https://hits.sh/github.com/Skyrise-Off/gta-dev-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/gta-dev-docs/)
 
-**La documentation des développeurs de scripts FiveM et de mods GTA sur les jeux GTA, à commencer par GTA V. Des faits et des liens, chaque source citée.**
+**GTA Dev Docs — la documentation des développeurs FiveM.** Les données de GTA V (véhicules, armes, lieux, PNJ, IPL, missions, entreprises) et l'essentiel de FiveM (frameworks, bibliothèques, outils, fxmanifest, state bags, OneSync, builds du jeu). Des faits et des liens, chaque source citée, libres de réutilisation (CC0).
 
-[Site](https://skyrise-off.github.io/gta-docs/fr/) · [Contenu](#contenu) · [Ajouter une page](#ajouter-une-page) · [Licence](#licence) · [English](README.md)
+[Site](https://skyrise-off.github.io/gta-dev-docs/fr/) · [Contenu](#contenu) · [Utiliser les données](#utiliser-les-données) · [Ajouter une page](#ajouter-une-page) · [Licence](#licence) · [English](README.md)
 
 </div>
 
@@ -34,7 +36,8 @@
 
 ## Contenu
 
-- **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC, marque et données de coffre (avant, arrière ou aucun ; champ `trunk` de `vehicles.json` pour les scripts).
+- **FiveM** : les frameworks (ESX Legacy, QBCore, Qbox, ox_core, ND et vRP en bref) comparés avec leur API, comptes, events et tables ; les bibliothèques de base (ox_lib, oxmysql, ox_inventory, ox_target…) ; les outils de développement ; les bases (structure d'une ressource, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, builds du jeu, Asset Escrow).
+- **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC, marque et données de coffre (avant, arrière ou aucun, mesurées en jeu sur le build 3889 ; champ `trunk` de `vehicles.json` pour les scripts).
 - **Marques de véhicules** : 65 marques avec logo, inspiration réelle, jeux et modèles, plus les marques des autres GTA.
 - **Armes** : 113 armes par catégorie (hash, modèle, DLC, groupe) et leurs fabricants.
 - **Composants et teintes des armes** : une page par arme.
@@ -42,10 +45,14 @@
 - **Lieux** : les 97 zones de la carte (nom renvoyé par `GET_NAME_OF_ZONE`, nom affiché, centre), 385 intérieurs avec leur pack DLC et leur position, et les 895 IPL par mise à jour (nom et position avec boutons copier, intérieur, pack DLC) avec la façon de les charger (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
 - **Personnages** : les trois protagonistes et les 1 109 modèles de PNJ du jeu par groupe, avec hash, type, pack DLC et image.
 - **Missions** : une page par mission de l'histoire (73), mission secondaire (12) et mission Strangers and Freaks (66) : donneur, personnages, lieu, déblocage, récompenses, objectifs de médaille d'or et nom du script du jeu (`armenian1`…, vérifié dans les scripts décompilés) ; les 234 missions de contact de GTA Online par contact.
-- **Entreprises** : 605 entreprises du jeu par genre, en cartes avec logo, type, jeux, lieux, parodie réelle et code boursier ; une page pour les 68 entreprises qui ont un code boursier ou un modèle connu.
-- **Marques** : marques de véhicules, fabricants d'armes et 183 marques de produits par genre (mode, boissons, nourriture, tabac, électronique, préparation…), une page par marque.
+- **Entreprises** : 605 entreprises du jeu en 64 catégories simples (banques, restaurants, stations-service, compagnies aériennes…), en cartes avec logo, type, jeux, lieux, parodie réelle et code boursier ; une page pour les 68 entreprises qui ont un code boursier ou un modèle connu.
+- **Marques** : marques de véhicules, fabricants d'armes et 183 marques de produits en 14 genres (vêtements, bijoux et montres, cosmétiques, nourriture, boissons sans alcool, alcool, tabac, électronique, pièces auto…), une page par marque.
 - **Tout est relié** : une classe, une marque, un modèle ou une arme renvoie toujours à sa page ou à sa fiche.
 - **14 langues** : anglais (par défaut), français, allemand, espagnol, portugais du Brésil, néerlandais, polonais, turc, italien, tchèque, suédois, danois, roumain, hongrois. Mêmes pages, mêmes adresses et ancres ; les noms de code restent en anglais partout. Les traductions autres que l'anglais et le français sont faites avec l'aide d'outils automatiques : les corrections sont les bienvenues (`tools/build/i18n/<code>.js`).
+
+## Utiliser les données
+
+Toutes les données du site sont des fichiers JSON simples dans [`tools/build/data/`](tools/build/data) (véhicules, marques, armes et composants, zones, intérieurs, IPL, PNJ, missions, braquages, entreprises, marques de produits ; `fivem.js` pour FiveM). Lisez-les depuis GitHub ou copiez-les dans votre ressource : ils sont sous CC0. Le schéma des champs est décrit dans le [README anglais](README.md#use-the-data).
 
 ## Ajouter une page
 

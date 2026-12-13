@@ -1,6 +1,6 @@
 ---
 title: "Maze Bank"
-parent: "Bancos, finanzas y seguros"
+parent: "Bancos"
 grand_parent: "Empresas"
 nav_exclude: true
 permalink: "/es/gta-v/companies/banks/maze-bank.html"

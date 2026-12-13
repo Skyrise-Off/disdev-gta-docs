@@ -1,8 +1,8 @@
 ---
-title: "Járműalkatrészek és tuning"
+title: "Járműalkatrészek"
 parent: "Márkák"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 permalink: "/hu/gta-v/brands/vehicle-parts.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Járműalkatrészek és tuning
+# Járműalkatrészek
 
 23 márka, ábécérendben. Minden márkának külön oldala van.
 

@@ -5,7 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-13
+
 ### Added
+- FiveM section next to GTA V: the frameworks (ESX Legacy, QBCore, Qbox, ox_core; ND and vRP in short) with their API, accounts, events and tables, and a side-by-side comparison; the core libraries; developer tools; the basics (resource structure, fxmanifest.lua, state bags, OneSync, NUI, server.cfg, game builds with the Enhanced-only note, Asset Escrow).
+- Trunk facts measured in game (build 3889) from the bone positions of 772 models: the trunk place is now known for 614 vehicles instead of 118 (unknown: 163 instead of 659) (source `measured`), the engine side for most of them.
+- Deployment through a GitHub Actions workflow (`.github/workflows/pages.yml`) instead of the classic Pages build; `jekyll-include-cache` and the theme's copy-code button.
+- README: what's inside, how to use the data files with a short schema, security policy (`SECURITY.md`), a « Missing data » issue template.
 - Trunk facts on every vehicle card and in `vehicles.json` (field `trunk`: `location`, `front`, `rear`, `engine`, `person`, model lids, boot flags, sources), from in-game observation, the boot flags of the game data and the vehicle type; « unknown » when no source settles it.
 - Places: the 97 map zones and 385 interiors with coordinates.
 - Characters: the three protagonists and the 1,109 ped models by group (hash, ped type, DLC pack, picture).
@@ -16,7 +22,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Patreon button in the header, next to Discord, and in the footer.
 
 ### Changed
-- The site is now called GTA Dev Docs: documentation for FiveM and GTA developers about the GTA games, starting with GTA V (the URL stays the same for now).
+- The repository is renamed `gta-dev-docs`: the site moves to https://skyrise-off.github.io/gta-dev-docs/ (the old Pages address does not redirect).
+- Companies and product brands: each category is one real category: 64 company categories (banks, restaurants, gas stations, airlines…) and 14 brand kinds, every company in exactly one, translated in the 14 languages.
+- The site is now called GTA Dev Docs: documentation for FiveM and GTA developers about the GTA games, starting with GTA V.
 - Vehicle cards show the trunk place only (« Front », « Rear »…): the « Hide a person » row and the engine mention are gone; the fields stay in vehicles.json.
 - Light theme: the GitHub and Discord marks use the dark grey of the badges (#23252f) instead of pure black.
 - The five Expanded & Enhanced vehicles (Astron Custom, Arbiter GT, S95, Cyclone II, Weaponized Ignus) are marked « Enhanced only »: in the game data (DLC pack mpg9ec) but not spawnable on FiveM Legacy.
@@ -54,6 +62,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/gta-docs/compare/v1.0.1...HEAD
-[1.0.1]: https://github.com/Skyrise-Off/gta-docs/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/Skyrise-Off/gta-docs/releases/tag/v1.0.0
+[Unreleased]: https://github.com/Skyrise-Off/gta-dev-docs/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/Skyrise-Off/gta-dev-docs/compare/v1.0.1...v2.0.0
+[1.0.1]: https://github.com/Skyrise-Off/gta-dev-docs/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/Skyrise-Off/gta-dev-docs/releases/tag/v1.0.0

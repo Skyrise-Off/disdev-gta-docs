@@ -1,8 +1,8 @@
 ---
-title: "Tools and equipment"
+title: "Equipment"
 parent: "Brands"
 grand_parent: "GTA V"
-nav_order: 10
+nav_order: 15
 has_toc: false
 icon: "tag"
 lang: "en"
@@ -11,7 +11,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tools and equipment
+# Equipment
 
 5 brands, in alphabetical order. Each brand has its own page.
 

@@ -1,6 +1,6 @@
 ---
 title: "Atomic"
-parent: "Vehicle parts and tuning"
+parent: "Vehicle parts"
 grand_parent: "Brands"
 nav_exclude: true
 lang: "en"

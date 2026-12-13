@@ -1,6 +1,6 @@
 ---
 title: "Hayes Auto Body Shop"
-parent: "Części i tuning"
+parent: "Części pojazdów"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/vehicle-parts/hayes-auto-body-shop.html"

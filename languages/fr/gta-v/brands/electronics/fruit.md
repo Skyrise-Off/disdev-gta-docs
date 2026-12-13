@@ -1,6 +1,6 @@
 ---
 title: "Fruit"
-parent: "Électronique"
+parent: "Marques d’électronique"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/electronics/fruit.html"

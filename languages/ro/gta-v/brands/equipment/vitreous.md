@@ -1,6 +1,6 @@
 ---
 title: "Vitreous"
-parent: "Unelte și echipament"
+parent: "Echipamente"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/equipment/vitreous.html"

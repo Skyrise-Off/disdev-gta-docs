@@ -1,8 +1,8 @@
 ---
-title: "Verktyg och utrustning"
+title: "Utrustning"
 parent: "Märken"
 grand_parent: "GTA V"
-nav_order: 10
+nav_order: 15
 has_toc: false
 permalink: "/sv/gta-v/brands/equipment.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Verktyg och utrustning
+# Utrustning
 
 5 märken, i bokstavsordning. Varje märke har en egen sida.
 

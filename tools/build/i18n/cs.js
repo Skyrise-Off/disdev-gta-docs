@@ -26,7 +26,7 @@ module.exports = {
     notice: '**Bez příslušnosti.** Tento web není spojen se společnostmi Rockstar Games ani Take-Two Interactive a není jimi schválen ani podporován. Grand Theft Auto, GTA V, GTA Online a uvedené názvy patří svým vlastníkům.',
     images: '**Obrázky.** Obrázky vozidel a zbraní a loga značek se zobrazují z jejich zdrojových webů (dokumentace FiveM, GTA Wiki); patří společnosti Rockstar Games a nejsou zde uloženy. Ilustrace na kartách kategorií byly vytvořeny pomocí AI (ChatGPT): nejde o grafiku od Rockstaru.',
     license: '**Licence.** Naše texty, datové soubory, nástroje a ilustrace karet jsou zveřejněny pod licencí [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (volné dílo): používejte je volně, bez nutnosti uvádět autora. Odkazované obrázky a názvy a značky ze hry patří společnosti Rockstar Games a licence se na ně nevztahuje.',
-    contribute: 'Chcete něco přidat? Podívejte se na GitHubu, [jak přidat stránku](https://github.com/Skyrise-Off/gta-docs#add-a-page).',
+    contribute: 'Chcete něco přidat? Podívejte se na GitHubu, [jak přidat stránku](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page).',
     gtavText: 'GTA V a GTA Online',
   },
   gtav: { intro: 'Vyberte kategorii.', cards: { vehicles: 'Katalog, značky, třídy', weapons: 'Zbraně a jejich výrobci', natives: 'Nativy a seznamy herních dat' } },

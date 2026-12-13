@@ -1,6 +1,6 @@
 ---
 title: "Four Wheel Rotation System"
-parent: "Piese auto și tuning"
+parent: "Piese auto"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/vehicle-parts/four-wheel-rotation-system.html"

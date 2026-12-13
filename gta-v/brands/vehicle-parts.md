@@ -1,8 +1,8 @@
 ---
-title: "Vehicle parts and tuning"
+title: "Vehicle parts"
 parent: "Brands"
 grand_parent: "GTA V"
-nav_order: 9
+nav_order: 14
 has_toc: false
 icon: "tag"
 lang: "en"
@@ -11,7 +11,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Vehicle parts and tuning
+# Vehicle parts
 
 23 brands, in alphabetical order. Each brand has its own page.
 

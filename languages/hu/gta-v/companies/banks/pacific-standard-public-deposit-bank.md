@@ -1,6 +1,6 @@
 ---
 title: "Pacific Standard Public Deposit Bank"
-parent: "Bankok, pénzügy és biztosítás"
+parent: "Bankok"
 grand_parent: "Cégek"
 nav_exclude: true
 permalink: "/hu/gta-v/companies/banks/pacific-standard-public-deposit-bank.html"

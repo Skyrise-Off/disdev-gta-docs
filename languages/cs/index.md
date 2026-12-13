@@ -11,6 +11,12 @@ cards:
     logo_w: 45
     text: "GTA V a GTA Online"
     icon: "device-gamepad-2"
+  - title: "FiveM"
+    url: "/cs/fivem/"
+    image: "https://github.com/citizenfx.png?size=160"
+    fit: "contain"
+    text: "Frameworky, knihovny, nástroje a základy zdrojů FiveM"
+    icon: "code"
 icon: "home"
 lang: "cs"
 generated: true
@@ -24,7 +30,7 @@ Dokumentace pro vývojáře skriptů FiveM a módů GTA o hrách GTA, začínám
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Bez příslušnosti.** Tento web není spojen se společnostmi Rockstar Games ani Take-Two Interactive a není jimi schválen ani podporován. Grand Theft Auto, GTA V, GTA Online a uvedené názvy patří svým vlastníkům.
 
@@ -32,4 +38,4 @@ Dokumentace pro vývojáře skriptů FiveM a módů GTA o hrách GTA, začínám
 
 **Licence.** Naše texty, datové soubory, nástroje a ilustrace karet jsou zveřejněny pod licencí [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (volné dílo): používejte je volně, bez nutnosti uvádět autora. Odkazované obrázky a názvy a značky ze hry patří společnosti Rockstar Games a licence se na ně nevztahuje.
 
-Chcete něco přidat? Podívejte se na GitHubu, [jak přidat stránku](https://github.com/Skyrise-Off/gta-docs#add-a-page).
+Chcete něco přidat? Podívejte se na GitHubu, [jak přidat stránku](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page).

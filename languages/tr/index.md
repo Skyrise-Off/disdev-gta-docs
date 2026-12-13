@@ -11,6 +11,12 @@ cards:
     logo_w: 45
     text: "GTA V ve GTA Online"
     icon: "device-gamepad-2"
+  - title: "FiveM"
+    url: "/tr/fivem/"
+    image: "https://github.com/citizenfx.png?size=160"
+    fit: "contain"
+    text: "FiveM kaynaklarının framework’leri, kütüphaneleri, araçları ve temelleri"
+    icon: "code"
 icon: "home"
 lang: "tr"
 generated: true
@@ -24,7 +30,7 @@ FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında b
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Bağlantılı değildir.** Bu site Rockstar Games veya Take-Two Interactive ile bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir. Grand Theft Auto, GTA V, GTA Online ve anılan adlar sahiplerine aittir.
 
@@ -32,4 +38,4 @@ FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında b
 
 **Lisans.** Metinlerimiz, veri dosyalarımız, araçlarımız ve kart çizimlerimiz [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (kamu malı) kapsamında yayımlanır: serbestçe kullanın, kaynak göstermek gerekmez. Bağlantı verilen görseller ile oyundaki adlar ve markalar Rockstar Games’e aittir ve bu kapsamda değildir.
 
-Bir şey eklemek mi istiyorsunuz? GitHub’da [sayfa nasıl eklenir](https://github.com/Skyrise-Off/gta-docs#add-a-page) bölümüne bakın.
+Bir şey eklemek mi istiyorsunuz? GitHub’da [sayfa nasıl eklenir](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) bölümüne bakın.

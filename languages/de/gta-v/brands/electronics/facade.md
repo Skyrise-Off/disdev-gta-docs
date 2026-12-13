@@ -1,6 +1,6 @@
 ---
 title: "Facade"
-parent: "Elektronik"
+parent: "Elektronikmarken"
 grand_parent: "Marken"
 nav_exclude: true
 permalink: "/de/gta-v/brands/electronics/facade.html"

@@ -163,8 +163,8 @@ I 156 veicoli senza marca si trovano nella loro classe con la dicitura «Senza m
 ## Dati del bagagliaio
 
 - **Bagagliaio**: dove si trova il bagagliaio (anteriore, posteriore, anteriore e posteriore, nessuno). «Sconosciuto» quando nessuna fonte lo conferma: non tiriamo mai a indovinare.
-- **Fonti**: osservazione nel gioco; i flag `FLAG_BOOT_IN_FRONT` e `FLAG_FRONT_BOOT` (bagagliaio anteriore) e `FLAG_NO_BOOT` (niente bagagliaio posteriore, solo auto) dei dati del gioco; il tipo di veicolo (moto e bici non hanno bagagliaio; aerei, barche, treni e rimorchi non sono interessati).
-- Il file di dati [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) dà a ogni veicolo un campo `trunk` per gli script: `location`, `front`, `rear` (`null` = sconosciuto), le aperture del modello (`lids`: bone `bonnet`, `boot`, `boot2`), i flag del bagagliaio e le fonti.
+- **Fonti**: osservazione nel gioco; i flag `FLAG_BOOT_IN_FRONT` e `FLAG_FRONT_BOOT` (bagagliaio anteriore) e `FLAG_NO_BOOT` (niente bagagliaio posteriore, solo auto) dei dati del gioco; il tipo di veicolo (moto e bici non hanno bagagliaio; aerei, barche, treni e rimorchi non sono interessati). Misurato in gioco (build 3889): posizione dei bone `boot`, `bonnet` ed `engine` e delle porte posteriori di carico.
+- Il file di dati [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) dà a ogni veicolo un campo `trunk` per gli script: `location`, `front`, `rear` (`null` = sconosciuto), le aperture del modello (`lids`: bone `bonnet`, `boot`, `boot2`), i flag del bagagliaio e le fonti.
 
 ## Solo Expanded & Enhanced
 

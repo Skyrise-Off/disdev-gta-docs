@@ -2,7 +2,7 @@
 title: "Dohány"
 parent: "Márkák"
 grand_parent: "GTA V"
-nav_order: 6
+nav_order: 10
 has_toc: false
 permalink: "/hu/gta-v/brands/tobacco.html"
 icon: "tag"

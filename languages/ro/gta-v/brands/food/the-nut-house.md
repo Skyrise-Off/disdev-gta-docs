@@ -1,6 +1,6 @@
 ---
 title: "The Nut House"
-parent: "Mâncare și alte produse"
+parent: "Alimente"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/food/the-nut-house.html"

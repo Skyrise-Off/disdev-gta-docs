@@ -1,6 +1,6 @@
 ---
 title: "Pharte Air"
-parent: "Szerszámok és felszerelés"
+parent: "Felszerelés"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/equipment/pharte-air.html"

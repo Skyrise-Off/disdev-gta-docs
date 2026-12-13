@@ -1,8 +1,8 @@
 ---
-title: "Nářadí a vybavení"
+title: "Vybavení"
 parent: "Značky"
 grand_parent: "GTA V"
-nav_order: 10
+nav_order: 15
 has_toc: false
 permalink: "/cs/gta-v/brands/equipment.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Nářadí a vybavení
+# Vybavení
 
 5 značek, abecedně. Každá značka má vlastní stránku.
 

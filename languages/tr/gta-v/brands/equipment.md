@@ -1,8 +1,8 @@
 ---
-title: "Alet ve ekipman"
+title: "Ekipman"
 parent: "Markalar"
 grand_parent: "GTA V"
-nav_order: 10
+nav_order: 15
 has_toc: false
 permalink: "/tr/gta-v/brands/equipment.html"
 icon: "tag"
@@ -12,7 +12,7 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Alet ve ekipman
+# Ekipman
 
 5 marka, alfabetik sırayla. Her markanın kendi sayfası vardır.
 

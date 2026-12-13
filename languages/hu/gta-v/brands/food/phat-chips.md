@@ -1,6 +1,6 @@
 ---
 title: "Phat Chips"
-parent: "Étel és egyéb termékek"
+parent: "Élelmiszer"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/food/phat-chips.html"

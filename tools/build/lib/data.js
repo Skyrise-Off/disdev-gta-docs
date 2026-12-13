@@ -24,7 +24,7 @@ const ipls = DATA('ipls.json');
 const dlcPacks = DATA('dlc-packs.json').packs; // DLC pack code -> update name
 
 // ---------- links of the header and footer (written to _data/links.yml for the includes) ----------
-const LINKS = { github: 'https://github.com/Skyrise-Off/gta-docs', discord: 'https://discord.gg/DrSNm7w7tP', patreon: 'https://www.patreon.com/disdevoff' };
+const LINKS = { github: 'https://github.com/Skyrise-Off/gta-dev-docs', discord: 'https://discord.gg/DrSNm7w7tP', patreon: 'https://www.patreon.com/disdevoff' };
 
 // ---------- game constants (code names, English everywhere) ----------
 const CLASSES = ['Compacts', 'Sedans', 'SUVs', 'Coupes', 'Muscle', 'Sports Classics', 'Sports', 'Super', 'Motorcycles', 'Off-road', 'Industrial', 'Utility', 'Vans', 'Cycles', 'Boats', 'Helicopters', 'Planes', 'Service', 'Emergency', 'Military', 'Commercial', 'Trains', 'Open Wheel'];

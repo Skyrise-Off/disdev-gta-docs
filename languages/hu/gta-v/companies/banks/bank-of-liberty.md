@@ -1,6 +1,6 @@
 ---
 title: "Bank of Liberty"
-parent: "Bankok, pénzügy és biztosítás"
+parent: "Bankok"
 grand_parent: "Cégek"
 nav_exclude: true
 permalink: "/hu/gta-v/companies/banks/bank-of-liberty.html"

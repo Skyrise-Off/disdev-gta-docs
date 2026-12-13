@@ -1,6 +1,6 @@
 ---
 title: "Pure Lube"
-parent: "Fahrzeugteile und Tuning"
+parent: "Fahrzeugteile"
 grand_parent: "Marken"
 nav_exclude: true
 permalink: "/de/gta-v/brands/vehicle-parts/pure-lube.html"

@@ -1,6 +1,6 @@
 ---
 title: "Bank of Liberty"
-parent: "Banche, finanza e assicurazioni"
+parent: "Banche"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/banks/bank-of-liberty.html"

@@ -1,6 +1,6 @@
 ---
 title: "Pharte Air"
-parent: "Alet ve ekipman"
+parent: "Ekipman"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/equipment/pharte-air.html"

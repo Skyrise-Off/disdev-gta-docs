@@ -1,6 +1,6 @@
 ---
 title: "Candybox"
-parent: "Cibo e altri prodotti"
+parent: "Alimentari"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/food/candybox.html"

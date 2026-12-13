@@ -2,7 +2,7 @@
 title: "Tabák"
 parent: "Značky"
 grand_parent: "GTA V"
-nav_order: 6
+nav_order: 10
 has_toc: false
 permalink: "/cs/gta-v/brands/tobacco.html"
 icon: "tag"

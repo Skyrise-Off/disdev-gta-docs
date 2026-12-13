@@ -1,0 +1,37 @@
+---
+title: "Cerveza Barracho"
+parent: "Alkohol"
+grand_parent: "Márkák"
+nav_exclude: true
+permalink: "/hu/gta-v/brands/alcohol/cerveza-barracho.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Cerveza Barracho
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/5b/CervezaBarracho-GTAV-Logo.png/revision/latest?cb=20160625105357" alt="Logo Cerveza Barracho" style="--logo-w: 44%" loading="lazy" decoding="async"></span>
+
+<small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:CervezaBarracho-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Típus</dt><dd><span class="vval">Alcohol brand</span></dd></div>
+<div><dt>Játékok</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</span></dd></div>
+<div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Logófájl</dt><dd><span class="vval"><code>CervezaBarracho-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Helyszínek
+
+A wiki nem ad meg helyszínt.
+
+A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak.
+
+
+
+<small>Források: GTA Wiki ([Cerveza Barracho](https://gta.fandom.com/wiki/Cerveza_Barracho)). Megtekintve: 2026-12-13.</small>

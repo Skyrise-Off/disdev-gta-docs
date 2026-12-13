@@ -1,6 +1,6 @@
 ---
 title: "Sentinel Tuning Division"
-parent: "Piese auto și tuning"
+parent: "Piese auto"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/vehicle-parts/sentinel-tuning-division.html"

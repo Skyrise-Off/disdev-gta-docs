@@ -1,6 +1,6 @@
 ---
 title: "Ego Chaser Energy Bars"
-parent: "Eten en andere producten"
+parent: "Voeding"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/food/ego-chaser-energy-bars.html"

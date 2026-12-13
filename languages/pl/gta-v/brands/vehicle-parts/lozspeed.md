@@ -1,6 +1,6 @@
 ---
 title: "LozSpeed"
-parent: "Części i tuning"
+parent: "Części pojazdów"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/vehicle-parts/lozspeed.html"
