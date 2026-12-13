@@ -2,7 +2,7 @@
 title: "Asset Escrow"
 parent: "FiveM temelleri"
 grand_parent: "FiveM"
-nav_order: 8
+nav_order: 9
 permalink: "/tr/fivem/basics/asset-escrow.html"
 lang: "tr"
 generated: true

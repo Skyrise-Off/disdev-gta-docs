@@ -44,4 +44,4 @@ Facts are taken from the [GTA Wiki](https://gta.fandom.com/) and restated in our
 
 ## Game script names
 
-Mission pages give the file names of the game scripts (for example `armenian1`) and the mission identifier string found in each one, read in the public decompiled copy [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Only these names are quoted, as facts; no game code is copied here.
+Mission pages give the file names of the game scripts (for example `armenian1`) and the mission identifier string found in each one, read in the public decompiled copy [calamity-inc/GTA-V-Decompiled-Scripts](https://github.com/calamity-inc/GTA-V-Decompiled-Scripts). Only these names are quoted, as facts; no game code is copied here.

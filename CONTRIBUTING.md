@@ -24,7 +24,8 @@ Most pages are generated. Do not edit a page whose front matter has `generated: 
 | What | Where |
 |---|---|
 | Facts | `tools/build/data/*.json` |
-| Texts per language | `tools/build/i18n/<code>.js`, `tools/build/i18n/cards.js`, `tools/build/i18n/sections.js`, `tools/build/i18n/pages.js` (missions, companies, brands, IPLs), `tools/build/i18n/heists/<code>.json` |
+| Texts per language | `tools/build/i18n/<code>.js`, `tools/build/i18n/cards.js`, `tools/build/i18n/sections.js`, `tools/build/i18n/pages.js` (missions, companies, brands, IPLs), `tools/build/i18n/heists/<code>.json`, `tools/build/i18n/fivem.js` and `tools/build/i18n/fivem-tutorials.js` (FiveM section) |
+| FiveM tutorials | one body per page and language in `tools/build/data/tutorials/<slug>.en.md` and `<slug>.fr.md` (the other languages read the English body), order and sources in `tools/build/data/tutorials/index.js`; a line `!tip`, `!warning` or `!note` becomes a callout |
 | Page layout | `tools/build/sections/*.js`, shared pieces in `tools/build/lib/` |
 | Styles, theme overrides | `_sass/custom/`, `_includes/` |
 

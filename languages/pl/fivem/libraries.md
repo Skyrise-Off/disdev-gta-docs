@@ -1,7 +1,7 @@
 ---
 title: "Biblioteki i zasoby"
 parent: "FiveM"
-nav_order: 3
+nav_order: 4
 permalink: "/pl/fivem/libraries.html"
 icon: "puzzle"
 lang: "pl"

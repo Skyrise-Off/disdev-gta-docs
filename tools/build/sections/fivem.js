@@ -2,7 +2,11 @@
 // libraries and developer tools (card grids). Facts: data/fivem.js; texts: i18n/fivem.js.
 const F = require('../data/fivem.js');
 const FX = require('../i18n/fivem.js');
-const { esc } = require('../lib/data.js');
+const TUTX = require('../i18n/fivem-tutorials.js');
+const GB = require('../data/fivem-gamebuild.js');
+const { TUTORIALS, TUTORIAL_SOURCES } = require('../data/tutorials/index.js');
+const fs = require('fs'), path = require('path');
+const { esc, ROOT, vehicles, weapons, peds, ipls, CLASS_SLUG, byName } = require('../lib/data.js');
 const { copyBtn, row, picture, cardName } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
 
@@ -148,8 +152,8 @@ function close() {
     fr: `\`sv_enforceGameBuild\` fixe la mise à jour du jeu (contenu des DLC) que chaque joueur charge. Chaque build contient tout ce qui précède. Réglez-le au démarrage (numéro ou alias), ou exigez un minimum dans un manifeste avec \`dependency '/gameBuild:<valeur>'\`.`,
   },
   buildsNotes: {
-    en: ['Without `sv_enforceGameBuild`, the server runs build 1 (base game, no DLC).', 'FiveM for GTA V Enhanced supports only the latest build; the older builds apply to FiveM Legacy.', 'Some content of the game data exists only on GTA V Enhanced: the five Expanded & Enhanced vehicles (pack `mpg9ec`) do not spawn on FiveM Legacy. They are marked « Enhanced only » in our [vehicle catalogue](../../gta-v/vehicles/catalogue/index.md).'],
-    fr: ['Sans `sv_enforceGameBuild`, le serveur tourne en build 1 (jeu de base, sans DLC).', 'FiveM pour GTA V Enhanced ne prend en charge que le dernier build ; les anciens builds valent pour FiveM Legacy.', 'Une partie du contenu des données du jeu n\'existe que sur GTA V Enhanced : les cinq véhicules Expanded & Enhanced (pack `mpg9ec`) n\'apparaissent pas sur FiveM Legacy. Ils sont marqués « Enhanced only » dans notre [catalogue de véhicules](../../gta-v/vehicles/catalogue/index.md).'],
+    en: ['FiveM for GTA V Enhanced supports only the latest build, loaded when the convar is missing; `sv_enforceGameBuild 1` gives the base game without DLC. The older builds apply to FiveM Legacy.', 'Build 1604 also contains every update released before Arena War (2013 to 2018).', 'Some content of the game data exists only on GTA V Enhanced: the five Expanded & Enhanced vehicles (pack `mpg9ec`) do not spawn on FiveM Legacy. They are marked « Enhanced only » in our [vehicle catalogue](../../gta-v/vehicles/catalogue/index.md).'],
+    fr: ['FiveM pour GTA V Enhanced ne prend en charge que le dernier build, chargé quand la convar manque ; `sv_enforceGameBuild 1` donne le jeu de base sans DLC. Les anciens builds valent pour FiveM Legacy.', 'Le build 1604 contient aussi toutes les mises à jour sorties avant Arena War (de 2013 à 2018).', 'Une partie du contenu des données du jeu n\'existe que sur GTA V Enhanced : les cinq véhicules Expanded & Enhanced (pack `mpg9ec`) n\'apparaissent pas sur FiveM Legacy. Ils sont marqués « Enhanced only » dans notre [catalogue de véhicules](../../gta-v/vehicles/catalogue/index.md).'],
   },
   escrow: {
     en: `Asset Escrow is Cfx's protection for paid resources: the code is encrypted and a server that does not own the asset cannot start it (console: "You lack the required entitlement").
@@ -177,10 +181,10 @@ function close() {
 const SRC = {
   manifest: 'scripting-reference/resource-manifest/resource-manifest/', structure: 'scripting-manual/introduction/introduction-to-resources/',
   statebags: 'scripting-manual/networking/state-bags/', onesync: 'scripting-reference/onesync/', nui: 'scripting-manual/nui-development/',
-  servercfg: 'server-manual/server-commands/', builds: 'server-manual/server-commands/#sv_enforcegamebuild-build', escrow: 'server-manual/asset-escrow/',
+  servercfg: 'server-manual/server-commands/', enforce: 'server-manual/server-commands/#sv_enforcegamebuild-build', builds: 'server-manual/server-commands/#sv_enforcegamebuild-build', escrow: 'server-manual/asset-escrow/',
 };
-const BASICS = ['structure', 'manifest', 'statebags', 'onesync', 'nui', 'servercfg', 'builds', 'escrow'];
-const BASIC_FILE = { structure: 'resource-structure', manifest: 'fxmanifest', statebags: 'state-bags', onesync: 'onesync', nui: 'nui', servercfg: 'server-cfg', builds: 'game-builds', escrow: 'asset-escrow' };
+const BASICS = ['structure', 'manifest', 'statebags', 'onesync', 'nui', 'servercfg', 'builds', 'enforce', 'escrow'];
+const BASIC_FILE = { structure: 'resource-structure', manifest: 'fxmanifest', statebags: 'state-bags', onesync: 'onesync', nui: 'nui', servercfg: 'server-cfg', builds: 'game-builds', enforce: 'sv-enforcegamebuild', escrow: 'asset-escrow' };
 
 module.exports = function buildFivem(lang, s) {
   const { t, L } = s;
@@ -188,11 +192,113 @@ module.exports = function buildFivem(lang, s) {
   const tx = o => (o && typeof o === 'object' && !Array.isArray(o) ? (o[lang] || o.en) : o);
   const enNote = lang === 'en' || lang === 'fr' ? '' : `\n\n<small>${X.englishNote}</small>`;
   const T = { ...X.titles };
-  const cfxLine = path => `${X.lab.source}: [Cfx documentation](${F.CFX(path)}). ${t.words.consulted} ${F.DATE_FIVEM}.`;
+  const cfxLine = p => `${X.lab.source}: [Cfx documentation](${F.CFX(p)}). ${t.words.consulted} ${F.DATE_FIVEM}.`;
+  const TX = TUTX[lang] || TUTX.en;
+  const pageTitle = k => (k === 'enforce' ? 'sv_enforceGameBuild' : X.pages[k]);
+  const sourcesList = list => `${X.lab.source}: ${list.map(([label, url]) => `[${label}](${url})`).join(', ')}. ${t.words.consulted} ${F.DATE_FIVEM}.`;
+
+  // ---------- game builds: shared cells, content of each build ----------
+  const buildCell = b => (b.n ? code('sv_enforceGameBuild ' + b.n, L) : `— (${TX.gb.included(b.in)})`);
+  const aliasCell = b => (b.aliases ? b.aliases.split(', ').map(x => `\`${x}\``).join(', ') : '—');
+  const nameCell = b => esc(b.name);
+  const buildId = b => (b.n ? `build-${b.n}` : `build-${b.in}-${b.packs[0]}`);
+  const isPack = (b, d) => b.packs.includes(d);
+  const content = b => ({
+    vehicles: b.vehicleDlc ? vehicles.filter(v => v.dlc === b.vehicleDlc).sort(byName) : [],
+    weapons: weapons.filter(w => isPack(b, w.dlc)).sort((x, y) => x.name.localeCompare(y.name)),
+    peds: peds.filter(p => isPack(b, p.dlc)).length,
+    ipls: ipls.filter(p => isPack(b, p.dlc)).length,
+  });
+  const iplPage = b => (b.packs[0] && fs.existsSync(path.join(ROOT, 'gta-v', 'places', 'ipls', b.packs[0] + '.md')) ? `${b.packs[0]}.md` : 'index.md');
+  const hasContent = c => c.vehicles.length || c.weapons.length || c.peds || c.ipls;
+
+  function buildEnforcePage() {
+    const rows = F.builds.map(b => {
+      const c = content(b), id = buildId(b), base = b.n === 1;
+      const num = (x, href) => (base ? '—' : x ? `[${x}](${href})` : '0');
+      const empty = !base && !hasContent(c);
+      return `| ${buildCell(b)} | ${aliasCell(b)} | ${nameCell(b)} | ${b.year || '—'} | ${empty ? TX.gb.notInData : num(c.vehicles.length, '#' + id) + (b.enhancedOnly ? ` (${TX.gb.enhancedOnly})` : '')} | ${empty ? '' : num(c.weapons.length, '#' + id)} | ${empty ? '' : num(c.peds, '../../gta-v/characters/index.md')} | ${empty ? '' : num(c.ipls, '../../gta-v/places/ipls/' + iplPage(b))} |`;
+    }).join('\n');
+    const sections = F.builds.filter(b => b.n !== 1 && hasContent(content(b))).map(b => {
+      const c = content(b);
+      const lines = [];
+      if (c.vehicles.length) lines.push(`**${TX.gb.vehicles} (${c.vehicles.length}${b.enhancedOnly ? ', ' + TX.gb.enhancedOnly : ''}):** ${c.vehicles.map(v => `[${esc(v.name)}](../../gta-v/vehicles/catalogue/${CLASS_SLUG[v.class]}.md#${v.spawn})`).join(' · ')}`);
+      if (c.weapons.length) lines.push(`**${TX.gb.weapons} (${c.weapons.length}):** ${c.weapons.map(w => `[${esc(w.name)}](../../gta-v/weapons/details/${w.hash.toLowerCase()}.md)`).join(' · ')}`);
+      if (c.peds) lines.push(`**${TX.gb.peds}:** [${c.peds}](../../gta-v/characters/index.md)`);
+      if (c.ipls) lines.push(`**${TX.gb.ipls}:** [${c.ipls}](../../gta-v/places/ipls/${iplPage(b)})`);
+      const label = b.n ? `${b.n} · ${b.name === '—' ? b.aliases : esc(b.name)}` : `${esc(b.name)} (${TX.gb.included(b.in)})`;
+      return `<h3 id="${buildId(b)}">${label}${b.year ? ` · ${b.year}` : ''}</h3>\n\n${lines.join('\n\n')}`;
+    }).join('\n\n');
+    page(lang, 'fivem/basics/sv-enforcegamebuild.md', { title: 'sv_enforceGameBuild', parent: T.basics, grand_parent: T.fivem, nav_order: 8 }, `
+# sv_enforceGameBuild
+
+${tx(GB.intro)}
+
+${tx(GB.setIt)}
+
+\`\`\`cfg
+${GB.cfgExample}
+\`\`\`
+
+${tx(GB.tableIntro)}
+
+| Build | ${TX.gb.aliases} | ${TX.gb.update} | ${TX.gb.year} | ${TX.gb.vehicles} | ${TX.gb.weapons} | ${TX.gb.peds} | ${TX.gb.ipls} |
+|---|---|---|---|---|---|---|---|
+${rows}
+
+${tx(GB.platforms)}
+
+${tx(GB.replaceExe)}
+
+${tx(GB.inCode)}
+
+\`\`\`lua
+${GB.codeExample}
+\`\`\`
+
+${tx(GB.errors)}
+
+## ${TX.gb.perBuild}
+
+${TX.gb.perBuildIntro}
+
+${sections}${enNote}
+
+<small>${sourcesList(GB.sources)}</small>
+`);
+  }
+
+  // ---------- tutorials: one page per topic, bodies in data/tutorials/<slug>.<en|fr>.md, sources in data/tutorials/index.js ----------
+  // A line "!tip text", "!warning text" or "!note text" becomes a Just the Docs callout with the label of the language.
+  const colon = lang === 'fr' ? ' :' : ':';
+  const callouts = md => md.replace(/^!(tip|warning|note) (.+)$/gm, (m, k, text) => `{: .${k} }\n**${TX.labels[k]}${colon}** ${text}`);
+  function buildTutorials() {
+    page(lang, 'fivem/tutorials/index.md', { title: TX.title, parent: T.fivem, nav_order: 2, has_children: true, has_toc: false,
+      cards: TUTORIALS.map(slug => ({ title: TX.pages[slug][0], url: link(lang, `/fivem/tutorials/${slug}.html`), emoji: String(TUTORIALS.indexOf(slug) + 1), text: TX.pages[slug][1] })) }, `
+# ${TX.title}
+
+${TX.intro}
+
+{% include cards.html items=page.cards %}
+`);
+    TUTORIALS.forEach((slug, i) => {
+      const body = l => { const f = path.join(__dirname, '..', 'data', 'tutorials', `${slug}.${l}.md`); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n') : null; };
+      const text = body(lang === 'fr' ? 'fr' : 'en') || body('en');
+      page(lang, `fivem/tutorials/${slug}.md`, { title: TX.pages[slug][0], parent: TX.title, grand_parent: T.fivem, nav_order: i + 1 }, `
+# ${TX.pages[slug][0]}
+
+${callouts(text.trim())}${enNote}
+
+<small>${sourcesList(TUTORIAL_SOURCES[slug])}</small>
+`);
+    });
+  }
+  buildTutorials();
 
   // ---------- landing ----------
   page(lang, 'fivem/index.md', { title: T.fivem, nav_order: 3, has_children: true, has_toc: false, cards: [
     { title: T.basics, url: link(lang, '/fivem/basics/'), emoji: '{ }', text: X.cards.basics },
+    { title: TX.title, url: link(lang, '/fivem/tutorials/'), emoji: '1·2·3', text: TX.card, badge: String(TUTORIALS.length) },
     { title: T.frameworks, url: link(lang, '/fivem/frameworks/'), emoji: 'FW', text: X.cards.frameworks, badge: String(F.frameworks.length) },
     { title: T.libraries, url: link(lang, '/fivem/libraries.html'), emoji: 'ox', text: X.cards.libraries, badge: String(F.libraries.length) },
     { title: T.tools, url: link(lang, '/fivem/tools.html'), emoji: '⚒', text: X.cards.tools, badge: String(F.tools.length) },
@@ -206,7 +312,7 @@ ${X.intro}
 
   // ---------- basics ----------
   page(lang, 'fivem/basics/index.md', { title: T.basics, parent: T.fivem, nav_order: 1, has_children: true, has_toc: false,
-    cards: BASICS.map(k => ({ title: X.pages[k], url: link(lang, `/fivem/basics/${BASIC_FILE[k]}.html`), emoji: k === 'manifest' ? 'fx' : X.pages[k].slice(0, 2) })) }, `
+    cards: BASICS.map(k => ({ title: pageTitle(k), url: link(lang, `/fivem/basics/${BASIC_FILE[k]}.html`), emoji: k === 'manifest' ? 'fx' : pageTitle(k).slice(0, 2) })) }, `
 # ${T.basics}
 
 ${X.basicsIntro}
@@ -262,12 +368,15 @@ ${P.nuiJs}
 ${F.serverCfg.map(([v, m]) => `| ${code(v, L)} | ${tx(m)} |`).join('\n')}`);
   basic('builds', 6, `${tx(P.builds)}
 
-| Build | Alias | ${X.lab.update} |
-|---|---|---|
-${F.builds.map(([n, a, u]) => `| ${code('sv_enforceGameBuild ' + n, L)} | ${a ? a.split(', ').map(x => `\`${x}\``).join(', ') : '—'} | ${u} |`).join('\n')}
+${TX.gb.fullGuide}
+
+| Build | ${TX.gb.aliases} | ${TX.gb.update} | ${TX.gb.year} |
+|---|---|---|---|
+${F.builds.map(b => `| ${buildCell(b)} | ${aliasCell(b)} | ${nameCell(b)} | ${b.year || '—'} |`).join('\n')}
 
 ${tx(P.buildsNotes).map(x => '- ' + x).join('\n')}`);
-  basic('escrow', 7, `${tx(P.escrow)}
+  buildEnforcePage();
+  basic('escrow', 8, `${tx(P.escrow)}
 
 \`\`\`lua
 ${P.escrowExample}
@@ -275,7 +384,7 @@ ${P.escrowExample}
 
   // ---------- frameworks ----------
   const fwCard = f => ({ title: f.name, url: link(lang, `/fivem/frameworks/${f.slug}.html`), image: f.avatar, fit: 'contain', text: f.resource });
-  page(lang, 'fivem/frameworks/index.md', { title: T.frameworks, parent: T.fivem, nav_order: 2, has_children: true, has_toc: false,
+  page(lang, 'fivem/frameworks/index.md', { title: T.frameworks, parent: T.fivem, nav_order: 3, has_children: true, has_toc: false,
     cards: [...F.frameworks.map(fwCard), { title: T.compare, url: link(lang, '/fivem/frameworks/comparison.html'), emoji: '⇄', text: X.cards.compare }] }, `
 # ${T.frameworks}
 
@@ -361,7 +470,7 @@ ${items.filter(x => x.group === g).map(card).join('\n')}
 </div>`).join('\n\n');
   };
   const libCard = x => `<div class="vcard" id="${x.name.toLowerCase()}">${picture(`https://github.com/${x.owner}.png?size=160`, x.name, '', 'avatar')}<div class="vbody">${cardName(x.name, x.repo)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.licence, x.licence)}${row(X.lab.version, esc(x.version))}${row(X.lab.docs, ext(x.docs, X.lab.open))}<div><dt>${X.lab.usage}</dt><dd title="${esc(x.usage)}"><code>${esc(x.usage)}</code>${copyBtn(x.usage, L)}</dd></div></dl></div></div>`;
-  page(lang, 'fivem/libraries.md', { title: T.libraries, parent: T.fivem, nav_order: 3 }, `
+  page(lang, 'fivem/libraries.md', { title: T.libraries, parent: T.fivem, nav_order: 4 }, `
 # ${T.libraries}
 
 ${X.librariesIntro}
@@ -371,7 +480,7 @@ ${grid(F.libraries, libCard)}${enNote}
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: GitHub, coxdocs.dev.</small>
 `);
   const toolCard = x => `<div class="vcard">${picture(x.owner ? `https://github.com/${x.owner}.png?size=160` : '', x.name, x.name.slice(0, 1), 'avatar')}<div class="vbody">${cardName(x.name, x.url)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.link, ext(x.url))}</dl></div></div>`;
-  page(lang, 'fivem/tools.md', { title: T.tools, parent: T.fivem, nav_order: 4 }, `
+  page(lang, 'fivem/tools.md', { title: T.tools, parent: T.fivem, nav_order: 5 }, `
 # ${T.tools}
 
 ${X.toolsIntro}

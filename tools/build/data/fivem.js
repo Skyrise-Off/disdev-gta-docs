@@ -231,14 +231,29 @@ files { 'web/index.html', 'web/assets/*' }
 
 dependencies { 'ox_lib', 'oxmysql', '/onesync' }`;
 
-// sv_enforceGameBuild values (Cfx server manual, server commands).
+// sv_enforceGameBuild values (Cfx server manual, server commands, consulted DATE_FIVEM).
+// n: build number (null: update without its own build, included in the build named by `in`); aliases as listed by Cfx;
+// year: release of the update (GTABase title update list); packs: DLC pack codes of the update (to count its weapons, peds and IPLs);
+// vehicleDlc: the `dlc` value of its vehicles in vehicles.json.
 const builds = [
-  [1, '', 'Base game without DLC'], [1604, 'xm18, mpchristmas2018', 'Arena War'], [2060, 'sum, mpsum', 'Los Santos Summer Special'],
-  [2189, 'h4, mpheist4', 'Cayo Perico Heist'], [2372, 'tuner, mptuner', 'Los Santos Tuners'], [2545, 'security, mpsecurity', 'The Contract'],
-  [2612, 'mpg9ec', '—'], [2699, 'mpsum2', 'The Criminal Enterprises'], [2802, 'mpchristmas3', 'Los Santos Drug Wars'],
-  [2944, 'mp2023_01', 'San Andreas Mercenaries'], [3095, 'mp2023_02', 'The Chop Shop'], [3258, 'mp2024_01', 'Bottom Dollar Bounties'],
-  [3407, 'mp2024_02', 'Agents of Sabotage'], [3570, 'mp2025_01', 'Money Fronts'], [3751, 'mp2025_02', 'A Safehouse in the Hills'],
-  [3889, 'mp2026_01', 'The Kortz Center Heist'],
+  { n: 1, aliases: '', name: 'Base game without DLC', year: null, packs: [], vehicleDlc: null },
+  { n: 1604, aliases: 'xm18, christmas2018, mpchristmas2018', name: 'Arena War', year: 2018, packs: ['mpchristmas2018'], vehicleDlc: 'Arena War (build 1604)' },
+  { n: null, in: 2060, aliases: '', name: 'The Diamond Casino & Resort', year: 2019, packs: ['mpvinewood'], vehicleDlc: 'The Diamond Casino & Resort (build 2060)' },
+  { n: null, in: 2060, aliases: '', name: 'The Diamond Casino Heist', year: 2019, packs: ['mpheist3'], vehicleDlc: 'The Diamond Casino Heist (build 2060)' },
+  { n: 2060, aliases: 'sum, mpsum', name: 'Los Santos Summer Special', year: 2020, packs: ['mpsum'], vehicleDlc: 'Los Santos Summer Special (build 2060)' },
+  { n: 2189, aliases: 'h4, heist4, mpheist4', name: 'Cayo Perico Heist', year: 2020, packs: ['mpheist4'], vehicleDlc: 'Cayo Perico Heist (build 2189)' },
+  { n: 2372, aliases: 'tuner, mptuner', name: 'Los Santos Tuners', year: 2021, packs: ['mptuner'], vehicleDlc: 'Los Santos Tuners (build 2372)' },
+  { n: 2545, aliases: 'security, mpsecurity', name: 'The Contract', year: 2021, packs: ['mpsecurity'], vehicleDlc: 'The Contract (build 2545)' },
+  { n: 2612, aliases: 'mpg9ec', name: '—', year: 2022, packs: ['mpg9ec'], vehicleDlc: 'Expanded & Enhanced Edition (mpg9ec)', enhancedOnly: true },
+  { n: 2699, aliases: 'mpsum2', name: 'The Criminal Enterprises', year: 2022, packs: ['mpsum2'], vehicleDlc: 'The Criminal Enterprises (build 2699)' },
+  { n: 2802, aliases: 'mpchristmas3', name: 'Los Santos Drug Wars', year: 2022, packs: ['mpchristmas3'], vehicleDlc: 'Los Santos Drug Wars (build 2802)' },
+  { n: 2944, aliases: 'mp2023_01', name: 'San Andreas Mercenaries', year: 2023, packs: ['mp2023_01'], vehicleDlc: 'San Andreas Mercenaries (build 2944)' },
+  { n: 3095, aliases: 'mp2023_02', name: 'The Chop Shop', year: 2023, packs: ['mp2023_02'], vehicleDlc: 'The Chop Shop (build 3095)' },
+  { n: 3258, aliases: 'mp2024_01', name: 'Bottom Dollar Bounties', year: 2024, packs: ['mp2024_01'], vehicleDlc: 'Bottom Dollar Bounties (build 3258)' },
+  { n: 3407, aliases: 'mp2024_02', name: 'Agents of Sabotage', year: 2024, packs: ['mp2024_02'], vehicleDlc: 'Agents of Sabotage (build 3407)' },
+  { n: 3570, aliases: 'mp2025_01', name: 'Money Fronts', year: 2025, packs: ['mp2025_01'], vehicleDlc: 'Money Fronts (build 3570)' },
+  { n: 3751, aliases: 'mp2025_02', name: 'A Safehouse in the Hills', year: 2025, packs: ['mp2025_02'], vehicleDlc: 'A Safehouse in the Hills (build 3751)' },
+  { n: 3889, aliases: 'mp2026_01', name: 'The Kortz Center Heist', year: 2026, packs: ['mp2026_01'], vehicleDlc: 'The Kortz Center Heist (build 3889)' },
 ];
 
 const serverCfg = [

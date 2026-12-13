@@ -5,6 +5,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-13
+
+### Added
+- FiveM > Tutorials: 12 step-by-step guides with numbered steps, commands to copy, tips and warnings, a troubleshooting table and sources (English and French): install a server on Windows, install a server on Linux (screen or systemd), set up the database (MariaDB, oxmysql connection string, HeidiSQL), install a framework (ESX Legacy, QBCore, Qbox, ox resources), install a resource, add vehicles, add maps and MLOs (IPLs, bob74_ipl), add clothing, streaming and asset limits, asset tools (CodeWalker, OpenIV, Blender with Sollumz, Alchemist), update the server, basic security. Titles, cards and labels in the 14 languages.
+- FiveM > Basics > `sv_enforceGameBuild`: every build with its aliases (copy button on the `server.cfg` line), update name, release year and the vehicles, weapons, peds and IPLs it adds (from the site's data, linked to the catalogue); how to set it, startup only, build transition, Legacy and Enhanced, `sv_replaceExeToSwitchBuilds`, checking the build in code, common errors.
+- Just the Docs callouts (`tip`, `warning`, `note`).
+
+### Changed
+- Game builds page: full list with years (including The Diamond Casino & Resort and The Diamond Casino Heist, which came with build 2060), the complete Cfx aliases (`christmas2018`, `heist4`) and a link to the new page. Removed the claim that a server without the convar runs build 1: Cfx only states it for Enhanced, where the latest build loads.
+- README badges for stars and watchers now open the repository (those GitHub pages are 404 for visitors not signed in); the decompiled scripts credit points to `calamity-inc/GTA-V-Decompiled-Scripts`.
+
 ## [2.0.1] - 2026-12-13
 
 ### Changed

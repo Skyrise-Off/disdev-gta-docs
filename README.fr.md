@@ -15,9 +15,9 @@
 [![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
 [![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/releases)
-[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/stargazers)
+[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
 [![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/forks)
-[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/watchers)
+[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
 [![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/commits/main)
 [![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/commits/main)
 [![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
@@ -36,7 +36,7 @@
 
 ## Contenu
 
-- **FiveM** : les frameworks (ESX Legacy, QBCore, Qbox, ox_core, ND et vRP en bref) comparés avec leur API, comptes, events et tables ; les bibliothèques de base (ox_lib, oxmysql, ox_inventory, ox_target…) ; les outils de développement ; les bases (structure d'une ressource, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, builds du jeu, Asset Escrow).
+- **FiveM** : les frameworks (ESX Legacy, QBCore, Qbox, ox_core, ND et vRP en bref) comparés avec leur API, comptes, events et tables ; les bibliothèques de base (ox_lib, oxmysql, ox_inventory, ox_target…) ; les outils de développement ; les bases (structure d'une ressource, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, builds du jeu, une page complète sur `sv_enforceGameBuild` avec chaque build et ce qu'il ajoute, Asset Escrow) ; 12 tutoriels pas à pas (installer un serveur sous Windows ou Linux, la base de données, un framework, des ressources, des véhicules, des cartes et MLO, des vêtements, les limites du streaming, les outils pour les assets, les mises à jour, la sécurité de base).
 - **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC, marque et données de coffre (avant, arrière ou aucun, mesurées en jeu sur le build 3889 ; champ `trunk` de `vehicles.json` pour les scripts).
 - **Marques de véhicules** : 65 marques avec logo, inspiration réelle, jeux et modèles, plus les marques des autres GTA.
 - **Armes** : 113 armes par catégorie (hash, modèle, DLC, groupe) et leurs fabricants.

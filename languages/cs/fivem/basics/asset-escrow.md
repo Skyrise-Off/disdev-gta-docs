@@ -2,7 +2,7 @@
 title: "Asset Escrow"
 parent: "Základy FiveM"
 grand_parent: "FiveM"
-nav_order: 8
+nav_order: 9
 permalink: "/cs/fivem/basics/asset-escrow.html"
 lang: "cs"
 generated: true

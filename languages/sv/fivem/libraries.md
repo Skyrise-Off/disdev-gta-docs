@@ -1,7 +1,7 @@
 ---
 title: "Bibliotek och resurser"
 parent: "FiveM"
-nav_order: 3
+nav_order: 4
 permalink: "/sv/fivem/libraries.html"
 icon: "puzzle"
 lang: "sv"

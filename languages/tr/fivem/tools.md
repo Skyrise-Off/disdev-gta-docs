@@ -1,7 +1,7 @@
 ---
 title: "Geliştirici araçları"
 parent: "FiveM"
-nav_order: 4
+nav_order: 5
 permalink: "/tr/fivem/tools.html"
 icon: "tool"
 lang: "tr"

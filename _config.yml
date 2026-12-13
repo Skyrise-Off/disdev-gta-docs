@@ -54,6 +54,15 @@ search:
 nav_sort: case_insensitive
 heading_anchors: true
 enable_copy_code_button: true
+# Callouts of the FiveM tutorials ({: .tip }, {: .warning }, {: .note }); the label is written in the page's language.
+callouts_level: loud
+callouts:
+  tip:
+    color: green
+  warning:
+    color: red
+  note:
+    color: blue
 back_to_top: false
 color_scheme: dd-dark
 

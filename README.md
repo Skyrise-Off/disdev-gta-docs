@@ -15,9 +15,9 @@
 [![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
 [![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/releases)
-[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/stargazers)
+[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
 [![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/forks)
-[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/watchers)
+[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
 [![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/commits/main)
 [![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/commits/main)
 [![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
@@ -51,7 +51,7 @@
 
 Browse it on the website: every level is a grid of cards, down to the vehicle or weapon you are looking for.
 
-- **FiveM.** The frameworks (ESX Legacy, QBCore, Qbox, ox_core, with ND and vRP in short) side by side with their API, accounts, events and tables; the core libraries (ox_lib, oxmysql, ox_inventory, ox_target…); developer tools; the basics (resource structure, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, game builds, Asset Escrow).
+- **FiveM.** The frameworks (ESX Legacy, QBCore, Qbox, ox_core, with ND and vRP in short) side by side with their API, accounts, events and tables; the core libraries (ox_lib, oxmysql, ox_inventory, ox_target…); developer tools; the basics (resource structure, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, game builds, a full `sv_enforceGameBuild` page with every build and what it adds, Asset Escrow); 12 step-by-step tutorials (install a server on Windows or Linux, the database, a framework, resources, vehicles, maps and MLOs, clothing, streaming limits, asset tools, updates, basic security).
 - **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC, brand and trunk facts (front, rear or no trunk, measured in game on build 3889; `trunk` field of `vehicles.json` for scripts). Every vehicle has its own anchor (`super.html#adder`).
 - **Vehicle brands.** 65 brands with logo, real-world inspiration, games and model list, plus the brands of the other GTA games.
 - **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).

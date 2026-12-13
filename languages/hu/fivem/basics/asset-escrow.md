@@ -2,7 +2,7 @@
 title: "Asset Escrow"
 parent: "FiveM alapok"
 grand_parent: "FiveM"
-nav_order: 8
+nav_order: 9
 permalink: "/hu/fivem/basics/asset-escrow.html"
 lang: "hu"
 generated: true
