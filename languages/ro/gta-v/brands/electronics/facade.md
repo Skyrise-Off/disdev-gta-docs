@@ -12,7 +12,9 @@ generated: true
 
 # Facade
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/8d/Facade-Logo.svg/revision/latest?cb=20150525233542" alt="Logo Facade" style="--logo-w: 52%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Facade-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Tip</dt><dd><span class="vval">—</span></dd></div>
@@ -21,7 +23,7 @@ generated: true
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval"><code>BAWSAQ: FAC</code></span></dd></div>
 <div><dt>Stare</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Fișierul logoului</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fișierul logoului</dt><dd><span class="vval"><code>Facade-Logo.svg</code></span></dd></div>
 </dl>
 
 ## Locuri

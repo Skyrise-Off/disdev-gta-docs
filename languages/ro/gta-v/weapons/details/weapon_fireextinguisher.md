@@ -14,7 +14,7 @@ generated: true
 # Fire Extinguisher
 
 <div class="weapon-head">
-<span class="vpic vnopic">Fără imagine</span>
+<span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/2/27/FireExtinguisher-GTAV-render.png/revision/latest?cb=20140825111936" alt="Fire Extinguisher" width="160" height="90" loading="lazy" decoding="async"></span>
 <dl class="vfields vfields--page">
 <div><dt>Hash</dt><dd title="WEAPON_FIREEXTINGUISHER"><code>WEAPON_FIREEXTINGUISHER</code><button type="button" class="vcopy" data-copy="WEAPON_FIREEXTINGUISHER" data-done="Copiat" aria-label="Copiază WEAPON_FIREEXTINGUISHER" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="101631238"><code>101631238</code><button type="button" class="vcopy" data-copy="101631238" data-done="Copiat" aria-label="Copiază 101631238" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
@@ -24,6 +24,8 @@ generated: true
 <div><dt>Producător</dt><dd><span class="vval">Nenumit de wiki</span></dd></div>
 </dl>
 </div>
+
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:FireExtinguisher-GTAV-render.png) (Rockstar Games)</small>
 
 Componente și vopsele conform documentației FiveM.
 

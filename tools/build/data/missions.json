@@ -5525,7 +5525,7 @@
     {
      "name": "Rednecks",
      "wiki": "Rampage (GTA V Missions)#Rampage: Rednecks",
-     "imageFile": null,
+     "imageFile": "Rampages-GTAV-Rednecks.png",
      "location": "Marina Drive, Sandy Shores",
      "characters": [
       "Trevor Philips"
@@ -5541,12 +5541,12 @@
       "Red Mist"
      ],
      "gold": [],
-     "image": null
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/9/90/Rampages-GTAV-Rednecks.png/revision/latest?cb=20140330221349"
     },
     {
      "name": "Vagos",
      "wiki": "Rampage (GTA V Missions)#Rampage: Vagos",
-     "imageFile": null,
+     "imageFile": "Rampages-GTAV-Vagos.png",
      "location": "Jamestown Street, East Los Santos",
      "characters": [
       "Trevor Philips"
@@ -5562,12 +5562,12 @@
       "Red Mist"
      ],
      "gold": [],
-     "image": null
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/9/93/Rampages-GTAV-Vagos.png/revision/latest?cb=20140401191822"
     },
     {
      "name": "Ballas",
      "wiki": "Rampage (GTA V Missions)#Rampage: Ballas",
-     "imageFile": null,
+     "imageFile": "Rampages-GTAV-Ballas.png",
      "location": "Forum Drive, Chamberlain Hills",
      "characters": [
       "Trevor Philips"
@@ -5583,12 +5583,12 @@
       "Red Mist"
      ],
      "gold": [],
-     "image": null
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/9/9e/Rampages-GTAV-Ballas.png/revision/latest?cb=20140401192422"
     },
     {
      "name": "Military",
      "wiki": "Rampage (GTA V Missions)#Rampage: Military",
-     "imageFile": null,
+     "imageFile": "Rampages-GTAV-Military.png",
      "location": "Route 68, Tongva Hills",
      "characters": [
       "Trevor Philips"
@@ -5604,12 +5604,12 @@
       "Red Mist"
      ],
      "gold": [],
-     "image": null
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/a/a4/Rampages-GTAV-Military.png/revision/latest?cb=20140401193826"
     },
     {
      "name": "Hipsters",
      "wiki": "Rampage (GTA V Missions)#Rampage: Hipsters",
-     "imageFile": null,
+     "imageFile": "Rampages-GTAV-Hipsters.png",
      "location": "Mirror Park Boulevard, Mirror Park",
      "characters": [
       "Trevor Philips"
@@ -5625,7 +5625,7 @@
       "Red Mist"
      ],
      "gold": [],
-     "image": null
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/7/7d/Rampages-GTAV-Hipsters.png/revision/latest?cb=20140401194625"
     }
    ],
    "scripts": [

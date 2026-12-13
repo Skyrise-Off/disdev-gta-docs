@@ -54,7 +54,7 @@
     {
      "name": "HighLife",
      "wiki": "HighLife",
-     "logoFile": null,
+     "logoFile": "High life card.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -63,8 +63,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/fe/High_life_card.jpg/revision/latest?cb=20181231005600",
+     "logoRatio": 1.588
     },
     {
      "name": "International Online Unlimited",
@@ -333,7 +333,7 @@
     {
      "name": "Limit",
      "wiki": "Limit",
-     "logoFile": null,
+     "logoFile": "Limit-GTAV-Logo.png",
      "type": "Credit card company",
      "games": [
       "GTA IV",
@@ -348,8 +348,8 @@
      "products": [],
      "ticker": null,
      "status": "active",
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1f/Limit-GTAV-Logo.png/revision/latest?cb=20190624212515",
+     "logoRatio": 1.398
     },
     {
      "name": "Minotaur Finance",
@@ -853,7 +853,7 @@
     {
      "name": "Vice City Sentinel",
      "wiki": "Vice City Sentinel",
-     "logoFile": null,
+     "logoFile": "ViceCitySentinel-GTAVe-IntimacyTrilogyReview.png",
      "type": "Newspaper",
      "games": [],
      "locations": [
@@ -864,13 +864,13 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/ff/ViceCitySentinel-GTAVe-IntimacyTrilogyReview.png/revision/latest?cb=20250731171702",
+     "logoRatio": 1.778
     },
     {
      "name": "West Coast Classics Magazine",
      "wiki": "West Coast Classics Magazine",
-     "logoFile": null,
+     "logoFile": "WestCoastMagazine-GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -879,13 +879,13 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a1/WestCoastMagazine-GTAV.png/revision/latest?cb=20130914101351",
+     "logoRatio": 0.725
     },
     {
      "name": "WNKA International Newspaper",
      "wiki": "WNKA International Newspaper",
-     "logoFile": null,
+     "logoFile": "WNKAInternationalNewspaper-GTAV-Logo.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -894,8 +894,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b8/WNKAInternationalNewspaper-GTAV-Logo.png/revision/latest?cb=20141118154837",
+     "logoRatio": 2
     },
     {
      "name": "Wrist Action",
@@ -920,7 +920,7 @@
     {
      "name": "Car Tune Network",
      "wiki": "Car Tune Network",
-     "logoFile": null,
+     "logoFile": "CarTuneNetwork-GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -929,8 +929,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/bd/CarTuneNetwork-GTAV.png/revision/latest?cb=20170527140420",
+     "logoRatio": 1.778
     },
     {
      "name": "Climatic Candid Channel",
@@ -1224,7 +1224,7 @@
     {
      "name": "AKAN Records",
      "wiki": "AKAN Records",
-     "logoFile": null,
+     "logoFile": "AkanRecords-GTAV-Logo.png",
      "type": "Record Label",
      "games": [],
      "locations": [
@@ -1235,8 +1235,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/79/AkanRecords-GTAV-Logo.png/revision/latest?cb=20150216044901",
+     "logoRatio": 1.035
     },
     {
      "name": "Pirate Music",
@@ -1265,7 +1265,7 @@
     {
      "name": "Vinewood Records",
      "wiki": "Vinewood Records",
-     "logoFile": null,
+     "logoFile": "VinewoodRecords-GTAV.jpg",
      "type": "Record Store",
      "games": [
       "GTA V",
@@ -1281,8 +1281,8 @@
      "products": [],
      "ticker": null,
      "status": "defunct",
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c2/VinewoodRecords-GTAV.jpg/revision/latest?cb=20210402191725",
+     "logoRatio": 0.863
     },
     {
      "name": "Vinylism",
@@ -1332,7 +1332,7 @@
     {
      "name": "Eyefind Maps",
      "wiki": "Eyefind Maps",
-     "logoFile": null,
+     "logoFile": "Eyefind.info-GTA4-logo.PNG",
      "type": null,
      "games": [],
      "locations": [],
@@ -1341,8 +1341,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/bc/Eyefind.info-GTA4-logo.PNG/revision/latest?cb=20100527053722",
+     "logoRatio": 2.353
     },
     {
      "name": "Eyefind.info",
@@ -1395,7 +1395,7 @@
     {
      "name": "Publiclibertyonline.com",
      "wiki": "Publiclibertyonline.com",
-     "logoFile": null,
+     "logoFile": "PLO Logo GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -1404,8 +1404,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a3/PLO_Logo_GTAV.png/revision/latest?cb=20200515111617",
+     "logoRatio": 2
     },
     {
      "name": "ZiT",
@@ -1701,7 +1701,7 @@
     {
      "name": "No.1",
      "wiki": "No.1 (business)",
-     "logoFile": null,
+     "logoFile": "No.1 Company-GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -1710,8 +1710,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/44/No.1_Company-GTAV.jpg/revision/latest?cb=20140404210829",
+     "logoRatio": 1.778
     },
     {
      "name": "Noodle Exchange",
@@ -1764,7 +1764,7 @@
     {
      "name": "Premium",
      "wiki": "Premium",
-     "logoFile": null,
+     "logoFile": "Premium-GTAV-CannedGoods.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -1773,8 +1773,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/8b/Premium-GTAV-CannedGoods.jpg/revision/latest?cb=20140405184549",
+     "logoRatio": 1.778
     },
     {
      "name": "Ring of Fire Chili House",
@@ -3164,7 +3164,7 @@
     {
      "name": "Pole Position Adult Lounge",
      "wiki": "Pole Position Adult Lounge",
-     "logoFile": null,
+     "logoFile": "PolePosition-GTAOe-RampantRocketLiveryLogo1.png",
      "type": "Strip club",
      "games": [
       "GTA V",
@@ -3176,8 +3176,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/5d/PolePosition-GTAOe-RampantRocketLiveryLogo1.png/revision/latest?cb=20230610150841",
+     "logoRatio": 0.947
     },
     {
      "name": "Society",
@@ -3239,7 +3239,7 @@
     {
      "name": "Strip Club",
      "wiki": "Strip Club",
-     "logoFile": null,
+     "logoFile": "Vanilla-Unicorn-GTAVpc-by-night.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -3248,8 +3248,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e8/Vanilla-Unicorn-GTAVpc-by-night.jpg/revision/latest?cb=20150503125701",
+     "logoRatio": 1.778
     },
     {
      "name": "The Dungeon Crawler",
@@ -3659,7 +3659,7 @@
     {
      "name": "City of Davis Public Library",
      "wiki": "City of Davis Public Library",
-     "logoFile": null,
+     "logoFile": "CityOfDavisPublicLibrary-GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -3668,8 +3668,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/ac/CityOfDavisPublicLibrary-GTAV.jpg/revision/latest?cb=20210915220203",
+     "logoRatio": 1.791
     },
     {
      "name": "Dionysia Theatre",
@@ -3729,7 +3729,7 @@
     {
      "name": "Vinewood Wax Haven",
      "wiki": "Vinewood Wax Haven",
-     "logoFile": null,
+     "logoFile": "VinewoodWaxHaven-GTAVee.jpg",
      "type": "Museum",
      "games": [
       "GTA V",
@@ -3741,8 +3741,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/11/VinewoodWaxHaven-GTAVee.jpg/revision/latest?cb=20260126145600",
+     "logoRatio": 1.778
     },
     {
      "name": "Weazel Morningwood",
@@ -3787,7 +3787,7 @@
     {
      "name": "Cunning Stunt Academy",
      "wiki": "Cunning Stunt Academy",
-     "logoFile": null,
+     "logoFile": "CunnningStuntAcademy-GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -3796,8 +3796,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/30/CunnningStuntAcademy-GTAV.png/revision/latest?cb=20140705163700",
+     "logoRatio": 1.339
     },
     {
      "name": "Hung Drawn & Quarters",
@@ -3822,7 +3822,7 @@
     {
      "name": "San Andreas Lotto",
      "wiki": "San Andreas Lotto",
-     "logoFile": null,
+     "logoFile": "SanAndreasLotto-GTAV-Logo.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -3831,13 +3831,13 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a5/SanAndreasLotto-GTAV-Logo.png/revision/latest?cb=20150531113042",
+     "logoRatio": 1.243
     },
     {
      "name": "Seaton Sands Monster Trucks Festival",
      "wiki": "Seaton Sands Monster Trucks Festival",
-     "logoFile": null,
+     "logoFile": "SeatonSands-Poster-GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -3846,8 +3846,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/2/2b/SeatonSands-Poster-GTAV.png/revision/latest?cb=20220914083711",
+     "logoRatio": 0.541
     },
     {
      "name": "Vespucci Beach Recreation Center",
@@ -3887,7 +3887,7 @@
     {
      "name": "World Independent Film Awards",
      "wiki": "World Independent Film Awards",
-     "logoFile": null,
+     "logoFile": "SolomonRichardsOffice-GTAV-Mantelpiece.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -3896,8 +3896,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c4/SolomonRichardsOffice-GTAV-Mantelpiece.png/revision/latest?cb=20200123070303",
+     "logoRatio": 1.778
     }
    ]
   },
@@ -4181,7 +4181,7 @@
     {
      "name": "Gloria's Fashion Boutique",
      "wiki": "Gloria's Fashion Boutique",
-     "logoFile": null,
+     "logoFile": "GloriasFashionBoutique-GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -4190,8 +4190,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/74/GloriasFashionBoutique-GTAV.jpg/revision/latest?cb=20150210033317",
+     "logoRatio": 1.778
     },
     {
      "name": "Guido Zenitalia",
@@ -4732,7 +4732,7 @@
     {
      "name": "T-Shirts XXS-XXXL",
      "wiki": "T-Shirts XXS-XXXL",
-     "logoFile": null,
+     "logoFile": "TShirtsXXSXXL-GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -4741,8 +4741,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/89/TShirtsXXSXXL-GTAV.png/revision/latest?cb=20210313114807",
+     "logoRatio": 1.778
     },
     {
      "name": "Tatas on Portola",
@@ -4855,7 +4855,7 @@
     {
      "name": "Trinculo Clothing",
      "wiki": "Trinculo Clothing",
-     "logoFile": null,
+     "logoFile": "TrinculoClothing-GTAV-VespucciCanals.jpg",
      "type": "Clothing store",
      "games": [
       "GTA V",
@@ -4870,8 +4870,8 @@
      "products": [],
      "ticker": null,
      "status": "active",
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/81/TrinculoClothing-GTAV-VespucciCanals.jpg/revision/latest?cb=20220325213329",
+     "logoRatio": 1.791
     },
     {
      "name": "Tsunami",
@@ -5683,7 +5683,7 @@
     {
      "name": "Evil Eddie Tattoos",
      "wiki": "Evil Eddie Tattoos",
-     "logoFile": null,
+     "logoFile": "EvilEddieTattoos-GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -5692,8 +5692,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/dc/EvilEddieTattoos-GTAV.jpg/revision/latest?cb=20150131201831",
+     "logoRatio": 1.791
     },
     {
      "name": "Great Big Tats",
@@ -5772,7 +5772,7 @@
     {
      "name": "Tattoo Parlors",
      "wiki": "Tattoo Parlors",
-     "logoFile": null,
+     "logoFile": "TattooParlor-GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -5781,8 +5781,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/76/TattooParlor-GTAV.png/revision/latest?cb=20130825203721",
+     "logoRatio": 3.103
     },
     {
      "name": "Vespucci Tattoo",
@@ -6267,7 +6267,7 @@
     {
      "name": "Grape Smugglers Liquor",
      "wiki": "Grape Smugglers Liquor",
-     "logoFile": null,
+     "logoFile": "Grape Smugglers Liquor GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -6276,8 +6276,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/92/Grape_Smugglers_Liquor_GTAV.jpg/revision/latest?cb=20141212233600",
+     "logoRatio": 1.778
     },
     {
      "name": "Jean's Liquor Store",
@@ -6379,7 +6379,7 @@
     {
      "name": "Liquor.deli",
      "wiki": "Liquor.deli",
-     "logoFile": null,
+     "logoFile": "LiquorDeli-GTAV-MissionRow.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -6388,8 +6388,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d8/LiquorDeli-GTAV-MissionRow.png/revision/latest?cb=20150531181510",
+     "logoRatio": 1.778
     },
     {
      "name": "Rob's Liquor",
@@ -6829,7 +6829,7 @@
     {
      "name": "Krapea",
      "wiki": "Krapea",
-     "logoFile": null,
+     "logoFile": "Krapea-GTAIV-Logo.svg",
      "type": "Furniture store",
      "games": [
       "GTA IV",
@@ -6851,8 +6851,8 @@
       "symbol": "KRP"
      },
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/f0/Krapea-GTAIV-Logo.svg/revision/latest?cb=20150510225626",
+     "logoRatio": 1
     },
     {
      "name": "Lârss & Elbö",
@@ -6935,7 +6935,7 @@
     {
      "name": "Brawls",
      "wiki": "Brawls",
-     "logoFile": null,
+     "logoFile": "Brawls-GTAV-Logo.png",
      "type": "Department store",
      "games": [
       "GTA IV",
@@ -6953,8 +6953,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6c/Brawls-GTAV-Logo.png/revision/latest?cb=20260211100819",
+     "logoRatio": 3.351
     },
     {
      "name": "Davis Mega Mall",
@@ -6977,7 +6977,7 @@
     {
      "name": "Edzell Foundation Youth Center",
      "wiki": "Edzell Foundation Youth Center",
-     "logoFile": null,
+     "logoFile": "EdzellFoundation-GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -6986,8 +6986,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d0/EdzellFoundation-GTAV.jpg/revision/latest?cb=20150210023242",
+     "logoRatio": 1.778
     },
     {
      "name": "Fred's Store",
@@ -7033,7 +7033,7 @@
     {
      "name": "Simmet Alley",
      "wiki": "Simmet Alley",
-     "logoFile": null,
+     "logoFile": "SimmetAlley-GTAV-South.png",
      "type": "Shopping center",
      "games": [
       "GTA V",
@@ -7045,8 +7045,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/31/SimmetAlley-GTAV-South.png/revision/latest?cb=20181109132948",
+     "logoRatio": 1.778
     },
     {
      "name": "Vinewood Plaza",
@@ -7074,7 +7074,7 @@
     {
      "name": "Deals & Dollars",
      "wiki": "Deals & Dollars",
-     "logoFile": null,
+     "logoFile": "Deals&DollarsMule-GTAV-front.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -7083,8 +7083,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/42/Deals%26DollarsMule-GTAV-front.png/revision/latest?cb=20160626144113",
+     "logoRatio": 1.778
     },
     {
      "name": "Save-A-Cent",
@@ -7544,7 +7544,7 @@
     {
      "name": "Wags to Riches",
      "wiki": "Wags to Riches",
-     "logoFile": null,
+     "logoFile": "WagstoRiches-GTAV-Logo.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -7553,8 +7553,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6b/WagstoRiches-GTAV-Logo.jpg/revision/latest?cb=20160821053201",
+     "logoRatio": 4.063
     }
    ]
   },
@@ -7687,7 +7687,7 @@
     {
      "name": "Bert's Tool Supply Co.",
      "wiki": "Bert's Tool Supply Co.",
-     "logoFile": null,
+     "logoFile": "Bert'sToolSupplyCo-GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -7696,8 +7696,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c6/Bert%27sToolSupplyCo-GTAV.jpg/revision/latest?cb=20140830110256",
+     "logoRatio": 1.778
     },
     {
      "name": "Big G Goods",
@@ -8195,7 +8195,7 @@
     {
      "name": "The Pink Palms Beach Shop",
      "wiki": "The Pink Palms Beach Shop",
-     "logoFile": null,
+     "logoFile": "ThePinkPalmsBeachShop-Exterior-GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -8204,8 +8204,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/40/ThePinkPalmsBeachShop-Exterior-GTAV.jpg/revision/latest?cb=20151018121426",
+     "logoRatio": 1.791
     },
     {
      "name": "Thor Toys",
@@ -8854,7 +8854,7 @@
     {
      "name": "Frankie's Service Center",
      "wiki": "Frankie's Service Center",
-     "logoFile": null,
+     "logoFile": "FrankiesServiceCenter-GTAV-Sign.png",
      "type": "Service center",
      "games": [
       "GTA V",
@@ -8868,8 +8868,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6a/FrankiesServiceCenter-GTAV-Sign.png/revision/latest?cb=20191010121736",
+     "logoRatio": 1.985
     },
     {
      "name": "LSPD Auto Impound",
@@ -9174,7 +9174,7 @@
     {
      "name": "Freight",
      "wiki": "Freight (company)",
-     "logoFile": null,
+     "logoFile": "Boxcar-GTAV-Freight.png",
      "type": "Railroad company",
      "games": [],
      "locations": [
@@ -9185,8 +9185,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/dd/Boxcar-GTAV-Freight.png/revision/latest?cb=20140409021044",
+     "logoRatio": 1.765
     },
     {
      "name": "Go Loco Railroad",
@@ -9262,7 +9262,7 @@
     {
      "name": "Stream Line",
      "wiki": "Stream Line",
-     "logoFile": null,
+     "logoFile": "TankerCar-GTAVee-FrontQuarter.png",
      "type": "Railroad company",
      "games": [],
      "locations": [
@@ -9273,8 +9273,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/46/TankerCar-GTAVee-FrontQuarter.png/revision/latest?cb=20251029190138",
+     "logoRatio": 1.778
     },
     {
      "name": "Union Flyer",
@@ -9296,7 +9296,7 @@
     {
      "name": "White Bolt",
      "wiki": "White Bolt",
-     "logoFile": null,
+     "logoFile": "TankerCar-GTAVee-FrontQuarter.png",
      "type": "Railroad company",
      "games": [],
      "locations": [
@@ -9307,8 +9307,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/46/TankerCar-GTAVee-FrontQuarter.png/revision/latest?cb=20251029190138",
+     "logoRatio": 1.778
     }
    ]
   },
@@ -9318,7 +9318,7 @@
     {
      "name": "Dashound",
      "wiki": "Dashound (company)",
-     "logoFile": null,
+     "logoFile": "DashoundBusCenter-GTAV-Logo.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -9327,8 +9327,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d8/DashoundBusCenter-GTAV-Logo.png/revision/latest?cb=20150505195405",
+     "logoRatio": 2
     },
     {
      "name": "Downtown Cab Co.",
@@ -9453,7 +9453,7 @@
     {
      "name": "GoPostal Building",
      "wiki": "GoPostal Building",
-     "logoFile": null,
+     "logoFile": "GoPostalBuilding-GTAV-FrontEntrance.PNG",
      "type": null,
      "games": [],
      "locations": [],
@@ -9462,8 +9462,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1a/GoPostalBuilding-GTAV-FrontEntrance.PNG/revision/latest?cb=20180608114948",
+     "logoRatio": 1.778
     },
     {
      "name": "Jetsam",
@@ -9963,7 +9963,7 @@
     {
      "name": "Harmony Truck Stop",
      "wiki": "Harmony Truck Stop",
-     "logoFile": null,
+     "logoFile": "Harmony Truck Stop GTAV Overview.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -9972,8 +9972,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/5e/Harmony_Truck_Stop_GTAV_Overview.png/revision/latest?cb=20150705014220",
+     "logoRatio": 1.778
     },
     {
      "name": "Ike's Propane",
@@ -10354,7 +10354,7 @@
     {
      "name": "Rogers Salvage & Scrap",
      "wiki": "Rogers Salvage & Scrap",
-     "logoFile": null,
+     "logoFile": "RogersSalvage&Scrap-GTAV-Logo.png",
      "type": "Recycling center, Scrap yard",
      "games": [
       "GTA V",
@@ -10368,8 +10368,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b5/RogersSalvage%26Scrap-GTAV-Logo.png/revision/latest?cb=20180915082139",
+     "logoRatio": 2.098
     }
    ]
   },
@@ -10622,7 +10622,7 @@
     {
      "name": "Robinson Real Estate",
      "wiki": "Robinson Real Estate",
-     "logoFile": null,
+     "logoFile": "RobinsonRealEstate-GTAV-Logo.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -10631,8 +10631,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1a/RobinsonRealEstate-GTAV-Logo.png/revision/latest?cb=20150428120714",
+     "logoRatio": 3.285
     },
     {
      "name": "Windsor Real Estate",
@@ -10913,7 +10913,7 @@
     {
      "name": "Humane Labs and Research",
      "wiki": "Humane Labs and Research",
-     "logoFile": null,
+     "logoFile": "Humane Labs & Research logo GTA V.png",
      "type": "Facility",
      "games": [
       "GTA V",
@@ -10925,8 +10925,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a3/Humane_Labs_%26_Research_logo_GTA_V.png/revision/latest?cb=20150524110245",
+     "logoRatio": 2.707
     }
    ]
   },
@@ -11414,7 +11414,7 @@
     {
      "name": "Sud's Quality Cleaners",
      "wiki": "Sud's Quality Cleaners",
-     "logoFile": null,
+     "logoFile": "GTA-V-SudsQualityCleaners.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -11423,8 +11423,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/ca/GTA-V-SudsQualityCleaners.jpg/revision/latest?cb=20261105121005",
+     "logoRatio": 1.778
     }
    ]
   },
@@ -11454,7 +11454,7 @@
     {
      "name": "Docherty Carpentry Services",
      "wiki": "Docherty Carpentry Services",
-     "logoFile": null,
+     "logoFile": "Docherty-GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -11463,8 +11463,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/07/Docherty-GTAV.jpg/revision/latest?cb=20150131202250",
+     "logoRatio": 1.791
     },
     {
      "name": "Locksmith",
@@ -11588,7 +11588,7 @@
     {
      "name": "Blaine County Depot",
      "wiki": "Blaine County Depot",
-     "logoFile": null,
+     "logoFile": "Blaine County Depot GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -11597,8 +11597,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/05/Blaine_County_Depot_GTAV.png/revision/latest?cb=20150523182307",
+     "logoRatio": 1.778
     },
     {
      "name": "Celltat Advertising",
@@ -11620,7 +11620,7 @@
     {
      "name": "CJS",
      "wiki": "CJS",
-     "logoFile": null,
+     "logoFile": "CJS-GTASA-Logo.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -11629,8 +11629,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/f5/CJS-GTASA-Logo.png/revision/latest?cb=20170127020945",
+     "logoRatio": 1.083
     },
     {
      "name": "Del Perro Pier Beach Maintenance Department",
@@ -11708,7 +11708,7 @@
     {
      "name": "Filling Stations",
      "wiki": "Filling Stations",
-     "logoFile": null,
+     "logoFile": "RON-GTAIV-GasStations-MeadowsPark.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -11717,8 +11717,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/cc/RON-GTAIV-GasStations-MeadowsPark.jpg/revision/latest?cb=20230725112039",
+     "logoRatio": 1.778
     },
     {
      "name": "Filly",
@@ -11758,7 +11758,7 @@
     {
      "name": "Los Santos Department of Consumer Affairs",
      "wiki": "Los Santos Department of Consumer Affairs",
-     "logoFile": null,
+     "logoFile": "LSDepartmentConsumer-GTAV.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -11767,13 +11767,13 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c6/LSDepartmentConsumer-GTAV.jpg/revision/latest?cb=20140202003844",
+     "logoRatio": 0.683
     },
     {
      "name": "Media Giant",
      "wiki": "Media Giant",
-     "logoFile": null,
+     "logoFile": "Ck ap cigs 01.png",
      "type": null,
      "games": [
       "GTA IV",
@@ -11791,8 +11791,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e7/Ck_ap_cigs_01.png/revision/latest?cb=20110818003915",
+     "logoRatio": 2
     },
     {
      "name": "Mug Shots",
@@ -11832,7 +11832,7 @@
     {
      "name": "PSYCHe",
      "wiki": "PSYCHe",
-     "logoFile": null,
+     "logoFile": "PSYCHe-GTAV-Cover.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -11841,8 +11841,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/99/PSYCHe-GTAV-Cover.png/revision/latest?cb=20200410112753",
+     "logoRatio": 0.952
     },
     {
      "name": "R L Hunter & Sons",
@@ -11867,7 +11867,7 @@
     {
      "name": "The Secure Unit",
      "wiki": "The Secure Unit",
-     "logoFile": null,
+     "logoFile": "TheSecureUnit-GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -11876,8 +11876,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/be/TheSecureUnit-GTAV.png/revision/latest?cb=20160521234429",
+     "logoRatio": 1.778
     },
     {
      "name": "The Vault",
@@ -11918,7 +11918,7 @@
     {
      "name": "Vendors",
      "wiki": "Vendors",
-     "logoFile": null,
+     "logoFile": "BeefyBills-ChihuahuaHotdogs-GTAV.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -11927,8 +11927,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/cc/BeefyBills-ChihuahuaHotdogs-GTAV.png/revision/latest?cb=20180522092637",
+     "logoRatio": 1.778
     },
     {
      "name": "Vinewood India Building",
@@ -11951,7 +11951,7 @@
     {
      "name": "Walker",
      "wiki": "Walker",
-     "logoFile": null,
+     "logoFile": "WalkerLogistics-GTAV-Logo.png",
      "type": null,
      "games": [],
      "locations": [
@@ -11962,8 +11962,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/68/WalkerLogistics-GTAV-Logo.png/revision/latest?cb=20210817141715",
+     "logoRatio": 3.032
     },
     {
      "name": "Wysiwig",

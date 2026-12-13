@@ -36,7 +36,7 @@ The `github`, `discord` and `patreon` symbols come from [Simple Icons](https://s
 
 ## Game material (Rockstar Games)
 
-Vehicle and weapon pictures (FiveM documentation), brand, company and product logos, the GTA V logo, heist and mission pictures (GTA Wiki on Fandom) are **linked from their source sites**, not stored here. The FiveM pages show the GitHub avatars of the framework and library authors (github.com/<owner>.png), also linked, never stored; they belong to their owners. They are © Take-Two Interactive / Rockstar Games and their owners, shown as non-commercial fan use under Rockstar's policy on fan use of its material. DisDev GTA Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive.
+Vehicle, weapon and ped pictures (FiveM documentation, or the GTA Wiki on Fandom when the documentation has none), brand, company and product logos, the GTA V logo, heist and mission pictures (GTA Wiki on Fandom) are **linked from their source sites**, not stored here. The FiveM pages show the GitHub avatars of the framework and library authors (github.com/<owner>.png), also linked, never stored; they belong to their owners. They are © Take-Two Interactive / Rockstar Games and their owners, shown as non-commercial fan use under Rockstar's policy on fan use of its material. DisDev GTA Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive.
 
 ## GTA Wiki (Fandom) text
 

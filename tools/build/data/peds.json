@@ -69,7 +69,9 @@
   "type": "Animal",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/26/Chop_in_2021.png/revision/latest?cb=20260930174643",
+  "imageFile": "Chop in 2021.png"
  },
  {
   "model": "a_c_cormorant",
@@ -2309,7 +2311,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c1/IsiahFriedlander-GTAOe.png/revision/latest?cb=20230309153522",
+  "imageFile": "IsiahFriedlander-GTAOe.png"
  },
  {
   "model": "cs_fabien",
@@ -2397,7 +2401,9 @@
   "type": "civmale",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/25/JimmyDeSanta-GTAO.png/revision/latest?cb=20191214061001",
+  "imageFile": "JimmyDeSanta-GTAO.png"
  },
  {
   "model": "cs_joeminuteman",
@@ -2453,7 +2459,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/61/LamarDavis-GTAOe-2021Portrait.png/revision/latest?cb=20240122033958",
+  "imageFile": "LamarDavis-GTAOe-2021Portrait.png"
  },
  {
   "model": "cs_lazlow",
@@ -2485,7 +2493,9 @@
   "type": "civmale",
   "dlc": "mpchristmas2017",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/0d/LesterCrest-GTAOe-2019Portrait.png/revision/latest?cb=20220726003738",
+  "imageFile": "LesterCrest-GTAOe-2019Portrait.png"
  },
  {
   "model": "cs_lestercrest_3",
@@ -2493,7 +2503,9 @@
   "type": "civmale",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/0d/LesterCrest-GTAOe-2019Portrait.png/revision/latest?cb=20220726003738",
+  "imageFile": "LesterCrest-GTAOe-2019Portrait.png"
  },
  {
   "model": "cs_lifeinvad_01",
@@ -2637,7 +2649,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/68/RonJakowski-GTAOe-2022Portrait.png/revision/latest?cb=20231108210259",
+  "imageFile": "RonJakowski-GTAOe-2022Portrait.png"
  },
  {
   "model": "cs_nigel",
@@ -2701,7 +2715,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/09/PatriciaMadrazo-GTAO-2020Portrait.png/revision/latest?cb=20201217011233",
+  "imageFile": "PatriciaMadrazo-GTAO-2020Portrait.png"
  },
  {
   "model": "cs_priest",
@@ -2781,7 +2797,9 @@
   "type": "civmale",
   "dlc": "mpvinewood",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/88/TaoCheng2-GTAO-2019.png/revision/latest?cb=20190826164936",
+  "imageFile": "TaoCheng2-GTAO-2019.png"
  },
  {
   "model": "cs_taostranslator",
@@ -2797,7 +2815,9 @@
   "type": "civmale",
   "dlc": "mpvinewood",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/09/Cheng%27sTranslator-GTAO.png/revision/latest?cb=20190826164944",
+  "imageFile": "Cheng'sTranslator-GTAO.png"
  },
  {
   "model": "cs_tenniscoach",
@@ -2949,7 +2969,9 @@
   "type": "civmale",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/AviSchwartzman-GTAOee-2025Portrait.png/revision/latest?cb=20251205173035",
+  "imageFile": "AviSchwartzman-GTAOee-2025Portrait.png"
  },
  {
   "model": "csb_avischwartzman_03",
@@ -2957,7 +2979,9 @@
   "type": "civmale",
   "dlc": "mp2023_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/AviSchwartzman-GTAOee-2025Portrait.png/revision/latest?cb=20251205173035",
+  "imageFile": "AviSchwartzman-GTAOee-2025Portrait.png"
  },
  {
   "model": "csb_avon",
@@ -3077,7 +3101,9 @@
   "type": "civmale",
   "dlc": "mp2023_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/40/Charlie-GTAO-Intro.png/revision/latest?cb=20170831050721",
+  "imageFile": "Charlie-GTAO-Intro.png"
  },
  {
   "model": "csb_chef",
@@ -3093,7 +3119,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/ef/Chef-GTAOe-2022Portrait.png/revision/latest?cb=20251222145734",
+  "imageFile": "Chef-GTAOe-2022Portrait.png"
  },
  {
   "model": "csb_chef2",
@@ -3141,7 +3169,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/16/Dax-GTAOee-Portrait.png/revision/latest?cb=20221213220552",
+  "imageFile": "Dax-GTAOee-Portrait.png"
  },
  {
   "model": "csb_denise_friend",
@@ -3189,7 +3219,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/1b/EnglishDave-GTAO-2020Portrait.png/revision/latest?cb=20201210032917",
+  "imageFile": "EnglishDave-GTAO-2020Portrait.png"
  },
  {
   "model": "csb_faber_02",
@@ -3221,7 +3253,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/fc/GeorginaCheng-GTAO.png/revision/latest?cb=20260101201949",
+  "imageFile": "GeorginaCheng-GTAO.png"
  },
  {
   "model": "csb_golfer_a",
@@ -3261,7 +3295,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9c/GustavoMota-GTAVe-Portrait.png/revision/latest?cb=20251217101334",
+  "imageFile": "GustavoMota-GTAVe-Portrait.png"
  },
  {
   "model": "csb_hao",
@@ -3277,7 +3313,9 @@
   "type": "civmale",
   "dlc": "patchday26ng",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/Hao-GTAO-2021Portrait.png/revision/latest?cb=20210720172706",
+  "imageFile": "Hao-GTAO-2021Portrait.png"
  },
  {
   "model": "csb_helmsmanpavel",
@@ -3285,7 +3323,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/79/Pavel-GTAOe-2024Portrait.png/revision/latest?cb=20241212070639",
+  "imageFile": "Pavel-GTAOe-2024Portrait.png"
  },
  {
   "model": "csb_helmsmanpavel_02",
@@ -3293,7 +3333,9 @@
   "type": "civmale",
   "dlc": "mp2024_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/79/Pavel-GTAOe-2024Portrait.png/revision/latest?cb=20241212070639",
+  "imageFile": "Pavel-GTAOe-2024Portrait.png"
  },
  {
   "model": "csb_huang",
@@ -3301,7 +3343,9 @@
   "type": "civmale",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2a/Huang-GTAO.png/revision/latest?cb=20191214055712",
+  "imageFile": "Huang-GTAO.png"
  },
  {
   "model": "csb_hugh",
@@ -3317,7 +3361,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f9/Imani-GTAOe-Portrait.png/revision/latest?cb=20211219133306",
+  "imageFile": "Imani-GTAOe-Portrait.png"
  },
  {
   "model": "csb_imran",
@@ -3381,7 +3427,9 @@
   "type": "civmale",
   "dlc": "mp2023_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e2/JamalAmir-GTAOe-Portrait.png/revision/latest?cb=20231212103727",
+  "imageFile": "JamalAmir-GTAOe-Portrait.png"
  },
  {
   "model": "csb_janitor",
@@ -3397,7 +3445,9 @@
   "type": "CIVFEMALE",
   "dlc": "mp2024_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6d/JenetteEccles-GTAOe-Portrait.png/revision/latest?cb=20240618144554",
+  "imageFile": "JenetteEccles-GTAOe-Portrait.png"
  },
  {
   "model": "csb_jio",
@@ -3405,7 +3455,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7a/JimmyIovine-GTAO-Portrait.png/revision/latest?cb=20201221112658",
+  "imageFile": "JimmyIovine-GTAO-Portrait.png"
  },
  {
   "model": "csb_jio_02",
@@ -3413,7 +3465,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7a/JimmyIovine-GTAO-Portrait.png/revision/latest?cb=20201221112658",
+  "imageFile": "JimmyIovine-GTAO-Portrait.png"
  },
  {
   "model": "csb_jodimarshall",
@@ -3421,7 +3475,9 @@
   "type": "CIVFEMALE",
   "dlc": "mp2024_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/35/JodiMarshall-GTAOe-Portrait.png/revision/latest?cb=20241204043410",
+  "imageFile": "JodiMarshall-GTAOe-Portrait.png"
  },
  {
   "model": "csb_johnny_guns",
@@ -3429,7 +3485,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/be/JohnnyGuns-GTAOe.png/revision/latest?cb=20220116141640",
+  "imageFile": "JohnnyGuns-GTAOe.png"
  },
  {
   "model": "csb_juanstrickler",
@@ -3437,7 +3495,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/44/ElRubio-GTAO-Portrait.png/revision/latest?cb=20201210033017",
+  "imageFile": "ElRubio-GTAO-Portrait.png"
  },
  {
   "model": "csb_labrat",
@@ -3445,7 +3505,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9b/Labrat-GTAOee-Portrait.png/revision/latest?cb=20221213200948",
+  "imageFile": "Labrat-GTAOee-Portrait.png"
  },
  {
   "model": "csb_luchadora",
@@ -3453,7 +3515,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/34/Fooliganz-GTAOe-LSDrugWars-Luchadora.png/revision/latest?cb=20221215095658",
+  "imageFile": "Fooliganz-GTAOe-LSDrugWars-Luchadora.png"
  },
  {
   "model": "csb_maude",
@@ -3469,7 +3533,9 @@
   "type": "CIVFEMALE",
   "dlc": "mp2024_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/5c/MaudeEccles-GTAOe-2024Portrait.png/revision/latest?cb=20240618144247",
+  "imageFile": "MaudeEccles-GTAOe-2024Portrait.png"
  },
  {
   "model": "csb_miguelmadrazo",
@@ -3477,7 +3543,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/bd/MiguelMadrazo-GTAO-Portrait.png/revision/latest?cb=20201217004831",
+  "imageFile": "MiguelMadrazo-GTAO-Portrait.png"
  },
  {
   "model": "csb_mimi",
@@ -3485,7 +3553,9 @@
   "type": "CIVFEMALE",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d2/Mimi-GTAO-Portrait.png/revision/latest?cb=20210720233614",
+  "imageFile": "Mimi-GTAO-Portrait.png"
  },
  {
   "model": "csb_mjo",
@@ -3517,7 +3587,9 @@
   "type": "civmale",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/de/Moodymann-GTAO-2021Portrait.png/revision/latest?cb=20210723032329",
+  "imageFile": "Moodymann-GTAO-2021Portrait.png"
  },
  {
   "model": "csb_mp_agent14",
@@ -3573,7 +3645,9 @@
   "type": "civmale",
   "dlc": "mp2024_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/cd/OscarGuzman-GTAOe-Portrait.png/revision/latest?cb=20241211143224",
+  "imageFile": "OscarGuzman-GTAOe-Portrait.png"
  },
  {
   "model": "csb_paige",
@@ -3589,7 +3663,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4e/ClubPromoter-GTAOe-Portrait.png/revision/latest?cb=20220111035655",
+  "imageFile": "ClubPromoter-GTAOe-Portrait.png"
  },
  {
   "model": "csb_popov",
@@ -3693,7 +3769,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e4/FClinton%26Partner-GTAOe-Staff-RequisitionsOfficer.png/revision/latest?cb=20211220092427",
+  "imageFile": "FClinton&Partner-GTAOe-Staff-RequisitionsOfficer.png"
  },
  {
   "model": "csb_roccopelosi",
@@ -3725,7 +3803,9 @@
   "type": "CIVFEMALE",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/37/Sessanta-GTAO-Portrait.png/revision/latest?cb=20210817224414",
+  "imageFile": "Sessanta-GTAO-Portrait.png"
  },
  {
   "model": "csb_sol",
@@ -3861,7 +3941,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/00/Vernon-GTAOe-2021Portrait.png/revision/latest?cb=20211222203313",
+  "imageFile": "Vernon-GTAOe-2021Portrait.png"
  },
  {
   "model": "csb_vincent",
@@ -3877,7 +3959,9 @@
   "type": "civmale",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2f/VincentEffenburger-GTAOe-2024Portrait.png/revision/latest?cb=20231230011150",
+  "imageFile": "VincentEffenburger-GTAOe-2024Portrait.png"
  },
  {
   "model": "csb_vincent_4",
@@ -3885,7 +3969,9 @@
   "type": "civmale",
   "dlc": "mp2023_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2f/VincentEffenburger-GTAOe-2024Portrait.png/revision/latest?cb=20231230011150",
+  "imageFile": "VincentEffenburger-GTAOe-2024Portrait.png"
  },
  {
   "model": "csb_weiss",
@@ -3901,7 +3987,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/32/Wendy-GTAO.png/revision/latest?cb=20191214063929",
+  "imageFile": "Wendy-GTAO.png"
  },
  {
   "model": "csb_yusufamir",
@@ -3909,7 +3997,9 @@
   "type": "civmale",
   "dlc": "mp2023_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/8e/YusufAmir-GTAOe-Portrait.png/revision/latest?cb=20231212102317",
+  "imageFile": "YusufAmir-GTAOe-Portrait.png"
  },
  {
   "model": "g_f_importexport_01",
@@ -4165,7 +4255,9 @@
   "type": "civmale",
   "dlc": "mp2024_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/5e/Zombies-GTAOe-TheUndead.png/revision/latest?cb=20241011044948",
+  "imageFile": "Zombies-GTAOe-TheUndead.png"
  },
  {
   "model": "g_m_m_zombie_02",
@@ -4173,7 +4265,9 @@
   "type": "civmale",
   "dlc": "mp2024_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/5e/Zombies-GTAOe-TheUndead.png/revision/latest?cb=20241011044948",
+  "imageFile": "Zombies-GTAOe-TheUndead.png"
  },
  {
   "model": "g_m_m_zombie_03",
@@ -4181,7 +4275,9 @@
   "type": "civmale",
   "dlc": "mp2024_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/5e/Zombies-GTAOe-TheUndead.png/revision/latest?cb=20241011044948",
+  "imageFile": "Zombies-GTAOe-TheUndead.png"
  },
  {
   "model": "g_m_m_zombie_04",
@@ -4485,7 +4581,9 @@
   "type": "civmale",
   "dlc": "mp2023_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/b3/AhronWard-GTAOe-Portrait.png/revision/latest?cb=20231230011709",
+  "imageFile": "AhronWard-GTAOe-Portrait.png"
  },
  {
   "model": "ig_amandatownley",
@@ -4565,7 +4663,9 @@
   "type": "civmale",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/AviSchwartzman-GTAOee-2025Portrait.png/revision/latest?cb=20251205173035",
+  "imageFile": "AviSchwartzman-GTAOee-2025Portrait.png"
  },
  {
   "model": "ig_avischwartzman_03",
@@ -4573,7 +4673,9 @@
   "type": "civmale",
   "dlc": "mp2023_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/AviSchwartzman-GTAOee-2025Portrait.png/revision/latest?cb=20251205173035",
+  "imageFile": "AviSchwartzman-GTAOee-2025Portrait.png"
  },
  {
   "model": "ig_avon",
@@ -4629,7 +4731,9 @@
   "type": "civmale",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/1e/Benny-GTAO-Portrait.png/revision/latest?cb=20180217113150",
+  "imageFile": "Benny-GTAO-Portrait.png"
  },
  {
   "model": "ig_bestmen",
@@ -4781,7 +4885,9 @@
   "type": "civmale",
   "dlc": "mp2023_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/40/Charlie-GTAO-Intro.png/revision/latest?cb=20170831050721",
+  "imageFile": "Charlie-GTAO-Intro.png"
  },
  {
   "model": "ig_chef",
@@ -4797,7 +4903,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/ef/Chef-GTAOe-2022Portrait.png/revision/latest?cb=20251222145734",
+  "imageFile": "Chef-GTAOe-2022Portrait.png"
  },
  {
   "model": "ig_chef2",
@@ -4869,7 +4977,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/16/Dax-GTAOee-Portrait.png/revision/latest?cb=20221213220552",
+  "imageFile": "Dax-GTAOee-Portrait.png"
  },
  {
   "model": "ig_denise",
@@ -4917,7 +5027,9 @@
   "type": "civmale",
   "dlc": "mpbattle",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/56/RyanH-GTAO-DJFriends-BlackMadonna-Portrait.png/revision/latest?cb=20200705054557",
+  "imageFile": "RyanH-GTAO-DJFriends-BlackMadonna-Portrait.png"
  },
  {
   "model": "ig_djblamryans",
@@ -5029,7 +5141,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c1/IsiahFriedlander-GTAOe.png/revision/latest?cb=20230309153522",
+  "imageFile": "IsiahFriedlander-GTAOe.png"
  },
  {
   "model": "ig_drugdealer",
@@ -5053,7 +5167,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/1b/EnglishDave-GTAO-2020Portrait.png/revision/latest?cb=20201210032917",
+  "imageFile": "EnglishDave-GTAO-2020Portrait.png"
  },
  {
   "model": "ig_entourage_a",
@@ -5149,7 +5265,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/fc/GeorginaCheng-GTAO.png/revision/latest?cb=20260101201949",
+  "imageFile": "GeorginaCheng-GTAO.png"
  },
  {
   "model": "ig_golfer_a",
@@ -5181,7 +5299,9 @@
   "type": "CIVFEMALE",
   "dlc": "mp2024_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/30/GuadaloupeRomero-GTAOee-Portrait.png/revision/latest?cb=20251115232944",
+  "imageFile": "GuadaloupeRomero-GTAOee-Portrait.png"
  },
  {
   "model": "ig_gunvanseller",
@@ -5189,7 +5309,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/42/GunVanSeller-GTAOe-Portrait.png/revision/latest?cb=20230112110046",
+  "imageFile": "GunVanSeller-GTAOe-Portrait.png"
  },
  {
   "model": "ig_gustavo",
@@ -5197,7 +5319,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9c/GustavoMota-GTAVe-Portrait.png/revision/latest?cb=20251217101334",
+  "imageFile": "GustavoMota-GTAVe-Portrait.png"
  },
  {
   "model": "ig_gustavo_02",
@@ -5221,7 +5345,9 @@
   "type": "civmale",
   "dlc": "patchday26ng",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/Hao-GTAO-2021Portrait.png/revision/latest?cb=20210720172706",
+  "imageFile": "Hao-GTAO-2021Portrait.png"
  },
  {
   "model": "ig_helmsmanpavel",
@@ -5229,7 +5355,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/79/Pavel-GTAOe-2024Portrait.png/revision/latest?cb=20241212070639",
+  "imageFile": "Pavel-GTAOe-2024Portrait.png"
  },
  {
   "model": "ig_helmsmanpavel_02",
@@ -5237,7 +5365,9 @@
   "type": "civmale",
   "dlc": "mp2024_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/79/Pavel-GTAOe-2024Portrait.png/revision/latest?cb=20241212070639",
+  "imageFile": "Pavel-GTAOe-2024Portrait.png"
  },
  {
   "model": "ig_hippyleader",
@@ -5245,7 +5375,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/11/HippyBoss-GTAOe-Portrait.png/revision/latest?cb=20230704143536",
+  "imageFile": "HippyBoss-GTAOe-Portrait.png"
  },
  {
   "model": "ig_huang",
@@ -5253,7 +5385,9 @@
   "type": "civmale",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2a/Huang-GTAO.png/revision/latest?cb=20191214055712",
+  "imageFile": "Huang-GTAO.png"
  },
  {
   "model": "ig_hunter",
@@ -5269,7 +5403,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f9/Imani-GTAOe-Portrait.png/revision/latest?cb=20211219133306",
+  "imageFile": "Imani-GTAOe-Portrait.png"
  },
  {
   "model": "ig_isldj_00",
@@ -5341,7 +5477,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/97/Jackie-GTAO-Portrait.png/revision/latest?cb=20201217005702",
+  "imageFile": "Jackie-GTAO-Portrait.png"
  },
  {
   "model": "ig_jamalamir",
@@ -5349,7 +5487,9 @@
   "type": "civmale",
   "dlc": "mp2023_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e2/JamalAmir-GTAOe-Portrait.png/revision/latest?cb=20231212103727",
+  "imageFile": "JamalAmir-GTAOe-Portrait.png"
  },
  {
   "model": "ig_janet",
@@ -5373,7 +5513,9 @@
   "type": "civmale",
   "dlc": "mp2023_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c4/Jaywalker-GTAOe-Portrait.png/revision/latest?cb=20241018120236",
+  "imageFile": "Jaywalker-GTAOe-Portrait.png"
  },
  {
   "model": "ig_jenettee",
@@ -5381,7 +5523,9 @@
   "type": "CIVFEMALE",
   "dlc": "mp2024_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6d/JenetteEccles-GTAOe-Portrait.png/revision/latest?cb=20240618144554",
+  "imageFile": "JenetteEccles-GTAOe-Portrait.png"
  },
  {
   "model": "ig_jewelass",
@@ -5421,7 +5565,9 @@
   "type": "civmale",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/25/JimmyDeSanta-GTAO.png/revision/latest?cb=20191214061001",
+  "imageFile": "JimmyDeSanta-GTAO.png"
  },
  {
   "model": "ig_jio",
@@ -5429,7 +5575,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7a/JimmyIovine-GTAO-Portrait.png/revision/latest?cb=20201221112658",
+  "imageFile": "JimmyIovine-GTAO-Portrait.png"
  },
  {
   "model": "ig_jio_02",
@@ -5437,7 +5585,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7a/JimmyIovine-GTAO-Portrait.png/revision/latest?cb=20201221112658",
+  "imageFile": "JimmyIovine-GTAO-Portrait.png"
  },
  {
   "model": "ig_jodimarshall",
@@ -5445,7 +5595,9 @@
   "type": "CIVFEMALE",
   "dlc": "mp2024_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/35/JodiMarshall-GTAOe-Portrait.png/revision/latest?cb=20241204043410",
+  "imageFile": "JodiMarshall-GTAOe-Portrait.png"
  },
  {
   "model": "ig_joeminuteman",
@@ -5461,7 +5613,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/be/JohnnyGuns-GTAOe.png/revision/latest?cb=20220116141640",
+  "imageFile": "JohnnyGuns-GTAOe.png"
  },
  {
   "model": "ig_johnnyklebitz",
@@ -5493,7 +5647,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/44/ElRubio-GTAO-Portrait.png/revision/latest?cb=20201210033017",
+  "imageFile": "ElRubio-GTAO-Portrait.png"
  },
  {
   "model": "ig_karen_daniels",
@@ -5509,7 +5665,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/ee/Kaylee-GTAO-Portrait.png/revision/latest?cb=20201217005413",
+  "imageFile": "Kaylee-GTAO-Portrait.png"
  },
  {
   "model": "ig_kerrymcintosh",
@@ -5533,7 +5691,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9b/Labrat-GTAOee-Portrait.png/revision/latest?cb=20221213200948",
+  "imageFile": "Labrat-GTAOee-Portrait.png"
  },
  {
   "model": "ig_lacey_jones_02",
@@ -5557,7 +5717,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/61/LamarDavis-GTAOe-2021Portrait.png/revision/latest?cb=20240122033958",
+  "imageFile": "LamarDavis-GTAOe-2021Portrait.png"
  },
  {
   "model": "ig_lazlow",
@@ -5597,7 +5759,9 @@
   "type": "civmale",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/0d/LesterCrest-GTAOe-2019Portrait.png/revision/latest?cb=20220726003738",
+  "imageFile": "LesterCrest-GTAOe-2019Portrait.png"
  },
  {
   "model": "ig_lifeinvad_01",
@@ -5621,7 +5785,9 @@
   "type": "civmale",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a9/LilDee-GTAO-Portrait.png/revision/latest?cb=20210723134943",
+  "imageFile": "LilDee-GTAO-Portrait.png"
  },
  {
   "model": "ig_luchadora",
@@ -5629,7 +5795,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/34/Fooliganz-GTAOe-LSDrugWars-Luchadora.png/revision/latest?cb=20221215095658",
+  "imageFile": "Fooliganz-GTAOe-LSDrugWars-Luchadora.png"
  },
  {
   "model": "ig_madrazodriver_01",
@@ -5693,7 +5861,9 @@
   "type": "civmale",
   "dlc": "mpsum2",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/58/MasonDuggan-GTAOe.png/revision/latest?cb=20220812075215",
+  "imageFile": "MasonDuggan-GTAOe.png"
  },
  {
   "model": "ig_maude",
@@ -5749,7 +5919,9 @@
   "type": "civmale",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/bd/MiguelMadrazo-GTAO-Portrait.png/revision/latest?cb=20201217004831",
+  "imageFile": "MiguelMadrazo-GTAO-Portrait.png"
  },
  {
   "model": "ig_milton",
@@ -5765,7 +5937,9 @@
   "type": "CIVFEMALE",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d2/Mimi-GTAO-Portrait.png/revision/latest?cb=20210720233614",
+  "imageFile": "Mimi-GTAO-Portrait.png"
  },
  {
   "model": "ig_mjo",
@@ -5805,7 +5979,9 @@
   "type": "civmale",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/de/Moodymann-GTAO-2021Portrait.png/revision/latest?cb=20210723032329",
+  "imageFile": "Moodymann-GTAO-2021Portrait.png"
  },
  {
   "model": "ig_mp_agent14",
@@ -5869,7 +6045,9 @@
   "type": "civmale",
   "dlc": "mpchristmas3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/68/RonJakowski-GTAOe-2022Portrait.png/revision/latest?cb=20231108210259",
+  "imageFile": "RonJakowski-GTAOe-2022Portrait.png"
  },
  {
   "model": "ig_nigel",
@@ -5941,7 +6119,9 @@
   "type": "civmale",
   "dlc": "mp2024_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/cd/OscarGuzman-GTAOe-Portrait.png/revision/latest?cb=20241211143224",
+  "imageFile": "OscarGuzman-GTAOe-Portrait.png"
  },
  {
   "model": "ig_paige",
@@ -5965,7 +6145,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4e/ClubPromoter-GTAOe-Portrait.png/revision/latest?cb=20220111035655",
+  "imageFile": "ClubPromoter-GTAOe-Portrait.png"
  },
  {
   "model": "ig_patricia",
@@ -5981,7 +6163,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist4",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/09/PatriciaMadrazo-GTAO-2020Portrait.png/revision/latest?cb=20201217011233",
+  "imageFile": "PatriciaMadrazo-GTAO-2020Portrait.png"
  },
  {
   "model": "ig_pernell_moss",
@@ -5989,7 +6173,9 @@
   "type": "civmale",
   "dlc": "mp2023_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/88/PernellMoss-GTAOe-2023Portrait.png/revision/latest?cb=20230613183524",
+  "imageFile": "PernellMoss-GTAOe-2023Portrait.png"
  },
  {
   "model": "ig_pilot",
@@ -6085,7 +6271,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e4/FClinton%26Partner-GTAOe-Staff-RequisitionsOfficer.png/revision/latest?cb=20211220092427",
+  "imageFile": "FClinton&Partner-GTAOe-Staff-RequisitionsOfficer.png"
  },
  {
   "model": "ig_roccopelosi",
@@ -6101,7 +6289,9 @@
   "type": "civmale",
   "dlc": "mp2023_01",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7b/RoosterMcCraw-GTAOe-2023Portrait.png/revision/latest?cb=20230613184254",
+  "imageFile": "RoosterMcCraw-GTAOe-2023Portrait.png"
  },
  {
   "model": "ig_russiandrunk",
@@ -6141,7 +6331,9 @@
   "type": "CIVFEMALE",
   "dlc": "mptuner",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/37/Sessanta-GTAO-Portrait.png/revision/latest?cb=20210817224414",
+  "imageFile": "Sessanta-GTAO-Portrait.png"
  },
  {
   "model": "ig_siemonyetarian",
@@ -6261,7 +6453,9 @@
   "type": "civmale",
   "dlc": "mpvinewood",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/88/TaoCheng2-GTAO-2019.png/revision/latest?cb=20190826164936",
+  "imageFile": "TaoCheng2-GTAO-2019.png"
  },
  {
   "model": "ig_taostranslator",
@@ -6277,7 +6471,9 @@
   "type": "civmale",
   "dlc": "mpvinewood",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/09/Cheng%27sTranslator-GTAO.png/revision/latest?cb=20190826164944",
+  "imageFile": "Cheng'sTranslator-GTAO.png"
  },
  {
   "model": "ig_tenniscoach",
@@ -6405,7 +6601,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/00/Vernon-GTAOe-2021Portrait.png/revision/latest?cb=20211222203313",
+  "imageFile": "Vernon-GTAOe-2021Portrait.png"
  },
  {
   "model": "ig_vincent",
@@ -6421,7 +6619,9 @@
   "type": "civmale",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2f/VincentEffenburger-GTAOe-2024Portrait.png/revision/latest?cb=20231230011150",
+  "imageFile": "VincentEffenburger-GTAOe-2024Portrait.png"
  },
  {
   "model": "ig_vincent_3",
@@ -6429,7 +6629,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2f/VincentEffenburger-GTAOe-2024Portrait.png/revision/latest?cb=20231230011150",
+  "imageFile": "VincentEffenburger-GTAOe-2024Portrait.png"
  },
  {
   "model": "ig_vincent_4",
@@ -6437,7 +6639,9 @@
   "type": "civmale",
   "dlc": "mp2023_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2f/VincentEffenburger-GTAOe-2024Portrait.png/revision/latest?cb=20231230011150",
+  "imageFile": "VincentEffenburger-GTAOe-2024Portrait.png"
  },
  {
   "model": "ig_wade",
@@ -6469,7 +6673,9 @@
   "type": "CIVFEMALE",
   "dlc": "mpheist3",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/32/Wendy-GTAO.png/revision/latest?cb=20191214063929",
+  "imageFile": "Wendy-GTAO.png"
  },
  {
   "model": "ig_yusufamir",
@@ -6477,7 +6683,9 @@
   "type": "civmale",
   "dlc": "mp2023_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/8e/YusufAmir-GTAOe-Portrait.png/revision/latest?cb=20231212102317",
+  "imageFile": "YusufAmir-GTAOe-Portrait.png"
  },
  {
   "model": "ig_zimbor",
@@ -6829,7 +7037,9 @@
   "type": "civmale",
   "dlc": "mpsecurity",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f3/FranklinClinton-GTAOe-TheContract.png/revision/latest?cb=20260330025009",
+  "imageFile": "FranklinClinton-GTAOe-TheContract.png"
  },
  {
   "model": "p_michael_02",
@@ -8533,7 +8743,9 @@
   "type": "civmale",
   "dlc": "mp2023_02",
   "name": null,
-  "image": false
+  "image": false,
+  "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/98/Yeti-GTAOe-Portrait.png/revision/latest?cb=20231221143921",
+  "imageFile": "Yeti-GTAOe-Portrait.png"
  },
  {
   "model": "u_m_m_yulemonster",

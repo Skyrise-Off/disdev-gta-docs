@@ -12,7 +12,9 @@ generated: true
 
 # Ego Chaser Energy Bars
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/7/7b/EgoChaser-GTAV-Logo.png/revision/latest?cb=20200607121211" alt="Logo Ego Chaser Energy Bars" style="--logo-w: 64%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:EgoChaser-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Tipo</dt><dd><span class="vval">—</span></dd></div>
@@ -21,7 +23,7 @@ generated: true
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Código na bolsa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Situação</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Arquivo do logo</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Arquivo do logo</dt><dd><span class="vval"><code>EgoChaser-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
 ## Locais

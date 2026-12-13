@@ -1537,7 +1537,7 @@
     {
      "name": "Ego Chaser Energy Bars",
      "wiki": "Ego Chaser Energy Bars",
-     "logoFile": null,
+     "logoFile": "EgoChaser-GTAV-Logo.png",
      "type": null,
      "games": [],
      "locations": [],
@@ -1546,8 +1546,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/7b/EgoChaser-GTAV-Logo.png/revision/latest?cb=20200607121211",
+     "logoRatio": 2.586
     },
     {
      "name": "Phat Chips",
@@ -1749,7 +1749,7 @@
     {
      "name": "Sludgie",
      "wiki": "Sludgie",
-     "logoFile": null,
+     "logoFile": "Sludgie-GTAV-AltLogo.svg",
      "type": null,
      "games": [],
      "locations": [],
@@ -1758,8 +1758,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/59/Sludgie-GTAV-AltLogo.svg/revision/latest?cb=20200426105408",
+     "logoRatio": 2.1
     },
     {
      "name": "Sprunk",
@@ -2127,7 +2127,7 @@
     {
      "name": "Patriot Beer",
      "wiki": "Patriot Beer",
-     "logoFile": null,
+     "logoFile": "PatriotBeer-GTAV-Sign.png",
      "type": "Beer",
      "games": [],
      "locations": [],
@@ -2136,8 +2136,8 @@
      "products": [],
      "ticker": null,
      "status": "active",
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a4/PatriotBeer-GTAV-Sign.png/revision/latest?cb=20150226213956",
+     "logoRatio": 1.778
     },
     {
      "name": "Pißwasser",
@@ -2348,7 +2348,7 @@
     {
      "name": "Vinewood",
      "wiki": "Vinewood (alcohol)",
-     "logoFile": null,
+     "logoFile": "Vinewood-GTAOe-RedZinfandelLogo.png",
      "type": "ALCOHOL",
      "games": [],
      "locations": [],
@@ -2357,8 +2357,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/94/Vinewood-GTAOe-RedZinfandelLogo.png/revision/latest?cb=20221222193817",
+     "logoRatio": 1.341
     }
    ]
   },
@@ -2598,7 +2598,7 @@
     {
      "name": "Bellend",
      "wiki": "Bellend",
-     "logoFile": null,
+     "logoFile": "Belleno-GTAIV-BlackPC-Render.PNG",
      "type": "Electronics brand",
      "games": [
       "GTA IV",
@@ -2611,8 +2611,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/34/Belleno-GTAIV-BlackPC-Render.PNG/revision/latest?cb=20240715215445",
+     "logoRatio": 0.564
     },
     {
      "name": "BitterSweet",
@@ -2697,7 +2697,7 @@
     {
      "name": "Facade",
      "wiki": "Facade",
-     "logoFile": null,
+     "logoFile": "Facade-Logo.svg",
      "type": null,
      "games": [
       "GTA IV",
@@ -2715,8 +2715,8 @@
       "symbol": "FAC"
      },
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/8d/Facade-Logo.svg/revision/latest?cb=20150525233542",
+     "logoRatio": 1.748
     },
     {
      "name": "Fruit",
@@ -2893,7 +2893,7 @@
     {
      "name": "Toshi",
      "wiki": "Toshi",
-     "logoFile": null,
+     "logoFile": "Toshi headphones.jpg",
      "type": null,
      "games": [],
      "locations": [],
@@ -2902,8 +2902,8 @@
      "products": [],
      "ticker": null,
      "status": null,
-     "logo": null,
-     "logoRatio": null
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/eb/Toshi_headphones.jpg/revision/latest?cb=20100520042913",
+     "logoRatio": 1.445
     },
     {
      "name": "Wiwang",

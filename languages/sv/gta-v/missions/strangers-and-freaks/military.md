@@ -13,7 +13,9 @@ generated: true
 
 # Military
 
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/a/a4/Rampages-GTAV-Military.png/revision/latest?cb=20140401193826" alt="Military" width="1200" height="675" loading="lazy">
 
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:Rampages-GTAV-Military.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>

@@ -80,13 +80,13 @@ Every fact of the site comes from plain JSON files in [`tools/build/data/`](tool
 
 | File | Content | Main fields |
 |---|---|---|
-| `vehicles.json` | 921 vehicles | `spawn` (model name), `name`, `make`, `class` (0-22), `hash`, `dlc`, `trunk` |
+| `vehicles.json` | 921 vehicles | `spawn` (model name), `name`, `make`, `class` (0-22), `hash`, `dlc`, `trunk`, `image` (true when the FiveM documentation has a picture), else `imageUrl` and `imageFile` (GTA Wiki) |
 | `brands.json` | 65 vehicle brands | `slug`, `name`, `make`, `games`, `inspiration`, `logo`, `related` |
-| `weapons.json` | 113 weapons | `hash` (`WEAPON_…`), `name`, `group`, `model`, `dlc`, `img` |
+| `weapons.json` | 113 weapons | `hash` (`WEAPON_…`), `name`, `group`, `model`, `dlc`, `img` (picture URL; `imgFile` when it comes from the GTA Wiki) |
 | `weapon-components.json` | components and tints, keyed by weapon hash | `components`, `tints` (index = position in the list) |
 | `zones.json` | 97 map zones | `name` (`GET_NAME_OF_ZONE`), `label`, `center` |
 | `interiors.json`, `ipls.json` | 385 interiors, 895 IPLs | `name`, `dlc`, `positions` / `position` [x, y, z]; IPLs also `group`, `interior` |
-| `peds.json` | 1,109 ped models | `model`, `hash`, `type`, `dlc`, `name` |
+| `peds.json` | 1,109 ped models | `model`, `hash`, `type`, `dlc`, `name`, `image` (true when the FiveM documentation has a picture), else `imageUrl` and `imageFile` (GTA Wiki) |
 | `missions.json` | story, side, Strangers and Freaks, contact missions | `story`, `side`, `strangers`, `online` lists |
 | `heists.json` | 22 heists | `slug`, `name`, `game`, `update`, `year`, `setups`, `players`, `location` |
 | `companies.json`, `product-brands.json` | 605 companies, 183 product brands | `groups`: [{ `id`, `items` }] |

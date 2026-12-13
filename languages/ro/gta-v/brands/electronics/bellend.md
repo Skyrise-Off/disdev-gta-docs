@@ -12,7 +12,9 @@ generated: true
 
 # Bellend
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/34/Belleno-GTAIV-BlackPC-Render.PNG/revision/latest?cb=20240715215445" alt="Logo Bellend" style="--logo-w: 22%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Belleno-GTAIV-BlackPC-Render.PNG) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Tip</dt><dd><span class="vval">Electronics brand</span></dd></div>
@@ -21,7 +23,7 @@ generated: true
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Stare</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Fișierul logoului</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fișierul logoului</dt><dd><span class="vval"><code>Belleno-GTAIV-BlackPC-Render.PNG</code></span></dd></div>
 </dl>
 
 ## Locuri

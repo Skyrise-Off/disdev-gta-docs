@@ -14,7 +14,7 @@ generated: true
 # Metal Detector
 
 <div class="weapon-head">
-<span class="vpic vnopic">Nessuna immagine</span>
+<span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/88/MetalDetector-GTAOee.png/revision/latest?cb=20250619123635" alt="Metal Detector" width="160" height="90" loading="lazy" decoding="async"></span>
 <dl class="vfields vfields--page">
 <div><dt>Hash</dt><dd title="WEAPON_METALDETECTOR"><code>WEAPON_METALDETECTOR</code><button type="button" class="vcopy" data-copy="WEAPON_METALDETECTOR" data-done="Copiato" aria-label="Copia WEAPON_METALDETECTOR" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="3684886537"><code>3684886537</code><button type="button" class="vcopy" data-copy="3684886537" data-done="Copiato" aria-label="Copia 3684886537" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
@@ -24,6 +24,8 @@ generated: true
 <div><dt>Produttore</dt><dd><span class="vval">Non citato dalla wiki</span></dd></div>
 </dl>
 </div>
+
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:MetalDetector-GTAOee.png) (Rockstar Games)</small>
 
 Componenti e colorazioni secondo la documentazione di FiveM.
 

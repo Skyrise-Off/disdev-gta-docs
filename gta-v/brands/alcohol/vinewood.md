@@ -11,7 +11,9 @@ generated: true
 
 # Vinewood
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/94/Vinewood-GTAOe-RedZinfandelLogo.png/revision/latest?cb=20221222193817" alt="Logo Vinewood" style="--logo-w: 46%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Vinewood-GTAOe-RedZinfandelLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Type</dt><dd><span class="vval">ALCOHOL</span></dd></div>
@@ -20,7 +22,7 @@ generated: true
 <div><dt>Founded</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Stock ticker</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Status</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Logo file</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logo file</dt><dd><span class="vval"><code>Vinewood-GTAOe-RedZinfandelLogo.png</code></span></dd></div>
 </dl>
 
 ## Locations

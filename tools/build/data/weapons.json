@@ -225,6 +225,8 @@
  },
  {
   "group": "Fire extinguisher",
+  "img": "https://static.wikia.nocookie.net/gtawiki/images/2/27/FireExtinguisher-GTAV-render.png/revision/latest?cb=20140825111936",
+  "imgFile": "FireExtinguisher-GTAV-render.png",
   "name": "Fire Extinguisher",
   "hash": "WEAPON_FIREEXTINGUISHER",
   "model": "w_am_fire_exting",
@@ -896,6 +898,8 @@
  },
  {
   "group": "Metal detector",
+  "img": "https://static.wikia.nocookie.net/gtawiki/images/8/88/MetalDetector-GTAOee.png/revision/latest?cb=20250619123635",
+  "imgFile": "MetalDetector-GTAOee.png",
   "name": "Metal Detector",
   "hash": "WEAPON_METALDETECTOR",
   "model": "w_am_digiscanner_reh",

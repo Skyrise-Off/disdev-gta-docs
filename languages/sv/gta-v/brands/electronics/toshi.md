@@ -12,7 +12,9 @@ generated: true
 
 # Toshi
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/eb/Toshi_headphones.jpg/revision/latest?cb=20100520042913" alt="Logo Toshi" style="--logo-w: 48%" loading="lazy" decoding="async"></span>
 
+<small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Toshi_headphones.jpg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Typ</dt><dd><span class="vval">—</span></dd></div>
@@ -21,7 +23,7 @@ generated: true
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Status</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Loggfil</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Loggfil</dt><dd><span class="vval"><code>Toshi headphones.jpg</code></span></dd></div>
 </dl>
 
 ## Platser

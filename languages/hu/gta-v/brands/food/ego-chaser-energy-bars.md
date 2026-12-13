@@ -12,7 +12,9 @@ generated: true
 
 # Ego Chaser Energy Bars
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/7/7b/EgoChaser-GTAV-Logo.png/revision/latest?cb=20200607121211" alt="Logo Ego Chaser Energy Bars" style="--logo-w: 64%" loading="lazy" decoding="async"></span>
 
+<small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:EgoChaser-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Típus</dt><dd><span class="vval">—</span></dd></div>
@@ -21,7 +23,7 @@ generated: true
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Állapot</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Logófájl</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logófájl</dt><dd><span class="vval"><code>EgoChaser-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
 ## Helyszínek

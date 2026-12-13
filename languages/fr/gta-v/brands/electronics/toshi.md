@@ -12,7 +12,9 @@ generated: true
 
 # Toshi
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/eb/Toshi_headphones.jpg/revision/latest?cb=20100520042913" alt="Logo Toshi" style="--logo-w: 48%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Toshi_headphones.jpg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Type</dt><dd><span class="vval">—</span></dd></div>
@@ -21,7 +23,7 @@ generated: true
 <div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Code boursier</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Statut</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Fichier du logo</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fichier du logo</dt><dd><span class="vval"><code>Toshi headphones.jpg</code></span></dd></div>
 </dl>
 
 ## Lieux

@@ -11,7 +11,9 @@ generated: true
 
 # Facade
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/8d/Facade-Logo.svg/revision/latest?cb=20150525233542" alt="Logo Facade" style="--logo-w: 52%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Facade-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Type</dt><dd><span class="vval">—</span></dd></div>
@@ -20,7 +22,7 @@ generated: true
 <div><dt>Founded</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Stock ticker</dt><dd><span class="vval"><code>BAWSAQ: FAC</code></span></dd></div>
 <div><dt>Status</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Logo file</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logo file</dt><dd><span class="vval"><code>Facade-Logo.svg</code></span></dd></div>
 </dl>
 
 ## Locations

@@ -14,7 +14,7 @@ module.exports = {
   weaponCats: { melee: 'Melee', pistols: 'Pistols', smgs: 'SMGs', 'assault-rifles': 'Assault rifles', shotguns: 'Shotguns', 'sniper-rifles': 'Sniper rifles', 'machine-guns': 'Machine guns', heavy: 'Heavy weapons', thrown: 'Thrown', misc: 'Miscellaneous' },
   kinds: { cars: 'cars', motorcycles: 'motorcycles', bicycles: 'bicycles', utility: 'utility', boats: 'boats', helicopters: 'helicopters', planes: 'planes', trains: 'trains' },
   count: (n, one, many) => `${n} ${n === 1 ? one : many}`,
-  words: { vehicle: 'vehicle', vehicles: 'vehicles', model: 'model', models: 'models', weapon: 'weapon', weapons: 'weapons', brand: 'Brand', manufacturer: 'Manufacturer', noBrand: 'No brand', unknownMaker: 'Not named by the wiki', noImage: 'No image', noModel: 'no model with this badge', consulted: 'Consulted on', sources: 'Sources', notes: 'Notes', back: 'Back to' },
+  words: { vehicle: 'vehicle', vehicles: 'vehicles', model: 'model', models: 'models', weapon: 'weapon', weapons: 'weapons', brand: 'Brand', manufacturer: 'Manufacturer', noBrand: 'No brand', unknownMaker: 'Not named by the wiki', noImage: 'No image', noModel: 'no model with this badge', consulted: 'Consulted on', sources: 'Sources', notes: 'Notes', back: 'Back to', wikiPictures: 'Pictures the FiveM documentation lacks: [GTA Wiki](https://gta.fandom.com/) (Rockstar Games).' },
   home: {
     intro: 'Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V: game data, code names, hashes and coordinates, every fact sourced.',
     notice: '**Not affiliated.** This site is not affiliated with, approved or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online and the names quoted belong to their owners.',

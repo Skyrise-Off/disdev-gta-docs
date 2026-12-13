@@ -13,7 +13,9 @@ generated: true
 
 # Rednecks
 
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/90/Rampages-GTAV-Rednecks.png/revision/latest?cb=20140330221349" alt="Rednecks" width="1200" height="675" loading="lazy">
 
+<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:Rampages-GTAV-Rednecks.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Jeu</dt><dd><span class="vval">GTA V</span></dd></div>

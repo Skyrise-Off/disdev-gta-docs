@@ -49,9 +49,9 @@ cards:
     icon: "building-store"
   - title: "Sellos discográficos"
     url: "/es/gta-v/companies/music.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/1/18/PirateMusic-GTAV-Logo.png/revision/latest?cb=20190925180316"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/7/79/AkanRecords-GTAV-Logo.png/revision/latest?cb=20150216044901"
     fit: "logo"
-    logo_w: 48
+    logo_w: 40
     text: "4 empresas"
     icon: "building-store"
   - title: "Internet"
@@ -126,16 +126,16 @@ cards:
     icon: "building-store"
   - title: "Cultura"
     url: "/es/gta-v/companies/culture.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/b/bf/FullMoonTheater-GTAV-Logo.png/revision/latest?cb=20150604035722"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/a/ac/CityOfDavisPublicLibrary-GTAV.jpg/revision/latest?cb=20210915220203"
     fit: "logo"
-    logo_w: 66
+    logo_w: 53
     text: "9 empresas"
     icon: "building-store"
   - title: "Entretenimiento"
     url: "/es/gta-v/companies/entertainment.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/3/35/HungDrawnAndQuarters-GTAVe-Logo.png/revision/latest?cb=20220222054056"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/3/30/CunnningStuntAcademy-GTAV.png/revision/latest?cb=20140705163700"
     fit: "logo"
-    logo_w: 56
+    logo_w: 46
     text: "7 empresas"
     icon: "building-store"
   - title: "Tiendas de ropa"
@@ -217,9 +217,9 @@ cards:
     icon: "building-store"
   - title: "Grandes almacenes"
     url: "/es/gta-v/companies/department-stores.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/6/66/Leopolds-GTAV-Logo.png/revision/latest?cb=20160625210606"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/6c/Brawls-GTAV-Logo.png/revision/latest?cb=20260211100819"
     fit: "logo"
-    logo_w: 85
+    logo_w: 72
     text: "7 empresas"
     icon: "building-store"
   - title: "Tiendas de descuento"
@@ -322,9 +322,9 @@ cards:
     icon: "building-store"
   - title: "Transporte público"
     url: "/es/gta-v/companies/public-transport.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/e/e6/DowntownCabCo-GTAV-Logo.png/revision/latest?cb=20150425195536"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/d/d8/DashoundBusCenter-GTAV-Logo.png/revision/latest?cb=20150505195405"
     fit: "logo"
-    logo_w: 69
+    logo_w: 56
     text: "3 empresas"
     icon: "building-store"
   - title: "Transporte de mercancías"

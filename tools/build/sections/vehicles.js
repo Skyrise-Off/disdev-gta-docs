@@ -1,6 +1,6 @@
 // Vehicles: section page, classes, catalogue (one page per class), brands (index, table, one page per brand).
 const { vehicles, brands, others, CLASSES, CLASS_SLUG, CLASS_PIC, FIVEM_VEHICLE, wikiUrl, fileUrl, esc, bySpawn, byName } = require('../lib/data.js');
-const { logoWidth, logoImg, row, vehicleCard } = require('../lib/html.js');
+const { logoWidth, logoImg, row, vehicleCard, wikiPictures } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 
 module.exports = function buildVehicles(lang, s) {
@@ -62,7 +62,7 @@ ${t.catalogue.classIntro(list.length, i)} ${t.catalogue.backLinks}
 ${cards.join('\n')}
 </div>
 
-${t.catalogue.sources} ${sourcesLine(t)}
+${t.catalogue.sources}${wikiPictures(list, t)} ${sourcesLine(t)}
 `);
   });
 
@@ -135,8 +135,8 @@ ${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''}
 ${vs.map(v => vehicleCard(v, t, L, { brands: '', catalogue: '../catalogue/' }, { nameHref: `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}` })).join('\n')}
 </div>`;
     const models = [
-      list.length ? `## ${Br.modelsHead}\n\n${Br.modelsIntro(list.length)}\n\n${Br.imagesLine}\n\n${grid(list)}` : '',
-      related.length ? `## ${Br.relatedHead}\n\n${Br.relatedIntro}${list.length ? '' : '\n\n' + Br.imagesLine}\n\n${grid(related)}` : '',
+      list.length ? `## ${Br.modelsHead}\n\n${Br.modelsIntro(list.length)}\n\n${Br.imagesLine}${wikiPictures([...list, ...related], t)}\n\n${grid(list)}` : '',
+      related.length ? `## ${Br.relatedHead}\n\n${Br.relatedIntro}${list.length ? '' : '\n\n' + Br.imagesLine + wikiPictures(related, t)}\n\n${grid(related)}` : '',
     ].filter(Boolean).join('\n\n');
     page(lang, `gta-v/vehicles/brands/${b.slug}.md`, { title: b.name, parent: T.brands, grand_parent: T.vehicles, nav_exclude: true }, `
 # ${b.name}

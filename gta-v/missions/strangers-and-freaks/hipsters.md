@@ -12,7 +12,9 @@ generated: true
 
 # Hipsters
 
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/7/7d/Rampages-GTAV-Hipsters.png/revision/latest?cb=20140401194625" alt="Hipsters" width="1200" height="675" loading="lazy">
 
+<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:Rampages-GTAV-Hipsters.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>

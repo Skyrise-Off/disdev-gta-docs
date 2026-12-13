@@ -13,7 +13,9 @@ generated: true
 
 # Vagos
 
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/93/Rampages-GTAV-Vagos.png/revision/latest?cb=20140401191822" alt="Vagos" width="1200" height="675" loading="lazy">
 
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:Rampages-GTAV-Vagos.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Jogo</dt><dd><span class="vval">GTA V</span></dd></div>

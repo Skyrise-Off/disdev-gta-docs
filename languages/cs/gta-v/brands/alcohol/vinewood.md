@@ -12,7 +12,9 @@ generated: true
 
 # Vinewood
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/94/Vinewood-GTAOe-RedZinfandelLogo.png/revision/latest?cb=20221222193817" alt="Logo Vinewood" style="--logo-w: 46%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Vinewood-GTAOe-RedZinfandelLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Druh</dt><dd><span class="vval">ALCOHOL</span></dd></div>
@@ -21,7 +23,7 @@ generated: true
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Stav</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Soubor loga</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Soubor loga</dt><dd><span class="vval"><code>Vinewood-GTAOe-RedZinfandelLogo.png</code></span></dd></div>
 </dl>
 
 ## Místa

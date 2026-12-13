@@ -16,7 +16,7 @@ module.exports = {
   kinds: { cars: 'autók', motorcycles: 'motorok', bicycles: 'kerékpárok', utility: 'haszonjárművek', boats: 'hajók', helicopters: 'helikopterek', planes: 'repülőgépek', trains: 'vonatok' },
   // Hungarian keeps the noun in the singular after a number ("65 márka"), so `many` is not used here.
   count: (n, one, many) => `${n} ${one}`,
-  words: { vehicle: 'jármű', vehicles: 'járművek', model: 'modell', models: 'modellek', weapon: 'fegyver', weapons: 'fegyverek', brand: 'Márka', manufacturer: 'Gyártó', noBrand: 'Nincs márka', unknownMaker: 'A wiki nem nevezi meg', noImage: 'Nincs kép', noModel: 'nincs ilyen jelzésű modell', consulted: 'Megtekintve:', sources: 'Források', notes: 'Megjegyzések', back: 'Vissza ide:' },
+  words: { vehicle: 'jármű', vehicles: 'járművek', model: 'modell', models: 'modellek', weapon: 'fegyver', weapons: 'fegyverek', brand: 'Márka', manufacturer: 'Gyártó', noBrand: 'Nincs márka', unknownMaker: 'A wiki nem nevezi meg', noImage: 'Nincs kép', noModel: 'nincs ilyen jelzésű modell', consulted: 'Megtekintve:', sources: 'Források', notes: 'Megjegyzések', back: 'Vissza ide:', wikiPictures: 'A FiveM-dokumentációból hiányzó képek: [GTA Wiki](https://gta.fandom.com/) (Rockstar Games).' },
   home: {
     intro: 'Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve: játékadatok, kódnevek, hashek és koordináták, minden adat forrással.',
     notice: '**Nem hivatalos.** Ez az oldal nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és azok nem hagyták jóvá vagy támogatják. A Grand Theft Auto, a GTA V, a GTA Online és az említett nevek tulajdonosaikéi.',

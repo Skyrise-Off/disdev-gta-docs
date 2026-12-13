@@ -12,7 +12,9 @@ generated: true
 
 # Sludgie
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/59/Sludgie-GTAV-AltLogo.svg/revision/latest?cb=20200426105408" alt="Logo Sludgie" style="--logo-w: 57%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Sludgie-GTAV-AltLogo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Tipo</dt><dd><span class="vval">—</span></dd></div>
@@ -21,7 +23,7 @@ generated: true
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Símbolo bursátil</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Estado</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Archivo del logo</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Archivo del logo</dt><dd><span class="vval"><code>Sludgie-GTAV-AltLogo.svg</code></span></dd></div>
 </dl>
 
 ## Lugares

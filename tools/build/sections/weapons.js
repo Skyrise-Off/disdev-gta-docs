@@ -1,7 +1,7 @@
 // Weapons: section page, one page per category and per weapon (components, tints), all components, manufacturers.
 const fs = require('fs'), path = require('path');
-const { ROOT, COMPONENTS, brands, others, weapons, makers, WEAPON_CATS, wikiUrl, esc, dlcLabel, makerOf, weaponCat } = require('../lib/data.js');
-const { logoWidth, logoImg, joaat, copyBtn, row, codeRow, picture, cardName, subtitle, COMP_TYPES, compType, compAnchor, compIndex, swatch } = require('../lib/html.js');
+const { ROOT, COMPONENTS, brands, others, weapons, makers, WEAPON_CATS, wikiUrl, fileUrl, esc, dlcLabel, makerOf, weaponCat } = require('../lib/data.js');
+const { logoWidth, logoImg, joaat, copyBtn, row, codeRow, picture, cardName, subtitle, COMP_TYPES, compType, compAnchor, compIndex, swatch, wikiPictures } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 
 module.exports = function buildWeapons(lang, s) {
@@ -50,7 +50,7 @@ ${W.catIntro(list.length)} ${W.backLinks}
 ${cards.join('\n')}
 </div>
 
-${W.sources} ${sourcesLine(t)}
+${W.sources}${wikiPictures(list, t)} ${sourcesLine(t)}
 `);
   });
   // one page per weapon: facts, components by type, tints (not in the menu, reached from the cards)
@@ -88,7 +88,7 @@ ${row('Group', `<a href="../${cat}.html#${weaponAnchor(w)}">${esc(w.group)}</a>`
 ${row(t.words.manufacturer, m ? `<a href="../manufacturers/${m.slug}.html">${esc(m.name)}</a>` : t.words.unknownMaker)}
 </dl>
 </div>
-
+${w.imgFile ? `\n<small>${L.lbImage}: [GTA Wiki](${fileUrl(w.imgFile)}) (Rockstar Games)</small>\n` : ''}
 ${L.weaponIntro}
 
 ## ${L.components} (${d.components.length})

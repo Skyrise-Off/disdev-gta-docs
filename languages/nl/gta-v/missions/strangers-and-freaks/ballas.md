@@ -13,7 +13,9 @@ generated: true
 
 # Ballas
 
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/9e/Rampages-GTAV-Ballas.png/revision/latest?cb=20140401192422" alt="Ballas" width="1200" height="675" loading="lazy">
 
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:Rampages-GTAV-Ballas.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>

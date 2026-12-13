@@ -5,6 +5,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.1.1] - 2026-12-13
+
+### Fixed
+- Missing pictures found on the GTA Wiki (linked, never stored; file page credited) for the entries that showed « No image » or no logo: the five Expanded & Enhanced vehicles (Arbiter GT, Astron Custom, Cyclone II, Weaponized Ignus, S95), the Fire Extinguisher and the Metal Detector, 106 ped models of named characters (GTA Online portraits: Lamar Davis, Lester Crest, Gustavo Mota, Sessanta, Dax, Avi Schwartzman…), 56 companies, 7 product brands and the five Rampages of Strangers and Freaks.
+- Placeholders left: 143 ped models (ambient, scenario, gang, animal variants and minor characters with no picture of their own on the FiveM documentation or the GTA Wiki), 5 companies and 3 product brands whose wiki page has no usable picture (none, a video only, or an unrelated screenshot).
+
+### Changed
+- `vehicles.json` and `peds.json`: optional `imageUrl` and `imageFile` (GTA Wiki) when `image` is false; `weapons.json`: `imgFile` when `img` comes from the GTA Wiki. Pages that show such a picture say so next to their sources, and weapon pages credit the file under the picture.
+
 ## [2.1.0] - 2026-12-13
 
 ### Added
@@ -79,7 +88,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.0.1...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.0.1...v2.1.0
 [2.0.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v1.0.1...v2.0.0
 [1.0.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v1.0.0...v1.0.1
