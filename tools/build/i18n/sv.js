@@ -10,8 +10,7 @@ module.exports = {
   },
   titles: {
     home: 'Start', gtav: 'GTA V', vehicles: 'Fordon', catalogue: 'Fordonskatalog', brands: 'Fordonsmärken', brandsTable: 'Märkestabell',
-    classes: 'Fordonsklasser', weapons: 'Vapen', manufacturers: 'Vapentillverkare', places: 'Platser', characters: 'Karaktärer',
-    companies: 'Företag och varumärken', missions: 'Uppdrag och kupper', natives: 'Natives och data',
+    classes: 'Fordonsklasser', weapons: 'Vapen', manufacturers: 'Vapentillverkare', natives: 'Natives och data',
   },
   weaponCats: { melee: 'Närstrid', pistols: 'Pistoler', smgs: 'Kulsprutepistoler', 'assault-rifles': 'Automatkarbiner', shotguns: 'Hagelgevär', 'sniper-rifles': 'Prickskyttegevär', 'machine-guns': 'Kulsprutor', heavy: 'Tunga vapen', thrown: 'Kastvapen', misc: 'Övrigt' },
   kinds: { cars: 'bilar', motorcycles: 'motorcyklar', bicycles: 'cyklar', utility: 'nyttofordon', boats: 'båtar', helicopters: 'helikoptrar', planes: 'flygplan', trains: 'tåg' },
@@ -25,7 +24,7 @@ module.exports = {
     contribute: 'Vill du lägga till något? Se [hur man lägger till en sida](https://github.com/Skyrise-Off/gta-docs#add-a-page) på GitHub.',
     gtavText: 'GTA V och GTA Online',
   },
-  gtav: { intro: 'Välj en kategori.', cards: { vehicles: 'Katalog, märken, klasser', places: 'Platser, interiörer, koordinater', weapons: 'Vapen och deras tillverkare', characters: 'Karaktärer och peds', companies: 'Fiktiva varumärken utöver fordon', missions: 'Uppdrag, kupper, aktiviteter', natives: 'Natives och listor med speldata' } },
+  gtav: { intro: 'Välj en kategori.', cards: { vehicles: 'Katalog, märken, klasser', weapons: 'Vapen och deras tillverkare', natives: 'Natives och listor med speldata' } },
   vehicles: { catalogueText: n => `Alla ${n} fordon med bild`, brandsText: n => `${n} ${n === 1 ? 'märke' : 'märken'}, en sida var`, classesText: n => `Spelets ${n} ${n === 1 ? 'klass' : 'klasser'}` },
   classes: {
     intro: 'Nummer som returneras av native-funktionen `GET_VEHICLE_CLASS`. Varje klass öppnar sin katalogsida. Antalen kommer från spelets fordonslista.',
@@ -87,12 +86,7 @@ module.exports = {
     manTitle: name => `${name} (vapen)`,
   },
   stubs: {
-    places: 'Platser på kartan, interiörer, koordinater som är användbara för skript.',
-    characters: 'Karaktärer från storyn, peds och ped-modeller.',
-    companies: 'Fiktiva varumärken och företag utöver fordon: drycker, butiker, banker, medier… Fordonsmärken finns under [Fordonsmärken](../vehicles/brands/index.md).',
-    missions: 'Storyuppdrag, kupper och aktiviteter i GTA Online. En bra startpunkt: [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) och [Heists](https://gta.fandom.com/wiki/Heists) på GTA Wiki.',
     natives: 'Offentliga tekniska källor om GTA V (natives, modellistor, animationer, ljud…).',
-    todo: 'Fylls på efter hand.',
     nativesCols: ['Källa', 'Innehåll'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'GTA- och CFX-natives'],

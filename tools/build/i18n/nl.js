@@ -10,8 +10,7 @@ module.exports = {
   },
   titles: {
     home: 'Home', gtav: 'GTA V', vehicles: 'Voertuigen', catalogue: 'Voertuigcatalogus', brands: 'Voertuigmerken', brandsTable: 'Merkentabel',
-    classes: 'Voertuigklassen', weapons: 'Wapens', manufacturers: 'Wapenfabrikanten', places: 'Locaties', characters: 'Personages',
-    companies: 'Bedrijven en merken', missions: 'Missies en overvallen', natives: 'Natives en gegevens',
+    classes: 'Voertuigklassen', weapons: 'Wapens', manufacturers: 'Wapenfabrikanten', natives: 'Natives en gegevens',
   },
   weaponCats: { melee: 'Slagwapens', pistols: 'Pistolen', smgs: 'Machinepistolen', 'assault-rifles': 'Aanvalsgeweren', shotguns: 'Shotguns', 'sniper-rifles': 'Sluipschuttersgeweren', 'machine-guns': 'Machinegeweren', heavy: 'Zware wapens', thrown: 'Werpwapens', misc: 'Overig' },
   kinds: { cars: 'auto’s', motorcycles: 'motoren', bicycles: 'fietsen', utility: 'bedrijfsvoertuigen', boats: 'boten', helicopters: 'helikopters', planes: 'vliegtuigen', trains: 'treinen' },
@@ -25,7 +24,7 @@ module.exports = {
     contribute: 'Iets toevoegen? Zie [hoe je een pagina toevoegt](https://github.com/Skyrise-Off/gta-docs#add-a-page) op GitHub.',
     gtavText: 'GTA V en GTA Online',
   },
-  gtav: { intro: 'Kies een categorie.', cards: { vehicles: 'Catalogus, merken, klassen', places: 'Locaties, interieurs, coördinaten', weapons: 'Wapens en hun fabrikanten', characters: 'Personages en peds', companies: 'Fictieve merken naast voertuigen', missions: 'Missies, overvallen, activiteiten', natives: 'Natives en gegevenslijsten van de game' } },
+  gtav: { intro: 'Kies een categorie.', cards: { vehicles: 'Catalogus, merken, klassen', weapons: 'Wapens en hun fabrikanten', natives: 'Natives en gegevenslijsten van de game' } },
   vehicles: { catalogueText: n => `Alle ${n} voertuigen met afbeelding`, brandsText: n => `${n} merken, elk een eigen pagina`, classesText: n => `De ${n} klassen van de game` },
   classes: {
     intro: 'Nummers die de native `GET_VEHICLE_CLASS` teruggeeft. Elke klasse opent haar cataloguspagina. De aantallen komen uit de voertuiglijst van de game.',
@@ -87,12 +86,7 @@ module.exports = {
     manTitle: name => `${name} (wapens)`,
   },
   stubs: {
-    places: 'Locaties op de kaart, interieurs, handige coördinaten voor scripts.',
-    characters: 'Verhaalpersonages, peds en pedmodellen.',
-    companies: 'Fictieve merken en bedrijven naast voertuigen: drankjes, winkels, banken, media… Voertuigmerken staan bij [Voertuigmerken](../vehicles/brands/index.md).',
-    missions: 'Verhaalmissies, overvallen en activiteiten in GTA Online. Een goed beginpunt: [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) en [Heists](https://gta.fandom.com/wiki/Heists) op de GTA Wiki.',
     natives: 'Openbare technische bronnen over GTA V (natives, modellenlijsten, animaties, geluiden…).',
-    todo: 'Wordt gaandeweg aangevuld.',
     nativesCols: ['Bron', 'Inhoud'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'GTA- en CFX-natives'],

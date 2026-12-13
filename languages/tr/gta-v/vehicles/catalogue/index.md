@@ -160,4 +160,15 @@ Oyunun 921 aracının tamamı, her sınıf için bir sayfa. Her araçta resmi, g
 
 Markası olmayan 156 araç, kendi sınıflarında “Markasız” etiketiyle yer alır. Bir araca doğrudan bağlantı: `<class>.md#<model name>`.
 
+## Bagaj bilgileri
+
+- **Bagaj**: bagajın yeri (önde, arkada, önde ve arkada, yok). Hiçbir kaynak doğrulamıyorsa «Bilinmiyor»: asla tahmin etmeyiz.
+- **Birini saklamak**: bagajın bir kişinin gerçekçi biçimde saklanacağı kadar büyük olup olmadığı.
+- **Kaynaklar**: oyun içi gözlem; oyun verilerindeki `FLAG_BOOT_IN_FRONT` ve `FLAG_FRONT_BOOT` (bagaj önde) ile `FLAG_NO_BOOT` (arkada bagaj yok, yalnızca otomobiller) bayrakları; araç türü (motosiklet ve bisikletlerde bagaj yoktur; uçak, tekne, tren ve römorklar kapsam dışıdır).
+- [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) veri dosyası her araca betikler için bir `trunk` alanı verir: `location`, `front`, `rear`, `engine`, `person` (`null` = bilinmiyor), modelin açılan kapakları (`lids`: `bonnet`, `boot`, `boot2` kemikleri), bagaj bayrakları ve kaynaklar.
+
+## Yalnızca Expanded & Enhanced
+
+Bu araçlar yalnızca GTA V Expanded & Enhanced Edition’da var. Oyun verilerinde bulunurlar (DLC paketi `mpg9ec`) ama game build ne olursa olsun FiveM Legacy sunucusunda çıkmazlar (build 3889’da denendi): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Kaynaklar: oyunun araç listesi; görünen adlar, hash’ler, DLC’ler ve resimler [FiveM belgelerinden](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Erişim tarihi: 2026-12-12.

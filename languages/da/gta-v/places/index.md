@@ -2,6 +2,19 @@
 title: "Steder"
 parent: "GTA V"
 nav_order: 2
+has_children: true
+has_toc: false
+cards:
+  - title: "Zoner"
+    url: "/da/gta-v/places/zones.html"
+    image: "/assets/images/cards/places.webp"
+    text: "Kortets 97 zoner og deres navne"
+    icon: "world"
+  - title: "Interiører"
+    url: "/da/gta-v/places/interiors.html"
+    image: "/assets/images/cards/places.webp"
+    text: "385 interiører med position"
+    icon: "home"
 permalink: "/da/gta-v/places/"
 icon: "map-pin"
 lang: "da"
@@ -12,6 +25,6 @@ generated: true
 
 # Steder
 
-Steder på kortet, interiører, koordinater nyttige til scripts.
+Kortzoner og interiører i GTA V, med koordinater til scripts.
 
-Udfyldes løbende.
+{% include cards.html items=page.cards %}

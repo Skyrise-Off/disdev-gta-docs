@@ -160,4 +160,15 @@ Tutti i 921 veicoli del gioco, una pagina per classe. Ogni veicolo mostra immagi
 
 I 156 veicoli senza marca si trovano nella loro classe con la dicitura «Senza marca». Link diretto a un veicolo: `<class>.md#<model name>`.
 
+## Dati del bagagliaio
+
+- **Bagagliaio**: dove si trova il bagagliaio (anteriore, posteriore, anteriore e posteriore, nessuno). «Sconosciuto» quando nessuna fonte lo conferma: non tiriamo mai a indovinare.
+- **Nascondere qualcuno**: se il bagagliaio è abbastanza grande perché una persona ci si nasconda in modo realistico.
+- **Fonti**: osservazione nel gioco; i flag `FLAG_BOOT_IN_FRONT` e `FLAG_FRONT_BOOT` (bagagliaio anteriore) e `FLAG_NO_BOOT` (niente bagagliaio posteriore, solo auto) dei dati del gioco; il tipo di veicolo (moto e bici non hanno bagagliaio; aerei, barche, treni e rimorchi non sono interessati).
+- Il file di dati [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) dà a ogni veicolo un campo `trunk` per gli script: `location`, `front`, `rear`, `engine`, `person` (`null` = sconosciuto), le aperture del modello (`lids`: bone `bonnet`, `boot`, `boot2`), i flag del bagagliaio e le fonti.
+
+## Solo Expanded & Enhanced
+
+Questi veicoli esistono solo in GTA V Expanded & Enhanced Edition. Sono nei dati del gioco (pacchetto DLC `mpg9ec`) ma non compaiono su un server FiveM Legacy, qualunque sia il game build (verificato con il build 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Fonti: lista dei veicoli del gioco; nomi visualizzati, hash, DLC e immagini dalla [documentazione FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Consultato il 2026-12-12.

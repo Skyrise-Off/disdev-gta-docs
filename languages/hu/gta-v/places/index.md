@@ -2,6 +2,19 @@
 title: "Helyszínek"
 parent: "GTA V"
 nav_order: 2
+has_children: true
+has_toc: false
+cards:
+  - title: "Zónák"
+    url: "/hu/gta-v/places/zones.html"
+    image: "/assets/images/cards/places.webp"
+    text: "A térkép 97 zónája és nevük"
+    icon: "world"
+  - title: "Belső terek"
+    url: "/hu/gta-v/places/interiors.html"
+    image: "/assets/images/cards/places.webp"
+    text: "385 belső tér a pozíciójával"
+    icon: "home"
 permalink: "/hu/gta-v/places/"
 icon: "map-pin"
 lang: "hu"
@@ -12,6 +25,6 @@ generated: true
 
 # Helyszínek
 
-A térkép helyszínei, belső terek, scriptekhez hasznos koordináták.
+A GTA V térképzónái és belső terei, koordinátákkal szkriptekhez.
 
-Menet közben bővül.
+{% include cards.html items=page.cards %}

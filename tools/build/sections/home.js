@@ -1,10 +1,10 @@
-// Home page, GTA V page, section stubs and the natives page.
-const { vehicles, weapons, GTAV_LOGO, ART } = require('../lib/data.js');
+// Home page, GTA V page and the natives page.
+const { vehicles, weapons, brands, GTAV_LOGO, ART } = require('../lib/data.js');
 const { logoWidth } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
 
 module.exports = function buildHome(lang, s) {
-  const { t, HX, T, n } = s;
+  const { t, S, HX, T, n } = s;
   page(lang, 'index.md', { title: T.home, nav_order: 1, permalink: link(lang, '/'), cards: [{ title: 'GTA V', url: link(lang, '/gta-v/'), image: GTAV_LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(674 / 515), text: t.home.gtavText }] }, `
 # GTA Docs
 
@@ -25,12 +25,13 @@ ${t.home.contribute}
   const C = t.gtav.cards;
   page(lang, 'gta-v/index.md', { title: T.gtav, nav_order: 2, has_children: true, has_toc: false, cards: [
     { title: T.vehicles, url: link(lang, '/gta-v/vehicles/'), image: ART('vehicles'), text: C.vehicles, badge: n('vehicle', vehicles.length) },
-    { title: T.places, url: link(lang, '/gta-v/places/'), image: ART('places'), text: C.places },
+    { title: S.titles.places, url: link(lang, '/gta-v/places/'), image: ART('places'), text: S.cards.places },
     { title: T.weapons, url: link(lang, '/gta-v/weapons/'), image: ART('weapons'), text: C.weapons, badge: n('weapon', weapons.length) },
-    { title: T.characters, url: link(lang, '/gta-v/characters/'), image: ART('characters'), text: C.characters },
-    { title: T.companies, url: link(lang, '/gta-v/companies-and-brands/'), image: ART('companies'), text: C.companies },
+    { title: S.titles.characters, url: link(lang, '/gta-v/characters/'), image: ART('characters'), text: S.cards.characters },
+    { title: S.titles.companies, url: link(lang, '/gta-v/companies/'), image: ART('companies'), text: S.cards.companies },
+    { title: S.titles.brands, url: link(lang, '/gta-v/brands/'), image: brands.find(b => b.slug === 'pegassi').logo, fit: 'logo', logo_w: logoWidth(brands.find(b => b.slug === 'pegassi').logoRatio), text: S.cards.brands },
     { title: HX.title, url: link(lang, '/gta-v/heists/'), image: ART('heists'), text: HX.cardText },
-    { title: HX.missionsTitle, url: link(lang, '/gta-v/missions/'), image: ART('missions'), text: HX.missionsCard },
+    { title: S.titles.missions, url: link(lang, '/gta-v/missions/'), image: ART('missions'), text: HX.missionsCard },
     { title: T.natives, url: link(lang, '/gta-v/natives-and-data/'), image: ART('natives'), text: C.natives },
   ] }, `
 # ${T.gtav}
@@ -42,9 +43,6 @@ ${t.gtav.intro}
 {% include cards.html items=page.cards %}
 `);
 
-  const stubs = [['places', T.places, 2], ['characters', T.characters, 4], ['companies-and-brands', T.companies, 5], ['missions', HX.missionsTitle, 7]];
-  const stubText = { places: t.stubs.places, characters: t.stubs.characters, 'companies-and-brands': t.stubs.companies, missions: HX.missionsText };
-  for (const [slug, title, order] of stubs) page(lang, `gta-v/${slug}/index.md`, { title, parent: T.gtav, nav_order: order }, `# ${title}\n\n${stubText[slug]}\n\n${t.stubs.todo}`);
   page(lang, 'gta-v/natives-and-data/index.md', { title: T.natives, parent: T.gtav, nav_order: 8 }, `
 # ${T.natives}
 

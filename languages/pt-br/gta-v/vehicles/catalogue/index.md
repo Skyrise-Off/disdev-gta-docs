@@ -160,4 +160,15 @@ Todos os 921 veículos do jogo, uma página por classe. Cada veículo mostra ima
 
 Os 156 veículos sem marca estão na sua classe com a indicação “Sem marca”. Link direto para um veículo: `<class>.md#<model name>`.
 
+## Dados do porta-malas
+
+- **Porta-malas**: onde fica o porta-malas (frente, traseira, frente e traseira, nenhum). «Desconhecido» quando nenhuma fonte confirma: nunca adivinhamos.
+- **Esconder alguém**: se o porta-malas é grande o bastante para uma pessoa se esconder nele de forma realista.
+- **Fontes**: observação no jogo; as flags `FLAG_BOOT_IN_FRONT` e `FLAG_FRONT_BOOT` (porta-malas na frente) e `FLAG_NO_BOOT` (sem porta-malas atrás, só carros) dos dados do jogo; o tipo de veículo (motos e bicicletas não têm porta-malas; aviões, barcos, trens e reboques não se aplicam).
+- O arquivo de dados [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) dá a cada veículo um campo `trunk` para scripts: `location`, `front`, `rear`, `engine`, `person` (`null` = desconhecido), as tampas do modelo (`lids`: bones `bonnet`, `boot`, `boot2`), as flags de porta-malas e as fontes.
+
+## Só Expanded & Enhanced
+
+Estes veículos só existem no GTA V Expanded & Enhanced Edition. Estão nos dados do jogo (pacote DLC `mpg9ec`), mas não aparecem num servidor FiveM Legacy, seja qual for o game build (verificado no build 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Fontes: lista de veículos do jogo; nomes exibidos, hashes, DLC e imagens da [documentação do FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Consultado em 2026-12-12.

@@ -181,7 +181,7 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 // Sidebar: no expander arrow on a section whose children are all reached through cards (nav_exclude).
 .site-nav .nav-list-item:not(:has(> .nav-list > .nav-list-item)) > .nav-list-expander { display: none; }
 
-// ---- Header tools (shared): theme switch, language menu, GitHub and Discord ----
+// ---- Header tools (shared): theme switch, language menu, GitHub, Discord and Patreon ----
 .head-tools { display: flex; align-items: center; gap: 8px; margin-left: auto; padding-right: 1rem; }
 .theme-toggle { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 34px; height: 34px; padding: 0; border: 1px solid $dd-edge-strong; border-radius: 50%; background: transparent; color: $link-color; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .theme-toggle:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
@@ -191,10 +191,18 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 // GitHub and Discord marks: unmodified, in their black or white version, next to their names, linking to them only.
 .dd-mark { color: if($dd-light, #000000, #ffffff); }
 .head-link:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+// Patreon: the one filled button, in a premium orange; white Patreon mark and text (the colours its brand guidelines allow).
+.head-link--patreon { padding: 0 12px; border-radius: 999px; background: linear-gradient(135deg, #ff9a3c 0%, #f96854 100%); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.25); color: #ffffff; font-weight: 600; }
+.head-link--patreon .dd-mark { color: #ffffff; }
 @media (hover: hover) {
   .theme-toggle:hover { border-color: $link-color; }
   .head-link:hover { background: $dd-soft; text-decoration: none; }
+  .head-link--patreon:hover { background: linear-gradient(135deg, #ffa955 0%, #fa7a68 100%); color: #ffffff; }
 }
+
+// ---- Long lists of names in columns (companies, brands) ----
+.dd-cols { columns: 15rem auto; column-gap: 2rem; padding-left: 1.1rem; }
+.dd-cols li { break-inside: avoid; margin: 0 0 0.2rem; }
 
 // ---- Footer and the floating back-to-top button (shared) ----
 .foot-links { display: flex; flex-wrap: wrap; gap: 16px; }

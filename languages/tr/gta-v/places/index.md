@@ -2,6 +2,19 @@
 title: "Yerler"
 parent: "GTA V"
 nav_order: 2
+has_children: true
+has_toc: false
+cards:
+  - title: "Bölgeler"
+    url: "/tr/gta-v/places/zones.html"
+    image: "/assets/images/cards/places.webp"
+    text: "97 harita bölgesi ve adları"
+    icon: "world"
+  - title: "İç mekânlar"
+    url: "/tr/gta-v/places/interiors.html"
+    image: "/assets/images/cards/places.webp"
+    text: "Konumlarıyla 385 iç mekân"
+    icon: "home"
 permalink: "/tr/gta-v/places/"
 icon: "map-pin"
 lang: "tr"
@@ -12,6 +25,6 @@ generated: true
 
 # Yerler
 
-Haritadaki yerler, iç mekânlar, scriptler için yararlı koordinatlar.
+GTA V harita bölgeleri ve iç mekânları, betikler için koordinatlarıyla.
 
-İlerledikçe doldurulacak.
+{% include cards.html items=page.cards %}

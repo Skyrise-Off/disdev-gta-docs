@@ -1,0 +1,8874 @@
+[
+ {
+  "model": "a_c_boar",
+  "hash": 3462393972,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Boar",
+  "image": true
+ },
+ {
+  "model": "a_c_boar_02",
+  "hash": 2334752500,
+  "type": "Animal",
+  "dlc": "patch2025_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_c_cat_01",
+  "hash": 1462895032,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Cat",
+  "image": true
+ },
+ {
+  "model": "a_c_cat_02",
+  "hash": 1783670773,
+  "type": "Animal",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_chickenhawk",
+  "hash": 2864127842,
+  "type": "Animal",
+  "dlc": "patchday3ng",
+  "name": "Chicken Hawk",
+  "image": true
+ },
+ {
+  "model": "a_c_chimp",
+  "hash": 2825402133,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_chimp_02",
+  "hash": 2114741418,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_c_chop",
+  "hash": 351016938,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_chop_02",
+  "hash": 1039404993,
+  "type": "Animal",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_c_cormorant",
+  "hash": 1457690978,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Cormorant",
+  "image": true
+ },
+ {
+  "model": "a_c_cow",
+  "hash": 4244282910,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Cow",
+  "image": true
+ },
+ {
+  "model": "a_c_coyote",
+  "hash": 1682622302,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Coyote",
+  "image": true
+ },
+ {
+  "model": "a_c_coyote_02",
+  "hash": 734582471,
+  "type": "Animal",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_c_crow",
+  "hash": 402729631,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Crow",
+  "image": true
+ },
+ {
+  "model": "a_c_deer",
+  "hash": 3630914197,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Deer",
+  "image": true
+ },
+ {
+  "model": "a_c_deer_02",
+  "hash": 2857068496,
+  "type": "Animal",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_c_dolphin",
+  "hash": 2344268885,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_fish",
+  "hash": 802685111,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_hen",
+  "hash": 1794449327,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Hen",
+  "image": true
+ },
+ {
+  "model": "a_c_humpback",
+  "hash": 1193010354,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_husky",
+  "hash": 1318032802,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Husky",
+  "image": true
+ },
+ {
+  "model": "a_c_killerwhale",
+  "hash": 2374682809,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_mtlion",
+  "hash": 307287994,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Mountain Lion",
+  "image": true
+ },
+ {
+  "model": "a_c_mtlion_02",
+  "hash": 2368442193,
+  "type": "Animal",
+  "dlc": "patch2025_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_c_panther",
+  "hash": 3877461608,
+  "type": "Animal",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_c_pig",
+  "hash": 2971380566,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Pig",
+  "image": true
+ },
+ {
+  "model": "a_c_pigeon",
+  "hash": 111281960,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Pigeon",
+  "image": true
+ },
+ {
+  "model": "a_c_poodle",
+  "hash": 1125994524,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Poodle",
+  "image": true
+ },
+ {
+  "model": "a_c_pug",
+  "hash": 1832265812,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Pug",
+  "image": true
+ },
+ {
+  "model": "a_c_pug_02",
+  "hash": 1072872081,
+  "type": "Animal",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_c_rabbit_01",
+  "hash": 3753204865,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Rabbit",
+  "image": true
+ },
+ {
+  "model": "a_c_rabbit_02",
+  "hash": 1553815115,
+  "type": "Animal",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_c_rat",
+  "hash": 3283429734,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_retriever",
+  "hash": 882848737,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Retriever",
+  "image": true
+ },
+ {
+  "model": "a_c_rhesus",
+  "hash": 3268439891,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_rottweiler",
+  "hash": 2506301981,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Rottweiler",
+  "image": true
+ },
+ {
+  "model": "a_c_rottweiler_02",
+  "hash": 2876594017,
+  "type": "Animal",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_seagull",
+  "hash": 3549666813,
+  "type": "Animal",
+  "dlc": "mppatchesng",
+  "name": "Seagull",
+  "image": true
+ },
+ {
+  "model": "a_c_sharkhammer",
+  "hash": 1015224100,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_sharktiger",
+  "hash": 113504370,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_shepherd",
+  "hash": 1126154828,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Shepherd",
+  "image": true
+ },
+ {
+  "model": "a_c_stingray",
+  "hash": 2705875277,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_c_westy",
+  "hash": 2910340283,
+  "type": "Animal",
+  "dlc": "basegame",
+  "name": "Westy",
+  "image": true
+ },
+ {
+  "model": "a_f_m_beach_01",
+  "hash": 808859815,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "On the Promenade",
+  "image": true
+ },
+ {
+  "model": "a_f_m_bevhills_01",
+  "hash": 3188223741,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Business Casual",
+  "image": true
+ },
+ {
+  "model": "a_f_m_bevhills_02",
+  "hash": 2688103263,
+  "type": "CIVFEMALE",
+  "dlc": "patchday4ng",
+  "name": "Suited",
+  "image": true
+ },
+ {
+  "model": "a_f_m_bodybuild_01",
+  "hash": 1004114196,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Muscle Sands",
+  "image": true
+ },
+ {
+  "model": "a_f_m_business_02",
+  "hash": 532905404,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Office Drone",
+  "image": true
+ },
+ {
+  "model": "a_f_m_downtown_01",
+  "hash": 1699403886,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_m_eastsa_01",
+  "hash": 2638072698,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_m_eastsa_02",
+  "hash": 1674107025,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Relaxed",
+  "image": true
+ },
+ {
+  "model": "a_f_m_fatbla_01",
+  "hash": 4206136267,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Vibrant",
+  "image": true
+ },
+ {
+  "model": "a_f_m_fatcult_01",
+  "hash": 3050275044,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Altruist",
+  "image": true
+ },
+ {
+  "model": "a_f_m_fatwhite_01",
+  "hash": 951767867,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Casual",
+  "image": true
+ },
+ {
+  "model": "a_f_m_genbiker_01",
+  "hash": 1956335717,
+  "type": "CIVFEMALE",
+  "dlc": "mpsum2",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_f_m_genstreet_01",
+  "hash": 1261149561,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_f_m_ktown_01",
+  "hash": 1388848350,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_m_ktown_02",
+  "hash": 1090617681,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_m_prolhost_01",
+  "hash": 379310561,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_m_salton_01",
+  "hash": 3725461865,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Sandy Shores",
+  "image": true
+ },
+ {
+  "model": "a_f_m_skidrow_01",
+  "hash": 2962707003,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Halfway House",
+  "image": true
+ },
+ {
+  "model": "a_f_m_soucent_01",
+  "hash": 1951946145,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_m_soucent_02",
+  "hash": 4079145784,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_m_soucentmc_01",
+  "hash": 3454621138,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_m_tourist_01",
+  "hash": 1347814329,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_m_tramp_01",
+  "hash": 1224306523,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Homeless",
+  "image": true
+ },
+ {
+  "model": "a_f_m_trampbeac_01",
+  "hash": 2359345766,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Mission Row",
+  "image": true
+ },
+ {
+  "model": "a_f_o_genstreet_01",
+  "hash": 1640504453,
+  "type": "CIVFEMALE",
+  "dlc": "patchday21ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_o_indian_01",
+  "hash": 3134700416,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_o_ktown_01",
+  "hash": 1204772502,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_o_salton_01",
+  "hash": 3439295882,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_o_soucent_01",
+  "hash": 1039800368,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_o_soucent_02",
+  "hash": 2775443222,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_beach_01",
+  "hash": 3349113128,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Boardwalker",
+  "image": true
+ },
+ {
+  "model": "a_f_y_beach_02",
+  "hash": 3105934379,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_f_y_bevhills_01",
+  "hash": 1146800212,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Groupie",
+  "image": true
+ },
+ {
+  "model": "a_f_y_bevhills_02",
+  "hash": 1546450936,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Art Student",
+  "image": true
+ },
+ {
+  "model": "a_f_y_bevhills_03",
+  "hash": 549978415,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Trendsetter",
+  "image": true
+ },
+ {
+  "model": "a_f_y_bevhills_04",
+  "hash": 920595805,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Shopaholic",
+  "image": true
+ },
+ {
+  "model": "a_f_y_bevhills_05",
+  "hash": 2464671085,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_f_y_business_01",
+  "hash": 664399832,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Legal Team",
+  "image": true
+ },
+ {
+  "model": "a_f_y_business_02",
+  "hash": 826475330,
+  "type": "CIVFEMALE",
+  "dlc": "patchday4ng",
+  "name": "Real Estate",
+  "image": true
+ },
+ {
+  "model": "a_f_y_business_03",
+  "hash": 2928082356,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Office Cool",
+  "image": true
+ },
+ {
+  "model": "a_f_y_business_04",
+  "hash": 3083210802,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Business Casual",
+  "image": true
+ },
+ {
+  "model": "a_f_y_carclub_01",
+  "hash": 4245210443,
+  "type": "CIVFEMALE",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_f_y_carclub_02",
+  "hash": 238774192,
+  "type": "CIVFEMALE",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_f_y_clubcust_01",
+  "hash": 1744231373,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_clubcust_02",
+  "hash": 357447289,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_clubcust_03",
+  "hash": 10751269,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_clubcust_04",
+  "hash": 786557344,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_f_y_eastsa_01",
+  "hash": 4121954205,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Sporty",
+  "image": true
+ },
+ {
+  "model": "a_f_y_eastsa_02",
+  "hash": 70821038,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Student",
+  "image": true
+ },
+ {
+  "model": "a_f_y_eastsa_03",
+  "hash": 1371553700,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Azteca",
+  "image": true
+ },
+ {
+  "model": "a_f_y_epsilon_01",
+  "hash": 1755064960,
+  "type": "CIVFEMALE",
+  "dlc": "patchday6ng",
+  "name": "Epsilonist",
+  "image": true
+ },
+ {
+  "model": "a_f_y_femaleagent",
+  "hash": 1348537411,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_fitness_01",
+  "hash": 1165780219,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_fitness_02",
+  "hash": 331645324,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_gencaspat_01",
+  "hash": 2434503858,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_genhot_01",
+  "hash": 793439294,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "ULSA",
+  "image": true
+ },
+ {
+  "model": "a_f_y_golfer_01",
+  "hash": 2111372120,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Golfer",
+  "image": true
+ },
+ {
+  "model": "a_f_y_hiker_01",
+  "hash": 813893651,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_hippie_01",
+  "hash": 343259175,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_hipster_01",
+  "hash": 2185745201,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Country",
+  "image": true
+ },
+ {
+  "model": "a_f_y_hipster_02",
+  "hash": 2549481101,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Fashion",
+  "image": true
+ },
+ {
+  "model": "a_f_y_hipster_03",
+  "hash": 2780469782,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Hipster",
+  "image": true
+ },
+ {
+  "model": "a_f_y_hipster_04",
+  "hash": 429425116,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Media Type",
+  "image": true
+ },
+ {
+  "model": "a_f_y_indian_01",
+  "hash": 153984193,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Youthful",
+  "image": true
+ },
+ {
+  "model": "a_f_y_juggalo_01",
+  "hash": 3675473203,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_runner_01",
+  "hash": 3343476521,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Runner",
+  "image": true
+ },
+ {
+  "model": "a_f_y_rurmeth_01",
+  "hash": 1064866854,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_scdressy_01",
+  "hash": 3680420864,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_skater_01",
+  "hash": 1767892582,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Skater",
+  "image": true
+ },
+ {
+  "model": "a_f_y_smartcaspat_01",
+  "hash": 279228114,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_soucent_01",
+  "hash": 744758650,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Shopper",
+  "image": true
+ },
+ {
+  "model": "a_f_y_soucent_02",
+  "hash": 1519319503,
+  "type": "CIVFEMALE",
+  "dlc": "patchday6ng",
+  "name": "Street",
+  "image": true
+ },
+ {
+  "model": "a_f_y_soucent_03",
+  "hash": 2276611093,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_studioparty_01",
+  "hash": 1152702280,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_f_y_studioparty_02",
+  "hash": 1984313950,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_f_y_tennis_01",
+  "hash": 1426880966,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Tennis Player",
+  "image": true
+ },
+ {
+  "model": "a_f_y_topless_01",
+  "hash": 2633130371,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_tourist_01",
+  "hash": 1446741360,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_tourist_02",
+  "hash": 2435054400,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Tourist",
+  "image": true
+ },
+ {
+  "model": "a_f_y_vinewood_01",
+  "hash": 435429221,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Rebel",
+  "image": true
+ },
+ {
+  "model": "a_f_y_vinewood_02",
+  "hash": 3669401835,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_vinewood_03",
+  "hash": 933092024,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_f_y_vinewood_04",
+  "hash": 4209271110,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Bohemian",
+  "image": true
+ },
+ {
+  "model": "a_f_y_yoga_01",
+  "hash": 3290105390,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Yogi",
+  "image": true
+ },
+ {
+  "model": "a_m_m_acult_01",
+  "hash": 1413662315,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_afriamer_01",
+  "hash": 3513928062,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_bankrobber_01",
+  "hash": 3645767658,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_m_beach_01",
+  "hash": 1077785853,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Tourist",
+  "image": true
+ },
+ {
+  "model": "a_m_m_beach_02",
+  "hash": 2021631368,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Day Tripper",
+  "image": true
+ },
+ {
+  "model": "a_m_m_bevhills_01",
+  "hash": 1423699487,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Mature Chic",
+  "image": true
+ },
+ {
+  "model": "a_m_m_bevhills_02",
+  "hash": 1068876755,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_business_01",
+  "hash": 2120901815,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_eastsa_01",
+  "hash": 4188468543,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_eastsa_02",
+  "hash": 131961260,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_farmer_01",
+  "hash": 2488675799,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Farmer",
+  "image": true
+ },
+ {
+  "model": "a_m_m_fatlatin_01",
+  "hash": 1641152947,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Shopper",
+  "image": true
+ },
+ {
+  "model": "a_m_m_genbiker_01",
+  "hash": 3739319678,
+  "type": "civmale",
+  "dlc": "mpsum2",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_m_genfat_01",
+  "hash": 115168927,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Casual",
+  "image": true
+ },
+ {
+  "model": "a_m_m_genfat_02",
+  "hash": 330231874,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Relaxed",
+  "image": true
+ },
+ {
+  "model": "a_m_m_golfer_01",
+  "hash": 2850754114,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Golf Senior",
+  "image": true
+ },
+ {
+  "model": "a_m_m_hasjew_01",
+  "hash": 1809430156,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_hillbilly_01",
+  "hash": 1822107721,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Grapeseed",
+  "image": true
+ },
+ {
+  "model": "a_m_m_hillbilly_02",
+  "hash": 2064532783,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Alamo",
+  "image": true
+ },
+ {
+  "model": "a_m_m_indian_01",
+  "hash": 3721046572,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_ktown_01",
+  "hash": 3512565361,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_malibu_01",
+  "hash": 803106487,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_mexcntry_01",
+  "hash": 3716251309,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_mexlabor_01",
+  "hash": 2992445106,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_mlcrisis_01",
+  "hash": 1561088805,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_og_boss_01",
+  "hash": 1746653202,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "OC Balla Boss",
+  "image": true
+ },
+ {
+  "model": "a_m_m_paparazzi_01",
+  "hash": 3972697109,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_polynesian_01",
+  "hash": 2849617566,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_prolhost_01",
+  "hash": 2534589327,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_rurmeth_01",
+  "hash": 1001210244,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Meth Light",
+  "image": true
+ },
+ {
+  "model": "a_m_m_salton_01",
+  "hash": 1328415626,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_salton_02",
+  "hash": 1626646295,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_salton_03",
+  "hash": 2995538501,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_salton_04",
+  "hash": 2521108919,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_skater_01",
+  "hash": 3654768780,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Skate Grunge",
+  "image": true
+ },
+ {
+  "model": "a_m_m_skidrow_01",
+  "hash": 32417469,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Halfway House",
+  "image": true
+ },
+ {
+  "model": "a_m_m_socenlat_01",
+  "hash": 193817059,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_soucent_01",
+  "hash": 1750583735,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Sports Fan",
+  "image": true
+ },
+ {
+  "model": "a_m_m_soucent_02",
+  "hash": 2674735073,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_soucent_03",
+  "hash": 2346291386,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_soucent_04",
+  "hash": 3271294718,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_stlat_02",
+  "hash": 3265820418,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_studioparty_01",
+  "hash": 2342084645,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_m_tennis_01",
+  "hash": 1416254276,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": "Tennis Player",
+  "image": true
+ },
+ {
+  "model": "a_m_m_tourist_01",
+  "hash": 3365863812,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_tramp_01",
+  "hash": 516505552,
+  "type": "civmale",
+  "dlc": "patchday6ng",
+  "name": "Mission Row",
+  "image": true
+ },
+ {
+  "model": "a_m_m_trampbeac_01",
+  "hash": 1404403376,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_m_tranvest_01",
+  "hash": 3773208948,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": "Drag Queen",
+  "image": true
+ },
+ {
+  "model": "a_m_m_tranvest_02",
+  "hash": 4144940484,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_o_acult_01",
+  "hash": 1430544400,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Altruist Peon",
+  "image": true
+ },
+ {
+  "model": "a_m_o_acult_02",
+  "hash": 1268862154,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Altruist Serf",
+  "image": true
+ },
+ {
+  "model": "a_m_o_beach_01",
+  "hash": 2217202584,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Old Timer",
+  "image": true
+ },
+ {
+  "model": "a_m_o_beach_02",
+  "hash": 3243462130,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_o_genstreet_01",
+  "hash": 2908022696,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_o_ktown_01",
+  "hash": 355916122,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_o_salton_01",
+  "hash": 539004493,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_o_soucent_01",
+  "hash": 718836251,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_o_soucent_02",
+  "hash": 1082572151,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_o_soucent_03",
+  "hash": 238213328,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_o_tramp_01",
+  "hash": 390939205,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Homeless",
+  "image": true
+ },
+ {
+  "model": "a_m_y_acult_01",
+  "hash": 3043264555,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_acult_02",
+  "hash": 2162532142,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Altruist Vassal",
+  "image": true
+ },
+ {
+  "model": "a_m_y_beach_01",
+  "hash": 3523131524,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Boardwalker",
+  "image": true
+ },
+ {
+  "model": "a_m_y_beach_02",
+  "hash": 600300561,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "On the Promenade",
+  "image": true
+ },
+ {
+  "model": "a_m_y_beach_03",
+  "hash": 3886638041,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Sunbather",
+  "image": true
+ },
+ {
+  "model": "a_m_y_beach_04",
+  "hash": 3105523388,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_y_beachvesp_01",
+  "hash": 2114544056,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_beachvesp_02",
+  "hash": 3394697810,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_bevhills_01",
+  "hash": 1982350912,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_bevhills_02",
+  "hash": 1720428295,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_breakdance_01",
+  "hash": 933205398,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_busicas_01",
+  "hash": 2597531625,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_business_01",
+  "hash": 3382649284,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Suited",
+  "image": true
+ },
+ {
+  "model": "a_m_y_business_02",
+  "hash": 3014915558,
+  "type": "civmale",
+  "dlc": "patchday19ng",
+  "name": "Office Drone",
+  "image": true
+ },
+ {
+  "model": "a_m_y_business_03",
+  "hash": 2705543429,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Business Casual",
+  "image": true
+ },
+ {
+  "model": "a_m_y_carclub_01",
+  "hash": 1751120084,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_y_carclub_02",
+  "hash": 2790225070,
+  "type": "civmale",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_y_clubcust_01",
+  "hash": 2813792322,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_clubcust_02",
+  "hash": 3324988722,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_clubcust_03",
+  "hash": 3572886207,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_clubcust_04",
+  "hash": 3793814805,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_y_cyclist_01",
+  "hash": 4257633223,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Bike Courier",
+  "image": true
+ },
+ {
+  "model": "a_m_y_dhill_01",
+  "hash": 4282288299,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_downtown_01",
+  "hash": 766375082,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_eastsa_01",
+  "hash": 2756120947,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Sports Casual",
+  "image": true
+ },
+ {
+  "model": "a_m_y_eastsa_02",
+  "hash": 377976310,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_epsilon_01",
+  "hash": 2010389054,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Epsilonist Thesis",
+  "image": true
+ },
+ {
+  "model": "a_m_y_epsilon_02",
+  "hash": 2860711835,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Epsilonist",
+  "image": true
+ },
+ {
+  "model": "a_m_y_gay_01",
+  "hash": 3519864886,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_gay_02",
+  "hash": 2775713665,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_gencaspat_01",
+  "hash": 2600762591,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_genstreet_01",
+  "hash": 2557996913,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_genstreet_02",
+  "hash": 891398354,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Street",
+  "image": true
+ },
+ {
+  "model": "a_m_y_golfer_01",
+  "hash": 3609190705,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Golf Junior",
+  "image": true
+ },
+ {
+  "model": "a_m_y_hasjew_01",
+  "hash": 3782053633,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_hiker_01",
+  "hash": 1358380044,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_hippy_01",
+  "hash": 2097407511,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_hipster_01",
+  "hash": 587703123,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Sporty Hipster",
+  "image": true
+ },
+ {
+  "model": "a_m_y_hipster_02",
+  "hash": 349505262,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Trendsetter",
+  "image": true
+ },
+ {
+  "model": "a_m_y_hipster_03",
+  "hash": 1312913862,
+  "type": "civmale",
+  "dlc": "patchday6ng",
+  "name": "Designer Hipster",
+  "image": true
+ },
+ {
+  "model": "a_m_y_indian_01",
+  "hash": 706935758,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_jetski_01",
+  "hash": 767028979,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_juggalo_01",
+  "hash": 2445950508,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_ktown_01",
+  "hash": 452351020,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_ktown_02",
+  "hash": 696250687,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_latino_01",
+  "hash": 321657486,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Student",
+  "image": true
+ },
+ {
+  "model": "a_m_y_methhead_01",
+  "hash": 1768677545,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Meth Heavy",
+  "image": true
+ },
+ {
+  "model": "a_m_y_mexthug_01",
+  "hash": 810804565,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_motox_01",
+  "hash": 1694362237,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Motocross Armor",
+  "image": true
+ },
+ {
+  "model": "a_m_y_motox_02",
+  "hash": 2007797722,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Motocross Leather",
+  "image": true
+ },
+ {
+  "model": "a_m_y_musclbeac_01",
+  "hash": 1264920838,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Bodybuilder",
+  "image": true
+ },
+ {
+  "model": "a_m_y_musclbeac_02",
+  "hash": 3374523516,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Muscle Sands",
+  "image": true
+ },
+ {
+  "model": "a_m_y_polynesian_01",
+  "hash": 2206530719,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_roadcyc_01",
+  "hash": 4116817094,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": "Bike Pro",
+  "image": true
+ },
+ {
+  "model": "a_m_y_runner_01",
+  "hash": 623927022,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Runner",
+  "image": true
+ },
+ {
+  "model": "a_m_y_runner_02",
+  "hash": 2218630415,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Jogger",
+  "image": true
+ },
+ {
+  "model": "a_m_y_salton_01",
+  "hash": 3613420592,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Sandy Shores",
+  "image": true
+ },
+ {
+  "model": "a_m_y_skater_01",
+  "hash": 3250873975,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Skate Punk",
+  "image": true
+ },
+ {
+  "model": "a_m_y_skater_02",
+  "hash": 2952446692,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Skate Street",
+  "image": true
+ },
+ {
+  "model": "a_m_y_smartcaspat_01",
+  "hash": 553826858,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_soucent_01",
+  "hash": 3877027275,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_soucent_02",
+  "hash": 2896414922,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_soucent_03",
+  "hash": 3287349092,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Hooded",
+  "image": true
+ },
+ {
+  "model": "a_m_y_soucent_04",
+  "hash": 2318861297,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_stbla_01",
+  "hash": 3482496489,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_stbla_02",
+  "hash": 2563194959,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_stlat_01",
+  "hash": 2255803900,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_studioparty_01",
+  "hash": 2989564573,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_y_stwhi_01",
+  "hash": 605602864,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Surf Rat",
+  "image": true
+ },
+ {
+  "model": "a_m_y_stwhi_02",
+  "hash": 919005580,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_sunbathe_01",
+  "hash": 3072929548,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_surfer_01",
+  "hash": 3938633710,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Surfer",
+  "image": true
+ },
+ {
+  "model": "a_m_y_tattoocust_01",
+  "hash": 2619283993,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "a_m_y_vindouche_01",
+  "hash": 3247667175,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Vinewood West",
+  "image": true
+ },
+ {
+  "model": "a_m_y_vinewood_01",
+  "hash": 1264851357,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": "Media Type",
+  "image": true
+ },
+ {
+  "model": "a_m_y_vinewood_02",
+  "hash": 1561705728,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Hairdresser",
+  "image": true
+ },
+ {
+  "model": "a_m_y_vinewood_03",
+  "hash": 534725268,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Eclectic",
+  "image": true
+ },
+ {
+  "model": "a_m_y_vinewood_04",
+  "hash": 835315305,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "a_m_y_yoga_01",
+  "hash": 2869588309,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Yogi",
+  "image": true
+ },
+ {
+  "model": "cs_amandatownley",
+  "hash": 2515474659,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_amandatownley_02",
+  "hash": 993196871,
+  "type": "CIVFEMALE",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_andreas",
+  "hash": 3881194279,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_ashley",
+  "hash": 650367097,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_bankman",
+  "hash": 2539657518,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_barry",
+  "hash": 1767447799,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_beverly",
+  "hash": 3027157846,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_brad",
+  "hash": 4024807398,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_bradcadaver",
+  "hash": 1915268960,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_carbuyer",
+  "hash": 2362341647,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_casey",
+  "hash": 3935738944,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_chengsr",
+  "hash": 819699067,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_chrisformage",
+  "hash": 3253960934,
+  "type": "civmale",
+  "dlc": "patchday27ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_clay",
+  "hash": 3687553076,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_dale",
+  "hash": 216536661,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_davenorton",
+  "hash": 2240226444,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_debra",
+  "hash": 3973074921,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_denise",
+  "hash": 1870669624,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_devin",
+  "hash": 788622594,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_dom",
+  "hash": 1198698306,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_dreyfuss",
+  "hash": 1012965715,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_drfriedlander",
+  "hash": 2745392175,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_drfriedlander_02",
+  "hash": 3177620756,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "cs_fabien",
+  "hash": 1191403201,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_fbisuit_01",
+  "hash": 1482427218,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_floyd",
+  "hash": 103106535,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_guadalope",
+  "hash": 261428209,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_gurk",
+  "hash": 3272931111,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_hunter",
+  "hash": 1531218220,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_janet",
+  "hash": 808778210,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_jewelass",
+  "hash": 1145088004,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_jimmyboston",
+  "hash": 60192701,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_jimmydisanto",
+  "hash": 3100414644,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_jimmydisanto2",
+  "hash": 1836024091,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "cs_joeminuteman",
+  "hash": 4036845097,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_johnnyklebitz",
+  "hash": 4203395201,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_josef",
+  "hash": 1167549130,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_josh",
+  "hash": 1158606749,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_karen_daniels",
+  "hash": 1269774364,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_lamardavis",
+  "hash": 1162230285,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_lamardavis_02",
+  "hash": 22425093,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "cs_lazlow",
+  "hash": 949295643,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_lazlow_2",
+  "hash": 1598839101,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_lestercrest",
+  "hash": 3046438339,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_lestercrest_2",
+  "hash": 191074589,
+  "type": "civmale",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "cs_lestercrest_3",
+  "hash": 496317824,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "cs_lifeinvad_01",
+  "hash": 1918178165,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_magenta",
+  "hash": 1477887514,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_manuel",
+  "hash": 4222842058,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_marnie",
+  "hash": 1464721716,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_martinmadrazo",
+  "hash": 1129928304,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_martinmadrazo_02",
+  "hash": 2390042051,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_maryann",
+  "hash": 161007533,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_michelle",
+  "hash": 1890499016,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_milton",
+  "hash": 3077190415,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_molly",
+  "hash": 1167167044,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_movpremf_01",
+  "hash": 1270514905,
+  "type": "CIVFEMALE",
+  "dlc": "patchday4ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_movpremmale",
+  "hash": 2372398717,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_mrk",
+  "hash": 3284966005,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_mrs_thornhill",
+  "hash": 1334976110,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_mrsphillips",
+  "hash": 3422397391,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_natalia",
+  "hash": 1325314544,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_nervousron",
+  "hash": 2023152276,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_nervousron_02",
+  "hash": 731167118,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "cs_nigel",
+  "hash": 3779566603,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_old_man1a",
+  "hash": 518814684,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_old_man2",
+  "hash": 2566514544,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_omega",
+  "hash": 2339419141,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_orleans",
+  "hash": 2905870170,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_paper",
+  "hash": 1798879480,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_patricia",
+  "hash": 3750433537,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_patricia_02",
+  "hash": 788179139,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "cs_priest",
+  "hash": 1299047806,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_prolsec_02",
+  "hash": 512955554,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_russiandrunk",
+  "hash": 1179785778,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_siemonyetarian",
+  "hash": 3230888450,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_solomon",
+  "hash": 4140949582,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_stevehains",
+  "hash": 2766184958,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_stretch",
+  "hash": 2302502917,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_tanisha",
+  "hash": 1123963760,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_taocheng",
+  "hash": 2288257085,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_taocheng2",
+  "hash": 650034742,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "cs_taostranslator",
+  "hash": 1397974313,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_taostranslator2",
+  "hash": 3017289007,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "cs_tenniscoach",
+  "hash": 1545995274,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_terry",
+  "hash": 978452933,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_tom",
+  "hash": 1776856003,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_tomepsilon",
+  "hash": 2349847778,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_tracydisanto",
+  "hash": 101298480,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_wade",
+  "hash": 3529955798,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "cs_zimbor",
+  "hash": 3937184496,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_abigail",
+  "hash": 2306246977,
+  "type": "CIVFEMALE",
+  "dlc": "patchday4ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_agatha",
+  "hash": 756308504,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_agent",
+  "hash": 3614493108,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_agent14_02",
+  "hash": 2683818455,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_alan",
+  "hash": 1925887591,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas2018",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_anita",
+  "hash": 117698822,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_anton",
+  "hash": 2781317046,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_ary",
+  "hash": 3059505486,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_ary_02",
+  "hash": 3927407837,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_avery",
+  "hash": 1427949869,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_avi_04",
+  "hash": 922960515,
+  "type": "civmale",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_avischwartzman_02",
+  "hash": 2315189472,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_avischwartzman_03",
+  "hash": 399022197,
+  "type": "civmale",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_avon",
+  "hash": 406009421,
+  "type": "civmale",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_ballas_leader",
+  "hash": 3098086931,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_ballasog",
+  "hash": 2884567044,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_billionaire",
+  "hash": 3397673303,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_bogdan",
+  "hash": 1594283837,
+  "type": "civmale",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_bride",
+  "hash": 2193587873,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_brucie2",
+  "hash": 3361779221,
+  "type": "civmale",
+  "dlc": "patchday22ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_bryony",
+  "hash": 2006035933,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas2018",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_burgerdrug",
+  "hash": 2363277399,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_callgirl_01",
+  "hash": 1613083234,
+  "type": "CIVFEMALE",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_callgirl_02",
+  "hash": 779177722,
+  "type": "CIVFEMALE",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_car3guy1",
+  "hash": 71501447,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_car3guy2",
+  "hash": 327394568,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_celeb_01",
+  "hash": 592225333,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_charlie_reed",
+  "hash": 10366540,
+  "type": "civmale",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_chef",
+  "hash": 2739391114,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_chef_03",
+  "hash": 2229008065,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_chef2",
+  "hash": 2925257274,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_chin_goon",
+  "hash": 2831296918,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_cletus",
+  "hash": 3404326357,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_cop",
+  "hash": 2595446627,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_customer",
+  "hash": 2756669323,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_dax",
+  "hash": 1117614067,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_denise_friend",
+  "hash": 3045926185,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_dix",
+  "hash": 3957337349,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_djblamadon",
+  "hash": 1835399538,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_drugdealer",
+  "hash": 949115134,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_englishdave",
+  "hash": 3533210174,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_englishdave_02",
+  "hash": 3713623407,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_faber_02",
+  "hash": 1674255395,
+  "type": "civmale",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_fos_rep",
+  "hash": 466359675,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_g",
+  "hash": 2727244247,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_georginacheng",
+  "hash": 345107131,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_golfer_a",
+  "hash": 2120159624,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_golfer_b",
+  "hash": 3706572452,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_groom",
+  "hash": 2058033618,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_grove_str_dlr",
+  "hash": 3898166818,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_gustavo",
+  "hash": 2331262242,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_hao",
+  "hash": 3969814300,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_hao_02",
+  "hash": 3211915155,
+  "type": "civmale",
+  "dlc": "patchday26ng",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_helmsmanpavel",
+  "hash": 2675868152,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_helmsmanpavel_02",
+  "hash": 1591881099,
+  "type": "civmale",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_huang",
+  "hash": 1064198787,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_hugh",
+  "hash": 1863555924,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_imani",
+  "hash": 1987160310,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_imran",
+  "hash": 3812756443,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_isldj_00",
+  "hash": 2053038501,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_isldj_01",
+  "hash": 887084708,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_isldj_02",
+  "hash": 1712601360,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_isldj_03",
+  "hash": 2440761309,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_isldj_04",
+  "hash": 2998686303,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_jackhowitzer",
+  "hash": 1153203121,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_jamalamir",
+  "hash": 3014899707,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_janitor",
+  "hash": 3254803008,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_jenettee",
+  "hash": 4095622650,
+  "type": "CIVFEMALE",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_jio",
+  "hash": 2727058989,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_jio_02",
+  "hash": 3702591664,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_jodimarshall",
+  "hash": 2447125353,
+  "type": "CIVFEMALE",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_johnny_guns",
+  "hash": 2108278433,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_juanstrickler",
+  "hash": 3612049721,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_labrat",
+  "hash": 1491358515,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_luchadora",
+  "hash": 1373135346,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_maude",
+  "hash": 3166991819,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_maude_02",
+  "hash": 1928962749,
+  "type": "CIVFEMALE",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_miguelmadrazo",
+  "hash": 3685838978,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_mimi",
+  "hash": 2260860904,
+  "type": "CIVFEMALE",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_mjo",
+  "hash": 2700978005,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_mjo_02",
+  "hash": 2566126104,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_money",
+  "hash": 2560490906,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_moodyman_02",
+  "hash": 2373903780,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_mp_agent14",
+  "hash": 1841036427,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_mrs_r",
+  "hash": 2642001958,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_musician_00",
+  "hash": 3351027244,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_mweather",
+  "hash": 1631478380,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_ortega",
+  "hash": 3235579087,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_oscar",
+  "hash": 4095687067,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_oscar_02",
+  "hash": 3265229602,
+  "type": "civmale",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_paige",
+  "hash": 1528799427,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_party_promo",
+  "hash": 2564310175,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_popov",
+  "hash": 1635617250,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_porndudes",
+  "hash": 793443893,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_prologuedriver",
+  "hash": 4027271643,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_prolsec",
+  "hash": 2141384740,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_rafdeangelis",
+  "hash": 1801781270,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_ramp_gang",
+  "hash": 3263172030,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_ramp_hic",
+  "hash": 2240582840,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_ramp_hipster",
+  "hash": 569740212,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_ramp_marine",
+  "hash": 1634506681,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_ramp_mex",
+  "hash": 4132362192,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_rashcosvki",
+  "hash": 411081129,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_reporter",
+  "hash": 776079908,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_req_officer",
+  "hash": 2297916218,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_roccopelosi",
+  "hash": 2858686092,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_screen_writer",
+  "hash": 2346790124,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_security_a",
+  "hash": 734593052,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_sessanta",
+  "hash": 3552233440,
+  "type": "CIVFEMALE",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_sol",
+  "hash": 1324952405,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_soundeng_00",
+  "hash": 543190380,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_sss",
+  "hash": 3772505184,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_stripper_01",
+  "hash": 2934601397,
+  "type": "CIVFEMALE",
+  "dlc": "patchday7ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_stripper_02",
+  "hash": 2168724337,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_talcc",
+  "hash": 3392144504,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_talmm",
+  "hash": 3785408493,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_thornton",
+  "hash": 4086880849,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_tomcasino",
+  "hash": 3488666811,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_tonya",
+  "hash": 1665391897,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_tonyprince",
+  "hash": 1566545691,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_trafficwarden",
+  "hash": 3727243251,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_undercover",
+  "hash": 4017642090,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_vagos_leader",
+  "hash": 2201152485,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_vagspeak",
+  "hash": 1224690857,
+  "type": "civmale",
+  "dlc": "mplowrider",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_valentina",
+  "hash": 1279487728,
+  "type": "CIVFEMALE",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_vernon",
+  "hash": 3178697670,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_vincent",
+  "hash": 520636071,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_vincent_2",
+  "hash": 2782957088,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_vincent_4",
+  "hash": 2149958315,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_weiss",
+  "hash": 4077267019,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "csb_wendy",
+  "hash": 1437043119,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "csb_yusufamir",
+  "hash": 2709440876,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_f_importexport_01",
+  "hash": 2225189146,
+  "type": "CIVFEMALE",
+  "dlc": "mpimportexport",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_f_m_fooliganz_01",
+  "hash": 2705574861,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_f_m_undeadmage",
+  "hash": 1895106711,
+  "type": "CIVFEMALE",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_f_y_ballas_01",
+  "hash": 361513884,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_f_y_families_01",
+  "hash": 1309468115,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_f_y_lost_01",
+  "hash": 4250220510,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Lost MC",
+  "image": true
+ },
+ {
+  "model": "g_f_y_vagos_01",
+  "hash": 1520708641,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Vagos",
+  "image": true
+ },
+ {
+  "model": "g_m_importexport_01",
+  "hash": 3164785898,
+  "type": "civmale",
+  "dlc": "mpimportexport",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_m_armboss_01",
+  "hash": 4058522530,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Mob Boss",
+  "image": true
+ },
+ {
+  "model": "g_m_m_armgoon_01",
+  "hash": 4255728232,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Mob Muscle",
+  "image": true
+ },
+ {
+  "model": "g_m_m_armlieut_01",
+  "hash": 3882958867,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Mob Enforcer",
+  "image": true
+ },
+ {
+  "model": "g_m_m_cartelgoons_01",
+  "hash": 2572894111,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_cartelguards_01",
+  "hash": 2127932792,
+  "type": "civmale",
+  "dlc": "patch2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_cartelguards_02",
+  "hash": 1821116645,
+  "type": "civmale",
+  "dlc": "patch2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_casrn_01",
+  "hash": 1020431539,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_m_chemwork_01",
+  "hash": 4128603535,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_m_chiboss_01",
+  "hash": 3118269184,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Triad Boss",
+  "image": true
+ },
+ {
+  "model": "g_m_m_chicold_01",
+  "hash": 275618457,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_m_chigoon_01",
+  "hash": 2119136831,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Triad Muscle",
+  "image": true
+ },
+ {
+  "model": "g_m_m_chigoon_02",
+  "hash": 4285659174,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Triad Enforcer",
+  "image": true
+ },
+ {
+  "model": "g_m_m_fooliganz_01",
+  "hash": 620276966,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_friedlandergoons_01",
+  "hash": 80921836,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_genthug_01",
+  "hash": 3540189323,
+  "type": "civmale",
+  "dlc": "mpsum2",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_goons_01",
+  "hash": 1642910562,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_knoway_01",
+  "hash": 180523234,
+  "type": "civmale",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_m_korboss_01",
+  "hash": 891945583,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Kkangpae Boss",
+  "image": true
+ },
+ {
+  "model": "g_m_m_maragrande_01",
+  "hash": 2487843240,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_mexboss_01",
+  "hash": 1466037421,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Aztecas Boss",
+  "image": true
+ },
+ {
+  "model": "g_m_m_mexboss_02",
+  "hash": 1226102803,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Vagos Boss",
+  "image": true
+ },
+ {
+  "model": "g_m_m_prisoners_01",
+  "hash": 565446671,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_slasher_01",
+  "hash": 662575004,
+  "type": "civmale",
+  "dlc": "patchday27ng",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_zombie_01",
+  "hash": 3323689041,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_zombie_02",
+  "hash": 2555681988,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_zombie_03",
+  "hash": 396172111,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "g_m_m_zombie_04",
+  "hash": 695123698,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_m_zombie_05",
+  "hash": 4206387590,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_armgoon_02",
+  "hash": 3310258058,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_azteca_01",
+  "hash": 1752208920,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Azteca",
+  "image": true
+ },
+ {
+  "model": "g_m_y_ballaeast_01",
+  "hash": 4096714883,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "East LS Balla",
+  "image": true
+ },
+ {
+  "model": "g_m_y_ballaorig_01",
+  "hash": 588969535,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "OC Balla",
+  "image": true
+ },
+ {
+  "model": "g_m_y_ballasout_01",
+  "hash": 599294057,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "South Rancho Balla",
+  "image": true
+ },
+ {
+  "model": "g_m_y_famca_01",
+  "hash": 3896218551,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": "Chamberlain Families",
+  "image": true
+ },
+ {
+  "model": "g_m_y_famdnf_01",
+  "hash": 3681718840,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Davis Families",
+  "image": true
+ },
+ {
+  "model": "g_m_y_famfor_01",
+  "hash": 2217749257,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Forum Drive Families",
+  "image": true
+ },
+ {
+  "model": "g_m_y_korean_01",
+  "hash": 611648169,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Kkangpae Muscle",
+  "image": true
+ },
+ {
+  "model": "g_m_y_korean_02",
+  "hash": 2414729609,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_korlieut_01",
+  "hash": 2093736314,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Kkangpae Enforcer",
+  "image": true
+ },
+ {
+  "model": "g_m_y_lost_01",
+  "hash": 1330042375,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Lost Officer",
+  "image": true
+ },
+ {
+  "model": "g_m_y_lost_02",
+  "hash": 1032073858,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Lost MC",
+  "image": true
+ },
+ {
+  "model": "g_m_y_lost_03",
+  "hash": 850468060,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Lost Road Captain",
+  "image": true
+ },
+ {
+  "model": "g_m_y_mexgang_01",
+  "hash": 3185399110,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_mexgoon_01",
+  "hash": 653210662,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_mexgoon_02",
+  "hash": 832784782,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_mexgoon_03",
+  "hash": 2521633500,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Vagos",
+  "image": true
+ },
+ {
+  "model": "g_m_y_pologoon_01",
+  "hash": 1329576454,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_pologoon_02",
+  "hash": 2733138262,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_salvaboss_01",
+  "hash": 2422005962,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": "Marabunta Boss",
+  "image": true
+ },
+ {
+  "model": "g_m_y_salvagoon_01",
+  "hash": 663522487,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Marabunta Grande",
+  "image": true
+ },
+ {
+  "model": "g_m_y_salvagoon_02",
+  "hash": 846439045,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Marabunta Enforcer",
+  "image": true
+ },
+ {
+  "model": "g_m_y_salvagoon_03",
+  "hash": 62440720,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_strpunk_01",
+  "hash": 4246489531,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "g_m_y_strpunk_02",
+  "hash": 228715206,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "hc_driver",
+  "hash": 994527967,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Eddie Toh",
+  "image": true
+ },
+ {
+  "model": "hc_gunman",
+  "hash": 193469166,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Gustavo Mota",
+  "image": true
+ },
+ {
+  "model": "hc_hacker",
+  "hash": 2579169528,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Paige Harris",
+  "image": true
+ },
+ {
+  "model": "ig_abigail",
+  "hash": 1074457665,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_acidlabcook",
+  "hash": 4185372713,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_agatha",
+  "hash": 1855569864,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_agent",
+  "hash": 610988552,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_agent_02",
+  "hash": 1183124263,
+  "type": "CIVFEMALE",
+  "dlc": "mpsum2",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_agent14_02",
+  "hash": 508723419,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_ahronward",
+  "hash": 927014855,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_amandatownley",
+  "hash": 1830688247,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Amanda",
+  "image": true
+ },
+ {
+  "model": "ig_amandatownley_02",
+  "hash": 583510958,
+  "type": "CIVFEMALE",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_andreas",
+  "hash": 1206185632,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_armsmanufac_01",
+  "hash": 999842350,
+  "type": "civmale",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_ary",
+  "hash": 3473698871,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_ary_02",
+  "hash": 2275358319,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_ashley",
+  "hash": 2129936603,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_avery",
+  "hash": 3088269167,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_avi_04",
+  "hash": 3474599803,
+  "type": "civmale",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_avischwartzman_02",
+  "hash": 3735478533,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_avischwartzman_03",
+  "hash": 2100370963,
+  "type": "civmale",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_avon",
+  "hash": 4242698434,
+  "type": "civmale",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_ballas_leader",
+  "hash": 3678516463,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_ballasog",
+  "hash": 2802535058,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_bankman",
+  "hash": 2426248831,
+  "type": "civmale",
+  "dlc": "patchday25ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_barry",
+  "hash": 797459875,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_benny",
+  "hash": 3300333010,
+  "type": "civmale",
+  "dlc": "mplowrider",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_benny_02",
+  "hash": 1943113851,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_bestmen",
+  "hash": 1464257942,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_beverly",
+  "hash": 3181518428,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Beverly",
+  "image": true
+ },
+ {
+  "model": "ig_billionaire",
+  "hash": 28135809,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_bountytarget_01",
+  "hash": 2765596315,
+  "type": "CIVFEMALE",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_bountytarget_02",
+  "hash": 1574377635,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_bountytarget_03",
+  "hash": 2408643606,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_bountytarget_04",
+  "hash": 3921981556,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_bountytarget_05",
+  "hash": 3690927337,
+  "type": "CIVFEMALE",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_bountytarget_06",
+  "hash": 2561707597,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_brad",
+  "hash": 3183167778,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Brad",
+  "image": true
+ },
+ {
+  "model": "ig_bride",
+  "hash": 1633872967,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_brucie2",
+  "hash": 3893268832,
+  "type": "civmale",
+  "dlc": "patchday22ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_callgirl_01",
+  "hash": 2872523215,
+  "type": "CIVFEMALE",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_callgirl_02",
+  "hash": 2450524033,
+  "type": "CIVFEMALE",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_car3guy1",
+  "hash": 2230970679,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_car3guy2",
+  "hash": 1975732938,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_casey",
+  "hash": 3774489940,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_celeb_01",
+  "hash": 3676106820,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_charlie_reed",
+  "hash": 1818503341,
+  "type": "civmale",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_chef",
+  "hash": 1240128502,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_chef_03",
+  "hash": 4138965971,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_chef2",
+  "hash": 2240322243,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_chengsr",
+  "hash": 2867128955,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_chrisformage",
+  "hash": 678319271,
+  "type": "civmale",
+  "dlc": "patchday6ng",
+  "name": "Cris Formage",
+  "image": true
+ },
+ {
+  "model": "ig_clay",
+  "hash": 1825562762,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_claypain",
+  "hash": 2634057640,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_cletus",
+  "hash": 3865252245,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_dale",
+  "hash": 1182012905,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_davenorton",
+  "hash": 365775923,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Dave Norton",
+  "image": true
+ },
+ {
+  "model": "ig_dax",
+  "hash": 4050142444,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_denise",
+  "hash": 2181772221,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_devin",
+  "hash": 1952555184,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Devin",
+  "image": true
+ },
+ {
+  "model": "ig_dix",
+  "hash": 4207997581,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djblamadon",
+  "hash": 4219210853,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djblamrupert",
+  "hash": 914073350,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djblamryanh",
+  "hash": 400495475,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_djblamryans",
+  "hash": 3057799231,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djdixmanager",
+  "hash": 4221366718,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djgeneric_01",
+  "hash": 2580849741,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djsolfotios",
+  "hash": 1241432569,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djsoljakob",
+  "hash": 2486302027,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djsolmanager",
+  "hash": 2123514453,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djsolmike",
+  "hash": 795497466,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djsolrobt",
+  "hash": 1194880004,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djtalaurelia",
+  "hash": 2972453492,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_djtalignazio",
+  "hash": 2787461577,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_dom",
+  "hash": 2620240008,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_dreyfuss",
+  "hash": 3666413874,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_drfriedlander",
+  "hash": 3422293493,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Dr Friedlander",
+  "image": true
+ },
+ {
+  "model": "ig_drfriedlander_02",
+  "hash": 2692738449,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_drugdealer",
+  "hash": 520923037,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_englishdave",
+  "hash": 205318924,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_englishdave_02",
+  "hash": 905946442,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_entourage_a",
+  "hash": 435539666,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_entourage_b",
+  "hash": 3362171829,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_faber_02",
+  "hash": 492953229,
+  "type": "civmale",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_fabien",
+  "hash": 3499148112,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Fabien",
+  "image": true
+ },
+ {
+  "model": "ig_fbisuit_01",
+  "hash": 988062523,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_fibleader_01",
+  "hash": 958624683,
+  "type": "civmale",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_floyd",
+  "hash": 2981205682,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Floyd",
+  "image": true
+ },
+ {
+  "model": "ig_fooliganz_01",
+  "hash": 3809717386,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_fooliganz_02",
+  "hash": 944592636,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_furry",
+  "hash": 1344679353,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_g",
+  "hash": 2216405299,
+  "type": "civmale",
+  "dlc": "mplowrider",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_georginacheng",
+  "hash": 4014713647,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_golfer_a",
+  "hash": 1067129421,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_golfer_b",
+  "hash": 1858893999,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_groom",
+  "hash": 4274948997,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_guadalope",
+  "hash": 2630588041,
+  "type": "CIVFEMALE",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_gunvanseller",
+  "hash": 1520835918,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_gustavo",
+  "hash": 3045437975,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_gustavo_02",
+  "hash": 2931564595,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_hao",
+  "hash": 1704428387,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_hao_02",
+  "hash": 4035146080,
+  "type": "civmale",
+  "dlc": "patchday26ng",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_helmsmanpavel",
+  "hash": 3619807921,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_helmsmanpavel_02",
+  "hash": 2162565007,
+  "type": "civmale",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_hippyleader",
+  "hash": 2017183759,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_huang",
+  "hash": 3218252083,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_hunter",
+  "hash": 3457361118,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_imani",
+  "hash": 772427594,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_isldj_00",
+  "hash": 3802345064,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_isldj_01",
+  "hash": 1866942414,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_isldj_02",
+  "hash": 1562223483,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_isldj_03",
+  "hash": 322310057,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_isldj_04",
+  "hash": 2154719772,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_isldj_04_d_01",
+  "hash": 2979249514,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_isldj_04_d_02",
+  "hash": 4260779566,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_isldj_04_e_01",
+  "hash": 590182749,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_jackie",
+  "hash": 2040422902,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_jamalamir",
+  "hash": 1011548258,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_janet",
+  "hash": 225287241,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_jay_norris",
+  "hash": 2050158196,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_jaywalker",
+  "hash": 1283622549,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_jenettee",
+  "hash": 1457317744,
+  "type": "CIVFEMALE",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_jewelass",
+  "hash": 257763003,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_jimmyboston",
+  "hash": 3986688045,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_jimmyboston_02",
+  "hash": 1135976220,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_jimmydisanto",
+  "hash": 1459905209,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Jimmy",
+  "image": true
+ },
+ {
+  "model": "ig_jimmydisanto2",
+  "hash": 2217591510,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_jio",
+  "hash": 1937203007,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_jio_02",
+  "hash": 3494374974,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_jodimarshall",
+  "hash": 1043886488,
+  "type": "CIVFEMALE",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_joeminuteman",
+  "hash": 3189787803,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_johnny_guns",
+  "hash": 658984954,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_johnnyklebitz",
+  "hash": 2278195374,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_josef",
+  "hash": 3776618420,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_josh",
+  "hash": 2040438510,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_juanstrickler",
+  "hash": 507392637,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_karen_daniels",
+  "hash": 3948009817,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_kaylee",
+  "hash": 2810251555,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_kerrymcintosh",
+  "hash": 1530648845,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_kerrymcintosh_02",
+  "hash": 3628252818,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_labrat",
+  "hash": 2682084818,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_lacey_jones_02",
+  "hash": 3426139884,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_lamardavis",
+  "hash": 1706635382,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Lamar",
+  "image": true
+ },
+ {
+  "model": "ig_lamardavis_02",
+  "hash": 421830750,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_lazlow",
+  "hash": 3756278757,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Lazlow",
+  "image": true
+ },
+ {
+  "model": "ig_lazlow_2",
+  "hash": 2231650028,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_lestercrest",
+  "hash": 1302784073,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Lester",
+  "image": true
+ },
+ {
+  "model": "ig_lestercrest_2",
+  "hash": 1849883942,
+  "type": "civmale",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_lestercrest_3",
+  "hash": 2013139108,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_lifeinvad_01",
+  "hash": 1401530684,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_lifeinvad_02",
+  "hash": 666718676,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_lildee",
+  "hash": 3356359010,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_luchadora",
+  "hash": 4163779209,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_madrazodriver_01",
+  "hash": 1499928011,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_magenta",
+  "hash": 4242313482,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_malc",
+  "hash": 4055673113,
+  "type": "civmale",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_manuel",
+  "hash": 4248931856,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_marnie",
+  "hash": 411185872,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_martinmadrazo_02",
+  "hash": 4072555413,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_maryann",
+  "hash": 2741999622,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_mason_duggan",
+  "hash": 1224757029,
+  "type": "civmale",
+  "dlc": "mpsum2",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_maude",
+  "hash": 1005070462,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Maude",
+  "image": true
+ },
+ {
+  "model": "ig_maudebf",
+  "hash": 1581050842,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_mechanic_01",
+  "hash": 482489509,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_mechanic_02",
+  "hash": 1590147279,
+  "type": "CIVFEMALE",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_mechanic_03",
+  "hash": 1349590050,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_michelle",
+  "hash": 3214308084,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_miguelmadrazo",
+  "hash": 2781707480,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_milton",
+  "hash": 3408943538,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_mimi",
+  "hash": 2018483349,
+  "type": "CIVFEMALE",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_mjo",
+  "hash": 761115490,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_mjo_02",
+  "hash": 952584644,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_molly",
+  "hash": 2936266209,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_money",
+  "hash": 939183526,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_moodyman_02",
+  "hash": 2547074227,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_mp_agent14",
+  "hash": 4227433577,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_mrk",
+  "hash": 3990661997,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_mrs_thornhill",
+  "hash": 503621995,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Mrs Thornhill",
+  "image": true
+ },
+ {
+  "model": "ig_mrsphillips",
+  "hash": 946007720,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_musician_00",
+  "hash": 595139263,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_natalia",
+  "hash": 3726105915,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_nervousron",
+  "hash": 3170921201,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Nervous Ron",
+  "image": true
+ },
+ {
+  "model": "ig_nervousron_02",
+  "hash": 74809322,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_nigel",
+  "hash": 3367442045,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_old_man1a",
+  "hash": 1906124788,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_old_man2",
+  "hash": 4011150407,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_oldrichguy",
+  "hash": 1006915658,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_omega",
+  "hash": 1625728984,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_oneil",
+  "hash": 768005095,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_orleans",
+  "hash": 1641334641,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Wild Animal",
+  "image": true
+ },
+ {
+  "model": "ig_ortega",
+  "hash": 648372919,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_oscar_02",
+  "hash": 1042644412,
+  "type": "civmale",
+  "dlc": "mp2024_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_paige",
+  "hash": 357551935,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_paper",
+  "hash": 2577072326,
+  "type": "civmale",
+  "dlc": "patchday6ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_party_promo",
+  "hash": 2243470389,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_patricia",
+  "hash": 3312325004,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Patricia",
+  "image": true
+ },
+ {
+  "model": "ig_patricia_02",
+  "hash": 3272690865,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_pernell_moss",
+  "hash": 2239793254,
+  "type": "civmale",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_pilot",
+  "hash": 2253313678,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_pilot_02",
+  "hash": 183230355,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_popov",
+  "hash": 645279998,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_priest",
+  "hash": 1681385341,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_prolsec_02",
+  "hash": 666086773,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_rafdeangelis",
+  "hash": 646710651,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_ramp_gang",
+  "hash": 3845001836,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_ramp_hic",
+  "hash": 1165307954,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_ramp_hipster",
+  "hash": 3740245870,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_ramp_mex",
+  "hash": 3870061732,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_rashcosvki",
+  "hash": 940330470,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_req_officer",
+  "hash": 3944177684,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_roccopelosi",
+  "hash": 3585757951,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_roostermccraw",
+  "hash": 2086307585,
+  "type": "civmale",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_russiandrunk",
+  "hash": 1024089777,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_sacha",
+  "hash": 1476581877,
+  "type": "civmale",
+  "dlc": "mpchristmas2018",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_screen_writer",
+  "hash": 4293277303,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_security_a",
+  "hash": 793664635,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_sessanta",
+  "hash": 924556713,
+  "type": "CIVFEMALE",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_siemonyetarian",
+  "hash": 1283141381,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Simeon",
+  "image": true
+ },
+ {
+  "model": "ig_skeleton_01",
+  "hash": 2963994816,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_sol",
+  "hash": 3786117468,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_solomon",
+  "hash": 2260598310,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Solomon",
+  "image": true
+ },
+ {
+  "model": "ig_soundeng_00",
+  "hash": 3661356520,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_sss",
+  "hash": 991486725,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_stevehains",
+  "hash": 941695432,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Steve Haines",
+  "image": true
+ },
+ {
+  "model": "ig_stretch",
+  "hash": 915948376,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Stretch",
+  "image": true
+ },
+ {
+  "model": "ig_subcrewhead",
+  "hash": 3801918077,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_talcc",
+  "hash": 3828621987,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_talina",
+  "hash": 3885222120,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_talmm",
+  "hash": 1182156569,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_tanisha",
+  "hash": 226559113,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Tanisha",
+  "image": true
+ },
+ {
+  "model": "ig_taocheng",
+  "hash": 3697041061,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Cheng Jr.",
+  "image": true
+ },
+ {
+  "model": "ig_taocheng2",
+  "hash": 1506159504,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_taostranslator",
+  "hash": 2089096292,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_taostranslator2",
+  "hash": 3828553631,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_tenniscoach",
+  "hash": 2721800023,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_terry",
+  "hash": 1728056212,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_thornton",
+  "hash": 2482949079,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_tomcasino",
+  "hash": 55858852,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_tomepsilon",
+  "hash": 3447159466,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_tonya",
+  "hash": 3402126148,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_tonyprince",
+  "hash": 761829301,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_tracydisanto",
+  "hash": 3728026165,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Tracey",
+  "image": true
+ },
+ {
+  "model": "ig_trafficwarden",
+  "hash": 1461287021,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_tylerdix",
+  "hash": 1382414087,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_tylerdix_02",
+  "hash": 1511543927,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_vagos_leader",
+  "hash": 2205902046,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_vagspeak",
+  "hash": 4194109068,
+  "type": "civmale",
+  "dlc": "mplowrider",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_valencheat",
+  "hash": 3297615675,
+  "type": "civmale",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_valentina",
+  "hash": 1622689201,
+  "type": "CIVFEMALE",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_vernon",
+  "hash": 3451031970,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_vincent",
+  "hash": 736659122,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_vincent_2",
+  "hash": 197443027,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_vincent_3",
+  "hash": 363712933,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_vincent_4",
+  "hash": 1764259993,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_wade",
+  "hash": 2459507570,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Wade",
+  "image": true
+ },
+ {
+  "model": "ig_warehouseboss",
+  "hash": 1108376739,
+  "type": "CIVFEMALE",
+  "dlc": "mpsum2",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_weiss",
+  "hash": 2075565109,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_wendy",
+  "hash": 1850188817,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_yusufamir",
+  "hash": 1608114028,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "ig_zimbor",
+  "hash": 188012277,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "ig_zombie_dj_01",
+  "hash": 3193906903,
+  "type": "civmale",
+  "dlc": "mp2025_01",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_bennymech_01",
+  "hash": 2139205821,
+  "type": "CIVFEMALE",
+  "dlc": "mpchristmas2018",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_boatstaff_01",
+  "hash": 848542158,
+  "type": "CIVFEMALE",
+  "dlc": "mpapartment",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_cardesign_01",
+  "hash": 606876839,
+  "type": "CIVFEMALE",
+  "dlc": "mpimportexport",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_chbar_01",
+  "hash": 3287737221,
+  "type": "CIVFEMALE",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_cocaine_01",
+  "hash": 1264941816,
+  "type": "CIVFEMALE",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_counterfeit_01",
+  "hash": 3079205365,
+  "type": "CIVFEMALE",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_deadhooker",
+  "hash": 1943971979,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_execpa_01",
+  "hash": 1126998116,
+  "type": "CIVFEMALE",
+  "dlc": "mpexecutive",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_execpa_02",
+  "hash": 1500695792,
+  "type": "CIVFEMALE",
+  "dlc": "mpimportexport",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_forgery_01",
+  "hash": 2014985464,
+  "type": "CIVFEMALE",
+  "dlc": "patchday13ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_freemode_01",
+  "hash": 2627665880,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_helistaff_01",
+  "hash": 431423238,
+  "type": "CIVFEMALE",
+  "dlc": "mpexecutive",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_meth_01",
+  "hash": 3534913217,
+  "type": "CIVFEMALE",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_misty_01",
+  "hash": 3509125021,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_stripperlite",
+  "hash": 695248020,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_f_weed_01",
+  "hash": 2992993187,
+  "type": "CIVFEMALE",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_g_m_pros_01",
+  "hash": 1822283721,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_headtargets",
+  "hash": 1173958009,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "mp_m_avongoon",
+  "hash": 2618542997,
+  "type": "civmale",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_boatstaff_01",
+  "hash": 3361671816,
+  "type": "civmale",
+  "dlc": "mpapartment",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_bogdangoon",
+  "hash": 1297520375,
+  "type": "civmale",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_claude_01",
+  "hash": 3237179831,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_cocaine_01",
+  "hash": 1456705429,
+  "type": "civmale",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_counterfeit_01",
+  "hash": 2555758964,
+  "type": "civmale",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_exarmy_01",
+  "hash": 1161072059,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_execpa_01",
+  "hash": 1048844220,
+  "type": "civmale",
+  "dlc": "mpexecutive",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_famdd_01",
+  "hash": 866411749,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_fibsec_01",
+  "hash": 1558115333,
+  "type": "COP",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_forgery_01",
+  "hash": 1631482011,
+  "type": "civmale",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_freemode_01",
+  "hash": 1885233650,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_g_vagfun_01",
+  "hash": 3299219389,
+  "type": "civmale",
+  "dlc": "mplowrider",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_marston_01",
+  "hash": 943915367,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_meth_01",
+  "hash": 3988008767,
+  "type": "civmale",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_niko_01",
+  "hash": 4007317449,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_securoguard_01",
+  "hash": 3660355662,
+  "type": "civmale",
+  "dlc": "mpimportexport",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_shopkeep_01",
+  "hash": 416176080,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_waremech_01",
+  "hash": 4154933561,
+  "type": "civmale",
+  "dlc": "mpimportexport",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_weapexp_01",
+  "hash": 921328393,
+  "type": "civmale",
+  "dlc": "patchday20ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_weapwork_01",
+  "hash": 1099321454,
+  "type": "civmale",
+  "dlc": "mpgunrunning",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_m_weed_01",
+  "hash": 2441008217,
+  "type": "civmale",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "mp_s_m_armoured_01",
+  "hash": 3455013896,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "p_franklin_02",
+  "hash": 2937109846,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "p_michael_02",
+  "hash": 3538817847,
+  "type": "civmale",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "player_one",
+  "hash": 2602752943,
+  "type": "PLAYER_1",
+  "dlc": "basegame",
+  "name": "Franklin",
+  "image": true
+ },
+ {
+  "model": "player_two",
+  "hash": 2608926626,
+  "type": "PLAYER_2",
+  "dlc": "basegame",
+  "name": "Trevor",
+  "image": true
+ },
+ {
+  "model": "player_zero",
+  "hash": 225514697,
+  "type": "PLAYER_0",
+  "dlc": "basegame",
+  "name": "Michael",
+  "image": true
+ },
+ {
+  "model": "s_f_m_autoshop_01",
+  "hash": 12394276,
+  "type": "CIVFEMALE",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_f_m_fembarber",
+  "hash": 373000027,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Hairdresser",
+  "image": true
+ },
+ {
+  "model": "s_f_m_maid_01",
+  "hash": 3767780806,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Maid",
+  "image": true
+ },
+ {
+  "model": "s_f_m_retailstaff_01",
+  "hash": 3248235618,
+  "type": "CIVFEMALE",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_f_m_shop_high",
+  "hash": 2923947184,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Ponsonbys",
+  "image": true
+ },
+ {
+  "model": "s_f_m_studioassist_01",
+  "hash": 3243617472,
+  "type": "CIVFEMALE",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_f_m_sweatshop_01",
+  "hash": 824925120,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_m_warehouse_01",
+  "hash": 3845594002,
+  "type": "CIVFEMALE",
+  "dlc": "mpsum2",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_f_y_airhostess_01",
+  "hash": 1567728751,
+  "type": "CIVFEMALE",
+  "dlc": "patchday6ng",
+  "name": "Air Hostess",
+  "image": true
+ },
+ {
+  "model": "s_f_y_bartender_01",
+  "hash": 2014052797,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_baywatch_01",
+  "hash": 1250841910,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Lifeguard",
+  "image": true
+ },
+ {
+  "model": "s_f_y_beachbarstaff_01",
+  "hash": 3269663242,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_f_y_casino_01",
+  "hash": 3163733717,
+  "type": "CIVFEMALE",
+  "dlc": "patchday22ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_clubbar_01",
+  "hash": 3240507723,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_clubbar_02",
+  "hash": 1438999163,
+  "type": "CIVFEMALE",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_f_y_cop_01",
+  "hash": 368603149,
+  "type": "COP",
+  "dlc": "patchday4ng",
+  "name": "LSPD",
+  "image": true
+ },
+ {
+  "model": "s_f_y_factory_01",
+  "hash": 1777626099,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Slaughterhouse",
+  "image": true
+ },
+ {
+  "model": "s_f_y_hooker_01",
+  "hash": 42647445,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Streetwalker",
+  "image": true
+ },
+ {
+  "model": "s_f_y_hooker_02",
+  "hash": 348382215,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_hooker_03",
+  "hash": 51789996,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_migrant_01",
+  "hash": 3579522037,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Migrant Worker",
+  "image": true
+ },
+ {
+  "model": "s_f_y_movprem_01",
+  "hash": 587253782,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_ranger_01",
+  "hash": 2680682039,
+  "type": "CIVFEMALE",
+  "dlc": "patchday23ng",
+  "name": "Park Ranger",
+  "image": true
+ },
+ {
+  "model": "s_f_y_scrubs_01",
+  "hash": 2874755766,
+  "type": "CIVFEMALE",
+  "dlc": "patchday4ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_sheriff_01",
+  "hash": 1096929346,
+  "type": "COP",
+  "dlc": "patchday6ng",
+  "name": "Blaine County Sheriff",
+  "image": true
+ },
+ {
+  "model": "s_f_y_shop_low",
+  "hash": 2842568196,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_shop_mid",
+  "hash": 1055701597,
+  "type": "CIVFEMALE",
+  "dlc": "patchday4ng",
+  "name": "Suburban",
+  "image": true
+ },
+ {
+  "model": "s_f_y_stripper_01",
+  "hash": 1381498905,
+  "type": "CIVFEMALE",
+  "dlc": "patchday7ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_stripper_02",
+  "hash": 1846523796,
+  "type": "CIVFEMALE",
+  "dlc": "patchday4ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_stripperlite",
+  "hash": 1544875514,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_f_y_sweatshop_01",
+  "hash": 2231547570,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_ammucountry",
+  "hash": 233415434,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_armoured_01",
+  "hash": 2512875213,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Gruppe Sechs Officer",
+  "image": true
+ },
+ {
+  "model": "s_m_m_armoured_02",
+  "hash": 1669696074,
+  "type": "civmale",
+  "dlc": "patchday6ng",
+  "name": "Gruppe Sechs Driver",
+  "image": true
+ },
+ {
+  "model": "s_m_m_autoshop_01",
+  "hash": 68070371,
+  "type": "civmale",
+  "dlc": "patchday10ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_autoshop_02",
+  "hash": 4033578141,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_autoshop_03",
+  "hash": 109850898,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_bailoffice_01",
+  "hash": 173935423,
+  "type": "civmale",
+  "dlc": "mp2024_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_bouncer_01",
+  "hash": 2681481517,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Bouncer",
+  "image": true
+ },
+ {
+  "model": "s_m_m_bouncer_02",
+  "hash": 1376128402,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_ccrew_01",
+  "hash": 3387290987,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_ccrew_02",
+  "hash": 3080868068,
+  "type": "civmale",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_ccrew_03",
+  "hash": 3867258530,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_chemsec_01",
+  "hash": 788443093,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Merryweather Domestic",
+  "image": true
+ },
+ {
+  "model": "s_m_m_ciasec_01",
+  "hash": 1650288984,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "IAA",
+  "image": true
+ },
+ {
+  "model": "s_m_m_cntrybar_01",
+  "hash": 436345731,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_cop_01",
+  "hash": 1762753038,
+  "type": "COP",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_dockwork_01",
+  "hash": 349680864,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Longshoreman",
+  "image": true
+ },
+ {
+  "model": "s_m_m_doctor_01",
+  "hash": 3564307372,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Doctor",
+  "image": true
+ },
+ {
+  "model": "s_m_m_drugprocess_01",
+  "hash": 1547070595,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_fiboffice_01",
+  "hash": 3988550982,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "FIB",
+  "image": true
+ },
+ {
+  "model": "s_m_m_fiboffice_02",
+  "hash": 653289389,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_fibsec_01",
+  "hash": 2072724299,
+  "type": "COP",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_fieldworker_01",
+  "hash": 2423573072,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_gaffer_01",
+  "hash": 2841034142,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_gardener_01",
+  "hash": 1240094341,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Gardener",
+  "image": true
+ },
+ {
+  "model": "s_m_m_gentransport",
+  "hash": 411102470,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_hairdress_01",
+  "hash": 1099825042,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_hazmatworker_01",
+  "hash": 3688051673,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_highsec_01",
+  "hash": 4049719826,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_highsec_02",
+  "hash": 691061163,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_highsec_03",
+  "hash": 518696223,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_highsec_04",
+  "hash": 1442749254,
+  "type": "civmale",
+  "dlc": "mpheist4",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_highsec_05",
+  "hash": 985359552,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_highsec_06",
+  "hash": 1902793245,
+  "type": "civmale",
+  "dlc": "mp2025_02",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_janitor",
+  "hash": 2842417644,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Janitor",
+  "image": true
+ },
+ {
+  "model": "s_m_m_lathandy_01",
+  "hash": 2659242702,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Handyman",
+  "image": true
+ },
+ {
+  "model": "s_m_m_lifeinvad_01",
+  "hash": 3724572669,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "IT Specialist",
+  "image": true
+ },
+ {
+  "model": "s_m_m_linecook",
+  "hash": 3684436375,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Kitchen Porter",
+  "image": true
+ },
+ {
+  "model": "s_m_m_lsmetro_01",
+  "hash": 1985653476,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "LS Transit",
+  "image": true
+ },
+ {
+  "model": "s_m_m_mariachi_01",
+  "hash": 2124742566,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Mariachi",
+  "image": true
+ },
+ {
+  "model": "s_m_m_marine_01",
+  "hash": 4074414829,
+  "type": "army",
+  "dlc": "basegame",
+  "name": "Army Officer",
+  "image": true
+ },
+ {
+  "model": "s_m_m_marine_02",
+  "hash": 4028996995,
+  "type": "army",
+  "dlc": "basegame",
+  "name": "Army Top Brass",
+  "image": true
+ },
+ {
+  "model": "s_m_m_migrant_01",
+  "hash": 3977045190,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Migrant Worker",
+  "image": true
+ },
+ {
+  "model": "s_m_m_movalien_01",
+  "hash": 1684083350,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Space Alien",
+  "image": true
+ },
+ {
+  "model": "s_m_m_movprem_01",
+  "hash": 3630066984,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_movspace_01",
+  "hash": 3887273010,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Astronaut",
+  "image": true
+ },
+ {
+  "model": "s_m_m_paramedic_01",
+  "hash": 3008586398,
+  "type": "MEDIC",
+  "dlc": "basegame",
+  "name": "Paramedic",
+  "image": true
+ },
+ {
+  "model": "s_m_m_pilot_01",
+  "hash": 3881519900,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Airline Pilot",
+  "image": true
+ },
+ {
+  "model": "s_m_m_pilot_02",
+  "hash": 4131252449,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Airforce Pilot",
+  "image": true
+ },
+ {
+  "model": "s_m_m_postal_01",
+  "hash": 1650036788,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Go Postal Depot",
+  "image": true
+ },
+ {
+  "model": "s_m_m_postal_02",
+  "hash": 1936142927,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Go Postal Driver",
+  "image": true
+ },
+ {
+  "model": "s_m_m_prisguard_01",
+  "hash": 1456041926,
+  "type": "civmale",
+  "dlc": "patchday22ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_raceorg_01",
+  "hash": 2597948825,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_scientist_01",
+  "hash": 1092080539,
+  "type": "civmale",
+  "dlc": "patchday6ng",
+  "name": "Scientist",
+  "image": true
+ },
+ {
+  "model": "s_m_m_security_01",
+  "hash": 3613962792,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_snowcop_01",
+  "hash": 451459928,
+  "type": "COP",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_strperf_01",
+  "hash": 2035992488,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Street Performer",
+  "image": true
+ },
+ {
+  "model": "s_m_m_strpreach_01",
+  "hash": 469792763,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Jerome",
+  "image": true
+ },
+ {
+  "model": "s_m_m_strvend_01",
+  "hash": 3465614249,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_m_studioassist_02",
+  "hash": 2679204136,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_studioprod_01",
+  "hash": 3819113407,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_studiosoueng_02",
+  "hash": 3725116432,
+  "type": "civmale",
+  "dlc": "mpsecurity",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_subcrew_01",
+  "hash": 3738560875,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_tattoo_01",
+  "hash": 3289859051,
+  "type": "civmale",
+  "dlc": "mptuner",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_m_trucker_01",
+  "hash": 1498487404,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Trucker",
+  "image": true
+ },
+ {
+  "model": "s_m_m_ups_01",
+  "hash": 2680389410,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Post Op Depot",
+  "image": true
+ },
+ {
+  "model": "s_m_m_ups_02",
+  "hash": 3502104854,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Post Op Driver",
+  "image": true
+ },
+ {
+  "model": "s_m_m_warehouse_01",
+  "hash": 660117393,
+  "type": "civmale",
+  "dlc": "mpsum2",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_o_busker_01",
+  "hash": 2912874939,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_airworker",
+  "hash": 1644266841,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Ramp Agent",
+  "image": true
+ },
+ {
+  "model": "s_m_y_ammucity_01",
+  "hash": 2651349821,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_armymech_01",
+  "hash": 1657546978,
+  "type": "army",
+  "dlc": "basegame",
+  "name": "Army Mechanic",
+  "image": true
+ },
+ {
+  "model": "s_m_y_autopsy_01",
+  "hash": 2988916046,
+  "type": "army",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_barman_01",
+  "hash": 3852538118,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_baywatch_01",
+  "hash": 189425762,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Lifeguard",
+  "image": true
+ },
+ {
+  "model": "s_m_y_blackops_01",
+  "hash": 3019107892,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Merryweather",
+  "image": true
+ },
+ {
+  "model": "s_m_y_blackops_02",
+  "hash": 2047212121,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Merryweather Commander",
+  "image": true
+ },
+ {
+  "model": "s_m_y_blackops_03",
+  "hash": 1349953339,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_busboy_01",
+  "hash": 3640249671,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_casino_01",
+  "hash": 337826907,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_chef_01",
+  "hash": 261586155,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Chef",
+  "image": true
+ },
+ {
+  "model": "s_m_y_clown_01",
+  "hash": 71929310,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Clown",
+  "image": true
+ },
+ {
+  "model": "s_m_y_clubbar_01",
+  "hash": 1299424319,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_construct_01",
+  "hash": 3621428889,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Highway Maintenance",
+  "image": true
+ },
+ {
+  "model": "s_m_y_construct_02",
+  "hash": 3321821918,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Construction",
+  "image": true
+ },
+ {
+  "model": "s_m_y_cop_01",
+  "hash": 1581098148,
+  "type": "COP",
+  "dlc": "patchday9ng",
+  "name": "LSPD",
+  "image": true
+ },
+ {
+  "model": "s_m_y_dealer_01",
+  "hash": 3835149295,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_devinsec_01",
+  "hash": 2606068340,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_dockwork_01",
+  "hash": 2255894993,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Dockworker",
+  "image": true
+ },
+ {
+  "model": "s_m_y_doorman_01",
+  "hash": 579932932,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Doorman",
+  "image": true
+ },
+ {
+  "model": "s_m_y_dwservice_01",
+  "hash": 1976765073,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_dwservice_02",
+  "hash": 4119890438,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_factory_01",
+  "hash": 1097048408,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Slaughterhouse",
+  "image": true
+ },
+ {
+  "model": "s_m_y_fireman_01",
+  "hash": 3065114024,
+  "type": "FIREMAN",
+  "dlc": "patchday3ng",
+  "name": "LSFD",
+  "image": true
+ },
+ {
+  "model": "s_m_y_garbage",
+  "hash": 4000686095,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Trash Collector",
+  "image": true
+ },
+ {
+  "model": "s_m_y_grip_01",
+  "hash": 815693290,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_hwaycop_01",
+  "hash": 1939545845,
+  "type": "COP",
+  "dlc": "patchday3ng",
+  "name": "Highway Patrol",
+  "image": true
+ },
+ {
+  "model": "s_m_y_marine_01",
+  "hash": 1702441027,
+  "type": "army",
+  "dlc": "basegame",
+  "name": "Army",
+  "image": true
+ },
+ {
+  "model": "s_m_y_marine_02",
+  "hash": 1490458366,
+  "type": "army",
+  "dlc": "basegame",
+  "name": "Army Grunt",
+  "image": true
+ },
+ {
+  "model": "s_m_y_marine_03",
+  "hash": 1925237458,
+  "type": "army",
+  "dlc": "basegame",
+  "name": "Combat Marine",
+  "image": true
+ },
+ {
+  "model": "s_m_y_mime",
+  "hash": 1021093698,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Mime",
+  "image": true
+ },
+ {
+  "model": "s_m_y_pestcont_01",
+  "hash": 1209091352,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Bugstars",
+  "image": true
+ },
+ {
+  "model": "s_m_y_pilot_01",
+  "hash": 2872052743,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_prismuscl_01",
+  "hash": 1596003233,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Bolingbroke Yard",
+  "image": true
+ },
+ {
+  "model": "s_m_y_prisoner_01",
+  "hash": 2981862233,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Bolingbroke",
+  "image": true
+ },
+ {
+  "model": "s_m_y_ranger_01",
+  "hash": 4017173934,
+  "type": "COP",
+  "dlc": "patchday23ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_robber_01",
+  "hash": 3227390873,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_sheriff_01",
+  "hash": 2974087609,
+  "type": "COP",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_shop_mask",
+  "hash": 1846684678,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_strvend_01",
+  "hash": 2457805603,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_swat_01",
+  "hash": 2374966032,
+  "type": "Swat",
+  "dlc": "basegame",
+  "name": "NOOSE",
+  "image": true
+ },
+ {
+  "model": "s_m_y_uscg_01",
+  "hash": 3389018345,
+  "type": "COP",
+  "dlc": "basegame",
+  "name": "Coastguard",
+  "image": true
+ },
+ {
+  "model": "s_m_y_valet_01",
+  "hash": 999748158,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Valet",
+  "image": true
+ },
+ {
+  "model": "s_m_y_waiter_01",
+  "hash": 2907468364,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Waiter",
+  "image": true
+ },
+ {
+  "model": "s_m_y_waretech_01",
+  "hash": 1221043248,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_westsec_01",
+  "hash": 2719478597,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_westsec_02",
+  "hash": 3200789669,
+  "type": "civmale",
+  "dlc": "mpheist3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "s_m_y_winclean_01",
+  "hash": 1426951581,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "s_m_y_xmech_01",
+  "hash": 1142162924,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Mechanic",
+  "image": true
+ },
+ {
+  "model": "s_m_y_xmech_02",
+  "hash": 3189832196,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": "LS Customs",
+  "image": true
+ },
+ {
+  "model": "s_m_y_xmech_02_mp",
+  "hash": 1762949645,
+  "type": "civmale",
+  "dlc": "mpbiker",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "slod_human",
+  "hash": 1057201338,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "slod_large_quadped",
+  "hash": 2238511874,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "slod_small_quadped",
+  "hash": 762327283,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "u_f_m_casinocash_01",
+  "hash": 3138220789,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_m_casinoshop_01",
+  "hash": 338154536,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_m_corpse_01",
+  "hash": 773063444,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": "Corpse",
+  "image": true
+ },
+ {
+  "model": "u_f_m_debbie_01",
+  "hash": 223828550,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_m_drowned_01",
+  "hash": 3623056905,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "u_f_m_miranda",
+  "hash": 1095737979,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_m_miranda_02",
+  "hash": 3954904244,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_m_promourn_01",
+  "hash": 2718472679,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_o_carol",
+  "hash": 1415150394,
+  "type": "CIVFEMALE",
+  "dlc": "patchday22ng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_o_eileen",
+  "hash": 2630685688,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_o_moviestar",
+  "hash": 894928436,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Pamela Drake",
+  "image": true
+ },
+ {
+  "model": "u_f_o_prolhost_01",
+  "hash": 3306347811,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_beth",
+  "hash": 2503965067,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_bikerchic",
+  "hash": 4198014287,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_comjane",
+  "hash": 3064628686,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": "Jane",
+  "image": true
+ },
+ {
+  "model": "u_f_y_corpse_01",
+  "hash": 2624589981,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_corpse_02",
+  "hash": 228356856,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_danceburl_01",
+  "hash": 222643882,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_dancelthr_01",
+  "hash": 130590395,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_dancerave_01",
+  "hash": 2900533745,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_hotposh_01",
+  "hash": 2526768638,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_jewelass_01",
+  "hash": 4040474158,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_lauren",
+  "hash": 967594628,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_mistress",
+  "hash": 1573528872,
+  "type": "CIVFEMALE",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_poppymich",
+  "hash": 602513566,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_poppymich_02",
+  "hash": 1823868411,
+  "type": "CIVFEMALE",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_princess",
+  "hash": 3538133636,
+  "type": "CIVFEMALE",
+  "dlc": "mppatchesng",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_f_y_spyactress",
+  "hash": 1535236204,
+  "type": "CIVFEMALE",
+  "dlc": "patchday3ng",
+  "name": "Model",
+  "image": true
+ },
+ {
+  "model": "u_f_y_taylor",
+  "hash": 450271392,
+  "type": "CIVFEMALE",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_aldinapoli",
+  "hash": 4042020578,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_bankman",
+  "hash": 3272005365,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_bikehire_01",
+  "hash": 1984382277,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_blane",
+  "hash": 2543361176,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_curtis",
+  "hash": 4161104501,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_doa_01",
+  "hash": 1646160893,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_edtoh",
+  "hash": 712602007,
+  "type": "civmale",
+  "dlc": "mpheist",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_fibarchitect",
+  "hash": 874722259,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_filmdirector",
+  "hash": 728636342,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_glenstank_01",
+  "hash": 1169888870,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_griff_01",
+  "hash": 3293887675,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Griff",
+  "image": true
+ },
+ {
+  "model": "u_m_m_jesus_01",
+  "hash": 3459037009,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Jesse",
+  "image": true
+ },
+ {
+  "model": "u_m_m_jewelsec_01",
+  "hash": 2899099062,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_jewelthief",
+  "hash": 3872144604,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_juggernaut_03",
+  "hash": 2680892058,
+  "type": "civmale",
+  "dlc": "mp2023_01",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "u_m_m_markfost",
+  "hash": 479578891,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_partytarget",
+  "hash": 2180468199,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_prolsec_01",
+  "hash": 1888624839,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_promourn_01",
+  "hash": 3465937675,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_rivalpap",
+  "hash": 1624626906,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_spyactor",
+  "hash": 2886641112,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Spy",
+  "image": true
+ },
+ {
+  "model": "u_m_m_streetart_01",
+  "hash": 1813637474,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_vince",
+  "hash": 2526968950,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_willyfist",
+  "hash": 2423691919,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_m_yeti",
+  "hash": 2363925622,
+  "type": "civmale",
+  "dlc": "mp2023_02",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "u_m_m_yulemonster",
+  "hash": 3543068589,
+  "type": "civmale",
+  "dlc": "mpchristmas3",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "u_m_o_dean",
+  "hash": 4188740747,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_o_filmnoir",
+  "hash": 732742363,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_o_finguru_01",
+  "hash": 1189322339,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Bill Binder",
+  "image": true
+ },
+ {
+  "model": "u_m_o_taphillbilly",
+  "hash": 2585681490,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_o_tramp_01",
+  "hash": 1787764635,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_abner",
+  "hash": 4037813798,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_antonb",
+  "hash": 3479321132,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_babyd",
+  "hash": 3658575486,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_baygor",
+  "hash": 1380197501,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Baygor",
+  "image": true
+ },
+ {
+  "model": "u_m_y_burgerdrug_01",
+  "hash": 2340239206,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_caleb",
+  "hash": 4150317356,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_chip",
+  "hash": 610290475,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_corpse_01",
+  "hash": 2495782975,
+  "type": "civmale",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_croupthief_01",
+  "hash": 2145640135,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_cyclist_01",
+  "hash": 755956971,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_danceburl_01",
+  "hash": 1443057394,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_dancelthr_01",
+  "hash": 4202382694,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_dancerave_01",
+  "hash": 2145639711,
+  "type": "civmale",
+  "dlc": "mpbattle",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_fibmugger_01",
+  "hash": 2243544680,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_gabriel",
+  "hash": 1278330017,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_guido_01",
+  "hash": 3333724719,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_gunvend_01",
+  "hash": 3005388626,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_hippie_01",
+  "hash": 4030826507,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Andy Moon",
+  "image": true
+ },
+ {
+  "model": "u_m_y_imporage",
+  "hash": 880829941,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Impotent Rage",
+  "image": true
+ },
+ {
+  "model": "u_m_y_juggernaut_01",
+  "hash": 2431602996,
+  "type": "civmale",
+  "dlc": "mpchristmas2017",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_juggernaut_02",
+  "hash": 2738943447,
+  "type": "civmale",
+  "dlc": "mpsum2",
+  "name": null,
+  "image": false
+ },
+ {
+  "model": "u_m_y_justin",
+  "hash": 2109968527,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_mani",
+  "hash": 3367706194,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": "Mani",
+  "image": true
+ },
+ {
+  "model": "u_m_y_militarybum",
+  "hash": 1191548746,
+  "type": "civmale",
+  "dlc": "patchday3ng",
+  "name": "Clinton",
+  "image": true
+ },
+ {
+  "model": "u_m_y_paparazzi",
+  "hash": 1346941736,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_party_01",
+  "hash": 921110016,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_pogo_01",
+  "hash": 3696858125,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": "Pogo The Space Monkey",
+  "image": true
+ },
+ {
+  "model": "u_m_y_prisoner_01",
+  "hash": 2073775040,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_proldriver_01",
+  "hash": 2237544099,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_rsranger_01",
+  "hash": 1011059922,
+  "type": "civmale",
+  "dlc": "patchday4ng",
+  "name": "Republican Space Ranger",
+  "image": true
+ },
+ {
+  "model": "u_m_y_sbike",
+  "hash": 1794381917,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_smugmech_01",
+  "hash": 3446096293,
+  "type": "civmale",
+  "dlc": "mpsmuggler",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_staggrm_01",
+  "hash": 2442448387,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_tattoo_01",
+  "hash": 2494442380,
+  "type": "civmale",
+  "dlc": "basegame",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_ushi",
+  "hash": 4218162071,
+  "type": "civmale",
+  "dlc": "mpvinewood",
+  "name": null,
+  "image": true
+ },
+ {
+  "model": "u_m_y_zombie_01",
+  "hash": 2890614022,
+  "type": "civmale",
+  "dlc": "mppatchesng",
+  "name": "Zombie",
+  "image": true
+ }
+]

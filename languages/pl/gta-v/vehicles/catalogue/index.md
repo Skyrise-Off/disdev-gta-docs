@@ -160,4 +160,15 @@ Wszystkie pojazdy z gry (921), jedna strona na klasę. Każdy pojazd ma obraz, w
 
 Pojazdy bez marki (156) znajdują się w swojej klasie z oznaczeniem „Bez marki”. Bezpośredni link do pojazdu: `<class>.md#<model name>`.
 
+## Dane bagażnika
+
+- **Bagażnik**: gdzie jest bagażnik (z przodu, z tyłu, z przodu i z tyłu, brak). „Nieznane”, gdy żadne źródło tego nie potwierdza: nigdy nie zgadujemy.
+- **Ukryć osobę**: czy bagażnik jest dość duży, by realistycznie ukryć w nim osobę.
+- **Źródła**: obserwacja w grze; flagi `FLAG_BOOT_IN_FRONT` i `FLAG_FRONT_BOOT` (bagażnik z przodu) oraz `FLAG_NO_BOOT` (brak bagażnika z tyłu, tylko samochody) z danych gry; typ pojazdu (motocykle i rowery nie mają bagażnika; samoloty, łodzie, pociągi i przyczepy nie dotyczą).
+- Plik danych [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) daje każdemu pojazdowi pole `trunk` dla skryptów: `location`, `front`, `rear`, `engine`, `person` (`null` = nieznane), otwierane klapy modelu (`lids`: kości `bonnet`, `boot`, `boot2`), flagi bagażnika i źródła.
+
+## Tylko Expanded & Enhanced
+
+Te pojazdy istnieją tylko w GTA V Expanded & Enhanced Edition. Są w danych gry (pakiet DLC `mpg9ec`), ale nie pojawiają się na serwerze FiveM Legacy, niezależnie od game build (sprawdzono na buildzie 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Źródła: lista pojazdów gry; wyświetlane nazwy, hashe, DLC i obrazy z [dokumentacji FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Sprawdzono 2026-12-12.

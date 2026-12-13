@@ -21,8 +21,7 @@ module.exports = {
   },
   titles: {
     home: 'Strona główna', gtav: 'GTA V', vehicles: 'Pojazdy', catalogue: 'Katalog pojazdów', brands: 'Marki pojazdów', brandsTable: 'Tabela marek',
-    classes: 'Klasy pojazdów', weapons: 'Broń', manufacturers: 'Producenci broni', places: 'Miejsca', characters: 'Postacie',
-    companies: 'Firmy i marki', missions: 'Misje i skoki', natives: 'Natywne funkcje i dane',
+    classes: 'Klasy pojazdów', weapons: 'Broń', manufacturers: 'Producenci broni', natives: 'Natywne funkcje i dane',
   },
   weaponCats: { melee: 'Broń biała', pistols: 'Pistolety', smgs: 'Pistolety maszynowe', 'assault-rifles': 'Karabiny szturmowe', shotguns: 'Strzelby', 'sniper-rifles': 'Karabiny snajperskie', 'machine-guns': 'Karabiny maszynowe', heavy: 'Broń ciężka', thrown: 'Broń miotana', misc: 'Różne' },
   kinds: { cars: 'samochody', motorcycles: 'motocykle', bicycles: 'rowery', utility: 'użytkowe', boats: 'łodzie', helicopters: 'helikoptery', planes: 'samoloty', trains: 'pociągi' },
@@ -36,7 +35,7 @@ module.exports = {
     contribute: 'Chcesz coś dodać? Zobacz, [jak dodać stronę](https://github.com/Skyrise-Off/gta-docs#add-a-page) na GitHubie.',
     gtavText: 'GTA V i GTA Online',
   },
-  gtav: { intro: 'Wybierz kategorię.', cards: { vehicles: 'Katalog, marki, klasy', places: 'Miejsca, wnętrza, współrzędne', weapons: 'Broń i jej producenci', characters: 'Postacie i pedy', companies: 'Fikcyjne marki poza pojazdami', missions: 'Misje, skoki, aktywności', natives: 'Natywne funkcje i listy danych gry' } },
+  gtav: { intro: 'Wybierz kategorię.', cards: { vehicles: 'Katalog, marki, klasy', weapons: 'Broń i jej producenci', natives: 'Natywne funkcje i listy danych gry' } },
   vehicles: { catalogueText: n => `Wszystkie pojazdy z obrazem (${n})`, brandsText: n => `Marki: ${n}, każda na osobnej stronie`, classesText: n => `Klasy pojazdów w grze (${n})` },
   classes: {
     intro: 'Numery zwracane przez natywną funkcję `GET_VEHICLE_CLASS`. Każda klasa otwiera swoją stronę katalogu. Liczby pochodzą z listy pojazdów gry.',
@@ -98,12 +97,7 @@ module.exports = {
     manTitle: name => `${name} (broń)`,
   },
   stubs: {
-    places: 'Miejsca na mapie, wnętrza, współrzędne przydatne w skryptach.',
-    characters: 'Postacie z fabuły, pedy i modele pedów.',
-    companies: 'Fikcyjne marki i firmy poza pojazdami: napoje, sklepy, banki, media… Marki pojazdów są w sekcji [Marki pojazdów](../vehicles/brands/index.md).',
-    missions: 'Misje fabularne, skoki i aktywności w GTA Online. Dobry punkt wyjścia: [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) i [Heists](https://gta.fandom.com/wiki/Heists) na GTA Wiki.',
     natives: 'Publiczne źródła techniczne o GTA V (natywne funkcje, listy modeli, animacje, dźwięki…).',
-    todo: 'Do uzupełnienia na bieżąco.',
     nativesCols: ['Źródło', 'Zawartość'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'Natywne funkcje GTA i CFX'],

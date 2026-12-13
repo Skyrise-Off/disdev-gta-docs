@@ -23,12 +23,23 @@ const codeRow = (label, value, L) => `<div><dt>${label}</dt><dd title="${esc(val
 const picture = (src, alt, noImage, fit) => src ? `<span class="vpic${fit ? ' vpic--' + fit : ''}"><img src="${src}" alt="${esc(alt)}" width="160" height="90" loading="lazy" decoding="async"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
 const cardName = (name, href) => href ? `<a class="vname" href="${href}" title="${esc(name)}">${esc(name)}</a>` : `<span class="vname" title="${esc(name)}">${esc(name)}</span>`;
 const subtitle = (label, href, logo) => href ? `<a class="vsub" href="${href}">${logo ? `<img src="${logo}" alt="" loading="lazy" decoding="async">` : ''}<span>${esc(label)}</span></a>` : `<span class="vsub vsub--none">${esc(label)}</span>`;
+// Trunk facts (vehicles.json, field trunk): where the trunk is and whether a person can hide in it; the tooltip names the sources.
+const trunkPlace = (k, T) => k.location !== 'unknown' ? T.loc[k.location] : k.front === true ? T.frontOnlyKnown : k.rear === false ? T.notRear : T.loc.unknown;
+const trunkRows = (k, T) => {
+  if (!k || k.location === 'n/a') return '';
+  const src = k.src.length ? `${T.source}: ${k.src.map(x => T.src[x]).join(', ')}` : '';
+  const place = trunkPlace(k, T) + (k.engine === 'rear' ? ` · ${T.engineRear}` : '');
+  const person = k.person === true ? T.yes : k.person === false ? T.no : T.unknown;
+  const tip = x => src ? `${x} (${src})` : x;
+  return row(T.label, esc(place), tip(place)) + row(T.person, esc(person), tip(person));
+};
 // dirs: { brands: path to the brands folder, catalogue: path to the catalogue folder } from the current page.
 const vehicleCard = (v, t, L, dirs, opts = {}) => {
   const b = brandByMake[v.make];
   const sub = b ? subtitle(b.name, `${dirs.brands}${b.slug}.html`, b.logo) : subtitle(t.words.noBrand);
   const cls = `<a href="${dirs.catalogue}${CLASS_SLUG[v.class]}.html">${CLASSES[v.class]}</a>`;
-  return `<div class="vcard"${opts.withId ? ` id="${v.spawn}"` : ''}>${picture(v.image && FIVEM_VEHICLE(v.spawn), v.name, t.words.noImage)}<div class="vbody">${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row('Class', cls)}</dl></div></div>`;
+  const edition = v.edition === 'enhanced' ? row(L.trunk.edition, esc(L.trunk.enhanced), L.trunk.enhancedLong) : '';
+  return `<div class="vcard"${opts.withId ? ` id="${v.spawn}"` : ''}>${picture(v.image && FIVEM_VEHICLE(v.spawn), v.name, t.words.noImage)}<div class="vbody">${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row('Class', cls)}${edition}${trunkRows(v.trunk, L.trunk)}</dl></div></div>`;
 };
 
 // ---------- weapon components and tints (FiveM documentation) ----------
@@ -52,4 +63,4 @@ const swatch = name => {
   return `<span class="tint-swatch" style="background: ${bg}" aria-hidden="true"></span>`;
 };
 
-module.exports = { logoWidth, logoImg, joaat, COPY_ICON, copyBtn, row, codeRow, picture, cardName, subtitle, vehicleCard, COMP_TYPES, compType, compAnchor, compIndex, TINT_COLORS, swatch };
+module.exports = { trunkPlace, logoWidth, logoImg, joaat, COPY_ICON, copyBtn, row, codeRow, picture, cardName, subtitle, vehicleCard, COMP_TYPES, compType, compAnchor, compIndex, TINT_COLORS, swatch };

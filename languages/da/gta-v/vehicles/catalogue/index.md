@@ -160,4 +160,15 @@ Alle spillets 921 køretøjer, én side pr. klasse. Hvert køretøj vises med bi
 
 De 156 køretøjer uden mærke står i deres klasse med etiketten »Intet mærke«. Direkte link til et køretøj: `<class>.md#<model name>`.
 
+## Oplysninger om bagagerum
+
+- **Bagagerum**: hvor bagagerummet sidder (foran, bagi, foran og bagi, intet). „Ukendt“, når ingen kilde bekræfter det: vi gætter aldrig.
+- **Gemme en person**: om bagagerummet er stort nok til, at en person realistisk kan gemme sig i det.
+- **Kilder**: iagttagelse i spillet; flagene `FLAG_BOOT_IN_FRONT` og `FLAG_FRONT_BOOT` (bagagerum foran) og `FLAG_NO_BOOT` (intet bagagerum bagi, kun biler) i spildataene; køretøjstypen (motorcykler og cykler har intet bagagerum; fly, både, tog og trailere er ikke omfattet).
+- Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) giver hvert køretøj et felt `trunk` til scripts: `location`, `front`, `rear`, `engine`, `person` (`null` = ukendt), modellens klapper (`lids`: knoglerne `bonnet`, `boot`, `boot2`), bagagerumsflagene og kilderne.
+
+## Kun Expanded & Enhanced
+
+Disse køretøjer findes kun i GTA V Expanded & Enhanced Edition. De står i spildataene (DLC-pakke `mpg9ec`), men dukker ikke op på en FiveM Legacy-server, uanset game build (tjekket med build 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Kilder: spillets køretøjsliste; visningsnavne, hashes, DLC og billeder fra [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Set den 2026-12-12.

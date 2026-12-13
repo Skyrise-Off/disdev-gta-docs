@@ -160,4 +160,15 @@ Všechna vozidla hry (921), jedna stránka na třídu. U každého vozidla je ob
 
 Vozidla bez značky (156) jsou ve své třídě se štítkem „Bez značky“. Přímý odkaz na vozidlo: `<class>.md#<model name>`.
 
+## Údaje o kufru
+
+- **Kufr**: kde je kufr (vpředu, vzadu, vpředu i vzadu, žádný). „Neznámé“, když to žádný zdroj nepotvrzuje: nikdy nehádáme.
+- **Ukrýt osobu**: zda je kufr dost velký, aby se v něm člověk realisticky ukryl.
+- **Zdroje**: pozorování ve hře; příznaky `FLAG_BOOT_IN_FRONT` a `FLAG_FRONT_BOOT` (kufr vpředu) a `FLAG_NO_BOOT` (vzadu kufr není, jen auta) z dat hry; typ vozidla (motorky a kola kufr nemají; letadla, lodě, vlaky a přívěsy se netýkají).
+- Datový soubor [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) dává každému vozidlu pole `trunk` pro skripty: `location`, `front`, `rear`, `engine`, `person` (`null` = neznámé), otvírací víka modelu (`lids`: kosti `bonnet`, `boot`, `boot2`), příznaky kufru a zdroje.
+
+## Jen Expanded & Enhanced
+
+Tato vozidla existují jen v GTA V Expanded & Enhanced Edition. Jsou v datech hry (balíček DLC `mpg9ec`), ale na serveru FiveM Legacy se neobjeví při žádném game buildu (ověřeno na buildu 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Zdroje: seznam vozidel hry; zobrazované názvy, hashe, DLC a obrázky z [dokumentace FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Navštíveno 2026-12-12.

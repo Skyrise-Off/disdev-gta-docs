@@ -5,6 +5,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+- Trunk facts on every vehicle card and in `vehicles.json` (field `trunk`: `location`, `front`, `rear`, `engine`, `person`, model lids, boot flags, sources), from in-game observation, the boot flags of the game data and the vehicle type; « unknown » when no source settles it.
+- Places: the 97 map zones and 385 interiors with coordinates.
+- Characters: the three protagonists and the 1,109 ped models by group (hash, ped type, DLC pack, picture).
+- Missions: the GTA V story mission list (giver, part, links to the heist pages) and the side mission strands.
+- Companies and Brands are now two sections: 605 in-game businesses by kind; vehicle brands, weapon manufacturers and 183 product brands.
+- Patreon button in the header, next to Discord, and in the footer.
+
+### Changed
+- The five Expanded & Enhanced vehicles (Astron Custom, Arbiter GT, S95, Cyclone II, Weaponized Ignus) are marked « Enhanced only »: in the game data (DLC pack mpg9ec) but not spawnable on FiveM Legacy.
+
+### Removed
+- The « Companies and brands » placeholder page (replaced by Companies and Brands).
+
 ## [1.0.1] - 2026-12-12
 
 ### Changed

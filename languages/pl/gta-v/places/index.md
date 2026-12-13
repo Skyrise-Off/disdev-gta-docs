@@ -2,6 +2,19 @@
 title: "Miejsca"
 parent: "GTA V"
 nav_order: 2
+has_children: true
+has_toc: false
+cards:
+  - title: "Strefy"
+    url: "/pl/gta-v/places/zones.html"
+    image: "/assets/images/cards/places.webp"
+    text: "Strefy mapy (97) i ich nazwy"
+    icon: "world"
+  - title: "Wnętrza"
+    url: "/pl/gta-v/places/interiors.html"
+    image: "/assets/images/cards/places.webp"
+    text: "Wnętrza (385) z pozycjami"
+    icon: "home"
 permalink: "/pl/gta-v/places/"
 icon: "map-pin"
 lang: "pl"
@@ -12,6 +25,6 @@ generated: true
 
 # Miejsca
 
-Miejsca na mapie, wnętrza, współrzędne przydatne w skryptach.
+Strefy mapy i wnętrza GTA V, ze współrzędnymi do skryptów.
 
-Do uzupełnienia na bieżąco.
+{% include cards.html items=page.cards %}

@@ -2,6 +2,19 @@
 title: "Locaties"
 parent: "GTA V"
 nav_order: 2
+has_children: true
+has_toc: false
+cards:
+  - title: "Zones"
+    url: "/nl/gta-v/places/zones.html"
+    image: "/assets/images/cards/places.webp"
+    text: "De 97 kaartzones en hun namen"
+    icon: "world"
+  - title: "Interieurs"
+    url: "/nl/gta-v/places/interiors.html"
+    image: "/assets/images/cards/places.webp"
+    text: "385 interieurs met hun positie"
+    icon: "home"
 permalink: "/nl/gta-v/places/"
 icon: "map-pin"
 lang: "nl"
@@ -12,6 +25,6 @@ generated: true
 
 # Locaties
 
-Locaties op de kaart, interieurs, handige coördinaten voor scripts.
+Kaartzones en interieurs van GTA V, met coördinaten voor scripts.
 
-Wordt gaandeweg aangevuld.
+{% include cards.html items=page.cards %}

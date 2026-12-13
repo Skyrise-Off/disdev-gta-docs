@@ -10,8 +10,7 @@ module.exports = {
   },
   titles: {
     home: 'Forside', gtav: 'GTA V', vehicles: 'Køretøjer', catalogue: 'Køretøjskatalog', brands: 'Køretøjsmærker', brandsTable: 'Tabel over mærker',
-    classes: 'Køretøjsklasser', weapons: 'Våben', manufacturers: 'Våbenproducenter', places: 'Steder', characters: 'Personer',
-    companies: 'Virksomheder og mærker', missions: 'Missioner og kup', natives: 'Natives og data',
+    classes: 'Køretøjsklasser', weapons: 'Våben', manufacturers: 'Våbenproducenter', natives: 'Natives og data',
   },
   weaponCats: { melee: 'Nærkamp', pistols: 'Pistoler', smgs: 'Maskinpistoler', 'assault-rifles': 'Stormgeværer', shotguns: 'Haglgeværer', 'sniper-rifles': 'Snigskyttegeværer', 'machine-guns': 'Maskingeværer', heavy: 'Tunge våben', thrown: 'Kastevåben', misc: 'Diverse' },
   kinds: { cars: 'biler', motorcycles: 'motorcykler', bicycles: 'cykler', utility: 'nyttekøretøjer', boats: 'både', helicopters: 'helikoptere', planes: 'fly', trains: 'tog' },
@@ -25,7 +24,7 @@ module.exports = {
     contribute: 'Vil du tilføje noget? Se [hvordan man tilføjer en side](https://github.com/Skyrise-Off/gta-docs#add-a-page) på GitHub.',
     gtavText: 'GTA V og GTA Online',
   },
-  gtav: { intro: 'Vælg en kategori.', cards: { vehicles: 'Katalog, mærker, klasser', places: 'Steder, interiører, koordinater', weapons: 'Våben og deres producenter', characters: 'Personer og peds', companies: 'Fiktive mærker ud over køretøjer', missions: 'Missioner, kup, aktiviteter', natives: 'Natives og lister over spildata' } },
+  gtav: { intro: 'Vælg en kategori.', cards: { vehicles: 'Katalog, mærker, klasser', weapons: 'Våben og deres producenter', natives: 'Natives og lister over spildata' } },
   vehicles: { catalogueText: n => `Alle ${n} køretøjer med billede`, brandsText: n => `${n} mærker, én side hver`, classesText: n => `Spillets ${n} klasser` },
   classes: {
     intro: 'Tal returneret af native-funktionen `GET_VEHICLE_CLASS`. Hver klasse åbner sin katalogside. Antallene stammer fra spillets køretøjsliste.',
@@ -87,12 +86,7 @@ module.exports = {
     manTitle: name => `${name} (våben)`,
   },
   stubs: {
-    places: 'Steder på kortet, interiører, koordinater nyttige til scripts.',
-    characters: 'Historiens personer, peds og ped-modeller.',
-    companies: 'Fiktive mærker og virksomheder ud over køretøjer: drikkevarer, butikker, banker, medier… Køretøjsmærker findes under [Køretøjsmærker](../vehicles/brands/index.md).',
-    missions: 'Historiemissioner, kup og aktiviteter i GTA Online. Et godt udgangspunkt: [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) og [Heists](https://gta.fandom.com/wiki/Heists) på GTA Wiki.',
     natives: 'Offentlige tekniske kilder om GTA V (natives, modellister, animationer, lyde…).',
-    todo: 'Udfyldes løbende.',
     nativesCols: ['Kilde', 'Indhold'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'GTA- og CFX-natives'],

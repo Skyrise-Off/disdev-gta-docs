@@ -160,4 +160,15 @@ Alla 921 fordon i spelet, en sida per klass. Varje fordon visar bild, visningsna
 
 De 156 fordonen utan märke ligger i sin klass med etiketten ”Inget märke”. Direktlänk till ett fordon: `<class>.md#<model name>`.
 
+## Uppgifter om bagageutrymmet
+
+- **Bagageutrymme**: var bagageutrymmet sitter (fram, bak, fram och bak, inget). ”Okänt” när ingen källa bekräftar det: vi gissar aldrig.
+- **Gömma en person**: om utrymmet är stort nog för att en person realistiskt ska kunna gömma sig där.
+- **Källor**: iakttagelse i spelet; flaggorna `FLAG_BOOT_IN_FRONT` och `FLAG_FRONT_BOOT` (bagage fram) och `FLAG_NO_BOOT` (inget bagage bak, bara bilar) i speldatan; fordonstypen (motorcyklar och cyklar har inget bagageutrymme; flygplan, båtar, tåg och släp berörs inte).
+- Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) ger varje fordon ett fält `trunk` för skript: `location`, `front`, `rear`, `engine`, `person` (`null` = okänt), modellens luckor (`lids`: benen `bonnet`, `boot`, `boot2`), bagageflaggorna och källorna.
+
+## Bara Expanded & Enhanced
+
+Dessa fordon finns bara i GTA V Expanded & Enhanced Edition. De finns i speldatan (DLC-paket `mpg9ec`) men dyker inte upp på en FiveM Legacy-server, oavsett game build (kontrollerat med build 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Källor: spelets fordonslista; visningsnamn, hashar, DLC och bilder från [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Hämtad 2026-12-12.

@@ -2,6 +2,19 @@
 title: "Places"
 parent: "GTA V"
 nav_order: 2
+has_children: true
+has_toc: false
+cards:
+  - title: "Zones"
+    url: "/gta-v/places/zones.html"
+    image: "/assets/images/cards/places.webp"
+    text: "The 97 map zones and their names"
+    icon: "world"
+  - title: "Interiors"
+    url: "/gta-v/places/interiors.html"
+    image: "/assets/images/cards/places.webp"
+    text: "385 interiors with their positions"
+    icon: "home"
 icon: "map-pin"
 lang: "en"
 generated: true
@@ -11,6 +24,6 @@ generated: true
 
 # Places
 
-Places of the map, interiors, coordinates useful for scripts.
+Map zones and interiors of GTA V, with coordinates for scripts.
 
-To be filled as we go.
+{% include cards.html items=page.cards %}

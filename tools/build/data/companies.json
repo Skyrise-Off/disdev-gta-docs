@@ -1,0 +1,2470 @@
+{
+ "source": "GTA Wiki, Category:Businesses_in_GTA_V and the type categories of each page (MediaWiki API)",
+ "groups": [
+  {
+   "id": "banks",
+   "items": [
+    {
+     "name": "Augury Insurance",
+     "wiki": "Augury Insurance"
+    },
+    {
+     "name": "Bank of Liberty",
+     "wiki": "Bank of Liberty (HD Universe)"
+    },
+    {
+     "name": "BAWSAQ",
+     "wiki": "BAWSAQ"
+    },
+    {
+     "name": "Blaine County Savings Bank",
+     "wiki": "Blaine County Savings Bank"
+    },
+    {
+     "name": "Echo Rock Insurance & Financial Services",
+     "wiki": "Echo Rock Insurance & Financial Services"
+    },
+    {
+     "name": "Fleeca",
+     "wiki": "Fleeca"
+    },
+    {
+     "name": "HighLife",
+     "wiki": "HighLife"
+    },
+    {
+     "name": "International Online Unlimited",
+     "wiki": "International Online Unlimited"
+    },
+    {
+     "name": "Kayton",
+     "wiki": "Kayton"
+    },
+    {
+     "name": "Limit",
+     "wiki": "Limit"
+    },
+    {
+     "name": "Lombank",
+     "wiki": "Lombank"
+    },
+    {
+     "name": "Maze Bank",
+     "wiki": "Maze Bank"
+    },
+    {
+     "name": "Minotaur Finance",
+     "wiki": "Minotaur Finance"
+    },
+    {
+     "name": "Mors Mutual Insurance",
+     "wiki": "Mors Mutual Insurance"
+    },
+    {
+     "name": "Pacific Standard Public Deposit Bank",
+     "wiki": "Pacific Standard Public Deposit Bank"
+    },
+    {
+     "name": "Penris",
+     "wiki": "Penris"
+    },
+    {
+     "name": "Schlongberg Sachs",
+     "wiki": "Schlongberg Sachs"
+    },
+    {
+     "name": "Shark",
+     "wiki": "Shark (company)"
+    },
+    {
+     "name": "T&X Accountancy",
+     "wiki": "T&X Accountancy"
+    },
+    {
+     "name": "Total Bankers",
+     "wiki": "Total Bankers"
+    },
+    {
+     "name": "Union Depository",
+     "wiki": "Union Depository"
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "items": [
+    {
+     "name": "&Action",
+     "wiki": "&Action"
+    },
+    {
+     "name": "AKAN Records",
+     "wiki": "AKAN Records"
+    },
+    {
+     "name": "Badger",
+     "wiki": "Badger"
+    },
+    {
+     "name": "Bleeter",
+     "wiki": "Bleeter"
+    },
+    {
+     "name": "Brains Quarterly",
+     "wiki": "Brains Quarterly"
+    },
+    {
+     "name": "Canyon Entertainment",
+     "wiki": "Canyon Entertainment"
+    },
+    {
+     "name": "Climatic Candid Channel",
+     "wiki": "Climatic Candid Channel"
+    },
+    {
+     "name": "Conglomerated National Television",
+     "wiki": "Conglomerated National Television"
+    },
+    {
+     "name": "Daily Globe",
+     "wiki": "Daily Globe"
+    },
+    {
+     "name": "Daily Rag",
+     "wiki": "Daily Rag"
+    },
+    {
+     "name": "Designer Slave",
+     "wiki": "Designer Slave"
+    },
+    {
+     "name": "Detox With Fabien",
+     "wiki": "Detox With Fabien"
+    },
+    {
+     "name": "Dreyfuss Productions",
+     "wiki": "Dreyfuss Productions"
+    },
+    {
+     "name": "Dynasty 8",
+     "wiki": "Dynasty 8"
+    },
+    {
+     "name": "Eyefind.info",
+     "wiki": "Eyefind.info"
+    },
+    {
+     "name": "Forin & Moodie Collection",
+     "wiki": "Forin & Moodie Collection"
+    },
+    {
+     "name": "Fred's Pictures",
+     "wiki": "Fred's Pictures"
+    },
+    {
+     "name": "Ladygarden",
+     "wiki": "Ladygarden"
+    },
+    {
+     "name": "Las Mentiras",
+     "wiki": "Las Mentiras"
+    },
+    {
+     "name": "Lenny Avery Realty",
+     "wiki": "Lenny Avery Realty"
+    },
+    {
+     "name": "Liberty Tree",
+     "wiki": "Liberty Tree (HD Universe)"
+    },
+    {
+     "name": "Lifeinvader",
+     "wiki": "Lifeinvader"
+    },
+    {
+     "name": "Los Santos Meteor",
+     "wiki": "Los Santos Meteor"
+    },
+    {
+     "name": "Los Santos Shepherd",
+     "wiki": "Los Santos Shepherd"
+    },
+    {
+     "name": "Lowenstein Pictures",
+     "wiki": "Lowenstein Pictures"
+    },
+    {
+     "name": "LS Quik",
+     "wiki": "LS Quik"
+    },
+    {
+     "name": "LS24",
+     "wiki": "LS24"
+    },
+    {
+     "name": "Ludendorff Weekly",
+     "wiki": "Ludendorff Weekly"
+    },
+    {
+     "name": "MeTV",
+     "wiki": "MeTV"
+    },
+    {
+     "name": "Misfire Games",
+     "wiki": "Misfire Games"
+    },
+    {
+     "name": "Monomania",
+     "wiki": "Monomania"
+    },
+    {
+     "name": "Number 2 Comics",
+     "wiki": "Number 2 Comics"
+    },
+    {
+     "name": "Partial Pictures",
+     "wiki": "Partial Pictures (HD Universe)"
+    },
+    {
+     "name": "Prattle",
+     "wiki": "Prattle"
+    },
+    {
+     "name": "PSYCHe",
+     "wiki": "PSYCHe"
+    },
+    {
+     "name": "Publiclibertyonline.com",
+     "wiki": "Publiclibertyonline.com"
+    },
+    {
+     "name": "Pussycat",
+     "wiki": "Pussycat"
+    },
+    {
+     "name": "Richards Majestic Productions",
+     "wiki": "Richards Majestic Productions"
+    },
+    {
+     "name": "Ringo Fire Productions",
+     "wiki": "Ringo Fire Productions"
+    },
+    {
+     "name": "Shrink Monthly",
+     "wiki": "Shrink Monthly"
+    },
+    {
+     "name": "Talkin' Balls!",
+     "wiki": "Talkin' Balls!"
+    },
+    {
+     "name": "The Reality Mill",
+     "wiki": "The Reality Mill"
+    },
+    {
+     "name": "The Senora Beacon",
+     "wiki": "The Senora Beacon"
+    },
+    {
+     "name": "Tinkle",
+     "wiki": "Tinkle"
+    },
+    {
+     "name": "Vice City Sentinel",
+     "wiki": "Vice City Sentinel"
+    },
+    {
+     "name": "Weazel",
+     "wiki": "Weazel"
+    },
+    {
+     "name": "West Coast Classics Magazine",
+     "wiki": "West Coast Classics Magazine"
+    },
+    {
+     "name": "Whiz",
+     "wiki": "Whiz"
+    },
+    {
+     "name": "WNKA International Newspaper",
+     "wiki": "WNKA International Newspaper"
+    },
+    {
+     "name": "Wrist Action",
+     "wiki": "Wrist Action"
+    }
+   ]
+  },
+  {
+   "id": "restaurants",
+   "items": [
+    {
+     "name": "Al Dente's",
+     "wiki": "Al Dente's"
+    },
+    {
+     "name": "Attack-a-Taco",
+     "wiki": "Attack-a-Taco"
+    },
+    {
+     "name": "Bean Machine",
+     "wiki": "Bean Machine"
+    },
+    {
+     "name": "Beefy Bill's Burger Bar",
+     "wiki": "Beefy Bill's Burger Bar"
+    },
+    {
+     "name": "Belly-Up Fish & Seafood Processing Plant",
+     "wiki": "Belly-Up Fish & Seafood Processing Plant"
+    },
+    {
+     "name": "Biglogs Corp.",
+     "wiki": "Biglogs Corp."
+    },
+    {
+     "name": "Bishop's Chicken",
+     "wiki": "Bishop's Chicken"
+    },
+    {
+     "name": "Bite!",
+     "wiki": "Bite!"
+    },
+    {
+     "name": "Burger Shot",
+     "wiki": "Burger Shot (HD Universe)"
+    },
+    {
+     "name": "Café Redemption",
+     "wiki": "Café Redemption"
+    },
+    {
+     "name": "Cheap Shot Coffee",
+     "wiki": "Cheap Shot Coffee"
+    },
+    {
+     "name": "Chihuahua Hotdogs",
+     "wiki": "Chihuahua Hotdogs"
+    },
+    {
+     "name": "Clappers",
+     "wiki": "Clappers"
+    },
+    {
+     "name": "Cluckin' Bell",
+     "wiki": "Cluckin' Bell (HD Universe)"
+    },
+    {
+     "name": "Cool Beans",
+     "wiki": "Cool Beans"
+    },
+    {
+     "name": "Crucial Fix",
+     "wiki": "Crucial Fix"
+    },
+    {
+     "name": "Dickies Bagels",
+     "wiki": "Dickies Bagels"
+    },
+    {
+     "name": "Ground & Pound Café",
+     "wiki": "Ground & Pound Café"
+    },
+    {
+     "name": "Gyro Day Hot Food",
+     "wiki": "Gyro Day Hot Food"
+    },
+    {
+     "name": "Haute",
+     "wiki": "Haute"
+    },
+    {
+     "name": "Hearty Taco",
+     "wiki": "Hearty Taco"
+    },
+    {
+     "name": "Horny's Burgers",
+     "wiki": "Horny's Burgers"
+    },
+    {
+     "name": "La Vaca Loca",
+     "wiki": "La Vaca Loca"
+    },
+    {
+     "name": "Larrys Lean Pork",
+     "wiki": "Larrys Lean Pork"
+    },
+    {
+     "name": "Les Bianco",
+     "wiki": "Les Bianco"
+    },
+    {
+     "name": "Lettuce Be",
+     "wiki": "Lettuce Be"
+    },
+    {
+     "name": "Limey's Juice and Smoothies",
+     "wiki": "Limey's Juice and Smoothies"
+    },
+    {
+     "name": "Lucky Plucker",
+     "wiki": "Lucky Plucker"
+    },
+    {
+     "name": "Mom's Famous Tacos",
+     "wiki": "Mom's Famous Tacos"
+    },
+    {
+     "name": "Nature Foods",
+     "wiki": "Nature Foods"
+    },
+    {
+     "name": "No.1",
+     "wiki": "No.1 (business)"
+    },
+    {
+     "name": "Noodle Exchange",
+     "wiki": "Noodle Exchange"
+    },
+    {
+     "name": "Out of Towners",
+     "wiki": "Out of Towners"
+    },
+    {
+     "name": "Pizza This...",
+     "wiki": "Pizza This..."
+    },
+    {
+     "name": "Premium",
+     "wiki": "Premium"
+    },
+    {
+     "name": "Raven Slaughterhouse",
+     "wiki": "Raven Slaughterhouse"
+    },
+    {
+     "name": "Ring of Fire Chili House",
+     "wiki": "Ring of Fire Chili House"
+    },
+    {
+     "name": "Rusty Brown's Ring Donuts",
+     "wiki": "Rusty Brown's Ring Donuts (HD Universe)"
+    },
+    {
+     "name": "S. Ho Korean Noodle House",
+     "wiki": "S. Ho Korean Noodle House"
+    },
+    {
+     "name": "Sharkies Bites",
+     "wiki": "Sharkies Bites"
+    },
+    {
+     "name": "Taco Bomb",
+     "wiki": "Taco Bomb"
+    },
+    {
+     "name": "Taco Libre",
+     "wiki": "Taco Libre"
+    },
+    {
+     "name": "The Fish Net",
+     "wiki": "The Fish Net"
+    },
+    {
+     "name": "The Pickle Co",
+     "wiki": "The Pickle Co"
+    },
+    {
+     "name": "The Sundae Post",
+     "wiki": "The Sundae Post"
+    },
+    {
+     "name": "The Taco Farmer",
+     "wiki": "The Taco Farmer"
+    },
+    {
+     "name": "Üder Milkén",
+     "wiki": "Üder Milkén"
+    },
+    {
+     "name": "Up-n-Atom Burger",
+     "wiki": "Up-n-Atom Burger"
+    },
+    {
+     "name": "Viendemorte",
+     "wiki": "Viendemorte"
+    },
+    {
+     "name": "Vinewood Bar & Grill",
+     "wiki": "Vinewood Bar & Grill"
+    },
+    {
+     "name": "Wigwam Burger",
+     "wiki": "Wigwam Burger"
+    }
+   ]
+  },
+  {
+   "id": "shops",
+   "items": [
+    {
+     "name": "Aiongold",
+     "wiki": "Aiongold"
+    },
+    {
+     "name": "Alamo Fruit Market",
+     "wiki": "Alamo Fruit Market"
+    },
+    {
+     "name": "Alamo Tattoo Studio",
+     "wiki": "Alamo Tattoo Studio"
+    },
+    {
+     "name": "Alphabetz",
+     "wiki": "Alphabetz"
+    },
+    {
+     "name": "Animal Ark",
+     "wiki": "Animal Ark"
+    },
+    {
+     "name": "Aunt Tammy's",
+     "wiki": "Aunt Tammy's"
+    },
+    {
+     "name": "Bay Hardware",
+     "wiki": "Bay Hardware"
+    },
+    {
+     "name": "Bay Side Drugs",
+     "wiki": "Bay Side Drugs"
+    },
+    {
+     "name": "Beach Combover Barber",
+     "wiki": "Beach Combover Barber"
+    },
+    {
+     "name": "Belinda Mays Beauty Salon",
+     "wiki": "Belinda Mays Beauty Salon"
+    },
+    {
+     "name": "Benefactor-Gallivanter Dealership",
+     "wiki": "Benefactor-Gallivanter Dealership"
+    },
+    {
+     "name": "Betta Life Pharmacy",
+     "wiki": "Betta Life Pharmacy"
+    },
+    {
+     "name": "Bikini Universe",
+     "wiki": "Bikini Universe"
+    },
+    {
+     "name": "Binco",
+     "wiki": "Binco (HD Universe)"
+    },
+    {
+     "name": "Blazing Tattoo",
+     "wiki": "Blazing Tattoo"
+    },
+    {
+     "name": "Bob Mulét",
+     "wiki": "Bob Mulét"
+    },
+    {
+     "name": "Brawls",
+     "wiki": "Brawls"
+    },
+    {
+     "name": "Carson's Salon Supplies",
+     "wiki": "Carson's Salon Supplies"
+    },
+    {
+     "name": "Cart-L",
+     "wiki": "Cart-L"
+    },
+    {
+     "name": "Cent Carpet",
+     "wiki": "Cent Carpet"
+    },
+    {
+     "name": "Checkout!",
+     "wiki": "Checkout!"
+    },
+    {
+     "name": "Click Lovers",
+     "wiki": "Click Lovers"
+    },
+    {
+     "name": "Crafted Jewelery",
+     "wiki": "Crafted Jewelery"
+    },
+    {
+     "name": "Crazee Fashion",
+     "wiki": "Crazee Fashion"
+    },
+    {
+     "name": "Dandies",
+     "wiki": "Dandies"
+    },
+    {
+     "name": "Davis Hardware",
+     "wiki": "Davis Hardware"
+    },
+    {
+     "name": "Davis Mega Mall",
+     "wiki": "Davis Mega Mall"
+    },
+    {
+     "name": "Deals & Dollars",
+     "wiki": "Deals & Dollars"
+    },
+    {
+     "name": "Didier Sachs",
+     "wiki": "Didier Sachs (HD Universe)"
+    },
+    {
+     "name": "Digital Den",
+     "wiki": "Digital Den"
+    },
+    {
+     "name": "Discount Jewels",
+     "wiki": "Discount Jewels"
+    },
+    {
+     "name": "Discount Kitchen Supplies",
+     "wiki": "Discount Kitchen Supplies"
+    },
+    {
+     "name": "Discount Store",
+     "wiki": "Discount Store"
+    },
+    {
+     "name": "DockTease",
+     "wiki": "DockTease"
+    },
+    {
+     "name": "Dollar Pills",
+     "wiki": "Dollar Pills"
+    },
+    {
+     "name": "Don's Country Store",
+     "wiki": "Don's Country Store"
+    },
+    {
+     "name": "Dunebug Sounds",
+     "wiki": "Dunebug Sounds"
+    },
+    {
+     "name": "East Side Wigs",
+     "wiki": "East Side Wigs"
+    },
+    {
+     "name": "Eclipse Laundry",
+     "wiki": "Eclipse Laundry"
+    },
+    {
+     "name": "Eclipse Pharmacy",
+     "wiki": "Eclipse Pharmacy"
+    },
+    {
+     "name": "Elitás Travel",
+     "wiki": "Elitás Travel"
+    },
+    {
+     "name": "Ellen's Liquor Lover",
+     "wiki": "Ellen's Liquor Lover"
+    },
+    {
+     "name": "Evil Eddie Tattoos",
+     "wiki": "Evil Eddie Tattoos"
+    },
+    {
+     "name": "Fabric, Lace, Cloth",
+     "wiki": "Fabric, Lace, Cloth"
+    },
+    {
+     "name": "Family Pharmacy",
+     "wiki": "Family Pharmacy"
+    },
+    {
+     "name": "Fashion Star",
+     "wiki": "Fashion Star"
+    },
+    {
+     "name": "Fashion Vinewood",
+     "wiki": "Fashion Vinewood"
+    },
+    {
+     "name": "Feed Store",
+     "wiki": "Feed Store"
+    },
+    {
+     "name": "Flickers Comics",
+     "wiki": "Flickers Comics"
+    },
+    {
+     "name": "Floor Skin",
+     "wiki": "Floor Skin"
+    },
+    {
+     "name": "Fruit of the Vine",
+     "wiki": "Fruit of the Vine"
+    },
+    {
+     "name": "Gabriela's Market",
+     "wiki": "Gabriela's Market"
+    },
+    {
+     "name": "Garbs",
+     "wiki": "Garbs"
+    },
+    {
+     "name": "Gaulle",
+     "wiki": "Gaulle"
+    },
+    {
+     "name": "Get Aweigh",
+     "wiki": "Get Aweigh"
+    },
+    {
+     "name": "Get Shirty",
+     "wiki": "Get Shirty"
+    },
+    {
+     "name": "Glitterati",
+     "wiki": "Glitterati"
+    },
+    {
+     "name": "Gloria's Fashion Boutique",
+     "wiki": "Gloria's Fashion Boutique"
+    },
+    {
+     "name": "Good Aids Pharmacy",
+     "wiki": "Good Aids Pharmacy"
+    },
+    {
+     "name": "Great Big Tats",
+     "wiki": "Great Big Tats"
+    },
+    {
+     "name": "Guido Zenitalia",
+     "wiki": "Guido Zenitalia"
+    },
+    {
+     "name": "Hair and Nail Studio",
+     "wiki": "Hair and Nail Studio"
+    },
+    {
+     "name": "Hair on Hawick",
+     "wiki": "Hair on Hawick"
+    },
+    {
+     "name": "Hardcore Comic Store",
+     "wiki": "Hardcore Comic Store"
+    },
+    {
+     "name": "Harsh Souls",
+     "wiki": "Harsh Souls"
+    },
+    {
+     "name": "Henna Tattoos",
+     "wiki": "Henna Tattoos"
+    },
+    {
+     "name": "Herr Kutz Barber",
+     "wiki": "Herr Kutz Barber"
+    },
+    {
+     "name": "High and Dry",
+     "wiki": "High and Dry"
+    },
+    {
+     "name": "Hippy Feet",
+     "wiki": "Hippy Feet"
+    },
+    {
+     "name": "Ink Inc.",
+     "wiki": "Ink Inc."
+    },
+    {
+     "name": "J's T-Shirts",
+     "wiki": "J's T-Shirts"
+    },
+    {
+     "name": "Jane's Unique Boutique",
+     "wiki": "Jane's Unique Boutique"
+    },
+    {
+     "name": "Jonny Tung",
+     "wiki": "Jonny Tung"
+    },
+    {
+     "name": "Krapea",
+     "wiki": "Krapea"
+    },
+    {
+     "name": "Kronos",
+     "wiki": "Kronos (HD Universe)"
+    },
+    {
+     "name": "L.S. Gentstyle",
+     "wiki": "L.S. Gentstyle"
+    },
+    {
+     "name": "Lace In The Sun",
+     "wiki": "Lace In The Sun"
+    },
+    {
+     "name": "Lace of Diamonds",
+     "wiki": "Lace of Diamonds"
+    },
+    {
+     "name": "Lady n' Boy Hair Salon",
+     "wiki": "Lady n' Boy Hair Salon"
+    },
+    {
+     "name": "Larry's RV Sales",
+     "wiki": "Larry's RV Sales"
+    },
+    {
+     "name": "Lârss & Elbö",
+     "wiki": "Lârss & Elbö"
+    },
+    {
+     "name": "Legendary Motorsport",
+     "wiki": "Legendary Motorsport"
+    },
+    {
+     "name": "Leopolds",
+     "wiki": "Leopolds"
+    },
+    {
+     "name": "Leroy's Electricals",
+     "wiki": "Leroy's Electricals"
+    },
+    {
+     "name": "Liquor Deli",
+     "wiki": "Liquor Deli"
+    },
+    {
+     "name": "Liquor Hole",
+     "wiki": "Liquor Hole"
+    },
+    {
+     "name": "Liquor Jr. Market",
+     "wiki": "Liquor Jr. Market"
+    },
+    {
+     "name": "Liquor Market",
+     "wiki": "Liquor Market"
+    },
+    {
+     "name": "Liquor.deli",
+     "wiki": "Liquor.deli"
+    },
+    {
+     "name": "Little Gems Jewelry",
+     "wiki": "Little Gems Jewelry"
+    },
+    {
+     "name": "Longpig Mini Market",
+     "wiki": "Longpig Mini Market"
+    },
+    {
+     "name": "Los Santos Office Supply Co.",
+     "wiki": "Los Santos Office Supply Co."
+    },
+    {
+     "name": "Los Santos Style",
+     "wiki": "Los Santos Style"
+    },
+    {
+     "name": "Luxury Autos",
+     "wiki": "Luxury Autos"
+    },
+    {
+     "name": "Maracas",
+     "wiki": "Maracas"
+    },
+    {
+     "name": "Mattress of Fact",
+     "wiki": "Mattress of Fact"
+    },
+    {
+     "name": "Millars Boat Shop",
+     "wiki": "Millars Boat Shop"
+    },
+    {
+     "name": "Mini Retro",
+     "wiki": "Mini Retro"
+    },
+    {
+     "name": "Mr. Gibson's Wandlust",
+     "wiki": "Mr. Gibson's Wandlust"
+    },
+    {
+     "name": "Nail Bar & Spa",
+     "wiki": "Nail Bar & Spa"
+    },
+    {
+     "name": "Nails",
+     "wiki": "Nails (GTA V)"
+    },
+    {
+     "name": "New Do Barber Shop",
+     "wiki": "New Do Barber Shop"
+    },
+    {
+     "name": "O'Deas Pharmacy",
+     "wiki": "O'Deas Pharmacy"
+    },
+    {
+     "name": "O'Sheas Barbers Shop",
+     "wiki": "O'Sheas Barbers Shop"
+    },
+    {
+     "name": "Paleto Tattoo",
+     "wiki": "Paleto Tattoo"
+    },
+    {
+     "name": "Paper Clips",
+     "wiki": "Paper Clips"
+    },
+    {
+     "name": "Pawn & Jewelry",
+     "wiki": "Pawn & Jewelry"
+    },
+    {
+     "name": "Pedal and Metal Cycles",
+     "wiki": "Pedal and Metal Cycles"
+    },
+    {
+     "name": "Period Rags",
+     "wiki": "Period Rags"
+    },
+    {
+     "name": "Pfister Design",
+     "wiki": "Pfister Design"
+    },
+    {
+     "name": "Piercings",
+     "wiki": "Piercings"
+    },
+    {
+     "name": "Pill-Pharm",
+     "wiki": "Pill-Pharm"
+    },
+    {
+     "name": "Pipe Down",
+     "wiki": "Pipe Down"
+    },
+    {
+     "name": "Pirate Music",
+     "wiki": "Pirate Music"
+    },
+    {
+     "name": "Ponsonbys",
+     "wiki": "Ponsonbys"
+    },
+    {
+     "name": "Pop's Pills",
+     "wiki": "Pop's Pills"
+    },
+    {
+     "name": "Premium Deluxe Motorsport",
+     "wiki": "Premium Deluxe Motorsport"
+    },
+    {
+     "name": "ProLaps",
+     "wiki": "ProLaps (HD Universe)"
+    },
+    {
+     "name": "Quincy Biro",
+     "wiki": "Quincy Biro"
+    },
+    {
+     "name": "Radge",
+     "wiki": "Radge"
+    },
+    {
+     "name": "Rametin",
+     "wiki": "Rametin"
+    },
+    {
+     "name": "Ray's Electronics",
+     "wiki": "Ray's Electronics"
+    },
+    {
+     "name": "Rob's Liquor",
+     "wiki": "Rob's Liquor"
+    },
+    {
+     "name": "Save-A-Cent",
+     "wiki": "Save-A-Cent"
+    },
+    {
+     "name": "Seagrass Herbals",
+     "wiki": "Seagrass Herbals"
+    },
+    {
+     "name": "Sebastian Dix",
+     "wiki": "Sebastian Dix"
+    },
+    {
+     "name": "Shadey Petes Sunglasses",
+     "wiki": "Shadey Petes Sunglasses"
+    },
+    {
+     "name": "Shatner Shoes",
+     "wiki": "Shatner Shoes"
+    },
+    {
+     "name": "She Nails Surprise Facial",
+     "wiki": "She Nails Surprise Facial"
+    },
+    {
+     "name": "Shore Feet Shoes",
+     "wiki": "Shore Feet Shoes"
+    },
+    {
+     "name": "Simmet Ally's Upholstery & Drapery Fabrics",
+     "wiki": "Simmet Ally's Upholstery & Drapery Fabrics"
+    },
+    {
+     "name": "Smoke on the Water",
+     "wiki": "Smoke on the Water"
+    },
+    {
+     "name": "SND. Textiles",
+     "wiki": "SND. Textiles"
+    },
+    {
+     "name": "Sneaky Footwear",
+     "wiki": "Sneaky Footwear"
+    },
+    {
+     "name": "Sound Sanctuary, Ind.",
+     "wiki": "Sound Sanctuary, Ind."
+    },
+    {
+     "name": "Southern San Andreas Super Autos",
+     "wiki": "Southern San Andreas Super Autos"
+    },
+    {
+     "name": "Specs Pest",
+     "wiki": "Specs Pest"
+    },
+    {
+     "name": "Sport And Beach Wear",
+     "wiki": "Sport And Beach Wear"
+    },
+    {
+     "name": "Sports Gear",
+     "wiki": "Sports Gear"
+    },
+    {
+     "name": "Steamboat Beers",
+     "wiki": "Steamboat Beers"
+    },
+    {
+     "name": "Sub Urban",
+     "wiki": "Sub Urban (HD Universe)"
+    },
+    {
+     "name": "Surface",
+     "wiki": "Surface"
+    },
+    {
+     "name": "T-Shirts XXS-XXXL",
+     "wiki": "T-Shirts XXS-XXXL"
+    },
+    {
+     "name": "Tattoo Parlors",
+     "wiki": "Tattoo Parlors"
+    },
+    {
+     "name": "The Beachfront Market",
+     "wiki": "The Beachfront Market"
+    },
+    {
+     "name": "The Brewer's Drop",
+     "wiki": "The Brewer's Drop"
+    },
+    {
+     "name": "The Directors Cut Hair Salon",
+     "wiki": "The Directors Cut Hair Salon"
+    },
+    {
+     "name": "The Grain of Truth",
+     "wiki": "The Grain of Truth"
+    },
+    {
+     "name": "The Home Cheapo",
+     "wiki": "The Home Cheapo"
+    },
+    {
+     "name": "The Paint Shop",
+     "wiki": "The Paint Shop"
+    },
+    {
+     "name": "The Pink Palms Beach Shop",
+     "wiki": "The Pink Palms Beach Shop"
+    },
+    {
+     "name": "Tidemarks",
+     "wiki": "Tidemarks"
+    },
+    {
+     "name": "Total Pants",
+     "wiki": "Total Pants"
+    },
+    {
+     "name": "Tracee Sharan Liberty City",
+     "wiki": "Tracee Sharan Liberty City"
+    },
+    {
+     "name": "Trinculo Clothing",
+     "wiki": "Trinculo Clothing"
+    },
+    {
+     "name": "Tsunami",
+     "wiki": "Tsunami"
+    },
+    {
+     "name": "Vangelico",
+     "wiki": "Vangelico"
+    },
+    {
+     "name": "Vankhov",
+     "wiki": "Vankhov"
+    },
+    {
+     "name": "Vapid of Los Santos",
+     "wiki": "Vapid of Los Santos"
+    },
+    {
+     "name": "Vespucci Fashion",
+     "wiki": "Vespucci Fashion"
+    },
+    {
+     "name": "Vespucci Shirts",
+     "wiki": "Vespucci Shirts"
+    },
+    {
+     "name": "Vespucci Sports",
+     "wiki": "Vespucci Sports"
+    },
+    {
+     "name": "Vespucci Sunglasses",
+     "wiki": "Vespucci Sunglasses"
+    },
+    {
+     "name": "Vespucci Surfing",
+     "wiki": "Vespucci Surfing"
+    },
+    {
+     "name": "Vespucci Tattoo",
+     "wiki": "Vespucci Tattoo"
+    },
+    {
+     "name": "Vespucci Video",
+     "wiki": "Vespucci Video"
+    },
+    {
+     "name": "Vespuccink",
+     "wiki": "Vespuccink"
+    },
+    {
+     "name": "Vinewood Liquor",
+     "wiki": "Vinewood Liquor"
+    },
+    {
+     "name": "Vinewood Plaza",
+     "wiki": "Vinewood Plaza"
+    },
+    {
+     "name": "Vinewood Records",
+     "wiki": "Vinewood Records"
+    },
+    {
+     "name": "Vinewood Wigs",
+     "wiki": "Vinewood Wigs"
+    },
+    {
+     "name": "Vinylism",
+     "wiki": "Vinylism"
+    },
+    {
+     "name": "Walk-in Salon",
+     "wiki": "Walk-in Salon"
+    },
+    {
+     "name": "Wup et Dux",
+     "wiki": "Wup et Dux"
+    },
+    {
+     "name": "XYZ Store",
+     "wiki": "XYZ Store"
+    },
+    {
+     "name": "ZIP",
+     "wiki": "ZIP (HD Universe)"
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "items": [
+    {
+     "name": "Adios Airlines",
+     "wiki": "Adios Airlines"
+    },
+    {
+     "name": "AGL Refrigerated Storage Inc.",
+     "wiki": "AGL Refrigerated Storage Inc."
+    },
+    {
+     "name": "Air Emu",
+     "wiki": "Air Emu"
+    },
+    {
+     "name": "Air Herler",
+     "wiki": "Air Herler"
+    },
+    {
+     "name": "Alpha Mail",
+     "wiki": "Alpha Mail"
+    },
+    {
+     "name": "Bike Rental",
+     "wiki": "Bike Rental"
+    },
+    {
+     "name": "Bilgeco",
+     "wiki": "Bilgeco"
+    },
+    {
+     "name": "Blaine County Board of Tourism",
+     "wiki": "Blaine County Board of Tourism"
+    },
+    {
+     "name": "Caipira Airways",
+     "wiki": "Caipira Airways"
+    },
+    {
+     "name": "Carson Self Storage",
+     "wiki": "Carson Self Storage"
+    },
+    {
+     "name": "D-Rail",
+     "wiki": "D-Rail"
+    },
+    {
+     "name": "Dashound",
+     "wiki": "Dashound (company)"
+    },
+    {
+     "name": "Devin Weston Jet Charter",
+     "wiki": "Devin Weston Jet Charter"
+    },
+    {
+     "name": "Downtown Cab Co.",
+     "wiki": "Downtown Cab Co."
+    },
+    {
+     "name": "Escalera Rent-A-Car",
+     "wiki": "Escalera Rent-A-Car"
+    },
+    {
+     "name": "Escapism Travel",
+     "wiki": "Escapism Travel"
+    },
+    {
+     "name": "FlyUS",
+     "wiki": "FlyUS"
+    },
+    {
+     "name": "Freight",
+     "wiki": "Freight (company)"
+    },
+    {
+     "name": "Go Loco Railroad",
+     "wiki": "Go Loco Railroad"
+    },
+    {
+     "name": "GoPostal",
+     "wiki": "GoPostal"
+    },
+    {
+     "name": "Higgins Helitours",
+     "wiki": "Higgins Helitours"
+    },
+    {
+     "name": "Jetsam",
+     "wiki": "Jetsam"
+    },
+    {
+     "name": "JiffiRent",
+     "wiki": "JiffiRent"
+    },
+    {
+     "name": "L.S. Dart",
+     "wiki": "L.S. Dart"
+    },
+    {
+     "name": "Lando",
+     "wiki": "Lando"
+    },
+    {
+     "name": "Lando-Corp",
+     "wiki": "Lando-Corp"
+    },
+    {
+     "name": "Los Santos Air",
+     "wiki": "Los Santos Air"
+    },
+    {
+     "name": "Los Santos Transit",
+     "wiki": "Los Santos Transit"
+    },
+    {
+     "name": "Mr. Spoke Bike Rental",
+     "wiki": "Mr. Spoke Bike Rental"
+    },
+    {
+     "name": "MyFly",
+     "wiki": "MyFly"
+    },
+    {
+     "name": "National Transfer & Storage Co.",
+     "wiki": "National Transfer & Storage Co."
+    },
+    {
+     "name": "Olympian Rentals",
+     "wiki": "Olympian Rentals"
+    },
+    {
+     "name": "Post OP",
+     "wiki": "Post OP"
+    },
+    {
+     "name": "San Fierro Air",
+     "wiki": "San Fierro Air"
+    },
+    {
+     "name": "Santos Spirit",
+     "wiki": "Santos Spirit"
+    },
+    {
+     "name": "Santos Steamer",
+     "wiki": "Santos Steamer"
+    },
+    {
+     "name": "Stream Line",
+     "wiki": "Stream Line"
+    },
+    {
+     "name": "The Secure Unit",
+     "wiki": "The Secure Unit"
+    },
+    {
+     "name": "Touchdown Car Rentals",
+     "wiki": "Touchdown Car Rentals"
+    },
+    {
+     "name": "Union Flyer",
+     "wiki": "Union Flyer"
+    },
+    {
+     "name": "United States Post",
+     "wiki": "United States Post"
+    },
+    {
+     "name": "Vinewood Self Storage",
+     "wiki": "Vinewood Self Storage"
+    },
+    {
+     "name": "Vinewood Star Tours",
+     "wiki": "Vinewood Star Tours"
+    },
+    {
+     "name": "White Bolt",
+     "wiki": "White Bolt"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "items": [
+    {
+     "name": "24/7",
+     "wiki": "24/7 (HD Universe)"
+    },
+    {
+     "name": "Amigas",
+     "wiki": "Amigas"
+    },
+    {
+     "name": "Betta Pharmaceuticals",
+     "wiki": "Betta Pharmaceuticals"
+    },
+    {
+     "name": "Bilkinton Research",
+     "wiki": "Bilkinton Research"
+    },
+    {
+     "name": "Bristols",
+     "wiki": "Bristols"
+    },
+    {
+     "name": "Del Perro Pier Beach Maintenance Department",
+     "wiki": "Del Perro Pier Beach Maintenance Department"
+    },
+    {
+     "name": "Donkey Punch Family Farm",
+     "wiki": "Donkey Punch Family Farm"
+    },
+    {
+     "name": "Even Architecture & Design",
+     "wiki": "Even Architecture & Design"
+    },
+    {
+     "name": "Filling Stations",
+     "wiki": "Filling Stations"
+    },
+    {
+     "name": "Globe Earth Extractions Limited",
+     "wiki": "Globe Earth Extractions Limited"
+    },
+    {
+     "name": "Globe Oil",
+     "wiki": "Globe Oil"
+    },
+    {
+     "name": "Gold Coast Development",
+     "wiki": "Gold Coast Development"
+    },
+    {
+     "name": "HJ Silos Galileo Park",
+     "wiki": "HJ Silos Galileo Park"
+    },
+    {
+     "name": "Household Order Bin Operations",
+     "wiki": "Household Order Bin Operations"
+    },
+    {
+     "name": "Ike's Propane",
+     "wiki": "Ike's Propane"
+    },
+    {
+     "name": "Johnsons Realty",
+     "wiki": "Johnsons Realty"
+    },
+    {
+     "name": "Jonny Shapiro Gas Specialist",
+     "wiki": "Jonny Shapiro Gas Specialist"
+    },
+    {
+     "name": "Josh Bernstein Realty",
+     "wiki": "Josh Bernstein Realty"
+    },
+    {
+     "name": "Limited Gasoline",
+     "wiki": "Limited Gasoline"
+    },
+    {
+     "name": "Los Santos Department of Green Power",
+     "wiki": "Los Santos Department of Green Power"
+    },
+    {
+     "name": "Los Santos Department of Nuclear Power",
+     "wiki": "Los Santos Department of Nuclear Power"
+    },
+    {
+     "name": "Los Santos Department of Sanitation",
+     "wiki": "Los Santos Department of Sanitation"
+    },
+    {
+     "name": "Los Santos Department of Water & Power",
+     "wiki": "Los Santos Department of Water & Power"
+    },
+    {
+     "name": "Los Santos Department of Wind Power",
+     "wiki": "Los Santos Department of Wind Power"
+    },
+    {
+     "name": "McGill-Olsen Construction",
+     "wiki": "McGill-Olsen Construction"
+    },
+    {
+     "name": "Nowinski Construction Corporation",
+     "wiki": "Nowinski Construction Corporation"
+    },
+    {
+     "name": "O'Connor Landscape Gardening",
+     "wiki": "O'Connor Landscape Gardening"
+    },
+    {
+     "name": "Pharte Gas",
+     "wiki": "Pharte Gas"
+    },
+    {
+     "name": "Robinson Real Estate",
+     "wiki": "Robinson Real Estate"
+    },
+    {
+     "name": "RON",
+     "wiki": "RON"
+    },
+    {
+     "name": "Sandy's Gas Station",
+     "wiki": "Sandy's Gas Station"
+    },
+    {
+     "name": "Skiver Construction Corporation",
+     "wiki": "Skiver Construction Corporation"
+    },
+    {
+     "name": "STD Contractors",
+     "wiki": "STD Contractors"
+    },
+    {
+     "name": "Stoner Cement Works",
+     "wiki": "Stoner Cement Works"
+    },
+    {
+     "name": "Sunset Bleach",
+     "wiki": "Sunset Bleach"
+    },
+    {
+     "name": "Terroil",
+     "wiki": "Terroil"
+    },
+    {
+     "name": "The Mighty Bush",
+     "wiki": "The Mighty Bush"
+    },
+    {
+     "name": "Windsor Real Estate",
+     "wiki": "Windsor Real Estate"
+    },
+    {
+     "name": "Wolfs International Realty",
+     "wiki": "Wolfs International Realty"
+    },
+    {
+     "name": "Xero",
+     "wiki": "Xero"
+    }
+   ]
+  },
+  {
+   "id": "services",
+   "items": [
+    {
+     "name": "Beeker's Garage",
+     "wiki": "Beeker's Garage"
+    },
+    {
+     "name": "Bobcat Security",
+     "wiki": "Bobcat Security"
+    },
+    {
+     "name": "Bugstars",
+     "wiki": "Bugstars"
+    },
+    {
+     "name": "Bullhead",
+     "wiki": "Bullhead"
+    },
+    {
+     "name": "Car Scrapyard",
+     "wiki": "Car Scrapyard"
+    },
+    {
+     "name": "Car Tune Network",
+     "wiki": "Car Tune Network"
+    },
+    {
+     "name": "County of Los Santos Department of Coroner",
+     "wiki": "County of Los Santos Department of Coroner"
+    },
+    {
+     "name": "Feist & Welch LLP",
+     "wiki": "Feist & Welch LLP"
+    },
+    {
+     "name": "Gruppe Sechs",
+     "wiki": "Gruppe Sechs (HD Universe)"
+    },
+    {
+     "name": "Hammerstein & Faust",
+     "wiki": "Hammerstein & Faust"
+    },
+    {
+     "name": "Los Santos Department of Consumer Affairs",
+     "wiki": "Los Santos Department of Consumer Affairs"
+    },
+    {
+     "name": "Los Santos Medical Center",
+     "wiki": "Los Santos Medical Center"
+    },
+    {
+     "name": "LS Tourist Board",
+     "wiki": "LS Tourist Board"
+    },
+    {
+     "name": "Mission Row San Andreas",
+     "wiki": "Mission Row San Andreas"
+    },
+    {
+     "name": "Muscle Gymnasium",
+     "wiki": "Muscle Gymnasium"
+    },
+    {
+     "name": "Muscle Sands Gym",
+     "wiki": "Muscle Sands Gym"
+    },
+    {
+     "name": "No Marks Cleaners",
+     "wiki": "No Marks Cleaners"
+    },
+    {
+     "name": "Panache Laundering",
+     "wiki": "Panache Laundering"
+    },
+    {
+     "name": "Pump & Run Gymnasium",
+     "wiki": "Pump & Run Gymnasium"
+    },
+    {
+     "name": "Red's Machine Supplies",
+     "wiki": "Red's Machine Supplies"
+    },
+    {
+     "name": "Rogers Salvage & Scrap",
+     "wiki": "Rogers Salvage & Scrap"
+    },
+    {
+     "name": "San Andreas Parking Counsel",
+     "wiki": "San Andreas Parking Counsel"
+    },
+    {
+     "name": "Sheet Yourself Laundromat",
+     "wiki": "Sheet Yourself Laundromat"
+    },
+    {
+     "name": "Slaughter, Slaughter & Slaughter",
+     "wiki": "Slaughter, Slaughter & Slaughter"
+    },
+    {
+     "name": "The Los Santos State Gas Company",
+     "wiki": "The Los Santos State Gas Company"
+    }
+   ]
+  },
+  {
+   "id": "leisure",
+   "items": [
+    {
+     "name": "Alesandro Hotel",
+     "wiki": "Alesandro Hotel"
+    },
+    {
+     "name": "Astro Theaters",
+     "wiki": "Astro Theaters"
+    },
+    {
+     "name": "Bahama Mamas",
+     "wiki": "Bahama Mamas"
+    },
+    {
+     "name": "Banner Hotel & Spa",
+     "wiki": "Banner Hotel & Spa"
+    },
+    {
+     "name": "Blarneys World of Awesome",
+     "wiki": "Blarneys World of Awesome"
+    },
+    {
+     "name": "Derelict Motel",
+     "wiki": "Derelict Motel"
+    },
+    {
+     "name": "Dionysia Theatre",
+     "wiki": "Dionysia Theatre"
+    },
+    {
+     "name": "Full Moon Film Theater",
+     "wiki": "Full Moon Film Theater"
+    },
+    {
+     "name": "Hookah Palace",
+     "wiki": "Hookah Palace"
+    },
+    {
+     "name": "Hornbills",
+     "wiki": "Hornbills"
+    },
+    {
+     "name": "Los Santos Golf Club",
+     "wiki": "Los Santos Golf Club"
+    },
+    {
+     "name": "Los Santos Theatre",
+     "wiki": "Los Santos Theatre"
+    },
+    {
+     "name": "Opium Nights",
+     "wiki": "Opium Nights"
+    },
+    {
+     "name": "Pacific Bluffs Country Club",
+     "wiki": "Pacific Bluffs Country Club"
+    },
+    {
+     "name": "Perrera Beach Motel",
+     "wiki": "Perrera Beach Motel"
+    },
+    {
+     "name": "Pole Position Adult Lounge",
+     "wiki": "Pole Position Adult Lounge"
+    },
+    {
+     "name": "Society",
+     "wiki": "Society"
+    },
+    {
+     "name": "Stargaze",
+     "wiki": "Stargaze"
+    },
+    {
+     "name": "Strip Club",
+     "wiki": "Strip Club"
+    },
+    {
+     "name": "The Celtica Hotel",
+     "wiki": "The Celtica Hotel"
+    },
+    {
+     "name": "The Dungeon Crawler",
+     "wiki": "The Dungeon Crawler"
+    },
+    {
+     "name": "The Emissary",
+     "wiki": "The Emissary"
+    },
+    {
+     "name": "The Generic Hotel",
+     "wiki": "The Generic Hotel"
+    },
+    {
+     "name": "The Pink Cage Motel",
+     "wiki": "The Pink Cage Motel"
+    },
+    {
+     "name": "The Vault",
+     "wiki": "The Vault"
+    },
+    {
+     "name": "Vanilla Unicorn",
+     "wiki": "Vanilla Unicorn"
+    },
+    {
+     "name": "Vespucci Beach Hotel",
+     "wiki": "Vespucci Beach Hotel"
+    },
+    {
+     "name": "Vespucci Hotel",
+     "wiki": "Vespucci Hotel"
+    },
+    {
+     "name": "Vinewood Fannypackers Hostel & Motel",
+     "wiki": "Vinewood Fannypackers Hostel & Motel"
+    },
+    {
+     "name": "Vinewood Wax Haven",
+     "wiki": "Vinewood Wax Haven"
+    },
+    {
+     "name": "Von Crastenburg Hotel",
+     "wiki": "Von Crastenburg Hotel"
+    },
+    {
+     "name": "Weazel Morningwood",
+     "wiki": "Weazel Morningwood"
+    },
+    {
+     "name": "Whirligig Theater",
+     "wiki": "Whirligig Theater"
+    },
+    {
+     "name": "World Independent Film Awards",
+     "wiki": "World Independent Film Awards"
+    },
+    {
+     "name": "Yucca Motel",
+     "wiki": "Yucca Motel"
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "items": [
+    {
+     "name": "Acorns Into Oaks",
+     "wiki": "Acorns Into Oaks"
+    },
+    {
+     "name": "All Swell",
+     "wiki": "All Swell"
+    },
+    {
+     "name": "Appropriate Associates",
+     "wiki": "Appropriate Associates"
+    },
+    {
+     "name": "Auto Repair Shop",
+     "wiki": "Auto Repair Shop"
+    },
+    {
+     "name": "Bad Day Goods",
+     "wiki": "Bad Day Goods"
+    },
+    {
+     "name": "Barbone",
+     "wiki": "Barbone"
+    },
+    {
+     "name": "Beach Toys",
+     "wiki": "Beach Toys"
+    },
+    {
+     "name": "Beachwalk & Talk",
+     "wiki": "Beachwalk & Talk"
+    },
+    {
+     "name": "Bean Hardware Supplies",
+     "wiki": "Bean Hardware Supplies"
+    },
+    {
+     "name": "Bert's Tool Supply Co.",
+     "wiki": "Bert's Tool Supply Co."
+    },
+    {
+     "name": "Beths Dog Grooming",
+     "wiki": "Beths Dog Grooming"
+    },
+    {
+     "name": "Big Dan Vision Optometry",
+     "wiki": "Big Dan Vision Optometry"
+    },
+    {
+     "name": "Big G Goods",
+     "wiki": "Big G Goods"
+    },
+    {
+     "name": "Big O Fruit Juice",
+     "wiki": "Big O Fruit Juice"
+    },
+    {
+     "name": "Bill's Foreclosure Auctions",
+     "wiki": "Bill's Foreclosure Auctions"
+    },
+    {
+     "name": "Blaine County Depot",
+     "wiki": "Blaine County Depot"
+    },
+    {
+     "name": "BraZillions Lingerie",
+     "wiki": "BraZillions Lingerie"
+    },
+    {
+     "name": "Butch",
+     "wiki": "Butch"
+    },
+    {
+     "name": "Caesars Auto Parking",
+     "wiki": "Caesars Auto Parking"
+    },
+    {
+     "name": "Camel Towing",
+     "wiki": "Camel Towing"
+    },
+    {
+     "name": "Canal Treats",
+     "wiki": "Canal Treats"
+    },
+    {
+     "name": "Casey's Highway Clearance",
+     "wiki": "Casey's Highway Clearance"
+    },
+    {
+     "name": "Celltat Advertising",
+     "wiki": "Celltat Advertising"
+    },
+    {
+     "name": "Cherry Pie Farm",
+     "wiki": "Cherry Pie Farm"
+    },
+    {
+     "name": "City of Davis Public Library",
+     "wiki": "City of Davis Public Library"
+    },
+    {
+     "name": "City Paints Inc.",
+     "wiki": "City Paints Inc."
+    },
+    {
+     "name": "CJS",
+     "wiki": "CJS"
+    },
+    {
+     "name": "Coast Cutters",
+     "wiki": "Coast Cutters"
+    },
+    {
+     "name": "Covington",
+     "wiki": "Covington"
+    },
+    {
+     "name": "Crowex",
+     "wiki": "Crowex"
+    },
+    {
+     "name": "Cunning Stunt Academy",
+     "wiki": "Cunning Stunt Academy"
+    },
+    {
+     "name": "Dalique",
+     "wiki": "Dalique"
+    },
+    {
+     "name": "Del Perro Pier Food Market",
+     "wiki": "Del Perro Pier Food Market"
+    },
+    {
+     "name": "Derelict Auto Service Garage",
+     "wiki": "Derelict Auto Service Garage"
+    },
+    {
+     "name": "Devin Weston Holdings",
+     "wiki": "Devin Weston Holdings"
+    },
+    {
+     "name": "Dineasoar",
+     "wiki": "Dineasoar"
+    },
+    {
+     "name": "Discount Beauty Store",
+     "wiki": "Discount Beauty Store"
+    },
+    {
+     "name": "Dish Market",
+     "wiki": "Dish Market"
+    },
+    {
+     "name": "DM Pets",
+     "wiki": "DM Pets"
+    },
+    {
+     "name": "Docherty Carpentry Services",
+     "wiki": "Docherty Carpentry Services"
+    },
+    {
+     "name": "Doctor Kush",
+     "wiki": "Doctor Kush"
+    },
+    {
+     "name": "Doortech",
+     "wiki": "Doortech"
+    },
+    {
+     "name": "Edzell Foundation Youth Center",
+     "wiki": "Edzell Foundation Youth Center"
+    },
+    {
+     "name": "Epic Spray Paint",
+     "wiki": "Epic Spray Paint"
+    },
+    {
+     "name": "Eugenics Incorporated",
+     "wiki": "Eugenics Incorporated"
+    },
+    {
+     "name": "Eyefind Maps",
+     "wiki": "Eyefind Maps"
+    },
+    {
+     "name": "Fallen Angels",
+     "wiki": "Fallen Angels"
+    },
+    {
+     "name": "Farmer Giles",
+     "wiki": "Farmer Giles"
+    },
+    {
+     "name": "Filly",
+     "wiki": "Filly"
+    },
+    {
+     "name": "Frankie's Service Center",
+     "wiki": "Frankie's Service Center"
+    },
+    {
+     "name": "Fred's Store",
+     "wiki": "Fred's Store"
+    },
+    {
+     "name": "Fridgit",
+     "wiki": "Fridgit"
+    },
+    {
+     "name": "Fruit Machine",
+     "wiki": "Fruit Machine"
+    },
+    {
+     "name": "Gastro Band",
+     "wiki": "Gastro Band"
+    },
+    {
+     "name": "Gav's Cash Exchange",
+     "wiki": "Gav's Cash Exchange"
+    },
+    {
+     "name": "Gem's Jewelry",
+     "wiki": "Gem's Jewelry"
+    },
+    {
+     "name": "Gifts At The Pier",
+     "wiki": "Gifts At The Pier"
+    },
+    {
+     "name": "Golden Buns Bakery",
+     "wiki": "Golden Buns Bakery"
+    },
+    {
+     "name": "GoPostal Building",
+     "wiki": "GoPostal Building"
+    },
+    {
+     "name": "Grape Smugglers Liquor",
+     "wiki": "Grape Smugglers Liquor"
+    },
+    {
+     "name": "Grapeseed Farmers Market",
+     "wiki": "Grapeseed Farmers Market"
+    },
+    {
+     "name": "Happy Shark",
+     "wiki": "Happy Shark"
+    },
+    {
+     "name": "Harmony Truck Stop",
+     "wiki": "Harmony Truck Stop"
+    },
+    {
+     "name": "Helga Kreppsohle",
+     "wiki": "Helga Kreppsohle"
+    },
+    {
+     "name": "Higgins Helitours Los Santos",
+     "wiki": "Higgins Helitours Los Santos"
+    },
+    {
+     "name": "High Time",
+     "wiki": "High Time"
+    },
+    {
+     "name": "Humane Labs and Research",
+     "wiki": "Humane Labs and Research"
+    },
+    {
+     "name": "Hung Drawn & Quarters",
+     "wiki": "Hung Drawn & Quarters"
+    },
+    {
+     "name": "Ice Planet Jewelry",
+     "wiki": "Ice Planet Jewelry"
+    },
+    {
+     "name": "Île de Stylo",
+     "wiki": "Île de Stylo"
+    },
+    {
+     "name": "J's Bonds",
+     "wiki": "J's Bonds"
+    },
+    {
+     "name": "Jean's Liquor Store",
+     "wiki": "Jean's Liquor Store"
+    },
+    {
+     "name": "Judith Mantovani",
+     "wiki": "Judith Mantovani"
+    },
+    {
+     "name": "KOI Retreat & Spa",
+     "wiki": "KOI Retreat & Spa"
+    },
+    {
+     "name": "La Linterna",
+     "wiki": "La Linterna"
+    },
+    {
+     "name": "Locksmith",
+     "wiki": "Locksmith (GTA V)"
+    },
+    {
+     "name": "Los Santos Hoard House",
+     "wiki": "Los Santos Hoard House"
+    },
+    {
+     "name": "LS Paper Co",
+     "wiki": "LS Paper Co"
+    },
+    {
+     "name": "LSPD Auto Impound",
+     "wiki": "LSPD Auto Impound"
+    },
+    {
+     "name": "Mano a Mano",
+     "wiki": "Mano a Mano"
+    },
+    {
+     "name": "Media Giant",
+     "wiki": "Media Giant"
+    },
+    {
+     "name": "Mile High Organics",
+     "wiki": "Mile High Organics"
+    },
+    {
+     "name": "Millar's Fishery Co",
+     "wiki": "Millar's Fishery Co"
+    },
+    {
+     "name": "Ming Ha Ling",
+     "wiki": "Ming Ha Ling"
+    },
+    {
+     "name": "Morris & Sons Feed and Supplies",
+     "wiki": "Morris & Sons Feed and Supplies"
+    },
+    {
+     "name": "Mug Shots",
+     "wiki": "Mug Shots"
+    },
+    {
+     "name": "Muscle Peach",
+     "wiki": "Muscle Peach"
+    },
+    {
+     "name": "No Joker",
+     "wiki": "No Joker"
+    },
+    {
+     "name": "Oldie But Goodie Antiquities",
+     "wiki": "Oldie But Goodie Antiquities"
+    },
+    {
+     "name": "Pacific Allied Shipyard",
+     "wiki": "Pacific Allied Shipyard"
+    },
+    {
+     "name": "Pacific Bait",
+     "wiki": "Pacific Bait"
+    },
+    {
+     "name": "Paleto Bay Financial Services Inc.",
+     "wiki": "Paleto Bay Financial Services Inc."
+    },
+    {
+     "name": "Paleto Pets",
+     "wiki": "Paleto Pets"
+    },
+    {
+     "name": "Papa Surf",
+     "wiki": "Papa Surf"
+    },
+    {
+     "name": "Pegasus",
+     "wiki": "Pegasus"
+    },
+    {
+     "name": "Pegasus Concierge",
+     "wiki": "Pegasus Concierge"
+    },
+    {
+     "name": "Percii",
+     "wiki": "Percii"
+    },
+    {
+     "name": "Porn Crackers",
+     "wiki": "Porn Crackers"
+    },
+    {
+     "name": "Puerto Del Sol Marina",
+     "wiki": "Puerto Del Sol Marina"
+    },
+    {
+     "name": "Queensbury Boxing Club",
+     "wiki": "Queensbury Boxing Club"
+    },
+    {
+     "name": "R L Hunter & Sons",
+     "wiki": "R L Hunter & Sons"
+    },
+    {
+     "name": "R&R Freight",
+     "wiki": "R&R Freight"
+    },
+    {
+     "name": "Ratatat Drums",
+     "wiki": "Ratatat Drums"
+    },
+    {
+     "name": "Reflex Nails",
+     "wiki": "Reflex Nails"
+    },
+    {
+     "name": "ReHabs of America",
+     "wiki": "ReHabs of America"
+    },
+    {
+     "name": "Rockford Hills Valet Parking",
+     "wiki": "Rockford Hills Valet Parking"
+    },
+    {
+     "name": "S.F.T. Pawn",
+     "wiki": "S.F.T. Pawn"
+    },
+    {
+     "name": "Sally's Surf Shop",
+     "wiki": "Sally's Surf Shop"
+    },
+    {
+     "name": "San Andreas Lotto",
+     "wiki": "San Andreas Lotto"
+    },
+    {
+     "name": "Scarper",
+     "wiki": "Scarper"
+    },
+    {
+     "name": "Seaton Sand's Automobile Services",
+     "wiki": "Seaton Sand's Automobile Services"
+    },
+    {
+     "name": "Seaton Sands Monster Trucks Festival",
+     "wiki": "Seaton Sands Monster Trucks Festival"
+    },
+    {
+     "name": "Shingle Fish",
+     "wiki": "Shingle Fish"
+    },
+    {
+     "name": "Simmet Alley",
+     "wiki": "Simmet Alley"
+    },
+    {
+     "name": "Smokers Emporium",
+     "wiki": "Smokers Emporium"
+    },
+    {
+     "name": "Soak N Spoke",
+     "wiki": "Soak N Spoke"
+    },
+    {
+     "name": "Sod Off",
+     "wiki": "Sod Off"
+    },
+    {
+     "name": "Sonar Collections Dock",
+     "wiki": "Sonar Collections Dock"
+    },
+    {
+     "name": "Spannar",
+     "wiki": "Spannar"
+    },
+    {
+     "name": "Spines Bookshop",
+     "wiki": "Spines Bookshop"
+    },
+    {
+     "name": "Split Sides",
+     "wiki": "Split Sides"
+    },
+    {
+     "name": "Squeeze One Out",
+     "wiki": "Squeeze One Out"
+    },
+    {
+     "name": "Stacey's Flower Emporium",
+     "wiki": "Stacey's Flower Emporium"
+    },
+    {
+     "name": "Sud's Quality Cleaners",
+     "wiki": "Sud's Quality Cleaners"
+    },
+    {
+     "name": "Supersonic",
+     "wiki": "Supersonic"
+    },
+    {
+     "name": "Swell Party",
+     "wiki": "Swell Party"
+    },
+    {
+     "name": "Tatas on Portola",
+     "wiki": "Tatas on Portola"
+    },
+    {
+     "name": "The Banjo String",
+     "wiki": "The Banjo String"
+    },
+    {
+     "name": "The Boat House",
+     "wiki": "The Boat House"
+    },
+    {
+     "name": "The Party Basket",
+     "wiki": "The Party Basket"
+    },
+    {
+     "name": "The Well Hung Gallery",
+     "wiki": "The Well Hung Gallery"
+    },
+    {
+     "name": "Thor Toys",
+     "wiki": "Thor Toys"
+    },
+    {
+     "name": "Thorns",
+     "wiki": "Thorns"
+    },
+    {
+     "name": "Toe Shoes",
+     "wiki": "Toe Shoes"
+    },
+    {
+     "name": "Tool Shed",
+     "wiki": "Tool Shed"
+    },
+    {
+     "name": "TW@",
+     "wiki": "TW@ (HD Universe)"
+    },
+    {
+     "name": "Union Grain Supply Inc.",
+     "wiki": "Union Grain Supply Inc."
+    },
+    {
+     "name": "Ushero Bros",
+     "wiki": "Ushero Bros"
+    },
+    {
+     "name": "Vendors",
+     "wiki": "Vendors"
+    },
+    {
+     "name": "VesPooches",
+     "wiki": "VesPooches"
+    },
+    {
+     "name": "Vespucci Beach Recreation Center",
+     "wiki": "Vespucci Beach Recreation Center"
+    },
+    {
+     "name": "Vespucci Book Store",
+     "wiki": "Vespucci Book Store"
+    },
+    {
+     "name": "Vespucci Ch'i",
+     "wiki": "Vespucci Ch'i"
+    },
+    {
+     "name": "Vespucci Market",
+     "wiki": "Vespucci Market"
+    },
+    {
+     "name": "Vespucci Skateboarding Stuff",
+     "wiki": "Vespucci Skateboarding Stuff"
+    },
+    {
+     "name": "Videogeddon",
+     "wiki": "Videogeddon"
+    },
+    {
+     "name": "Vinewood Fantasies",
+     "wiki": "Vinewood Fantasies"
+    },
+    {
+     "name": "Vinewood India Building",
+     "wiki": "Vinewood India Building"
+    },
+    {
+     "name": "Vinewood Sole",
+     "wiki": "Vinewood Sole"
+    },
+    {
+     "name": "Vinewood Video",
+     "wiki": "Vinewood Video"
+    },
+    {
+     "name": "Vitamin Seaside",
+     "wiki": "Vitamin Seaside"
+    },
+    {
+     "name": "Wags to Riches",
+     "wiki": "Wags to Riches"
+    },
+    {
+     "name": "Walker",
+     "wiki": "Walker"
+    },
+    {
+     "name": "Walker & Sons Warehouse",
+     "wiki": "Walker & Sons Warehouse"
+    },
+    {
+     "name": "Wilson Hatcheries",
+     "wiki": "Wilson Hatcheries"
+    },
+    {
+     "name": "Winfrey Castiglione",
+     "wiki": "Winfrey Castiglione"
+    },
+    {
+     "name": "With a Paddle White Water Activity Center",
+     "wiki": "With a Paddle White Water Activity Center"
+    },
+    {
+     "name": "Wysiwig",
+     "wiki": "Wysiwig"
+    },
+    {
+     "name": "You Tool",
+     "wiki": "You Tool"
+    },
+    {
+     "name": "Yum Fish",
+     "wiki": "Yum Fish"
+    },
+    {
+     "name": "Zalinsky Supply & MFR Corp.",
+     "wiki": "Zalinsky Supply & MFR Corp."
+    },
+    {
+     "name": "Zancudo Treatment Works",
+     "wiki": "Zancudo Treatment Works"
+    },
+    {
+     "name": "ZiT",
+     "wiki": "ZiT"
+    }
+   ]
+  }
+ ]
+}

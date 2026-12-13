@@ -160,4 +160,15 @@ Los 921 vehículos del juego, una página por clase. Cada vehículo muestra su i
 
 Los 156 vehículos sin marca están en su clase con la etiqueta «Sin marca». Enlace directo a un vehículo: `<class>.md#<model name>`.
 
+## Datos del maletero
+
+- **Maletero**: dónde está el maletero (delante, detrás, delante y detrás, ninguno). «Desconocido» cuando ninguna fuente lo confirma: nunca adivinamos.
+- **Esconder a alguien**: si el maletero es lo bastante grande para que una persona se esconda dentro de forma realista.
+- **Fuentes**: observación en el juego; los flags `FLAG_BOOT_IN_FRONT` y `FLAG_FRONT_BOOT` (maletero delante) y `FLAG_NO_BOOT` (sin maletero detrás, solo coches) de los datos del juego; el tipo de vehículo (motos y bicicletas no tienen maletero; aviones, barcos, trenes y remolques no aplican).
+- El archivo de datos [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) da a cada vehículo un campo `trunk` para scripts: `location`, `front`, `rear`, `engine`, `person` (`null` = desconocido), las tapas del modelo (`lids`: huesos `bonnet`, `boot`, `boot2`), los flags de maletero y las fuentes.
+
+## Solo Expanded & Enhanced
+
+Estos vehículos solo existen en GTA V Expanded & Enhanced Edition. Están en los datos del juego (paquete DLC `mpg9ec`) pero no aparecen en un servidor FiveM Legacy, sea cual sea su game build (comprobado con el build 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Fuentes: lista de vehículos del juego; nombres visibles, hashes, DLC e imágenes de la [documentación de FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Consultado el 2026-12-12.

@@ -1,0 +1,516 @@
+{
+ "source": "GTA Wiki, page Missions_in_GTA_V (MediaWiki API)",
+ "story": [
+  {
+   "name": "Prologue",
+   "wiki": "Prologue",
+   "part": "Ludendorff, North Yankton",
+   "giver": null
+  },
+  {
+   "name": "Franklin and Lamar",
+   "wiki": "Franklin and Lamar",
+   "part": "Los Santos, Part I",
+   "giver": "Simeon Yetarian"
+  },
+  {
+   "name": "Repossession",
+   "wiki": "Repossession",
+   "part": "Los Santos, Part I",
+   "giver": "Simeon Yetarian"
+  },
+  {
+   "name": "Complications",
+   "wiki": "Complications",
+   "part": "Los Santos, Part I",
+   "giver": "Simeon Yetarian"
+  },
+  {
+   "name": "Father/Son",
+   "wiki": "Father/Son",
+   "part": "Los Santos, Part I",
+   "giver": "Michael De Santa"
+  },
+  {
+   "name": "Marriage Counseling",
+   "wiki": "Marriage Counseling",
+   "part": "Los Santos, Part I",
+   "giver": "Michael De Santa"
+  },
+  {
+   "name": "Daddy's Little Girl",
+   "wiki": "Daddy's Little Girl",
+   "part": "Los Santos, Part I",
+   "giver": "Michael De Santa"
+  },
+  {
+   "name": "Chop",
+   "wiki": "Chop (mission)",
+   "part": "Los Santos, Part I",
+   "giver": "Lamar Davis"
+  },
+  {
+   "name": "The Long Stretch",
+   "wiki": "The Long Stretch",
+   "part": "Los Santos, Part I",
+   "giver": "Lamar Davis"
+  },
+  {
+   "name": "Friend Request",
+   "wiki": "Friend Request",
+   "part": "Los Santos, Part I",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Casing the Jewel Store",
+   "wiki": "Casing the Jewel Store",
+   "part": "Los Santos, Part I",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Carbine Rifles",
+   "wiki": "Carbine Rifles",
+   "part": "Los Santos, Part I",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Bugstars Equipment",
+   "wiki": "Bugstars Equipment",
+   "part": "Los Santos, Part I",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "BZ Gas Grenades",
+   "wiki": "BZ Gas Grenades",
+   "part": "Los Santos, Part I",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "The Jewel Store Job",
+   "wiki": "The Jewel Store Job",
+   "part": "Los Santos, Part I",
+   "giver": "Heists",
+   "heist": "the-jewel-store-job"
+  },
+  {
+   "name": "Mr. Philips",
+   "wiki": "Mr. Philips",
+   "part": "Blaine County, Part I",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "Nervous Ron",
+   "wiki": "Nervous Ron",
+   "part": "Blaine County, Part I",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "Trevor Philips Industries",
+   "wiki": "Trevor Philips Industries",
+   "part": "Blaine County, Part I",
+   "giver": "Tao Cheng"
+  },
+  {
+   "name": "Crystal Maze",
+   "wiki": "Crystal Maze",
+   "part": "Blaine County, Part I",
+   "giver": "Tao Cheng"
+  },
+  {
+   "name": "Friends Reunited",
+   "wiki": "Friends Reunited",
+   "part": "Blaine County, Part I",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "Fame or Shame",
+   "wiki": "Fame or Shame (mission)",
+   "part": "Los Santos, Part II",
+   "giver": null
+  },
+  {
+   "name": "Dead Man Walking",
+   "wiki": "Dead Man Walking",
+   "part": "Los Santos, Part II",
+   "giver": "Federal Investigation Bureau / Dave Norton"
+  },
+  {
+   "name": "Three's Company",
+   "wiki": "Three's Company",
+   "part": "Los Santos, Part II",
+   "giver": "Federal Investigation Bureau / Dave Norton"
+  },
+  {
+   "name": "By the Book",
+   "wiki": "By the Book",
+   "part": "Los Santos, Part II",
+   "giver": "Federal Investigation Bureau / Steve Haines"
+  },
+  {
+   "name": "Scouting the Port",
+   "wiki": "Scouting the Port",
+   "part": "Los Santos, Part II",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "Minisub",
+   "wiki": "Minisub",
+   "part": "Los Santos, Part II",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "Cargobob",
+   "wiki": "Cargobob (mission)",
+   "part": "Los Santos, Part II",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "The Merryweather Heist",
+   "wiki": "The Merryweather Heist",
+   "part": "Los Santos, Part II",
+   "giver": "Heists",
+   "heist": "the-merryweather-heist"
+  },
+  {
+   "name": "Did Somebody Say Yoga?",
+   "wiki": "Did Somebody Say Yoga?",
+   "part": "Los Santos, Part II",
+   "giver": "Michael De Santa"
+  },
+  {
+   "name": "Hood Safari",
+   "wiki": "Hood Safari",
+   "part": "Los Santos, Part II",
+   "giver": "Lamar Davis"
+  },
+  {
+   "name": "The Hotel Assassination",
+   "wiki": "The Hotel Assassination",
+   "part": "Los Santos, Part II",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Blitz Play Intro",
+   "wiki": "Blitz Play Intro",
+   "part": "Los Santos, Part II",
+   "giver": "Federal Investigation Bureau / Steve Haines"
+  },
+  {
+   "name": "Masks",
+   "wiki": "Masks",
+   "part": "Los Santos, Part II",
+   "giver": "Federal Investigation Bureau / Heist Setups"
+  },
+  {
+   "name": "Boiler Suits",
+   "wiki": "Boiler Suits",
+   "part": "Los Santos, Part II",
+   "giver": "Federal Investigation Bureau / Heist Setups"
+  },
+  {
+   "name": "Trash Truck",
+   "wiki": "Trash Truck",
+   "part": "Los Santos, Part II",
+   "giver": "Federal Investigation Bureau / Heist Setups"
+  },
+  {
+   "name": "Tow Truck",
+   "wiki": "Tow Truck (mission)",
+   "part": "Los Santos, Part II",
+   "giver": "Federal Investigation Bureau / Heist Setups"
+  },
+  {
+   "name": "Blitz Play",
+   "wiki": "Blitz Play",
+   "part": "Los Santos, Part II",
+   "giver": "Heists",
+   "heist": "blitz-play"
+  },
+  {
+   "name": "I Fought the Law...",
+   "wiki": "I Fought the Law...",
+   "part": "Los Santos, Part II",
+   "giver": "Devin Weston"
+  },
+  {
+   "name": "Eye in the Sky",
+   "wiki": "Eye in the Sky",
+   "part": "Los Santos, Part II",
+   "giver": "Devin Weston"
+  },
+  {
+   "name": "Mr. Richards",
+   "wiki": "Mr. Richards",
+   "part": "Los Santos, Part II",
+   "giver": "Solomon Richards"
+  },
+  {
+   "name": "Caida Libre",
+   "wiki": "Caida Libre",
+   "part": "Los Santos, Part II",
+   "giver": "Martin Madrazo"
+  },
+  {
+   "name": "Deep Inside",
+   "wiki": "Deep Inside",
+   "part": "Los Santos, Part II",
+   "giver": "Devin Weston"
+  },
+  {
+   "name": "Minor Turbulence",
+   "wiki": "Minor Turbulence",
+   "part": "Blaine County, Part II",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "Paleto Score Setup",
+   "wiki": "Paleto Score Setup",
+   "part": "Blaine County, Part II",
+   "giver": "Federal Investigation Bureau / Steve Haines"
+  },
+  {
+   "name": "Military Hardware",
+   "wiki": "Military Hardware",
+   "part": "Blaine County, Part II",
+   "giver": "Federal Investigation Bureau / Steve Haines"
+  },
+  {
+   "name": "Predator",
+   "wiki": "Predator (mission)",
+   "part": "Blaine County, Part II",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "The Paleto Score",
+   "wiki": "The Paleto Score",
+   "part": "Blaine County, Part II",
+   "giver": "Heists",
+   "heist": "the-paleto-score"
+  },
+  {
+   "name": "Derailed",
+   "wiki": "Derailed",
+   "part": "Blaine County, Part II",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "Monkey Business",
+   "wiki": "Monkey Business",
+   "part": "Blaine County, Part II",
+   "giver": "Federal Investigation Bureau / Steve Haines"
+  },
+  {
+   "name": "Hang Ten",
+   "wiki": "Hang Ten",
+   "part": "Los Santos, Part III",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "Surveying the Score",
+   "wiki": "Surveying the Score",
+   "part": "Los Santos, Part III",
+   "giver": "Trevor Philips"
+  },
+  {
+   "name": "Bury the Hatchet",
+   "wiki": "Bury the Hatchet",
+   "part": "Los Santos, Part III",
+   "giver": "Michael De Santa"
+  },
+  {
+   "name": "Pack Man",
+   "wiki": "Pack Man",
+   "part": "Los Santos, Part III",
+   "giver": "Devin Weston"
+  },
+  {
+   "name": "Fresh Meat",
+   "wiki": "Fresh Meat (mission)",
+   "part": "Los Santos, Part III",
+   "giver": "Franklin Clinton"
+  },
+  {
+   "name": "Cleaning out the Bureau",
+   "wiki": "Cleaning out the Bureau",
+   "part": "Los Santos, Part III",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Architect's Plans",
+   "wiki": "Architect's Plans",
+   "part": "Los Santos, Part III",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Fire Truck",
+   "wiki": "Fire Truck (mission)",
+   "part": "Los Santos, Part III",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Reuniting the Family",
+   "wiki": "Reuniting the Family",
+   "part": "Los Santos, Part III",
+   "giver": "Michael De Santa"
+  },
+  {
+   "name": "The Bureau Raid",
+   "wiki": "The Bureau Raid",
+   "part": "Los Santos, Part III",
+   "giver": "Heists",
+   "heist": "the-bureau-raid"
+  },
+  {
+   "name": "The Wrap Up",
+   "wiki": "The Wrap Up",
+   "part": "Los Santos, Part III",
+   "giver": "Federal Investigation Bureau / Dave Norton"
+  },
+  {
+   "name": "Lamar Down",
+   "wiki": "Lamar Down",
+   "part": "Los Santos, Part III",
+   "giver": "Franklin Clinton"
+  },
+  {
+   "name": "The Ballad of Rocco",
+   "wiki": "The Ballad of Rocco",
+   "part": "Los Santos, Part III",
+   "giver": "Solomon Richards"
+  },
+  {
+   "name": "Legal Trouble",
+   "wiki": "Legal Trouble",
+   "part": "Los Santos, Part III",
+   "giver": "Solomon Richards"
+  },
+  {
+   "name": "Meltdown",
+   "wiki": "Meltdown (GTA V)",
+   "part": "Los Santos, Part III",
+   "giver": "Michael De Santa"
+  },
+  {
+   "name": "Planning the Big Score",
+   "wiki": "Planning the Big Score",
+   "part": "Los Santos, Part III",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Stingers",
+   "wiki": "Stingers",
+   "part": "Los Santos, Part III",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Gauntlet",
+   "wiki": "Gauntlet (mission)",
+   "part": "Los Santos, Part III",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Driller",
+   "wiki": "Driller",
+   "part": "Los Santos, Part III",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "Sidetracked",
+   "wiki": "Sidetracked",
+   "part": "Los Santos, Part III",
+   "giver": "Lester Crest"
+  },
+  {
+   "name": "The Big Score",
+   "wiki": "The Big Score (GTA V)",
+   "part": "Los Santos, Part III",
+   "giver": "Heists",
+   "heist": "the-big-score"
+  },
+  {
+   "name": "Something Sensible",
+   "wiki": "Something Sensible",
+   "part": "Los Santos, Part III",
+   "giver": "Federal Investigation Bureau / Steve Haines"
+  },
+  {
+   "name": "The Time's Come",
+   "wiki": "The Time's Come",
+   "part": "Los Santos, Part III",
+   "giver": "Devin Weston"
+  },
+  {
+   "name": "The Third Way",
+   "wiki": "The Third Way",
+   "part": "Los Santos, Part III",
+   "giver": "Lester Crest"
+  }
+ ],
+ "side": [
+  {
+   "name": "The Good Husband",
+   "wiki": "The Good Husband",
+   "strand": "Family Missions"
+  },
+  {
+   "name": "Doting Dad",
+   "wiki": "Doting Dad",
+   "strand": "Family Missions"
+  },
+  {
+   "name": "Parenting 101",
+   "wiki": "Parenting 101",
+   "strand": "Family Missions"
+  },
+  {
+   "name": "Chaos",
+   "wiki": "Chaos",
+   "strand": "Dr. Friedlander"
+  },
+  {
+   "name": "Evil",
+   "wiki": "Evil",
+   "strand": "Dr. Friedlander"
+  },
+  {
+   "name": "Negativity",
+   "wiki": "Negativity",
+   "strand": "Dr. Friedlander"
+  },
+  {
+   "name": "Fucked Up",
+   "wiki": "Fucked Up",
+   "strand": "Dr. Friedlander"
+  },
+  {
+   "name": "Abandonment Issues",
+   "wiki": "Abandonment Issues",
+   "strand": "Dr. Friedlander"
+  },
+  {
+   "name": "The Hotel Assassination",
+   "wiki": "The Hotel Assassination",
+   "strand": "Lester's Assassinations"
+  },
+  {
+   "name": "The Multi Target Assassination",
+   "wiki": "The Multi Target Assassination",
+   "strand": "Lester's Assassinations"
+  },
+  {
+   "name": "The Vice Assassination",
+   "wiki": "The Vice Assassination",
+   "strand": "Lester's Assassinations"
+  },
+  {
+   "name": "The Bus Assassination",
+   "wiki": "The Bus Assassination",
+   "strand": "Lester's Assassinations"
+  },
+  {
+   "name": "The Construction Assassination",
+   "wiki": "The Construction Assassination",
+   "strand": "Lester's Assassinations"
+  }
+ ]
+}

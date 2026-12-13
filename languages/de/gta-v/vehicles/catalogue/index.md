@@ -160,4 +160,15 @@ Alle 921 Fahrzeuge des Spiels, eine Seite pro Klasse. Jedes Fahrzeug zeigt Bild,
 
 Die 156 Fahrzeuge ohne Marke stehen in ihrer Klasse mit der Angabe „Keine Marke“. Direktlink zu einem Fahrzeug: `<class>.md#<model name>`.
 
+## Kofferraum-Daten
+
+- **Kofferraum**: wo der Kofferraum ist (vorne, hinten, vorne und hinten, keiner). „Unbekannt“, wenn keine Quelle es belegt: Wir raten nie.
+- **Person verstecken**: ob der Kofferraum groß genug ist, damit sich eine Person realistisch darin verstecken kann.
+- **Quellen**: Beobachtung im Spiel; die Flags `FLAG_BOOT_IN_FRONT` und `FLAG_FRONT_BOOT` (Kofferraum vorne) und `FLAG_NO_BOOT` (kein Kofferraum hinten, nur Autos) der Spieldaten; der Fahrzeugtyp (Motorräder und Fahrräder haben keinen Kofferraum; Flugzeuge, Boote, Züge und Anhänger sind nicht betroffen).
+- Die Datendatei [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) gibt jedem Fahrzeug ein Feld `trunk` für Skripte: `location`, `front`, `rear`, `engine`, `person` (`null` = unbekannt), die Klappen des Modells (`lids`: Bones `bonnet`, `boot`, `boot2`), die Kofferraum-Flags und die Quellen.
+
+## Nur Expanded & Enhanced
+
+Diese Fahrzeuge gibt es nur in GTA V Expanded & Enhanced Edition. Sie stehen in den Spieldaten (DLC-Paket `mpg9ec`), erscheinen aber auf keinem FiveM-Legacy-Server, egal mit welchem Game-Build (geprüft mit Build 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Quellen: Fahrzeugliste des Spiels; Anzeigenamen, Hashes, DLC und Bilder aus der [FiveM-Dokumentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Abgerufen am 2026-12-12.

@@ -10,8 +10,7 @@ module.exports = {
   },
   titles: {
     home: 'Kezdőlap', gtav: 'GTA V', vehicles: 'Járművek', catalogue: 'Járműkatalógus', brands: 'Járműmárkák', brandsTable: 'Márkák táblázata',
-    classes: 'Járműosztályok', weapons: 'Fegyverek', manufacturers: 'Fegyvergyártók', places: 'Helyszínek', characters: 'Szereplők',
-    companies: 'Cégek és márkák', missions: 'Küldetések és rablások', natives: 'Native-ok és adatok',
+    classes: 'Járműosztályok', weapons: 'Fegyverek', manufacturers: 'Fegyvergyártók', natives: 'Native-ok és adatok',
   },
   weaponCats: { melee: 'Közelharci', pistols: 'Pisztolyok', smgs: 'Géppisztolyok', 'assault-rifles': 'Gépkarabélyok', shotguns: 'Sörétes puskák', 'sniper-rifles': 'Mesterlövészpuskák', 'machine-guns': 'Géppuskák', heavy: 'Nehézfegyverek', thrown: 'Dobófegyverek', misc: 'Egyéb' },
   kinds: { cars: 'autók', motorcycles: 'motorok', bicycles: 'kerékpárok', utility: 'haszonjárművek', boats: 'hajók', helicopters: 'helikopterek', planes: 'repülőgépek', trains: 'vonatok' },
@@ -26,7 +25,7 @@ module.exports = {
     contribute: 'Szeretnél hozzáadni valamit? Lásd: [hogyan adj hozzá egy oldalt](https://github.com/Skyrise-Off/gta-docs#add-a-page) a GitHubon.',
     gtavText: 'GTA V és GTA Online',
   },
-  gtav: { intro: 'Válassz kategóriát.', cards: { vehicles: 'Katalógus, márkák, osztályok', places: 'Helyszínek, belső terek, koordináták', weapons: 'Fegyverek és gyártóik', characters: 'Szereplők és pedek', companies: 'Kitalált márkák a járműveken kívül', missions: 'Küldetések, rablások, tevékenységek', natives: 'Native-ok és játékadat-listák' } },
+  gtav: { intro: 'Válassz kategóriát.', cards: { vehicles: 'Katalógus, márkák, osztályok', weapons: 'Fegyverek és gyártóik', natives: 'Native-ok és játékadat-listák' } },
   vehicles: { catalogueText: n => `Az összes jármű (${n}), képpel`, brandsText: n => `${n} márka, mindegyik saját oldallal`, classesText: n => `A játék ${n} osztálya` },
   classes: {
     intro: 'A `GET_VEHICLE_CLASS` native által visszaadott számok. Minden osztály a saját katalógusoldalára visz. A darabszámok a játék járműlistájából származnak.',
@@ -88,12 +87,7 @@ module.exports = {
     manTitle: name => `${name} (fegyverek)`,
   },
   stubs: {
-    places: 'A térkép helyszínei, belső terek, scriptekhez hasznos koordináták.',
-    characters: 'A történet szereplői, pedek és ped-modellek.',
-    companies: 'Kitalált márkák és cégek a járműveken kívül: italok, üzletek, bankok, média… A járműmárkák a [Járműmárkák](../vehicles/brands/index.md) oldalon vannak.',
-    missions: 'Történetküldetések, rablások és GTA Online-tevékenységek. Jó kiindulópont: [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) és [Heists](https://gta.fandom.com/wiki/Heists) a GTA Wikin.',
     natives: 'Nyilvános műszaki források a GTA V-ről (native-ok, modellisták, animációk, hangok…).',
-    todo: 'Menet közben bővül.',
     nativesCols: ['Forrás', 'Tartalom'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'GTA és CFX native-ok'],

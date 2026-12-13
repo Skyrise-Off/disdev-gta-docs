@@ -2,6 +2,19 @@
 title: "Místa"
 parent: "GTA V"
 nav_order: 2
+has_children: true
+has_toc: false
+cards:
+  - title: "Zóny"
+    url: "/cs/gta-v/places/zones.html"
+    image: "/assets/images/cards/places.webp"
+    text: "Zóny mapy (97) a jejich názvy"
+    icon: "world"
+  - title: "Interiéry"
+    url: "/cs/gta-v/places/interiors.html"
+    image: "/assets/images/cards/places.webp"
+    text: "Interiéry (385) s pozicí"
+    icon: "home"
 permalink: "/cs/gta-v/places/"
 icon: "map-pin"
 lang: "cs"
@@ -12,6 +25,6 @@ generated: true
 
 # Místa
 
-Místa na mapě, interiéry, souřadnice užitečné pro skripty.
+Zóny mapy a interiéry GTA V se souřadnicemi pro skripty.
 
-Bude doplňováno průběžně.
+{% include cards.html items=page.cards %}

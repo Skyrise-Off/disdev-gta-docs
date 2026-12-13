@@ -160,4 +160,15 @@ Les 921 véhicules du jeu, une page par classe. Chaque véhicule a son image, so
 
 Les 156 véhicules sans marque sont dans leur classe avec la mention « Sans marque ». Lien direct vers un véhicule : `<classe>.md#<nom de modèle>`.
 
+## Données de coffre
+
+- **Coffre** : où se trouve le coffre (avant, arrière, avant et arrière, aucun). « Inconnu » quand aucune source ne le dit : on ne devine jamais.
+- **Se cacher dedans** : si le coffre est assez grand pour qu’une personne s’y cache de façon réaliste.
+- **Sources** : observation en jeu ; les drapeaux `FLAG_BOOT_IN_FRONT` et `FLAG_FRONT_BOOT` (coffre à l’avant) et `FLAG_NO_BOOT` (pas de coffre à l’arrière, voitures seulement) des données du jeu ; le type de véhicule (les motos et vélos n’ont pas de coffre ; avions, bateaux, trains et remorques ne sont pas concernés).
+- Le fichier de données [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) donne à chaque véhicule un champ `trunk` pour les scripts : `location`, `front`, `rear`, `engine`, `person` (`null` = inconnu), les ouvrants du modèle (`lids` : os `bonnet`, `boot`, `boot2`), les drapeaux de coffre et les sources.
+
+## Expanded & Enhanced seulement
+
+Ces véhicules n’existent que dans GTA V Expanded & Enhanced Edition. Ils sont dans les données du jeu (pack DLC `mpg9ec`) mais n’apparaissent pas sur un serveur FiveM Legacy, quel que soit son game build (vérifié en build 3889) : [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Sources : liste des véhicules du jeu ; noms affichés, hash, DLC et images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Consulté le 2026-12-12.

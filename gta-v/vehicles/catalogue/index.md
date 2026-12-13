@@ -159,4 +159,15 @@ All 921 vehicles of the game, one page per class. Each vehicle shows its picture
 
 The 156 vehicles without a brand are in their class with the label « No brand ». Direct link to a vehicle: `<class>.md#<model name>`.
 
+## Trunk facts
+
+- **Trunk**: where the trunk is (front, rear, front and rear, none). « Unknown » when no source settles it: we never guess.
+- **Hide a person**: whether the trunk is big enough for a person to hide in it realistically.
+- **Sources**: in-game observation; the flags `FLAG_BOOT_IN_FRONT` and `FLAG_FRONT_BOOT` (trunk at the front) and `FLAG_NO_BOOT` (no trunk at the rear, cars only) of the game data; the vehicle type (motorcycles and bicycles have no trunk; aircraft, boats, trains and trailers are not concerned).
+- The data file [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) gives each vehicle a `trunk` field for scripts: `location`, `front`, `rear`, `engine`, `person` (`null` = unknown), the opening lids of the model (`lids`: bones `bonnet`, `boot`, `boot2`), the boot flags and the sources.
+
+## Expanded & Enhanced only
+
+These vehicles exist only in GTA V Expanded & Enhanced Edition. They are in the game data (DLC pack `mpg9ec`) but do not spawn on a FiveM Legacy server, whatever its game build (checked on build 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Sources: game vehicle list; display names, hashes, DLC and pictures from the [FiveM documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Consulted on 2026-12-12.

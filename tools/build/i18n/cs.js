@@ -15,8 +15,7 @@ module.exports = {
   },
   titles: {
     home: 'Úvod', gtav: 'GTA V', vehicles: 'Vozidla', catalogue: 'Katalog vozidel', brands: 'Značky vozidel', brandsTable: 'Tabulka značek',
-    classes: 'Třídy vozidel', weapons: 'Zbraně', manufacturers: 'Výrobci zbraní', places: 'Místa', characters: 'Postavy',
-    companies: 'Firmy a značky', missions: 'Mise a loupeže', natives: 'Nativy a data',
+    classes: 'Třídy vozidel', weapons: 'Zbraně', manufacturers: 'Výrobci zbraní', natives: 'Nativy a data',
   },
   weaponCats: { melee: 'Chladné zbraně', pistols: 'Pistole', smgs: 'Samopaly', 'assault-rifles': 'Útočné pušky', shotguns: 'Brokovnice', 'sniper-rifles': 'Odstřelovací pušky', 'machine-guns': 'Kulomety', heavy: 'Těžké zbraně', thrown: 'Vrhací', misc: 'Ostatní' },
   kinds: { cars: 'auta', motorcycles: 'motocykly', bicycles: 'jízdní kola', utility: 'užitková vozidla', boats: 'lodě', helicopters: 'vrtulníky', planes: 'letadla', trains: 'vlaky' },
@@ -30,7 +29,7 @@ module.exports = {
     contribute: 'Chcete něco přidat? Podívejte se na GitHubu, [jak přidat stránku](https://github.com/Skyrise-Off/gta-docs#add-a-page).',
     gtavText: 'GTA V a GTA Online',
   },
-  gtav: { intro: 'Vyberte kategorii.', cards: { vehicles: 'Katalog, značky, třídy', places: 'Místa, interiéry, souřadnice', weapons: 'Zbraně a jejich výrobci', characters: 'Postavy a pedy', companies: 'Smyšlené značky mimo vozidla', missions: 'Mise, loupeže, aktivity', natives: 'Nativy a seznamy herních dat' } },
+  gtav: { intro: 'Vyberte kategorii.', cards: { vehicles: 'Katalog, značky, třídy', weapons: 'Zbraně a jejich výrobci', natives: 'Nativy a seznamy herních dat' } },
   vehicles: {
     catalogueText: n => `${pl(n, 'Jedno vozidlo', `Všechna ${n} vozidla`, `Všech ${n} vozidel`)} s obrázkem`,
     brandsText: n => `${n} ${pl(n, 'značka', 'značky', 'značek')}, každá na vlastní stránce`,
@@ -96,12 +95,7 @@ module.exports = {
     manTitle: name => `${name} (zbraně)`,
   },
   stubs: {
-    places: 'Místa na mapě, interiéry, souřadnice užitečné pro skripty.',
-    characters: 'Postavy z příběhu, pedy a modely pedů.',
-    companies: 'Smyšlené značky a firmy mimo vozidla: nápoje, obchody, banky, média… Značky vozidel jsou v sekci [Značky vozidel](../vehicles/brands/index.md).',
-    missions: 'Příběhové mise, loupeže a aktivity GTA Online. Dobrý výchozí bod: [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) a [Heists](https://gta.fandom.com/wiki/Heists) na GTA Wiki.',
     natives: 'Veřejné technické zdroje o GTA V (nativy, seznamy modelů, animace, zvuky…).',
-    todo: 'Bude doplňováno průběžně.',
     nativesCols: ['Zdroj', 'Obsah'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'Nativy GTA a CFX'],

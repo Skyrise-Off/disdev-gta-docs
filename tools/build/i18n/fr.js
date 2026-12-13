@@ -5,12 +5,11 @@ module.exports = {
     search: 'Rechercher dans GTA Docs',
     footer: 'Site de fan, non commercial. GTA Docs n’est ni affilié, ni approuvé, ni sponsorisé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V et les noms, logos et images associés sont des marques et/ou © de Take-Two Interactive / Rockstar Games.',
     nav_footer: 'Non affilié à Rockstar Games.',
-    license: 'Nos textes, données et illustrations sont sous <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> : libres d’utilisation, sans attribution. Les images liées (documentation FiveM, GTA Wiki) ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés, pas plus que les icônes Tabler (MIT) et les logos GitHub et Discord (voir THIRD-PARTY-NOTICES).',
+    license: 'Nos textes, données et illustrations sont sous <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> : libres d’utilisation, sans attribution. Les images liées (documentation FiveM, GTA Wiki) ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés, pas plus que les icônes Tabler (MIT) et les logos GitHub, Discord et Patreon (voir THIRD-PARTY-NOTICES).',
   },
   titles: {
     home: 'Accueil', gtav: 'GTA V', vehicles: 'Véhicules', catalogue: 'Catalogue des véhicules', brands: 'Marques de véhicules', brandsTable: 'Tableau des marques',
-    classes: 'Classes de véhicules', weapons: 'Armes', manufacturers: "Fabricants d'armes", places: 'Lieux', characters: 'Personnages',
-    companies: 'Entreprises et marques', missions: 'Missions et braquages', natives: 'Natives et données',
+    classes: 'Classes de véhicules', weapons: 'Armes', manufacturers: "Fabricants d'armes", natives: 'Natives et données',
   },
   weaponCats: { melee: 'Mêlée', pistols: 'Pistolets', smgs: 'Mitraillettes', 'assault-rifles': "Fusils d'assaut", shotguns: 'Fusils à pompe', 'sniper-rifles': 'Fusils de précision', 'machine-guns': 'Mitrailleuses', heavy: 'Armes lourdes', thrown: 'Projectiles', misc: 'Divers' },
   kinds: { cars: 'voitures', motorcycles: 'motos', bicycles: 'vélos', utility: 'utilitaires', boats: 'bateaux', helicopters: 'hélicoptères', planes: 'avions', trains: 'trains' },
@@ -24,7 +23,7 @@ module.exports = {
     contribute: 'Envie d’ajouter quelque chose ? Voir [comment ajouter une page](https://github.com/Skyrise-Off/gta-docs#add-a-page) sur GitHub.',
     gtavText: 'GTA V et GTA Online',
   },
-  gtav: { intro: 'Choisir une catégorie.', cards: { vehicles: 'Catalogue, marques, classes', places: 'Lieux, intérieurs, coordonnées', weapons: 'Armes et fabricants', characters: 'Personnages et PNJ', companies: 'Marques fictives hors véhicules', missions: 'Missions, braquages, activités', natives: 'Natives et listes de données du jeu' } },
+  gtav: { intro: 'Choisir une catégorie.', cards: { vehicles: 'Catalogue, marques, classes', weapons: 'Armes et fabricants', natives: 'Natives et listes de données du jeu' } },
   vehicles: { catalogueText: n => `Les ${n} véhicules avec leur image`, brandsText: n => `${n} marques, une page chacune`, classesText: n => `Les ${n} classes du jeu` },
   classes: {
     intro: 'Numéros renvoyés par le native `GET_VEHICLE_CLASS`. Chaque classe ouvre sa page du catalogue. Les nombres viennent de la liste des véhicules du jeu.',
@@ -86,12 +85,7 @@ module.exports = {
     manTitle: name => `${name} (armes)`,
   },
   stubs: {
-    places: 'Lieux de la carte, intérieurs, coordonnées utiles aux scripts.',
-    characters: "Personnages de l'histoire, PNJ et modèles de personnages.",
-    companies: 'Marques et entreprises fictives hors véhicules : boissons, magasins, banques, médias… Les marques de véhicules sont dans [Marques de véhicules](../vehicles/brands/index.md).',
-    missions: "Missions de l'histoire, braquages et activités de GTA Online. Point de départ utile : [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) et [Heists](https://gta.fandom.com/wiki/Heists) sur le GTA Wiki.",
     natives: 'Sources techniques publiques sur GTA V (natives, listes de modèles, animations, sons…).',
-    todo: 'À remplir au fur et à mesure.',
     nativesCols: ['Source', 'Contenu'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'Natives GTA et CFX'],

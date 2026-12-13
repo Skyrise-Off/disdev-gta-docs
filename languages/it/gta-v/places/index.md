@@ -2,6 +2,19 @@
 title: "Luoghi"
 parent: "GTA V"
 nav_order: 2
+has_children: true
+has_toc: false
+cards:
+  - title: "Zone"
+    url: "/it/gta-v/places/zones.html"
+    image: "/assets/images/cards/places.webp"
+    text: "Le 97 zone della mappa e i loro nomi"
+    icon: "world"
+  - title: "Interni"
+    url: "/it/gta-v/places/interiors.html"
+    image: "/assets/images/cards/places.webp"
+    text: "385 interni con la loro posizione"
+    icon: "home"
 permalink: "/it/gta-v/places/"
 icon: "map-pin"
 lang: "it"
@@ -12,6 +25,6 @@ generated: true
 
 # Luoghi
 
-Luoghi della mappa, interni, coordinate utili per gli script.
+Zone della mappa e interni di GTA V, con coordinate per gli script.
 
-Da completare strada facendo.
+{% include cards.html items=page.cards %}

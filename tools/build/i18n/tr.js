@@ -11,8 +11,7 @@ module.exports = {
   },
   titles: {
     home: 'Ana sayfa', gtav: 'GTA V', vehicles: 'Araçlar', catalogue: 'Araç kataloğu', brands: 'Araç markaları', brandsTable: 'Marka tablosu',
-    classes: 'Araç sınıfları', weapons: 'Silahlar', manufacturers: 'Silah üreticileri', places: 'Yerler', characters: 'Karakterler',
-    companies: 'Şirketler ve markalar', missions: 'Görevler ve soygunlar', natives: 'Native’ler ve veriler',
+    classes: 'Araç sınıfları', weapons: 'Silahlar', manufacturers: 'Silah üreticileri', natives: 'Native’ler ve veriler',
   },
   weaponCats: { melee: 'Yakın dövüş', pistols: 'Tabancalar', smgs: 'Hafif makineli tüfekler', 'assault-rifles': 'Saldırı tüfekleri', shotguns: 'Pompalı tüfekler', 'sniper-rifles': 'Keskin nişancı tüfekleri', 'machine-guns': 'Makineli tüfekler', heavy: 'Ağır silahlar', thrown: 'Atılabilir', misc: 'Çeşitli' },
   kinds: { cars: 'otomobiller', motorcycles: 'motosikletler', bicycles: 'bisikletler', utility: 'hizmet araçları', boats: 'tekneler', helicopters: 'helikopterler', planes: 'uçaklar', trains: 'trenler' },
@@ -26,7 +25,7 @@ module.exports = {
     contribute: 'Bir şey eklemek mi istiyorsunuz? GitHub’da [sayfa nasıl eklenir](https://github.com/Skyrise-Off/gta-docs#add-a-page) bölümüne bakın.',
     gtavText: 'GTA V ve GTA Online',
   },
-  gtav: { intro: 'Bir kategori seçin.', cards: { vehicles: 'Katalog, markalar, sınıflar', places: 'Yerler, iç mekânlar, koordinatlar', weapons: 'Silahlar ve üreticileri', characters: 'Karakterler ve ped’ler', companies: 'Araçlar dışındaki kurgusal markalar', missions: 'Görevler, soygunlar, etkinlikler', natives: 'Native’ler ve oyun verisi listeleri' } },
+  gtav: { intro: 'Bir kategori seçin.', cards: { vehicles: 'Katalog, markalar, sınıflar', weapons: 'Silahlar ve üreticileri', natives: 'Native’ler ve oyun verisi listeleri' } },
   vehicles: { catalogueText: n => `Resimli ${n} aracın tamamı`, brandsText: n => `${n} marka, her biri için bir sayfa`, classesText: n => `Oyunun ${n} sınıfı` },
   classes: {
     intro: '`GET_VEHICLE_CLASS` native’inin döndürdüğü numaralar. Her sınıf kendi katalog sayfasını açar. Sayılar oyunun araç listesinden gelir.',
@@ -88,12 +87,7 @@ module.exports = {
     manTitle: name => `${name} (silahlar)`,
   },
   stubs: {
-    places: 'Haritadaki yerler, iç mekânlar, scriptler için yararlı koordinatlar.',
-    characters: 'Hikâye karakterleri, ped’ler ve ped modelleri.',
-    companies: 'Araçlar dışındaki kurgusal markalar ve şirketler: içecekler, mağazalar, bankalar, medya… Araç markaları [Araç markaları](../vehicles/brands/index.md) bölümündedir.',
-    missions: 'Hikâye görevleri, soygunlar ve GTA Online etkinlikleri. İyi bir başlangıç noktası: GTA Wiki’de [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) ve [Heists](https://gta.fandom.com/wiki/Heists).',
     natives: 'GTA V hakkında herkese açık teknik kaynaklar (native’ler, model listeleri, animasyonlar, sesler…).',
-    todo: 'İlerledikçe doldurulacak.',
     nativesCols: ['Kaynak', 'İçerik'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'GTA ve CFX native’leri'],

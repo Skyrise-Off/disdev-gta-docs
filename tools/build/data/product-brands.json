@@ -1,0 +1,777 @@
+{
+ "source": "GTA Wiki, Category:Businesses_in_GTA_V crossed with the brand categories (Fashion brands, Alcohol brands…) (MediaWiki API)",
+ "groups": [
+  {
+   "id": "fashion",
+   "items": [
+    {
+     "name": "Anna Rex",
+     "wiki": "Anna Rex"
+    },
+    {
+     "name": "Backside Skateboards",
+     "wiki": "Backside Skateboards"
+    },
+    {
+     "name": "Broker",
+     "wiki": "Broker (brand)"
+    },
+    {
+     "name": "Bull Emic",
+     "wiki": "Bull Emic"
+    },
+    {
+     "name": "Caca",
+     "wiki": "Caca"
+    },
+    {
+     "name": "Chianski",
+     "wiki": "Chianski"
+    },
+    {
+     "name": "Couture Criminalli",
+     "wiki": "Couture Criminalli"
+    },
+    {
+     "name": "Covgari",
+     "wiki": "Covgari"
+    },
+    {
+     "name": "Crevis",
+     "wiki": "Crevis"
+    },
+    {
+     "name": "Croq-A-Hoop",
+     "wiki": "Croq-A-Hoop"
+    },
+    {
+     "name": "Curbcrawler Skateboards",
+     "wiki": "Curbcrawler Skateboards"
+    },
+    {
+     "name": "De Koch Diamonds",
+     "wiki": "De Koch Diamonds"
+    },
+    {
+     "name": "Derriere",
+     "wiki": "Derriere"
+    },
+    {
+     "name": "Double Denim",
+     "wiki": "Double Denim"
+    },
+    {
+     "name": "Double-P",
+     "wiki": "Double-P"
+    },
+    {
+     "name": "Enema",
+     "wiki": "Enema"
+    },
+    {
+     "name": "Eris",
+     "wiki": "Eris (HD Universe)"
+    },
+    {
+     "name": "Face",
+     "wiki": "Face"
+    },
+    {
+     "name": "Farshtunken International",
+     "wiki": "Farshtunken International"
+    },
+    {
+     "name": "Flying Bravo",
+     "wiki": "Flying Bravo"
+    },
+    {
+     "name": "Fruntalot",
+     "wiki": "Fruntalot"
+    },
+    {
+     "name": "Fuque",
+     "wiki": "Fuque"
+    },
+    {
+     "name": "Gammi Forapundo",
+     "wiki": "Gammi Forapundo"
+    },
+    {
+     "name": "Gussét",
+     "wiki": "Gussét"
+    },
+    {
+     "name": "Gutter & Blood",
+     "wiki": "Gutter & Blood"
+    },
+    {
+     "name": "Hawaiian Snow",
+     "wiki": "Hawaiian Snow"
+    },
+    {
+     "name": "Heat",
+     "wiki": "Heat"
+    },
+    {
+     "name": "Heroin Chic",
+     "wiki": "Heroin Chic"
+    },
+    {
+     "name": "Hinterland",
+     "wiki": "Hinterland"
+    },
+    {
+     "name": "Homme Gina",
+     "wiki": "Homme Gina"
+    },
+    {
+     "name": "Le Chien",
+     "wiki": "Le Chien"
+    },
+    {
+     "name": "Lézard",
+     "wiki": "Lézard"
+    },
+    {
+     "name": "Little Lacy Surprise",
+     "wiki": "Little Lacy Surprise"
+    },
+    {
+     "name": "Lobon Sportswear",
+     "wiki": "Lobon Sportswear"
+    },
+    {
+     "name": "Miss T",
+     "wiki": "Miss T"
+    },
+    {
+     "name": "MyMy",
+     "wiki": "MyMy"
+    },
+    {
+     "name": "Old Gen",
+     "wiki": "Old Gen"
+    },
+    {
+     "name": "Peachy Chics",
+     "wiki": "Peachy Chics"
+    },
+    {
+     "name": "Pendulus",
+     "wiki": "Pendulus"
+    },
+    {
+     "name": "Perseus",
+     "wiki": "Perseus"
+    },
+    {
+     "name": "Pikeys Los Santos",
+     "wiki": "Pikeys Los Santos"
+    },
+    {
+     "name": "Ranch",
+     "wiki": "Ranch (HD Universe)"
+    },
+    {
+     "name": "Rearwall",
+     "wiki": "Rearwall"
+    },
+    {
+     "name": "Rimmers",
+     "wiki": "Rimmers"
+    },
+    {
+     "name": "Santo Capra",
+     "wiki": "Santo Capra"
+    },
+    {
+     "name": "Sessanta Nove",
+     "wiki": "Sessanta Nove"
+    },
+    {
+     "name": "Shodi",
+     "wiki": "Shodi"
+    },
+    {
+     "name": "Stank",
+     "wiki": "Stank"
+    },
+    {
+     "name": "Swallow",
+     "wiki": "Swallow"
+    },
+    {
+     "name": "Sweatbox",
+     "wiki": "Sweatbox"
+    },
+    {
+     "name": "Tim Vapid",
+     "wiki": "Tim Vapid (business)"
+    },
+    {
+     "name": "Trey Baker",
+     "wiki": "Trey Baker"
+    },
+    {
+     "name": "Universal Uniform",
+     "wiki": "Universal Uniform"
+    },
+    {
+     "name": "Val-de-Grâce",
+     "wiki": "Val-de-Grâce"
+    },
+    {
+     "name": "Vespucci Movie Masks",
+     "wiki": "Vespucci Movie Masks"
+    },
+    {
+     "name": "White Widow",
+     "wiki": "White Widow"
+    },
+    {
+     "name": "Yeti",
+     "wiki": "Yeti"
+    },
+    {
+     "name": "Yogarishima",
+     "wiki": "Yogarishima"
+    },
+    {
+     "name": "Zorse Leatherware",
+     "wiki": "Zorse Leatherware"
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "items": [
+    {
+     "name": "A.M. Beer",
+     "wiki": "A.M. Beer"
+    },
+    {
+     "name": "Alcoholla",
+     "wiki": "Alcoholla"
+    },
+    {
+     "name": "Benedict Light Beer",
+     "wiki": "Benedict Light Beer"
+    },
+    {
+     "name": "Blarneys Stout",
+     "wiki": "Blarneys Stout"
+    },
+    {
+     "name": "Blêuter'd",
+     "wiki": "Blêuter'd"
+    },
+    {
+     "name": "Bourgeoix",
+     "wiki": "Bourgeoix"
+    },
+    {
+     "name": "Cardiaque",
+     "wiki": "Cardiaque"
+    },
+    {
+     "name": "Cerveza Barracho",
+     "wiki": "Cerveza Barracho"
+    },
+    {
+     "name": "Cherenkov Vodka",
+     "wiki": "Cherenkov Vodka"
+    },
+    {
+     "name": "Costa Del Perro",
+     "wiki": "Costa Del Perro"
+    },
+    {
+     "name": "Dusche Gold",
+     "wiki": "Dusche Gold"
+    },
+    {
+     "name": "ECola",
+     "wiki": "ECola (HD Universe)"
+    },
+    {
+     "name": "Flow Water",
+     "wiki": "Flow Water"
+    },
+    {
+     "name": "Hercules Power Fuel",
+     "wiki": "Hercules Power Fuel"
+    },
+    {
+     "name": "Jakey's Lager",
+     "wiki": "Jakey's Lager"
+    },
+    {
+     "name": "Logger Beer",
+     "wiki": "Logger Beer"
+    },
+    {
+     "name": "Macbeth",
+     "wiki": "Macbeth"
+    },
+    {
+     "name": "Nogo Vodka",
+     "wiki": "Nogo Vodka"
+    },
+    {
+     "name": "Orang-O-Tang",
+     "wiki": "Orang-O-Tang"
+    },
+    {
+     "name": "Patriot Beer",
+     "wiki": "Patriot Beer"
+    },
+    {
+     "name": "Pißwasser",
+     "wiki": "Pißwasser"
+    },
+    {
+     "name": "Pride Brew",
+     "wiki": "Pride Brew"
+    },
+    {
+     "name": "Ragga Rum",
+     "wiki": "Ragga Rum"
+    },
+    {
+     "name": "Rainé",
+     "wiki": "Rainé"
+    },
+    {
+     "name": "Richard's Whiskey",
+     "wiki": "Richard's Whiskey"
+    },
+    {
+     "name": "Rockford Hill Reserve",
+     "wiki": "Rockford Hill Reserve"
+    },
+    {
+     "name": "Sprunk",
+     "wiki": "Sprunk (HD Universe)"
+    },
+    {
+     "name": "Stronzo",
+     "wiki": "Stronzo"
+    },
+    {
+     "name": "Talloires",
+     "wiki": "Talloires"
+    },
+    {
+     "name": "TCS Energy Pro",
+     "wiki": "TCS Energy Pro"
+    },
+    {
+     "name": "Tequilya",
+     "wiki": "Tequilya"
+    },
+    {
+     "name": "The Mount Distilling Co.",
+     "wiki": "The Mount Distilling Co."
+    },
+    {
+     "name": "Two Roosters",
+     "wiki": "Two Roosters"
+    },
+    {
+     "name": "Vinewood",
+     "wiki": "Vinewood (alcohol)"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "items": [
+    {
+     "name": "AntEater",
+     "wiki": "AntEater"
+    },
+    {
+     "name": "Bitch'n' Dog Food",
+     "wiki": "Bitch'n' Dog Food (HD Universe)"
+    },
+    {
+     "name": "BruteForce",
+     "wiki": "BruteForce"
+    },
+    {
+     "name": "Candybox",
+     "wiki": "Candybox"
+    },
+    {
+     "name": "Down & Out",
+     "wiki": "Down & Out"
+    },
+    {
+     "name": "Ego Chaser Energy Bars",
+     "wiki": "Ego Chaser Energy Bars"
+    },
+    {
+     "name": "Excelsior",
+     "wiki": "Excelsior"
+    },
+    {
+     "name": "Freedom Fireworks",
+     "wiki": "Freedom Fireworks"
+    },
+    {
+     "name": "Phat Chips",
+     "wiki": "Phat Chips"
+    },
+    {
+     "name": "PM Tea",
+     "wiki": "PM Tea"
+    },
+    {
+     "name": "Pontius Advanced Hand Sanitizer",
+     "wiki": "Pontius Advanced Hand Sanitizer"
+    },
+    {
+     "name": "Premium Columbian",
+     "wiki": "Premium Columbian"
+    },
+    {
+     "name": "Red Hot Steamer",
+     "wiki": "Red Hot Steamer"
+    },
+    {
+     "name": "Sludgie",
+     "wiki": "Sludgie"
+    },
+    {
+     "name": "Sopa",
+     "wiki": "Sopa"
+    },
+    {
+     "name": "Sudz",
+     "wiki": "Sudz"
+    },
+    {
+     "name": "The Cherry Popper Ice Cream Company",
+     "wiki": "The Cherry Popper Ice Cream Company (HD Universe)"
+    },
+    {
+     "name": "The Nut House",
+     "wiki": "The Nut House"
+    }
+   ]
+  },
+  {
+   "id": "tobacco",
+   "items": [
+    {
+     "name": "69 Brand",
+     "wiki": "69 Brand"
+    },
+    {
+     "name": "Cancer",
+     "wiki": "Cancer"
+    },
+    {
+     "name": "Chumash Chew",
+     "wiki": "Chumash Chew"
+    },
+    {
+     "name": "Cok",
+     "wiki": "Cok"
+    },
+    {
+     "name": "Coral Reefers Smokeshop",
+     "wiki": "Coral Reefers Smokeshop"
+    },
+    {
+     "name": "Debonaire",
+     "wiki": "Debonaire"
+    },
+    {
+     "name": "Estancia Cigars",
+     "wiki": "Estancia Cigars"
+    },
+    {
+     "name": "Homies Sharp",
+     "wiki": "Homies Sharp"
+    },
+    {
+     "name": "Pipe Dreams",
+     "wiki": "Pipe Dreams"
+    },
+    {
+     "name": "Redwood Cigarettes",
+     "wiki": "Redwood Cigarettes"
+    }
+   ]
+  },
+  {
+   "id": "care",
+   "items": [
+    {
+     "name": "Blox",
+     "wiki": "Blox"
+    },
+    {
+     "name": "Facepalm Cosmetics",
+     "wiki": "Facepalm Cosmetics"
+    },
+    {
+     "name": "Fluffs",
+     "wiki": "Fluffs"
+    },
+    {
+     "name": "Horn",
+     "wiki": "Horn"
+    },
+    {
+     "name": "L'Odorat",
+     "wiki": "L'Odorat"
+    },
+    {
+     "name": "Leyer",
+     "wiki": "Leyer"
+    },
+    {
+     "name": "Max Renda",
+     "wiki": "Max Renda"
+    },
+    {
+     "name": "Mystaspot",
+     "wiki": "Mystaspot"
+    },
+    {
+     "name": "Pharaoh Cosmetics",
+     "wiki": "Pharaoh Cosmetics"
+    },
+    {
+     "name": "Veneer",
+     "wiki": "Veneer"
+    }
+   ]
+  },
+  {
+   "id": "electronics",
+   "items": [
+    {
+     "name": "BAB",
+     "wiki": "BAB"
+    },
+    {
+     "name": "Beat Off",
+     "wiki": "Beat Off"
+    },
+    {
+     "name": "Bellend",
+     "wiki": "Bellend"
+    },
+    {
+     "name": "BitterSweet",
+     "wiki": "BitterSweet"
+    },
+    {
+     "name": "Blick",
+     "wiki": "Blick"
+    },
+    {
+     "name": "Bona XL",
+     "wiki": "Bona XL"
+    },
+    {
+     "name": "Celltowa",
+     "wiki": "Celltowa"
+    },
+    {
+     "name": "DP",
+     "wiki": "DP"
+    },
+    {
+     "name": "Facade",
+     "wiki": "Facade"
+    },
+    {
+     "name": "Flojoscope",
+     "wiki": "Flojoscope"
+    },
+    {
+     "name": "Fruit",
+     "wiki": "Fruit (HD Universe)"
+    },
+    {
+     "name": "Genic",
+     "wiki": "Genic"
+    },
+    {
+     "name": "Isomorph Technologies",
+     "wiki": "Isomorph Technologies"
+    },
+    {
+     "name": "Kakagawa",
+     "wiki": "Kakagawa"
+    },
+    {
+     "name": "Meinmacht",
+     "wiki": "Meinmacht"
+    },
+    {
+     "name": "Miasma",
+     "wiki": "Miasma"
+    },
+    {
+     "name": "Queefstat",
+     "wiki": "Queefstat"
+    },
+    {
+     "name": "Schmidt & Priss",
+     "wiki": "Schmidt & Priss"
+    },
+    {
+     "name": "Snapper's Delight",
+     "wiki": "Snapper's Delight"
+    },
+    {
+     "name": "Tenshun",
+     "wiki": "Tenshun"
+    },
+    {
+     "name": "Thermoskite",
+     "wiki": "Thermoskite"
+    },
+    {
+     "name": "ThriftEX",
+     "wiki": "ThriftEX"
+    },
+    {
+     "name": "Toshi",
+     "wiki": "Toshi"
+    },
+    {
+     "name": "Wiwang",
+     "wiki": "Wiwang"
+    }
+   ]
+  },
+  {
+   "id": "vehicle-parts",
+   "items": [
+    {
+     "name": "Atomic",
+     "wiki": "Atomic"
+    },
+    {
+     "name": "Aural Pleasures",
+     "wiki": "Aural Pleasures"
+    },
+    {
+     "name": "Auto Exotic",
+     "wiki": "Auto Exotic"
+    },
+    {
+     "name": "Bufties Car Wax",
+     "wiki": "Bufties Car Wax"
+    },
+    {
+     "name": "Coolhand Lube",
+     "wiki": "Coolhand Lube"
+    },
+    {
+     "name": "Coverup",
+     "wiki": "Coverup"
+    },
+    {
+     "name": "Diego's Garage",
+     "wiki": "Diego's Garage"
+    },
+    {
+     "name": "Endo",
+     "wiki": "Endo"
+    },
+    {
+     "name": "Four Wheel Rotation System",
+     "wiki": "Four Wheel Rotation System"
+    },
+    {
+     "name": "Hayes Auto Body Shop",
+     "wiki": "Hayes Auto Body Shop"
+    },
+    {
+     "name": "Heavy Flow Exhaust Systems Co.",
+     "wiki": "Heavy Flow Exhaust Systems Co."
+    },
+    {
+     "name": "Los Santos Customs",
+     "wiki": "Los Santos Customs"
+    },
+    {
+     "name": "LozSpeed",
+     "wiki": "LozSpeed"
+    },
+    {
+     "name": "Motion Lotion",
+     "wiki": "Motion Lotion"
+    },
+    {
+     "name": "Otto's Auto Parts",
+     "wiki": "Otto's Auto Parts"
+    },
+    {
+     "name": "Pure Lube",
+     "wiki": "Pure Lube"
+    },
+    {
+     "name": "Rimm Paint",
+     "wiki": "Rimm Paint"
+    },
+    {
+     "name": "Saul Tires",
+     "wiki": "Saul Tires"
+    },
+    {
+     "name": "Scooter Brothers",
+     "wiki": "Scooter Brothers"
+    },
+    {
+     "name": "Sentinel Tuning Division",
+     "wiki": "Sentinel Tuning Division"
+    },
+    {
+     "name": "Strokemaster Incorporated",
+     "wiki": "Strokemaster Incorporated"
+    },
+    {
+     "name": "U Lube It",
+     "wiki": "U Lube It"
+    },
+    {
+     "name": "Yours",
+     "wiki": "Yours"
+    }
+   ]
+  },
+  {
+   "id": "equipment",
+   "items": [
+    {
+     "name": "Bullshot Dartboards",
+     "wiki": "Bullshot Dartboards"
+    },
+    {
+     "name": "Pharte Air",
+     "wiki": "Pharte Air"
+    },
+    {
+     "name": "Rooster",
+     "wiki": "Rooster"
+    },
+    {
+     "name": "Tossa Inc.",
+     "wiki": "Tossa Inc."
+    },
+    {
+     "name": "Vitreous",
+     "wiki": "Vitreous"
+    }
+   ]
+  }
+ ]
+}

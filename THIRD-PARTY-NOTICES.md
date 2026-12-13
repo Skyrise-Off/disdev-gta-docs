@@ -4,7 +4,7 @@ Our own content (texts, data, tools, AI card illustrations) is released under [C
 
 ## Tabler Icons (MIT)
 
-The interface icons in `assets/images/icons.svg` (all symbols except `github` and `discord`) come from [Tabler Icons](https://tabler.io/icons).
+The interface icons in `assets/images/icons.svg` (all symbols except `github`, `discord` and `patreon`) come from [Tabler Icons](https://tabler.io/icons).
 
 ```
 MIT License
@@ -32,7 +32,7 @@ SOFTWARE.
 
 ## Brand glyphs (Simple Icons)
 
-The `github` and `discord` symbols come from [Simple Icons](https://simpleicons.org) (CC0). The logos remain trademarks of GitHub, Inc. and Discord Inc. They are used unmodified, only on links to our repository and Discord server, in the colours their brand guidelines allow ([GitHub logo guidelines](https://brand.github.com/foundations/logo), [Discord branding](https://discord.com/branding)).
+The `github`, `discord` and `patreon` symbols come from [Simple Icons](https://simpleicons.org) (CC0). The logos remain trademarks of GitHub, Inc., Discord Inc. and Patreon, Inc. They are used unmodified, only on links to our repository, Discord server and Patreon page, in the colours their brand guidelines allow ([GitHub logo guidelines](https://brand.github.com/foundations/logo), [Discord branding](https://discord.com/branding), [Patreon brand](https://www.patreon.com/brand)).
 
 ## Game material (Rockstar Games)
 

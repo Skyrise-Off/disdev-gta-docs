@@ -1,0 +1,875 @@
+[
+ {
+  "name": "AirP",
+  "label": "Los Santos International Airport",
+  "center": [
+   -1217,
+   -2762
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "Alamo",
+  "label": "Alamo Sea",
+  "center": [
+   1057,
+   4066
+  ],
+  "boxes": 38
+ },
+ {
+  "name": "Alta",
+  "label": "Alta",
+  "center": [
+   269,
+   -329
+  ],
+  "boxes": 7
+ },
+ {
+  "name": "ArmyB",
+  "label": "Fort Zancudo",
+  "center": [
+   -2170,
+   3049
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "BanhamCa",
+  "label": null,
+  "center": [
+   -2991,
+   1055
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "Banning",
+  "label": "Banning",
+  "center": [
+   114,
+   -2193
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "Baytre",
+  "label": "Baytree Canyon",
+  "center": [
+   311,
+   967
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "Beach",
+  "label": "Vespucci Beach",
+  "center": [
+   -1333,
+   -1465
+  ],
+  "boxes": 42
+ },
+ {
+  "name": "BhamCa",
+  "label": "Banham Canyon",
+  "center": [
+   -2576,
+   891
+  ],
+  "boxes": 13
+ },
+ {
+  "name": "BradP",
+  "label": "Braddock Pass",
+  "center": [
+   2288,
+   5813
+  ],
+  "boxes": 4
+ },
+ {
+  "name": "BradT",
+  "label": "Braddock Tunnel",
+  "center": [
+   2242,
+   5904
+  ],
+  "boxes": 16
+ },
+ {
+  "name": "Burton",
+  "label": "Burton",
+  "center": [
+   -322,
+   -220
+  ],
+  "boxes": 4
+ },
+ {
+  "name": "CalafB",
+  "label": "Calafia Bridge",
+  "center": [
+   -167,
+   4241
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "CANNY",
+  "label": "Raton Canyon",
+  "center": [
+   -1219,
+   4376
+  ],
+  "boxes": 17
+ },
+ {
+  "name": "CCreak",
+  "label": "Cassidy Creek",
+  "center": [
+   -889,
+   4384
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "ChamH",
+  "label": "Chamberlain Hills",
+  "center": [
+   -174,
+   -1594
+  ],
+  "boxes": 3
+ },
+ {
+  "name": "CHIL",
+  "label": "Vinewood Hills",
+  "center": [
+   -135,
+   898
+  ],
+  "boxes": 36
+ },
+ {
+  "name": "CHU",
+  "label": "Chumash",
+  "center": [
+   -3184,
+   1196
+  ],
+  "boxes": 13
+ },
+ {
+  "name": "CMSW",
+  "label": "Chiliad Mountain State Wilderness",
+  "center": [
+   -1107,
+   4957
+  ],
+  "boxes": 46
+ },
+ {
+  "name": "Cypre",
+  "label": "Cypress Flats",
+  "center": [
+   777,
+   -2213
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "Davis",
+  "label": "Davis",
+  "center": [
+   110,
+   -1724
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "Delbe",
+  "label": "Del Perro Beach",
+  "center": [
+   -1827,
+   -875
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "DeLBe",
+  "label": "Del Perro Beach",
+  "center": [
+   -1703,
+   -936
+  ],
+  "boxes": 39
+ },
+ {
+  "name": "DelPe",
+  "label": "Del Perro",
+  "center": [
+   -1502,
+   -684
+  ],
+  "boxes": 19
+ },
+ {
+  "name": "DelSol",
+  "label": "La Puerta",
+  "center": [
+   -867,
+   -1484
+  ],
+  "boxes": 7
+ },
+ {
+  "name": "Desrt",
+  "label": "Grand Senora Desert",
+  "center": [
+   1371,
+   2461
+  ],
+  "boxes": 34
+ },
+ {
+  "name": "Downt",
+  "label": "Downtown",
+  "center": [
+   51,
+   -617
+  ],
+  "boxes": 4
+ },
+ {
+  "name": "DTVine",
+  "label": "Downtown Vinewood",
+  "center": [
+   372,
+   212
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "East_V",
+  "label": "East Vinewood",
+  "center": [
+   938,
+   -273
+  ],
+  "boxes": 14
+ },
+ {
+  "name": "EBuro",
+  "label": "El Burro Heights",
+  "center": [
+   1504,
+   -1844
+  ],
+  "boxes": 7
+ },
+ {
+  "name": "ELGorL",
+  "label": "El Gordo Lighthouse",
+  "center": [
+   3457,
+   5167
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "Elysian",
+  "label": "Elysian Island",
+  "center": [
+   56,
+   -2769
+  ],
+  "boxes": 5
+ },
+ {
+  "name": "Galfish",
+  "label": "Galilee",
+  "center": [
+   1332,
+   4343
+  ],
+  "boxes": 3
+ },
+ {
+  "name": "Galli",
+  "label": "Galileo Park",
+  "center": [
+   641,
+   1268
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "Golf",
+  "label": "GWC and Golfing Society",
+  "center": [
+   -1167,
+   175
+  ],
+  "boxes": 4
+ },
+ {
+  "name": "GrapeS",
+  "label": "Grapeseed",
+  "center": [
+   2170,
+   4653
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "Greatc",
+  "label": "Great Chaparral",
+  "center": [
+   -716,
+   2276
+  ],
+  "boxes": 18
+ },
+ {
+  "name": "Harmo",
+  "label": "Harmony",
+  "center": [
+   426,
+   2642
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "Hawick",
+  "label": "Hawick",
+  "center": [
+   323,
+   -113
+  ],
+  "boxes": 5
+ },
+ {
+  "name": "Hors",
+  "label": "Vinewood Racetrack",
+  "center": [
+   1129,
+   186
+  ],
+  "boxes": 7
+ },
+ {
+  "name": "HumLab",
+  "label": "Humane Labs and Research",
+  "center": [
+   3530,
+   3708
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "IsHeistZone",
+  "label": "Island",
+  "center": [
+   4705,
+   -5139
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "Jail",
+  "label": "Bolingbroke Penitentiary",
+  "center": [
+   1735,
+   2602
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "Koreat",
+  "label": "Little Seoul",
+  "center": [
+   -741,
+   -945
+  ],
+  "boxes": 12
+ },
+ {
+  "name": "LAct",
+  "label": "Land Act Reservoir",
+  "center": [
+   1891,
+   187
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "Lago",
+  "label": "Lago Zancudo",
+  "center": [
+   -2198,
+   2660
+  ],
+  "boxes": 22
+ },
+ {
+  "name": "LAGO",
+  "label": "Lago Zancudo",
+  "center": [
+   -2170,
+   2885
+  ],
+  "boxes": 41
+ },
+ {
+  "name": "LDam",
+  "label": "Land Act Dam",
+  "center": [
+   1665,
+   -15
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "LegSqu",
+  "label": "Legion Square",
+  "center": [
+   197,
+   -929
+  ],
+  "boxes": 3
+ },
+ {
+  "name": "LMesa",
+  "label": "La Mesa",
+  "center": [
+   812,
+   -1206
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "LosPuer",
+  "label": "La Puerta",
+  "center": [
+   -684,
+   -1780
+  ],
+  "boxes": 4
+ },
+ {
+  "name": "Mirr",
+  "label": "Mirror Park",
+  "center": [
+   938,
+   -552
+  ],
+  "boxes": 8
+ },
+ {
+  "name": "Morn",
+  "label": "Morningwood",
+  "center": [
+   -1468,
+   -257
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "Movie",
+  "label": "Richards Majestic",
+  "center": [
+   -1149,
+   -515
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "MTChil",
+  "label": "Mount Chiliad",
+  "center": [
+   766,
+   5448
+  ],
+  "boxes": 56
+ },
+ {
+  "name": "MTGordo",
+  "label": "Mount Gordo",
+  "center": [
+   2489,
+   5917
+  ],
+  "boxes": 29
+ },
+ {
+  "name": "MTJose",
+  "label": "Mount Josiah",
+  "center": [
+   -1137,
+   3416
+  ],
+  "boxes": 9
+ },
+ {
+  "name": "Murri",
+  "label": "Murrieta Heights",
+  "center": [
+   1187,
+   -1406
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "NCHU",
+  "label": "North Chumash",
+  "center": [
+   -2249,
+   4210
+  ],
+  "boxes": 5
+ },
+ {
+  "name": "Noose",
+  "label": "N.O.O.S.E",
+  "center": [
+   2516,
+   -377
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "Observ",
+  "label": "Galileo Observatory",
+  "center": [
+   -437,
+   1145
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "Oceana",
+  "label": "Pacific Ocean",
+  "center": [
+   834,
+   1805
+  ],
+  "boxes": 92
+ },
+ {
+  "name": "OCEANA",
+  "label": "Pacific Ocean",
+  "center": [
+   389,
+   1805
+  ],
+  "boxes": 170
+ },
+ {
+  "name": "PalCov",
+  "label": "Paleto Cove",
+  "center": [
+   -1655,
+   5637
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "Paleto",
+  "label": "Paleto Bay",
+  "center": [
+   -32,
+   6586
+  ],
+  "boxes": 42
+ },
+ {
+  "name": "PalFor",
+  "label": "Paleto Forest",
+  "center": [
+   -586,
+   5828
+  ],
+  "boxes": 24
+ },
+ {
+  "name": "PalHigh",
+  "label": "Palomino Highlands",
+  "center": [
+   2201,
+   -1357
+  ],
+  "boxes": 55
+ },
+ {
+  "name": "Palmpow",
+  "label": "Palmer-Taylor Power Station",
+  "center": [
+   2745,
+   1508
+  ],
+  "boxes": 3
+ },
+ {
+  "name": "PBluff",
+  "label": "Pacific Bluffs",
+  "center": [
+   -2308,
+   -108
+  ],
+  "boxes": 31
+ },
+ {
+  "name": "PBOX",
+  "label": "Pillbox Hill",
+  "center": [
+   -35,
+   -866
+  ],
+  "boxes": 4
+ },
+ {
+  "name": "ProcoB",
+  "label": "Procopio Beach",
+  "center": [
+   1038,
+   6628
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "Prol",
+  "label": "North Yankton",
+  "center": [
+   4705,
+   -5139
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "RANCHO",
+  "label": "Rancho",
+  "center": [
+   371,
+   -1797
+  ],
+  "boxes": 6
+ },
+ {
+  "name": "RGLEN",
+  "label": "Richman Glen",
+  "center": [
+   -1739,
+   971
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "Richm",
+  "label": "Richman",
+  "center": [
+   -1706,
+   169
+  ],
+  "boxes": 7
+ },
+ {
+  "name": "Rockf",
+  "label": "Rockford Hills",
+  "center": [
+   -830,
+   -33
+  ],
+  "boxes": 15
+ },
+ {
+  "name": "RTRAK",
+  "label": "Redwood Lights Track",
+  "center": [
+   1034,
+   2300
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "SanChia",
+  "label": "San Chianski Mountain Range",
+  "center": [
+   3275,
+   3900
+  ],
+  "boxes": 43
+ },
+ {
+  "name": "Sandy",
+  "label": "Sandy Shores",
+  "center": [
+   2052,
+   3665
+  ],
+  "boxes": 21
+ },
+ {
+  "name": "SKID",
+  "label": "Mission Row",
+  "center": [
+   352,
+   -1018
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "Slab",
+  "label": "Stab City",
+  "center": [
+   78,
+   3690
+  ],
+  "boxes": 7
+ },
+ {
+  "name": "Stad",
+  "label": "Maze Bank Arena",
+  "center": [
+   -300,
+   -1965
+  ],
+  "boxes": 3
+ },
+ {
+  "name": "STRAW",
+  "label": "Strawberry",
+  "center": [
+   51,
+   -1429
+  ],
+  "boxes": 4
+ },
+ {
+  "name": "Tatamo",
+  "label": "Tataviam Mountains",
+  "center": [
+   2185,
+   175
+  ],
+  "boxes": 23
+ },
+ {
+  "name": "Termina",
+  "label": "Terminal",
+  "center": [
+   1028,
+   -3064
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "TEXTI",
+  "label": "Textile City",
+  "center": [
+   395,
+   -725
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "TongvaH",
+  "label": "Tongva Hills",
+  "center": [
+   -1957,
+   1814
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "TongVaH",
+  "label": "Tongva Hills",
+  "center": [
+   -2735,
+   1901
+  ],
+  "boxes": 4
+ },
+ {
+  "name": "TongvaV",
+  "label": "Tongva Valley",
+  "center": [
+   -1442,
+   1814
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "VCana",
+  "label": "Vespucci Canals",
+  "center": [
+   -1047,
+   -1074
+  ],
+  "boxes": 11
+ },
+ {
+  "name": "Vesp",
+  "label": "Vespucci",
+  "center": [
+   -1249,
+   -1250
+  ],
+  "boxes": 5
+ },
+ {
+  "name": "Vine",
+  "label": "Vinewood",
+  "center": [
+   120,
+   -473
+  ],
+  "boxes": 2
+ },
+ {
+  "name": "WindF",
+  "label": "Ron Alternates Wind Farm",
+  "center": [
+   2571,
+   1918
+  ],
+  "boxes": 23
+ },
+ {
+  "name": "WVine",
+  "label": "West Vinewood",
+  "center": [
+   -347,
+   212
+  ],
+  "boxes": 4
+ },
+ {
+  "name": "Zancudo",
+  "label": "Zancudo River",
+  "center": [
+   -462,
+   3117
+  ],
+  "boxes": 32
+ },
+ {
+  "name": "ZP_ORT",
+  "label": "Port of South Los Santos",
+  "center": [
+   -157,
+   -2148
+  ],
+  "boxes": 1
+ },
+ {
+  "name": "zQ_UAR",
+  "label": "Davis Quartz",
+  "center": [
+   2930,
+   2749
+  ],
+  "boxes": 4
+ }
+]

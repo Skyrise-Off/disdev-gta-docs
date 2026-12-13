@@ -13,8 +13,7 @@ module.exports = {
   },
   titles: {
     home: 'Acasă', gtav: 'GTA V', vehicles: 'Vehicule', catalogue: 'Catalog de vehicule', brands: 'Mărci de vehicule', brandsTable: 'Tabelul mărcilor',
-    classes: 'Clase de vehicule', weapons: 'Arme', manufacturers: 'Producători de arme', places: 'Locuri', characters: 'Personaje',
-    companies: 'Companii și mărci', missions: 'Misiuni și jafuri', natives: 'Native și date',
+    classes: 'Clase de vehicule', weapons: 'Arme', manufacturers: 'Producători de arme', natives: 'Native și date',
   },
   weaponCats: { melee: 'Corp la corp', pistols: 'Pistoale', smgs: 'Pistoale-mitralieră', 'assault-rifles': 'Puști de asalt', shotguns: 'Puști cu alice', 'sniper-rifles': 'Puști cu lunetă', 'machine-guns': 'Mitraliere', heavy: 'Arme grele', thrown: 'Arme de aruncat', misc: 'Diverse' },
   kinds: { cars: 'mașini', motorcycles: 'motociclete', bicycles: 'biciclete', utility: 'utilitare', boats: 'ambarcațiuni', helicopters: 'elicoptere', planes: 'avioane', trains: 'trenuri' },
@@ -28,7 +27,7 @@ module.exports = {
     contribute: 'Vreți să adăugați ceva? Vedeți [cum se adaugă o pagină](https://github.com/Skyrise-Off/gta-docs#add-a-page) pe GitHub.',
     gtavText: 'GTA V și GTA Online',
   },
-  gtav: { intro: 'Alegeți o categorie.', cards: { vehicles: 'Catalog, mărci, clase', places: 'Locuri, interioare, coordonate', weapons: 'Arme și producătorii lor', characters: 'Personaje și peds', companies: 'Mărci fictive în afară de vehicule', missions: 'Misiuni, jafuri, activități', natives: 'Native și liste de date ale jocului' } },
+  gtav: { intro: 'Alegeți o categorie.', cards: { vehicles: 'Catalog, mărci, clase', weapons: 'Arme și producătorii lor', natives: 'Native și liste de date ale jocului' } },
   vehicles: { catalogueText: n => `Toate cele ${n} ${de(n)}vehicule, cu imagine`, brandsText: n => `${n} ${de(n)}mărci, câte o pagină fiecare`, classesText: n => `Cele ${n} ${de(n)}clase ale jocului` },
   classes: {
     intro: 'Numere returnate de nativa `GET_VEHICLE_CLASS`. Fiecare clasă deschide pagina sa din catalog. Numărătorile provin din lista de vehicule a jocului.',
@@ -90,12 +89,7 @@ module.exports = {
     manTitle: name => `${name} (arme)`,
   },
   stubs: {
-    places: 'Locuri de pe hartă, interioare, coordonate utile pentru scripturi.',
-    characters: 'Personajele poveștii, peds și modele de ped.',
-    companies: 'Mărci și companii fictive în afară de vehicule: băuturi, magazine, bănci, media… Mărcile de vehicule sunt în [Mărci de vehicule](../vehicles/brands/index.md).',
-    missions: 'Misiunile poveștii, jafurile și activitățile din GTA Online. Un bun punct de plecare: [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) și [Heists](https://gta.fandom.com/wiki/Heists) pe GTA Wiki.',
     natives: 'Surse tehnice publice despre GTA V (native, liste de modele, animații, sunete…).',
-    todo: 'De completat pe parcurs.',
     nativesCols: ['Sursă', 'Conținut'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'Native GTA și CFX'],

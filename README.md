@@ -36,14 +36,18 @@
 
 Browse it on the website: every level is a grid of cards, down to the vehicle or weapon you are looking for.
 
-- **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC and brand. Every vehicle has its own anchor (`super.html#adder`).
+- **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC, brand and trunk facts (front, rear or no trunk; room to hide a person; `trunk` field of `vehicles.json` for scripts). Every vehicle has its own anchor (`super.html#adder`).
 - **Vehicle brands.** 65 brands with logo, real-world inspiration, games and model list, plus the brands of the other GTA games.
 - **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).
 - **Weapon components and tints.** Every weapon has its own page: components by type (component name, hash, other weapons that accept it) and tints with their index.
 - **Heists.** All 22 heists of GTA V story mode and GTA Online, from The Jewel Store Job to The Kortz Center Heist: update, year, setups, players, location, approaches, crew, linked vehicles and weapons.
 - **Everything is cross-linked.** A class, a brand, a model or a weapon always links to its page or card.
 - **14 languages.** English (default), Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Same pages, same URLs and anchors; code names (classes, model names, hashes, DLC) stay in English everywhere.
-- **Ready for more.** Places, characters, companies, missions and natives categories are in place and filled as we go.
+- **Places.** The 97 map zones (name returned by `GET_NAME_OF_ZONE`, display name, centre) and 385 interiors with their DLC pack and position.
+- **Characters.** The three protagonists and the 1,109 ped models of the game by group, with hash, ped type, DLC pack and picture.
+- **Missions.** The 73 rows of the GTA V story mission list (giver, part, links to our heist pages) and the side mission strands.
+- **Companies.** 605 in-game businesses by kind: banks, media, restaurants, shops, transport, industry, services, leisure.
+- **Brands.** Vehicle brands, weapon manufacturers and 183 product brands (fashion, drinks, food, tobacco, electronics, tuning…).
 
 ## Website
 
@@ -67,9 +71,9 @@ gta-docs/
 ├── tools/
 │   ├── build/build.js          entry point: runs every section for every language
 │   ├── build/lib/              data.js (facts, constants, indexes), html.js (cards, logos), icons.js, writer.js (pages, search)
-│   ├── build/sections/         home.js, vehicles.js, weapons.js, heists.js, uitexts.js
+│   ├── build/sections/         home.js, vehicles.js, weapons.js, heists.js, places.js, characters.js, missions.js, companies.js, uitexts.js
 │   ├── build/data/             facts (*.json)
-│   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), heists/<lang>.json
+│   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), sections.js (places, characters, missions, companies, brands, trunk facts), heists/<lang>.json
 │   ├── build/templates/        search-data.json (per-language search index template)
 │   └── check-links.js          links, anchors, cards, menus, every page in every language
 ├── CHANGELOG.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, THIRD-PARTY-NOTICES.md, LICENSE
@@ -78,7 +82,7 @@ gta-docs/
 
 ## Add a page
 
-1. **Generated sections** (vehicles, brands, weapons) come from `tools/build/data/*.json` and `tools/build/i18n/<lang>.js`. Change the data or the texts, then run `npm run build` (build + checks). Pages marked `generated: true` are overwritten by the build; other pages are never touched.
+1. **Generated sections** (vehicles, brands, weapons, places, characters, missions, companies, heists) come from `tools/build/data/*.json` and `tools/build/i18n/<lang>.js`. Change the data or the texts, then run `npm run build` (build + checks). Pages marked `generated: true` are overwritten by the build; other pages are never touched.
 2. **A hand-written page** goes in the folder of its category, with a lower-case English file name (`my-topic.md`) and this header:
    ```yaml
    ---
@@ -95,7 +99,7 @@ gta-docs/
 6. **Facts only, sources always**: names, numbers, lists, in our own words, with a link and the date consulted. Never copy long texts, never store an image from Rockstar or a wiki: link it.
 7. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules. Run `node tools/check-links.js` (links, anchors, cards, menus, both languages), then commit with an English message.
 
-**Add a language:** add it under `languages:` in `_config.yml`, copy `tools/build/i18n/en.js` to `<code>.js` and translate it, run the build, then translate the hand-written pages under `languages/<code>/`.
+**Add a language:** add it under `languages:` in `_config.yml`, copy `tools/build/i18n/en.js` to `<code>.js` and translate it, add a `<code>` entry to `cards.js` and `sections.js` and a `heists/<code>.json`, run the build, then translate the hand-written pages under `languages/<code>/`.
 
 ## Credits and sources
 

@@ -34,11 +34,16 @@
 
 ## Contenu
 
-- **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC et marque.
+- **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC, marque et données de coffre (avant, arrière ou aucun ; place pour cacher une personne ; champ `trunk` de `vehicles.json` pour les scripts).
 - **Marques de véhicules** : 65 marques avec logo, inspiration réelle, jeux et modèles, plus les marques des autres GTA.
 - **Armes** : 113 armes par catégorie (hash, modèle, DLC, groupe) et leurs fabricants.
 - **Composants et teintes des armes** : une page par arme.
 - **Braquages** : les 22 braquages du mode histoire et de GTA Online, avec préparations, joueurs, lieu, approches, véhicules et armes liés.
+- **Lieux** : les 97 zones de la carte (nom renvoyé par `GET_NAME_OF_ZONE`, nom affiché, centre) et 385 intérieurs avec leur pack DLC et leur position.
+- **Personnages** : les trois protagonistes et les 1 109 modèles de PNJ du jeu par groupe, avec hash, type, pack DLC et image.
+- **Missions** : les 73 lignes de la liste des missions de l'histoire (donneur, partie, liens vers nos pages de braquages) et les séries de missions secondaires.
+- **Entreprises** : 605 entreprises du jeu par genre : banques, médias, restaurants, magasins, transport, industrie, services, loisirs.
+- **Marques** : marques de véhicules, fabricants d'armes et 183 marques de produits (mode, boissons, nourriture, tabac, électronique, préparation…).
 - **Tout est relié** : une classe, une marque, un modèle ou une arme renvoie toujours à sa page ou à sa fiche.
 - **14 langues** : anglais (par défaut), français, allemand, espagnol, portugais du Brésil, néerlandais, polonais, turc, italien, tchèque, suédois, danois, roumain, hongrois. Mêmes pages, mêmes adresses et ancres ; les noms de code restent en anglais partout. Les traductions autres que l'anglais et le français sont faites avec l'aide d'outils automatiques : les corrections sont les bienvenues (`tools/build/i18n/<code>.js`).
 

@@ -160,4 +160,15 @@ Toate cele 921 de vehicule ale jocului, câte o pagină pe clasă. Fiecare vehic
 
 Cele 156 de vehicule fără marcă se află în clasa lor cu eticheta „Fără marcă”. Link direct către un vehicul: `<class>.md#<model name>`.
 
+## Date despre portbagaj
+
+- **Portbagaj**: unde este portbagajul (față, spate, față și spate, niciunul). „Necunoscut” când nicio sursă nu o confirmă: nu ghicim niciodată.
+- **Ascunde o persoană**: dacă portbagajul e destul de mare ca o persoană să se ascundă realist în el.
+- **Surse**: observație în joc; flagurile `FLAG_BOOT_IN_FRONT` și `FLAG_FRONT_BOOT` (portbagaj în față) și `FLAG_NO_BOOT` (fără portbagaj în spate, doar mașini) din datele jocului; tipul vehiculului (motocicletele și bicicletele nu au portbagaj; avioanele, bărcile, trenurile și remorcile nu sunt vizate).
+- Fișierul de date [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) dă fiecărui vehicul un câmp `trunk` pentru scripturi: `location`, `front`, `rear`, `engine`, `person` (`null` = necunoscut), capacele modelului (`lids`: oasele `bonnet`, `boot`, `boot2`), flagurile de portbagaj și sursele.
+
+## Doar Expanded & Enhanced
+
+Aceste vehicule există doar în GTA V Expanded & Enhanced Edition. Sunt în datele jocului (pachet DLC `mpg9ec`), dar nu apar pe un server FiveM Legacy, oricare ar fi game build-ul (verificat pe build 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Surse: lista de vehicule a jocului; nume afișate, hash-uri, DLC și imagini din [documentația FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Consultat la 2026-12-12.

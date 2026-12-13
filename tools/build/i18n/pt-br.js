@@ -10,8 +10,7 @@ module.exports = {
   },
   titles: {
     home: 'Início', gtav: 'GTA V', vehicles: 'Veículos', catalogue: 'Catálogo de veículos', brands: 'Marcas de veículos', brandsTable: 'Tabela de marcas',
-    classes: 'Classes de veículos', weapons: 'Armas', manufacturers: 'Fabricantes de armas', places: 'Lugares', characters: 'Personagens',
-    companies: 'Empresas e marcas', missions: 'Missões e golpes', natives: 'Natives e dados',
+    classes: 'Classes de veículos', weapons: 'Armas', manufacturers: 'Fabricantes de armas', natives: 'Natives e dados',
   },
   weaponCats: { melee: 'Corpo a corpo', pistols: 'Pistolas', smgs: 'Submetralhadoras', 'assault-rifles': 'Fuzis de assalto', shotguns: 'Escopetas', 'sniper-rifles': 'Fuzis de precisão', 'machine-guns': 'Metralhadoras', heavy: 'Armas pesadas', thrown: 'Arremessáveis', misc: 'Diversos' },
   kinds: { cars: 'carros', motorcycles: 'motos', bicycles: 'bicicletas', utility: 'utilitários', boats: 'barcos', helicopters: 'helicópteros', planes: 'aviões', trains: 'trens' },
@@ -25,7 +24,7 @@ module.exports = {
     contribute: 'Quer acrescentar algo? Veja [como adicionar uma página](https://github.com/Skyrise-Off/gta-docs#add-a-page) no GitHub.',
     gtavText: 'GTA V e GTA Online',
   },
-  gtav: { intro: 'Escolha uma categoria.', cards: { vehicles: 'Catálogo, marcas, classes', places: 'Lugares, interiores, coordenadas', weapons: 'Armas e seus fabricantes', characters: 'Personagens e peds', companies: 'Marcas fictícias além dos veículos', missions: 'Missões, golpes, atividades', natives: 'Natives e listas de dados do jogo' } },
+  gtav: { intro: 'Escolha uma categoria.', cards: { vehicles: 'Catálogo, marcas, classes', weapons: 'Armas e seus fabricantes', natives: 'Natives e listas de dados do jogo' } },
   vehicles: { catalogueText: n => `Todos os ${n} veículos com imagem`, brandsText: n => `${n} marcas, uma página para cada`, classesText: n => `As ${n} classes do jogo` },
   classes: {
     intro: 'Números retornados pela native `GET_VEHICLE_CLASS`. Cada classe abre sua página do catálogo. As contagens vêm da lista de veículos do jogo.',
@@ -87,12 +86,7 @@ module.exports = {
     manTitle: name => `${name} (armas)`,
   },
   stubs: {
-    places: 'Lugares do mapa, interiores, coordenadas úteis para scripts.',
-    characters: 'Personagens da história, peds e modelos de peds.',
-    companies: 'Marcas e empresas fictícias além dos veículos: bebidas, lojas, bancos, mídia… As marcas de veículos estão em [Marcas de veículos](../vehicles/brands/index.md).',
-    missions: 'Missões da história, golpes e atividades do GTA Online. Um bom ponto de partida: [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) e [Heists](https://gta.fandom.com/wiki/Heists) na GTA Wiki.',
     natives: 'Fontes técnicas públicas sobre GTA V (natives, listas de modelos, animações, sons…).',
-    todo: 'A ser preenchido aos poucos.',
     nativesCols: ['Fonte', 'Conteúdo'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'Natives do GTA e do CFX'],

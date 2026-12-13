@@ -5,12 +5,11 @@ module.exports = {
     search: 'Search GTA Docs',
     footer: 'Fan-made and non-commercial. GTA Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and related names, logos and images are trademarks and/or © Take-Two Interactive / Rockstar Games.',
     nav_footer: 'Not affiliated with Rockstar Games.',
-    license: 'Our texts, data and illustrations are released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: free to use, no attribution needed. Linked images (FiveM documentation, GTA Wiki) and the game names and brands belong to Rockstar Games and are not covered, nor are the Tabler icons (MIT) and the GitHub and Discord logos (see THIRD-PARTY-NOTICES).',
+    license: 'Our texts, data and illustrations are released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: free to use, no attribution needed. Linked images (FiveM documentation, GTA Wiki) and the game names and brands belong to Rockstar Games and are not covered, nor are the Tabler icons (MIT) and the GitHub, Discord and Patreon logos (see THIRD-PARTY-NOTICES).',
   },
   titles: {
     home: 'Home', gtav: 'GTA V', vehicles: 'Vehicles', catalogue: 'Vehicle catalogue', brands: 'Vehicle brands', brandsTable: 'Brands table',
-    classes: 'Vehicle classes', weapons: 'Weapons', manufacturers: 'Weapon manufacturers', places: 'Places', characters: 'Characters',
-    companies: 'Companies and brands', missions: 'Missions and heists', natives: 'Natives and data',
+    classes: 'Vehicle classes', weapons: 'Weapons', manufacturers: 'Weapon manufacturers', natives: 'Natives and data',
   },
   weaponCats: { melee: 'Melee', pistols: 'Pistols', smgs: 'SMGs', 'assault-rifles': 'Assault rifles', shotguns: 'Shotguns', 'sniper-rifles': 'Sniper rifles', 'machine-guns': 'Machine guns', heavy: 'Heavy weapons', thrown: 'Thrown', misc: 'Miscellaneous' },
   kinds: { cars: 'cars', motorcycles: 'motorcycles', bicycles: 'bicycles', utility: 'utility', boats: 'boats', helicopters: 'helicopters', planes: 'planes', trains: 'trains' },
@@ -24,7 +23,7 @@ module.exports = {
     contribute: 'Want to add something? See [how to add a page](https://github.com/Skyrise-Off/gta-docs#add-a-page) on GitHub.',
     gtavText: 'GTA V and GTA Online',
   },
-  gtav: { intro: 'Pick a category.', cards: { vehicles: 'Catalogue, brands, classes', places: 'Places, interiors, coordinates', weapons: 'Weapons and their manufacturers', characters: 'Characters and peds', companies: 'Fictional brands besides vehicles', missions: 'Missions, heists, activities', natives: 'Natives and game data lists' } },
+  gtav: { intro: 'Pick a category.', cards: { vehicles: 'Catalogue, brands, classes', weapons: 'Weapons and their manufacturers', natives: 'Natives and game data lists' } },
   vehicles: { catalogueText: n => `All ${n} vehicles with a picture`, brandsText: n => `${n} brands, one page each`, classesText: n => `The ${n} classes of the game` },
   classes: {
     intro: 'Numbers returned by the native `GET_VEHICLE_CLASS`. Each class opens its catalogue page. Counts come from the game vehicle list.',
@@ -86,12 +85,7 @@ module.exports = {
     manTitle: name => `${name} (weapons)`,
   },
   stubs: {
-    places: 'Places of the map, interiors, coordinates useful for scripts.',
-    characters: 'Story characters, peds and ped models.',
-    companies: 'Fictional brands and companies besides vehicles: drinks, shops, banks, media… Vehicle brands are in [Vehicle brands](../vehicles/brands/index.md).',
-    missions: 'Story missions, heists and GTA Online activities. A good starting point: [Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V) and [Heists](https://gta.fandom.com/wiki/Heists) on the GTA Wiki.',
     natives: 'Public technical sources on GTA V (natives, model lists, animations, sounds…).',
-    todo: 'To be filled as we go.',
     nativesCols: ['Source', 'Content'],
     nativesRows: [
       ['[Cfx.re Native Reference](https://docs.fivem.net/natives/)', 'GTA and CFX natives'],

@@ -160,4 +160,15 @@ Alle 921 voertuigen van de game, één pagina per klasse. Elk voertuig toont afb
 
 De 156 voertuigen zonder merk staan in hun klasse met het label “Geen merk”. Directe link naar een voertuig: `<class>.md#<model name>`.
 
+## Kofferbakgegevens
+
+- **Kofferbak**: waar de kofferbak zit (voor, achter, voor en achter, geen). „Onbekend” als geen bron het bevestigt: we gokken nooit.
+- **Iemand verstoppen**: of de kofferbak groot genoeg is om er realistisch een persoon in te verstoppen.
+- **Bronnen**: waarneming in het spel; de flags `FLAG_BOOT_IN_FRONT` en `FLAG_FRONT_BOOT` (kofferbak voorin) en `FLAG_NO_BOOT` (geen kofferbak achterin, alleen auto’s) van de speldata; het voertuigtype (motoren en fietsen hebben geen kofferbak; vliegtuigen, boten, treinen en aanhangers vallen erbuiten).
+- Het databestand [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) geeft elk voertuig een veld `trunk` voor scripts: `location`, `front`, `rear`, `engine`, `person` (`null` = onbekend), de kleppen van het model (`lids`: bones `bonnet`, `boot`, `boot2`), de kofferbak-flags en de bronnen.
+
+## Alleen Expanded & Enhanced
+
+Deze voertuigen bestaan alleen in GTA V Expanded & Enhanced Edition. Ze staan in de speldata (DLC-pakket `mpg9ec`) maar spawnen niet op een FiveM Legacy-server, welke game build ook (gecontroleerd op build 3889): [Arbiter GT](muscle.md#arbitergt) (`arbitergt`), [Astron Custom](suvs.md#astron2) (`astron2`), [Cyclone II](super.md#cyclone2) (`cyclone2`), [S95](sports.md#s95) (`s95`), [Weaponized Ignus](super.md#ignus2) (`ignus2`).
+
 Bronnen: voertuiglijst van de game; weergavenamen, hashes, DLC en afbeeldingen uit de [FiveM-documentatie](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games). Geraadpleegd op 2026-12-12.

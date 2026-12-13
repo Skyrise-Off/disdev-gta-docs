@@ -13,6 +13,15 @@ const brands = DATA('brands.json');
 const others = DATA('other-brands.json');
 const weapons = DATA('weapons.json');
 const makers = DATA('weapon-manufacturers.json');
+const zones = DATA('zones.json');
+const interiors = DATA('interiors.json');
+const peds = DATA('peds.json');
+const missions = DATA('missions.json');
+const companies = DATA('companies.json');
+const productBrands = DATA('product-brands.json');
+
+// ---------- links of the header and footer (written to _data/links.yml for the includes) ----------
+const LINKS = { github: 'https://github.com/Skyrise-Off/gta-docs', discord: 'https://discord.gg/DrSNm7w7tP', patreon: 'https://www.patreon.com/disdevoff' };
 
 // ---------- game constants (code names, English everywhere) ----------
 const CLASSES = ['Compacts', 'Sedans', 'SUVs', 'Coupes', 'Muscle', 'Sports Classics', 'Sports', 'Super', 'Motorcycles', 'Off-road', 'Industrial', 'Utility', 'Vans', 'Cycles', 'Boats', 'Helicopters', 'Planes', 'Service', 'Emergency', 'Military', 'Commercial', 'Trains', 'Open Wheel'];
@@ -33,6 +42,7 @@ const WEAPON_CATS = [
   ['misc', ['Petrol can', 'Fire extinguisher', 'Hacking device', 'Metal detector'], 'WEAPON_PETROLCAN'],
 ];
 const FIVEM_VEHICLE = s => `https://docs.fivem.net/vehicles/${s}.webp`;
+const FIVEM_PED = s => `https://docs.fivem.net/peds/${s}.webp`;
 // Official GTA V logo, linked from the GTA Wiki (file page: https://gta.fandom.com/wiki/File:GTAV-Logo.png), never copied.
 const GTAV_LOGO = 'https://static.wikia.nocookie.net/gtawiki/images/1/11/GTAV-Logo.png/revision/latest?cb=20130425164709';
 const ART = name => `/assets/images/cards/${name}.webp`;
@@ -50,4 +60,4 @@ for (const m of makers) for (const t of m.wikiWeapons) makerOf[t.replace(/ \(HD 
 const weaponCat = w => WEAPON_CATS.find(c => c[1].includes(w.group));
 for (const w of weapons) if (!weaponCat(w)) throw new Error('no category for weapon group ' + w.group);
 
-module.exports = { ROOT, DATA, DATE, LANGS, vehicles, CARDS, COMPONENTS, brands, others, weapons, makers, CLASSES, CLASS_SLUG, CLASS_PIC, KIND, KIND_ORDER, WEAPON_CATS, FIVEM_VEHICLE, GTAV_LOGO, ART, wikiUrl, fileUrl, esc, dlcLabel, brandByMake, bySpawn, byName, makerOf, weaponCat };
+module.exports = { ROOT, DATA, DATE, LANGS, vehicles, CARDS, COMPONENTS, brands, others, weapons, makers, zones, interiors, peds, missions, companies, productBrands, LINKS, FIVEM_PED, CLASSES, CLASS_SLUG, CLASS_PIC, KIND, KIND_ORDER, WEAPON_CATS, FIVEM_VEHICLE, GTAV_LOGO, ART, wikiUrl, fileUrl, esc, dlcLabel, brandByMake, bySpawn, byName, makerOf, weaponCat };

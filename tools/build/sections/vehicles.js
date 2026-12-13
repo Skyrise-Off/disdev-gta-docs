@@ -5,6 +5,8 @@ const { page, link, sourcesLine } = require('../lib/writer.js');
 
 module.exports = function buildVehicles(lang, s) {
   const { t, L, T, n, kinds } = s;
+  const K = L.trunk;
+  const enhanced = vehicles.filter(v => v.edition === 'enhanced').sort(byName);
   const gtavBrands = brands;
   page(lang, 'gta-v/vehicles/index.md', { title: T.vehicles, parent: T.gtav, nav_order: 1, has_children: true, has_toc: false, cards: [
     { title: T.catalogue, url: link(lang, '/gta-v/vehicles/catalogue/'), image: FIVEM_VEHICLE('zentorno'), fit: 'contain', text: t.vehicles.catalogueText(vehicles.length) },
@@ -37,6 +39,14 @@ ${t.catalogue.intro(vehicles.length)}
 {% include cards.html items=page.cards %}
 
 ${t.catalogue.noBrand(vehicles.filter(v => !v.make).length)}
+
+## ${K.head}
+
+${K.legend.map(x => '- ' + x).join('\n')}
+
+## ${K.enhancedHead}
+
+${K.enhancedIntro} ${enhanced.map(v => `[${v.name}](${CLASS_SLUG[v.class]}.md#${v.spawn}) (\`${v.spawn}\`)`).join(', ')}.
 
 ${t.catalogue.sources} ${sourcesLine(t)}
 `);

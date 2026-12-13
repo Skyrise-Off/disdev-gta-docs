@@ -2,6 +2,19 @@
 title: "Platser"
 parent: "GTA V"
 nav_order: 2
+has_children: true
+has_toc: false
+cards:
+  - title: "Zoner"
+    url: "/sv/gta-v/places/zones.html"
+    image: "/assets/images/cards/places.webp"
+    text: "Kartans 97 zoner och deras namn"
+    icon: "world"
+  - title: "Interiörer"
+    url: "/sv/gta-v/places/interiors.html"
+    image: "/assets/images/cards/places.webp"
+    text: "385 interiörer med position"
+    icon: "home"
 permalink: "/sv/gta-v/places/"
 icon: "map-pin"
 lang: "sv"
@@ -12,6 +25,6 @@ generated: true
 
 # Platser
 
-Platser på kartan, interiörer, koordinater som är användbara för skript.
+Kartzoner och interiörer i GTA V, med koordinater för skript.
 
-Fylls på efter hand.
+{% include cards.html items=page.cards %}
