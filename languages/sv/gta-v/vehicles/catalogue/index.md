@@ -163,9 +163,8 @@ De 156 fordonen utan märke ligger i sin klass med etiketten ”Inget märke”.
 ## Uppgifter om bagageutrymmet
 
 - **Bagageutrymme**: var bagageutrymmet sitter (fram, bak, fram och bak, inget). ”Okänt” när ingen källa bekräftar det: vi gissar aldrig.
-- **Gömma en person**: om utrymmet är stort nog för att en person realistiskt ska kunna gömma sig där.
 - **Källor**: iakttagelse i spelet; flaggorna `FLAG_BOOT_IN_FRONT` och `FLAG_FRONT_BOOT` (bagage fram) och `FLAG_NO_BOOT` (inget bagage bak, bara bilar) i speldatan; fordonstypen (motorcyklar och cyklar har inget bagageutrymme; flygplan, båtar, tåg och släp berörs inte).
-- Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) ger varje fordon ett fält `trunk` för skript: `location`, `front`, `rear`, `engine`, `person` (`null` = okänt), modellens luckor (`lids`: benen `bonnet`, `boot`, `boot2`), bagageflaggorna och källorna.
+- Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) ger varje fordon ett fält `trunk` för skript: `location`, `front`, `rear` (`null` = okänt), modellens luckor (`lids`: benen `bonnet`, `boot`, `boot2`), bagageflaggorna och källorna.
 
 ## Bara Expanded & Enhanced
 

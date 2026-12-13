@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/images/cards/gta-v.webp" alt="GTA Docs : base de connaissances sur l'univers GTA" width="100%">
+<img src="assets/images/cards/gta-v.webp" alt="GTA Dev Docs : la documentation des développeurs FiveM et GTA" width="100%">
 
 <br>
 
@@ -23,7 +23,7 @@
 [![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/graphs/contributors)
 [![Visitors](https://hits.sh/github.com/Skyrise-Off/gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/gta-docs/)
 
-**Une base de connaissances claire et visuelle sur l'univers GTA. Des faits et des liens, chaque source citée.**
+**La documentation des développeurs de scripts FiveM et de mods GTA sur les jeux GTA, à commencer par GTA V. Des faits et des liens, chaque source citée.**
 
 [Site](https://skyrise-off.github.io/gta-docs/fr/) · [Contenu](#contenu) · [Ajouter une page](#ajouter-une-page) · [Licence](#licence) · [English](README.md)
 
@@ -34,16 +34,16 @@
 
 ## Contenu
 
-- **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC, marque et données de coffre (avant, arrière ou aucun ; place pour cacher une personne ; champ `trunk` de `vehicles.json` pour les scripts).
+- **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC, marque et données de coffre (avant, arrière ou aucun ; champ `trunk` de `vehicles.json` pour les scripts).
 - **Marques de véhicules** : 65 marques avec logo, inspiration réelle, jeux et modèles, plus les marques des autres GTA.
 - **Armes** : 113 armes par catégorie (hash, modèle, DLC, groupe) et leurs fabricants.
 - **Composants et teintes des armes** : une page par arme.
 - **Braquages** : les 22 braquages du mode histoire et de GTA Online, avec préparations, joueurs, lieu, approches, véhicules et armes liés.
-- **Lieux** : les 97 zones de la carte (nom renvoyé par `GET_NAME_OF_ZONE`, nom affiché, centre) et 385 intérieurs avec leur pack DLC et leur position.
+- **Lieux** : les 97 zones de la carte (nom renvoyé par `GET_NAME_OF_ZONE`, nom affiché, centre), 385 intérieurs avec leur pack DLC et leur position, et les 895 IPL par mise à jour (nom et position avec boutons copier, intérieur, pack DLC) avec la façon de les charger (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
 - **Personnages** : les trois protagonistes et les 1 109 modèles de PNJ du jeu par groupe, avec hash, type, pack DLC et image.
-- **Missions** : les 73 lignes de la liste des missions de l'histoire (donneur, partie, liens vers nos pages de braquages) et les séries de missions secondaires.
-- **Entreprises** : 605 entreprises du jeu par genre : banques, médias, restaurants, magasins, transport, industrie, services, loisirs.
-- **Marques** : marques de véhicules, fabricants d'armes et 183 marques de produits (mode, boissons, nourriture, tabac, électronique, préparation…).
+- **Missions** : une page par mission de l'histoire (73), mission secondaire (12) et mission Strangers and Freaks (66) : donneur, personnages, lieu, déblocage, récompenses, objectifs de médaille d'or et nom du script du jeu (`armenian1`…, vérifié dans les scripts décompilés) ; les 234 missions de contact de GTA Online par contact.
+- **Entreprises** : 605 entreprises du jeu par genre, en cartes avec logo, type, jeux, lieux, parodie réelle et code boursier ; une page pour les 68 entreprises qui ont un code boursier ou un modèle connu.
+- **Marques** : marques de véhicules, fabricants d'armes et 183 marques de produits par genre (mode, boissons, nourriture, tabac, électronique, préparation…), une page par marque.
 - **Tout est relié** : une classe, une marque, un modèle ou une arme renvoie toujours à sa page ou à sa fiche.
 - **14 langues** : anglais (par défaut), français, allemand, espagnol, portugais du Brésil, néerlandais, polonais, turc, italien, tchèque, suédois, danois, roumain, hongrois. Mêmes pages, mêmes adresses et ancres ; les noms de code restent en anglais partout. Les traductions autres que l'anglais et le français sont faites avec l'aide d'outils automatiques : les corrections sont les bienvenues (`tools/build/i18n/<code>.js`).
 
@@ -56,7 +56,7 @@ Les règles complètes sont dans le [README anglais](README.md#add-a-page) : sec
 - Faits : [GTA Wiki](https://gta.fandom.com/) (Fandom, texte sous CC BY-SA 3.0 ; nous ne reprenons que des faits, reformulés) et [documentation FiveM](https://docs.fivem.net/docs/game-references/), avec la date de consultation sur chaque page.
 - Photos de véhicules et d'armes, logos, logo de GTA V et images des braquages : © Rockstar Games, affichés depuis leurs sites d'origine, jamais stockés ici ni couverts par notre CC0.
 - Illustrations des catégories : générées par IA (ChatGPT), CC0. Icônes : [Tabler Icons](https://tabler.io/icons) (MIT) ; logos GitHub et Discord : [Simple Icons](https://simpleicons.org), marques de leurs propriétaires. Détails : [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md).
-- Site de fan, non commercial, sans publicité : GTA Docs n'est ni affilié, ni approuvé, ni sponsorisé, ni soutenu par Rockstar Games ou Take-Two Interactive. Retrait sur demande des ayants droit (issue ou ticket Discord).
+- Site de fan, non commercial, sans publicité : GTA Dev Docs n'est ni affilié, ni approuvé, ni sponsorisé, ni soutenu par Rockstar Games ou Take-Two Interactive. Retrait sur demande des ayants droit (issue ou ticket Discord).
 
 ## Licence
 

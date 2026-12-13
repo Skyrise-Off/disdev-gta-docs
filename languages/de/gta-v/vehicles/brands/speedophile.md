@@ -19,12 +19,11 @@ generated: true
 Jetski-Hersteller (Seashark-Reihe).
 
 <dl class="dd-facts">
-<div><dt>Wiki-Seite</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></span></dd></div>
 <div><dt>Spiele (Wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Reales Vorbild (Wiki)</dt><dd><span class="vval">Sea-Doo</span></dd></div>
 <div><dt>Name in den Spieldaten</dt><dd><span class="vval"><code>Speedophile</code></span></dd></div>
 <div><dt>Fahrzeugtypen</dt><dd><span class="vval">Boote</span></dd></div>
-<div><dt>Logo (Wiki-Dateiseite)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (Wiki-Dateiseite)</dt><dd><span class="vval"><code>Speedophile-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modelle
@@ -41,4 +40,4 @@ Bilder: [FiveM-Dokumentation](https://docs.fivem.net/docs/game-references/vehicl
 
 ## Hinweise
 
-- Abgerufen am 2026-12-12.
+- Quellen: GTA Wiki ([Speedophile](https://gta.fandom.com/wiki/Speedophile)). Abgerufen am 2026-12-12.

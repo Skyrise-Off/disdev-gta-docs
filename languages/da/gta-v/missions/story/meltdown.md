@@ -1,0 +1,42 @@
+---
+title: "Meltdown"
+parent: "Historiemissioner"
+grand_parent: "Missioner"
+nav_order: 64
+nav_exclude: true
+permalink: "/da/gta-v/missions/story/meltdown.html"
+lang: "da"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Meltdown
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/0/0a/Meltdown-Mission-GTAV.png/revision/latest?cb=20140314164749" alt="Meltdown" width="1200" height="675" loading="lazy">
+
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:Meltdown-Mission-GTAV.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Opdragsgiver</dt><dd><span class="vval">Michael De Santa</span></dd></div>
+<div><dt>Personer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
+<div><dt>Sted</dt><dd><span class="vval">*Ponsonbys, Portola Drive (Start) *Oriental Theater, Vinewood Boulevard *De Santa Residence, Rockford Hills (End)</span></dd></div>
+<div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/legal-trouble.html">Legal Trouble</a>, <a href="../story/lamar-down.html">Lamar Down</a></span></dd></div>
+<div><dt>Låser op</dt><dd><span class="vval"><a href="../story/planning-the-big-score.html">Planning the Big Score</a>, <a href="../side/parenting-101.html">Parenting 101</a></span></dd></div>
+<div><dt>Belønning</dt><dd><span class="vval">Tuxedo, Meltdown can be watched</span></dd></div>
+<div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Spilscripts</dt><dd><span class="vval"><span class="dd-code"><code>michael4</code><button type="button" class="vcopy" data-copy="michael4" data-done="Kopieret" aria-label="Kopiér michael4" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/michael4.c">.c</a> <span class="muted">(M_Meltdown)</span></span></dd></div>
+</dl>
+
+
+## Guldmedaljemål
+
+- **Time**: Complete within 6:30
+- **Pedal to the Metal**: Reach top speed in any vehicle
+- **Tier One Operator**: Kill 12 enemies with a headshot
+- **Headshot Rescue**: Rescue Amanda and Tracey with a headshot
+
+
+<small>Kilder: GTA Wiki ([Meltdown (GTA V)](https://gta.fandom.com/wiki/Meltdown_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-12.</small>

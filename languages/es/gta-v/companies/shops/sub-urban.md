@@ -1,0 +1,37 @@
+---
+title: "Sub Urban"
+parent: "Tiendas y concesionarios"
+grand_parent: "Empresas"
+nav_exclude: true
+permalink: "/es/gta-v/companies/shops/sub-urban.html"
+lang: "es"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Sub Urban
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/63/Stock-SUB.png/revision/latest?cb=20131003202836" alt="Logo Sub Urban" style="--logo-w: 75%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Stock-SUB.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tipo</dt><dd><span class="vval">Clothing store</span></dd></div>
+<div><dt>Juegos</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
+<div><dt>Parodia de</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Símbolo bursátil</dt><dd><span class="vval"><code>BAWSAQ: SUB</code></span></dd></div>
+<div><dt>Estado</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Archivo del logo</dt><dd><span class="vval"><code>Stock-SUB.png</code></span></dd></div>
+</dl>
+
+## Lugares
+
+- State of San Andreas Vice-Dale County
+
+Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí siguen siendo desconocidas.
+
+
+
+<small>Fuentes: GTA Wiki ([Sub Urban (HD Universe)](https://gta.fandom.com/wiki/Sub_Urban_%28HD_Universe%29)). Consultado el 2026-12-12.</small>

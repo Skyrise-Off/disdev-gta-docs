@@ -4,7 +4,7 @@ module.exports = {
   ui: {
     language: 'Dil',
     name: 'Türkçe',
-    search: 'GTA Docs içinde ara',
+    search: 'GTA Dev Docs içinde ara',
     footer: 'Rockstar Games veya Take-Two Interactive ile bağlantılı değildir ve onlar tarafından onaylanmamıştır. Yalnızca bilgiler ve bağlantılar; her sayfada kaynaklar.',
     nav_footer: 'Rockstar Games ile bağlantılı değildir.',
     license: 'Metinlerimiz, verilerimiz ve çizimlerimiz <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> kapsamında yayımlanır: serbestçe kullanılabilir, kaynak göstermek gerekmez. Bağlantı verilen görseller (FiveM belgeleri, GTA Wiki) ile oyundaki adlar ve markalar Rockstar Games’e aittir ve bu kapsamda değildir.',
@@ -18,7 +18,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${n === 1 ? one : many}`,
   words: { vehicle: 'araç', vehicles: 'araç', model: 'model', models: 'model', weapon: 'silah', weapons: 'silah', brand: 'Marka', manufacturer: 'Üretici', noBrand: 'Markasız', unknownMaker: 'Wiki tarafından adlandırılmamış', noImage: 'Görsel yok', noModel: 'bu amblemi taşıyan model yok', consulted: 'Erişim tarihi:', sources: 'Kaynaklar', notes: 'Notlar', back: 'Geri dön:' },
   home: {
-    intro: 'Grand Theft Auto evreni üzerine, ilerledikçe doldurulan bir bilgi bankası: oyunla ilgili bir şey araştırdığımızda, bir dahaki sefere bulmak için buraya kaydediyoruz.',
+    intro: 'FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında belgeler, GTA V ile başlıyor: oyun verileri, kod adları, hash değerleri ve koordinatlar, her bilgi kaynaklı.',
     notice: '**Bağlantılı değildir.** Bu site Rockstar Games veya Take-Two Interactive ile bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir. Grand Theft Auto, GTA V, GTA Online ve anılan adlar sahiplerine aittir.',
     images: '**Görseller.** Araç ve silah resimleri ile marka logoları kaynak sitelerinden (FiveM belgeleri, GTA Wiki) gösterilir; Rockstar Games’e aittir ve burada saklanmaz. Kategori kartlarındaki çizimler yapay zekâ (ChatGPT) ile üretilmiştir: Rockstar çizimleri değildir.',
     license: '**Lisans.** Metinlerimiz, veri dosyalarımız, araçlarımız ve kart çizimlerimiz [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (kamu malı) kapsamında yayımlanır: serbestçe kullanın, kaynak göstermek gerekmez. Bağlantı verilen görseller ile oyundaki adlar ve markalar Rockstar Games’e aittir ve bu kapsamda değildir.',
@@ -49,9 +49,9 @@ module.exports = {
       n => `Oyun verilerindeki ${n} aracın markası yoktur (otobüsler, acil durum araçları, helikopterlerin çoğu, römorklar, trenler…).`,
     ],
     mentionedHead: 'GTA V’te anılan veya çıkarılan markalar', mentionedIntro: 'Oyunda sürülebilir aracı yok; kendi sayfaları yok.',
-    mentionedCols: ['Marka', 'Wiki ne diyor', 'Wiki'],
+    mentionedCols: ['Marka', 'Wiki ne diyor'],
     otherHead: 'Diğer oyunlar', otherIntro: 'GTA V ve GTA Online’da bulunmayan markalar (3D evreni, GTA IV, GTA VI). Şimdilik kendi sayfaları yok.',
-    otherCols: ['Marka', 'Oyunlar (wiki)', 'Gerçek dünyadaki ilham kaynağı (wiki)', 'Wiki'],
+    otherCols: ['Marka', 'Oyunlar (wiki)', 'Gerçek dünyadaki ilham kaynağı (wiki)'],
     otherNote: 'NAG wiki kategorisinde yoktur ama liste sayfasında yer alır. GTA V’te ve eski oyunlarda bulunan markalar ([Albany](albany.md), [Karin](karin.md)…) ilk bölümdedir.',
     sourcesList: [
       '**Wiki**: kategori ve marka sayfaları MediaWiki API’si (`gta.fandom.com/api.php`) üzerinden okunur. Metni değil, yalnızca bilgileri (oyunlar, ilham kaynağı, logo dosya adı) alırız.',
@@ -59,7 +59,7 @@ module.exports = {
       '**Görseller**: logolar GTA Wiki’den, araç resimleri FiveM belgelerinden gösterilir; Rockstar Games’e aittir ve burada saklanmaz.',
     ],
     tableIntro: n => `GTA V ve GTA Online’ın ${n} markası tek tabloda. *Gerçek dünyadaki ilham kaynağı* = [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers)’ye göre ana ilham kaynağı; *Türler* = modellerin sınıflarından. [Markalara](index.md) geri dön.`,
-    tableCols: ['Logo', 'Marka', 'Gerçek dünyadaki ilham kaynağı (wiki)', 'Türler', 'Wiki'],
+    tableCols: ['Logo', 'Marka', 'Gerçek dünyadaki ilham kaynağı (wiki)', 'Türler'],
   },
   brand: {
     logoSource: 'Logo', info: ['Wiki sayfası', 'Oyunlar (wiki)', 'Gerçek dünyadaki ilham kaynağı (wiki)', 'Oyun verilerindeki adı', 'Araç türleri', 'Logo (wiki dosya sayfası)'],

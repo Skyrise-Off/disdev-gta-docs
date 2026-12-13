@@ -163,9 +163,8 @@ Cele 156 de vehicule fără marcă se află în clasa lor cu eticheta „Fără 
 ## Date despre portbagaj
 
 - **Portbagaj**: unde este portbagajul (față, spate, față și spate, niciunul). „Necunoscut” când nicio sursă nu o confirmă: nu ghicim niciodată.
-- **Ascunde o persoană**: dacă portbagajul e destul de mare ca o persoană să se ascundă realist în el.
 - **Surse**: observație în joc; flagurile `FLAG_BOOT_IN_FRONT` și `FLAG_FRONT_BOOT` (portbagaj în față) și `FLAG_NO_BOOT` (fără portbagaj în spate, doar mașini) din datele jocului; tipul vehiculului (motocicletele și bicicletele nu au portbagaj; avioanele, bărcile, trenurile și remorcile nu sunt vizate).
-- Fișierul de date [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) dă fiecărui vehicul un câmp `trunk` pentru scripturi: `location`, `front`, `rear`, `engine`, `person` (`null` = necunoscut), capacele modelului (`lids`: oasele `bonnet`, `boot`, `boot2`), flagurile de portbagaj și sursele.
+- Fișierul de date [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) dă fiecărui vehicul un câmp `trunk` pentru scripturi: `location`, `front`, `rear` (`null` = necunoscut), capacele modelului (`lids`: oasele `bonnet`, `boot`, `boot2`), flagurile de portbagaj și sursele.
 
 ## Doar Expanded & Enhanced
 

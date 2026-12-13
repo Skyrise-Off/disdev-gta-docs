@@ -1,0 +1,39 @@
+---
+title: "Glenn Scoville"
+parent: "Strangers and Freaks"
+grand_parent: "Missies"
+nav_order: 128
+nav_exclude: true
+permalink: "/nl/gta-v/missions/strangers-and-freaks/glenn-scoville.html"
+lang: "nl"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Glenn Scoville
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/44/GlennScoville-GTAV.png/revision/latest?cb=20211001151742" alt="Glenn Scoville" width="1200" height="675" loading="lazy">
+
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:GlennScoville-GTAV.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Reeks</dt><dd><span class="vval">Maude Eccles</span></dd></div>
+<div><dt>Opdrachtgever</dt><dd><span class="vval">Maude Eccles</span></dd></div>
+<div><dt>Personages</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Locatie</dt><dd><span class="vval">Onbekend</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Spelscripts</dt><dd><span class="vval">scripts van dit personage: <code>maude1</code>, <code>bailbond1</code>, <code>bailbond2</code>, <code>bailbond3</code>, <code>bailbond4</code>, <code>launcher_maude</code></span></dd></div>
+</dl>
+
+
+## Gouden-medaille-doelen
+
+De wiki noemt geen gouden-medaille-doel.
+
+
+<small>Bronnen: GTA Wiki ([Glenn Scoville](https://gta.fandom.com/wiki/Glenn_Scoville)). Geraadpleegd op 2026-12-12.</small>

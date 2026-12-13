@@ -1,0 +1,37 @@
+---
+title: "Costa Del Perro"
+parent: "Bebidas"
+grand_parent: "Marcas"
+nav_exclude: true
+permalink: "/pt-br/gta-v/brands/drinks/costa-del-perro.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Costa Del Perro
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/0/04/CostaDelPerro-GTAV.png/revision/latest?cb=20140331234244" alt="Logo Costa Del Perro" style="--logo-w: 42%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:CostaDelPerro-GTAV.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tipo</dt><dd><span class="vval">Alcohol brand</span></dd></div>
+<div><dt>Jogos</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Código na bolsa</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Arquivo do logo</dt><dd><span class="vval"><code>CostaDelPerro-GTAV.png</code></span></dd></div>
+</dl>
+
+## Locais
+
+O wiki não informa nenhum local.
+
+Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui.
+
+
+
+<small>Fontes: GTA Wiki ([Costa Del Perro](https://gta.fandom.com/wiki/Costa_Del_Perro)). Consultado em 2026-12-12.</small>

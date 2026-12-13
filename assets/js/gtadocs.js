@@ -1,4 +1,4 @@
-// GTA Docs interface script, loaded with defer (never blocks the first paint).
+// GTA Dev Docs interface script, loaded with defer (never blocks the first paint).
 // Parts: copy buttons, theme toggle, back-to-top, instant navigation (prefetch on hover), picture lightbox.
 // Texts come from window.GTADOCS, set in _includes/head_custom.html from _data/i18n/<lang>.yml.
 (function () {

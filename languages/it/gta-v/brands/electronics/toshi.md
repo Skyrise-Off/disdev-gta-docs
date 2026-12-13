@@ -1,0 +1,35 @@
+---
+title: "Toshi"
+parent: "Elettronica"
+grand_parent: "Marchi"
+nav_exclude: true
+permalink: "/it/gta-v/brands/electronics/toshi.html"
+lang: "it"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Toshi
+
+
+
+<dl class="dd-facts">
+<div><dt>Tipo</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Giochi</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Simbolo di borsa</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>File del logo</dt><dd><span class="vval">—</span></dd></div>
+</dl>
+
+## Luoghi
+
+Il wiki non indica alcun luogo.
+
+I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute.
+
+
+
+<small>Fonti: GTA Wiki ([Toshi](https://gta.fandom.com/wiki/Toshi)). Consultato il 2026-12-12.</small>

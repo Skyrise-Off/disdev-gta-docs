@@ -1,0 +1,39 @@
+---
+title: "Larry Tupper"
+parent: "Strangers and Freaks"
+grand_parent: "Missies"
+nav_order: 127
+nav_exclude: true
+permalink: "/nl/gta-v/missions/strangers-and-freaks/larry-tupper.html"
+lang: "nl"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Larry Tupper
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/61/LarryTupper-GTAV.png/revision/latest?cb=20211001151744" alt="Larry Tupper" width="1200" height="675" loading="lazy">
+
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:LarryTupper-GTAV.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Reeks</dt><dd><span class="vval">Maude Eccles</span></dd></div>
+<div><dt>Opdrachtgever</dt><dd><span class="vval">Maude Eccles</span></dd></div>
+<div><dt>Personages</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Locatie</dt><dd><span class="vval">Onbekend</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Spelscripts</dt><dd><span class="vval">scripts van dit personage: <code>maude1</code>, <code>bailbond1</code>, <code>bailbond2</code>, <code>bailbond3</code>, <code>bailbond4</code>, <code>launcher_maude</code></span></dd></div>
+</dl>
+
+
+## Gouden-medaille-doelen
+
+De wiki noemt geen gouden-medaille-doel.
+
+
+<small>Bronnen: GTA Wiki ([Larry Tupper](https://gta.fandom.com/wiki/Larry_Tupper)). Geraadpleegd op 2026-12-12.</small>

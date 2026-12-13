@@ -19,12 +19,11 @@ generated: true
 Producător de jet ski (gama Seashark).
 
 <dl class="dd-facts">
-<div><dt>Pagina din wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></span></dd></div>
 <div><dt>Jocuri (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Inspirație reală (wiki)</dt><dd><span class="vval">Sea-Doo</span></dd></div>
 <div><dt>Numele în datele jocului</dt><dd><span class="vval"><code>Speedophile</code></span></dd></div>
 <div><dt>Tipuri de vehicule</dt><dd><span class="vval">ambarcațiuni</span></dd></div>
-<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><code>Speedophile-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modele
@@ -41,4 +40,4 @@ Imagini: [documentația FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 ## Note
 
-- Consultat la 2026-12-12.
+- Surse: GTA Wiki ([Speedophile](https://gta.fandom.com/wiki/Speedophile)). Consultat la 2026-12-12.

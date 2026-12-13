@@ -18,9 +18,9 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# GTA Docs
+# GTA Dev Docs
 
-A knowledge base on the Grand Theft Auto universe, filled as we go: when we look something up about the game, we file it here to find it next time.
+Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V: game data, code names, hashes and coordinates, every fact sourced.
 
 {% include cards.html items=page.cards %}
 

@@ -3,7 +3,7 @@ module.exports = {
   ui: {
     language: 'Idioma',
     name: 'Español',
-    search: 'Buscar en GTA Docs',
+    search: 'Buscar en GTA Dev Docs',
     footer: 'Sin afiliación con Rockstar Games ni Take-Two Interactive, ni respaldado por ellos. Solo hechos y enlaces; fuentes en cada página.',
     nav_footer: 'Sin afiliación con Rockstar Games.',
     license: 'Nuestros textos, datos e ilustraciones se publican bajo <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: uso libre, sin necesidad de atribución. Las imágenes enlazadas (documentación de FiveM, GTA Wiki) y los nombres y marcas del juego pertenecen a Rockstar Games y quedan excluidos.',
@@ -17,7 +17,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${n === 1 ? one : many}`,
   words: { vehicle: 'vehículo', vehicles: 'vehículos', model: 'modelo', models: 'modelos', weapon: 'arma', weapons: 'armas', brand: 'Marca', manufacturer: 'Fabricante', noBrand: 'Sin marca', unknownMaker: 'No citado por la wiki', noImage: 'Sin imagen', noModel: 'ningún modelo con este emblema', consulted: 'Consultado el', sources: 'Fuentes', notes: 'Notas', back: 'Volver a' },
   home: {
-    intro: 'Una base de conocimientos sobre el universo Grand Theft Auto, que se completa sobre la marcha: cuando buscamos algo sobre el juego, lo guardamos aquí para encontrarlo la próxima vez.',
+    intro: 'Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V: datos del juego, nombres de código, hashes y coordenadas, cada dato con su fuente.',
     notice: '**Sin afiliación.** Este sitio no está afiliado, aprobado ni respaldado por Rockstar Games ni Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online y los nombres citados pertenecen a sus propietarios.',
     images: '**Imágenes.** Las imágenes de vehículos y armas y los logotipos de marcas se muestran desde sus sitios de origen (documentación de FiveM, GTA Wiki); pertenecen a Rockstar Games y no se almacenan aquí. Las ilustraciones de las tarjetas de categoría se generaron con IA (ChatGPT): no son obras de Rockstar.',
     license: '**Licencia.** Nuestros textos, archivos de datos, herramientas e ilustraciones de tarjetas se publican bajo [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (dominio público): úsalos libremente, sin necesidad de atribución. Las imágenes enlazadas y los nombres y marcas del juego pertenecen a Rockstar Games y quedan excluidos.',
@@ -48,9 +48,9 @@ module.exports = {
       n => `${n} vehículos de los datos del juego no tienen marca (autobuses, vehículos de emergencia, la mayoría de helicópteros, remolques, trenes…).`,
     ],
     mentionedHead: 'Mencionadas o eliminadas en GTA V', mentionedIntro: 'Ningún vehículo conducible en el juego; sin página propia.',
-    mentionedCols: ['Marca', 'Lo que dice la wiki', 'Wiki'],
+    mentionedCols: ['Marca', 'Lo que dice la wiki'],
     otherHead: 'Otros juegos', otherIntro: 'Marcas ausentes de GTA V y GTA Online (universo 3D, GTA IV, GTA VI). Sin página propia por ahora.',
-    otherCols: ['Marca', 'Juegos (wiki)', 'Inspiración real (wiki)', 'Wiki'],
+    otherCols: ['Marca', 'Juegos (wiki)', 'Inspiración real (wiki)'],
     otherNote: 'NAG no está en la categoría de la wiki, pero aparece en su página de lista. Las marcas presentes en GTA V y en juegos anteriores ([Albany](albany.md), [Karin](karin.md)…) están en la primera sección.',
     sourcesList: [
       '**Wiki**: páginas de categoría y de marca leídas mediante la API de MediaWiki (`gta.fandom.com/api.php`). Conservamos los hechos (juegos, inspiración, nombre del archivo del logotipo), nunca el texto.',
@@ -58,7 +58,7 @@ module.exports = {
       '**Imágenes**: logotipos mostrados desde la GTA Wiki, imágenes de vehículos desde la documentación de FiveM; pertenecen a Rockstar Games y no se almacenan aquí.',
     ],
     tableIntro: n => `Las ${n} marcas de GTA V y GTA Online en una tabla. *Inspiración real* = inspiración principal según la [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Tipos* = a partir de las clases de los modelos. Volver a las [marcas](index.md).`,
-    tableCols: ['Logotipo', 'Marca', 'Inspiración real (wiki)', 'Tipos', 'Wiki'],
+    tableCols: ['Logotipo', 'Marca', 'Inspiración real (wiki)', 'Tipos'],
   },
   brand: {
     logoSource: 'Logotipo', info: ['Página de la wiki', 'Juegos (wiki)', 'Inspiración real (wiki)', 'Nombre en los datos del juego', 'Tipos de vehículo', 'Logotipo (página del archivo en la wiki)'],

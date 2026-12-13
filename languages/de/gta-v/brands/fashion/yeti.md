@@ -1,0 +1,37 @@
+---
+title: "Yeti"
+parent: "Mode"
+grand_parent: "Marken"
+nav_exclude: true
+permalink: "/de/gta-v/brands/fashion/yeti.html"
+lang: "de"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Yeti
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/80/Yeti-GTAV-Logo.png/revision/latest?cb=20200726072236" alt="Logo Yeti" style="--logo-w: 44%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Yeti-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Art</dt><dd><span class="vval">Fashion brand</span></dd></div>
+<div><dt>Spiele</dt><dd><span class="vval">GTA IV, GTA V, GTA Online</span></dd></div>
+<div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Börsenkürzel</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Logodatei</dt><dd><span class="vval"><code>Yeti-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Orte
+
+- Los Santos, San Andreas
+
+Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, daher bleiben sie hier unbekannt.
+
+
+
+<small>Quellen: GTA Wiki ([Yeti](https://gta.fandom.com/wiki/Yeti)). Abgerufen am 2026-12-12.</small>

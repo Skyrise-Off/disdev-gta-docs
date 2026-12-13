@@ -1,0 +1,36 @@
+---
+title: "Ballas"
+parent: "Strangers and Freaks"
+grand_parent: "Missions"
+nav_order: 143
+nav_exclude: true
+lang: "en"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Ballas
+
+
+
+<dl class="dd-facts">
+<div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Strand</dt><dd><span class="vval">Rampages</span></dd></div>
+<div><dt>Given by</dt><dd><span class="vval">Rampages</span></dd></div>
+<div><dt>Characters</dt><dd><span class="vval">Trevor Philips</span></dd></div>
+<div><dt>Location</dt><dd><span class="vval">Unknown</span></dd></div>
+<div><dt>Unlocked by</dt><dd><span class="vval"><a href="../story/trevor-philips-industries.html">Trevor Philips Industries</a></span></dd></div>
+<div><dt>Unlocks</dt><dd><span class="vval">Red Mist (20/)</span></dd></div>
+<div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Game scripts</dt><dd><span class="vval">scripts of this character: <code>rampage1</code>, <code>rampage2</code>, <code>rampage3</code>, <code>rampage4</code>, <code>rampage5</code>, <code>rampage_controller</code></span></dd></div>
+</dl>
+
+
+## Gold medal objectives
+
+No gold medal objective listed by the wiki.
+
+
+<small>Sources: GTA Wiki ([Rampage (GTA V Missions)](https://gta.fandom.com/wiki/Rampage_%28GTA_V_Missions%29#Rampage:_Ballas)). Consulted on 2026-12-12.</small>

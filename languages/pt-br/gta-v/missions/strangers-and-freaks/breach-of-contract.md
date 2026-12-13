@@ -1,0 +1,40 @@
+---
+title: "Breach of Contract"
+parent: "Strangers and Freaks"
+grand_parent: "Missões"
+nav_order: 122
+nav_exclude: true
+permalink: "/pt-br/gta-v/missions/strangers-and-freaks/breach-of-contract.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Breach of Contract
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/e/ee/BreachofContract-GTAV-Thumbnail.png/revision/latest?cb=20211018040435" alt="Breach of Contract" width="1200" height="675" loading="lazy">
+
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:BreachofContract-GTAV-Thumbnail.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Jogo</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Série</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
+<div><dt>Passada por</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
+<div><dt>Personagens</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Local</dt><dd><span class="vval">Rockford Hills, Los Santos</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../strangers-and-freaks/surreal-estate.html">Surreal Estate</a></span></dd></div>
+<div><dt>Desbloqueia</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Conquista</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Scripts do jogo</dt><dd><span class="vval">scripts deste personagem: <code>josh1</code>, <code>josh2</code>, <code>josh3</code>, <code>josh4</code>, <code>launcher_josh</code></span></dd></div>
+</dl>
+
+
+## Objetivos de medalha de ouro
+
+- **Dirty Rat**: Kill Josh.
+- **Hot Pursuit**: Escape in the Police Interceptor.
+
+
+<small>Fontes: GTA Wiki ([Breach of Contract](https://gta.fandom.com/wiki/Breach_of_Contract)). Consultado em 2026-12-12.</small>

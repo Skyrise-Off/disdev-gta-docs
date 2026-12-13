@@ -19,12 +19,11 @@ generated: true
 Österrikisk vapentillverkare; förekommer som fordonsmärke endast på en militär släpvagn i speldatan.
 
 <dl class="dd-facts">
-<div><dt>Wikisida</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Spel (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Verklig förebild (wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Namn i speldatan</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Fordonstyper</dt><dd><span class="vval">nyttofordon</span></dd></div>
-<div><dt>Logotyp (filsida på wikin)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logotyp (filsida på wikin)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -40,4 +39,4 @@ Bilder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/vehi
 ## Anteckningar
 
 - Finns inte i wikins kategori för fordonstillverkare: det är framför allt en vapentillverkare, se [dess vapen](../../weapons/manufacturers/vom-feuer.md).
-- Hämtad 2026-12-12.
+- Källor: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Hämtad 2026-12-12.

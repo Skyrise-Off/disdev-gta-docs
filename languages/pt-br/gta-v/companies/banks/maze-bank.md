@@ -1,0 +1,37 @@
+---
+title: "Maze Bank"
+parent: "Bancos, finanças e seguros"
+grand_parent: "Empresas"
+nav_exclude: true
+permalink: "/pt-br/gta-v/companies/banks/maze-bank.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Maze Bank
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/81/MazeBank-GTAV-InternetLogo.png/revision/latest?cb=20191230143254" alt="Logo Maze Bank" style="--logo-w: 56%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:MazeBank-GTAV-InternetLogo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tipo</dt><dd><span class="vval">Bank</span></dd></div>
+<div><dt>Jogos</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Código na bolsa</dt><dd><span class="vval"><code>LCN: MAZ</code></span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Arquivo do logo</dt><dd><span class="vval"><code>MazeBank-GTAV-InternetLogo.png</code></span></dd></div>
+</dl>
+
+## Locais
+
+- Los Santos, San Andreas
+
+Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui.
+
+
+
+<small>Fontes: GTA Wiki ([Maze Bank](https://gta.fandom.com/wiki/Maze_Bank)). Consultado em 2026-12-12.</small>

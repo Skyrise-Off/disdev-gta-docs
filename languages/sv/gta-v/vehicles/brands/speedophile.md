@@ -19,12 +19,11 @@ generated: true
 Tillverkare av vattenskotrar (Seashark-serien).
 
 <dl class="dd-facts">
-<div><dt>Wikisida</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></span></dd></div>
 <div><dt>Spel (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Verklig förebild (wiki)</dt><dd><span class="vval">Sea-Doo</span></dd></div>
 <div><dt>Namn i speldatan</dt><dd><span class="vval"><code>Speedophile</code></span></dd></div>
 <div><dt>Fordonstyper</dt><dd><span class="vval">båtar</span></dd></div>
-<div><dt>Logotyp (filsida på wikin)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logotyp (filsida på wikin)</dt><dd><span class="vval"><code>Speedophile-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -41,4 +40,4 @@ Bilder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/vehi
 
 ## Anteckningar
 
-- Hämtad 2026-12-12.
+- Källor: GTA Wiki ([Speedophile](https://gta.fandom.com/wiki/Speedophile)). Hämtad 2026-12-12.

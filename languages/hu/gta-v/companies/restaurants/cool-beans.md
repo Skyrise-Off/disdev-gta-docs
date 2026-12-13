@@ -1,0 +1,37 @@
+---
+title: "Cool Beans"
+parent: "Éttermek és élelmiszer"
+grand_parent: "Cégek"
+nav_exclude: true
+permalink: "/hu/gta-v/companies/restaurants/cool-beans.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Cool Beans
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/82/CoolBeans-GTAV-Logo.png/revision/latest?cb=20150505165313" alt="Logo Cool Beans" style="--logo-w: 43%" loading="lazy" decoding="async"></span>
+
+<small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:CoolBeans-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Típus</dt><dd><span class="vval">Coffee shop</span></dd></div>
+<div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Tőzsdei jel</dt><dd><span class="vval"><code>LCN: BAN</code></span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Logófájl</dt><dd><span class="vval"><code>CoolBeans-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Helyszínek
+
+- Los Santos, San Andreas
+
+A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak.
+
+
+
+<small>Források: GTA Wiki ([Cool Beans](https://gta.fandom.com/wiki/Cool_Beans)). Megtekintve: 2026-12-12.</small>

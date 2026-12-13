@@ -1,0 +1,40 @@
+---
+title: "Homme Gina"
+parent: "Fashion"
+grand_parent: "Brands"
+nav_exclude: true
+lang: "en"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Homme Gina
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/6e/HommeGina-GTAV-Logo.png/revision/latest?cb=20150604113950" alt="Logo Homme Gina" style="--logo-w: 85%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:HommeGina-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Type</dt><dd><span class="vval">Clothing store</span></dd></div>
+<div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Parody of</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Founded</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Stock ticker</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Logo file</dt><dd><span class="vval"><code>HommeGina-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Locations
+
+- Rockford Hills, Los Santos
+- Morningwood, Los Santos (x2)
+
+Locations are the places named by the GTA Wiki; it gives no map coordinates, so they stay unknown here.
+
+## Products
+
+- Shoes
+
+
+<small>Sources: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Consulted on 2026-12-12.</small>

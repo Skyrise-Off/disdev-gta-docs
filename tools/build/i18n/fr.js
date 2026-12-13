@@ -2,8 +2,8 @@
 module.exports = {
   ui: {
     language: 'Langue',
-    search: 'Rechercher dans GTA Docs',
-    footer: 'Site de fan, non commercial. GTA Docs n’est ni affilié, ni approuvé, ni sponsorisé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V et les noms, logos et images associés sont des marques et/ou © de Take-Two Interactive / Rockstar Games.',
+    search: 'Rechercher dans GTA Dev Docs',
+    footer: 'Site de fan, non commercial. GTA Dev Docs n’est ni affilié, ni approuvé, ni sponsorisé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V et les noms, logos et images associés sont des marques et/ou © de Take-Two Interactive / Rockstar Games.',
     nav_footer: 'Non affilié à Rockstar Games.',
     license: 'Nos textes, données et illustrations sont sous <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> : libres d’utilisation, sans attribution. Les images liées (documentation FiveM, GTA Wiki) ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés, pas plus que les icônes Tabler (MIT) et les logos GitHub, Discord et Patreon (voir THIRD-PARTY-NOTICES).',
   },
@@ -16,7 +16,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${n === 1 ? one : many}`,
   words: { vehicle: 'véhicule', vehicles: 'véhicules', model: 'modèle', models: 'modèles', weapon: 'arme', weapons: 'armes', brand: 'Marque', manufacturer: 'Fabricant', noBrand: 'Sans marque', unknownMaker: 'Non cité par le wiki', noImage: "Pas d'image", noModel: 'aucun modèle marqué', consulted: 'Consulté le', sources: 'Sources', notes: 'Notes', back: 'Retour' },
   home: {
-    intro: "Base de connaissances sur l'univers Grand Theft Auto, remplie au fur et à mesure : quand on cherche une info sur le jeu, on la range ici pour la retrouver la prochaine fois.",
+    intro: 'La documentation des développeurs de scripts FiveM et de mods GTA sur les jeux GTA, à commencer par GTA V : données du jeu, noms de code, hashes et coordonnées, chaque info sourcée.',
     notice: "**Non-affiliation.** Ce site n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires.",
     images: "**Images.** Les photos de véhicules et d'armes et les logos des marques sont affichés depuis leurs sites d'origine (documentation FiveM, GTA Wiki) ; ils appartiennent à Rockstar Games et ne sont pas stockés ici. Les illustrations des cartes de catégories ont été générées par IA (ChatGPT) : ce ne sont pas des œuvres de Rockstar.",
     license: "**Licence.** Nos textes, fichiers de données, outils et illustrations des cartes sont sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domaine public) : libres d'utilisation, sans attribution. Les images liées ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés.",
@@ -47,9 +47,9 @@ module.exports = {
       n => `${n} véhicules des données n'ont aucune marque (bus, véhicules d'urgence, la plupart des hélicoptères, remorques, trains…).`,
     ],
     mentionedHead: 'Mentionnées ou abandonnées dans GTA V', mentionedIntro: 'Pas de véhicule utilisable dans le jeu ; pas de page dédiée.',
-    mentionedCols: ['Marque', "Ce qu'en dit le wiki", 'Wiki'],
+    mentionedCols: ['Marque', "Ce qu'en dit le wiki"],
     otherHead: 'Autres jeux', otherIntro: 'Marques absentes de GTA V et GTA Online (univers 3D, GTA IV, GTA VI). Pas de page dédiée pour l’instant.',
-    otherCols: ['Marque', 'Jeux (selon le wiki)', 'Inspiration réelle (wiki)', 'Wiki'],
+    otherCols: ['Marque', 'Jeux (selon le wiki)', 'Inspiration réelle (wiki)'],
     otherNote: "NAG n'est pas dans la catégorie du wiki mais figure sur sa page de liste. Les marques présentes dans GTA V et dans d'anciens jeux ([Albany](albany.md), [Karin](karin.md)…) sont dans la première section.",
     sourcesList: [
       '**Wiki** : catégorie et pages des marques, lues par l’API MediaWiki (`gta.fandom.com/api.php`). On en garde des faits (jeux, inspiration, nom du fichier de logo), jamais le texte.',
@@ -57,7 +57,7 @@ module.exports = {
       '**Images** : logos affichés depuis le GTA Wiki, photos des véhicules depuis la documentation FiveM ; elles appartiennent à Rockstar Games et ne sont pas stockées ici.',
     ],
     tableIntro: n => `Les ${n} marques de GTA V et GTA Online en un seul tableau. *Inspiration réelle* = principale inspiration selon le [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers) ; *Types* = déduits des classes des modèles. Retour aux [marques](index.md).`,
-    tableCols: ['Logo', 'Marque', 'Inspiration réelle (wiki)', 'Types', 'Wiki'],
+    tableCols: ['Logo', 'Marque', 'Inspiration réelle (wiki)', 'Types'],
   },
   brand: {
     logoSource: 'Logo', info: ['Page du wiki', 'Jeux (selon le wiki)', 'Inspiration réelle (selon le wiki)', 'Nom dans les données du jeu', 'Types de véhicules', 'Logo (page du fichier sur le wiki)'],

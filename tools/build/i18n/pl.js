@@ -14,7 +14,7 @@ module.exports = {
   ui: {
     language: 'Język',
     name: 'Polski',
-    search: 'Szukaj w GTA Docs',
+    search: 'Szukaj w GTA Dev Docs',
     footer: 'Strona niepowiązana z Rockstar Games ani Take-Two Interactive i przez nie niezatwierdzona. Tylko fakty i linki; źródła na każdej stronie.',
     nav_footer: 'Niepowiązane z Rockstar Games.',
     license: 'Nasze teksty, dane i ilustracje udostępniamy na licencji <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: można z nich swobodnie korzystać, bez podawania autora. Podlinkowane obrazy (dokumentacja FiveM, GTA Wiki) oraz nazwy i marki z gry należą do Rockstar Games i nie są nią objęte.',
@@ -28,7 +28,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${pluralPl(n, one, many)}`,
   words: { vehicle: 'pojazd', vehicles: 'pojazdów', model: 'model', models: 'modeli', weapon: 'broń', weapons: 'broni', brand: 'Marka', manufacturer: 'Producent', noBrand: 'Bez marki', unknownMaker: 'Niewymieniony przez wiki', noImage: 'Brak obrazu', noModel: 'żaden model nie nosi tego znaczka', consulted: 'Sprawdzono', sources: 'Źródła', notes: 'Uwagi', back: 'Powrót do' },
   home: {
-    intro: 'Baza wiedzy o uniwersum Grand Theft Auto, uzupełniana na bieżąco: gdy szukamy czegoś o grze, zapisujemy to tutaj, żeby następnym razem łatwo to znaleźć.',
+    intro: 'Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, na początek GTA V: dane gry, nazwy kodowe, hashe i współrzędne, każda informacja ze źródłem.',
     notice: '**Brak powiązań.** Ta strona nie jest powiązana z Rockstar Games ani Take-Two Interactive, ani przez nie zatwierdzona czy wspierana. Grand Theft Auto, GTA V, GTA Online i wymienione nazwy należą do ich właścicieli.',
     images: '**Obrazy.** Zdjęcia pojazdów i broni oraz logo marek są wyświetlane z ich stron źródłowych (dokumentacja FiveM, GTA Wiki); należą do Rockstar Games i nie są tu przechowywane. Ilustracje kart kategorii wygenerowano za pomocą AI (ChatGPT): nie są to grafiki Rockstar.',
     license: '**Licencja.** Nasze teksty, pliki danych, narzędzia i ilustracje kart udostępniamy na licencji [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domena publiczna): korzystaj swobodnie, bez podawania autora. Podlinkowane obrazy oraz nazwy i marki z gry należą do Rockstar Games i nie są nią objęte.',
@@ -59,9 +59,9 @@ module.exports = {
       n => `Pojazdy bez marki w danych gry: ${n} (autobusy, pojazdy służb ratunkowych, większość helikopterów, przyczepy, pociągi…).`,
     ],
     mentionedHead: 'Wspomniane lub wycięte w GTA V', mentionedIntro: 'Brak pojazdu, którym można jeździć w grze; brak własnej strony.',
-    mentionedCols: ['Marka', 'Co mówi wiki', 'Wiki'],
+    mentionedCols: ['Marka', 'Co mówi wiki'],
     otherHead: 'Inne gry', otherIntro: 'Marki nieobecne w GTA V i GTA Online (uniwersum 3D, GTA IV, GTA VI). Na razie bez własnej strony.',
-    otherCols: ['Marka', 'Gry (wiki)', 'Inspiracja z prawdziwego świata (wiki)', 'Wiki'],
+    otherCols: ['Marka', 'Gry (wiki)', 'Inspiracja z prawdziwego świata (wiki)'],
     otherNote: 'NAG nie należy do kategorii na wiki, ale pojawia się na jej stronie z listą. Marki obecne w GTA V i w starszych grach ([Albany](albany.md), [Karin](karin.md)…) są w pierwszej sekcji.',
     sourcesList: [
       '**Wiki**: kategoria i strony marek odczytane przez API MediaWiki (`gta.fandom.com/api.php`). Zachowujemy fakty (gry, inspirację, nazwę pliku logo), nigdy tekst.',
@@ -69,7 +69,7 @@ module.exports = {
       '**Obrazy**: logo wyświetlane z GTA Wiki, zdjęcia pojazdów z dokumentacji FiveM; należą do Rockstar Games i nie są tu przechowywane.',
     ],
     tableIntro: n => `Marki z GTA V i GTA Online (${n}) w jednej tabeli. *Inspiracja z prawdziwego świata* = główna inspiracja według [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Typy* = na podstawie klas modeli. Powrót do [marek](index.md).`,
-    tableCols: ['Logo', 'Marka', 'Inspiracja z prawdziwego świata (wiki)', 'Typy', 'Wiki'],
+    tableCols: ['Logo', 'Marka', 'Inspiracja z prawdziwego świata (wiki)', 'Typy'],
   },
   brand: {
     logoSource: 'Logo', info: ['Strona na wiki', 'Gry (wiki)', 'Inspiracja z prawdziwego świata (wiki)', 'Nazwa w danych gry', 'Typy pojazdów', 'Logo (strona pliku na wiki)'],

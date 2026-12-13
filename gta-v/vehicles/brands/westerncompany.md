@@ -16,12 +16,11 @@ generated: true
 American aircraft maker: military, police and utility planes and helicopters.
 
 <dl class="dd-facts">
-<div><dt>Wiki page</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Western_Company">Western Company</a></span></dd></div>
 <div><dt>Games (wiki)</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Real-world inspiration (wiki)</dt><dd><span class="vval">Boeing, Sikorsky</span></dd></div>
 <div><dt>Name in the game data</dt><dd><span class="vval"><code>Western</code></span></dd></div>
 <div><dt>Vehicle types</dt><dd><span class="vval">planes</span></dd></div>
-<div><dt>Logo (wiki file page)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:WesternCompany-GTAO-Logo.png">WesternCompany-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (wiki file page)</dt><dd><span class="vval"><code>WesternCompany-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Models
@@ -40,4 +39,4 @@ Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehi
 ## Notes
 
 - In the game data both Western brands carry the same name `Western`. Here planes are filed under [Western Company](westerncompany.md) and the rest under [Western Motorcycle Company](western.md). The wiki's Western helicopters ([Maverick](../catalogue/helicopters.md#maverick), [Cargobob](../catalogue/helicopters.md#cargobob), [Annihilator](../catalogue/helicopters.md#annihilator)…) have no badge in the data.
-- Consulted on 2026-12-12.
+- Sources: GTA Wiki ([Western Company](https://gta.fandom.com/wiki/Western_Company)). Consulted on 2026-12-12.

@@ -23,15 +23,15 @@ const codeRow = (label, value, L) => `<div><dt>${label}</dt><dd title="${esc(val
 const picture = (src, alt, noImage, fit) => src ? `<span class="vpic${fit ? ' vpic--' + fit : ''}"><img src="${src}" alt="${esc(alt)}" width="160" height="90" loading="lazy" decoding="async"></span>` : `<span class="vpic vnopic">${noImage}</span>`;
 const cardName = (name, href) => href ? `<a class="vname" href="${href}" title="${esc(name)}">${esc(name)}</a>` : `<span class="vname" title="${esc(name)}">${esc(name)}</span>`;
 const subtitle = (label, href, logo) => href ? `<a class="vsub" href="${href}">${logo ? `<img src="${logo}" alt="" loading="lazy" decoding="async">` : ''}<span>${esc(label)}</span></a>` : `<span class="vsub vsub--none">${esc(label)}</span>`;
-// Trunk facts (vehicles.json, field trunk): where the trunk is and whether a person can hide in it; the tooltip names the sources.
+// Trunk facts (vehicles.json, field trunk): where the trunk is; the tooltip names the sources.
+// The engine and person fields stay in vehicles.json for scripts but are not shown.
 const trunkPlace = (k, T) => k.location !== 'unknown' ? T.loc[k.location] : k.front === true ? T.frontOnlyKnown : k.rear === false ? T.notRear : T.loc.unknown;
 const trunkRows = (k, T) => {
   if (!k || k.location === 'n/a') return '';
   const src = k.src.length ? `${T.source}: ${k.src.map(x => T.src[x]).join(', ')}` : '';
-  const place = trunkPlace(k, T) + (k.engine === 'rear' ? ` · ${T.engineRear}` : '');
-  const person = k.person === true ? T.yes : k.person === false ? T.no : T.unknown;
+  const place = trunkPlace(k, T);
   const tip = x => src ? `${x} (${src})` : x;
-  return row(T.label, esc(place), tip(place)) + row(T.person, esc(person), tip(person));
+  return row(T.label, esc(place), tip(place));
 };
 // dirs: { brands: path to the brands folder, catalogue: path to the catalogue folder } from the current page.
 const vehicleCard = (v, t, L, dirs, opts = {}) => {

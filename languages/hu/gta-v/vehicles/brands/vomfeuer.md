@@ -19,12 +19,11 @@ generated: true
 Osztrák fegyvergyártó; járműmárkaként csak egy katonai utánfutón jelenik meg a játék adataiban.
 
 <dl class="dd-facts">
-<div><dt>Wikioldal</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Játékok (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Valós ihlet (wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Név a játék adataiban</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Járműtípusok</dt><dd><span class="vval">haszonjárművek</span></dd></div>
-<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modellek
@@ -40,4 +39,4 @@ Képek: [FiveM-dokumentáció](https://docs.fivem.net/docs/game-references/vehic
 ## Megjegyzések
 
 - Nincs a wiki járműgyártói kategóriájában: elsősorban fegyvergyártó, lásd [fegyvereit](../../weapons/manufacturers/vom-feuer.md).
-- Megtekintve: 2026-12-12.
+- Források: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Megtekintve: 2026-12-12.

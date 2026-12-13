@@ -8,7 +8,7 @@ module.exports = {
   ui: {
     language: 'Jazyk',
     name: 'Čeština',
-    search: 'Hledat v GTA Docs',
+    search: 'Hledat v GTA Dev Docs',
     footer: 'Není spojeno se společnostmi Rockstar Games ani Take-Two Interactive a není jimi schváleno. Pouze fakta a odkazy; zdroje na každé stránce.',
     nav_footer: 'Není spojeno se společností Rockstar Games.',
     license: 'Naše texty, data a ilustrace jsou zveřejněny pod licencí <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: volně použitelné, bez nutnosti uvádět autora. Odkazované obrázky (dokumentace FiveM, GTA Wiki) a názvy a značky ze hry patří společnosti Rockstar Games a licence se na ně nevztahuje.',
@@ -22,7 +22,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${pl(n, one, FEW[many] || many, many)}`,
   words: { vehicle: 'vozidlo', vehicles: 'vozidel', model: 'model', models: 'modelů', weapon: 'zbraň', weapons: 'zbraní', brand: 'Značka', manufacturer: 'Výrobce', noBrand: 'Bez značky', unknownMaker: 'Wiki ho neuvádí jménem', noImage: 'Bez obrázku', noModel: 'žádný model s tímto znakem', consulted: 'Navštíveno', sources: 'Zdroje', notes: 'Poznámky', back: 'Zpět na' },
   home: {
-    intro: 'Znalostní báze o světě Grand Theft Auto, doplňovaná průběžně: když si o hře něco dohledáme, uložíme to sem, abychom to příště našli.',
+    intro: 'Dokumentace pro vývojáře skriptů FiveM a módů GTA o hrách GTA, začínáme GTA V: herní data, kódová jména, hashe a souřadnice, každý údaj se zdrojem.',
     notice: '**Bez příslušnosti.** Tento web není spojen se společnostmi Rockstar Games ani Take-Two Interactive a není jimi schválen ani podporován. Grand Theft Auto, GTA V, GTA Online a uvedené názvy patří svým vlastníkům.',
     images: '**Obrázky.** Obrázky vozidel a zbraní a loga značek se zobrazují z jejich zdrojových webů (dokumentace FiveM, GTA Wiki); patří společnosti Rockstar Games a nejsou zde uloženy. Ilustrace na kartách kategorií byly vytvořeny pomocí AI (ChatGPT): nejde o grafiku od Rockstaru.',
     license: '**Licence.** Naše texty, datové soubory, nástroje a ilustrace karet jsou zveřejněny pod licencí [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (volné dílo): používejte je volně, bez nutnosti uvádět autora. Odkazované obrázky a názvy a značky ze hry patří společnosti Rockstar Games a licence se na ně nevztahuje.',
@@ -57,9 +57,9 @@ module.exports = {
       n => `Vozidla v herních datech bez značky: ${n} (autobusy, vozidla záchranných složek, většina vrtulníků, přívěsy, vlaky…).`,
     ],
     mentionedHead: 'Zmíněné nebo vystřižené v GTA V', mentionedIntro: 'Ve hře nemají žádné řiditelné vozidlo; nemají vlastní stránku.',
-    mentionedCols: ['Značka', 'Co říká wiki', 'Wiki'],
+    mentionedCols: ['Značka', 'Co říká wiki'],
     otherHead: 'Jiné hry', otherIntro: 'Značky, které v GTA V a GTA Online nejsou (3D univerzum, GTA IV, GTA VI). Zatím nemají vlastní stránku.',
-    otherCols: ['Značka', 'Hry (wiki)', 'Předloha ze skutečného světa (wiki)', 'Wiki'],
+    otherCols: ['Značka', 'Hry (wiki)', 'Předloha ze skutečného světa (wiki)'],
     otherNote: 'NAG není v kategorii wiki, ale objevuje se na její stránce se seznamem. Značky přítomné v GTA V i ve starších hrách ([Albany](albany.md), [Karin](karin.md)…) jsou v první části.',
     sourcesList: [
       '**Wiki**: stránky kategorie a značek načtené přes MediaWiki API (`gta.fandom.com/api.php`). Přebíráme fakta (hry, předloha, název souboru loga), nikdy text.',
@@ -67,7 +67,7 @@ module.exports = {
       '**Obrázky**: loga zobrazená z GTA Wiki, obrázky vozidel z dokumentace FiveM; patří společnosti Rockstar Games a nejsou zde uloženy.',
     ],
     tableIntro: n => `Značky GTA V a GTA Online (${n}) v jedné tabulce. *Předloha ze skutečného světa* = hlavní předloha podle [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Typy* = podle tříd modelů. Zpět na [značky](index.md).`,
-    tableCols: ['Logo', 'Značka', 'Předloha ze skutečného světa (wiki)', 'Typy', 'Wiki'],
+    tableCols: ['Logo', 'Značka', 'Předloha ze skutečného světa (wiki)', 'Typy'],
   },
   brand: {
     logoSource: 'Logo', info: ['Stránka na wiki', 'Hry (wiki)', 'Předloha ze skutečného světa (wiki)', 'Název v herních datech', 'Typy vozidel', 'Logo (stránka souboru na wiki)'],

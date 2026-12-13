@@ -6,7 +6,7 @@ const { page, link } = require('../lib/writer.js');
 module.exports = function buildHome(lang, s) {
   const { t, S, HX, T, n } = s;
   page(lang, 'index.md', { title: T.home, nav_order: 1, permalink: link(lang, '/'), cards: [{ title: 'GTA V', url: link(lang, '/gta-v/'), image: GTAV_LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(674 / 515), text: t.home.gtavText }] }, `
-# GTA Docs
+# GTA Dev Docs
 
 ${t.home.intro}
 

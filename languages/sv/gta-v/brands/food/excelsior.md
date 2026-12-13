@@ -1,0 +1,37 @@
+---
+title: "Excelsior"
+parent: "Mat och andra produkter"
+grand_parent: "Märken"
+nav_exclude: true
+permalink: "/sv/gta-v/brands/food/excelsior.html"
+lang: "sv"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Excelsior
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/44/Excelsior-GTAO-Logo.png/revision/latest?cb=20190802164525" alt="Logo Excelsior" style="--logo-w: 79%" loading="lazy" decoding="async"></span>
+
+<small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Excelsior-GTAO-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Typ</dt><dd><span class="vval">Razor company</span></dd></div>
+<div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Börskod</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Loggfil</dt><dd><span class="vval"><code>Excelsior-GTAO-Logo.png</code></span></dd></div>
+</dl>
+
+## Platser
+
+Wikin anger ingen plats.
+
+Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här.
+
+
+
+<small>Källor: GTA Wiki ([Excelsior](https://gta.fandom.com/wiki/Excelsior)). Hämtad 2026-12-12.</small>

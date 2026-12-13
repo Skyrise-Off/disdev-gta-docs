@@ -15,6 +15,11 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "385 interiors with their positions"
     icon: "home"
+  - title: "IPLs"
+    url: "/gta-v/places/ipls/"
+    image: "/assets/images/cards/places.webp"
+    text: "895 IPLs: map parts loaded on demand"
+    icon: "list-details"
 icon: "map-pin"
 lang: "en"
 generated: true

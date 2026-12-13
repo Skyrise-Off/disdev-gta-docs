@@ -19,12 +19,11 @@ generated: true
 Fabricante de pequeños submarinos.
 
 <dl class="dd-facts">
-<div><dt>Página de la wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Kraken_(manufacturer)">Kraken (manufacturer)</a></span></dd></div>
 <div><dt>Juegos (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Inspiración real (wiki)</dt><dd><span class="vval">Triton Submarines</span></dd></div>
 <div><dt>Nombre en los datos del juego</dt><dd><span class="vval"><code>Kraken</code></span></dd></div>
 <div><dt>Tipos de vehículo</dt><dd><span class="vval">barcos</span></dd></div>
-<div><dt>Logotipo (página del archivo en la wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Kraken-Preview-GTAO-Logo.png">Kraken-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logotipo (página del archivo en la wiki)</dt><dd><span class="vval"><code>Kraken-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modelos
@@ -39,4 +38,4 @@ Imágenes: [documentación de FiveM](https://docs.fivem.net/docs/game-references
 
 ## Notas
 
-- Consultado el 2026-12-12.
+- Fuentes: GTA Wiki ([Kraken (manufacturer)](https://gta.fandom.com/wiki/Kraken_%28manufacturer%29)). Consultado el 2026-12-12.

@@ -19,12 +19,11 @@ generated: true
 Fly- og våbenproducent (GTA Online, 2024).
 
 <dl class="dd-facts">
-<div><dt>Wikiside</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Eberhard">Eberhard</a></span></dd></div>
 <div><dt>Spil (wiki)</dt><dd><span class="vval">GTA Online</span></dd></div>
 <div><dt>Virkelig inspiration (wiki)</dt><dd><span class="vval">Lockheed Martin</span></dd></div>
 <div><dt>Navn i spildataene</dt><dd><span class="vval"><code>Eberhard</code></span></dd></div>
 <div><dt>Køretøjstyper</dt><dd><span class="vval">fly</span></dd></div>
-<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png">Eberhard-GTAO-LogoOnWhite.png</a></span></dd></div>
+<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><code>Eberhard-GTAO-LogoOnWhite.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -39,4 +38,4 @@ Billeder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/ve
 
 ## Noter
 
-- Set den 2026-12-12.
+- Kilder: GTA Wiki ([Eberhard](https://gta.fandom.com/wiki/Eberhard)). Set den 2026-12-12.

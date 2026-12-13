@@ -18,12 +18,11 @@ generated: true
 Austrian arms maker; appears as a vehicle brand only on a military trailer in the game data.
 
 <dl class="dd-facts">
-<div><dt>Wiki page</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Games (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Real-world inspiration (wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Name in the game data</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Vehicle types</dt><dd><span class="vval">utility</span></dd></div>
-<div><dt>Logo (wiki file page)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (wiki file page)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Models
@@ -39,4 +38,4 @@ Pictures: [FiveM documentation](https://docs.fivem.net/docs/game-references/vehi
 ## Notes
 
 - Not in the wiki category of vehicle makers: it is first of all an arms maker, see [its weapons](../../weapons/manufacturers/vom-feuer.md).
-- Consulted on 2026-12-12.
+- Sources: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Consulted on 2026-12-12.

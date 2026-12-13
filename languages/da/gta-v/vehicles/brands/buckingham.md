@@ -19,12 +19,11 @@ generated: true
 Flyproducent: civile og militære fly og helikoptere.
 
 <dl class="dd-facts">
-<div><dt>Wikiside</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Buckingham">Buckingham</a></span></dd></div>
 <div><dt>Spil (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Virkelig inspiration (wiki)</dt><dd><span class="vval">Learjet, Bell, Airbus Helicopters</span></dd></div>
 <div><dt>Navn i spildataene</dt><dd><span class="vval"><code>Buckingham</code></span></dd></div>
 <div><dt>Køretøjstyper</dt><dd><span class="vval">helikoptere, fly</span></dd></div>
-<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Buckingham-GTAO-TextLogo.png">Buckingham-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><code>Buckingham-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -55,4 +54,4 @@ Billeder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/ve
 
 ## Noter
 
-- Set den 2026-12-12.
+- Kilder: GTA Wiki ([Buckingham](https://gta.fandom.com/wiki/Buckingham)). Set den 2026-12-12.

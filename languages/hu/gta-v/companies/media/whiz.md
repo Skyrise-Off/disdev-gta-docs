@@ -1,0 +1,41 @@
+---
+title: "Whiz"
+parent: "Média és szórakoztatás"
+grand_parent: "Cégek"
+nav_exclude: true
+permalink: "/hu/gta-v/companies/media/whiz.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Whiz
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/82/Whiz-logo.png/revision/latest?cb=20120905140851" alt="Logo Whiz" style="--logo-w: 56%" loading="lazy" decoding="async"></span>
+
+<small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:Whiz-logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Típus</dt><dd><span class="vval">Phone company</span></dd></div>
+<div><dt>Játékok</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
+<div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Tőzsdei jel</dt><dd><span class="vval"><code>BAWSAQ: WIZ</code></span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Logófájl</dt><dd><span class="vval"><code>Whiz-logo.png</code></span></dd></div>
+</dl>
+
+## Helyszínek
+
+- Port Gellhorn, Leonida
+
+A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak.
+
+## Termékek
+
+- Whiz Cellphone
+- Whiz High Speed Phone
+
+
+<small>Források: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Megtekintve: 2026-12-12.</small>

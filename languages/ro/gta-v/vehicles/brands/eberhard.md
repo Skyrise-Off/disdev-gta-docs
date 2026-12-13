@@ -19,12 +19,11 @@ generated: true
 Producător de aeronave și arme (GTA Online, 2024).
 
 <dl class="dd-facts">
-<div><dt>Pagina din wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Eberhard">Eberhard</a></span></dd></div>
 <div><dt>Jocuri (wiki)</dt><dd><span class="vval">GTA Online</span></dd></div>
 <div><dt>Inspirație reală (wiki)</dt><dd><span class="vval">Lockheed Martin</span></dd></div>
 <div><dt>Numele în datele jocului</dt><dd><span class="vval"><code>Eberhard</code></span></dd></div>
 <div><dt>Tipuri de vehicule</dt><dd><span class="vval">avioane</span></dd></div>
-<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png">Eberhard-GTAO-LogoOnWhite.png</a></span></dd></div>
+<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><code>Eberhard-GTAO-LogoOnWhite.png</code></span></dd></div>
 </dl>
 
 ## Modele
@@ -39,4 +38,4 @@ Imagini: [documentația FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 ## Note
 
-- Consultat la 2026-12-12.
+- Surse: GTA Wiki ([Eberhard](https://gta.fandom.com/wiki/Eberhard)). Consultat la 2026-12-12.

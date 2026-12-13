@@ -2,6 +2,72 @@
 title: "Şirketler"
 parent: "GTA V"
 nav_order: 5
+has_children: true
+has_toc: false
+cards:
+  - title: "Bankalar, finans ve sigorta"
+    url: "/tr/gta-v/companies/banks.html"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/8/81/MazeBank-GTAV-InternetLogo.png/revision/latest?cb=20191230143254"
+    fit: "logo"
+    logo_w: 56
+    text: "21 işletme"
+    icon: "building-store"
+  - title: "Medya ve eğlence"
+    url: "/tr/gta-v/companies/media.html"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/6b/Weazel_Logo_GTAV.png/revision/latest?cb=20180205025353"
+    fit: "logo"
+    logo_w: 70
+    text: "50 işletme"
+    icon: "building-store"
+  - title: "Restoranlar ve gıda"
+    url: "/tr/gta-v/companies/restaurants.html"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/b/bf/BurgerShot-HDLogo.svg/revision/latest?cb=20160627152743"
+    fit: "logo"
+    logo_w: 66
+    text: "51 işletme"
+    icon: "building-store"
+  - title: "Mağazalar ve bayiler"
+    url: "/tr/gta-v/companies/shops.html"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/8/84/Aiongold-GTAIV-Logo.svg/revision/latest?cb=20151008184118"
+    fit: "logo"
+    logo_w: 70
+    text: "176 işletme"
+    icon: "building-store"
+  - title: "Ulaşım, seyahat ve depolama"
+    url: "/tr/gta-v/companies/transport.html"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/f8/PostOP-GTAV-Logo.png/revision/latest?cb=20241219150701"
+    fit: "logo"
+    logo_w: 24
+    text: "44 işletme"
+    icon: "building-store"
+  - title: "Enerji, sanayi ve emlak"
+    url: "/tr/gta-v/companies/industry.html"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/8/89/RON-Vertical-Logo-GTAV.png/revision/latest?cb=20190619210159"
+    fit: "logo"
+    logo_w: 29
+    text: "40 işletme"
+    icon: "building-store"
+  - title: "Hizmetler"
+    url: "/tr/gta-v/companies/services.html"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/b/b4/Bugstars-GTAV-Logo.png/revision/latest?cb=20150524150051"
+    fit: "logo"
+    logo_w: 55
+    text: "25 işletme"
+    icon: "building-store"
+  - title: "Oteller, gece hayatı ve eğlence"
+    url: "/tr/gta-v/companies/leisure.html"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/1/10/VanillaUnicorn-GTAV-Logo.png/revision/latest?cb=20181015143753"
+    fit: "logo"
+    logo_w: 57
+    text: "35 işletme"
+    icon: "building-store"
+  - title: "Diğer işletmeler"
+    url: "/tr/gta-v/companies/other.html"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/7/7e/AllSwell-GTAV-Logo.png/revision/latest?cb=20150301022304"
+    fit: "logo"
+    logo_w: 58
+    text: "163 işletme"
+    icon: "building-store"
 permalink: "/tr/gta-v/companies/"
 icon: "building-store"
 lang: "tr"
@@ -12,656 +78,8 @@ generated: true
 
 # Şirketler
 
-GTA V ve GTA Online’daki şirketler ve işletmeler: bankalar, mağazalar, restoranlar, medya… Ürün ve araç markaları [Markalar](../brands/index.md) bölümünde. 605 işletme.
+GTA V ve GTA Online’ın şirketleri ve işletmeleri, türe göre. Her kart logoyu, işletme türünü, oyunları, yerleri ve biliniyorsa parodisi yapılan gerçek şirketi ve borsa kodunu verir. Ürün markaları [Markalar](../brands/index.md) bölümündedir. 605 işletme.
 
-## Bankalar, finans ve sigorta (21)
+{% include cards.html items=page.cards %}
 
-<ul class="dd-cols">
-<li><a href="https://gta.fandom.com/wiki/Augury_Insurance">Augury Insurance</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bank_of_Liberty_(HD_Universe)">Bank of Liberty</a></li>
-<li><a href="https://gta.fandom.com/wiki/BAWSAQ">BAWSAQ</a></li>
-<li><a href="https://gta.fandom.com/wiki/Blaine_County_Savings_Bank">Blaine County Savings Bank</a></li>
-<li><a href="https://gta.fandom.com/wiki/Echo_Rock_Insurance_&_Financial_Services">Echo Rock Insurance &amp; Financial Services</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fleeca">Fleeca</a></li>
-<li><a href="https://gta.fandom.com/wiki/HighLife">HighLife</a></li>
-<li><a href="https://gta.fandom.com/wiki/International_Online_Unlimited">International Online Unlimited</a></li>
-<li><a href="https://gta.fandom.com/wiki/Kayton">Kayton</a></li>
-<li><a href="https://gta.fandom.com/wiki/Limit">Limit</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lombank">Lombank</a></li>
-<li><a href="https://gta.fandom.com/wiki/Maze_Bank">Maze Bank</a></li>
-<li><a href="https://gta.fandom.com/wiki/Minotaur_Finance">Minotaur Finance</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mors_Mutual_Insurance">Mors Mutual Insurance</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pacific_Standard_Public_Deposit_Bank">Pacific Standard Public Deposit Bank</a></li>
-<li><a href="https://gta.fandom.com/wiki/Penris">Penris</a></li>
-<li><a href="https://gta.fandom.com/wiki/Schlongberg_Sachs">Schlongberg Sachs</a></li>
-<li><a href="https://gta.fandom.com/wiki/Shark_(company)">Shark</a></li>
-<li><a href="https://gta.fandom.com/wiki/T&X_Accountancy">T&amp;X Accountancy</a></li>
-<li><a href="https://gta.fandom.com/wiki/Total_Bankers">Total Bankers</a></li>
-<li><a href="https://gta.fandom.com/wiki/Union_Depository">Union Depository</a></li>
-</ul>
-
-## Medya ve eğlence (50)
-
-<ul class="dd-cols">
-<li><a href="https://gta.fandom.com/wiki/&Action">&amp;Action</a></li>
-<li><a href="https://gta.fandom.com/wiki/AKAN_Records">AKAN Records</a></li>
-<li><a href="https://gta.fandom.com/wiki/Badger">Badger</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bleeter">Bleeter</a></li>
-<li><a href="https://gta.fandom.com/wiki/Brains_Quarterly">Brains Quarterly</a></li>
-<li><a href="https://gta.fandom.com/wiki/Canyon_Entertainment">Canyon Entertainment</a></li>
-<li><a href="https://gta.fandom.com/wiki/Climatic_Candid_Channel">Climatic Candid Channel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Conglomerated_National_Television">Conglomerated National Television</a></li>
-<li><a href="https://gta.fandom.com/wiki/Daily_Globe">Daily Globe</a></li>
-<li><a href="https://gta.fandom.com/wiki/Daily_Rag">Daily Rag</a></li>
-<li><a href="https://gta.fandom.com/wiki/Designer_Slave">Designer Slave</a></li>
-<li><a href="https://gta.fandom.com/wiki/Detox_With_Fabien">Detox With Fabien</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dreyfuss_Productions">Dreyfuss Productions</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dynasty_8">Dynasty 8</a></li>
-<li><a href="https://gta.fandom.com/wiki/Eyefind.info">Eyefind.info</a></li>
-<li><a href="https://gta.fandom.com/wiki/Forin_&_Moodie_Collection">Forin &amp; Moodie Collection</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fred's_Pictures">Fred's Pictures</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ladygarden">Ladygarden</a></li>
-<li><a href="https://gta.fandom.com/wiki/Las_Mentiras">Las Mentiras</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lenny_Avery_Realty">Lenny Avery Realty</a></li>
-<li><a href="https://gta.fandom.com/wiki/Liberty_Tree_(HD_Universe)">Liberty Tree</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lifeinvader">Lifeinvader</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Meteor">Los Santos Meteor</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Shepherd">Los Santos Shepherd</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lowenstein_Pictures">Lowenstein Pictures</a></li>
-<li><a href="https://gta.fandom.com/wiki/LS_Quik">LS Quik</a></li>
-<li><a href="https://gta.fandom.com/wiki/LS24">LS24</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ludendorff_Weekly">Ludendorff Weekly</a></li>
-<li><a href="https://gta.fandom.com/wiki/MeTV">MeTV</a></li>
-<li><a href="https://gta.fandom.com/wiki/Misfire_Games">Misfire Games</a></li>
-<li><a href="https://gta.fandom.com/wiki/Monomania">Monomania</a></li>
-<li><a href="https://gta.fandom.com/wiki/Number_2_Comics">Number 2 Comics</a></li>
-<li><a href="https://gta.fandom.com/wiki/Partial_Pictures_(HD_Universe)">Partial Pictures</a></li>
-<li><a href="https://gta.fandom.com/wiki/Prattle">Prattle</a></li>
-<li><a href="https://gta.fandom.com/wiki/PSYCHe">PSYCHe</a></li>
-<li><a href="https://gta.fandom.com/wiki/Publiclibertyonline.com">Publiclibertyonline.com</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pussycat">Pussycat</a></li>
-<li><a href="https://gta.fandom.com/wiki/Richards_Majestic_Productions">Richards Majestic Productions</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ringo_Fire_Productions">Ringo Fire Productions</a></li>
-<li><a href="https://gta.fandom.com/wiki/Shrink_Monthly">Shrink Monthly</a></li>
-<li><a href="https://gta.fandom.com/wiki/Talkin'_Balls!">Talkin' Balls!</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Reality_Mill">The Reality Mill</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Senora_Beacon">The Senora Beacon</a></li>
-<li><a href="https://gta.fandom.com/wiki/Tinkle">Tinkle</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vice_City_Sentinel">Vice City Sentinel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Weazel">Weazel</a></li>
-<li><a href="https://gta.fandom.com/wiki/West_Coast_Classics_Magazine">West Coast Classics Magazine</a></li>
-<li><a href="https://gta.fandom.com/wiki/Whiz">Whiz</a></li>
-<li><a href="https://gta.fandom.com/wiki/WNKA_International_Newspaper">WNKA International Newspaper</a></li>
-<li><a href="https://gta.fandom.com/wiki/Wrist_Action">Wrist Action</a></li>
-</ul>
-
-## Restoranlar ve gıda (51)
-
-<ul class="dd-cols">
-<li><a href="https://gta.fandom.com/wiki/Al_Dente's">Al Dente's</a></li>
-<li><a href="https://gta.fandom.com/wiki/Attack-a-Taco">Attack-a-Taco</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bean_Machine">Bean Machine</a></li>
-<li><a href="https://gta.fandom.com/wiki/Beefy_Bill's_Burger_Bar">Beefy Bill's Burger Bar</a></li>
-<li><a href="https://gta.fandom.com/wiki/Belly-Up_Fish_&_Seafood_Processing_Plant">Belly-Up Fish &amp; Seafood Processing Plant</a></li>
-<li><a href="https://gta.fandom.com/wiki/Biglogs_Corp.">Biglogs Corp.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bishop's_Chicken">Bishop's Chicken</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bite!">Bite!</a></li>
-<li><a href="https://gta.fandom.com/wiki/Burger_Shot_(HD_Universe)">Burger Shot</a></li>
-<li><a href="https://gta.fandom.com/wiki/Caf%C3%A9_Redemption">Café Redemption</a></li>
-<li><a href="https://gta.fandom.com/wiki/Cheap_Shot_Coffee">Cheap Shot Coffee</a></li>
-<li><a href="https://gta.fandom.com/wiki/Chihuahua_Hotdogs">Chihuahua Hotdogs</a></li>
-<li><a href="https://gta.fandom.com/wiki/Clappers">Clappers</a></li>
-<li><a href="https://gta.fandom.com/wiki/Cluckin'_Bell_(HD_Universe)">Cluckin' Bell</a></li>
-<li><a href="https://gta.fandom.com/wiki/Cool_Beans">Cool Beans</a></li>
-<li><a href="https://gta.fandom.com/wiki/Crucial_Fix">Crucial Fix</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dickies_Bagels">Dickies Bagels</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ground_&_Pound_Caf%C3%A9">Ground &amp; Pound Café</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gyro_Day_Hot_Food">Gyro Day Hot Food</a></li>
-<li><a href="https://gta.fandom.com/wiki/Haute">Haute</a></li>
-<li><a href="https://gta.fandom.com/wiki/Hearty_Taco">Hearty Taco</a></li>
-<li><a href="https://gta.fandom.com/wiki/Horny's_Burgers">Horny's Burgers</a></li>
-<li><a href="https://gta.fandom.com/wiki/La_Vaca_Loca">La Vaca Loca</a></li>
-<li><a href="https://gta.fandom.com/wiki/Larrys_Lean_Pork">Larrys Lean Pork</a></li>
-<li><a href="https://gta.fandom.com/wiki/Les_Bianco">Les Bianco</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lettuce_Be">Lettuce Be</a></li>
-<li><a href="https://gta.fandom.com/wiki/Limey's_Juice_and_Smoothies">Limey's Juice and Smoothies</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lucky_Plucker">Lucky Plucker</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mom's_Famous_Tacos">Mom's Famous Tacos</a></li>
-<li><a href="https://gta.fandom.com/wiki/Nature_Foods">Nature Foods</a></li>
-<li><a href="https://gta.fandom.com/wiki/No.1_(business)">No.1</a></li>
-<li><a href="https://gta.fandom.com/wiki/Noodle_Exchange">Noodle Exchange</a></li>
-<li><a href="https://gta.fandom.com/wiki/Out_of_Towners">Out of Towners</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pizza_This...">Pizza This...</a></li>
-<li><a href="https://gta.fandom.com/wiki/Premium">Premium</a></li>
-<li><a href="https://gta.fandom.com/wiki/Raven_Slaughterhouse">Raven Slaughterhouse</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ring_of_Fire_Chili_House">Ring of Fire Chili House</a></li>
-<li><a href="https://gta.fandom.com/wiki/Rusty_Brown's_Ring_Donuts_(HD_Universe)">Rusty Brown's Ring Donuts</a></li>
-<li><a href="https://gta.fandom.com/wiki/S._Ho_Korean_Noodle_House">S. Ho Korean Noodle House</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sharkies_Bites">Sharkies Bites</a></li>
-<li><a href="https://gta.fandom.com/wiki/Taco_Bomb">Taco Bomb</a></li>
-<li><a href="https://gta.fandom.com/wiki/Taco_Libre">Taco Libre</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Fish_Net">The Fish Net</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Pickle_Co">The Pickle Co</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Sundae_Post">The Sundae Post</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Taco_Farmer">The Taco Farmer</a></li>
-<li><a href="https://gta.fandom.com/wiki/%C3%9Cder_Milk%C3%A9n">Üder Milkén</a></li>
-<li><a href="https://gta.fandom.com/wiki/Up-n-Atom_Burger">Up-n-Atom Burger</a></li>
-<li><a href="https://gta.fandom.com/wiki/Viendemorte">Viendemorte</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Bar_&_Grill">Vinewood Bar &amp; Grill</a></li>
-<li><a href="https://gta.fandom.com/wiki/Wigwam_Burger">Wigwam Burger</a></li>
-</ul>
-
-## Mağazalar ve bayiler (176)
-
-<ul class="dd-cols">
-<li><a href="https://gta.fandom.com/wiki/Aiongold">Aiongold</a></li>
-<li><a href="https://gta.fandom.com/wiki/Alamo_Fruit_Market">Alamo Fruit Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/Alamo_Tattoo_Studio">Alamo Tattoo Studio</a></li>
-<li><a href="https://gta.fandom.com/wiki/Alphabetz">Alphabetz</a></li>
-<li><a href="https://gta.fandom.com/wiki/Animal_Ark">Animal Ark</a></li>
-<li><a href="https://gta.fandom.com/wiki/Aunt_Tammy's">Aunt Tammy's</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bay_Hardware">Bay Hardware</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bay_Side_Drugs">Bay Side Drugs</a></li>
-<li><a href="https://gta.fandom.com/wiki/Beach_Combover_Barber">Beach Combover Barber</a></li>
-<li><a href="https://gta.fandom.com/wiki/Belinda_Mays_Beauty_Salon">Belinda Mays Beauty Salon</a></li>
-<li><a href="https://gta.fandom.com/wiki/Benefactor-Gallivanter_Dealership">Benefactor-Gallivanter Dealership</a></li>
-<li><a href="https://gta.fandom.com/wiki/Betta_Life_Pharmacy">Betta Life Pharmacy</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bikini_Universe">Bikini Universe</a></li>
-<li><a href="https://gta.fandom.com/wiki/Binco_(HD_Universe)">Binco</a></li>
-<li><a href="https://gta.fandom.com/wiki/Blazing_Tattoo">Blazing Tattoo</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bob_Mul%C3%A9t">Bob Mulét</a></li>
-<li><a href="https://gta.fandom.com/wiki/Brawls">Brawls</a></li>
-<li><a href="https://gta.fandom.com/wiki/Carson's_Salon_Supplies">Carson's Salon Supplies</a></li>
-<li><a href="https://gta.fandom.com/wiki/Cart-L">Cart-L</a></li>
-<li><a href="https://gta.fandom.com/wiki/Cent_Carpet">Cent Carpet</a></li>
-<li><a href="https://gta.fandom.com/wiki/Checkout!">Checkout!</a></li>
-<li><a href="https://gta.fandom.com/wiki/Click_Lovers">Click Lovers</a></li>
-<li><a href="https://gta.fandom.com/wiki/Crafted_Jewelery">Crafted Jewelery</a></li>
-<li><a href="https://gta.fandom.com/wiki/Crazee_Fashion">Crazee Fashion</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dandies">Dandies</a></li>
-<li><a href="https://gta.fandom.com/wiki/Davis_Hardware">Davis Hardware</a></li>
-<li><a href="https://gta.fandom.com/wiki/Davis_Mega_Mall">Davis Mega Mall</a></li>
-<li><a href="https://gta.fandom.com/wiki/Deals_&_Dollars">Deals &amp; Dollars</a></li>
-<li><a href="https://gta.fandom.com/wiki/Didier_Sachs_(HD_Universe)">Didier Sachs</a></li>
-<li><a href="https://gta.fandom.com/wiki/Digital_Den">Digital Den</a></li>
-<li><a href="https://gta.fandom.com/wiki/Discount_Jewels">Discount Jewels</a></li>
-<li><a href="https://gta.fandom.com/wiki/Discount_Kitchen_Supplies">Discount Kitchen Supplies</a></li>
-<li><a href="https://gta.fandom.com/wiki/Discount_Store">Discount Store</a></li>
-<li><a href="https://gta.fandom.com/wiki/DockTease">DockTease</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dollar_Pills">Dollar Pills</a></li>
-<li><a href="https://gta.fandom.com/wiki/Don's_Country_Store">Don's Country Store</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dunebug_Sounds">Dunebug Sounds</a></li>
-<li><a href="https://gta.fandom.com/wiki/East_Side_Wigs">East Side Wigs</a></li>
-<li><a href="https://gta.fandom.com/wiki/Eclipse_Laundry">Eclipse Laundry</a></li>
-<li><a href="https://gta.fandom.com/wiki/Eclipse_Pharmacy">Eclipse Pharmacy</a></li>
-<li><a href="https://gta.fandom.com/wiki/Elit%C3%A1s_Travel">Elitás Travel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ellen's_Liquor_Lover">Ellen's Liquor Lover</a></li>
-<li><a href="https://gta.fandom.com/wiki/Evil_Eddie_Tattoos">Evil Eddie Tattoos</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fabric,_Lace,_Cloth">Fabric, Lace, Cloth</a></li>
-<li><a href="https://gta.fandom.com/wiki/Family_Pharmacy">Family Pharmacy</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fashion_Star">Fashion Star</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fashion_Vinewood">Fashion Vinewood</a></li>
-<li><a href="https://gta.fandom.com/wiki/Feed_Store">Feed Store</a></li>
-<li><a href="https://gta.fandom.com/wiki/Flickers_Comics">Flickers Comics</a></li>
-<li><a href="https://gta.fandom.com/wiki/Floor_Skin">Floor Skin</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fruit_of_the_Vine">Fruit of the Vine</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gabriela's_Market">Gabriela's Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/Garbs">Garbs</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gaulle">Gaulle</a></li>
-<li><a href="https://gta.fandom.com/wiki/Get_Aweigh">Get Aweigh</a></li>
-<li><a href="https://gta.fandom.com/wiki/Get_Shirty">Get Shirty</a></li>
-<li><a href="https://gta.fandom.com/wiki/Glitterati">Glitterati</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gloria's_Fashion_Boutique">Gloria's Fashion Boutique</a></li>
-<li><a href="https://gta.fandom.com/wiki/Good_Aids_Pharmacy">Good Aids Pharmacy</a></li>
-<li><a href="https://gta.fandom.com/wiki/Great_Big_Tats">Great Big Tats</a></li>
-<li><a href="https://gta.fandom.com/wiki/Guido_Zenitalia">Guido Zenitalia</a></li>
-<li><a href="https://gta.fandom.com/wiki/Hair_and_Nail_Studio">Hair and Nail Studio</a></li>
-<li><a href="https://gta.fandom.com/wiki/Hair_on_Hawick">Hair on Hawick</a></li>
-<li><a href="https://gta.fandom.com/wiki/Hardcore_Comic_Store">Hardcore Comic Store</a></li>
-<li><a href="https://gta.fandom.com/wiki/Harsh_Souls">Harsh Souls</a></li>
-<li><a href="https://gta.fandom.com/wiki/Henna_Tattoos">Henna Tattoos</a></li>
-<li><a href="https://gta.fandom.com/wiki/Herr_Kutz_Barber">Herr Kutz Barber</a></li>
-<li><a href="https://gta.fandom.com/wiki/High_and_Dry">High and Dry</a></li>
-<li><a href="https://gta.fandom.com/wiki/Hippy_Feet">Hippy Feet</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ink_Inc.">Ink Inc.</a></li>
-<li><a href="https://gta.fandom.com/wiki/J's_T-Shirts">J's T-Shirts</a></li>
-<li><a href="https://gta.fandom.com/wiki/Jane's_Unique_Boutique">Jane's Unique Boutique</a></li>
-<li><a href="https://gta.fandom.com/wiki/Jonny_Tung">Jonny Tung</a></li>
-<li><a href="https://gta.fandom.com/wiki/Krapea">Krapea</a></li>
-<li><a href="https://gta.fandom.com/wiki/Kronos_(HD_Universe)">Kronos</a></li>
-<li><a href="https://gta.fandom.com/wiki/L.S._Gentstyle">L.S. Gentstyle</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lace_In_The_Sun">Lace In The Sun</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lace_of_Diamonds">Lace of Diamonds</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lady_n'_Boy_Hair_Salon">Lady n' Boy Hair Salon</a></li>
-<li><a href="https://gta.fandom.com/wiki/Larry's_RV_Sales">Larry's RV Sales</a></li>
-<li><a href="https://gta.fandom.com/wiki/L%C3%A2rss_&_Elb%C3%B6">Lârss &amp; Elbö</a></li>
-<li><a href="https://gta.fandom.com/wiki/Legendary_Motorsport">Legendary Motorsport</a></li>
-<li><a href="https://gta.fandom.com/wiki/Leopolds">Leopolds</a></li>
-<li><a href="https://gta.fandom.com/wiki/Leroy's_Electricals">Leroy's Electricals</a></li>
-<li><a href="https://gta.fandom.com/wiki/Liquor_Deli">Liquor Deli</a></li>
-<li><a href="https://gta.fandom.com/wiki/Liquor_Hole">Liquor Hole</a></li>
-<li><a href="https://gta.fandom.com/wiki/Liquor_Jr._Market">Liquor Jr. Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/Liquor_Market">Liquor Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/Liquor.deli">Liquor.deli</a></li>
-<li><a href="https://gta.fandom.com/wiki/Little_Gems_Jewelry">Little Gems Jewelry</a></li>
-<li><a href="https://gta.fandom.com/wiki/Longpig_Mini_Market">Longpig Mini Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Office_Supply_Co.">Los Santos Office Supply Co.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Style">Los Santos Style</a></li>
-<li><a href="https://gta.fandom.com/wiki/Luxury_Autos">Luxury Autos</a></li>
-<li><a href="https://gta.fandom.com/wiki/Maracas">Maracas</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mattress_of_Fact">Mattress of Fact</a></li>
-<li><a href="https://gta.fandom.com/wiki/Millars_Boat_Shop">Millars Boat Shop</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mini_Retro">Mini Retro</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mr._Gibson's_Wandlust">Mr. Gibson's Wandlust</a></li>
-<li><a href="https://gta.fandom.com/wiki/Nail_Bar_&_Spa">Nail Bar &amp; Spa</a></li>
-<li><a href="https://gta.fandom.com/wiki/Nails_(GTA_V)">Nails</a></li>
-<li><a href="https://gta.fandom.com/wiki/New_Do_Barber_Shop">New Do Barber Shop</a></li>
-<li><a href="https://gta.fandom.com/wiki/O'Deas_Pharmacy">O'Deas Pharmacy</a></li>
-<li><a href="https://gta.fandom.com/wiki/O'Sheas_Barbers_Shop">O'Sheas Barbers Shop</a></li>
-<li><a href="https://gta.fandom.com/wiki/Paleto_Tattoo">Paleto Tattoo</a></li>
-<li><a href="https://gta.fandom.com/wiki/Paper_Clips">Paper Clips</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pawn_&_Jewelry">Pawn &amp; Jewelry</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pedal_and_Metal_Cycles">Pedal and Metal Cycles</a></li>
-<li><a href="https://gta.fandom.com/wiki/Period_Rags">Period Rags</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pfister_Design">Pfister Design</a></li>
-<li><a href="https://gta.fandom.com/wiki/Piercings">Piercings</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pill-Pharm">Pill-Pharm</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pipe_Down">Pipe Down</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pirate_Music">Pirate Music</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ponsonbys">Ponsonbys</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pop's_Pills">Pop's Pills</a></li>
-<li><a href="https://gta.fandom.com/wiki/Premium_Deluxe_Motorsport">Premium Deluxe Motorsport</a></li>
-<li><a href="https://gta.fandom.com/wiki/ProLaps_(HD_Universe)">ProLaps</a></li>
-<li><a href="https://gta.fandom.com/wiki/Quincy_Biro">Quincy Biro</a></li>
-<li><a href="https://gta.fandom.com/wiki/Radge">Radge</a></li>
-<li><a href="https://gta.fandom.com/wiki/Rametin">Rametin</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ray's_Electronics">Ray's Electronics</a></li>
-<li><a href="https://gta.fandom.com/wiki/Rob's_Liquor">Rob's Liquor</a></li>
-<li><a href="https://gta.fandom.com/wiki/Save-A-Cent">Save-A-Cent</a></li>
-<li><a href="https://gta.fandom.com/wiki/Seagrass_Herbals">Seagrass Herbals</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sebastian_Dix">Sebastian Dix</a></li>
-<li><a href="https://gta.fandom.com/wiki/Shadey_Petes_Sunglasses">Shadey Petes Sunglasses</a></li>
-<li><a href="https://gta.fandom.com/wiki/Shatner_Shoes">Shatner Shoes</a></li>
-<li><a href="https://gta.fandom.com/wiki/She_Nails_Surprise_Facial">She Nails Surprise Facial</a></li>
-<li><a href="https://gta.fandom.com/wiki/Shore_Feet_Shoes">Shore Feet Shoes</a></li>
-<li><a href="https://gta.fandom.com/wiki/Simmet_Ally's_Upholstery_&_Drapery_Fabrics">Simmet Ally's Upholstery &amp; Drapery Fabrics</a></li>
-<li><a href="https://gta.fandom.com/wiki/Smoke_on_the_Water">Smoke on the Water</a></li>
-<li><a href="https://gta.fandom.com/wiki/SND._Textiles">SND. Textiles</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sneaky_Footwear">Sneaky Footwear</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sound_Sanctuary,_Ind.">Sound Sanctuary, Ind.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Southern_San_Andreas_Super_Autos">Southern San Andreas Super Autos</a></li>
-<li><a href="https://gta.fandom.com/wiki/Specs_Pest">Specs Pest</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sport_And_Beach_Wear">Sport And Beach Wear</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sports_Gear">Sports Gear</a></li>
-<li><a href="https://gta.fandom.com/wiki/Steamboat_Beers">Steamboat Beers</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sub_Urban_(HD_Universe)">Sub Urban</a></li>
-<li><a href="https://gta.fandom.com/wiki/Surface">Surface</a></li>
-<li><a href="https://gta.fandom.com/wiki/T-Shirts_XXS-XXXL">T-Shirts XXS-XXXL</a></li>
-<li><a href="https://gta.fandom.com/wiki/Tattoo_Parlors">Tattoo Parlors</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Beachfront_Market">The Beachfront Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Brewer's_Drop">The Brewer's Drop</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Directors_Cut_Hair_Salon">The Directors Cut Hair Salon</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Grain_of_Truth">The Grain of Truth</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Home_Cheapo">The Home Cheapo</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Paint_Shop">The Paint Shop</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Pink_Palms_Beach_Shop">The Pink Palms Beach Shop</a></li>
-<li><a href="https://gta.fandom.com/wiki/Tidemarks">Tidemarks</a></li>
-<li><a href="https://gta.fandom.com/wiki/Total_Pants">Total Pants</a></li>
-<li><a href="https://gta.fandom.com/wiki/Tracee_Sharan_Liberty_City">Tracee Sharan Liberty City</a></li>
-<li><a href="https://gta.fandom.com/wiki/Trinculo_Clothing">Trinculo Clothing</a></li>
-<li><a href="https://gta.fandom.com/wiki/Tsunami">Tsunami</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vangelico">Vangelico</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vankhov">Vankhov</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vapid_of_Los_Santos">Vapid of Los Santos</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Fashion">Vespucci Fashion</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Shirts">Vespucci Shirts</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Sports">Vespucci Sports</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Sunglasses">Vespucci Sunglasses</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Surfing">Vespucci Surfing</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Tattoo">Vespucci Tattoo</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Video">Vespucci Video</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespuccink">Vespuccink</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Liquor">Vinewood Liquor</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Plaza">Vinewood Plaza</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Records">Vinewood Records</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Wigs">Vinewood Wigs</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinylism">Vinylism</a></li>
-<li><a href="https://gta.fandom.com/wiki/Walk-in_Salon">Walk-in Salon</a></li>
-<li><a href="https://gta.fandom.com/wiki/Wup_et_Dux">Wup et Dux</a></li>
-<li><a href="https://gta.fandom.com/wiki/XYZ_Store">XYZ Store</a></li>
-<li><a href="https://gta.fandom.com/wiki/ZIP_(HD_Universe)">ZIP</a></li>
-</ul>
-
-## Ulaşım, seyahat ve depolama (44)
-
-<ul class="dd-cols">
-<li><a href="https://gta.fandom.com/wiki/Adios_Airlines">Adios Airlines</a></li>
-<li><a href="https://gta.fandom.com/wiki/AGL_Refrigerated_Storage_Inc.">AGL Refrigerated Storage Inc.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Air_Emu">Air Emu</a></li>
-<li><a href="https://gta.fandom.com/wiki/Air_Herler">Air Herler</a></li>
-<li><a href="https://gta.fandom.com/wiki/Alpha_Mail">Alpha Mail</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bike_Rental">Bike Rental</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bilgeco">Bilgeco</a></li>
-<li><a href="https://gta.fandom.com/wiki/Blaine_County_Board_of_Tourism">Blaine County Board of Tourism</a></li>
-<li><a href="https://gta.fandom.com/wiki/Caipira_Airways">Caipira Airways</a></li>
-<li><a href="https://gta.fandom.com/wiki/Carson_Self_Storage">Carson Self Storage</a></li>
-<li><a href="https://gta.fandom.com/wiki/D-Rail">D-Rail</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dashound_(company)">Dashound</a></li>
-<li><a href="https://gta.fandom.com/wiki/Devin_Weston_Jet_Charter">Devin Weston Jet Charter</a></li>
-<li><a href="https://gta.fandom.com/wiki/Downtown_Cab_Co.">Downtown Cab Co.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Escalera_Rent-A-Car">Escalera Rent-A-Car</a></li>
-<li><a href="https://gta.fandom.com/wiki/Escapism_Travel">Escapism Travel</a></li>
-<li><a href="https://gta.fandom.com/wiki/FlyUS">FlyUS</a></li>
-<li><a href="https://gta.fandom.com/wiki/Freight_(company)">Freight</a></li>
-<li><a href="https://gta.fandom.com/wiki/Go_Loco_Railroad">Go Loco Railroad</a></li>
-<li><a href="https://gta.fandom.com/wiki/GoPostal">GoPostal</a></li>
-<li><a href="https://gta.fandom.com/wiki/Higgins_Helitours">Higgins Helitours</a></li>
-<li><a href="https://gta.fandom.com/wiki/Jetsam">Jetsam</a></li>
-<li><a href="https://gta.fandom.com/wiki/JiffiRent">JiffiRent</a></li>
-<li><a href="https://gta.fandom.com/wiki/L.S._Dart">L.S. Dart</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lando">Lando</a></li>
-<li><a href="https://gta.fandom.com/wiki/Lando-Corp">Lando-Corp</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Air">Los Santos Air</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Transit">Los Santos Transit</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mr._Spoke_Bike_Rental">Mr. Spoke Bike Rental</a></li>
-<li><a href="https://gta.fandom.com/wiki/MyFly">MyFly</a></li>
-<li><a href="https://gta.fandom.com/wiki/National_Transfer_&_Storage_Co.">National Transfer &amp; Storage Co.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Olympian_Rentals">Olympian Rentals</a></li>
-<li><a href="https://gta.fandom.com/wiki/Post_OP">Post OP</a></li>
-<li><a href="https://gta.fandom.com/wiki/San_Fierro_Air">San Fierro Air</a></li>
-<li><a href="https://gta.fandom.com/wiki/Santos_Spirit">Santos Spirit</a></li>
-<li><a href="https://gta.fandom.com/wiki/Santos_Steamer">Santos Steamer</a></li>
-<li><a href="https://gta.fandom.com/wiki/Stream_Line">Stream Line</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Secure_Unit">The Secure Unit</a></li>
-<li><a href="https://gta.fandom.com/wiki/Touchdown_Car_Rentals">Touchdown Car Rentals</a></li>
-<li><a href="https://gta.fandom.com/wiki/Union_Flyer">Union Flyer</a></li>
-<li><a href="https://gta.fandom.com/wiki/United_States_Post">United States Post</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Self_Storage">Vinewood Self Storage</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Star_Tours">Vinewood Star Tours</a></li>
-<li><a href="https://gta.fandom.com/wiki/White_Bolt">White Bolt</a></li>
-</ul>
-
-## Enerji, sanayi ve emlak (40)
-
-<ul class="dd-cols">
-<li><a href="https://gta.fandom.com/wiki/24/7_(HD_Universe)">24/7</a></li>
-<li><a href="https://gta.fandom.com/wiki/Amigas">Amigas</a></li>
-<li><a href="https://gta.fandom.com/wiki/Betta_Pharmaceuticals">Betta Pharmaceuticals</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bilkinton_Research">Bilkinton Research</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bristols">Bristols</a></li>
-<li><a href="https://gta.fandom.com/wiki/Del_Perro_Pier_Beach_Maintenance_Department">Del Perro Pier Beach Maintenance Department</a></li>
-<li><a href="https://gta.fandom.com/wiki/Donkey_Punch_Family_Farm">Donkey Punch Family Farm</a></li>
-<li><a href="https://gta.fandom.com/wiki/Even_Architecture_&_Design">Even Architecture &amp; Design</a></li>
-<li><a href="https://gta.fandom.com/wiki/Filling_Stations">Filling Stations</a></li>
-<li><a href="https://gta.fandom.com/wiki/Globe_Earth_Extractions_Limited">Globe Earth Extractions Limited</a></li>
-<li><a href="https://gta.fandom.com/wiki/Globe_Oil">Globe Oil</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gold_Coast_Development">Gold Coast Development</a></li>
-<li><a href="https://gta.fandom.com/wiki/HJ_Silos_Galileo_Park">HJ Silos Galileo Park</a></li>
-<li><a href="https://gta.fandom.com/wiki/Household_Order_Bin_Operations">Household Order Bin Operations</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ike's_Propane">Ike's Propane</a></li>
-<li><a href="https://gta.fandom.com/wiki/Johnsons_Realty">Johnsons Realty</a></li>
-<li><a href="https://gta.fandom.com/wiki/Jonny_Shapiro_Gas_Specialist">Jonny Shapiro Gas Specialist</a></li>
-<li><a href="https://gta.fandom.com/wiki/Josh_Bernstein_Realty">Josh Bernstein Realty</a></li>
-<li><a href="https://gta.fandom.com/wiki/Limited_Gasoline">Limited Gasoline</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Department_of_Green_Power">Los Santos Department of Green Power</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Department_of_Nuclear_Power">Los Santos Department of Nuclear Power</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Department_of_Sanitation">Los Santos Department of Sanitation</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power">Los Santos Department of Water &amp; Power</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Department_of_Wind_Power">Los Santos Department of Wind Power</a></li>
-<li><a href="https://gta.fandom.com/wiki/McGill-Olsen_Construction">McGill-Olsen Construction</a></li>
-<li><a href="https://gta.fandom.com/wiki/Nowinski_Construction_Corporation">Nowinski Construction Corporation</a></li>
-<li><a href="https://gta.fandom.com/wiki/O'Connor_Landscape_Gardening">O'Connor Landscape Gardening</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pharte_Gas">Pharte Gas</a></li>
-<li><a href="https://gta.fandom.com/wiki/Robinson_Real_Estate">Robinson Real Estate</a></li>
-<li><a href="https://gta.fandom.com/wiki/RON">RON</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sandy's_Gas_Station">Sandy's Gas Station</a></li>
-<li><a href="https://gta.fandom.com/wiki/Skiver_Construction_Corporation">Skiver Construction Corporation</a></li>
-<li><a href="https://gta.fandom.com/wiki/STD_Contractors">STD Contractors</a></li>
-<li><a href="https://gta.fandom.com/wiki/Stoner_Cement_Works">Stoner Cement Works</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sunset_Bleach">Sunset Bleach</a></li>
-<li><a href="https://gta.fandom.com/wiki/Terroil">Terroil</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Mighty_Bush">The Mighty Bush</a></li>
-<li><a href="https://gta.fandom.com/wiki/Windsor_Real_Estate">Windsor Real Estate</a></li>
-<li><a href="https://gta.fandom.com/wiki/Wolfs_International_Realty">Wolfs International Realty</a></li>
-<li><a href="https://gta.fandom.com/wiki/Xero">Xero</a></li>
-</ul>
-
-## Hizmetler (25)
-
-<ul class="dd-cols">
-<li><a href="https://gta.fandom.com/wiki/Beeker's_Garage">Beeker's Garage</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bobcat_Security">Bobcat Security</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bugstars">Bugstars</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bullhead">Bullhead</a></li>
-<li><a href="https://gta.fandom.com/wiki/Car_Scrapyard">Car Scrapyard</a></li>
-<li><a href="https://gta.fandom.com/wiki/Car_Tune_Network">Car Tune Network</a></li>
-<li><a href="https://gta.fandom.com/wiki/County_of_Los_Santos_Department_of_Coroner">County of Los Santos Department of Coroner</a></li>
-<li><a href="https://gta.fandom.com/wiki/Feist_&_Welch_LLP">Feist &amp; Welch LLP</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gruppe_Sechs_(HD_Universe)">Gruppe Sechs</a></li>
-<li><a href="https://gta.fandom.com/wiki/Hammerstein_&_Faust">Hammerstein &amp; Faust</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Department_of_Consumer_Affairs">Los Santos Department of Consumer Affairs</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Medical_Center">Los Santos Medical Center</a></li>
-<li><a href="https://gta.fandom.com/wiki/LS_Tourist_Board">LS Tourist Board</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mission_Row_San_Andreas">Mission Row San Andreas</a></li>
-<li><a href="https://gta.fandom.com/wiki/Muscle_Gymnasium">Muscle Gymnasium</a></li>
-<li><a href="https://gta.fandom.com/wiki/Muscle_Sands_Gym">Muscle Sands Gym</a></li>
-<li><a href="https://gta.fandom.com/wiki/No_Marks_Cleaners">No Marks Cleaners</a></li>
-<li><a href="https://gta.fandom.com/wiki/Panache_Laundering">Panache Laundering</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pump_&_Run_Gymnasium">Pump &amp; Run Gymnasium</a></li>
-<li><a href="https://gta.fandom.com/wiki/Red's_Machine_Supplies">Red's Machine Supplies</a></li>
-<li><a href="https://gta.fandom.com/wiki/Rogers_Salvage_&_Scrap">Rogers Salvage &amp; Scrap</a></li>
-<li><a href="https://gta.fandom.com/wiki/San_Andreas_Parking_Counsel">San Andreas Parking Counsel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sheet_Yourself_Laundromat">Sheet Yourself Laundromat</a></li>
-<li><a href="https://gta.fandom.com/wiki/Slaughter,_Slaughter_&_Slaughter">Slaughter, Slaughter &amp; Slaughter</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Los_Santos_State_Gas_Company">The Los Santos State Gas Company</a></li>
-</ul>
-
-## Oteller, gece hayatı ve eğlence (35)
-
-<ul class="dd-cols">
-<li><a href="https://gta.fandom.com/wiki/Alesandro_Hotel">Alesandro Hotel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Astro_Theaters">Astro Theaters</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bahama_Mamas">Bahama Mamas</a></li>
-<li><a href="https://gta.fandom.com/wiki/Banner_Hotel_&_Spa">Banner Hotel &amp; Spa</a></li>
-<li><a href="https://gta.fandom.com/wiki/Blarneys_World_of_Awesome">Blarneys World of Awesome</a></li>
-<li><a href="https://gta.fandom.com/wiki/Derelict_Motel">Derelict Motel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dionysia_Theatre">Dionysia Theatre</a></li>
-<li><a href="https://gta.fandom.com/wiki/Full_Moon_Film_Theater">Full Moon Film Theater</a></li>
-<li><a href="https://gta.fandom.com/wiki/Hookah_Palace">Hookah Palace</a></li>
-<li><a href="https://gta.fandom.com/wiki/Hornbills">Hornbills</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Golf_Club">Los Santos Golf Club</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Theatre">Los Santos Theatre</a></li>
-<li><a href="https://gta.fandom.com/wiki/Opium_Nights">Opium Nights</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pacific_Bluffs_Country_Club">Pacific Bluffs Country Club</a></li>
-<li><a href="https://gta.fandom.com/wiki/Perrera_Beach_Motel">Perrera Beach Motel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pole_Position_Adult_Lounge">Pole Position Adult Lounge</a></li>
-<li><a href="https://gta.fandom.com/wiki/Society">Society</a></li>
-<li><a href="https://gta.fandom.com/wiki/Stargaze">Stargaze</a></li>
-<li><a href="https://gta.fandom.com/wiki/Strip_Club">Strip Club</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Celtica_Hotel">The Celtica Hotel</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Dungeon_Crawler">The Dungeon Crawler</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Emissary">The Emissary</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Generic_Hotel">The Generic Hotel</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Pink_Cage_Motel">The Pink Cage Motel</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Vault">The Vault</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vanilla_Unicorn">Vanilla Unicorn</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Beach_Hotel">Vespucci Beach Hotel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Hotel">Vespucci Hotel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Fannypackers_Hostel_&_Motel">Vinewood Fannypackers Hostel &amp; Motel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Wax_Haven">Vinewood Wax Haven</a></li>
-<li><a href="https://gta.fandom.com/wiki/Von_Crastenburg_Hotel">Von Crastenburg Hotel</a></li>
-<li><a href="https://gta.fandom.com/wiki/Weazel_Morningwood">Weazel Morningwood</a></li>
-<li><a href="https://gta.fandom.com/wiki/Whirligig_Theater">Whirligig Theater</a></li>
-<li><a href="https://gta.fandom.com/wiki/World_Independent_Film_Awards">World Independent Film Awards</a></li>
-<li><a href="https://gta.fandom.com/wiki/Yucca_Motel">Yucca Motel</a></li>
-</ul>
-
-## Diğer işletmeler (163)
-
-<ul class="dd-cols">
-<li><a href="https://gta.fandom.com/wiki/Acorns_Into_Oaks">Acorns Into Oaks</a></li>
-<li><a href="https://gta.fandom.com/wiki/All_Swell">All Swell</a></li>
-<li><a href="https://gta.fandom.com/wiki/Appropriate_Associates">Appropriate Associates</a></li>
-<li><a href="https://gta.fandom.com/wiki/Auto_Repair_Shop">Auto Repair Shop</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bad_Day_Goods">Bad Day Goods</a></li>
-<li><a href="https://gta.fandom.com/wiki/Barbone">Barbone</a></li>
-<li><a href="https://gta.fandom.com/wiki/Beach_Toys">Beach Toys</a></li>
-<li><a href="https://gta.fandom.com/wiki/Beachwalk_&_Talk">Beachwalk &amp; Talk</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bean_Hardware_Supplies">Bean Hardware Supplies</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bert's_Tool_Supply_Co.">Bert's Tool Supply Co.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Beths_Dog_Grooming">Beths Dog Grooming</a></li>
-<li><a href="https://gta.fandom.com/wiki/Big_Dan_Vision_Optometry">Big Dan Vision Optometry</a></li>
-<li><a href="https://gta.fandom.com/wiki/Big_G_Goods">Big G Goods</a></li>
-<li><a href="https://gta.fandom.com/wiki/Big_O_Fruit_Juice">Big O Fruit Juice</a></li>
-<li><a href="https://gta.fandom.com/wiki/Bill's_Foreclosure_Auctions">Bill's Foreclosure Auctions</a></li>
-<li><a href="https://gta.fandom.com/wiki/Blaine_County_Depot">Blaine County Depot</a></li>
-<li><a href="https://gta.fandom.com/wiki/BraZillions_Lingerie">BraZillions Lingerie</a></li>
-<li><a href="https://gta.fandom.com/wiki/Butch">Butch</a></li>
-<li><a href="https://gta.fandom.com/wiki/Caesars_Auto_Parking">Caesars Auto Parking</a></li>
-<li><a href="https://gta.fandom.com/wiki/Camel_Towing">Camel Towing</a></li>
-<li><a href="https://gta.fandom.com/wiki/Canal_Treats">Canal Treats</a></li>
-<li><a href="https://gta.fandom.com/wiki/Casey's_Highway_Clearance">Casey's Highway Clearance</a></li>
-<li><a href="https://gta.fandom.com/wiki/Celltat_Advertising">Celltat Advertising</a></li>
-<li><a href="https://gta.fandom.com/wiki/Cherry_Pie_Farm">Cherry Pie Farm</a></li>
-<li><a href="https://gta.fandom.com/wiki/City_of_Davis_Public_Library">City of Davis Public Library</a></li>
-<li><a href="https://gta.fandom.com/wiki/City_Paints_Inc.">City Paints Inc.</a></li>
-<li><a href="https://gta.fandom.com/wiki/CJS">CJS</a></li>
-<li><a href="https://gta.fandom.com/wiki/Coast_Cutters">Coast Cutters</a></li>
-<li><a href="https://gta.fandom.com/wiki/Covington">Covington</a></li>
-<li><a href="https://gta.fandom.com/wiki/Crowex">Crowex</a></li>
-<li><a href="https://gta.fandom.com/wiki/Cunning_Stunt_Academy">Cunning Stunt Academy</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dalique">Dalique</a></li>
-<li><a href="https://gta.fandom.com/wiki/Del_Perro_Pier_Food_Market">Del Perro Pier Food Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/Derelict_Auto_Service_Garage">Derelict Auto Service Garage</a></li>
-<li><a href="https://gta.fandom.com/wiki/Devin_Weston_Holdings">Devin Weston Holdings</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dineasoar">Dineasoar</a></li>
-<li><a href="https://gta.fandom.com/wiki/Discount_Beauty_Store">Discount Beauty Store</a></li>
-<li><a href="https://gta.fandom.com/wiki/Dish_Market">Dish Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/DM_Pets">DM Pets</a></li>
-<li><a href="https://gta.fandom.com/wiki/Docherty_Carpentry_Services">Docherty Carpentry Services</a></li>
-<li><a href="https://gta.fandom.com/wiki/Doctor_Kush">Doctor Kush</a></li>
-<li><a href="https://gta.fandom.com/wiki/Doortech">Doortech</a></li>
-<li><a href="https://gta.fandom.com/wiki/Edzell_Foundation_Youth_Center">Edzell Foundation Youth Center</a></li>
-<li><a href="https://gta.fandom.com/wiki/Epic_Spray_Paint">Epic Spray Paint</a></li>
-<li><a href="https://gta.fandom.com/wiki/Eugenics_Incorporated">Eugenics Incorporated</a></li>
-<li><a href="https://gta.fandom.com/wiki/Eyefind_Maps">Eyefind Maps</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fallen_Angels">Fallen Angels</a></li>
-<li><a href="https://gta.fandom.com/wiki/Farmer_Giles">Farmer Giles</a></li>
-<li><a href="https://gta.fandom.com/wiki/Filly">Filly</a></li>
-<li><a href="https://gta.fandom.com/wiki/Frankie's_Service_Center">Frankie's Service Center</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fred's_Store">Fred's Store</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fridgit">Fridgit</a></li>
-<li><a href="https://gta.fandom.com/wiki/Fruit_Machine">Fruit Machine</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gastro_Band">Gastro Band</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gav's_Cash_Exchange">Gav's Cash Exchange</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gem's_Jewelry">Gem's Jewelry</a></li>
-<li><a href="https://gta.fandom.com/wiki/Gifts_At_The_Pier">Gifts At The Pier</a></li>
-<li><a href="https://gta.fandom.com/wiki/Golden_Buns_Bakery">Golden Buns Bakery</a></li>
-<li><a href="https://gta.fandom.com/wiki/GoPostal_Building">GoPostal Building</a></li>
-<li><a href="https://gta.fandom.com/wiki/Grape_Smugglers_Liquor">Grape Smugglers Liquor</a></li>
-<li><a href="https://gta.fandom.com/wiki/Grapeseed_Farmers_Market">Grapeseed Farmers Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/Happy_Shark">Happy Shark</a></li>
-<li><a href="https://gta.fandom.com/wiki/Harmony_Truck_Stop">Harmony Truck Stop</a></li>
-<li><a href="https://gta.fandom.com/wiki/Helga_Kreppsohle">Helga Kreppsohle</a></li>
-<li><a href="https://gta.fandom.com/wiki/Higgins_Helitours_Los_Santos">Higgins Helitours Los Santos</a></li>
-<li><a href="https://gta.fandom.com/wiki/High_Time">High Time</a></li>
-<li><a href="https://gta.fandom.com/wiki/Humane_Labs_and_Research">Humane Labs and Research</a></li>
-<li><a href="https://gta.fandom.com/wiki/Hung_Drawn_&_Quarters">Hung Drawn &amp; Quarters</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ice_Planet_Jewelry">Ice Planet Jewelry</a></li>
-<li><a href="https://gta.fandom.com/wiki/%C3%8Ele_de_Stylo">Île de Stylo</a></li>
-<li><a href="https://gta.fandom.com/wiki/J's_Bonds">J's Bonds</a></li>
-<li><a href="https://gta.fandom.com/wiki/Jean's_Liquor_Store">Jean's Liquor Store</a></li>
-<li><a href="https://gta.fandom.com/wiki/Judith_Mantovani">Judith Mantovani</a></li>
-<li><a href="https://gta.fandom.com/wiki/KOI_Retreat_&_Spa">KOI Retreat &amp; Spa</a></li>
-<li><a href="https://gta.fandom.com/wiki/La_Linterna">La Linterna</a></li>
-<li><a href="https://gta.fandom.com/wiki/Locksmith_(GTA_V)">Locksmith</a></li>
-<li><a href="https://gta.fandom.com/wiki/Los_Santos_Hoard_House">Los Santos Hoard House</a></li>
-<li><a href="https://gta.fandom.com/wiki/LS_Paper_Co">LS Paper Co</a></li>
-<li><a href="https://gta.fandom.com/wiki/LSPD_Auto_Impound">LSPD Auto Impound</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mano_a_Mano">Mano a Mano</a></li>
-<li><a href="https://gta.fandom.com/wiki/Media_Giant">Media Giant</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mile_High_Organics">Mile High Organics</a></li>
-<li><a href="https://gta.fandom.com/wiki/Millar's_Fishery_Co">Millar's Fishery Co</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ming_Ha_Ling">Ming Ha Ling</a></li>
-<li><a href="https://gta.fandom.com/wiki/Morris_&_Sons_Feed_and_Supplies">Morris &amp; Sons Feed and Supplies</a></li>
-<li><a href="https://gta.fandom.com/wiki/Mug_Shots">Mug Shots</a></li>
-<li><a href="https://gta.fandom.com/wiki/Muscle_Peach">Muscle Peach</a></li>
-<li><a href="https://gta.fandom.com/wiki/No_Joker">No Joker</a></li>
-<li><a href="https://gta.fandom.com/wiki/Oldie_But_Goodie_Antiquities">Oldie But Goodie Antiquities</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pacific_Allied_Shipyard">Pacific Allied Shipyard</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pacific_Bait">Pacific Bait</a></li>
-<li><a href="https://gta.fandom.com/wiki/Paleto_Bay_Financial_Services_Inc.">Paleto Bay Financial Services Inc.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Paleto_Pets">Paleto Pets</a></li>
-<li><a href="https://gta.fandom.com/wiki/Papa_Surf">Papa Surf</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pegasus">Pegasus</a></li>
-<li><a href="https://gta.fandom.com/wiki/Pegasus_Concierge">Pegasus Concierge</a></li>
-<li><a href="https://gta.fandom.com/wiki/Percii">Percii</a></li>
-<li><a href="https://gta.fandom.com/wiki/Porn_Crackers">Porn Crackers</a></li>
-<li><a href="https://gta.fandom.com/wiki/Puerto_Del_Sol_Marina">Puerto Del Sol Marina</a></li>
-<li><a href="https://gta.fandom.com/wiki/Queensbury_Boxing_Club">Queensbury Boxing Club</a></li>
-<li><a href="https://gta.fandom.com/wiki/R_L_Hunter_&_Sons">R L Hunter &amp; Sons</a></li>
-<li><a href="https://gta.fandom.com/wiki/R&R_Freight">R&amp;R Freight</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ratatat_Drums">Ratatat Drums</a></li>
-<li><a href="https://gta.fandom.com/wiki/Reflex_Nails">Reflex Nails</a></li>
-<li><a href="https://gta.fandom.com/wiki/ReHabs_of_America">ReHabs of America</a></li>
-<li><a href="https://gta.fandom.com/wiki/Rockford_Hills_Valet_Parking">Rockford Hills Valet Parking</a></li>
-<li><a href="https://gta.fandom.com/wiki/S.F.T._Pawn">S.F.T. Pawn</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sally's_Surf_Shop">Sally's Surf Shop</a></li>
-<li><a href="https://gta.fandom.com/wiki/San_Andreas_Lotto">San Andreas Lotto</a></li>
-<li><a href="https://gta.fandom.com/wiki/Scarper">Scarper</a></li>
-<li><a href="https://gta.fandom.com/wiki/Seaton_Sand's_Automobile_Services">Seaton Sand's Automobile Services</a></li>
-<li><a href="https://gta.fandom.com/wiki/Seaton_Sands_Monster_Trucks_Festival">Seaton Sands Monster Trucks Festival</a></li>
-<li><a href="https://gta.fandom.com/wiki/Shingle_Fish">Shingle Fish</a></li>
-<li><a href="https://gta.fandom.com/wiki/Simmet_Alley">Simmet Alley</a></li>
-<li><a href="https://gta.fandom.com/wiki/Smokers_Emporium">Smokers Emporium</a></li>
-<li><a href="https://gta.fandom.com/wiki/Soak_N_Spoke">Soak N Spoke</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sod_Off">Sod Off</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sonar_Collections_Dock">Sonar Collections Dock</a></li>
-<li><a href="https://gta.fandom.com/wiki/Spannar">Spannar</a></li>
-<li><a href="https://gta.fandom.com/wiki/Spines_Bookshop">Spines Bookshop</a></li>
-<li><a href="https://gta.fandom.com/wiki/Split_Sides">Split Sides</a></li>
-<li><a href="https://gta.fandom.com/wiki/Squeeze_One_Out">Squeeze One Out</a></li>
-<li><a href="https://gta.fandom.com/wiki/Stacey's_Flower_Emporium">Stacey's Flower Emporium</a></li>
-<li><a href="https://gta.fandom.com/wiki/Sud's_Quality_Cleaners">Sud's Quality Cleaners</a></li>
-<li><a href="https://gta.fandom.com/wiki/Supersonic">Supersonic</a></li>
-<li><a href="https://gta.fandom.com/wiki/Swell_Party">Swell Party</a></li>
-<li><a href="https://gta.fandom.com/wiki/Tatas_on_Portola">Tatas on Portola</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Banjo_String">The Banjo String</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Boat_House">The Boat House</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Party_Basket">The Party Basket</a></li>
-<li><a href="https://gta.fandom.com/wiki/The_Well_Hung_Gallery">The Well Hung Gallery</a></li>
-<li><a href="https://gta.fandom.com/wiki/Thor_Toys">Thor Toys</a></li>
-<li><a href="https://gta.fandom.com/wiki/Thorns">Thorns</a></li>
-<li><a href="https://gta.fandom.com/wiki/Toe_Shoes">Toe Shoes</a></li>
-<li><a href="https://gta.fandom.com/wiki/Tool_Shed">Tool Shed</a></li>
-<li><a href="https://gta.fandom.com/wiki/TW@_(HD_Universe)">TW@</a></li>
-<li><a href="https://gta.fandom.com/wiki/Union_Grain_Supply_Inc.">Union Grain Supply Inc.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Ushero_Bros">Ushero Bros</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vendors">Vendors</a></li>
-<li><a href="https://gta.fandom.com/wiki/VesPooches">VesPooches</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Beach_Recreation_Center">Vespucci Beach Recreation Center</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Book_Store">Vespucci Book Store</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Ch'i">Vespucci Ch'i</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Market">Vespucci Market</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vespucci_Skateboarding_Stuff">Vespucci Skateboarding Stuff</a></li>
-<li><a href="https://gta.fandom.com/wiki/Videogeddon">Videogeddon</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Fantasies">Vinewood Fantasies</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_India_Building">Vinewood India Building</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Sole">Vinewood Sole</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vinewood_Video">Vinewood Video</a></li>
-<li><a href="https://gta.fandom.com/wiki/Vitamin_Seaside">Vitamin Seaside</a></li>
-<li><a href="https://gta.fandom.com/wiki/Wags_to_Riches">Wags to Riches</a></li>
-<li><a href="https://gta.fandom.com/wiki/Walker">Walker</a></li>
-<li><a href="https://gta.fandom.com/wiki/Walker_&_Sons_Warehouse">Walker &amp; Sons Warehouse</a></li>
-<li><a href="https://gta.fandom.com/wiki/Wilson_Hatcheries">Wilson Hatcheries</a></li>
-<li><a href="https://gta.fandom.com/wiki/Winfrey_Castiglione">Winfrey Castiglione</a></li>
-<li><a href="https://gta.fandom.com/wiki/With_a_Paddle_White_Water_Activity_Center">With a Paddle White Water Activity Center</a></li>
-<li><a href="https://gta.fandom.com/wiki/Wysiwig">Wysiwig</a></li>
-<li><a href="https://gta.fandom.com/wiki/You_Tool">You Tool</a></li>
-<li><a href="https://gta.fandom.com/wiki/Yum_Fish">Yum Fish</a></li>
-<li><a href="https://gta.fandom.com/wiki/Zalinsky_Supply_&_MFR_Corp.">Zalinsky Supply &amp; MFR Corp.</a></li>
-<li><a href="https://gta.fandom.com/wiki/Zancudo_Treatment_Works">Zancudo Treatment Works</a></li>
-<li><a href="https://gta.fandom.com/wiki/ZiT">ZiT</a></li>
-</ul>
-
-Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi ve her sayfanın tür kategorileri, MediaWiki API ile okundu. Her ad wiki sayfasına bağlanır.
+Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi ve her sayfanın tür kategorileri, MediaWiki API ile okundu. Erişim tarihi: 2026-12-12.

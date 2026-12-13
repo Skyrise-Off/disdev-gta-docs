@@ -17,12 +17,11 @@ generated: true
 Producător american de aeronave: avioane și elicoptere militare, de poliție și utilitare.
 
 <dl class="dd-facts">
-<div><dt>Pagina din wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Western_Company">Western Company</a></span></dd></div>
 <div><dt>Jocuri (wiki)</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Inspirație reală (wiki)</dt><dd><span class="vval">Boeing, Sikorsky</span></dd></div>
 <div><dt>Numele în datele jocului</dt><dd><span class="vval"><code>Western</code></span></dd></div>
 <div><dt>Tipuri de vehicule</dt><dd><span class="vval">avioane</span></dd></div>
-<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:WesternCompany-GTAO-Logo.png">WesternCompany-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><code>WesternCompany-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modele
@@ -41,4 +40,4 @@ Imagini: [documentația FiveM](https://docs.fivem.net/docs/game-references/vehic
 ## Note
 
 - În datele jocului, ambele mărci Western poartă același nume `Western`. Aici avioanele sunt trecute la [Western Company](westerncompany.md), iar restul la [Western Motorcycle Company](western.md). Elicopterele Western din wiki ([Maverick](../catalogue/helicopters.md#maverick), [Cargobob](../catalogue/helicopters.md#cargobob), [Annihilator](../catalogue/helicopters.md#annihilator)…) nu au emblemă în date.
-- Consultat la 2026-12-12.
+- Surse: GTA Wiki ([Western Company](https://gta.fandom.com/wiki/Western_Company)). Consultat la 2026-12-12.

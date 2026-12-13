@@ -19,12 +19,11 @@ generated: true
 Producent skuterów wodnych (linia Seashark).
 
 <dl class="dd-facts">
-<div><dt>Strona na wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></span></dd></div>
 <div><dt>Gry (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Inspiracja z prawdziwego świata (wiki)</dt><dd><span class="vval">Sea-Doo</span></dd></div>
 <div><dt>Nazwa w danych gry</dt><dd><span class="vval"><code>Speedophile</code></span></dd></div>
 <div><dt>Typy pojazdów</dt><dd><span class="vval">łodzie</span></dd></div>
-<div><dt>Logo (strona pliku na wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (strona pliku na wiki)</dt><dd><span class="vval"><code>Speedophile-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modele
@@ -41,4 +40,4 @@ Obrazy: [dokumentacja FiveM](https://docs.fivem.net/docs/game-references/vehicle
 
 ## Uwagi
 
-- Sprawdzono 2026-12-12.
+- Źródła: GTA Wiki ([Speedophile](https://gta.fandom.com/wiki/Speedophile)). Sprawdzono 2026-12-12.

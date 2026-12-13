@@ -17,7 +17,6 @@ generated: true
 Amerikan chopper üreticisi; wiki’ye göre modellerinde hiçbir logo görünmez.
 
 <dl class="dd-facts">
-<div><dt>Wiki sayfası</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></span></dd></div>
 <div><dt>Oyunlar (wiki)</dt><dd><span class="vval">GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</span></dd></div>
 <div><dt>Gerçek dünyadaki ilham kaynağı (wiki)</dt><dd><span class="vval">American IronHorse</span></dd></div>
 <div><dt>Oyun verilerindeki adı</dt><dd><span class="vval">— (bu amblemi taşıyan model yok)</span></dd></div>
@@ -32,4 +31,4 @@ Amerikan chopper üreticisi; wiki’ye göre modellerinde hiçbir logo görünme
 ## Notlar
 
 - Oyun verilerinde bu amblemi taşıyan model yok. Wiki onu şunlarla ilişkilendirir: [Hexer](../catalogue/motorcycles.md#hexer), [Zombie](../catalogue/motorcycles.md#zombiea) ([kategori](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Steel_Horse)).
-- Erişim tarihi: 2026-12-12.
+- Kaynaklar: GTA Wiki ([Steel Horse](https://gta.fandom.com/wiki/Steel_Horse)). Erişim tarihi: 2026-12-12.

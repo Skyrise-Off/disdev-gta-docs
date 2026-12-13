@@ -1,0 +1,37 @@
+---
+title: "Bleeter"
+parent: "Médias et divertissement"
+grand_parent: "Entreprises"
+nav_exclude: true
+permalink: "/fr/gta-v/companies/media/bleeter.html"
+lang: "fr"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Bleeter
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/da/Bleeter-GTAIV-Logo.png/revision/latest?cb=20130722092006" alt="Logo Bleeter" style="--logo-w: 72%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Bleeter-GTAIV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Type</dt><dd><span class="vval">Social Networking</span></dd></div>
+<div><dt>Jeux</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodie de</dt><dd><span class="vval">Twitter</span></dd></div>
+<div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Code boursier</dt><dd><span class="vval"><code>BAWSAQ: BLE</code></span></dd></div>
+<div><dt>Statut</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fichier du logo</dt><dd><span class="vval"><code>Bleeter-GTAIV-Logo.png</code></span></dd></div>
+</dl>
+
+## Lieux
+
+Aucun lieu donné par le wiki.
+
+Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici.
+
+
+
+<small>Sources: GTA Wiki ([Bleeter](https://gta.fandom.com/wiki/Bleeter)). Consulté le 2026-12-12.</small>

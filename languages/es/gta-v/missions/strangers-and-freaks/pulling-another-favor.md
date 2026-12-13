@@ -1,0 +1,40 @@
+---
+title: "Pulling Another Favor"
+parent: "Strangers and Freaks"
+grand_parent: "Misiones"
+nav_order: 148
+nav_exclude: true
+permalink: "/es/gta-v/missions/strangers-and-freaks/pulling-another-favor.html"
+lang: "es"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Pulling Another Favor
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/d3/PullingAnotherFavor-GTAV.jpg/revision/latest?cb=20130926214746" alt="Pulling Another Favor" width="1200" height="675" loading="lazy">
+
+<small>Imagen: [GTA Wiki](https://gta.fandom.com/wiki/File:PullingAnotherFavor-GTAV.jpg) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Serie</dt><dd><span class="vval">Tonya Wiggins</span></dd></div>
+<div><dt>Encargada por</dt><dd><span class="vval">Tonya Wiggins</span></dd></div>
+<div><dt>Personajes</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Strawberry</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../strangers-and-freaks/pulling-favors.html">Pulling Favors</a></span></dd></div>
+<div><dt>Desbloquea</dt><dd><span class="vval"><a href="../strangers-and-freaks/pulling-favors-again.html">Pulling Favors Again</a></span></dd></div>
+<div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logro</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Scripts del juego</dt><dd><span class="vval">scripts de este personaje: <code>tonya1</code>, <code>tonya2</code>, <code>tonya3</code>, <code>tonya4</code>, <code>tonya5</code>, <code>launcher_tonya</code></span></dd></div>
+</dl>
+
+
+## Objetivos de medalla de oro
+
+- **Time**: Complete within 05:30
+- **Unhook Bonus**: Keep the vehicle hooked until delivery
+
+
+<small>Fuentes: GTA Wiki ([Pulling Another Favor](https://gta.fandom.com/wiki/Pulling_Another_Favor)). Consultado el 2026-12-12.</small>

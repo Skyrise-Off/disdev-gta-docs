@@ -1,0 +1,40 @@
+---
+title: "LozSpeed"
+parent: "Peças e tuning"
+grand_parent: "Marcas"
+nav_exclude: true
+permalink: "/pt-br/gta-v/brands/vehicle-parts/lozspeed.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# LozSpeed
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/94/LOZSPEED-Logo-GTAIV.png/revision/latest?cb=20181113142045" alt="Logo LozSpeed" style="--logo-w: 82%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:LOZSPEED-Logo-GTAIV.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tipo</dt><dd><span class="vval">Vehicle modifications</span></dd></div>
+<div><dt>Jogos</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
+<div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Código na bolsa</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Arquivo do logo</dt><dd><span class="vval"><code>LOZSPEED-Logo-GTAIV.png</code></span></dd></div>
+</dl>
+
+## Locais
+
+O wiki não informa nenhum local.
+
+Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui.
+
+## Produtos
+
+- Wheels
+
+
+<small>Fontes: GTA Wiki ([LozSpeed](https://gta.fandom.com/wiki/LozSpeed)). Consultado em 2026-12-12.</small>

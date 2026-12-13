@@ -1,0 +1,37 @@
+---
+title: "Binco"
+parent: "Lojas e concessionárias"
+grand_parent: "Empresas"
+nav_exclude: true
+permalink: "/pt-br/gta-v/companies/shops/binco.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Binco
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/6b/Binco-GTAV-Logo.PNG/revision/latest?cb=20160625115509" alt="Logo Binco" style="--logo-w: 46%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Binco-GTAV-Logo.PNG) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tipo</dt><dd><span class="vval">Clothing store</span></dd></div>
+<div><dt>Jogos</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
+<div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Código na bolsa</dt><dd><span class="vval"><code>BAWSAQ: BIN</code></span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Arquivo do logo</dt><dd><span class="vval"><code>Binco-GTAV-Logo.PNG</code></span></dd></div>
+</dl>
+
+## Locais
+
+- Los Santos, San Andreas
+
+Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui.
+
+
+
+<small>Fontes: GTA Wiki ([Binco (HD Universe)](https://gta.fandom.com/wiki/Binco_%28HD_Universe%29)). Consultado em 2026-12-12.</small>

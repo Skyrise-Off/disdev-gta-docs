@@ -475,39 +475,39 @@ Všechny podrobnosti v jediné tabulce (předloha ze skutečného světa, typy, 
 
 Ve hře nemají žádné řiditelné vozidlo; nemají vlastní stránku.
 
-| Značka | Co říká wiki | Wiki |
-|---|---|---|
-| Ambulate | Elektrické vozíky pro seniory, v GTA IV a GTA V jen zmíněné (rádio, zprávy) | [wiki](https://gta.fandom.com/wiki/Ambulate) |
-| Skiver | Značka z beta verze GTA V, zaměření neznámé | [wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers) |
-| Tri-Cycles | Značka jízdních kol z beta verze GTA V (předloha: Pinarello, De Rosa) | [wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers) |
+| Značka | Co říká wiki |
+|---|---|
+| Ambulate | Elektrické vozíky pro seniory, v GTA IV a GTA V jen zmíněné (rádio, zprávy) |
+| Skiver | Značka z beta verze GTA V, zaměření neznámé |
+| Tri-Cycles | Značka jízdních kol z beta verze GTA V (předloha: Pinarello, De Rosa) |
 
 ## Jiné hry
 
 Značky, které v GTA V a GTA Online nejsou (3D univerzum, GTA IV, GTA VI). Zatím nemají vlastní stránku.
 
-| Značka | Hry (wiki) | Předloha ze skutečného světa (wiki) | Wiki |
-|---|---|---|---|
-| Airgator Airboats | GTA VI | Diamondback Airboats | [wiki](https://gta.fandom.com/wiki/Airgator_Airboats) |
-| American Motors | Vice City Stories | AMC | [wiki](https://gta.fandom.com/wiki/American_Motors) |
-| Asstone | GTA IV (beta, nahrazena značkou [Dewbauchee](dewbauchee.md)) | Aston Martin | [wiki](https://gta.fandom.com/wiki/Asstone) |
-| Brute (3D univerzum) | San Andreas | — | [wiki](https://gta.fandom.com/wiki/Brute_(3D_Universe)) |
-| Crest Kayaks | GTA VI | Crescent Kayaks | [wiki](https://gta.fandom.com/wiki/Crest_Kayaks) |
-| DUDE | Vice City, San Andreas, GTA IV, Episodes from Liberty City | Caterpillar, MAN | [wiki](https://gta.fandom.com/wiki/DUDE) |
-| Domestobot Corp | Vice City Stories (zmíněno) | — | [wiki](https://gta.fandom.com/wiki/Domestobot_Corp) |
-| Fasta | GTA III, Liberty City Stories (vystřiženo) | — | [wiki](https://gta.fandom.com/wiki/Fasta) |
-| Grotti (3D univerzum) | San Andreas | Ferrari | [wiki](https://gta.fandom.com/wiki/Grotti_(3D_Universe)) |
-| Imponte (3D univerzum) | Vice City Stories | Pontiac | [wiki](https://gta.fandom.com/wiki/Imponte_(3D_Universe)) |
-| Kunst | San Andreas (zmíněno) | Mercedes-Benz | [wiki](https://gta.fandom.com/wiki/Kunst) |
-| Liberty Chop Shop | The Lost and Damned | Orange County Choppers | [wiki](https://gta.fandom.com/wiki/Liberty_Chop_Shop) |
-| Lure Predator | GTA VI | Contender Boats | [wiki](https://gta.fandom.com/wiki/Lure_Predator) |
-| Maibatsu Corporation (3D univerzum) | GTA III, Vice City, San Andreas, Liberty City Stories, Vice City Stories | Mitsubishi | [wiki](https://gta.fandom.com/wiki/Maibatsu_Corporation_(3D_Universe)) |
-| NAG | Vice City, San Andreas | Caterpillar | [wiki](https://gta.fandom.com/wiki/NAG) |
-| Nioka | San Andreas (zmíněno) | Mazda | [wiki](https://gta.fandom.com/wiki/Nioka) |
-| Pfister (3D univerzum) | San Andreas (zmíněno) | — | [wiki](https://gta.fandom.com/wiki/Pfister_(3D_Universe)) |
-| Shitsu | San Andreas | Mazda, Suzuki | [wiki](https://gta.fandom.com/wiki/Shitsu) |
-| Sirius | GTA VI | — | [wiki](https://gta.fandom.com/wiki/Sirius) |
-| Nepojmenovaný výrobce inspirovaný Fordem | GTA III, Liberty City Stories | Ford, Chevrolet | [wiki](https://gta.fandom.com/wiki/Unnamed_GTA_III_Ford-inspired_manufacturer) |
-| Willard (3D univerzum) | San Andreas | Buick | [wiki](https://gta.fandom.com/wiki/Willard_(3D_Universe_manufacturer)) |
+| Značka | Hry (wiki) | Předloha ze skutečného světa (wiki) |
+|---|---|---|
+| Airgator Airboats | GTA VI | Diamondback Airboats |
+| American Motors | Vice City Stories | AMC |
+| Asstone | GTA IV (beta, nahrazena značkou [Dewbauchee](dewbauchee.md)) | Aston Martin |
+| Brute (3D univerzum) | San Andreas | — |
+| Crest Kayaks | GTA VI | Crescent Kayaks |
+| DUDE | Vice City, San Andreas, GTA IV, Episodes from Liberty City | Caterpillar, MAN |
+| Domestobot Corp | Vice City Stories (zmíněno) | — |
+| Fasta | GTA III, Liberty City Stories (vystřiženo) | — |
+| Grotti (3D univerzum) | San Andreas | Ferrari |
+| Imponte (3D univerzum) | Vice City Stories | Pontiac |
+| Kunst | San Andreas (zmíněno) | Mercedes-Benz |
+| Liberty Chop Shop | The Lost and Damned | Orange County Choppers |
+| Lure Predator | GTA VI | Contender Boats |
+| Maibatsu Corporation (3D univerzum) | GTA III, Vice City, San Andreas, Liberty City Stories, Vice City Stories | Mitsubishi |
+| NAG | Vice City, San Andreas | Caterpillar |
+| Nioka | San Andreas (zmíněno) | Mazda |
+| Pfister (3D univerzum) | San Andreas (zmíněno) | — |
+| Shitsu | San Andreas | Mazda, Suzuki |
+| Sirius | GTA VI | — |
+| Nepojmenovaný výrobce inspirovaný Fordem | GTA III, Liberty City Stories | Ford, Chevrolet |
+| Willard (3D univerzum) | San Andreas | Buick |
 
 NAG není v kategorii wiki, ale objevuje se na její stránce se seznamem. Značky přítomné v GTA V i ve starších hrách ([Albany](albany.md), [Karin](karin.md)…) jsou v první části.
 

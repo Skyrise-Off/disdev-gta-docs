@@ -17,12 +17,11 @@ generated: true
 Americký výrobce letadel: vojenská, policejní a užitková letadla a vrtulníky.
 
 <dl class="dd-facts">
-<div><dt>Stránka na wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Western_Company">Western Company</a></span></dd></div>
 <div><dt>Hry (wiki)</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Předloha ze skutečného světa (wiki)</dt><dd><span class="vval">Boeing, Sikorsky</span></dd></div>
 <div><dt>Název v herních datech</dt><dd><span class="vval"><code>Western</code></span></dd></div>
 <div><dt>Typy vozidel</dt><dd><span class="vval">letadla</span></dd></div>
-<div><dt>Logo (stránka souboru na wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:WesternCompany-GTAO-Logo.png">WesternCompany-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (stránka souboru na wiki)</dt><dd><span class="vval"><code>WesternCompany-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modely
@@ -41,4 +40,4 @@ Obrázky: [dokumentace FiveM](https://docs.fivem.net/docs/game-references/vehicl
 ## Poznámky
 
 - V herních datech nesou obě značky Western stejný název `Western`. Zde jsou letadla zařazena pod [Western Company](westerncompany.md) a ostatní pod [Western Motorcycle Company](western.md). Vrtulníky Western z wiki ([Maverick](../catalogue/helicopters.md#maverick), [Cargobob](../catalogue/helicopters.md#cargobob), [Annihilator](../catalogue/helicopters.md#annihilator)…) nemají v datech žádný znak.
-- Navštíveno 2026-12-12.
+- Zdroje: GTA Wiki ([Western Company](https://gta.fandom.com/wiki/Western_Company)). Navštíveno 2026-12-12.

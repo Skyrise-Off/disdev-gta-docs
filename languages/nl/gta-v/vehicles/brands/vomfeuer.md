@@ -19,12 +19,11 @@ generated: true
 Oostenrijkse wapenfabrikant; verschijnt in de gamegegevens alleen als voertuigmerk op een militaire aanhanger.
 
 <dl class="dd-facts">
-<div><dt>Wikipagina</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Games (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Echte inspiratie (wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Naam in de gamegegevens</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Voertuigtypes</dt><dd><span class="vval">bedrijfsvoertuigen</span></dd></div>
-<div><dt>Logo (bestandspagina op de wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (bestandspagina op de wiki)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modellen
@@ -40,4 +39,4 @@ Afbeeldingen: [FiveM-documentatie](https://docs.fivem.net/docs/game-references/v
 ## Opmerkingen
 
 - Staat niet in de wikicategorie van voertuigfabrikanten: het is in de eerste plaats een wapenfabrikant, zie [zijn wapens](../../weapons/manufacturers/vom-feuer.md).
-- Geraadpleegd op 2026-12-12.
+- Bronnen: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Geraadpleegd op 2026-12-12.

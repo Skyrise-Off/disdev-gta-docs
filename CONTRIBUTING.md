@@ -1,6 +1,6 @@
-# Contributing to GTA Docs
+# Contributing to GTA Dev Docs
 
-Thanks for helping! GTA Docs is a facts-and-links knowledge base on the GTA universe. Every contribution follows the same few rules.
+Thanks for helping! GTA Dev Docs is a facts-and-links documentation on the GTA games for developers of FiveM scripts and GTA mods. Every contribution follows the same few rules.
 
 ## Ways to help
 
@@ -24,7 +24,7 @@ Most pages are generated. Do not edit a page whose front matter has `generated: 
 | What | Where |
 |---|---|
 | Facts | `tools/build/data/*.json` |
-| Texts per language | `tools/build/i18n/<code>.js`, `tools/build/i18n/cards.js`, `tools/build/i18n/heists/<code>.json` |
+| Texts per language | `tools/build/i18n/<code>.js`, `tools/build/i18n/cards.js`, `tools/build/i18n/sections.js`, `tools/build/i18n/pages.js` (missions, companies, brands, IPLs), `tools/build/i18n/heists/<code>.json` |
 | Page layout | `tools/build/sections/*.js`, shared pieces in `tools/build/lib/` |
 | Styles, theme overrides | `_sass/custom/`, `_includes/` |
 
@@ -48,4 +48,4 @@ By contributing you agree that your contribution is released under [CC0 1.0](LIC
 
 ## Shared look with DisDev Item Images
 
-GTA Docs and [DisDev Item Images](https://github.com/Skyrise-Off/disdev-item-images) share one layout and theme. These files must stay identical in both repositories (copy them over when one changes): `_sass/color_schemes/dd-dark.scss`, `_sass/color_schemes/dd-light.scss`, `assets/css/just-the-docs-dd-dark.scss`, `assets/css/just-the-docs-dd-light.scss`, `_includes/head.html`. In `_sass/custom/custom.scss`, the blocks marked "shared" (tokens, cards, header tools, language menu, footer, back-to-top, lightbox, small screens, link rule) use the same values as Item Images. Both sites save the theme under the same key (`dd-theme`), so the choice follows the visitor from one site to the other.
+GTA Dev Docs and [DisDev Item Images](https://github.com/Skyrise-Off/disdev-item-images) share one layout and theme. These files must stay identical in both repositories (copy them over when one changes): `_sass/color_schemes/dd-dark.scss`, `_sass/color_schemes/dd-light.scss`, `assets/css/just-the-docs-dd-dark.scss`, `assets/css/just-the-docs-dd-light.scss`, `_includes/head.html`. In `_sass/custom/custom.scss`, the blocks marked "shared" (tokens, cards, header tools, language menu, footer, back-to-top, lightbox, small screens, link rule) use the same values as Item Images. Both sites save the theme under the same key (`dd-theme`), so the choice follows the visitor from one site to the other.

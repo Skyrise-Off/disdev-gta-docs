@@ -1,0 +1,39 @@
+---
+title: "Heat"
+parent: "Móda"
+grand_parent: "Značky"
+nav_exclude: true
+permalink: "/cs/gta-v/brands/fashion/heat.html"
+lang: "cs"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Heat
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/4d/Heat-Logo_3.png/revision/latest?cb=20091008134300" alt="Logo Heat" style="--logo-w: 41%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Heat-Logo_3.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Druh</dt><dd><span class="vval">Clothing Company</span></dd></div>
+<div><dt>Hry</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodie na</dt><dd><span class="vval">Adidas, Nike, Puma</span></dd></div>
+<div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Soubor loga</dt><dd><span class="vval"><code>Heat-Logo 3.png</code></span></dd></div>
+</dl>
+
+## Místa
+
+- Alta, Los Santos
+- Del Perro, Los Santos
+- Little Seoul, Los Santos
+
+Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé.
+
+
+
+<small>Zdroje: GTA Wiki ([Heat](https://gta.fandom.com/wiki/Heat)). Navštíveno 2026-12-12.</small>

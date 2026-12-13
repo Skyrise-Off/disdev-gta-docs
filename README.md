@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/images/cards/gta-v.webp" alt="GTA Docs: a knowledge base on the GTA universe" width="100%">
+<img src="assets/images/cards/gta-v.webp" alt="GTA Dev Docs: documentation for FiveM and GTA developers" width="100%">
 
 <br>
 
@@ -23,7 +23,7 @@
 [![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-docs/graphs/contributors)
 [![Visitors](https://hits.sh/github.com/Skyrise-Off/gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/gta-docs/)
 
-**A clean, visual knowledge base on the GTA universe. Facts and links, every source cited.**
+**Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V. Facts and links, every source cited.**
 
 [Website](https://skyrise-off.github.io/gta-docs/) · [What's inside](#whats-inside) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
 
@@ -36,18 +36,18 @@
 
 Browse it on the website: every level is a grid of cards, down to the vehicle or weapon you are looking for.
 
-- **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC, brand and trunk facts (front, rear or no trunk; room to hide a person; `trunk` field of `vehicles.json` for scripts). Every vehicle has its own anchor (`super.html#adder`).
+- **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC, brand and trunk facts (front, rear or no trunk; `trunk` field of `vehicles.json` for scripts). Every vehicle has its own anchor (`super.html#adder`).
 - **Vehicle brands.** 65 brands with logo, real-world inspiration, games and model list, plus the brands of the other GTA games.
 - **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).
 - **Weapon components and tints.** Every weapon has its own page: components by type (component name, hash, other weapons that accept it) and tints with their index.
 - **Heists.** All 22 heists of GTA V story mode and GTA Online, from The Jewel Store Job to The Kortz Center Heist: update, year, setups, players, location, approaches, crew, linked vehicles and weapons.
 - **Everything is cross-linked.** A class, a brand, a model or a weapon always links to its page or card.
 - **14 languages.** English (default), Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Same pages, same URLs and anchors; code names (classes, model names, hashes, DLC) stay in English everywhere.
-- **Places.** The 97 map zones (name returned by `GET_NAME_OF_ZONE`, display name, centre) and 385 interiors with their DLC pack and position.
+- **Places.** The 97 map zones (name returned by `GET_NAME_OF_ZONE`, display name, centre), 385 interiors with their DLC pack and position, and the 895 IPLs by update (name and position with copy buttons, interior, DLC pack) with how to load them (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
 - **Characters.** The three protagonists and the 1,109 ped models of the game by group, with hash, ped type, DLC pack and picture.
-- **Missions.** The 73 rows of the GTA V story mission list (giver, part, links to our heist pages) and the side mission strands.
-- **Companies.** 605 in-game businesses by kind: banks, media, restaurants, shops, transport, industry, services, leisure.
-- **Brands.** Vehicle brands, weapon manufacturers and 183 product brands (fashion, drinks, food, tobacco, electronics, tuning…).
+- **Missions.** One page per GTA V story mission (73), side mission (12) and Strangers and Freaks mission (66): giver, characters, location, unlock, rewards, gold medal objectives and the game script name (`armenian1`…, checked in the decompiled scripts); the 234 GTA Online contact missions by contact.
+- **Companies.** 605 in-game businesses by kind, as cards with logo, type, games, locations, real-world parody and stock ticker; a page for the 68 companies with a ticker or a known model.
+- **Brands.** Vehicle brands, weapon manufacturers and 183 product brands by kind (fashion, drinks, food, tobacco, electronics, tuning…), one page per brand.
 
 ## Website
 
@@ -73,7 +73,7 @@ gta-docs/
 │   ├── build/lib/              data.js (facts, constants, indexes), html.js (cards, logos), icons.js, writer.js (pages, search)
 │   ├── build/sections/         home.js, vehicles.js, weapons.js, heists.js, places.js, characters.js, missions.js, companies.js, uitexts.js
 │   ├── build/data/             facts (*.json)
-│   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), sections.js (places, characters, missions, companies, brands, trunk facts), heists/<lang>.json
+│   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), sections.js (places, characters, companies, brands, trunk facts), pages.js (mission, company, brand and IPL pages), heists/<lang>.json
 │   ├── build/templates/        search-data.json (per-language search index template)
 │   └── check-links.js          links, anchors, cards, menus, every page in every language
 ├── CHANGELOG.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, THIRD-PARTY-NOTICES.md, LICENSE
@@ -118,7 +118,7 @@ Each page cites its sources and the date they were consulted.
 
 ## Compliance
 
-- **Fan-made and non-commercial.** GTA Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and related names, logos and images are trademarks and/or © Take-Two Interactive / Rockstar Games. The site has no ads and sells nothing.
+- **Fan-made and non-commercial.** GTA Dev Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and related names, logos and images are trademarks and/or © Take-Two Interactive / Rockstar Games. The site has no ads and sells nothing.
 - **Rockstar material** (pictures, logos) is only linked from its source sites, never stored in this repository and never covered by our CC0 licence. Rights holders can ask for removal through an issue or the Discord ticket channel; we remove on request.
 - **Hosting** follows the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) and [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) (repository and site far under 1 GB).
 

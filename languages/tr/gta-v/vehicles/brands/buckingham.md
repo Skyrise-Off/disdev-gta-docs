@@ -19,12 +19,11 @@ generated: true
 Uçak üreticisi: sivil ve askerî uçaklar ile helikopterler.
 
 <dl class="dd-facts">
-<div><dt>Wiki sayfası</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Buckingham">Buckingham</a></span></dd></div>
 <div><dt>Oyunlar (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Gerçek dünyadaki ilham kaynağı (wiki)</dt><dd><span class="vval">Learjet, Bell, Airbus Helicopters</span></dd></div>
 <div><dt>Oyun verilerindeki adı</dt><dd><span class="vval"><code>Buckingham</code></span></dd></div>
 <div><dt>Araç türleri</dt><dd><span class="vval">helikopterler, uçaklar</span></dd></div>
-<div><dt>Logo (wiki dosya sayfası)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Buckingham-GTAO-TextLogo.png">Buckingham-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (wiki dosya sayfası)</dt><dd><span class="vval"><code>Buckingham-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -55,4 +54,4 @@ Resimler: [FiveM belgeleri](https://docs.fivem.net/docs/game-references/vehicle-
 
 ## Notlar
 
-- Erişim tarihi: 2026-12-12.
+- Kaynaklar: GTA Wiki ([Buckingham](https://gta.fandom.com/wiki/Buckingham)). Erişim tarihi: 2026-12-12.

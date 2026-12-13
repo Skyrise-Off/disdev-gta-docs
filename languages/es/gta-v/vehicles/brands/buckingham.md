@@ -19,12 +19,11 @@ generated: true
 Fabricante aeronáutico: aviones y helicópteros civiles y militares.
 
 <dl class="dd-facts">
-<div><dt>Página de la wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Buckingham">Buckingham</a></span></dd></div>
 <div><dt>Juegos (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Inspiración real (wiki)</dt><dd><span class="vval">Learjet, Bell, Airbus Helicopters</span></dd></div>
 <div><dt>Nombre en los datos del juego</dt><dd><span class="vval"><code>Buckingham</code></span></dd></div>
 <div><dt>Tipos de vehículo</dt><dd><span class="vval">helicópteros, aviones</span></dd></div>
-<div><dt>Logotipo (página del archivo en la wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Buckingham-GTAO-TextLogo.png">Buckingham-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logotipo (página del archivo en la wiki)</dt><dd><span class="vval"><code>Buckingham-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modelos
@@ -55,4 +54,4 @@ Imágenes: [documentación de FiveM](https://docs.fivem.net/docs/game-references
 
 ## Notas
 
-- Consultado el 2026-12-12.
+- Fuentes: GTA Wiki ([Buckingham](https://gta.fandom.com/wiki/Buckingham)). Consultado el 2026-12-12.

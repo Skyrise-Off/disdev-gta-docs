@@ -9,11 +9,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Trunk facts on every vehicle card and in `vehicles.json` (field `trunk`: `location`, `front`, `rear`, `engine`, `person`, model lids, boot flags, sources), from in-game observation, the boot flags of the game data and the vehicle type; « unknown » when no source settles it.
 - Places: the 97 map zones and 385 interiors with coordinates.
 - Characters: the three protagonists and the 1,109 ped models by group (hash, ped type, DLC pack, picture).
-- Missions: the GTA V story mission list (giver, part, links to the heist pages) and the side mission strands.
-- Companies and Brands are now two sections: 605 in-game businesses by kind; vehicle brands, weapon manufacturers and 183 product brands.
+- Missions: one page per GTA V story mission, side mission and Strangers and Freaks mission (giver, characters, location, unlock, rewards, gold medal objectives, picture, game script name checked in the decompiled scripts), grouped by part and by character; the GTA Online contact missions by contact.
+- Companies and Brands are now two sections with a card page per kind: 605 in-game businesses (logo, type, games, locations, parody, stock ticker; a page for the companies with a ticker or a known model) and 183 product brands, one page each, next to the vehicle brands and weapon manufacturers.
+- Places: the 895 IPLs by update and by purpose, with copy buttons, and how to load them (RequestIpl, RemoveIpl, IsIplActive).
 - Patreon button in the header, next to Discord, and in the footer.
 
 ### Changed
+- The site is now called GTA Dev Docs: documentation for FiveM and GTA developers about the GTA games, starting with GTA V (the URL stays the same for now).
+- Vehicle cards show the trunk place only (« Front », « Rear »…): the « Hide a person » row and the engine mention are gone; the fields stay in vehicles.json.
+- Light theme: the GitHub and Discord marks use the dark grey of the badges (#23252f) instead of pure black.
 - The five Expanded & Enhanced vehicles (Astron Custom, Arbiter GT, S95, Cyclone II, Weaponized Ignus) are marked « Enhanced only »: in the game data (DLC pack mpg9ec) but not spawnable on FiveM Legacy.
 
 ### Removed

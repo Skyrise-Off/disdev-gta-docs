@@ -19,12 +19,11 @@ generated: true
 Österreichischer Waffenhersteller; erscheint in den Spieldaten nur auf einem Militäranhänger als Fahrzeugmarke.
 
 <dl class="dd-facts">
-<div><dt>Wiki-Seite</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Spiele (Wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Reales Vorbild (Wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Name in den Spieldaten</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Fahrzeugtypen</dt><dd><span class="vval">Nutzfahrzeuge</span></dd></div>
-<div><dt>Logo (Wiki-Dateiseite)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (Wiki-Dateiseite)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modelle
@@ -40,4 +39,4 @@ Bilder: [FiveM-Dokumentation](https://docs.fivem.net/docs/game-references/vehicl
 ## Hinweise
 
 - Nicht in der Wiki-Kategorie der Fahrzeughersteller: Es ist vor allem ein Waffenhersteller, siehe [seine Waffen](../../weapons/manufacturers/vom-feuer.md).
-- Abgerufen am 2026-12-12.
+- Quellen: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Abgerufen am 2026-12-12.

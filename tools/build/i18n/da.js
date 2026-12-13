@@ -3,7 +3,7 @@ module.exports = {
   ui: {
     language: 'Sprog',
     name: 'Dansk',
-    search: 'Søg i GTA Docs',
+    search: 'Søg i GTA Dev Docs',
     footer: 'Ikke tilknyttet eller godkendt af Rockstar Games eller Take-Two Interactive. Kun fakta og links; kilder på hver side.',
     nav_footer: 'Ikke tilknyttet Rockstar Games.',
     license: 'Vores tekster, data og illustrationer udgives under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: frie at bruge, ingen kildeangivelse nødvendig. Linkede billeder (FiveM-dokumentationen, GTA Wiki) samt spillets navne og mærker tilhører Rockstar Games og er ikke omfattet.',
@@ -17,7 +17,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${n === 1 ? one : many}`,
   words: { vehicle: 'køretøj', vehicles: 'køretøjer', model: 'model', models: 'modeller', weapon: 'våben', weapons: 'våben', brand: 'Mærke', manufacturer: 'Producent', noBrand: 'Intet mærke', unknownMaker: 'Ikke nævnt af wikien', noImage: 'Intet billede', noModel: 'ingen model med dette mærke', consulted: 'Set den', sources: 'Kilder', notes: 'Noter', back: 'Tilbage til' },
   home: {
-    intro: 'En vidensbase om Grand Theft Auto-universet, som udfyldes løbende: når vi slår noget op om spillet, gemmer vi det her, så vi kan finde det næste gang.',
+    intro: 'Dokumentation til udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V: spildata, kodenavne, hashes og koordinater, hver oplysning med kilde.',
     notice: '**Ikke tilknyttet.** Dette websted er ikke tilknyttet, godkendt eller støttet af Rockstar Games eller Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online og de nævnte navne tilhører deres ejere.',
     images: '**Billeder.** Billeder af køretøjer og våben samt mærkelogoer vises fra deres kildesider (FiveM-dokumentationen, GTA Wiki); de tilhører Rockstar Games og gemmes ikke her. Illustrationerne på kategorikortene er lavet med AI (ChatGPT): de er ikke Rockstar-grafik.',
     license: '**Licens.** Vores tekster, datafiler, værktøjer og kortillustrationer udgives under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain): brug dem frit, ingen kildeangivelse nødvendig. Linkede billeder samt spillets navne og mærker tilhører Rockstar Games og er ikke omfattet.',
@@ -48,9 +48,9 @@ module.exports = {
       n => `${n} køretøjer i spildataene har intet mærke (busser, udrykningskøretøjer, de fleste helikoptere, trailere, tog…).`,
     ],
     mentionedHead: 'Nævnt eller fjernet i GTA V', mentionedIntro: 'Intet køretøj, der kan køres, i spillet; ingen egen side.',
-    mentionedCols: ['Mærke', 'Hvad wikien siger', 'Wiki'],
+    mentionedCols: ['Mærke', 'Hvad wikien siger'],
     otherHead: 'Andre spil', otherIntro: 'Mærker, der ikke findes i GTA V og GTA Online (3D-universet, GTA IV, GTA VI). Ingen egen side indtil videre.',
-    otherCols: ['Mærke', 'Spil (wiki)', 'Virkelig inspiration (wiki)', 'Wiki'],
+    otherCols: ['Mærke', 'Spil (wiki)', 'Virkelig inspiration (wiki)'],
     otherNote: 'NAG er ikke i wikikategorien, men står på dens listeside. Mærker, der findes i GTA V og i ældre spil ([Albany](albany.md), [Karin](karin.md)…), står i første afsnit.',
     sourcesList: [
       '**Wiki**: kategori- og mærkesider læst via MediaWiki-API\'et (`gta.fandom.com/api.php`). Vi beholder fakta (spil, inspiration, logoets filnavn), aldrig teksten.',
@@ -58,7 +58,7 @@ module.exports = {
       '**Billeder**: logoer vises fra GTA Wiki, køretøjsbilleder fra FiveM-dokumentationen; de tilhører Rockstar Games og gemmes ikke her.',
     ],
     tableIntro: n => `De ${n} mærker fra GTA V og GTA Online i én tabel. *Virkelig inspiration* = vigtigste inspiration ifølge [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Typer* = ud fra modellernes klasser. Tilbage til [mærkerne](index.md).`,
-    tableCols: ['Logo', 'Mærke', 'Virkelig inspiration (wiki)', 'Typer', 'Wiki'],
+    tableCols: ['Logo', 'Mærke', 'Virkelig inspiration (wiki)', 'Typer'],
   },
   brand: {
     logoSource: 'Logo', info: ['Wikiside', 'Spil (wiki)', 'Virkelig inspiration (wiki)', 'Navn i spildataene', 'Køretøjstyper', 'Logo (wikiens filside)'],

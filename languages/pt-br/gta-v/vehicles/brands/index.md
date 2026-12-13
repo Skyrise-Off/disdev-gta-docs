@@ -475,39 +475,39 @@ Todos os detalhes em uma única tabela (inspiração real, tipos, links): [tabel
 
 Nenhum veículo dirigível no jogo; sem página própria.
 
-| Marca | O que a wiki diz | Wiki |
-|---|---|---|
-| Ambulate | Scooters de mobilidade, apenas mencionadas (rádio, notícias) em GTA IV e GTA V | [wiki](https://gta.fandom.com/wiki/Ambulate) |
-| Skiver | Marca beta de GTA V, especialidade desconhecida | [wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers) |
-| Tri-Cycles | Marca beta de bicicletas de GTA V (inspiração: Pinarello, De Rosa) | [wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers) |
+| Marca | O que a wiki diz |
+|---|---|
+| Ambulate | Scooters de mobilidade, apenas mencionadas (rádio, notícias) em GTA IV e GTA V |
+| Skiver | Marca beta de GTA V, especialidade desconhecida |
+| Tri-Cycles | Marca beta de bicicletas de GTA V (inspiração: Pinarello, De Rosa) |
 
 ## Outros jogos
 
 Marcas ausentes de GTA V e GTA Online (universo 3D, GTA IV, GTA VI). Sem página própria por enquanto.
 
-| Marca | Jogos (wiki) | Inspiração real (wiki) | Wiki |
-|---|---|---|---|
-| Airgator Airboats | GTA VI | Diamondback Airboats | [wiki](https://gta.fandom.com/wiki/Airgator_Airboats) |
-| American Motors | Vice City Stories | AMC | [wiki](https://gta.fandom.com/wiki/American_Motors) |
-| Asstone | GTA IV (beta, substituída por [Dewbauchee](dewbauchee.md)) | Aston Martin | [wiki](https://gta.fandom.com/wiki/Asstone) |
-| Brute (universo 3D) | San Andreas | — | [wiki](https://gta.fandom.com/wiki/Brute_(3D_Universe)) |
-| Crest Kayaks | GTA VI | Crescent Kayaks | [wiki](https://gta.fandom.com/wiki/Crest_Kayaks) |
-| DUDE | Vice City, San Andreas, GTA IV, Episodes from Liberty City | Caterpillar, MAN | [wiki](https://gta.fandom.com/wiki/DUDE) |
-| Domestobot Corp | Vice City Stories (mencionada) | — | [wiki](https://gta.fandom.com/wiki/Domestobot_Corp) |
-| Fasta | GTA III, Liberty City Stories (cortada) | — | [wiki](https://gta.fandom.com/wiki/Fasta) |
-| Grotti (universo 3D) | San Andreas | Ferrari | [wiki](https://gta.fandom.com/wiki/Grotti_(3D_Universe)) |
-| Imponte (universo 3D) | Vice City Stories | Pontiac | [wiki](https://gta.fandom.com/wiki/Imponte_(3D_Universe)) |
-| Kunst | San Andreas (mencionada) | Mercedes-Benz | [wiki](https://gta.fandom.com/wiki/Kunst) |
-| Liberty Chop Shop | The Lost and Damned | Orange County Choppers | [wiki](https://gta.fandom.com/wiki/Liberty_Chop_Shop) |
-| Lure Predator | GTA VI | Contender Boats | [wiki](https://gta.fandom.com/wiki/Lure_Predator) |
-| Maibatsu Corporation (universo 3D) | GTA III, Vice City, San Andreas, Liberty City Stories, Vice City Stories | Mitsubishi | [wiki](https://gta.fandom.com/wiki/Maibatsu_Corporation_(3D_Universe)) |
-| NAG | Vice City, San Andreas | Caterpillar | [wiki](https://gta.fandom.com/wiki/NAG) |
-| Nioka | San Andreas (mencionada) | Mazda | [wiki](https://gta.fandom.com/wiki/Nioka) |
-| Pfister (universo 3D) | San Andreas (mencionada) | — | [wiki](https://gta.fandom.com/wiki/Pfister_(3D_Universe)) |
-| Shitsu | San Andreas | Mazda, Suzuki | [wiki](https://gta.fandom.com/wiki/Shitsu) |
-| Sirius | GTA VI | — | [wiki](https://gta.fandom.com/wiki/Sirius) |
-| Fabricante sem nome inspirada na Ford | GTA III, Liberty City Stories | Ford, Chevrolet | [wiki](https://gta.fandom.com/wiki/Unnamed_GTA_III_Ford-inspired_manufacturer) |
-| Willard (universo 3D) | San Andreas | Buick | [wiki](https://gta.fandom.com/wiki/Willard_(3D_Universe_manufacturer)) |
+| Marca | Jogos (wiki) | Inspiração real (wiki) |
+|---|---|---|
+| Airgator Airboats | GTA VI | Diamondback Airboats |
+| American Motors | Vice City Stories | AMC |
+| Asstone | GTA IV (beta, substituída por [Dewbauchee](dewbauchee.md)) | Aston Martin |
+| Brute (universo 3D) | San Andreas | — |
+| Crest Kayaks | GTA VI | Crescent Kayaks |
+| DUDE | Vice City, San Andreas, GTA IV, Episodes from Liberty City | Caterpillar, MAN |
+| Domestobot Corp | Vice City Stories (mencionada) | — |
+| Fasta | GTA III, Liberty City Stories (cortada) | — |
+| Grotti (universo 3D) | San Andreas | Ferrari |
+| Imponte (universo 3D) | Vice City Stories | Pontiac |
+| Kunst | San Andreas (mencionada) | Mercedes-Benz |
+| Liberty Chop Shop | The Lost and Damned | Orange County Choppers |
+| Lure Predator | GTA VI | Contender Boats |
+| Maibatsu Corporation (universo 3D) | GTA III, Vice City, San Andreas, Liberty City Stories, Vice City Stories | Mitsubishi |
+| NAG | Vice City, San Andreas | Caterpillar |
+| Nioka | San Andreas (mencionada) | Mazda |
+| Pfister (universo 3D) | San Andreas (mencionada) | — |
+| Shitsu | San Andreas | Mazda, Suzuki |
+| Sirius | GTA VI | — |
+| Fabricante sem nome inspirada na Ford | GTA III, Liberty City Stories | Ford, Chevrolet |
+| Willard (universo 3D) | San Andreas | Buick |
 
 NAG não está na categoria da wiki, mas aparece na sua página de lista. As marcas presentes em GTA V e em jogos anteriores ([Albany](albany.md), [Karin](karin.md)…) estão na primeira seção.
 

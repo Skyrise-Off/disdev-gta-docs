@@ -3,7 +3,7 @@ module.exports = {
   ui: {
     language: 'Nyelv',
     name: 'Magyar',
-    search: 'Keresés a GTA Docs-ban',
+    search: 'Keresés a GTA Dev Docs-ban',
     footer: 'Nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és nem általuk jóváhagyott. Csak tények és linkek; források minden oldalon.',
     nav_footer: 'Nem áll kapcsolatban a Rockstar Games-szel.',
     license: 'Szövegeink, adataink és illusztrációink a <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> alatt jelennek meg: szabadon használhatók, forrásmegjelölés nélkül. A linkelt képek (FiveM-dokumentáció, GTA Wiki), valamint a játék nevei és márkái a Rockstar Games tulajdonát képezik, és nem tartoznak ide.',
@@ -18,7 +18,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${one}`,
   words: { vehicle: 'jármű', vehicles: 'járművek', model: 'modell', models: 'modellek', weapon: 'fegyver', weapons: 'fegyverek', brand: 'Márka', manufacturer: 'Gyártó', noBrand: 'Nincs márka', unknownMaker: 'A wiki nem nevezi meg', noImage: 'Nincs kép', noModel: 'nincs ilyen jelzésű modell', consulted: 'Megtekintve:', sources: 'Források', notes: 'Megjegyzések', back: 'Vissza ide:' },
   home: {
-    intro: 'Tudásbázis a Grand Theft Auto univerzumról, menet közben bővítve: amikor utánanézünk valaminek a játékkal kapcsolatban, ide tesszük, hogy legközelebb megtaláljuk.',
+    intro: 'Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve: játékadatok, kódnevek, hashek és koordináták, minden adat forrással.',
     notice: '**Nem hivatalos.** Ez az oldal nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és azok nem hagyták jóvá vagy támogatják. A Grand Theft Auto, a GTA V, a GTA Online és az említett nevek tulajdonosaikéi.',
     images: '**Képek.** A járművek és fegyverek képei, valamint a márkalogók a forrásoldalukról jelennek meg (FiveM-dokumentáció, GTA Wiki); a Rockstar Games tulajdonát képezik, és nem itt tároljuk őket. A kategóriakártyák illusztrációi MI-vel (ChatGPT) készültek: nem a Rockstar grafikái.',
     license: '**Licenc.** Szövegeink, adatfájljaink, eszközeink és kártyaillusztrációink a [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (közkincs) alatt jelennek meg: szabadon használhatók, forrásmegjelölés nélkül. A linkelt képek, valamint a játék nevei és márkái a Rockstar Games tulajdonát képezik, és nem tartoznak ide.',
@@ -49,9 +49,9 @@ module.exports = {
       n => `A játék adataiban ${n} jármű márka nélküli (buszok, megkülönböztetett járművek, a legtöbb helikopter, utánfutók, vonatok…).`,
     ],
     mentionedHead: 'Említett vagy kivágott márkák a GTA V-ben', mentionedIntro: 'Nincs vezethető járművük a játékban; nincs saját oldaluk.',
-    mentionedCols: ['Márka', 'Mit mond a wiki', 'Wiki'],
+    mentionedCols: ['Márka', 'Mit mond a wiki'],
     otherHead: 'Más játékok', otherIntro: 'A GTA V-ből és a GTA Online-ból hiányzó márkák (3D univerzum, GTA IV, GTA VI). Egyelőre nincs saját oldaluk.',
-    otherCols: ['Márka', 'Játékok (wiki)', 'Valós ihlet (wiki)', 'Wiki'],
+    otherCols: ['Márka', 'Játékok (wiki)', 'Valós ihlet (wiki)'],
     otherNote: 'A NAG nincs a wiki kategóriájában, de szerepel annak listaoldalán. A GTA V-ben és régebbi játékokban is jelen lévő márkák ([Albany](albany.md), [Karin](karin.md)…) az első részben vannak.',
     sourcesList: [
       '**Wiki**: a kategória- és márkaoldalakat a MediaWiki API-n keresztül olvassuk (`gta.fandom.com/api.php`). A tényeket (játékok, ihlet, a logó fájlneve) tartjuk meg, a szöveget soha.',
@@ -59,7 +59,7 @@ module.exports = {
       '**Képek**: a logók a GTA Wikiről, a járműképek a FiveM-dokumentációból jelennek meg; a Rockstar Games tulajdonát képezik, és nem itt tároljuk őket.',
     ],
     tableIntro: n => `A GTA V és a GTA Online márkái (${n}) egyetlen táblázatban. *Valós ihlet* = fő ihletforrás a [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers) szerint; *Típusok* = a modellek osztályai alapján. Vissza a [márkákhoz](index.md).`,
-    tableCols: ['Logó', 'Márka', 'Valós ihlet (wiki)', 'Típusok', 'Wiki'],
+    tableCols: ['Logó', 'Márka', 'Valós ihlet (wiki)', 'Típusok'],
   },
   brand: {
     logoSource: 'Logó', info: ['Wikioldal', 'Játékok (wiki)', 'Valós ihlet (wiki)', 'Név a játék adataiban', 'Járműtípusok', 'Logó (wikis fájloldal)'],

@@ -163,9 +163,8 @@ Los 156 vehículos sin marca están en su clase con la etiqueta «Sin marca». E
 ## Datos del maletero
 
 - **Maletero**: dónde está el maletero (delante, detrás, delante y detrás, ninguno). «Desconocido» cuando ninguna fuente lo confirma: nunca adivinamos.
-- **Esconder a alguien**: si el maletero es lo bastante grande para que una persona se esconda dentro de forma realista.
 - **Fuentes**: observación en el juego; los flags `FLAG_BOOT_IN_FRONT` y `FLAG_FRONT_BOOT` (maletero delante) y `FLAG_NO_BOOT` (sin maletero detrás, solo coches) de los datos del juego; el tipo de vehículo (motos y bicicletas no tienen maletero; aviones, barcos, trenes y remolques no aplican).
-- El archivo de datos [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) da a cada vehículo un campo `trunk` para scripts: `location`, `front`, `rear`, `engine`, `person` (`null` = desconocido), las tapas del modelo (`lids`: huesos `bonnet`, `boot`, `boot2`), los flags de maletero y las fuentes.
+- El archivo de datos [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) da a cada vehículo un campo `trunk` para scripts: `location`, `front`, `rear` (`null` = desconocido), las tapas del modelo (`lids`: huesos `bonnet`, `boot`, `boot2`), los flags de maletero y las fuentes.
 
 ## Solo Expanded & Enhanced
 

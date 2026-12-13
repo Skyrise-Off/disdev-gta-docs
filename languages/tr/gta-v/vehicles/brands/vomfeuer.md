@@ -19,12 +19,11 @@ generated: true
 Avusturyalı silah üreticisi; oyun verilerinde yalnızca bir askerî römorkta araç markası olarak görünür.
 
 <dl class="dd-facts">
-<div><dt>Wiki sayfası</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Oyunlar (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Gerçek dünyadaki ilham kaynağı (wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun verilerindeki adı</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Araç türleri</dt><dd><span class="vval">hizmet araçları</span></dd></div>
-<div><dt>Logo (wiki dosya sayfası)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (wiki dosya sayfası)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -40,4 +39,4 @@ Resimler: [FiveM belgeleri](https://docs.fivem.net/docs/game-references/vehicle-
 ## Notlar
 
 - Wiki’nin araç üreticileri kategorisinde yoktur: her şeyden önce bir silah üreticisidir, [silahlarına](../../weapons/manufacturers/vom-feuer.md) bakın.
-- Erişim tarihi: 2026-12-12.
+- Kaynaklar: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Erişim tarihi: 2026-12-12.

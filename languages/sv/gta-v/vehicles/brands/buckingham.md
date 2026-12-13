@@ -19,12 +19,11 @@ generated: true
 Flygplanstillverkare: civila och militära flygplan och helikoptrar.
 
 <dl class="dd-facts">
-<div><dt>Wikisida</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Buckingham">Buckingham</a></span></dd></div>
 <div><dt>Spel (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Verklig förebild (wiki)</dt><dd><span class="vval">Learjet, Bell, Airbus Helicopters</span></dd></div>
 <div><dt>Namn i speldatan</dt><dd><span class="vval"><code>Buckingham</code></span></dd></div>
 <div><dt>Fordonstyper</dt><dd><span class="vval">helikoptrar, flygplan</span></dd></div>
-<div><dt>Logotyp (filsida på wikin)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Buckingham-GTAO-TextLogo.png">Buckingham-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logotyp (filsida på wikin)</dt><dd><span class="vval"><code>Buckingham-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -55,4 +54,4 @@ Bilder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/vehi
 
 ## Anteckningar
 
-- Hämtad 2026-12-12.
+- Källor: GTA Wiki ([Buckingham](https://gta.fandom.com/wiki/Buckingham)). Hämtad 2026-12-12.

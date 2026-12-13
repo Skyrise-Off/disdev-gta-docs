@@ -163,9 +163,8 @@ Vozidla bez značky (156) jsou ve své třídě se štítkem „Bez značky“. 
 ## Údaje o kufru
 
 - **Kufr**: kde je kufr (vpředu, vzadu, vpředu i vzadu, žádný). „Neznámé“, když to žádný zdroj nepotvrzuje: nikdy nehádáme.
-- **Ukrýt osobu**: zda je kufr dost velký, aby se v něm člověk realisticky ukryl.
 - **Zdroje**: pozorování ve hře; příznaky `FLAG_BOOT_IN_FRONT` a `FLAG_FRONT_BOOT` (kufr vpředu) a `FLAG_NO_BOOT` (vzadu kufr není, jen auta) z dat hry; typ vozidla (motorky a kola kufr nemají; letadla, lodě, vlaky a přívěsy se netýkají).
-- Datový soubor [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) dává každému vozidlu pole `trunk` pro skripty: `location`, `front`, `rear`, `engine`, `person` (`null` = neznámé), otvírací víka modelu (`lids`: kosti `bonnet`, `boot`, `boot2`), příznaky kufru a zdroje.
+- Datový soubor [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) dává každému vozidlu pole `trunk` pro skripty: `location`, `front`, `rear` (`null` = neznámé), otvírací víka modelu (`lids`: kosti `bonnet`, `boot`, `boot2`), příznaky kufru a zdroje.
 
 ## Jen Expanded & Enhanced
 

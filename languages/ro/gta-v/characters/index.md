@@ -66,9 +66,9 @@ Cei trei protagoniști din GTA V și toate modelele de ped din joc.
 
 | Personaj | Model de ped | Hash |
 |---|---|---|
-| [Michael De Santa](https://gta.fandom.com/wiki/Michael_De_Santa) | [`player_zero`](other.md#player_zero) | `225514697` |
-| [Franklin Clinton](https://gta.fandom.com/wiki/Franklin_Clinton) | [`player_one`](other.md#player_one) | `2602752943` |
-| [Trevor Philips](https://gta.fandom.com/wiki/Trevor_Philips) | [`player_two`](other.md#player_two) | `2608926626` |
+| [Michael De Santa](other.md#player_zero) | `player_zero` | `225514697` |
+| [Franklin Clinton](other.md#player_one) | `player_one` | `2602752943` |
+| [Trevor Philips](other.md#player_two) | `player_two` | `2608926626` |
 
 ## Modele de ped
 

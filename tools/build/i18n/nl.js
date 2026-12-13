@@ -3,7 +3,7 @@ module.exports = {
   ui: {
     language: 'Taal',
     name: 'Nederlands',
-    search: 'Zoeken in GTA Docs',
+    search: 'Zoeken in GTA Dev Docs',
     footer: 'Niet gelieerd aan of goedgekeurd door Rockstar Games of Take-Two Interactive. Alleen feiten en links; bronnen op elke pagina.',
     nav_footer: 'Niet gelieerd aan Rockstar Games.',
     license: 'Onze teksten, gegevens en illustraties vallen onder <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: vrij te gebruiken, naamsvermelding niet nodig. Gelinkte afbeeldingen (FiveM-documentatie, GTA Wiki) en de namen en merken van de game zijn van Rockstar Games en vallen daar niet onder.',
@@ -17,7 +17,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${n === 1 ? one : many}`,
   words: { vehicle: 'voertuig', vehicles: 'voertuigen', model: 'model', models: 'modellen', weapon: 'wapen', weapons: 'wapens', brand: 'Merk', manufacturer: 'Fabrikant', noBrand: 'Geen merk', unknownMaker: 'Niet genoemd door de wiki', noImage: 'Geen afbeelding', noModel: 'geen model met dit embleem', consulted: 'Geraadpleegd op', sources: 'Bronnen', notes: 'Opmerkingen', back: 'Terug naar' },
   home: {
-    intro: 'Een kennisbank over het Grand Theft Auto-universum, die gaandeweg groeit: als we iets over de game opzoeken, leggen we het hier vast om het de volgende keer terug te vinden.',
+    intro: 'Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V: spelgegevens, codenamen, hashes en coördinaten, elk feit met bron.',
     notice: '**Niet gelieerd.** Deze site is niet gelieerd aan, goedgekeurd of gesteund door Rockstar Games of Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online en de genoemde namen zijn eigendom van hun eigenaars.',
     images: '**Afbeeldingen.** Foto’s van voertuigen en wapens en merklogo’s worden getoond vanaf hun bronsites (FiveM-documentatie, GTA Wiki); ze zijn van Rockstar Games en worden hier niet opgeslagen. De illustraties van de categoriekaarten zijn met AI (ChatGPT) gemaakt: het is geen artwork van Rockstar.',
     license: '**Licentie.** Onze teksten, gegevensbestanden, tools en kaartillustraties vallen onder [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (publiek domein): vrij te gebruiken, naamsvermelding niet nodig. Gelinkte afbeeldingen en de namen en merken van de game zijn van Rockstar Games en vallen daar niet onder.',
@@ -48,9 +48,9 @@ module.exports = {
       n => `${n} voertuigen in de gamegegevens hebben geen merk (bussen, hulpdienstvoertuigen, de meeste helikopters, aanhangers, treinen…).`,
     ],
     mentionedHead: 'Genoemd of geschrapt in GTA V', mentionedIntro: 'Geen bestuurbaar voertuig in de game; geen eigen pagina.',
-    mentionedCols: ['Merk', 'Wat de wiki zegt', 'Wiki'],
+    mentionedCols: ['Merk', 'Wat de wiki zegt'],
     otherHead: 'Andere games', otherIntro: 'Merken die niet in GTA V en GTA Online zitten (3D-universum, GTA IV, GTA VI). Voorlopig geen eigen pagina.',
-    otherCols: ['Merk', 'Games (wiki)', 'Echte inspiratie (wiki)', 'Wiki'],
+    otherCols: ['Merk', 'Games (wiki)', 'Echte inspiratie (wiki)'],
     otherNote: 'NAG staat niet in de wikicategorie, maar wel op de lijstpagina. Merken die in GTA V en in oudere games voorkomen ([Albany](albany.md), [Karin](karin.md)…) staan in het eerste deel.',
     sourcesList: [
       '**Wiki**: categorie- en merkpagina’s gelezen via de MediaWiki-API (`gta.fandom.com/api.php`). We bewaren feiten (games, inspiratie, bestandsnaam van het logo), nooit de tekst.',
@@ -58,7 +58,7 @@ module.exports = {
       '**Afbeeldingen**: logo’s getoond vanaf de GTA Wiki, voertuigfoto’s vanaf de FiveM-documentatie; ze zijn van Rockstar Games en worden hier niet opgeslagen.',
     ],
     tableIntro: n => `De ${n} merken van GTA V en GTA Online in één tabel. *Echte inspiratie* = belangrijkste inspiratie volgens de [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Types* = afgeleid van de klassen van de modellen. Terug naar de [merken](index.md).`,
-    tableCols: ['Logo', 'Merk', 'Echte inspiratie (wiki)', 'Types', 'Wiki'],
+    tableCols: ['Logo', 'Merk', 'Echte inspiratie (wiki)', 'Types'],
   },
   brand: {
     logoSource: 'Logo', info: ['Wikipagina', 'Games (wiki)', 'Echte inspiratie (wiki)', 'Naam in de gamegegevens', 'Voertuigtypes', 'Logo (bestandspagina op de wiki)'],

@@ -475,39 +475,39 @@ Minden részlet egyetlen táblázatban (valós ihlet, típusok, linkek): [márk�
 
 Nincs vezethető járművük a játékban; nincs saját oldaluk.
 
-| Márka | Mit mond a wiki | Wiki |
-|---|---|---|
-| Ambulate | Mozgássegítő robogók, csak említve (rádió, hírek) a GTA IV-ben és a GTA V-ben | [wiki](https://gta.fandom.com/wiki/Ambulate) |
-| Skiver | A GTA V béta márkája, ismeretlen profillal | [wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers) |
-| Tri-Cycles | A GTA V béta kerékpármárkája (ihlet: Pinarello, De Rosa) | [wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers) |
+| Márka | Mit mond a wiki |
+|---|---|
+| Ambulate | Mozgássegítő robogók, csak említve (rádió, hírek) a GTA IV-ben és a GTA V-ben |
+| Skiver | A GTA V béta márkája, ismeretlen profillal |
+| Tri-Cycles | A GTA V béta kerékpármárkája (ihlet: Pinarello, De Rosa) |
 
 ## Más játékok
 
 A GTA V-ből és a GTA Online-ból hiányzó márkák (3D univerzum, GTA IV, GTA VI). Egyelőre nincs saját oldaluk.
 
-| Márka | Játékok (wiki) | Valós ihlet (wiki) | Wiki |
-|---|---|---|---|
-| Airgator Airboats | GTA VI | Diamondback Airboats | [wiki](https://gta.fandom.com/wiki/Airgator_Airboats) |
-| American Motors | Vice City Stories | AMC | [wiki](https://gta.fandom.com/wiki/American_Motors) |
-| Asstone | GTA IV (béta, helyette: [Dewbauchee](dewbauchee.md)) | Aston Martin | [wiki](https://gta.fandom.com/wiki/Asstone) |
-| Brute (3D univerzum) | San Andreas | — | [wiki](https://gta.fandom.com/wiki/Brute_(3D_Universe)) |
-| Crest Kayaks | GTA VI | Crescent Kayaks | [wiki](https://gta.fandom.com/wiki/Crest_Kayaks) |
-| DUDE | Vice City, San Andreas, GTA IV, Episodes from Liberty City | Caterpillar, MAN | [wiki](https://gta.fandom.com/wiki/DUDE) |
-| Domestobot Corp | Vice City Stories (említve) | — | [wiki](https://gta.fandom.com/wiki/Domestobot_Corp) |
-| Fasta | GTA III, Liberty City Stories (kivágva) | — | [wiki](https://gta.fandom.com/wiki/Fasta) |
-| Grotti (3D univerzum) | San Andreas | Ferrari | [wiki](https://gta.fandom.com/wiki/Grotti_(3D_Universe)) |
-| Imponte (3D univerzum) | Vice City Stories | Pontiac | [wiki](https://gta.fandom.com/wiki/Imponte_(3D_Universe)) |
-| Kunst | San Andreas (említve) | Mercedes-Benz | [wiki](https://gta.fandom.com/wiki/Kunst) |
-| Liberty Chop Shop | The Lost and Damned | Orange County Choppers | [wiki](https://gta.fandom.com/wiki/Liberty_Chop_Shop) |
-| Lure Predator | GTA VI | Contender Boats | [wiki](https://gta.fandom.com/wiki/Lure_Predator) |
-| Maibatsu Corporation (3D univerzum) | GTA III, Vice City, San Andreas, Liberty City Stories, Vice City Stories | Mitsubishi | [wiki](https://gta.fandom.com/wiki/Maibatsu_Corporation_(3D_Universe)) |
-| NAG | Vice City, San Andreas | Caterpillar | [wiki](https://gta.fandom.com/wiki/NAG) |
-| Nioka | San Andreas (említve) | Mazda | [wiki](https://gta.fandom.com/wiki/Nioka) |
-| Pfister (3D univerzum) | San Andreas (említve) | — | [wiki](https://gta.fandom.com/wiki/Pfister_(3D_Universe)) |
-| Shitsu | San Andreas | Mazda, Suzuki | [wiki](https://gta.fandom.com/wiki/Shitsu) |
-| Sirius | GTA VI | — | [wiki](https://gta.fandom.com/wiki/Sirius) |
-| Meg nem nevezett, Ford ihlette gyártó | GTA III, Liberty City Stories | Ford, Chevrolet | [wiki](https://gta.fandom.com/wiki/Unnamed_GTA_III_Ford-inspired_manufacturer) |
-| Willard (3D univerzum) | San Andreas | Buick | [wiki](https://gta.fandom.com/wiki/Willard_(3D_Universe_manufacturer)) |
+| Márka | Játékok (wiki) | Valós ihlet (wiki) |
+|---|---|---|
+| Airgator Airboats | GTA VI | Diamondback Airboats |
+| American Motors | Vice City Stories | AMC |
+| Asstone | GTA IV (béta, helyette: [Dewbauchee](dewbauchee.md)) | Aston Martin |
+| Brute (3D univerzum) | San Andreas | — |
+| Crest Kayaks | GTA VI | Crescent Kayaks |
+| DUDE | Vice City, San Andreas, GTA IV, Episodes from Liberty City | Caterpillar, MAN |
+| Domestobot Corp | Vice City Stories (említve) | — |
+| Fasta | GTA III, Liberty City Stories (kivágva) | — |
+| Grotti (3D univerzum) | San Andreas | Ferrari |
+| Imponte (3D univerzum) | Vice City Stories | Pontiac |
+| Kunst | San Andreas (említve) | Mercedes-Benz |
+| Liberty Chop Shop | The Lost and Damned | Orange County Choppers |
+| Lure Predator | GTA VI | Contender Boats |
+| Maibatsu Corporation (3D univerzum) | GTA III, Vice City, San Andreas, Liberty City Stories, Vice City Stories | Mitsubishi |
+| NAG | Vice City, San Andreas | Caterpillar |
+| Nioka | San Andreas (említve) | Mazda |
+| Pfister (3D univerzum) | San Andreas (említve) | — |
+| Shitsu | San Andreas | Mazda, Suzuki |
+| Sirius | GTA VI | — |
+| Meg nem nevezett, Ford ihlette gyártó | GTA III, Liberty City Stories | Ford, Chevrolet |
+| Willard (3D univerzum) | San Andreas | Buick |
 
 A NAG nincs a wiki kategóriájában, de szerepel annak listaoldalán. A GTA V-ben és régebbi játékokban is jelen lévő márkák ([Albany](albany.md), [Karin](karin.md)…) az első részben vannak.
 

@@ -1,0 +1,39 @@
+---
+title: "Exercising Demons - Franklin"
+parent: "Strangers and Freaks"
+grand_parent: "Küldetések"
+nav_order: 124
+nav_exclude: true
+permalink: "/hu/gta-v/missions/strangers-and-freaks/exercising-demons-franklin.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Exercising Demons - Franklin
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/66/Exercising-demons-strangerfreak-side-mission-gtav.jpg/revision/latest?cb=20131003230008" alt="Exercising Demons - Franklin" width="1200" height="675" loading="lazy">
+
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:Exercising-demons-strangerfreak-side-mission-gtav.jpg) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Sorozat</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
+<div><dt>Megbízó</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
+<div><dt>Szereplők</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
+<div><dt>Helyszín</dt><dd><span class="vval">*Pacific Bluffs (Michael) *North of Paleto Bay (Franklin) *Behind the Vinewood Sign (Trevor)</span></dd></div>
+<div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/complications.html">Complications (Michael)</a>, <a href="../story/predator.html">Predator (Franklin)</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family (Trevor)</a></span></dd></div>
+<div><dt>Felold</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Játékszkriptek</dt><dd><span class="vval">a szereplő szkriptjei: <code>fanatic1</code>, <code>fanatic2</code>, <code>fanatic3</code>, <code>launcher_fanatic</code></span></dd></div>
+</dl>
+
+
+## Aranyérem-célok
+
+A wiki nem sorol fel aranyérem-célt.
+
+
+<small>Források: GTA Wiki ([Exercising Demons](https://gta.fandom.com/wiki/Exercising_Demons#Franklin)). Megtekintve: 2026-12-12.</small>

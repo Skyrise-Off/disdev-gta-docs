@@ -1,0 +1,39 @@
+---
+title: "Damaged Goods"
+parent: "Strangers and Freaks"
+grand_parent: "Missies"
+nav_order: 131
+nav_exclude: true
+permalink: "/nl/gta-v/missions/strangers-and-freaks/damaged-goods.html"
+lang: "nl"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Damaged Goods
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/22/Mrs.Phillips-Cutscene-GTAV.PNG/revision/latest?cb=20140420224325" alt="Damaged Goods" width="1200" height="675" loading="lazy">
+
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:Mrs.Phillips-Cutscene-GTAV.PNG) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Reeks</dt><dd><span class="vval">Mrs. Philips</span></dd></div>
+<div><dt>Opdrachtgever</dt><dd><span class="vval">Mrs. Philips</span></dd></div>
+<div><dt>Personages</dt><dd><span class="vval">Trevor Philips</span></dd></div>
+<div><dt>Locatie</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval">The Time's Come If the player chose Option B (Kill Michael), The Third Way If the player chose Option C (Deathwish)</span></dd></div>
+<div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Spelscripts</dt><dd><span class="vval">scripts van dit personage: <code>mrsphilips1</code>, <code>mrsphilips2</code>, <code>ambient_mrsphilips</code></span></dd></div>
+</dl>
+
+
+## Gouden-medaille-doelen
+
+De wiki noemt geen gouden-medaille-doel.
+
+
+<small>Bronnen: GTA Wiki ([Mrs. Philips (mission)](https://gta.fandom.com/wiki/Mrs._Philips_%28mission%29)). Geraadpleegd op 2026-12-12.</small>

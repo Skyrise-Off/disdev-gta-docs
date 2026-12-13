@@ -19,12 +19,11 @@ generated: true
 Repülőgép- és fegyvergyártó (GTA Online, 2024).
 
 <dl class="dd-facts">
-<div><dt>Wikioldal</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Eberhard">Eberhard</a></span></dd></div>
 <div><dt>Játékok (wiki)</dt><dd><span class="vval">GTA Online</span></dd></div>
 <div><dt>Valós ihlet (wiki)</dt><dd><span class="vval">Lockheed Martin</span></dd></div>
 <div><dt>Név a játék adataiban</dt><dd><span class="vval"><code>Eberhard</code></span></dd></div>
 <div><dt>Járműtípusok</dt><dd><span class="vval">repülőgépek</span></dd></div>
-<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png">Eberhard-GTAO-LogoOnWhite.png</a></span></dd></div>
+<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><code>Eberhard-GTAO-LogoOnWhite.png</code></span></dd></div>
 </dl>
 
 ## Modellek
@@ -39,4 +38,4 @@ Képek: [FiveM-dokumentáció](https://docs.fivem.net/docs/game-references/vehic
 
 ## Megjegyzések
 
-- Megtekintve: 2026-12-12.
+- Források: GTA Wiki ([Eberhard](https://gta.fandom.com/wiki/Eberhard)). Megtekintve: 2026-12-12.

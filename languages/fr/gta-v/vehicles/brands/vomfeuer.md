@@ -19,12 +19,11 @@ generated: true
 Fabricant d'armes autrichien ; n'apparaît comme marque que sur une remorque militaire dans les données.
 
 <dl class="dd-facts">
-<div><dt>Page du wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Jeux (selon le wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Inspiration réelle (selon le wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Nom dans les données du jeu</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Types de véhicules</dt><dd><span class="vval">utilitaires</span></dd></div>
-<div><dt>Logo (page du fichier sur le wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (page du fichier sur le wiki)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modèles
@@ -40,4 +39,4 @@ Images : [documentation FiveM](https://docs.fivem.net/docs/game-references/vehic
 ## Notes
 
 - Absente de la catégorie des constructeurs du wiki : c'est d'abord un fabricant d'armes, voir [ses armes](../../weapons/manufacturers/vom-feuer.md).
-- Consulté le 2026-12-12.
+- Sources: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Consulté le 2026-12-12.

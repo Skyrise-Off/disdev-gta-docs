@@ -1,0 +1,37 @@
+---
+title: "Pfister Design"
+parent: "Obchody a autosalony"
+grand_parent: "Firmy"
+nav_exclude: true
+permalink: "/cs/gta-v/companies/shops/pfister-design.html"
+lang: "cs"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Pfister Design
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/5b/PfisterDesign-GTAV-Logo.png/revision/latest?cb=20180722192858" alt="Logo Pfister Design" style="--logo-w: 41%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:PfisterDesign-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Druh</dt><dd><span class="vval">Fashion</span></dd></div>
+<div><dt>Hry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Parodie na</dt><dd><span class="vval">Porsche Design</span></dd></div>
+<div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Soubor loga</dt><dd><span class="vval"><code>PfisterDesign-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Místa
+
+Wiki neuvádí žádné místo.
+
+Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé.
+
+
+
+<small>Zdroje: GTA Wiki ([Pfister Design](https://gta.fandom.com/wiki/Pfister_Design)). Navštíveno 2026-12-12.</small>

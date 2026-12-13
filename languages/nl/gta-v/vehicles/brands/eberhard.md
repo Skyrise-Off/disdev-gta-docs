@@ -19,12 +19,11 @@ generated: true
 Vliegtuig- en wapenfabrikant (GTA Online, 2024).
 
 <dl class="dd-facts">
-<div><dt>Wikipagina</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Eberhard">Eberhard</a></span></dd></div>
 <div><dt>Games (wiki)</dt><dd><span class="vval">GTA Online</span></dd></div>
 <div><dt>Echte inspiratie (wiki)</dt><dd><span class="vval">Lockheed Martin</span></dd></div>
 <div><dt>Naam in de gamegegevens</dt><dd><span class="vval"><code>Eberhard</code></span></dd></div>
 <div><dt>Voertuigtypes</dt><dd><span class="vval">vliegtuigen</span></dd></div>
-<div><dt>Logo (bestandspagina op de wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png">Eberhard-GTAO-LogoOnWhite.png</a></span></dd></div>
+<div><dt>Logo (bestandspagina op de wiki)</dt><dd><span class="vval"><code>Eberhard-GTAO-LogoOnWhite.png</code></span></dd></div>
 </dl>
 
 ## Modellen
@@ -39,4 +38,4 @@ Afbeeldingen: [FiveM-documentatie](https://docs.fivem.net/docs/game-references/v
 
 ## Opmerkingen
 
-- Geraadpleegd op 2026-12-12.
+- Bronnen: GTA Wiki ([Eberhard](https://gta.fandom.com/wiki/Eberhard)). Geraadpleegd op 2026-12-12.

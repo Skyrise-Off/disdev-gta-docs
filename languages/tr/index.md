@@ -18,9 +18,9 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# GTA Docs
+# GTA Dev Docs
 
-Grand Theft Auto evreni üzerine, ilerledikçe doldurulan bir bilgi bankası: oyunla ilgili bir şey araştırdığımızda, bir dahaki sefere bulmak için buraya kaydediyoruz.
+FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında belgeler, GTA V ile başlıyor: oyun verileri, kod adları, hash değerleri ve koordinatlar, her bilgi kaynaklı.
 
 {% include cards.html items=page.cards %}
 

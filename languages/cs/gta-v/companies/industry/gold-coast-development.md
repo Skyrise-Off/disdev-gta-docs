@@ -1,0 +1,37 @@
+---
+title: "Gold Coast Development"
+parent: "Energie, průmysl a nemovitosti"
+grand_parent: "Firmy"
+nav_exclude: true
+permalink: "/cs/gta-v/companies/industry/gold-coast-development.html"
+lang: "cs"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Gold Coast Development
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/99/GoldCoastDevelopment-GTAV-Logo.png/revision/latest?cb=20150524205239" alt="Logo Gold Coast Development" style="--logo-w: 85%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:GoldCoastDevelopment-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Druh</dt><dd><span class="vval">Real Estate Developer</span></dd></div>
+<div><dt>Hry</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Burzovní symbol</dt><dd><span class="vval"><code>LCN: GCD</code></span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Soubor loga</dt><dd><span class="vval"><code>GoldCoastDevelopment-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Místa
+
+- Los Santos
+
+Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé.
+
+
+
+<small>Zdroje: GTA Wiki ([Gold Coast Development](https://gta.fandom.com/wiki/Gold_Coast_Development)). Navštíveno 2026-12-12.</small>

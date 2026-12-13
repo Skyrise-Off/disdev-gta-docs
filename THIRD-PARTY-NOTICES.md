@@ -36,8 +36,12 @@ The `github`, `discord` and `patreon` symbols come from [Simple Icons](https://s
 
 ## Game material (Rockstar Games)
 
-Vehicle and weapon pictures (FiveM documentation), brand logos, the GTA V logo and heist pictures (GTA Wiki on Fandom) are **linked from their source sites**, not stored here. They are © Take-Two Interactive / Rockstar Games and their owners, shown as non-commercial fan use under Rockstar's policy on fan use of its material. GTA Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive.
+Vehicle and weapon pictures (FiveM documentation), brand, company and product logos, the GTA V logo, heist and mission pictures (GTA Wiki on Fandom) are **linked from their source sites**, not stored here. They are © Take-Two Interactive / Rockstar Games and their owners, shown as non-commercial fan use under Rockstar's policy on fan use of its material. GTA Dev Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive.
 
 ## GTA Wiki (Fandom) text
 
 Facts are taken from the [GTA Wiki](https://gta.fandom.com/) and restated in our own words; no wiki text is copied. The wiki's text is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); if you notice a passage that is too close to the wiki, please report it so we can rewrite it.
+
+## Game script names
+
+Mission pages give the file names of the game scripts (for example `armenian1`) and the mission identifier string found in each one, read in the public decompiled copy [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Only these names are quoted, as facts; no game code is copied here.

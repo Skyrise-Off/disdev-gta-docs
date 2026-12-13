@@ -17,12 +17,11 @@ generated: true
 Amerikansk flyproducent: militær-, politi- og nyttefly og -helikoptere.
 
 <dl class="dd-facts">
-<div><dt>Wikiside</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Western_Company">Western Company</a></span></dd></div>
 <div><dt>Spil (wiki)</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Virkelig inspiration (wiki)</dt><dd><span class="vval">Boeing, Sikorsky</span></dd></div>
 <div><dt>Navn i spildataene</dt><dd><span class="vval"><code>Western</code></span></dd></div>
 <div><dt>Køretøjstyper</dt><dd><span class="vval">fly</span></dd></div>
-<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:WesternCompany-GTAO-Logo.png">WesternCompany-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><code>WesternCompany-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -41,4 +40,4 @@ Billeder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/ve
 ## Noter
 
 - I spildataene bærer begge Western-mærker det samme navn `Western`. Her står fly under [Western Company](westerncompany.md) og resten under [Western Motorcycle Company](western.md). Wikiens Western-helikoptere ([Maverick](../catalogue/helicopters.md#maverick), [Cargobob](../catalogue/helicopters.md#cargobob), [Annihilator](../catalogue/helicopters.md#annihilator)…) har intet mærke i dataene.
-- Set den 2026-12-12.
+- Kilder: GTA Wiki ([Western Company](https://gta.fandom.com/wiki/Western_Company)). Set den 2026-12-12.

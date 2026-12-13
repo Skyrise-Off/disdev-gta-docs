@@ -17,7 +17,6 @@ generated: true
 Hersteller von Landmaschinen (Rasenmäher, Traktor).
 
 <dl class="dd-facts">
-<div><dt>Wiki-Seite</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></span></dd></div>
 <div><dt>Spiele (Wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Reales Vorbild (Wiki)</dt><dd><span class="vval">John Deere</span></dd></div>
 <div><dt>Name in den Spieldaten</dt><dd><span class="vval">— (kein Modell trägt dieses Emblem)</span></dd></div>
@@ -32,4 +31,4 @@ Hersteller von Landmaschinen (Rasenmäher, Traktor).
 ## Hinweise
 
 - Kein Modell trägt dieses Emblem in den Spieldaten. Das Wiki verknüpft die Marke mit: [Fieldmaster](../catalogue/utility.md#tractor2), [Mower](../catalogue/utility.md#mower) ([Kategorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Jack_Sheepe)).
-- Abgerufen am 2026-12-12.
+- Quellen: GTA Wiki ([Jack Sheepe](https://gta.fandom.com/wiki/Jack_Sheepe)). Abgerufen am 2026-12-12.

@@ -19,12 +19,11 @@ generated: true
 Flygplans- och vapentillverkare (GTA Online, 2024).
 
 <dl class="dd-facts">
-<div><dt>Wikisida</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Eberhard">Eberhard</a></span></dd></div>
 <div><dt>Spel (wiki)</dt><dd><span class="vval">GTA Online</span></dd></div>
 <div><dt>Verklig förebild (wiki)</dt><dd><span class="vval">Lockheed Martin</span></dd></div>
 <div><dt>Namn i speldatan</dt><dd><span class="vval"><code>Eberhard</code></span></dd></div>
 <div><dt>Fordonstyper</dt><dd><span class="vval">flygplan</span></dd></div>
-<div><dt>Logotyp (filsida på wikin)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png">Eberhard-GTAO-LogoOnWhite.png</a></span></dd></div>
+<div><dt>Logotyp (filsida på wikin)</dt><dd><span class="vval"><code>Eberhard-GTAO-LogoOnWhite.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -39,4 +38,4 @@ Bilder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/vehi
 
 ## Anteckningar
 
-- Hämtad 2026-12-12.
+- Källor: GTA Wiki ([Eberhard](https://gta.fandom.com/wiki/Eberhard)). Hämtad 2026-12-12.

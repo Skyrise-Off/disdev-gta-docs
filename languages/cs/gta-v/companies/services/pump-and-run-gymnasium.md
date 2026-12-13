@@ -1,0 +1,37 @@
+---
+title: "Pump & Run Gymnasium"
+parent: "Služby"
+grand_parent: "Firmy"
+nav_exclude: true
+permalink: "/cs/gta-v/companies/services/pump-and-run-gymnasium.html"
+lang: "cs"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Pump &amp; Run Gymnasium
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b9/Pump%26RunGymnasium-GTAV-Logo.png/revision/latest?cb=20150531130603" alt="Logo Pump &amp; Run Gymnasium" style="--logo-w: 38%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Pump&RunGymnasium-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Druh</dt><dd><span class="vval">Gymnasium</span></dd></div>
+<div><dt>Hry</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Burzovní symbol</dt><dd><span class="vval"><code>BAWSAQ: PMP</code></span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Soubor loga</dt><dd><span class="vval"><code>Pump&amp;RunGymnasium-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Místa
+
+- Rockford Hills, Los Santos
+
+Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé.
+
+
+
+<small>Zdroje: GTA Wiki ([Pump &amp; Run Gymnasium](https://gta.fandom.com/wiki/Pump_&_Run_Gymnasium)). Navštíveno 2026-12-12.</small>

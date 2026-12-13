@@ -19,10 +19,11 @@ const buildCharacters = require('./sections/characters.js');
 const buildMissions = require('./sections/missions.js');
 const buildCompanies = require('./sections/companies.js');
 const SECTIONS = require('./i18n/sections.js');
+const PAGES = require('./i18n/pages.js'); // texts of the mission, company, brand and IPL pages
 
 for (const lang of LANGS) {
   const t = require(`./i18n/${lang}.js`);
-  const S = SECTIONS[lang]; // texts of places, characters, missions, companies, brands and trunk facts
+  const S = { ...SECTIONS[lang], ...PAGES[lang], titles: { ...SECTIONS[lang].titles, ...PAGES[lang].titles } }; // texts of places, characters, missions, companies, brands and trunk facts
   const L = { ...(CARDS[lang] || CARDS.en), trunk: S.trunk };
   const HX = heistTexts(lang).ui; // every language of _config.yml needs its file
   const T = t.titles;

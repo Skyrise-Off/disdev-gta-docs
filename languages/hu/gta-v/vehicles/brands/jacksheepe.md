@@ -17,7 +17,6 @@ generated: true
 Mezőgazdasági gépek gyártója (fűnyíró, traktor).
 
 <dl class="dd-facts">
-<div><dt>Wikioldal</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></span></dd></div>
 <div><dt>Játékok (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Valós ihlet (wiki)</dt><dd><span class="vval">John Deere</span></dd></div>
 <div><dt>Név a játék adataiban</dt><dd><span class="vval">— (egyetlen modell sem viseli ezt a jelzést)</span></dd></div>
@@ -32,4 +31,4 @@ Mezőgazdasági gépek gyártója (fűnyíró, traktor).
 ## Megjegyzések
 
 - A játék adataiban egyetlen modell sem viseli ezt a jelzést. A wiki ezekhez kapcsolja: [Fieldmaster](../catalogue/utility.md#tractor2), [Mower](../catalogue/utility.md#mower) ([kategória](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Jack_Sheepe)).
-- Megtekintve: 2026-12-12.
+- Források: GTA Wiki ([Jack Sheepe](https://gta.fandom.com/wiki/Jack_Sheepe)). Megtekintve: 2026-12-12.

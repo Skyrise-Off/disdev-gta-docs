@@ -1,0 +1,39 @@
+---
+title: "Evil"
+parent: "Nebenmissionen"
+grand_parent: "Missionen"
+nav_order: 78
+nav_exclude: true
+permalink: "/de/gta-v/missions/side/evil.html"
+lang: "de"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Evil
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/Evil-Mission-GTAV.png/revision/latest?cb=20150821214842" alt="Evil" width="1200" height="675" loading="lazy">
+
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:Evil-Mission-GTAV.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Reihe</dt><dd><span class="vval">Dr. Friedlander</span></dd></div>
+<div><dt>Auftraggeber</dt><dd><span class="vval">Kein Auftraggeber</span></dd></div>
+<div><dt>Charaktere</dt><dd><span class="vval">Michael De Santa</span></dd></div>
+<div><dt>Ort</dt><dd><span class="vval">Isiah Friedlander's Office, Pacific Bluffs</span></dd></div>
+<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../story/fame-or-shame.html">Fame or Shame</a></span></dd></div>
+<div><dt>Schaltet frei</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Belohnung</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Erfolg</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Spielskripte</dt><dd><span class="vval">Unbekannt</span></dd></div>
+</dl>
+
+
+## Goldmedaillen-Ziele
+
+Das Wiki nennt kein Goldmedaillen-Ziel.
+
+
+<small>Quellen: GTA Wiki ([Evil](https://gta.fandom.com/wiki/Evil)). Abgerufen am 2026-12-12.</small>

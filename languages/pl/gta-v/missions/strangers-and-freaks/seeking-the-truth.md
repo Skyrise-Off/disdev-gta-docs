@@ -1,0 +1,39 @@
+---
+title: "Seeking the Truth"
+parent: "Strangers and Freaks"
+grand_parent: "Misje"
+nav_order: 110
+nav_exclude: true
+permalink: "/pl/gta-v/missions/strangers-and-freaks/seeking-the-truth.html"
+lang: "pl"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Seeking the Truth
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/3a/Michael-GTAV-SeekingTruth.jpg/revision/latest?cb=20131107021448" alt="Seeking the Truth" width="1200" height="675" loading="lazy">
+
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:Michael-GTAV-SeekingTruth.jpg) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Seria</dt><dd><span class="vval">Epsilon Program</span></dd></div>
+<div><dt>Zleceniodawca</dt><dd><span class="vval">Epsilon Program</span></dd></div>
+<div><dt>Postacie</dt><dd><span class="vval">Michael De Santa</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">Raton Canyon</span></dd></div>
+<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Completing the &quot;Evaluate your Identity&quot; form on epsilonprogram.com</span></dd></div>
+<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
+<div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Skrypty gry</dt><dd><span class="vval">skrypty tej postaci: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
+</dl>
+
+
+## Cele złotego medalu
+
+Wiki nie podaje celów złotego medalu.
+
+
+<small>Źródła: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Sprawdzono 2026-12-12.</small>

@@ -92,16 +92,16 @@ ${B.notes.map(x => '- ' + (typeof x === 'function' ? x(vehicles.filter(v => !v.m
 ${B.mentionedIntro}
 
 | ${B.mentionedCols.join(' | ')} |
-|---|---|---|
-${others.mentioned.map(o => `| ${o.name} | ${pick(o.note)} | [wiki](${o.wiki}) |`).join('\n')}
+|---|---|
+${others.mentioned.map(o => `| ${o.name} | ${pick(o.note)} |`).join('\n')}
 
 ## ${B.otherHead}
 
 ${B.otherIntro}
 
 | ${B.otherCols.join(' | ')} |
-|---|---|---|---|
-${others.other.map(o => `| ${pick(o.name)} | ${pick(o.games)} | ${o.inspiration || '—'} | [wiki](${wikiUrl(o.wiki)}) |`).join('\n')}
+|---|---|---|
+${others.other.map(o => `| ${pick(o.name)} | ${pick(o.games)} | ${o.inspiration || '—'} |`).join('\n')}
 
 ${B.otherNote}
 
@@ -117,8 +117,8 @@ ${sourcesLine(t)}
 ${B.tableIntro(brands.length)} ${sourcesLine(t)}
 
 | ${B.tableCols.join(' | ')} |
-|---|---|---|---|---|
-${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''} | [${b.name}](${b.slug}.md) | ${b.inspiration || '—'} | ${kinds(vehicles.filter(v => v.make === b.make && b.make)).map(k => t.kinds[k]).join(', ') || '—'} | [wiki](${wikiUrl(b.wiki)}) |`).join('\n')}
+|---|---|---|---|
+${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''} | [${b.name}](${b.slug}.md) | ${b.inspiration || '—'} | ${kinds(vehicles.filter(v => v.make === b.make && b.make)).map(k => t.kinds[k]).join(', ') || '—'} |`).join('\n')}
 `);
   const Br = t.brand;
   for (const b of brands) {
@@ -129,7 +129,7 @@ ${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''}
     if (b.slug === 'vomfeuer') notes.push(Br.vomfeuer);
     if (b.slug === 'coil') notes.push(Br.coil);
     if (b.slug === 'pedcycles') notes.push(Br.pedcycles);
-    notes.push(sourcesLine(t));
+    notes.push(`${t.words.sources}: GTA Wiki ([${b.wiki}](${wikiUrl(b.wiki).replace(/\(/g, '%28').replace(/\)/g, '%29')})). ${sourcesLine(t)}`);
     const models = list.length ? `${Br.modelsIntro(list.length)}
 
 ${Br.imagesLine}
@@ -148,12 +148,11 @@ ${b.desc[lang] || (t.brandDesc || {})[b.slug] || b.desc.en}
 
 <dl class="dd-facts">
 ${[
-  [Br.info[0], `<a href="${wikiUrl(b.wiki)}">${esc(b.wiki)}</a>`],
   [Br.info[1], esc(b.games || '—')],
   [Br.info[2], esc(b.inspiration || '—')],
   [Br.info[3], b.make ? `<code>${b.make.startsWith('Western') ? 'Western' : b.make}</code>` : Br.noData],
   [Br.info[4], kinds(list).map(k => t.kinds[k]).join(', ') || '—'],
-  [Br.info[5], b.logoFile ? `<a href="${fileUrl(b.logoFile)}">${esc(b.logoFile)}</a>` : '—'],
+  [Br.info[5], b.logoFile ? `<code>${esc(b.logoFile)}</code>` : '—'],
 ].map(([k, v]) => row(k, v)).join('\n')}
 </dl>
 

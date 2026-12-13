@@ -1,0 +1,37 @@
+---
+title: "Veneer"
+parent: "Péče a úklid"
+grand_parent: "Značky"
+nav_exclude: true
+permalink: "/cs/gta-v/brands/care/veneer.html"
+lang: "cs"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Veneer
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/34/Veneer-Logo.png/revision/latest?cb=20240122034040" alt="Logo Veneer" style="--logo-w: 58%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Veneer-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Druh</dt><dd><span class="vval">Cosmetics Company</span></dd></div>
+<div><dt>Hry</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Soubor loga</dt><dd><span class="vval"><code>Veneer-Logo.png</code></span></dd></div>
+</dl>
+
+## Místa
+
+Wiki neuvádí žádné místo.
+
+Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé.
+
+
+
+<small>Zdroje: GTA Wiki ([Veneer](https://gta.fandom.com/wiki/Veneer)). Navštíveno 2026-12-12.</small>

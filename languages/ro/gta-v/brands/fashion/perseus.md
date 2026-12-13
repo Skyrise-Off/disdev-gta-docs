@@ -1,0 +1,38 @@
+---
+title: "Perseus"
+parent: "Modă"
+grand_parent: "Mărci"
+nav_exclude: true
+permalink: "/ro/gta-v/brands/fashion/perseus.html"
+lang: "ro"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Perseus
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/c/ce/Perseus-logo.png/revision/latest?cb=20180919140350" alt="Logo Perseus" style="--logo-w: 46%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Perseus-logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tip</dt><dd><span class="vval">High-end clothing and accessories</span></dd></div>
+<div><dt>Jocuri</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
+<div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Simbol bursier</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Fișierul logoului</dt><dd><span class="vval"><code>Perseus-logo.png</code></span></dd></div>
+</dl>
+
+## Locuri
+
+- Liberty City, Liberty
+- Los Santos, San Andreas
+
+Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute.
+
+
+
+<small>Surse: GTA Wiki ([Perseus](https://gta.fandom.com/wiki/Perseus)). Consultat la 2026-12-12.</small>

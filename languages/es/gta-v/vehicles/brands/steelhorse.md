@@ -17,7 +17,6 @@ generated: true
 Fabricante estadounidense de choppers; según la wiki, sus modelos no muestran ningún logotipo.
 
 <dl class="dd-facts">
-<div><dt>Página de la wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Steel_Horse">Steel Horse</a></span></dd></div>
 <div><dt>Juegos (wiki)</dt><dd><span class="vval">GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online</span></dd></div>
 <div><dt>Inspiración real (wiki)</dt><dd><span class="vval">American IronHorse</span></dd></div>
 <div><dt>Nombre en los datos del juego</dt><dd><span class="vval">— (ningún modelo lleva este emblema)</span></dd></div>
@@ -32,4 +31,4 @@ Fabricante estadounidense de choppers; según la wiki, sus modelos no muestran n
 ## Notas
 
 - Ningún modelo lleva este emblema en los datos del juego. La wiki la relaciona con: [Hexer](../catalogue/motorcycles.md#hexer), [Zombie](../catalogue/motorcycles.md#zombiea) ([categoría](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Steel_Horse)).
-- Consultado el 2026-12-12.
+- Fuentes: GTA Wiki ([Steel Horse](https://gta.fandom.com/wiki/Steel_Horse)). Consultado el 2026-12-12.

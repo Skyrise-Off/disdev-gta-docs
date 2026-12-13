@@ -19,12 +19,11 @@ generated: true
 Østrigsk våbenproducent; optræder kun som køretøjsmærke på en militærtrailer i spildataene.
 
 <dl class="dd-facts">
-<div><dt>Wikiside</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Spil (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Virkelig inspiration (wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Navn i spildataene</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Køretøjstyper</dt><dd><span class="vval">nyttekøretøjer</span></dd></div>
-<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -40,4 +39,4 @@ Billeder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/ve
 ## Noter
 
 - Ikke i wikiens kategori over køretøjsproducenter: det er først og fremmest en våbenproducent, se [dets våben](../../weapons/manufacturers/vom-feuer.md).
-- Set den 2026-12-12.
+- Kilder: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Set den 2026-12-12.

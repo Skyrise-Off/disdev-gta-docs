@@ -1,5 +1,5 @@
 // Page icons (assets/images/icons.svg: Tabler Icons, MIT) and the card url -> icon lookup.
-const { LANGS, CLASS_SLUG } = require('./data.js');
+const { LANGS, CLASS_SLUG, DATA } = require('./data.js');
 
 // ---------- icons (assets/images/icons.svg: Tabler Icons, MIT) ----------
 const CLASS_ICON = ['car', 'car', 'car-suv', 'car', 'car', 'car', 'car', 'car', 'motorbike', 'car-4wd', 'bulldozer', 'tractor', 'truck-delivery', 'bike', 'sailboat', 'helicopter', 'plane', 'bus', 'ambulance', 'tank', 'truck', 'train', 'steering-wheel'];
@@ -13,6 +13,11 @@ const ICONS = {
   'gta-v/heists/index.md': 'moneybag', 'gta-v/heists/story-mode.md': 'device-gamepad-2', 'gta-v/heists/gta-online.md': 'world', 'gta-v/missions/index.md': 'flag', 'gta-v/natives-and-data/index.md': 'code',
 };
 CLASS_SLUG.forEach((c, i) => { ICONS[`gta-v/vehicles/catalogue/${c}.md`] = CLASS_ICON[i]; });
+ICONS['gta-v/places/ipls/index.md'] = 'list-details';
+for (const p of ['story-mode', 'side-missions', 'strangers-and-freaks']) ICONS['gta-v/missions/' + p + '.md'] = 'flag';
+ICONS['gta-v/missions/gta-online.md'] = 'world';
+for (const g of DATA('companies.json').groups) ICONS['gta-v/companies/' + g.id + '.md'] = 'building-store';
+for (const g of DATA('product-brands.json').groups) ICONS['gta-v/brands/' + g.id + '.md'] = 'tag';
 for (const [c, ic] of Object.entries(WEAPON_ICON)) ICONS[`gta-v/weapons/${c}.md`] = ic;
 // card url (site path, any language) -> icon of the page it opens
 const iconForUrl = u => {

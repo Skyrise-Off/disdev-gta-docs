@@ -17,7 +17,6 @@ generated: true
 Producent maszyn rolniczych (kosiarka, traktor).
 
 <dl class="dd-facts">
-<div><dt>Strona na wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></span></dd></div>
 <div><dt>Gry (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Inspiracja z prawdziwego świata (wiki)</dt><dd><span class="vval">John Deere</span></dd></div>
 <div><dt>Nazwa w danych gry</dt><dd><span class="vval">— (żaden model nie nosi tego znaczka)</span></dd></div>
@@ -32,4 +31,4 @@ Producent maszyn rolniczych (kosiarka, traktor).
 ## Uwagi
 
 - Żaden model nie nosi tego znaczka w danych gry. Wiki łączy markę z: [Fieldmaster](../catalogue/utility.md#tractor2), [Mower](../catalogue/utility.md#mower) ([kategoria](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Jack_Sheepe)).
-- Sprawdzono 2026-12-12.
+- Źródła: GTA Wiki ([Jack Sheepe](https://gta.fandom.com/wiki/Jack_Sheepe)). Sprawdzono 2026-12-12.

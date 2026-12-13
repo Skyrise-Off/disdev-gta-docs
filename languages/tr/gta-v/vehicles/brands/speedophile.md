@@ -19,12 +19,11 @@ generated: true
 Jet ski üreticisi (Seashark serisi).
 
 <dl class="dd-facts">
-<div><dt>Wiki sayfası</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></span></dd></div>
 <div><dt>Oyunlar (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Gerçek dünyadaki ilham kaynağı (wiki)</dt><dd><span class="vval">Sea-Doo</span></dd></div>
 <div><dt>Oyun verilerindeki adı</dt><dd><span class="vval"><code>Speedophile</code></span></dd></div>
 <div><dt>Araç türleri</dt><dd><span class="vval">tekneler</span></dd></div>
-<div><dt>Logo (wiki dosya sayfası)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (wiki dosya sayfası)</dt><dd><span class="vval"><code>Speedophile-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -41,4 +40,4 @@ Resimler: [FiveM belgeleri](https://docs.fivem.net/docs/game-references/vehicle-
 
 ## Notlar
 
-- Erişim tarihi: 2026-12-12.
+- Kaynaklar: GTA Wiki ([Speedophile](https://gta.fandom.com/wiki/Speedophile)). Erişim tarihi: 2026-12-12.

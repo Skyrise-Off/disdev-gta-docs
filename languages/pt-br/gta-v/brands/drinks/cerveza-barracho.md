@@ -1,0 +1,37 @@
+---
+title: "Cerveza Barracho"
+parent: "Bebidas"
+grand_parent: "Marcas"
+nav_exclude: true
+permalink: "/pt-br/gta-v/brands/drinks/cerveza-barracho.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Cerveza Barracho
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/5b/CervezaBarracho-GTAV-Logo.png/revision/latest?cb=20160625105357" alt="Logo Cerveza Barracho" style="--logo-w: 44%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:CervezaBarracho-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tipo</dt><dd><span class="vval">Alcohol brand</span></dd></div>
+<div><dt>Jogos</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</span></dd></div>
+<div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Código na bolsa</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Arquivo do logo</dt><dd><span class="vval"><code>CervezaBarracho-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Locais
+
+O wiki não informa nenhum local.
+
+Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui.
+
+
+
+<small>Fontes: GTA Wiki ([Cerveza Barracho](https://gta.fandom.com/wiki/Cerveza_Barracho)). Consultado em 2026-12-12.</small>

@@ -6,7 +6,7 @@ module.exports = {
   ui: {
     language: 'Limbă',
     name: 'Română',
-    search: 'Caută în GTA Docs',
+    search: 'Caută în GTA Dev Docs',
     footer: 'Fără legătură cu Rockstar Games sau Take-Two Interactive și neaprobat de acestea. Doar fapte și linkuri; surse pe fiecare pagină.',
     nav_footer: 'Fără legătură cu Rockstar Games.',
     license: 'Textele, datele și ilustrațiile noastre sunt publicate sub <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: utilizare liberă, fără atribuire. Imaginile legate (documentația FiveM, GTA Wiki), precum și numele și mărcile jocului aparțin Rockstar Games și nu sunt incluse.',
@@ -20,7 +20,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${n === 1 ? one : de(n) + many}`,
   words: { vehicle: 'vehicul', vehicles: 'vehicule', model: 'model', models: 'modele', weapon: 'armă', weapons: 'arme', brand: 'Marcă', manufacturer: 'Producător', noBrand: 'Fără marcă', unknownMaker: 'Nenumit de wiki', noImage: 'Fără imagine', noModel: 'niciun model cu această emblemă', consulted: 'Consultat la', sources: 'Surse', notes: 'Note', back: 'Înapoi la' },
   home: {
-    intro: 'O bază de cunoștințe despre universul Grand Theft Auto, completată pe parcurs: când căutăm ceva despre joc, îl punem aici ca să-l găsim data viitoare.',
+    intro: 'Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V: date din joc, nume de cod, hash-uri și coordonate, fiecare informație cu sursă.',
     notice: '**Fără afiliere.** Acest site nu este afiliat, aprobat sau susținut de Rockstar Games sau Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online și numele citate aparțin proprietarilor lor.',
     images: '**Imagini.** Imaginile vehiculelor și armelor, precum și logourile mărcilor sunt afișate de pe site-urile sursă (documentația FiveM, GTA Wiki); aparțin Rockstar Games și nu sunt stocate aici. Ilustrațiile cardurilor de categorie au fost generate cu AI (ChatGPT): nu sunt grafică Rockstar.',
     license: '**Licență.** Textele, fișierele de date, uneltele și ilustrațiile cardurilor noastre sunt publicate sub [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domeniu public): folosiți-le liber, fără atribuire. Imaginile legate, precum și numele și mărcile jocului aparțin Rockstar Games și nu sunt incluse.',
@@ -51,9 +51,9 @@ module.exports = {
       n => `${n} ${de(n)}vehicule din datele jocului nu au marcă (autobuze, vehicule de intervenție, majoritatea elicopterelor, remorci, trenuri…).`,
     ],
     mentionedHead: 'Menționate sau eliminate în GTA V', mentionedIntro: 'Niciun vehicul conducibil în joc; fără pagină proprie.',
-    mentionedCols: ['Marcă', 'Ce spune wiki-ul', 'Wiki'],
+    mentionedCols: ['Marcă', 'Ce spune wiki-ul'],
     otherHead: 'Alte jocuri', otherIntro: 'Mărci absente din GTA V și GTA Online (universul 3D, GTA IV, GTA VI). Deocamdată fără pagină proprie.',
-    otherCols: ['Marcă', 'Jocuri (wiki)', 'Inspirație reală (wiki)', 'Wiki'],
+    otherCols: ['Marcă', 'Jocuri (wiki)', 'Inspirație reală (wiki)'],
     otherNote: 'NAG nu este în categoria din wiki, dar apare în pagina sa de listă. Mărcile prezente în GTA V și în jocuri mai vechi ([Albany](albany.md), [Karin](karin.md)…) sunt în prima secțiune.',
     sourcesList: [
       '**Wiki**: pagini de categorie și de marcă citite prin API-ul MediaWiki (`gta.fandom.com/api.php`). Păstrăm faptele (jocuri, inspirație, numele fișierului logo), niciodată textul.',
@@ -61,7 +61,7 @@ module.exports = {
       '**Imagini**: logourile sunt afișate de pe GTA Wiki, imaginile vehiculelor din documentația FiveM; aparțin Rockstar Games și nu sunt stocate aici.',
     ],
     tableIntro: n => `Cele ${n} ${de(n)}mărci din GTA V și GTA Online într-un singur tabel. *Inspirație reală* = inspirația principală conform [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Tipuri* = după clasele modelelor. Înapoi la [mărci](index.md).`,
-    tableCols: ['Logo', 'Marcă', 'Inspirație reală (wiki)', 'Tipuri', 'Wiki'],
+    tableCols: ['Logo', 'Marcă', 'Inspirație reală (wiki)', 'Tipuri'],
   },
   brand: {
     logoSource: 'Logo', info: ['Pagina din wiki', 'Jocuri (wiki)', 'Inspirație reală (wiki)', 'Numele în datele jocului', 'Tipuri de vehicule', 'Logo (pagina fișierului în wiki)'],

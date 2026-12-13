@@ -1,0 +1,40 @@
+---
+title: "Tenshun"
+parent: "Électronique"
+grand_parent: "Marques"
+nav_exclude: true
+permalink: "/fr/gta-v/brands/electronics/tenshun.html"
+lang: "fr"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Tenshun
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/12/Tenshun-Logo-GTAO.png/revision/latest?cb=20180701014446" alt="Logo Tenshun" style="--logo-w: 72%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Tenshun-Logo-GTAO.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Type</dt><dd><span class="vval">Consumer electronics &amp; industrial equipment</span></dd></div>
+<div><dt>Jeux</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Code boursier</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Statut</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Fichier du logo</dt><dd><span class="vval"><code>Tenshun-Logo-GTAO.png</code></span></dd></div>
+</dl>
+
+## Lieux
+
+Aucun lieu donné par le wiki.
+
+Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici.
+
+## Produits
+
+- Products
+
+
+<small>Sources: GTA Wiki ([Tenshun](https://gta.fandom.com/wiki/Tenshun)). Consulté le 2026-12-12.</small>

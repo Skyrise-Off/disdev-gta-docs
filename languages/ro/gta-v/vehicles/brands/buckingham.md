@@ -19,12 +19,11 @@ generated: true
 Producător de aeronave: avioane și elicoptere civile și militare.
 
 <dl class="dd-facts">
-<div><dt>Pagina din wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Buckingham">Buckingham</a></span></dd></div>
 <div><dt>Jocuri (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Inspirație reală (wiki)</dt><dd><span class="vval">Learjet, Bell, Airbus Helicopters</span></dd></div>
 <div><dt>Numele în datele jocului</dt><dd><span class="vval"><code>Buckingham</code></span></dd></div>
 <div><dt>Tipuri de vehicule</dt><dd><span class="vval">elicoptere, avioane</span></dd></div>
-<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Buckingham-GTAO-TextLogo.png">Buckingham-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><code>Buckingham-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modele
@@ -55,4 +54,4 @@ Imagini: [documentația FiveM](https://docs.fivem.net/docs/game-references/vehic
 
 ## Note
 
-- Consultat la 2026-12-12.
+- Surse: GTA Wiki ([Buckingham](https://gta.fandom.com/wiki/Buckingham)). Consultat la 2026-12-12.

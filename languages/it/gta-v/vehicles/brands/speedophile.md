@@ -19,12 +19,11 @@ generated: true
 Produttore di moto d'acqua (linea Seashark).
 
 <dl class="dd-facts">
-<div><dt>Pagina della wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></span></dd></div>
 <div><dt>Giochi (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Ispirazione reale (wiki)</dt><dd><span class="vval">Sea-Doo</span></dd></div>
 <div><dt>Nome nei dati del gioco</dt><dd><span class="vval"><code>Speedophile</code></span></dd></div>
 <div><dt>Tipi di veicolo</dt><dd><span class="vval">barche</span></dd></div>
-<div><dt>Logo (pagina del file sulla wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (pagina del file sulla wiki)</dt><dd><span class="vval"><code>Speedophile-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modelli
@@ -41,4 +40,4 @@ Immagini: [documentazione FiveM](https://docs.fivem.net/docs/game-references/veh
 
 ## Note
 
-- Consultato il 2026-12-12.
+- Fonti: GTA Wiki ([Speedophile](https://gta.fandom.com/wiki/Speedophile)). Consultato il 2026-12-12.

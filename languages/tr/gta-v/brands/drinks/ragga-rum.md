@@ -1,0 +1,37 @@
+---
+title: "Ragga Rum"
+parent: "İçecekler"
+grand_parent: "Markalar"
+nav_exclude: true
+permalink: "/tr/gta-v/brands/drinks/ragga-rum.html"
+lang: "tr"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Ragga Rum
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/3f/RaggaRum-GTAV-Logo.png/revision/latest?cb=20150306003505" alt="Logo Ragga Rum" style="--logo-w: 32%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:RaggaRum-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tür</dt><dd><span class="vval">Rum</span></dd></div>
+<div><dt>Oyunlar</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Borsa kodu</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Logo dosyası</dt><dd><span class="vval"><code>RaggaRum-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Yerler
+
+Wiki bir yer vermiyor.
+
+Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor.
+
+
+
+<small>Kaynaklar: GTA Wiki ([Ragga Rum](https://gta.fandom.com/wiki/Ragga_Rum)). Erişim tarihi: 2026-12-12.</small>

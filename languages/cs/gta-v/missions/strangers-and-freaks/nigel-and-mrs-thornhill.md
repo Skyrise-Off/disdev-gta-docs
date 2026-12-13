@@ -1,0 +1,39 @@
+---
+title: "Nigel and Mrs. Thornhill"
+parent: "Strangers and Freaks"
+grand_parent: "Mise"
+nav_order: 132
+nav_exclude: true
+permalink: "/cs/gta-v/missions/strangers-and-freaks/nigel-and-mrs-thornhill.html"
+lang: "cs"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Nigel and Mrs. Thornhill
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/d7/Vinewood_Souvenirs_GTAV_Show_Me_The_Map.png/revision/latest?cb=20150804114318" alt="Nigel and Mrs. Thornhill" width="1200" height="675" loading="lazy">
+
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:Vinewood_Souvenirs_GTAV_Show_Me_The_Map.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Série</dt><dd><span class="vval">Nigel</span></dd></div>
+<div><dt>Zadavatel</dt><dd><span class="vval">Nigel</span></dd></div>
+<div><dt>Postavy</dt><dd><span class="vval">Trevor Philips</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">North Sheldon Avenue, Vinewood Hills</span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/friends-reunited.html">Friends Reunited</a></span></dd></div>
+<div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-willie.html">Vinewood Souvenirs - Willie</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-tyler.html">Vinewood Souvenirs - Tyler</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-kerry.html">Vinewood Souvenirs - Kerry</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-mark.html">Vinewood Souvenirs - Mark</a></span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">Mrs. Thornhill as a Director Mode character.</span></dd></div>
+<div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
+</dl>
+
+
+## Cíle zlaté medaile
+
+Wiki neuvádí žádný cíl zlaté medaile.
+
+
+<small>Zdroje: GTA Wiki ([Vinewood Souvenirs - Nigel and Mrs. Thornhill](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Nigel_and_Mrs._Thornhill)). Navštíveno 2026-12-12.</small>

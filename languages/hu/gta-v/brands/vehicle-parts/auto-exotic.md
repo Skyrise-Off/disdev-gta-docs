@@ -1,0 +1,37 @@
+---
+title: "Auto Exotic"
+parent: "Járműalkatrészek és tuning"
+grand_parent: "Márkák"
+nav_exclude: true
+permalink: "/hu/gta-v/brands/vehicle-parts/auto-exotic.html"
+lang: "hu"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Auto Exotic
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/33/AutoExotic-GTAV-Logo.png/revision/latest?cb=20191108115701" alt="Logo Auto Exotic" style="--logo-w: 67%" loading="lazy" decoding="async"></span>
+
+<small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:AutoExotic-GTAV-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Típus</dt><dd><span class="vval">Mod shop</span></dd></div>
+<div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logófájl</dt><dd><span class="vval"><code>AutoExotic-GTAV-Logo.png</code></span></dd></div>
+</dl>
+
+## Helyszínek
+
+- Hawick
+
+A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak.
+
+
+
+<small>Források: GTA Wiki ([Auto Exotic](https://gta.fandom.com/wiki/Auto_Exotic)). Megtekintve: 2026-12-12.</small>

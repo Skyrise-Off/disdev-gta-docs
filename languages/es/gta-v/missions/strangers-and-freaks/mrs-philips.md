@@ -1,0 +1,39 @@
+---
+title: "Mrs. Philips"
+parent: "Strangers and Freaks"
+grand_parent: "Misiones"
+nav_order: 130
+nav_exclude: true
+permalink: "/es/gta-v/missions/strangers-and-freaks/mrs-philips.html"
+lang: "es"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Mrs. Philips
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/22/Mrs.Phillips-Cutscene-GTAV.PNG/revision/latest?cb=20140420224325" alt="Mrs. Philips" width="1200" height="675" loading="lazy">
+
+<small>Imagen: [GTA Wiki](https://gta.fandom.com/wiki/File:Mrs.Phillips-Cutscene-GTAV.PNG) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Serie</dt><dd><span class="vval">Mrs. Philips</span></dd></div>
+<div><dt>Encargada por</dt><dd><span class="vval">Mrs. Philips</span></dd></div>
+<div><dt>Personajes</dt><dd><span class="vval">Trevor Philips</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval">The Time's Come If the player chose Option B (Kill Michael), The Third Way If the player chose Option C (Deathwish)</span></dd></div>
+<div><dt>Desbloquea</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logro</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Scripts del juego</dt><dd><span class="vval">scripts de este personaje: <code>mrsphilips1</code>, <code>mrsphilips2</code>, <code>ambient_mrsphilips</code></span></dd></div>
+</dl>
+
+
+## Objetivos de medalla de oro
+
+El wiki no lista objetivos de medalla de oro.
+
+
+<small>Fuentes: GTA Wiki ([Mrs. Philips (mission)](https://gta.fandom.com/wiki/Mrs._Philips_%28mission%29)). Consultado el 2026-12-12.</small>

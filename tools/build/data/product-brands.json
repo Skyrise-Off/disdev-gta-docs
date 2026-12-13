@@ -1,244 +1,1221 @@
 {
- "source": "GTA Wiki, Category:Businesses_in_GTA_V crossed with the brand categories (Fashion brands, Alcohol brands…) (MediaWiki API)",
+ "source": "GTA Wiki, Category:Businesses_in_GTA_V crossed with the brand categories (Fashion brands, Alcohol brands…) (MediaWiki API); facts of each page from its infobox (type, games, locations, founded, real-world reference, stock ticker, logo)",
  "groups": [
   {
    "id": "fashion",
    "items": [
     {
      "name": "Anna Rex",
-     "wiki": "Anna Rex"
+     "wiki": "Anna Rex",
+     "logoFile": "AnnaRex-GTAV-Logo.png",
+     "type": "Fashion retail chain",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Los Santos, San Andreas",
+      "London, United Kingdom",
+      "Paris, France"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/ce/AnnaRex-GTAV-Logo.png/revision/latest?cb=20150206181550",
+     "logoRatio": 1
     },
     {
      "name": "Backside Skateboards",
-     "wiki": "Backside Skateboards"
+     "wiki": "Backside Skateboards",
+     "logoFile": "BacksideSkateboards-GTAV-Logo.png",
+     "type": "Skateboard company",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Merchandise"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/fa/BacksideSkateboards-GTAV-Logo.png/revision/latest?cb=20160623093221",
+     "logoRatio": 1
     },
     {
      "name": "Broker",
-     "wiki": "Broker (brand)"
+     "wiki": "Broker (brand)",
+     "logoFile": "Broker-GTAV-Logo.PNG",
+     "type": "Clothing",
+     "games": [],
+     "locations": [
+      "Morningwood, Los Santos",
+      "Textile City, Los Santos"
+     ],
+     "founded": null,
+     "parody": "Brooklyn Industries",
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b5/Broker-GTAV-Logo.PNG/revision/latest?cb=20160627212841",
+     "logoRatio": 1.633
     },
     {
      "name": "Bull Emic",
-     "wiki": "Bull Emic"
+     "wiki": "Bull Emic",
+     "logoFile": "BullEmic-GTAIV-Logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Bismarck Avenue, Middle Park East, Algonquin, Liberty City"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/48/BullEmic-GTAIV-Logo.png/revision/latest?cb=20160626111100",
+     "logoRatio": 2.199
     },
     {
      "name": "Caca",
-     "wiki": "Caca"
+     "wiki": "Caca",
+     "logoFile": "Caca-GTAV-Logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Merchandise"
+     ],
+     "ticker": null,
+     "status": "Active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/61/Caca-GTAV-Logo.png/revision/latest?cb=20130829122642",
+     "logoRatio": 1.733
     },
     {
      "name": "Chianski",
-     "wiki": "Chianski"
+     "wiki": "Chianski",
+     "logoFile": "Chianski-GTAO-Logo.png",
+     "type": "Clothing Company",
+     "games": [],
+     "locations": [
+      "Blaine County, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c5/Chianski-GTAO-Logo.png/revision/latest?cb=20180731011440",
+     "logoRatio": 1.69
     },
     {
      "name": "Couture Criminalli",
-     "wiki": "Couture Criminalli"
+     "wiki": "Couture Criminalli",
+     "logoFile": "CoutureCriminalli-GTAV-Logo-Texture.png",
+     "type": "High-end clothing and accessories",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Eastbourne Way, Rockford Hills, Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/ae/CoutureCriminalli-GTAV-Logo-Texture.png/revision/latest?cb=20200116071404",
+     "logoRatio": 4
     },
     {
      "name": "Covgari",
-     "wiki": "Covgari"
+     "wiki": "Covgari",
+     "logoFile": "Cougari-GTAV-Logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Rockford Hills, Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Merchandise"
+     ],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a9/Cougari-GTAV-Logo.png/revision/latest?cb=20150530221114",
+     "logoRatio": 8.627
     },
     {
      "name": "Crevis",
-     "wiki": "Crevis"
+     "wiki": "Crevis",
+     "logoFile": "Crevis-GTA4-logo.png",
+     "type": "Casual Clothing/Streetwear",
+     "games": [],
+     "locations": [
+      "Montauk Avenue, Downtown Broker",
+      "Nickel Street, Middle Park East"
+     ],
+     "founded": null,
+     "parody": "Adidas, The North Face",
+     "products": [],
+     "ticker": {
+      "exchange": "BAWSAQ",
+      "symbol": "CRE"
+     },
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a8/Crevis-GTA4-logo.png/revision/latest?cb=20150604134151",
+     "logoRatio": 7.386
     },
     {
      "name": "Croq-A-Hoop",
-     "wiki": "Croq-A-Hoop"
+     "wiki": "Croq-A-Hoop",
+     "logoFile": "Croq-a-Hoop-GTAV-Logo1.png",
+     "type": "Clothing Store",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Shoes"
+     ],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/85/Croq-a-Hoop-GTAV-Logo1.png/revision/latest?cb=20160625101729",
+     "logoRatio": 6.884
     },
     {
      "name": "Curbcrawler Skateboards",
-     "wiki": "Curbcrawler Skateboards"
+     "wiki": "Curbcrawler Skateboards",
+     "logoFile": "CurbcrawlerSkateboards-GTAV-Logo.png",
+     "type": null,
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Los Santos, San Andreas"
+     ],
+     "founded": "1974",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c7/CurbcrawlerSkateboards-GTAV-Logo.png/revision/latest?cb=20230501173033",
+     "logoRatio": 3.077
     },
     {
      "name": "De Koch Diamonds",
-     "wiki": "De Koch Diamonds"
+     "wiki": "De Koch Diamonds",
+     "logoFile": "DeKoch-GTAIV-Logo.png",
+     "type": "Jewelry Store",
+     "games": [],
+     "locations": [
+      "3D UniverseDix Road , Los Santos, San Andreas",
+      "HD UniverseAlbany Avenue, Lancaster, Algonquin, Liberty City",
+      "Columbus Avenue, Star Junction, Algonquin, Liberty City"
+     ],
+     "founded": null,
+     "parody": "De Beers",
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6a/DeKoch-GTAIV-Logo.png/revision/latest?cb=20181122161421",
+     "logoRatio": 2
     },
     {
      "name": "Derriere",
-     "wiki": "Derriere"
+     "wiki": "Derriere",
+     "logoFile": "Derriere-Logo.png",
+     "type": "Clothing Company",
+     "games": [],
+     "locations": [
+      "Liberty City",
+      "Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e4/Derriere-Logo.png/revision/latest?cb=20150605190653",
+     "logoRatio": 2.143
     },
     {
      "name": "Double Denim",
-     "wiki": "Double Denim"
+     "wiki": "Double Denim",
+     "logoFile": "DoubleDenim-GTAV-Logo2.png",
+     "type": "Clothing",
+     "games": [],
+     "locations": [
+      "Burton, Los Santos",
+      "Del Perro, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b7/DoubleDenim-GTAV-Logo2.png/revision/latest?cb=20180920131259",
+     "logoRatio": 2.04
     },
     {
      "name": "Double-P",
-     "wiki": "Double-P"
+     "wiki": "Double-P",
+     "logoFile": "Double-P-Logo.png",
+     "type": "Hip-hop",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Merchandise"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a8/Double-P-Logo.png/revision/latest?cb=20091008133636",
+     "logoRatio": 2.862
     },
     {
      "name": "Enema",
-     "wiki": "Enema"
+     "wiki": "Enema",
+     "logoFile": "Enema-GTAV-Logo-Texture.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Leftwood, Alderney",
+      "Los Santos, San Andreas"
+     ],
+     "founded": "1922",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3a/Enema-GTAV-Logo-Texture.png/revision/latest?cb=20200116235338",
+     "logoRatio": 0.5
     },
     {
      "name": "Eris",
-     "wiki": "Eris (HD Universe)"
+     "wiki": "Eris (HD Universe)",
+     "logoFile": "Eris-GTASA-Logo.svg",
+     "type": "Fashion brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Leftwood, Alderney"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a7/Eris-GTASA-Logo.svg/revision/latest?cb=20150427004301",
+     "logoRatio": 2.2
     },
     {
      "name": "Face",
-     "wiki": "Face"
+     "wiki": "Face",
+     "logoFile": "FACE-GTAVC-logo.png",
+     "type": "Watch making",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/59/FACE-GTAVC-logo.png/revision/latest?cb=20150425081323",
+     "logoRatio": 2.353
     },
     {
      "name": "Farshtunken International",
-     "wiki": "Farshtunken International"
+     "wiki": "Farshtunken International",
+     "logoFile": "FarshtunkenInternational-GTAV-Logo-Texture.png",
+     "type": "High-end jewelry and accessories",
+     "games": [
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "310 Portola Drive, Rockford Hills, Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e6/FarshtunkenInternational-GTAV-Logo-Texture.png/revision/latest?cb=20241023212758",
+     "logoRatio": 3.451
     },
     {
      "name": "Flying Bravo",
-     "wiki": "Flying Bravo"
+     "wiki": "Flying Bravo",
+     "logoFile": "FlyingBravo-GTAV-Logo2.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6b/FlyingBravo-GTAV-Logo2.png/revision/latest?cb=20190131170752",
+     "logoRatio": 1.267
     },
     {
      "name": "Fruntalot",
-     "wiki": "Fruntalot"
+     "wiki": "Fruntalot",
+     "logoFile": "Fruntalot-GTA4-logo.png",
+     "type": "Streetwear and sportswear",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/2/2a/Fruntalot-GTA4-logo.png/revision/latest?cb=20091008133903",
+     "logoRatio": 3.903
     },
     {
      "name": "Fuque",
-     "wiki": "Fuque"
+     "wiki": "Fuque",
+     "logoFile": "Fuque-GTAV-logo.png",
+     "type": "Fashion retailer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b3/Fuque-GTAV-logo.png/revision/latest?cb=20180921155022",
+     "logoRatio": 1.152
     },
     {
      "name": "Gammi Forapundo",
-     "wiki": "Gammi Forapundo"
+     "wiki": "Gammi Forapundo",
+     "logoFile": "GammiForapundo-GTAV-Logo.png",
+     "type": "Fashion brand",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/69/GammiForapundo-GTAV-Logo.png/revision/latest?cb=20260116092104",
+     "logoRatio": 4.333
     },
     {
      "name": "Gussét",
-     "wiki": "Gussét"
+     "wiki": "Gussét",
+     "logoFile": "Gussét-GTAV-Logo.png",
+     "type": "Clothing store",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Rockford Hills, Los Santos",
+      "Morningwood, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c9/Guss%C3%A9t-GTAV-Logo.png/revision/latest?cb=20180920121036",
+     "logoRatio": 3.238
     },
     {
      "name": "Gutter & Blood",
-     "wiki": "Gutter & Blood"
+     "wiki": "Gutter & Blood",
+     "logoFile": "G&B-GTAV-Logo.png",
+     "type": "Clothing store chain",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Leftwood, Alderney",
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/82/G%26B-GTAV-Logo.png/revision/latest?cb=20180920121154",
+     "logoRatio": 3.907
     },
     {
      "name": "Hawaiian Snow",
-     "wiki": "Hawaiian Snow"
+     "wiki": "Hawaiian Snow",
+     "logoFile": "HawaiianSnow-GTAV-Logo.png",
+     "type": "Sports apparel",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Merchandise"
+     ],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/45/HawaiianSnow-GTAV-Logo.png/revision/latest?cb=20190824190004",
+     "logoRatio": 0.933
     },
     {
      "name": "Heat",
-     "wiki": "Heat"
+     "wiki": "Heat",
+     "logoFile": "Heat-Logo 3.png",
+     "type": "Clothing Company",
+     "games": [],
+     "locations": [
+      "Alta, Los Santos",
+      "Del Perro, Los Santos",
+      "Little Seoul, Los Santos"
+     ],
+     "founded": null,
+     "parody": "Adidas, Nike, Puma",
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/4d/Heat-Logo_3.png/revision/latest?cb=20091008134300",
+     "logoRatio": 1.077
     },
     {
      "name": "Heroin Chic",
-     "wiki": "Heroin Chic"
+     "wiki": "Heroin Chic",
+     "logoFile": "HeroinChic-GTAV-Logo.png",
+     "type": "Clothing store",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Los Santos, San Andreas"
+     ],
+     "founded": "2002",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/2/21/HeroinChic-GTAV-Logo.png/revision/latest?cb=20150911151902",
+     "logoRatio": 4.765
     },
     {
      "name": "Hinterland",
-     "wiki": "Hinterland"
+     "wiki": "Hinterland",
+     "logoFile": "Hinterland-GTASA-Logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA San Andreas",
+      "GTA IV",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Liberty City, Liberty"
+     ],
+     "founded": "1869",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a5/Hinterland-GTASA-Logo.png/revision/latest?cb=20091008134450",
+     "logoRatio": 1.016
     },
     {
      "name": "Homme Gina",
-     "wiki": "Homme Gina"
+     "wiki": "Homme Gina",
+     "logoFile": "HommeGina-GTAV-Logo.png",
+     "type": "Clothing store",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Rockford Hills, Los Santos",
+      "Morningwood, Los Santos (x2)"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Shoes"
+     ],
+     "ticker": null,
+     "status": "Active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6e/HommeGina-GTAV-Logo.png/revision/latest?cb=20150604113950",
+     "logoRatio": 5.368
     },
     {
      "name": "Le Chien",
-     "wiki": "Le Chien"
+     "wiki": "Le Chien",
+     "logoFile": "LeChien-GTAIV-Logo.png",
+     "type": "Fashion Company",
+     "games": [],
+     "locations": [
+      "Rockford Plaza, Las Lagunas Boulevard, Burton"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b8/LeChien-GTAIV-Logo.png/revision/latest?cb=20150531132716",
+     "logoRatio": 6
     },
     {
      "name": "Lézard",
-     "wiki": "Lézard"
+     "wiki": "Lézard",
+     "logoFile": "Lézard-GTAV-Logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Del Perro, Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Merchandise"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a1/L%C3%A9zard-GTAV-Logo.png/revision/latest?cb=20180920131244",
+     "logoRatio": 2.561
     },
     {
      "name": "Little Lacy Surprise",
-     "wiki": "Little Lacy Surprise"
+     "wiki": "Little Lacy Surprise",
+     "logoFile": null,
+     "type": null,
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": null,
+     "logoRatio": null
     },
     {
      "name": "Lobon Sportswear",
-     "wiki": "Lobon Sportswear"
+     "wiki": "Lobon Sportswear",
+     "logoFile": "LobonSportswear-GTAV-Logo.png",
+     "type": "Sportswear",
+     "games": [
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/04/LobonSportswear-GTAV-Logo.png/revision/latest?cb=20150525224137",
+     "logoRatio": 1.403
     },
     {
      "name": "Miss T",
-     "wiki": "Miss T"
+     "wiki": "Miss T",
+     "logoFile": "MissT-GTAIV-Logo.png",
+     "type": "Clothing Company",
+     "games": [],
+     "locations": [
+      "Liberty City",
+      "Los Santos"
+     ],
+     "founded": null,
+     "parody": "Miss Sixty",
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6d/MissT-GTAIV-Logo.png/revision/latest?cb=20180913092425",
+     "logoRatio": 1.906
     },
     {
      "name": "MyMy",
-     "wiki": "MyMy"
+     "wiki": "MyMy",
+     "logoFile": "MyMy-GTAV-Logo-Texture.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Rockford Hills, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Merchandise"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e6/MyMy-GTAV-Logo-Texture.png/revision/latest?cb=20200116090434",
+     "logoRatio": 2.03
     },
     {
      "name": "Old Gen",
-     "wiki": "Old Gen"
+     "wiki": "Old Gen",
+     "logoFile": "OldGen-GTAV-Logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/ee/OldGen-GTAV-Logo.png/revision/latest?cb=20200620171901",
+     "logoRatio": 1.487
     },
     {
      "name": "Peachy Chics",
-     "wiki": "Peachy Chics"
+     "wiki": "Peachy Chics",
+     "logoFile": "PeachyChics-GTAV-Logo.png",
+     "type": "Clothing brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/31/PeachyChics-GTAV-Logo.png/revision/latest?cb=20250702031708",
+     "logoRatio": 1.268
     },
     {
      "name": "Pendulus",
-     "wiki": "Pendulus"
+     "wiki": "Pendulus",
+     "logoFile": "Pendulus-GTAV-Logo.PNG",
+     "type": "Watchmaker",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": "Tissot",
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/14/Pendulus-GTAV-Logo.PNG/revision/latest?cb=20190626153452",
+     "logoRatio": 4.529
     },
     {
      "name": "Perseus",
-     "wiki": "Perseus"
+     "wiki": "Perseus",
+     "logoFile": "Perseus-logo.png",
+     "type": "High-end clothing and accessories",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/ce/Perseus-logo.png/revision/latest?cb=20180919140350",
+     "logoRatio": 1.347
     },
     {
      "name": "Pikeys Los Santos",
-     "wiki": "Pikeys Los Santos"
+     "wiki": "Pikeys Los Santos",
+     "logoFile": "PikeysLosSantos-GTAV-Logo.png",
+     "type": "Clothing brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Hawick Avenue, Burton, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/35/PikeysLosSantos-GTAV-Logo.png/revision/latest?cb=20250120011343",
+     "logoRatio": 1
     },
     {
      "name": "Ranch",
-     "wiki": "Ranch (HD Universe)"
+     "wiki": "Ranch (HD Universe)",
+     "logoFile": "Ranch-GTASA-Logo.svg",
+     "type": "Clothing store",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "State of Alderney",
+      "Los Santos County, San Andreas"
+     ],
+     "founded": "1888",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/30/Ranch-GTASA-Logo.svg/revision/latest?cb=20150510230120",
+     "logoRatio": 1.916
     },
     {
      "name": "Rearwall",
-     "wiki": "Rearwall"
+     "wiki": "Rearwall",
+     "logoFile": "Rearwall-Logo.png",
+     "type": "Outdoor wear",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/87/Rearwall-Logo.png/revision/latest?cb=20150605185654",
+     "logoRatio": 1.493
     },
     {
      "name": "Rimmers",
-     "wiki": "Rimmers"
+     "wiki": "Rimmers",
+     "logoFile": "Rimmers-Logo.svg",
+     "type": "Fashion brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Los Santos, San Andreas"
+     ],
+     "founded": "1974 (see logo)",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/70/Rimmers-Logo.svg/revision/latest?cb=20160914095557",
+     "logoRatio": 3.153
     },
     {
      "name": "Santo Capra",
-     "wiki": "Santo Capra"
+     "wiki": "Santo Capra",
+     "logoFile": "SantoCapra-Logo-GTAV.png",
+     "type": "Fashion",
+     "games": [
+      "The Ballad of Gay Tony",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": "Versace",
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/48/SantoCapra-Logo-GTAV.png/revision/latest?cb=20170513194649",
+     "logoRatio": 1
     },
     {
      "name": "Sessanta Nove",
-     "wiki": "Sessanta Nove"
+     "wiki": "Sessanta Nove",
+     "logoFile": "SessantaNove-GTAV-Logo-Texture.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/82/SessantaNove-GTAV-Logo-Texture.png/revision/latest?cb=20200112233318",
+     "logoRatio": 0.961
     },
     {
      "name": "Shodi",
-     "wiki": "Shodi"
+     "wiki": "Shodi",
+     "logoFile": "Shodi-GTA4-logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA San Andreas",
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Leftwood, Alderney",
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/ca/Shodi-GTA4-logo.png/revision/latest?cb=20091008134856",
+     "logoRatio": 6.237
     },
     {
      "name": "Stank",
-     "wiki": "Stank"
+     "wiki": "Stank",
+     "logoFile": "Stank-GTAV-Logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Vespucci Canals, Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/5c/Stank-GTAV-Logo.png/revision/latest?cb=20150427213716",
+     "logoRatio": 2.753
     },
     {
      "name": "Swallow",
-     "wiki": "Swallow"
+     "wiki": "Swallow",
+     "logoFile": "Swallow-GTAV-Logo.png",
+     "type": "Beach fashion retailer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": "Hollister Co.",
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6f/Swallow-GTAV-Logo.png/revision/latest?cb=20181015145017",
+     "logoRatio": 1.379
     },
     {
      "name": "Sweatbox",
-     "wiki": "Sweatbox"
+     "wiki": "Sweatbox",
+     "logoFile": "Sweatbox Logo GTAV.png",
+     "type": "Clothing Comapny",
+     "games": [],
+     "locations": [
+      "Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/58/Sweatbox_Logo_GTAV.png/revision/latest?cb=20150508014533",
+     "logoRatio": 2.56
     },
     {
      "name": "Tim Vapid",
-     "wiki": "Tim Vapid (business)"
+     "wiki": "Tim Vapid (business)",
+     "logoFile": "TimVapid-GTAV-Logo.png",
+     "type": "Fashion retailer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e9/TimVapid-GTAV-Logo.png/revision/latest?cb=20150812164809",
+     "logoRatio": 1.008
     },
     {
      "name": "Trey Baker",
-     "wiki": "Trey Baker"
+     "wiki": "Trey Baker",
+     "logoFile": "TreyBaker-GTAV-Logo.png",
+     "type": "Clothing & purfume brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Hawick Avenue, Hawick, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e4/TreyBaker-GTAV-Logo.png/revision/latest?cb=20200913105624",
+     "logoRatio": 1.137
     },
     {
      "name": "Universal Uniform",
-     "wiki": "Universal Uniform"
+     "wiki": "Universal Uniform",
+     "logoFile": "UniversalUniform-GTAV-Logo.png",
+     "type": null,
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/89/UniversalUniform-GTAV-Logo.png/revision/latest?cb=20181015144536",
+     "logoRatio": 8.123
     },
     {
      "name": "Val-de-Grâce",
-     "wiki": "Val-de-Grâce"
+     "wiki": "Val-de-Grâce",
+     "logoFile": "Val-de-Grâce-GTAV-Logo.png",
+     "type": "High-end clothing and accessories",
+     "games": [
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Portola Drive, Rockford Hills, Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/f7/Val-de-Gr%C3%A2ce-GTAV-Logo.png/revision/latest?cb=20160914102006",
+     "logoRatio": 3.64
     },
     {
      "name": "Vespucci Movie Masks",
-     "wiki": "Vespucci Movie Masks"
+     "wiki": "Vespucci Movie Masks",
+     "logoFile": "VespucciMoviemasks-Front-GTAV.png",
+     "type": "Clothing",
+     "games": [],
+     "locations": [
+      "Vespucci Beach Sidewalk and Vitus Street, Vespucci Beach, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/99/VespucciMoviemasks-Front-GTAV.png/revision/latest?cb=20150302051133",
+     "logoRatio": 1.055
     },
     {
      "name": "White Widow",
-     "wiki": "White Widow"
+     "wiki": "White Widow",
+     "logoFile": "White-Widow-Logo.png",
+     "type": "Clothing Company",
+     "games": [],
+     "locations": [
+      "Liberty City",
+      "Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/ac/White-Widow-Logo.png/revision/latest?cb=20091008135507",
+     "logoRatio": 2.707
     },
     {
      "name": "Yeti",
-     "wiki": "Yeti"
+     "wiki": "Yeti",
+     "logoFile": "Yeti-GTAV-Logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA IV",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/80/Yeti-GTAV-Logo.png/revision/latest?cb=20200726072236",
+     "logoRatio": 1.25
     },
     {
      "name": "Yogarishima",
-     "wiki": "Yogarishima"
+     "wiki": "Yogarishima",
+     "logoFile": "Yogarishima-Logo.png",
+     "type": "Fashion brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/67/Yogarishima-Logo.png/revision/latest?cb=20150604111200",
+     "logoRatio": 2
     },
     {
      "name": "Zorse Leatherware",
-     "wiki": "Zorse Leatherware"
+     "wiki": "Zorse Leatherware",
+     "logoFile": "ZorseLeatherware-GTAV-Logo.png",
+     "type": "Leatherware brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Pillbox Hill, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d9/ZorseLeatherware-GTAV-Logo.png/revision/latest?cb=20250624183053",
+     "logoRatio": 1.877
     }
    ]
   },
@@ -247,139 +1224,673 @@
    "items": [
     {
      "name": "A.M. Beer",
-     "wiki": "A.M. Beer"
+     "wiki": "A.M. Beer",
+     "logoFile": "AMBeer-GTAIV-Logo.png",
+     "type": "Alcohol brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Products"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c2/AMBeer-GTAIV-Logo.png/revision/latest?cb=20180731003305",
+     "logoRatio": 0.985
     },
     {
      "name": "Alcoholla",
-     "wiki": "Alcoholla"
+     "wiki": "Alcoholla",
+     "logoFile": "AlcoHolla-GTAV-Logo.png",
+     "type": "Alcoholic energy drink company",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Products"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/be/AlcoHolla-GTAV-Logo.png/revision/latest?cb=20190504234604",
+     "logoRatio": 2
     },
     {
      "name": "Benedict Light Beer",
-     "wiki": "Benedict Light Beer"
+     "wiki": "Benedict Light Beer",
+     "logoFile": "BenedictBeer-GTAV-Logo.png",
+     "type": "Beer brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/8d/BenedictBeer-GTAV-Logo.png/revision/latest?cb=20241018203335",
+     "logoRatio": 1.777
     },
     {
      "name": "Blarneys Stout",
-     "wiki": "Blarneys Stout"
+     "wiki": "Blarneys Stout",
+     "logoFile": "BlarneysStout-GTAV-Logo.png",
+     "type": "Alcohol Beverage",
+     "games": [],
+     "locations": [
+      "Port Tudor, Alderney",
+      "Steinway Beer Garden",
+      "Vinewood Boulevard"
+     ],
+     "founded": "1758",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/4b/BlarneysStout-GTAV-Logo.png/revision/latest?cb=20150428084154",
+     "logoRatio": 1.047
     },
     {
      "name": "Blêuter'd",
-     "wiki": "Blêuter'd"
+     "wiki": "Blêuter'd",
+     "logoFile": "Blêuter’d-GTAV-Label.png",
+     "type": "Alcohol Beverage",
+     "games": [],
+     "locations": [],
+     "founded": "1855",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/9a/Bl%C3%AAuter%E2%80%99d-GTAV-Label.png/revision/latest?cb=20191108114102",
+     "logoRatio": 2.712
     },
     {
      "name": "Bourgeoix",
-     "wiki": "Bourgeoix"
+     "wiki": "Bourgeoix",
+     "logoFile": "BourgeoixCognac-GTAOe-NewLogo.png",
+     "type": "Cognac",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": "Châtellerault, Nouvelle-Aquitaine, France",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/36/BourgeoixCognac-GTAOe-NewLogo.png/revision/latest?cb=20230615204845",
+     "logoRatio": 1.457
     },
     {
      "name": "Cardiaque",
-     "wiki": "Cardiaque"
+     "wiki": "Cardiaque",
+     "logoFile": "Cardiaque-GTAIV-Logo.png",
+     "type": "Tobacco & Alcohol Company",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": "1734",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/44/Cardiaque-GTAIV-Logo.png/revision/latest?cb=20170509092155",
+     "logoRatio": 2.874
     },
     {
      "name": "Cerveza Barracho",
-     "wiki": "Cerveza Barracho"
+     "wiki": "Cerveza Barracho",
+     "logoFile": "CervezaBarracho-GTAV-Logo.png",
+     "type": "Alcohol brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/5b/CervezaBarracho-GTAV-Logo.png/revision/latest?cb=20160625105357",
+     "logoRatio": 1.246
     },
     {
      "name": "Cherenkov Vodka",
-     "wiki": "Cherenkov Vodka"
+     "wiki": "Cherenkov Vodka",
+     "logoFile": "CherenkovVodka-GTAOee-NewLogo.png",
+     "type": "Alcohol brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": "1958",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a5/CherenkovVodka-GTAOee-NewLogo.png/revision/latest?cb=20230615204439",
+     "logoRatio": 0.643
     },
     {
      "name": "Costa Del Perro",
-     "wiki": "Costa Del Perro"
+     "wiki": "Costa Del Perro",
+     "logoFile": "CostaDelPerro-GTAV.png",
+     "type": "Alcohol brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/04/CostaDelPerro-GTAV.png/revision/latest?cb=20140331234244",
+     "logoRatio": 1.111
     },
     {
      "name": "Dusche Gold",
-     "wiki": "Dusche Gold"
+     "wiki": "Dusche Gold",
+     "logoFile": "DuscheGold-GTAO-OvalLogo.png",
+     "type": "Alcohol Beverage",
+     "games": [],
+     "locations": [],
+     "founded": "1888",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/5b/DuscheGold-GTAO-OvalLogo.png/revision/latest?cb=20190521191927",
+     "logoRatio": 1
     },
     {
      "name": "ECola",
-     "wiki": "ECola (HD Universe)"
+     "wiki": "ECola (HD Universe)",
+     "logoFile": "E-Cola-logo.png",
+     "type": "Soft drink brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Port Tudor, Alderney"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "LCN",
+      "symbol": "ECL"
+     },
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/94/E-Cola-logo.png/revision/latest?cb=20150430230137",
+     "logoRatio": 0.99
     },
     {
      "name": "Flow Water",
-     "wiki": "Flow Water"
+     "wiki": "Flow Water",
+     "logoFile": "FlowWater-Logo-GTAV.png",
+     "type": "Enhanced water",
+     "games": [
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Flavors"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/ec/FlowWater-Logo-GTAV.png/revision/latest?cb=20190405134225",
+     "logoRatio": 2.294
     },
     {
      "name": "Hercules Power Fuel",
-     "wiki": "Hercules Power Fuel"
+     "wiki": "Hercules Power Fuel",
+     "logoFile": "HerculesPowerFuel-GTAV-Logo.png",
+     "type": "Drink brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6e/HerculesPowerFuel-GTAV-Logo.png/revision/latest?cb=20190817023806",
+     "logoRatio": 1.271
     },
     {
      "name": "Jakey's Lager",
-     "wiki": "Jakey's Lager"
+     "wiki": "Jakey's Lager",
+     "logoFile": "Jakey'sLager-GTAIV-BetaLogo.png",
+     "type": "Alcohol brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "BOABO, Broker"
+     ],
+     "founded": "1933",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/dc/Jakey%27sLager-GTAIV-BetaLogo.png/revision/latest?cb=20190725163850",
+     "logoRatio": 1.875
     },
     {
      "name": "Logger Beer",
-     "wiki": "Logger Beer"
+     "wiki": "Logger Beer",
+     "logoFile": "LoggerBeer-GTAO-Logo.png",
+     "type": "Beverage company",
+     "games": [
+      "GTA IV",
+      "SFLC",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": "Unknown (), 1874 (HD Universe)",
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "LCN",
+      "symbol": "LOG"
+     },
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c5/LoggerBeer-GTAO-Logo.png/revision/latest?cb=20200802072626",
+     "logoRatio": 1.56
     },
     {
      "name": "Macbeth",
-     "wiki": "Macbeth"
+     "wiki": "Macbeth",
+     "logoFile": "MacbethWhiskey-GTAO-FagaloaLogo.png",
+     "type": "Brewing Company",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/35/MacbethWhiskey-GTAO-FagaloaLogo.png/revision/latest?cb=20190525213437",
+     "logoRatio": 4.508
     },
     {
      "name": "Nogo Vodka",
-     "wiki": "Nogo Vodka"
+     "wiki": "Nogo Vodka",
+     "logoFile": "Nogovodkalogo GTAIV.png",
+     "type": "Alcohol Beverage Company",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d3/Nogovodkalogo_GTAIV.png/revision/latest?cb=20130811022021",
+     "logoRatio": 0.992
     },
     {
      "name": "Orang-O-Tang",
-     "wiki": "Orang-O-Tang"
+     "wiki": "Orang-O-Tang",
+     "logoFile": "Orang-O-Tang-GTA4-logo.png",
+     "type": "Drink brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Products"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c4/Orang-O-Tang-GTA4-logo.png/revision/latest?cb=20180907140303",
+     "logoRatio": 2.501
     },
     {
      "name": "Patriot Beer",
-     "wiki": "Patriot Beer"
+     "wiki": "Patriot Beer",
+     "logoFile": null,
+     "type": "Beer",
+     "games": [],
+     "locations": [],
+     "founded": "1776",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": null,
+     "logoRatio": null
     },
     {
      "name": "Pißwasser",
-     "wiki": "Pißwasser"
+     "wiki": "Pißwasser",
+     "logoFile": "Pißwasser-GTAIV-Logo.png",
+     "type": "Alcohol brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "BAWSAQ",
+      "symbol": "PIS"
+     },
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b2/Pi%C3%9Fwasser-GTAIV-Logo.png/revision/latest?cb=20150505175505",
+     "logoRatio": 1.941
     },
     {
      "name": "Pride Brew",
-     "wiki": "Pride Brew"
+     "wiki": "Pride Brew",
+     "logoFile": "PrideBrew-GTAV-Logo.png",
+     "type": "Lager",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/43/PrideBrew-GTAV-Logo.png/revision/latest?cb=20150226221312",
+     "logoRatio": 1.092
     },
     {
      "name": "Ragga Rum",
-     "wiki": "Ragga Rum"
+     "wiki": "Ragga Rum",
+     "logoFile": "RaggaRum-GTAV-Logo.png",
+     "type": "Rum",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3f/RaggaRum-GTAV-Logo.png/revision/latest?cb=20150306003505",
+     "logoRatio": 0.812
     },
     {
      "name": "Rainé",
-     "wiki": "Rainé"
+     "wiki": "Rainé",
+     "logoFile": "Rainé-Logo.png",
+     "type": "Bottled water",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "LCN",
+      "symbol": "RAI"
+     },
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6e/Rain%C3%A9-Logo.png/revision/latest?cb=20181123223423",
+     "logoRatio": 1.217
     },
     {
      "name": "Richard's Whiskey",
-     "wiki": "Richard's Whiskey"
+     "wiki": "Richard's Whiskey",
+     "logoFile": "RichardsWhiskey-GTAO-logo.webp",
+     "type": "Whiskey Company",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/ce/RichardsWhiskey-GTAO-logo.webp/revision/latest?cb=20220321020554",
+     "logoRatio": 1.075
     },
     {
      "name": "Rockford Hill Reserve",
-     "wiki": "Rockford Hill Reserve"
+     "wiki": "Rockford Hill Reserve",
+     "logoFile": "RockfordHillReserve-GTAV-BottleLabel.png",
+     "type": "Alcohol brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d6/RockfordHillReserve-GTAV-BottleLabel.png/revision/latest?cb=20190930115953",
+     "logoRatio": 1.336
     },
     {
      "name": "Sprunk",
-     "wiki": "Sprunk (HD Universe)"
+     "wiki": "Sprunk (HD Universe)",
+     "logoFile": "Sprunk-HDUniverse-Logo.png",
+     "type": "Drink brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Tudor, Alderney"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Beverages"
+     ],
+     "ticker": {
+      "exchange": "BAWSAQ",
+      "symbol": "SPU"
+     },
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/96/Sprunk-HDUniverse-Logo.png/revision/latest?cb=20180523124658",
+     "logoRatio": 1.394
     },
     {
      "name": "Stronzo",
-     "wiki": "Stronzo"
+     "wiki": "Stronzo",
+     "logoFile": "StronzoBeer-GTAO-NewLogo.png",
+     "type": "Beer",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": "1888",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e5/StronzoBeer-GTAO-NewLogo.png/revision/latest?cb=20210111133652",
+     "logoRatio": 1.222
     },
     {
      "name": "Talloires",
-     "wiki": "Talloires"
+     "wiki": "Talloires",
+     "logoFile": "Talloires-GTAV-BottleLabel.png",
+     "type": "Alcohol Beverage",
+     "games": [],
+     "locations": [],
+     "founded": "1995",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a2/Talloires-GTAV-BottleLabel.png/revision/latest?cb=20191011092025",
+     "logoRatio": 1.36
     },
     {
      "name": "TCS Energy Pro",
-     "wiki": "TCS Energy Pro"
+     "wiki": "TCS Energy Pro",
+     "logoFile": null,
+     "type": null,
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": null,
+     "logoRatio": null
     },
     {
      "name": "Tequilya",
-     "wiki": "Tequilya"
+     "wiki": "Tequilya",
+     "logoFile": "Tequilya-GTAV-Logo.png",
+     "type": "Tequila",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": "1969",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1e/Tequilya-GTAV-Logo.png/revision/latest?cb=20190710012407",
+     "logoRatio": 1.332
     },
     {
      "name": "The Mount Distilling Co.",
-     "wiki": "The Mount Distilling Co."
+     "wiki": "The Mount Distilling Co.",
+     "logoFile": "TheMountBourbonWhiskey-GTAO-Logo.png",
+     "type": "Whiskey Company",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e1/TheMountBourbonWhiskey-GTAO-Logo.png/revision/latest?cb=20190328173441",
+     "logoRatio": 1
     },
     {
      "name": "Two Roosters",
-     "wiki": "Two Roosters"
+     "wiki": "Two Roosters",
+     "logoFile": "TwoRoostersPinotNoir-GTAV-Logo.png",
+     "type": "Alcohol brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a2/TwoRoostersPinotNoir-GTAV-Logo.png/revision/latest?cb=20191010185313",
+     "logoRatio": 1.468
     },
     {
      "name": "Vinewood",
-     "wiki": "Vinewood (alcohol)"
+     "wiki": "Vinewood (alcohol)",
+     "logoFile": null,
+     "type": "ALCOHOL",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": null,
+     "logoRatio": null
     }
    ]
   },
@@ -388,75 +1899,309 @@
    "items": [
     {
      "name": "AntEater",
-     "wiki": "AntEater"
+     "wiki": "AntEater",
+     "logoFile": "AntEater-GTAV.png",
+     "type": "Antivirus software",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/49/AntEater-GTAV.png/revision/latest?cb=20170319091252",
+     "logoRatio": 2.57
     },
     {
      "name": "Bitch'n' Dog Food",
-     "wiki": "Bitch'n' Dog Food (HD Universe)"
+     "wiki": "Bitch'n' Dog Food (HD Universe)",
+     "logoFile": "BitchNDogFood-GTAV-Logo2013.png",
+     "type": "Pet food brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/92/BitchNDogFood-GTAV-Logo2013.png/revision/latest?cb=20200324045532",
+     "logoRatio": 0.984
     },
     {
      "name": "BruteForce",
-     "wiki": "BruteForce"
+     "wiki": "BruteForce",
+     "logoFile": "GTA V BruteForce Wordmark.png",
+     "type": "Password cracker",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/2/21/GTA_V_BruteForce_Wordmark.png/revision/latest?cb=20150530163010",
+     "logoRatio": 8
     },
     {
      "name": "Candybox",
-     "wiki": "Candybox"
+     "wiki": "Candybox",
+     "logoFile": "Candybox-GTA4-logo.png",
+     "type": null,
+     "games": [],
+     "locations": [
+      "Liberty City, Liberty"
+     ],
+     "founded": "1927",
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a4/Candybox-GTA4-logo.png/revision/latest?cb=20100705051836",
+     "logoRatio": 2.727
     },
     {
      "name": "Down & Out",
-     "wiki": "Down & Out"
+     "wiki": "Down & Out",
+     "logoFile": "Down&Out-GTAV-PosterLogo.png",
+     "type": "File storage software",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/62/Down%26Out-GTAV-PosterLogo.png/revision/latest?cb=20200604134315",
+     "logoRatio": 0.944
     },
     {
      "name": "Ego Chaser Energy Bars",
-     "wiki": "Ego Chaser Energy Bars"
+     "wiki": "Ego Chaser Energy Bars",
+     "logoFile": null,
+     "type": null,
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": null,
+     "logoRatio": null
     },
     {
      "name": "Excelsior",
-     "wiki": "Excelsior"
+     "wiki": "Excelsior",
+     "logoFile": "Excelsior-GTAO-Logo.png",
+     "type": "Razor company",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/44/Excelsior-GTAO-Logo.png/revision/latest?cb=20190802164525",
+     "logoRatio": 3.982
     },
     {
      "name": "Freedom Fireworks",
-     "wiki": "Freedom Fireworks"
+     "wiki": "Freedom Fireworks",
+     "logoFile": "Freedom Fireworks GTA V.png",
+     "type": "Fireworks Company",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a9/Freedom_Fireworks_GTA_V.png/revision/latest?cb=20150513212352",
+     "logoRatio": 1.93
     },
     {
      "name": "Phat Chips",
-     "wiki": "Phat Chips"
+     "wiki": "Phat Chips",
+     "logoFile": "PhatChips-GTAV-Logo.png",
+     "type": "Potato chips",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Various flavors"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/69/PhatChips-GTAV-Logo.png/revision/latest?cb=20240904133026",
+     "logoRatio": 1.726
     },
     {
      "name": "PM Tea",
-     "wiki": "PM Tea"
+     "wiki": "PM Tea",
+     "logoFile": "PMtea-GTAV-Logo.png",
+     "type": "Tea brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/8d/PMtea-GTAV-Logo.png/revision/latest?cb=20241105154958",
+     "logoRatio": 1.9
     },
     {
      "name": "Pontius Advanced Hand Sanitizer",
-     "wiki": "Pontius Advanced Hand Sanitizer"
+     "wiki": "Pontius Advanced Hand Sanitizer",
+     "logoFile": null,
+     "type": null,
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": null,
+     "logoRatio": null
     },
     {
      "name": "Premium Columbian",
-     "wiki": "Premium Columbian"
+     "wiki": "Premium Columbian",
+     "logoFile": "PremiumColumbianCoffee-GTAV-Logo.png",
+     "type": "COFFEE",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/13/PremiumColumbianCoffee-GTAV-Logo.png/revision/latest?cb=20230820125030",
+     "logoRatio": 1.311
     },
     {
      "name": "Red Hot Steamer",
-     "wiki": "Red Hot Steamer"
+     "wiki": "Red Hot Steamer",
+     "logoFile": "SexShop-GTAIV-Texture-DVD-Steamer.png",
+     "type": "Adult Entertainment DVD, Adult Entertainment Magazine",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/71/SexShop-GTAIV-Texture-DVD-Steamer.png/revision/latest?cb=20200605025502",
+     "logoRatio": 0.5
     },
     {
      "name": "Sludgie",
-     "wiki": "Sludgie"
+     "wiki": "Sludgie",
+     "logoFile": null,
+     "type": null,
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": null,
+     "logoRatio": null
     },
     {
      "name": "Sopa",
-     "wiki": "Sopa"
+     "wiki": "Sopa",
+     "logoFile": "Sopa-GTAV-Logo.png",
+     "type": "Detergent",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": "Daz",
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/ba/Sopa-GTAV-Logo.png/revision/latest?cb=20190304152540",
+     "logoRatio": 1.101
     },
     {
      "name": "Sudz",
-     "wiki": "Sudz"
+     "wiki": "Sudz",
+     "logoFile": "Sudz-GTAV-Logo.png",
+     "type": "Detergent",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d9/Sudz-GTAV-Logo.png/revision/latest?cb=20190304152550",
+     "logoRatio": 1.302
     },
     {
      "name": "The Cherry Popper Ice Cream Company",
-     "wiki": "The Cherry Popper Ice Cream Company (HD Universe)"
+     "wiki": "The Cherry Popper Ice Cream Company (HD Universe)",
+     "logoFile": "TheCherryPopperIceCreamCompany-Logo.svg",
+     "type": "Food brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City",
+      "Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/ca/TheCherryPopperIceCreamCompany-Logo.svg/revision/latest?cb=20150429151336",
+     "logoRatio": 0.852
     },
     {
      "name": "The Nut House",
-     "wiki": "The Nut House"
+     "wiki": "The Nut House",
+     "logoFile": "TheNutHouse-GTAIV-Logo.png",
+     "type": null,
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b2/TheNutHouse-GTAIV-Logo.png/revision/latest?cb=20181122183026",
+     "logoRatio": 0.98
     }
    ]
   },
@@ -465,43 +2210,195 @@
    "items": [
     {
      "name": "69 Brand",
-     "wiki": "69 Brand"
+     "wiki": "69 Brand",
+     "logoFile": "69Brand-GTA4-logo.png",
+     "type": "Tobacco brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Broker, Liberty City, Liberty"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/ea/69Brand-GTA4-logo.png/revision/latest?cb=20100705050646",
+     "logoRatio": 0.942
     },
     {
      "name": "Cancer",
-     "wiki": "Cancer"
+     "wiki": "Cancer",
+     "logoFile": "Cancer-Cigarettes-GTAV-packaging.png",
+     "type": "Tobacco Company",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/9a/Cancer-Cigarettes-GTAV-packaging.png/revision/latest?cb=20190305215418",
+     "logoRatio": 0.639
     },
     {
      "name": "Chumash Chew",
-     "wiki": "Chumash Chew"
+     "wiki": "Chumash Chew",
+     "logoFile": "ChumashChew-GTAV-Logo.png",
+     "type": "Tobacco Brand",
+     "games": [],
+     "locations": [
+      "Donkey Punch Family Farm, Paleto Bay"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/0f/ChumashChew-GTAV-Logo.png/revision/latest?cb=20230427141948",
+     "logoRatio": 2.913
     },
     {
      "name": "Cok",
-     "wiki": "Cok"
+     "wiki": "Cok",
+     "logoFile": "CoK-GTASA-Logo.png",
+     "type": "Tobacco company",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6d/CoK-GTASA-Logo.png/revision/latest?cb=20150608223534",
+     "logoRatio": 2.06
     },
     {
      "name": "Coral Reefers Smokeshop",
-     "wiki": "Coral Reefers Smokeshop"
+     "wiki": "Coral Reefers Smokeshop",
+     "logoFile": "CoralReefers-GTAV-Logo.png",
+     "type": "Smokeshop",
+     "games": [],
+     "locations": [
+      "Vespucci Beach, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/4c/CoralReefers-GTAV-Logo.png/revision/latest?cb=20230428052606",
+     "logoRatio": 2.012
     },
     {
      "name": "Debonaire",
-     "wiki": "Debonaire"
+     "wiki": "Debonaire",
+     "logoFile": "Debonaire-GTAIV-Logo.png",
+     "type": "Tobacco Company",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "LCN",
+      "symbol": "DEB"
+     },
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/0e/Debonaire-GTAIV-Logo.png/revision/latest?cb=20150428083936",
+     "logoRatio": 2.317
     },
     {
      "name": "Estancia Cigars",
-     "wiki": "Estancia Cigars"
+     "wiki": "Estancia Cigars",
+     "logoFile": "EstanciaCigars-Logo-GTAV.png",
+     "type": "TOBACCO",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1b/EstanciaCigars-Logo-GTAV.png/revision/latest?cb=20160916081929",
+     "logoRatio": 7.568
     },
     {
      "name": "Homies Sharp",
-     "wiki": "Homies Sharp"
+     "wiki": "Homies Sharp",
+     "logoFile": "HomiesSharp-Logo.png",
+     "type": "Tobacco Company",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6d/HomiesSharp-Logo.png/revision/latest?cb=20150425201311",
+     "logoRatio": 1.537
     },
     {
      "name": "Pipe Dreams",
-     "wiki": "Pipe Dreams"
+     "wiki": "Pipe Dreams",
+     "logoFile": "PipeDreams-GTAV-Logo.png",
+     "type": "Smokers supplier",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Hawick, Los Santos",
+      "Vespucci Canals, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/66/PipeDreams-GTAV-Logo.png/revision/latest?cb=20190309113512",
+     "logoRatio": 2.449
     },
     {
      "name": "Redwood Cigarettes",
-     "wiki": "Redwood Cigarettes"
+     "wiki": "Redwood Cigarettes",
+     "logoFile": "RedwoodCigarettes-GTAIV-Logo.png",
+     "type": "Tobacco brand",
+     "games": [
+      "GTA San Andreas",
+      "GTA Liberty City Stories",
+      "GTA Vice City Stories",
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "LCN",
+      "symbol": "RWC"
+     },
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3c/RedwoodCigarettes-GTAIV-Logo.png/revision/latest?cb=20160625172056",
+     "logoRatio": 1.623
     }
    ]
   },
@@ -510,43 +2407,200 @@
    "items": [
     {
      "name": "Blox",
-     "wiki": "Blox"
+     "wiki": "Blox",
+     "logoFile": "Blox-GTAV-Logo.png",
+     "type": "Detergent",
+     "games": [
+      "GTA Vice City",
+      "GTA Vice City Stories",
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/85/Blox-GTAV-Logo.png/revision/latest?cb=20210417065752",
+     "logoRatio": 1.462
     },
     {
      "name": "Facepalm Cosmetics",
-     "wiki": "Facepalm Cosmetics"
+     "wiki": "Facepalm Cosmetics",
+     "logoFile": "FacepalmCosmetics-GTAV-Logo-Texture.png",
+     "type": "Cosmetics Company",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c3/FacepalmCosmetics-GTAV-Logo-Texture.png/revision/latest?cb=20200117004018",
+     "logoRatio": 2.064
     },
     {
      "name": "Fluffs",
-     "wiki": "Fluffs"
+     "wiki": "Fluffs",
+     "logoFile": "Fluffs-GTAV-Logo1.png",
+     "type": "Facial tissue",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/52/Fluffs-GTAV-Logo1.png/revision/latest?cb=20200324053143",
+     "logoRatio": 1.69
     },
     {
      "name": "Horn",
-     "wiki": "Horn"
+     "wiki": "Horn",
+     "logoFile": "Horn-GTAIV-Logo.png",
+     "type": "Deodorant spray",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d1/Horn-GTAIV-Logo.png/revision/latest?cb=20250119192411",
+     "logoRatio": 1.778
     },
     {
      "name": "L'Odorat",
-     "wiki": "L'Odorat"
+     "wiki": "L'Odorat",
+     "logoFile": "L'Odorat-GTAVee-3671WhispymoundDrive.png",
+     "type": "Cosmetics brand",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/2/2c/L%27Odorat-GTAVee-3671WhispymoundDrive.png/revision/latest?cb=20260121160538",
+     "logoRatio": 1.778
     },
     {
      "name": "Leyer",
-     "wiki": "Leyer"
+     "wiki": "Leyer",
+     "logoFile": "Leyer-GTAV-Logo.png",
+     "type": "Beauty product supplier",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "La Mesa, Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/5d/Leyer-GTAV-Logo.png/revision/latest?cb=20241027032625",
+     "logoRatio": 2.212
     },
     {
      "name": "Max Renda",
-     "wiki": "Max Renda"
+     "wiki": "Max Renda",
+     "logoFile": "MaxRenda-GTAV-Logo.svg",
+     "type": "Cosmetics brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Los Santos, San Andreas (see Locations)"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "LCN",
+      "symbol": "MAX"
+     },
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/13/MaxRenda-GTAV-Logo.svg/revision/latest?cb=20170429091139",
+     "logoRatio": 7.926
     },
     {
      "name": "Mystaspot",
-     "wiki": "Mystaspot"
+     "wiki": "Mystaspot",
+     "logoFile": "Mystaspot-GTAV-Logo.png",
+     "type": null,
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/3a/Mystaspot-GTAV-Logo.png/revision/latest?cb=20200810074549",
+     "logoRatio": 1.78
     },
     {
      "name": "Pharaoh Cosmetics",
-     "wiki": "Pharaoh Cosmetics"
+     "wiki": "Pharaoh Cosmetics",
+     "logoFile": "PharaohCosmetics-GTAV-Logo.png",
+     "type": "Cosmetics manufacturer and store",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Liberty City, Liberty",
+      "Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Products"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/PharaohCosmetics-GTAV-Logo.png/revision/latest?cb=20160626144118",
+     "logoRatio": 4.112
     },
     {
      "name": "Veneer",
-     "wiki": "Veneer"
+     "wiki": "Veneer",
+     "logoFile": "Veneer-Logo.png",
+     "type": "Cosmetics Company",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/34/Veneer-Logo.png/revision/latest?cb=20240122034040",
+     "logoRatio": 2.134
     }
    ]
   },
@@ -555,99 +2609,459 @@
    "items": [
     {
      "name": "BAB",
-     "wiki": "BAB"
+     "wiki": "BAB",
+     "logoFile": "BAB-GTAV-Logo.png",
+     "type": "Electronics company",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a0/BAB-GTAV-Logo.png/revision/latest?cb=20190527194937",
+     "logoRatio": 3.556
     },
     {
      "name": "Beat Off",
-     "wiki": "Beat Off"
+     "wiki": "Beat Off",
+     "logoFile": "BeatOff-GTAV-Logo.png",
+     "type": "Consumer headphones",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/46/BeatOff-GTAV-Logo.png/revision/latest?cb=20170423193216",
+     "logoRatio": 1
     },
     {
      "name": "Bellend",
-     "wiki": "Bellend"
+     "wiki": "Bellend",
+     "logoFile": null,
+     "type": "Electronics brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": null,
+     "logoRatio": null
     },
     {
      "name": "BitterSweet",
-     "wiki": "BitterSweet"
+     "wiki": "BitterSweet",
+     "logoFile": "BitterSweet-logo.png",
+     "type": null,
+     "games": [
+      "GTA IV",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "BAWSAQ",
+      "symbol": "BTR"
+     },
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b6/BitterSweet-logo.png/revision/latest?cb=20130210142736",
+     "logoRatio": 4.184
     },
     {
      "name": "Blick",
-     "wiki": "Blick"
+     "wiki": "Blick",
+     "logoFile": "Blick-GTAV-Logo.png",
+     "type": "Electronics brand",
+     "games": [
+      "GTA V",
+      "GTA VI"
+     ],
+     "locations": [
+      "Little Seoul, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b9/Blick-GTAV-Logo.png/revision/latest?cb=20150524200229",
+     "logoRatio": 4.037
     },
     {
      "name": "Bona XL",
-     "wiki": "Bona XL"
+     "wiki": "Bona XL",
+     "logoFile": "BonaXL-GTAV-Logo.png",
+     "type": "Medical and chemical processing device manufacturer",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e8/BonaXL-GTAV-Logo.png/revision/latest?cb=20190312132135",
+     "logoRatio": 5.773
     },
     {
      "name": "Celltowa",
-     "wiki": "Celltowa"
+     "wiki": "Celltowa",
+     "logoFile": "CelltowaLogo-GTAV.png",
+     "type": "Electronics brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Celltowa Building, Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Celltowa Cellphone"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/8b/CelltowaLogo-GTAV.png/revision/latest?cb=20150604120904",
+     "logoRatio": 2
     },
     {
      "name": "DP",
-     "wiki": "DP"
+     "wiki": "DP",
+     "logoFile": "DP-GTAV-Logo.png",
+     "type": "Electronic Manufacturer",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/43/DP-GTAV-Logo.png/revision/latest?cb=20240806115311",
+     "logoRatio": 1.442
     },
     {
      "name": "Facade",
-     "wiki": "Facade"
+     "wiki": "Facade",
+     "logoFile": null,
+     "type": null,
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "BAWSAQ",
+      "symbol": "FAC"
+     },
+     "status": null,
+     "logo": null,
+     "logoRatio": null
     },
     {
      "name": "Flojoscope",
-     "wiki": "Flojoscope"
+     "wiki": "Flojoscope",
+     "logoFile": "Flojosope-Logo-GTAO.png",
+     "type": "Viewing Instrument Manufacturer",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/0c/Flojosope-Logo-GTAO.png/revision/latest?cb=20181216062804",
+     "logoRatio": 6.564
     },
     {
      "name": "Fruit",
-     "wiki": "Fruit (HD Universe)"
+     "wiki": "Fruit (HD Universe)",
+     "logoFile": "Fruit-GTAV-Logo.png",
+     "type": "Technology",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Evergreen Mall, Waning Sands",
+      "TechPoint Ocean Beach (Reseller)",
+      "TechPoint Tequesta (Reseller)"
+     ],
+     "founded": "1975",
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "BAWSAQ",
+      "symbol": "FRT"
+     },
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/9d/Fruit-GTAV-Logo.png/revision/latest?cb=20200907020633",
+     "logoRatio": 1
     },
     {
      "name": "Genic",
-     "wiki": "Genic"
+     "wiki": "Genic",
+     "logoFile": "Genic-Logo.png",
+     "type": "Electronics brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/f2/Genic-Logo.png/revision/latest?cb=20150524201046",
+     "logoRatio": 1.805
     },
     {
      "name": "Isomorph Technologies",
-     "wiki": "Isomorph Technologies"
+     "wiki": "Isomorph Technologies",
+     "logoFile": "Isomorph-Technologies-GTAV-Logo.png",
+     "type": "Atmosphere isolator manufacturer",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/ac/Isomorph-Technologies-GTAV-Logo.png/revision/latest?cb=20190324020332",
+     "logoRatio": 3.927
     },
     {
      "name": "Kakagawa",
-     "wiki": "Kakagawa"
+     "wiki": "Kakagawa",
+     "logoFile": "Kakagawa-GTASAde-Logo.png",
+     "type": "Electronics brand",
+     "games": [
+      "GTA San Andreas",
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "3D Universe",
+      "LVA Freight Depot, Las Venturas, San Andreas HD Universe",
+      "Kakagawa Building, Alderney City, Alderney"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Products"
+     ],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/da/Kakagawa-GTASAde-Logo.png/revision/latest?cb=20211123164328",
+     "logoRatio": 3.082
     },
     {
      "name": "Meinmacht",
-     "wiki": "Meinmacht"
+     "wiki": "Meinmacht",
+     "logoFile": "Meinmacht-GTAO-Logo.png",
+     "type": "Electronics",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a8/Meinmacht-GTAO-Logo.png/revision/latest?cb=20200419074339",
+     "logoRatio": 1.523
     },
     {
      "name": "Miasma",
-     "wiki": "Miasma"
+     "wiki": "Miasma",
+     "logoFile": "Miasma-GTAV-Logo.png",
+     "type": "Centrifuge Manufacturer",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/2/2e/Miasma-GTAV-Logo.png/revision/latest?cb=20190311185111",
+     "logoRatio": 3.444
     },
     {
      "name": "Queefstat",
-     "wiki": "Queefstat"
+     "wiki": "Queefstat",
+     "logoFile": "Queefstat-GTAV-Logo.png",
+     "type": "Oscilloscope manufacturer",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b0/Queefstat-GTAV-Logo.png/revision/latest?cb=20200525073716",
+     "logoRatio": 4.476
     },
     {
      "name": "Schmidt & Priss",
-     "wiki": "Schmidt & Priss"
+     "wiki": "Schmidt & Priss",
+     "logoFile": "Schmidt-&-Priss-Logo.png",
+     "type": "Eletronic Manufacturer",
+     "games": [
+      "GTA IV",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e7/Schmidt-%26-Priss-Logo.png/revision/latest?cb=20091008134823",
+     "logoRatio": 8.245
     },
     {
      "name": "Snapper's Delight",
-     "wiki": "Snapper's Delight"
+     "wiki": "Snapper's Delight",
+     "logoFile": "SnappersDelight-GTAV.jpg",
+     "type": "Photographic Retailer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Chamberlain Hills, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/c/c8/SnappersDelight-GTAV.jpg/revision/latest?cb=20210911134600",
+     "logoRatio": 1.791
     },
     {
      "name": "Tenshun",
-     "wiki": "Tenshun"
+     "wiki": "Tenshun",
+     "logoFile": "Tenshun-Logo-GTAO.png",
+     "type": "Consumer electronics & industrial equipment",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Products"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/12/Tenshun-Logo-GTAO.png/revision/latest?cb=20180701014446",
+     "logoRatio": 3.314
     },
     {
      "name": "Thermoskite",
-     "wiki": "Thermoskite"
+     "wiki": "Thermoskite",
+     "logoFile": "Thermoskite-GTAV-Logo.png",
+     "type": "Chemical tank manufacturer",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/4/42/Thermoskite-GTAV-Logo.png/revision/latest?cb=20190327210714",
+     "logoRatio": 6.882
     },
     {
      "name": "ThriftEX",
-     "wiki": "ThriftEX"
+     "wiki": "ThriftEX",
+     "logoFile": "ThriftEX Logo.PNG",
+     "type": "Electronics brand",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/bf/ThriftEX_Logo.PNG/revision/latest?cb=20150524201242",
+     "logoRatio": 7.988
     },
     {
      "name": "Toshi",
-     "wiki": "Toshi"
+     "wiki": "Toshi",
+     "logoFile": null,
+     "type": null,
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": null,
+     "logoRatio": null
     },
     {
      "name": "Wiwang",
-     "wiki": "Wiwang"
+     "wiki": "Wiwang",
+     "logoFile": "Wiwang-GTAV-Logo.png",
+     "type": "Electronics brand",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Wiwang Tower, Los Santos, San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "BAWSAQ",
+      "symbol": "WIW"
+     },
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/0d/Wiwang-GTAV-Logo.png/revision/latest?cb=20150524195939",
+     "logoRatio": 4.398
     }
    ]
   },
@@ -656,95 +3070,458 @@
    "items": [
     {
      "name": "Atomic",
-     "wiki": "Atomic"
+     "wiki": "Atomic",
+     "logoFile": "Atomic-Logo.png",
+     "type": "Tires and automotive parts company",
+     "games": [
+      "GTA San Andreas",
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/18/Atomic-Logo.png/revision/latest?cb=20150425105228",
+     "logoRatio": 3.667
     },
     {
      "name": "Aural Pleasures",
-     "wiki": "Aural Pleasures"
+     "wiki": "Aural Pleasures",
+     "logoFile": "AuralPleasures-GTAVe-Rancho.jpg",
+     "type": "Car stereo specialist",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Rancho, Los Santos",
+      "Davis",
+      "Banham Canyon, Los Santos County"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e1/AuralPleasures-GTAVe-Rancho.jpg/revision/latest?cb=20240627212844",
+     "logoRatio": 1.791
     },
     {
      "name": "Auto Exotic",
-     "wiki": "Auto Exotic"
+     "wiki": "Auto Exotic",
+     "logoFile": "AutoExotic-GTAV-Logo.png",
+     "type": "Mod shop",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Hawick"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/3/33/AutoExotic-GTAV-Logo.png/revision/latest?cb=20191108115701",
+     "logoRatio": 2.857
     },
     {
      "name": "Bufties Car Wax",
-     "wiki": "Bufties Car Wax"
+     "wiki": "Bufties Car Wax",
+     "logoFile": "Bufties-GTAV-Logo.png",
+     "type": "Automotive wax",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/7/73/Bufties-GTAV-Logo.png/revision/latest?cb=20190228202014",
+     "logoRatio": 1
     },
     {
      "name": "Coolhand Lube",
-     "wiki": "Coolhand Lube"
+     "wiki": "Coolhand Lube",
+     "logoFile": "Coolhand-Lube-Motor-Oil-GTAV-Logo.png",
+     "type": "Motor oil",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d7/Coolhand-Lube-Motor-Oil-GTAV-Logo.png/revision/latest?cb=20230408233350",
+     "logoRatio": 1
     },
     {
      "name": "Coverup",
-     "wiki": "Coverup"
+     "wiki": "Coverup",
+     "logoFile": "Coverup-Paint-GTAO-Logo.png",
+     "type": "Paint manufacturer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/ef/Coverup-Paint-GTAO-Logo.png/revision/latest?cb=20181220203217",
+     "logoRatio": 1.085
     },
     {
      "name": "Diego's Garage",
-     "wiki": "Diego's Garage"
+     "wiki": "Diego's Garage",
+     "logoFile": "DiegosGarage-GTAV-Front.jpg",
+     "type": "Vehicle Repair shop",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/fe/DiegosGarage-GTAV-Front.jpg/revision/latest?cb=20210326230354",
+     "logoRatio": 1.791
     },
     {
      "name": "Endo",
-     "wiki": "Endo"
+     "wiki": "Endo",
+     "logoFile": "ENDO-GTO-Logo.png",
+     "type": "Vehicle modifications",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Wheels"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/09/ENDO-GTO-Logo.png/revision/latest?cb=20180912160010",
+     "logoRatio": 2.659
     },
     {
      "name": "Four Wheel Rotation System",
-     "wiki": "Four Wheel Rotation System"
+     "wiki": "Four Wheel Rotation System",
+     "logoFile": "FourWheelRotationSystem-GTAO-Logo.png",
+     "type": "Differential manufacturer",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e3/FourWheelRotationSystem-GTAO-Logo.png/revision/latest?cb=20180912162302",
+     "logoRatio": 6
     },
     {
      "name": "Hayes Auto Body Shop",
-     "wiki": "Hayes Auto Body Shop"
+     "wiki": "Hayes Auto Body Shop",
+     "logoFile": "HayesAutoBodyShop-GTAV-Logo.png",
+     "type": null,
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Davis",
+      "Del Perro"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/0c/HayesAutoBodyShop-GTAV-Logo.png/revision/latest?cb=20160921170659",
+     "logoRatio": 2.19
     },
     {
      "name": "Heavy Flow Exhaust Systems Co.",
-     "wiki": "Heavy Flow Exhaust Systems Co."
+     "wiki": "Heavy Flow Exhaust Systems Co.",
+     "logoFile": "ExhaustSystemsCo-HeavyFlow-King-GTAV-Logo.png",
+     "type": "Exhaust system manufacturer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "unknown",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/6b/ExhaustSystemsCo-HeavyFlow-King-GTAV-Logo.png/revision/latest?cb=20181022140118",
+     "logoRatio": 0.818
     },
     {
      "name": "Los Santos Customs",
-     "wiki": "Los Santos Customs"
+     "wiki": "Los Santos Customs",
+     "logoFile": "GTAV-LSCustoms-Logo.png",
+     "type": "Vehicle customization",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Los Santos, San Andreas (See all)"
+     ],
+     "founded": "1987",
+     "parody": null,
+     "products": [],
+     "ticker": {
+      "exchange": "BAWSAQ",
+      "symbol": "LSC"
+     },
+     "status": "Active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/f2/GTAV-LSCustoms-Logo.png/revision/latest?cb=20150428145357",
+     "logoRatio": 2
     },
     {
      "name": "LozSpeed",
-     "wiki": "LozSpeed"
+     "wiki": "LozSpeed",
+     "logoFile": "LOZSPEED-Logo-GTAIV.png",
+     "type": "Vehicle modifications",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Wheels"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/9/94/LOZSPEED-Logo-GTAIV.png/revision/latest?cb=20181113142045",
+     "logoRatio": 4.267
     },
     {
      "name": "Motion Lotion",
-     "wiki": "Motion Lotion"
+     "wiki": "Motion Lotion",
+     "logoFile": "MotionLotion-Logo-GTAV.png",
+     "type": "Vehicle products",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Car care products"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/ae/MotionLotion-Logo-GTAV.png/revision/latest?cb=20180913124215",
+     "logoRatio": 2
     },
     {
      "name": "Otto's Auto Parts",
-     "wiki": "Otto's Auto Parts"
+     "wiki": "Otto's Auto Parts",
+     "logoFile": "Otto's Auto Parts-GTAV-Logo-Texture.png",
+     "type": "Auto parts",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/5/52/Otto%27s_Auto_Parts-GTAV-Logo-Texture.png/revision/latest?cb=20200321023232",
+     "logoRatio": 2
     },
     {
      "name": "Pure Lube",
-     "wiki": "Pure Lube"
+     "wiki": "Pure Lube",
+     "logoFile": "PureLubeCorp-GTAV-Logo.png",
+     "type": "Lubricant & penetrating oil",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "Chinatown Wars",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Beechwood City, Liberty City",
+      "San Andreas"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/0/08/PureLubeCorp-GTAV-Logo.png/revision/latest?cb=20180913092013",
+     "logoRatio": 0.996
     },
     {
      "name": "Rimm Paint",
-     "wiki": "Rimm Paint"
+     "wiki": "Rimm Paint",
+     "logoFile": "RimmPaint-GTAV-Logo.png",
+     "type": "Paint manufacturer",
+     "games": [
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [
+      "Rimm Paint Factory (Formerly)"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/da/RimmPaint-GTAV-Logo.png/revision/latest?cb=20181011155101",
+     "logoRatio": 0.676
     },
     {
      "name": "Saul Tires",
-     "wiki": "Saul Tires"
+     "wiki": "Saul Tires",
+     "logoFile": "Saul-Tires-GTAV-Sign.png",
+     "type": "Tire company",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/f/f7/Saul-Tires-GTAV-Sign.png/revision/latest?cb=20181028123620",
+     "logoRatio": 2
     },
     {
      "name": "Scooter Brothers",
-     "wiki": "Scooter Brothers"
+     "wiki": "Scooter Brothers",
+     "logoFile": "ScooterBrothers-GTAO-Logo.png",
+     "type": "Automotive industry",
+     "games": [
+      "GTA V",
+      "GTA Online",
+      "GTA VI"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/68/ScooterBrothers-GTAO-Logo.png/revision/latest?cb=20190501131302",
+     "logoRatio": 2.17
     },
     {
      "name": "Sentinel Tuning Division",
-     "wiki": "Sentinel Tuning Division"
+     "wiki": "Sentinel Tuning Division",
+     "logoFile": "SentinelTD-GTAV-logo.png",
+     "type": "Vehicle modifications",
+     "games": [
+      "GTA IV",
+      "Episodes from Liberty City",
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/82/SentinelTD-GTAV-logo.png/revision/latest?cb=20180619125058",
+     "logoRatio": 3.231
     },
     {
      "name": "Strokemaster Incorporated",
-     "wiki": "Strokemaster Incorporated"
+     "wiki": "Strokemaster Incorporated",
+     "logoFile": "Strokemaster-Incorporated-GTAV-Logo.png",
+     "type": "Automotive battery manufacturer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/1/1b/Strokemaster-Incorporated-GTAV-Logo.png/revision/latest?cb=20190210021455",
+     "logoRatio": 2.081
     },
     {
      "name": "U Lube It",
-     "wiki": "U Lube It"
+     "wiki": "U Lube It",
+     "logoFile": "ULubeIt-Products-GTAV.png",
+     "type": "Vehicle products",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Car care products"
+     ],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e2/ULubeIt-Products-GTAV.png/revision/latest?cb=20180927112151",
+     "logoRatio": 1.338
     },
     {
      "name": "Yours",
-     "wiki": "Yours"
+     "wiki": "Yours",
+     "logoFile": "Yours-GTAO-Logo.png",
+     "type": "Vehicle modifications",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a3/Yours-GTAO-Logo.png/revision/latest?cb=20181108170733",
+     "logoRatio": 6.25
     }
    ]
   },
@@ -753,23 +3530,94 @@
    "items": [
     {
      "name": "Bullshot Dartboards",
-     "wiki": "Bullshot Dartboards"
+     "wiki": "Bullshot Dartboards",
+     "logoFile": "BullshotDartboards-GTAV-Logo.png",
+     "type": "Dartboard manufacturer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/63/BullshotDartboards-GTAV-Logo.png/revision/latest?cb=20160626110822",
+     "logoRatio": 4
     },
     {
      "name": "Pharte Air",
-     "wiki": "Pharte Air"
+     "wiki": "Pharte Air",
+     "logoFile": "PharteAir-GTAV-LogoSign.png",
+     "type": "Air compressor manufacturer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [
+      "Pharte Air Pro"
+     ],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b7/PharteAir-GTAV-LogoSign.png/revision/latest?cb=20190622214154",
+     "logoRatio": 4.946
     },
     {
      "name": "Rooster",
-     "wiki": "Rooster"
+     "wiki": "Rooster",
+     "logoFile": "Rooster-GTAV-Logo.png",
+     "type": "Basketball manufacturer",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": "active",
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/d/d5/Rooster-GTAV-Logo.png/revision/latest?cb=20150429211825",
+     "logoRatio": 4.069
     },
     {
      "name": "Tossa Inc.",
-     "wiki": "Tossa Inc."
+     "wiki": "Tossa Inc.",
+     "logoFile": "Tossa-Inc-Lifts-GTAV-Logo.png",
+     "type": "Hydraulic Lift Manufacturer",
+     "games": [],
+     "locations": [],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/2/21/Tossa-Inc-Lifts-GTAV-Logo.png/revision/latest?cb=20190324030841",
+     "logoRatio": 10.981
     },
     {
      "name": "Vitreous",
-     "wiki": "Vitreous"
+     "wiki": "Vitreous",
+     "logoFile": "Vitreous-GTAV-Logo.png",
+     "type": "Glass manufacturing",
+     "games": [
+      "GTA V",
+      "GTA Online"
+     ],
+     "locations": [
+      "Cypress Flats, Los Santos"
+     ],
+     "founded": null,
+     "parody": null,
+     "products": [],
+     "ticker": null,
+     "status": null,
+     "logo": "https://static.wikia.nocookie.net/gtawiki/images/e/e7/Vitreous-GTAV-Logo.png/revision/latest?cb=20141223234108",
+     "logoRatio": 1.106
     }
    ]
   }

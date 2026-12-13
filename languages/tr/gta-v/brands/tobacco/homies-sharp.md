@@ -1,0 +1,37 @@
+---
+title: "Homies Sharp"
+parent: "Tütün"
+grand_parent: "Markalar"
+nav_exclude: true
+permalink: "/tr/gta-v/brands/tobacco/homies-sharp.html"
+lang: "tr"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Homies Sharp
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/6d/HomiesSharp-Logo.png/revision/latest?cb=20150425201311" alt="Logo Homies Sharp" style="--logo-w: 49%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:HomiesSharp-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Tür</dt><dd><span class="vval">Tobacco Company</span></dd></div>
+<div><dt>Oyunlar</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Borsa kodu</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Logo dosyası</dt><dd><span class="vval"><code>HomiesSharp-Logo.png</code></span></dd></div>
+</dl>
+
+## Yerler
+
+Wiki bir yer vermiyor.
+
+Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor.
+
+
+
+<small>Kaynaklar: GTA Wiki ([Homies Sharp](https://gta.fandom.com/wiki/Homies_Sharp)). Erişim tarihi: 2026-12-12.</small>

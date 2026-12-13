@@ -1,0 +1,40 @@
+---
+title: "Jonny Tung"
+parent: "Sklepy i salony"
+grand_parent: "Firmy"
+nav_exclude: true
+permalink: "/pl/gta-v/companies/shops/jonny-tung.html"
+lang: "pl"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Jonny Tung
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/d5/Jonny_Tung_GTAV_Logo.png/revision/latest?cb=20260930145128" alt="Logo Jonny Tung" style="--logo-w: 85%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Jonny_Tung_GTAV_Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Rodzaj</dt><dd><span class="vval">Fashion (shoes) retailer</span></dd></div>
+<div><dt>Gry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Parodia</dt><dd><span class="vval">Jimmy Choo</span></dd></div>
+<div><dt>Założona</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Symbol giełdowy</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Plik logo</dt><dd><span class="vval"><code>Jonny Tung GTAV Logo.png</code></span></dd></div>
+</dl>
+
+## Miejsca
+
+Wiki nie podaje miejsca.
+
+Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane.
+
+## Produkty
+
+- Shoes
+
+
+<small>Źródła: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Sprawdzono 2026-12-12.</small>

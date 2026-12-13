@@ -19,12 +19,11 @@ generated: true
 Repülőgépgyártó: polgári és katonai repülőgépek és helikopterek.
 
 <dl class="dd-facts">
-<div><dt>Wikioldal</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Buckingham">Buckingham</a></span></dd></div>
 <div><dt>Játékok (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Valós ihlet (wiki)</dt><dd><span class="vval">Learjet, Bell, Airbus Helicopters</span></dd></div>
 <div><dt>Név a játék adataiban</dt><dd><span class="vval"><code>Buckingham</code></span></dd></div>
 <div><dt>Járműtípusok</dt><dd><span class="vval">helikopterek, repülőgépek</span></dd></div>
-<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Buckingham-GTAO-TextLogo.png">Buckingham-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><code>Buckingham-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modellek
@@ -55,4 +54,4 @@ Képek: [FiveM-dokumentáció](https://docs.fivem.net/docs/game-references/vehic
 
 ## Megjegyzések
 
-- Megtekintve: 2026-12-12.
+- Források: GTA Wiki ([Buckingham](https://gta.fandom.com/wiki/Buckingham)). Megtekintve: 2026-12-12.

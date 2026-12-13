@@ -19,12 +19,11 @@ generated: true
 Výrobce malých ponorek.
 
 <dl class="dd-facts">
-<div><dt>Stránka na wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Kraken_(manufacturer)">Kraken (manufacturer)</a></span></dd></div>
 <div><dt>Hry (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Předloha ze skutečného světa (wiki)</dt><dd><span class="vval">Triton Submarines</span></dd></div>
 <div><dt>Název v herních datech</dt><dd><span class="vval"><code>Kraken</code></span></dd></div>
 <div><dt>Typy vozidel</dt><dd><span class="vval">lodě</span></dd></div>
-<div><dt>Logo (stránka souboru na wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Kraken-Preview-GTAO-Logo.png">Kraken-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (stránka souboru na wiki)</dt><dd><span class="vval"><code>Kraken-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modely
@@ -39,4 +38,4 @@ Obrázky: [dokumentace FiveM](https://docs.fivem.net/docs/game-references/vehicl
 
 ## Poznámky
 
-- Navštíveno 2026-12-12.
+- Zdroje: GTA Wiki ([Kraken (manufacturer)](https://gta.fandom.com/wiki/Kraken_%28manufacturer%29)). Navštíveno 2026-12-12.

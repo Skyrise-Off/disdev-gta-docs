@@ -1,0 +1,37 @@
+---
+title: "Yours"
+parent: "Díly a tuning"
+grand_parent: "Značky"
+nav_exclude: true
+permalink: "/cs/gta-v/brands/vehicle-parts/yours.html"
+lang: "cs"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Yours
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/a3/Yours-GTAO-Logo.png/revision/latest?cb=20181108170733" alt="Logo Yours" style="--logo-w: 85%" loading="lazy" decoding="async"></span>
+
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Yours-GTAO-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Druh</dt><dd><span class="vval">Vehicle modifications</span></dd></div>
+<div><dt>Hry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Soubor loga</dt><dd><span class="vval"><code>Yours-GTAO-Logo.png</code></span></dd></div>
+</dl>
+
+## Místa
+
+Wiki neuvádí žádné místo.
+
+Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé.
+
+
+
+<small>Zdroje: GTA Wiki ([Yours](https://gta.fandom.com/wiki/Yours)). Navštíveno 2026-12-12.</small>

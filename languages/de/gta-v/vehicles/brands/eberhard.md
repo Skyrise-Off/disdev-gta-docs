@@ -19,12 +19,11 @@ generated: true
 Flugzeug- und Waffenhersteller (GTA Online, 2024).
 
 <dl class="dd-facts">
-<div><dt>Wiki-Seite</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Eberhard">Eberhard</a></span></dd></div>
 <div><dt>Spiele (Wiki)</dt><dd><span class="vval">GTA Online</span></dd></div>
 <div><dt>Reales Vorbild (Wiki)</dt><dd><span class="vval">Lockheed Martin</span></dd></div>
 <div><dt>Name in den Spieldaten</dt><dd><span class="vval"><code>Eberhard</code></span></dd></div>
 <div><dt>Fahrzeugtypen</dt><dd><span class="vval">Flugzeuge</span></dd></div>
-<div><dt>Logo (Wiki-Dateiseite)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Eberhard-GTAO-LogoOnWhite.png">Eberhard-GTAO-LogoOnWhite.png</a></span></dd></div>
+<div><dt>Logo (Wiki-Dateiseite)</dt><dd><span class="vval"><code>Eberhard-GTAO-LogoOnWhite.png</code></span></dd></div>
 </dl>
 
 ## Modelle
@@ -39,4 +38,4 @@ Bilder: [FiveM-Dokumentation](https://docs.fivem.net/docs/game-references/vehicl
 
 ## Hinweise
 
-- Abgerufen am 2026-12-12.
+- Quellen: GTA Wiki ([Eberhard](https://gta.fandom.com/wiki/Eberhard)). Abgerufen am 2026-12-12.

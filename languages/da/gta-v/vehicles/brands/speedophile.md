@@ -19,12 +19,11 @@ generated: true
 Producent af jetski (Seashark-serien).
 
 <dl class="dd-facts">
-<div><dt>Wikiside</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></span></dd></div>
 <div><dt>Spil (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Virkelig inspiration (wiki)</dt><dd><span class="vval">Sea-Doo</span></dd></div>
 <div><dt>Navn i spildataene</dt><dd><span class="vval"><code>Speedophile</code></span></dd></div>
 <div><dt>Køretøjstyper</dt><dd><span class="vval">både</span></dd></div>
-<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (wikiens filside)</dt><dd><span class="vval"><code>Speedophile-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modeller
@@ -41,4 +40,4 @@ Billeder: [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/ve
 
 ## Noter
 
-- Set den 2026-12-12.
+- Kilder: GTA Wiki ([Speedophile](https://gta.fandom.com/wiki/Speedophile)). Set den 2026-12-12.

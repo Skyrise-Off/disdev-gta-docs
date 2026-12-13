@@ -1,7 +1,7 @@
 ---
 layout: null
 ---
-// Override of Just the Docs v0.12.0 (MIT) for GTA Docs: the search index is per language and loads on first use of the search box.
+// Override of Just the Docs v0.12.0 (MIT) for GTA Dev Docs: the search index is per language and loads on first use of the search box.
 (function (jtd, undefined) {
 
 // Event handling

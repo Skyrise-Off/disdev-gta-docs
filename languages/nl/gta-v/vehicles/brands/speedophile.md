@@ -19,12 +19,11 @@ generated: true
 Fabrikant van jetski’s (Seashark-lijn).
 
 <dl class="dd-facts">
-<div><dt>Wikipagina</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></span></dd></div>
 <div><dt>Games (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Echte inspiratie (wiki)</dt><dd><span class="vval">Sea-Doo</span></dd></div>
 <div><dt>Naam in de gamegegevens</dt><dd><span class="vval"><code>Speedophile</code></span></dd></div>
 <div><dt>Voertuigtypes</dt><dd><span class="vval">boten</span></dd></div>
-<div><dt>Logo (bestandspagina op de wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logo (bestandspagina op de wiki)</dt><dd><span class="vval"><code>Speedophile-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modellen
@@ -41,4 +40,4 @@ Afbeeldingen: [FiveM-documentatie](https://docs.fivem.net/docs/game-references/v
 
 ## Opmerkingen
 
-- Geraadpleegd op 2026-12-12.
+- Bronnen: GTA Wiki ([Speedophile](https://gta.fandom.com/wiki/Speedophile)). Geraadpleegd op 2026-12-12.

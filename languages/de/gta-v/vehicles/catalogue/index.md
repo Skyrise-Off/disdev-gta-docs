@@ -163,9 +163,8 @@ Die 156 Fahrzeuge ohne Marke stehen in ihrer Klasse mit der Angabe „Keine Mark
 ## Kofferraum-Daten
 
 - **Kofferraum**: wo der Kofferraum ist (vorne, hinten, vorne und hinten, keiner). „Unbekannt“, wenn keine Quelle es belegt: Wir raten nie.
-- **Person verstecken**: ob der Kofferraum groß genug ist, damit sich eine Person realistisch darin verstecken kann.
 - **Quellen**: Beobachtung im Spiel; die Flags `FLAG_BOOT_IN_FRONT` und `FLAG_FRONT_BOOT` (Kofferraum vorne) und `FLAG_NO_BOOT` (kein Kofferraum hinten, nur Autos) der Spieldaten; der Fahrzeugtyp (Motorräder und Fahrräder haben keinen Kofferraum; Flugzeuge, Boote, Züge und Anhänger sind nicht betroffen).
-- Die Datendatei [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) gibt jedem Fahrzeug ein Feld `trunk` für Skripte: `location`, `front`, `rear`, `engine`, `person` (`null` = unbekannt), die Klappen des Modells (`lids`: Bones `bonnet`, `boot`, `boot2`), die Kofferraum-Flags und die Quellen.
+- Die Datendatei [`vehicles.json`](https://github.com/Skyrise-Off/gta-docs/blob/main/tools/build/data/vehicles.json) gibt jedem Fahrzeug ein Feld `trunk` für Skripte: `location`, `front`, `rear` (`null` = unbekannt), die Klappen des Modells (`lids`: Bones `bonnet`, `boot`, `boot2`), die Kofferraum-Flags und die Quellen.
 
 ## Nur Expanded & Enhanced
 

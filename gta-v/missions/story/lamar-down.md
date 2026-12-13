@@ -1,0 +1,41 @@
+---
+title: "Lamar Down"
+parent: "Story missions"
+grand_parent: "Missions"
+nav_order: 61
+nav_exclude: true
+lang: "en"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Lamar Down
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/52/LamarDown-Mission-GTAV.png/revision/latest?cb=20140314164436" alt="Lamar Down" width="1200" height="675" loading="lazy">
+
+<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:LamarDown-Mission-GTAV.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Part</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Given by</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
+<div><dt>Characters</dt><dd><span class="vval">Franklin Clinton, Michael De Santa, Trevor Philips</span></dd></div>
+<div><dt>Location</dt><dd><span class="vval">*3671 Whispymound Drive, Vinewood Hills *Paleto Forest Sawmill, Paleto Bay *Lamar Davis' House, Forum Drive</span></dd></div>
+<div><dt>Unlocked by</dt><dd><span class="vval"><a href="../story/the-wrap-up.html">The Wrap Up</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family</a></span></dd></div>
+<div><dt>Unlocks</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown (if Legal Trouble is completed first)</a></span></dd></div>
+<div><dt>Reward</dt><dd><span class="vval">Tanisha Jackson as a Director Mode character. (enhanced version only)</span></dd></div>
+<div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Game scripts</dt><dd><span class="vval"><span class="dd-code"><code>franklin2</code><button type="button" class="vcopy" data-copy="franklin2" data-done="Copied" aria-label="Copy franklin2" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/franklin2.c">.c</a> <span class="muted">(M_LamarDown)</span></span></dd></div>
+</dl>
+
+
+## Gold medal objectives
+
+- **Headshots**: Kill 18 enemies with a headshot
+- **Accuracy**: Finish with a shooting accuracy of at least 70%
+- **Three Way**: Kill an enemy with all 3 characters
+- **Time**: Complete within 13:30
+
+
+<small>Sources: GTA Wiki ([Lamar Down](https://gta.fandom.com/wiki/Lamar_Down)), Sainan/GTA-V-Decompiled-Scripts. Script names are the files of the game scripts (`.ysc`), checked in the public decompiled copy: the identifier in brackets is the mission string found in the script. Consulted on 2026-12-12.</small>

@@ -1,0 +1,37 @@
+---
+title: "Spines Bookshop"
+parent: "Övriga verksamheter"
+grand_parent: "Företag"
+nav_exclude: true
+permalink: "/sv/gta-v/companies/other/spines-bookshop.html"
+lang: "sv"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Spines Bookshop
+
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/ae/SpinesBookshop-GTAVe-Logo.png/revision/latest?cb=20220218224434" alt="Logo Spines Bookshop" style="--logo-w: 85%" loading="lazy" decoding="async"></span>
+
+<small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:SpinesBookshop-GTAVe-Logo.png) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Typ</dt><dd><span class="vval">Bookstore</span></dd></div>
+<div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Parodi på</dt><dd><span class="vval">Borders Book &amp; Music</span></dd></div>
+<div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Börskod</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Loggfil</dt><dd><span class="vval"><code>SpinesBookshop-GTAVe-Logo.png</code></span></dd></div>
+</dl>
+
+## Platser
+
+- Prosperity Street Promenade, Del Perro
+
+Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här.
+
+
+
+<small>Källor: GTA Wiki ([Spines Bookshop](https://gta.fandom.com/wiki/Spines_Bookshop)). Hämtad 2026-12-12.</small>

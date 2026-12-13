@@ -19,12 +19,11 @@ generated: true
 Jetskigyártó (Seashark-széria).
 
 <dl class="dd-facts">
-<div><dt>Wikioldal</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Speedophile">Speedophile</a></span></dd></div>
 <div><dt>Játékok (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Valós ihlet (wiki)</dt><dd><span class="vval">Sea-Doo</span></dd></div>
 <div><dt>Név a játék adataiban</dt><dd><span class="vval"><code>Speedophile</code></span></dd></div>
 <div><dt>Járműtípusok</dt><dd><span class="vval">hajók</span></dd></div>
-<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Speedophile-Preview-GTAO-Logo.png">Speedophile-Preview-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><code>Speedophile-Preview-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modellek
@@ -41,4 +40,4 @@ Képek: [FiveM-dokumentáció](https://docs.fivem.net/docs/game-references/vehic
 
 ## Megjegyzések
 
-- Megtekintve: 2026-12-12.
+- Források: GTA Wiki ([Speedophile](https://gta.fandom.com/wiki/Speedophile)). Megtekintve: 2026-12-12.

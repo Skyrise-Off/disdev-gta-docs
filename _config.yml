@@ -1,6 +1,6 @@
 # GitHub Pages site (Jekyll + Just the Docs theme)
-title: GTA Docs
-description: Knowledge base on the GTA universe (facts and links; not affiliated with Rockstar Games).
+title: GTA Dev Docs
+description: Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games).
 baseurl: /gta-docs
 url: https://skyrise-off.github.io
 lang: en

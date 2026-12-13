@@ -1,0 +1,39 @@
+---
+title: "Mrs. Philips"
+parent: "Strangers and Freaks"
+grand_parent: "Mise"
+nav_order: 130
+nav_exclude: true
+permalink: "/cs/gta-v/missions/strangers-and-freaks/mrs-philips.html"
+lang: "cs"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Mrs. Philips
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/22/Mrs.Phillips-Cutscene-GTAV.PNG/revision/latest?cb=20140420224325" alt="Mrs. Philips" width="1200" height="675" loading="lazy">
+
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:Mrs.Phillips-Cutscene-GTAV.PNG) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Série</dt><dd><span class="vval">Mrs. Philips</span></dd></div>
+<div><dt>Zadavatel</dt><dd><span class="vval">Mrs. Philips</span></dd></div>
+<div><dt>Postavy</dt><dd><span class="vval">Trevor Philips</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores</span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval">The Time's Come If the player chose Option B (Kill Michael), The Third Way If the player chose Option C (Deathwish)</span></dd></div>
+<div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>mrsphilips1</code>, <code>mrsphilips2</code>, <code>ambient_mrsphilips</code></span></dd></div>
+</dl>
+
+
+## Cíle zlaté medaile
+
+Wiki neuvádí žádný cíl zlaté medaile.
+
+
+<small>Zdroje: GTA Wiki ([Mrs. Philips (mission)](https://gta.fandom.com/wiki/Mrs._Philips_%28mission%29)). Navštíveno 2026-12-12.</small>

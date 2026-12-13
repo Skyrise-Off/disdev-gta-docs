@@ -18,9 +18,9 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# GTA Docs
+# GTA Dev Docs
 
-Znalostní báze o světě Grand Theft Auto, doplňovaná průběžně: když si o hře něco dohledáme, uložíme to sem, abychom to příště našli.
+Dokumentace pro vývojáře skriptů FiveM a módů GTA o hrách GTA, začínáme GTA V: herní data, kódová jména, hashe a souřadnice, každý údaj se zdrojem.
 
 {% include cards.html items=page.cards %}
 

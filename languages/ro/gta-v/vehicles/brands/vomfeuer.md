@@ -19,12 +19,11 @@ generated: true
 Producător austriac de arme; apare ca marcă de vehicule doar pe o remorcă militară în datele jocului.
 
 <dl class="dd-facts">
-<div><dt>Pagina din wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Jocuri (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Inspirație reală (wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Numele în datele jocului</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Tipuri de vehicule</dt><dd><span class="vval">utilitare</span></dd></div>
-<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (pagina fișierului în wiki)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modele
@@ -40,4 +39,4 @@ Imagini: [documentația FiveM](https://docs.fivem.net/docs/game-references/vehic
 ## Note
 
 - Nu se află în categoria din wiki a producătorilor de vehicule: este în primul rând un producător de arme, vedeți [armele sale](../../weapons/manufacturers/vom-feuer.md).
-- Consultat la 2026-12-12.
+- Surse: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Consultat la 2026-12-12.

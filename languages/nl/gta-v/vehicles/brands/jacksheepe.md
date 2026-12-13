@@ -17,7 +17,6 @@ generated: true
 Fabrikant van landbouwmachines (grasmaaier, tractor).
 
 <dl class="dd-facts">
-<div><dt>Wikipagina</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Jack_Sheepe">Jack Sheepe</a></span></dd></div>
 <div><dt>Games (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Echte inspiratie (wiki)</dt><dd><span class="vval">John Deere</span></dd></div>
 <div><dt>Naam in de gamegegevens</dt><dd><span class="vval">— (geen model draagt dit embleem)</span></dd></div>
@@ -32,4 +31,4 @@ Fabrikant van landbouwmachines (grasmaaier, tractor).
 ## Opmerkingen
 
 - Geen model draagt dit embleem in de gamegegevens. De wiki koppelt het aan: [Fieldmaster](../catalogue/utility.md#tractor2), [Mower](../catalogue/utility.md#mower) ([categorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_Jack_Sheepe)).
-- Geraadpleegd op 2026-12-12.
+- Bronnen: GTA Wiki ([Jack Sheepe](https://gta.fandom.com/wiki/Jack_Sheepe)). Geraadpleegd op 2026-12-12.

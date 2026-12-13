@@ -18,9 +18,9 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# GTA Docs
+# GTA Dev Docs
 
-Een kennisbank over het Grand Theft Auto-universum, die gaandeweg groeit: als we iets over de game opzoeken, leggen we het hier vast om het de volgende keer terug te vinden.
+Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V: spelgegevens, codenamen, hashes en coördinaten, elk feit met bron.
 
 {% include cards.html items=page.cards %}
 

@@ -1,0 +1,38 @@
+---
+title: "Grass Roots - Franklin"
+parent: "Strangers and Freaks"
+grand_parent: "Missions"
+nav_order: 90
+nav_exclude: true
+lang: "en"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Grass Roots - Franklin
+
+<img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/Gtav_grass_roots.jpg/revision/latest?cb=20130919214845" alt="Grass Roots - Franklin" width="1200" height="675" loading="lazy">
+
+<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:Gtav_grass_roots.jpg) (Rockstar Games)</small>
+
+<dl class="dd-facts">
+<div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
+<div><dt>Strand</dt><dd><span class="vval">Barry</span></dd></div>
+<div><dt>Given by</dt><dd><span class="vval">Barry</span></dd></div>
+<div><dt>Characters</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
+<div><dt>Location</dt><dd><span class="vval">Unknown</span></dd></div>
+<div><dt>Unlocked by</dt><dd><span class="vval">Sinner Street, Textile City, Downtown Los Santos</span></dd></div>
+<div><dt>Unlocks</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Game scripts</dt><dd><span class="vval">scripts of this character: <code>barry1</code>, <code>barry2</code>, <code>barry3</code>, <code>barry3a</code>, <code>barry3c</code>, <code>barry4</code>, <code>launcher_barry</code></span></dd></div>
+</dl>
+
+
+## Gold medal objectives
+
+No gold medal objective listed by the wiki.
+
+
+<small>Sources: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Franklin)). Consulted on 2026-12-12.</small>

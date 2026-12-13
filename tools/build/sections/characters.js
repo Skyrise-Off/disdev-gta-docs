@@ -1,5 +1,5 @@
 // Characters: protagonists and every ped model of the game, one page per model name prefix.
-const { peds, FIVEM_PED, wikiUrl, esc } = require('../lib/data.js');
+const { peds, FIVEM_PED, esc } = require('../lib/data.js');
 const { row, codeRow, picture, cardName, subtitle } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
 
@@ -34,7 +34,7 @@ ${C.intro}
 
 | ${C.protagonistsCols.join(' | ')} |
 |---|---|---|
-${HEROES.map(([m, name]) => `| [${name}](${wikiUrl(name)}) | [\`${m}\`](other.md#${m}) | \`${peds.find(p => p.model === m).hash}\` |`).join('\n')}
+${HEROES.map(([m, name]) => `| [${name}](other.md#${m}) | \`${m}\` | \`${peds.find(p => p.model === m).hash}\` |`).join('\n')}
 
 ## ${C.pedsHead}
 

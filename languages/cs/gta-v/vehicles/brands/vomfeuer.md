@@ -19,12 +19,11 @@ generated: true
 Rakouský výrobce zbraní; jako značka vozidel se v herních datech objevuje jen na jednom vojenském přívěsu.
 
 <dl class="dd-facts">
-<div><dt>Stránka na wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Vom_Feuer">Vom Feuer</a></span></dd></div>
 <div><dt>Hry (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Předloha ze skutečného světa (wiki)</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Název v herních datech</dt><dd><span class="vval"><code>Vom Feuer</code></span></dd></div>
 <div><dt>Typy vozidel</dt><dd><span class="vval">užitková vozidla</span></dd></div>
-<div><dt>Logo (stránka souboru na wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:VomFeuer-GTAO-TextLogo.png">VomFeuer-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (stránka souboru na wiki)</dt><dd><span class="vval"><code>VomFeuer-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modely
@@ -40,4 +39,4 @@ Obrázky: [dokumentace FiveM](https://docs.fivem.net/docs/game-references/vehicl
 ## Poznámky
 
 - Není v kategorii výrobců vozidel na wiki: je to především výrobce zbraní, viz [jeho zbraně](../../weapons/manufacturers/vom-feuer.md).
-- Navštíveno 2026-12-12.
+- Zdroje: GTA Wiki ([Vom Feuer](https://gta.fandom.com/wiki/Vom_Feuer)). Navštíveno 2026-12-12.

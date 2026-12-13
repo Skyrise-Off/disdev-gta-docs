@@ -18,9 +18,9 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# GTA Docs
+# GTA Dev Docs
 
-Tudásbázis a Grand Theft Auto univerzumról, menet közben bővítve: amikor utánanézünk valaminek a játékkal kapcsolatban, ide tesszük, hogy legközelebb megtaláljuk.
+Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve: játékadatok, kódnevek, hashek és koordináták, minden adat forrással.
 
 {% include cards.html items=page.cards %}
 

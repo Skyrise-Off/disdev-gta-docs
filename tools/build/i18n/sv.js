@@ -3,7 +3,7 @@ module.exports = {
   ui: {
     language: 'Språk',
     name: 'Svenska',
-    search: 'Sök i GTA Docs',
+    search: 'Sök i GTA Dev Docs',
     footer: 'Inte knuten till eller godkänd av Rockstar Games eller Take-Two Interactive. Endast fakta och länkar; källor på varje sida.',
     nav_footer: 'Inte knuten till Rockstar Games.',
     license: 'Våra texter, data och illustrationer släpps under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: fria att använda, ingen källhänvisning behövs. Länkade bilder (FiveM-dokumentationen, GTA Wiki) samt spelets namn och varumärken tillhör Rockstar Games och omfattas inte.',
@@ -17,7 +17,7 @@ module.exports = {
   count: (n, one, many) => `${n} ${n === 1 ? one : many}`,
   words: { vehicle: 'fordon', vehicles: 'fordon', model: 'modell', models: 'modeller', weapon: 'vapen', weapons: 'vapen', brand: 'Märke', manufacturer: 'Tillverkare', noBrand: 'Inget märke', unknownMaker: 'Inte namngiven av wikin', noImage: 'Ingen bild', noModel: 'ingen modell med detta emblem', consulted: 'Hämtad', sources: 'Källor', notes: 'Anteckningar', back: 'Tillbaka till' },
   home: {
-    intro: 'En kunskapsbas om Grand Theft Auto-universumet som fylls på efter hand: när vi slår upp något om spelet sparar vi det här för att hitta det nästa gång.',
+    intro: 'Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V: speldata, kodnamn, hashar och koordinater, varje uppgift med källa.',
     notice: '**Ingen anknytning.** Den här webbplatsen är inte knuten till, godkänd eller stödd av Rockstar Games eller Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online och de nämnda namnen tillhör sina ägare.',
     images: '**Bilder.** Bilder på fordon och vapen samt märkeslogotyper visas från sina källwebbplatser (FiveM-dokumentationen, GTA Wiki); de tillhör Rockstar Games och lagras inte här. Illustrationerna på kategorikorten har skapats med AI (ChatGPT): de är inte Rockstar-grafik.',
     license: '**Licens.** Våra texter, datafiler, verktyg och kortillustrationer släpps under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (allmän egendom): använd dem fritt, ingen källhänvisning behövs. Länkade bilder samt spelets namn och varumärken tillhör Rockstar Games och omfattas inte.',
@@ -48,9 +48,9 @@ module.exports = {
       n => `${n} fordon i speldatan saknar märke (bussar, utryckningsfordon, de flesta helikoptrar, släpvagnar, tåg…).`,
     ],
     mentionedHead: 'Nämnda eller borttagna i GTA V', mentionedIntro: 'Inget körbart fordon i spelet; ingen egen sida.',
-    mentionedCols: ['Märke', 'Vad wikin säger', 'Wiki'],
+    mentionedCols: ['Märke', 'Vad wikin säger'],
     otherHead: 'Andra spel', otherIntro: 'Märken som saknas i GTA V och GTA Online (3D-universumet, GTA IV, GTA VI). Ingen egen sida än så länge.',
-    otherCols: ['Märke', 'Spel (wiki)', 'Verklig förebild (wiki)', 'Wiki'],
+    otherCols: ['Märke', 'Spel (wiki)', 'Verklig förebild (wiki)'],
     otherNote: 'NAG finns inte i wikins kategori men förekommer på dess listsida. Märken som finns i GTA V och i äldre spel ([Albany](albany.md), [Karin](karin.md)…) ligger i första avsnittet.',
     sourcesList: [
       '**Wiki**: kategori- och märkessidor lästa via MediaWiki-API:et (`gta.fandom.com/api.php`). Vi behåller fakta (spel, förebild, logotypens filnamn), aldrig texten.',
@@ -58,7 +58,7 @@ module.exports = {
       '**Bilder**: logotyper visas från GTA Wiki, fordonsbilder från FiveM-dokumentationen; de tillhör Rockstar Games och lagras inte här.',
     ],
     tableIntro: n => `De ${n} märkena i GTA V och GTA Online i en tabell. *Verklig förebild* = huvudsaklig förebild enligt [GTA Wiki](https://gta.fandom.com/wiki/Vehicle_Manufacturers); *Typer* = utifrån modellernas klasser. Tillbaka till [märkena](index.md).`,
-    tableCols: ['Logotyp', 'Märke', 'Verklig förebild (wiki)', 'Typer', 'Wiki'],
+    tableCols: ['Logotyp', 'Märke', 'Verklig förebild (wiki)', 'Typer'],
   },
   brand: {
     logoSource: 'Logotyp', info: ['Wikisida', 'Spel (wiki)', 'Verklig förebild (wiki)', 'Namn i speldatan', 'Fordonstyper', 'Logotyp (filsida på wikin)'],

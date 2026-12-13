@@ -17,12 +17,11 @@ generated: true
 Amerikai repülőgépgyártó: katonai, rendőrségi és haszon-repülőgépek és -helikopterek.
 
 <dl class="dd-facts">
-<div><dt>Wikioldal</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Western_Company">Western Company</a></span></dd></div>
 <div><dt>Játékok (wiki)</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Valós ihlet (wiki)</dt><dd><span class="vval">Boeing, Sikorsky</span></dd></div>
 <div><dt>Név a játék adataiban</dt><dd><span class="vval"><code>Western</code></span></dd></div>
 <div><dt>Járműtípusok</dt><dd><span class="vval">repülőgépek</span></dd></div>
-<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:WesternCompany-GTAO-Logo.png">WesternCompany-GTAO-Logo.png</a></span></dd></div>
+<div><dt>Logó (wikis fájloldal)</dt><dd><span class="vval"><code>WesternCompany-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
 ## Modellek
@@ -41,4 +40,4 @@ Képek: [FiveM-dokumentáció](https://docs.fivem.net/docs/game-references/vehic
 ## Megjegyzések
 
 - A játék adataiban mindkét Western márka ugyanazt a `Western` nevet viseli. Itt a repülőgépek a(z) [Western Company](westerncompany.md), a többi a(z) [Western Motorcycle Company](western.md) alatt szerepel. A wiki Western helikopterei ([Maverick](../catalogue/helicopters.md#maverick), [Cargobob](../catalogue/helicopters.md#cargobob), [Annihilator](../catalogue/helicopters.md#annihilator)…) nem viselnek jelzést az adatokban.
-- Megtekintve: 2026-12-12.
+- Források: GTA Wiki ([Western Company](https://gta.fandom.com/wiki/Western_Company)). Megtekintve: 2026-12-12.

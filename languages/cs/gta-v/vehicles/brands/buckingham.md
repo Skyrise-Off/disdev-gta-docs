@@ -19,12 +19,11 @@ generated: true
 Výrobce letadel: civilní a vojenská letadla a vrtulníky.
 
 <dl class="dd-facts">
-<div><dt>Stránka na wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Buckingham">Buckingham</a></span></dd></div>
 <div><dt>Hry (wiki)</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Předloha ze skutečného světa (wiki)</dt><dd><span class="vval">Learjet, Bell, Airbus Helicopters</span></dd></div>
 <div><dt>Název v herních datech</dt><dd><span class="vval"><code>Buckingham</code></span></dd></div>
 <div><dt>Typy vozidel</dt><dd><span class="vval">vrtulníky, letadla</span></dd></div>
-<div><dt>Logo (stránka souboru na wiki)</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/File:Buckingham-GTAO-TextLogo.png">Buckingham-GTAO-TextLogo.png</a></span></dd></div>
+<div><dt>Logo (stránka souboru na wiki)</dt><dd><span class="vval"><code>Buckingham-GTAO-TextLogo.png</code></span></dd></div>
 </dl>
 
 ## Modely
@@ -55,4 +54,4 @@ Obrázky: [dokumentace FiveM](https://docs.fivem.net/docs/game-references/vehicl
 
 ## Poznámky
 
-- Navštíveno 2026-12-12.
+- Zdroje: GTA Wiki ([Buckingham](https://gta.fandom.com/wiki/Buckingham)). Navštíveno 2026-12-12.
