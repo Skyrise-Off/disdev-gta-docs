@@ -12,4 +12,17 @@
 window.GTADOCS_LANG = '{{ page.lang | default: site.lang }}';
 window.GTADOCS = { lbClose: {{ i18n.lbClose | jsonify }}, lbPrev: {{ i18n.lbPrev | jsonify }}, lbNext: {{ i18n.lbNext | jsonify }}, lbOpen: {{ i18n.lbOpen | jsonify }}, lbImage: {{ i18n.lbImage | jsonify }} };
 </script>
+<script>
+  /* External links (other hostname) open in a new tab. Skips mailto/tel/javascript/# links and links that already set a target. No // comments: the page is one line. */
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      var href = a.getAttribute("href");
+      if (a.hasAttribute("target") || /^(mailto:|tel:|javascript:|#)/i.test(href)) return;
+      if (a.hostname && a.hostname !== location.hostname) {
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+      }
+    });
+  });
+</script>
 <script src="{{ '/assets/js/gtadocs.js' | relative_url }}" defer></script>

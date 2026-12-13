@@ -16,7 +16,7 @@ const en = {
     legend: [
       '**Trunk**: where the trunk is (front, rear, front and rear, none). « Unknown » when no source settles it: we never guess.',
       '**Sources**: in-game observation; the flags `FLAG_BOOT_IN_FRONT` and `FLAG_FRONT_BOOT` (trunk at the front) and `FLAG_NO_BOOT` (no trunk at the rear, cars only) of the game data; the vehicle type (motorcycles and bicycles have no trunk; aircraft, boats, trains and trailers are not concerned). Measured in game (build 3889): position of the `boot`, `bonnet` and `engine` bones and of the rear cargo doors.',
-      'The data file [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) gives each vehicle a `trunk` field for scripts: `location`, `front`, `rear` (`null` = unknown), the opening lids of the model (`lids`: bones `bonnet`, `boot`, `boot2`), the boot flags and the sources.',
+      'The data file [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) gives each vehicle a `trunk` field for scripts: `location`, `front`, `rear` (`null` = unknown), the opening lids of the model (`lids`: bones `bonnet`, `boot`, `boot2`), the boot flags and the sources.',
     ],
     enhancedHead: 'Expanded & Enhanced only',
     enhancedIntro: 'These vehicles exist only in GTA V Expanded & Enhanced Edition. They are in the game data (DLC pack `mpg9ec`) but do not spawn on a FiveM Legacy server, whatever its game build (checked on build 3889):',
@@ -69,7 +69,7 @@ const fr = {
     legend: [
       '**Coffre** : où se trouve le coffre (avant, arrière, avant et arrière, aucun). « Inconnu » quand aucune source ne le dit : on ne devine jamais.',
       '**Sources** : observation en jeu ; les drapeaux `FLAG_BOOT_IN_FRONT` et `FLAG_FRONT_BOOT` (coffre à l’avant) et `FLAG_NO_BOOT` (pas de coffre à l’arrière, voitures seulement) des données du jeu ; le type de véhicule (les motos et vélos n’ont pas de coffre ; avions, bateaux, trains et remorques ne sont pas concernés). Mesuré en jeu (build 3889) : position des os `boot`, `bonnet` et `engine` et des portes arrière de chargement.',
-      'Le fichier de données [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) donne à chaque véhicule un champ `trunk` pour les scripts : `location`, `front`, `rear` (`null` = inconnu), les ouvrants du modèle (`lids` : os `bonnet`, `boot`, `boot2`), les drapeaux de coffre et les sources.',
+      'Le fichier de données [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) donne à chaque véhicule un champ `trunk` pour les scripts : `location`, `front`, `rear` (`null` = inconnu), les ouvrants du modèle (`lids` : os `bonnet`, `boot`, `boot2`), les drapeaux de coffre et les sources.',
     ],
     enhancedHead: 'Expanded & Enhanced seulement',
     enhancedIntro: 'Ces véhicules n’existent que dans GTA V Expanded & Enhanced Edition. Ils sont dans les données du jeu (pack DLC `mpg9ec`) mais n’apparaissent pas sur un serveur FiveM Legacy, quel que soit son game build (vérifié en build 3889) :',
@@ -122,7 +122,7 @@ const de = {
     legend: [
       '**Kofferraum**: wo der Kofferraum ist (vorne, hinten, vorne und hinten, keiner). „Unbekannt“, wenn keine Quelle es belegt: Wir raten nie.',
       '**Quellen**: Beobachtung im Spiel; die Flags `FLAG_BOOT_IN_FRONT` und `FLAG_FRONT_BOOT` (Kofferraum vorne) und `FLAG_NO_BOOT` (kein Kofferraum hinten, nur Autos) der Spieldaten; der Fahrzeugtyp (Motorräder und Fahrräder haben keinen Kofferraum; Flugzeuge, Boote, Züge und Anhänger sind nicht betroffen). Im Spiel gemessen (Build 3889): Lage der Bones `boot`, `bonnet` und `engine` und der hinteren Ladetüren.',
-      'Die Datendatei [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) gibt jedem Fahrzeug ein Feld `trunk` für Skripte: `location`, `front`, `rear` (`null` = unbekannt), die Klappen des Modells (`lids`: Bones `bonnet`, `boot`, `boot2`), die Kofferraum-Flags und die Quellen.',
+      'Die Datendatei [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) gibt jedem Fahrzeug ein Feld `trunk` für Skripte: `location`, `front`, `rear` (`null` = unbekannt), die Klappen des Modells (`lids`: Bones `bonnet`, `boot`, `boot2`), die Kofferraum-Flags und die Quellen.',
     ],
     enhancedHead: 'Nur Expanded & Enhanced',
     enhancedIntro: 'Diese Fahrzeuge gibt es nur in GTA V Expanded & Enhanced Edition. Sie stehen in den Spieldaten (DLC-Paket `mpg9ec`), erscheinen aber auf keinem FiveM-Legacy-Server, egal mit welchem Game-Build (geprüft mit Build 3889):',
@@ -175,7 +175,7 @@ const es = {
     legend: [
       '**Maletero**: dónde está el maletero (delante, detrás, delante y detrás, ninguno). «Desconocido» cuando ninguna fuente lo confirma: nunca adivinamos.',
       '**Fuentes**: observación en el juego; los flags `FLAG_BOOT_IN_FRONT` y `FLAG_FRONT_BOOT` (maletero delante) y `FLAG_NO_BOOT` (sin maletero detrás, solo coches) de los datos del juego; el tipo de vehículo (motos y bicicletas no tienen maletero; aviones, barcos, trenes y remolques no aplican). Medido en el juego (build 3889): posición de los huesos `boot`, `bonnet` y `engine` y de las puertas traseras de carga.',
-      'El archivo de datos [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) da a cada vehículo un campo `trunk` para scripts: `location`, `front`, `rear` (`null` = desconocido), las tapas del modelo (`lids`: huesos `bonnet`, `boot`, `boot2`), los flags de maletero y las fuentes.',
+      'El archivo de datos [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) da a cada vehículo un campo `trunk` para scripts: `location`, `front`, `rear` (`null` = desconocido), las tapas del modelo (`lids`: huesos `bonnet`, `boot`, `boot2`), los flags de maletero y las fuentes.',
     ],
     enhancedHead: 'Solo Expanded & Enhanced',
     enhancedIntro: 'Estos vehículos solo existen en GTA V Expanded & Enhanced Edition. Están en los datos del juego (paquete DLC `mpg9ec`) pero no aparecen en un servidor FiveM Legacy, sea cual sea su game build (comprobado con el build 3889):',
@@ -228,7 +228,7 @@ const ptbr = {
     legend: [
       '**Porta-malas**: onde fica o porta-malas (frente, traseira, frente e traseira, nenhum). «Desconhecido» quando nenhuma fonte confirma: nunca adivinhamos.',
       '**Fontes**: observação no jogo; as flags `FLAG_BOOT_IN_FRONT` e `FLAG_FRONT_BOOT` (porta-malas na frente) e `FLAG_NO_BOOT` (sem porta-malas atrás, só carros) dos dados do jogo; o tipo de veículo (motos e bicicletas não têm porta-malas; aviões, barcos, trens e reboques não se aplicam). Medido no jogo (build 3889): posição dos bones `boot`, `bonnet` e `engine` e das portas traseiras de carga.',
-      'O arquivo de dados [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) dá a cada veículo um campo `trunk` para scripts: `location`, `front`, `rear` (`null` = desconhecido), as tampas do modelo (`lids`: bones `bonnet`, `boot`, `boot2`), as flags de porta-malas e as fontes.',
+      'O arquivo de dados [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) dá a cada veículo um campo `trunk` para scripts: `location`, `front`, `rear` (`null` = desconhecido), as tampas do modelo (`lids`: bones `bonnet`, `boot`, `boot2`), as flags de porta-malas e as fontes.',
     ],
     enhancedHead: 'Só Expanded & Enhanced',
     enhancedIntro: 'Estes veículos só existem no GTA V Expanded & Enhanced Edition. Estão nos dados do jogo (pacote DLC `mpg9ec`), mas não aparecem num servidor FiveM Legacy, seja qual for o game build (verificado no build 3889):',
@@ -281,7 +281,7 @@ const nl = {
     legend: [
       '**Kofferbak**: waar de kofferbak zit (voor, achter, voor en achter, geen). „Onbekend” als geen bron het bevestigt: we gokken nooit.',
       '**Bronnen**: waarneming in het spel; de flags `FLAG_BOOT_IN_FRONT` en `FLAG_FRONT_BOOT` (kofferbak voorin) en `FLAG_NO_BOOT` (geen kofferbak achterin, alleen auto’s) van de speldata; het voertuigtype (motoren en fietsen hebben geen kofferbak; vliegtuigen, boten, treinen en aanhangers vallen erbuiten). Gemeten in het spel (build 3889): positie van de bones `boot`, `bonnet` en `engine` en van de achterste laaddeuren.',
-      'Het databestand [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) geeft elk voertuig een veld `trunk` voor scripts: `location`, `front`, `rear` (`null` = onbekend), de kleppen van het model (`lids`: bones `bonnet`, `boot`, `boot2`), de kofferbak-flags en de bronnen.',
+      'Het databestand [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) geeft elk voertuig een veld `trunk` voor scripts: `location`, `front`, `rear` (`null` = onbekend), de kleppen van het model (`lids`: bones `bonnet`, `boot`, `boot2`), de kofferbak-flags en de bronnen.',
     ],
     enhancedHead: 'Alleen Expanded & Enhanced',
     enhancedIntro: 'Deze voertuigen bestaan alleen in GTA V Expanded & Enhanced Edition. Ze staan in de speldata (DLC-pakket `mpg9ec`) maar spawnen niet op een FiveM Legacy-server, welke game build ook (gecontroleerd op build 3889):',
@@ -334,7 +334,7 @@ const pl = {
     legend: [
       '**Bagażnik**: gdzie jest bagażnik (z przodu, z tyłu, z przodu i z tyłu, brak). „Nieznane”, gdy żadne źródło tego nie potwierdza: nigdy nie zgadujemy.',
       '**Źródła**: obserwacja w grze; flagi `FLAG_BOOT_IN_FRONT` i `FLAG_FRONT_BOOT` (bagażnik z przodu) oraz `FLAG_NO_BOOT` (brak bagażnika z tyłu, tylko samochody) z danych gry; typ pojazdu (motocykle i rowery nie mają bagażnika; samoloty, łodzie, pociągi i przyczepy nie dotyczą). Zmierzone w grze (build 3889): położenie kości `boot`, `bonnet` i `engine` oraz tylnych drzwi ładunkowych.',
-      'Plik danych [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) daje każdemu pojazdowi pole `trunk` dla skryptów: `location`, `front`, `rear` (`null` = nieznane), otwierane klapy modelu (`lids`: kości `bonnet`, `boot`, `boot2`), flagi bagażnika i źródła.',
+      'Plik danych [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) daje każdemu pojazdowi pole `trunk` dla skryptów: `location`, `front`, `rear` (`null` = nieznane), otwierane klapy modelu (`lids`: kości `bonnet`, `boot`, `boot2`), flagi bagażnika i źródła.',
     ],
     enhancedHead: 'Tylko Expanded & Enhanced',
     enhancedIntro: 'Te pojazdy istnieją tylko w GTA V Expanded & Enhanced Edition. Są w danych gry (pakiet DLC `mpg9ec`), ale nie pojawiają się na serwerze FiveM Legacy, niezależnie od game build (sprawdzono na buildzie 3889):',
@@ -387,7 +387,7 @@ const tr = {
     legend: [
       '**Bagaj**: bagajın yeri (önde, arkada, önde ve arkada, yok). Hiçbir kaynak doğrulamıyorsa «Bilinmiyor»: asla tahmin etmeyiz.',
       '**Kaynaklar**: oyun içi gözlem; oyun verilerindeki `FLAG_BOOT_IN_FRONT` ve `FLAG_FRONT_BOOT` (bagaj önde) ile `FLAG_NO_BOOT` (arkada bagaj yok, yalnızca otomobiller) bayrakları; araç türü (motosiklet ve bisikletlerde bagaj yoktur; uçak, tekne, tren ve römorklar kapsam dışıdır). Oyunda ölçüldü (build 3889): `boot`, `bonnet` ve `engine` kemiklerinin ve arka yük kapılarının konumu.',
-      '[`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) veri dosyası her araca betikler için bir `trunk` alanı verir: `location`, `front`, `rear` (`null` = bilinmiyor), modelin açılan kapakları (`lids`: `bonnet`, `boot`, `boot2` kemikleri), bagaj bayrakları ve kaynaklar.',
+      '[`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) veri dosyası her araca betikler için bir `trunk` alanı verir: `location`, `front`, `rear` (`null` = bilinmiyor), modelin açılan kapakları (`lids`: `bonnet`, `boot`, `boot2` kemikleri), bagaj bayrakları ve kaynaklar.',
     ],
     enhancedHead: 'Yalnızca Expanded & Enhanced',
     enhancedIntro: 'Bu araçlar yalnızca GTA V Expanded & Enhanced Edition’da var. Oyun verilerinde bulunurlar (DLC paketi `mpg9ec`) ama game build ne olursa olsun FiveM Legacy sunucusunda çıkmazlar (build 3889’da denendi):',
@@ -440,7 +440,7 @@ const it = {
     legend: [
       '**Bagagliaio**: dove si trova il bagagliaio (anteriore, posteriore, anteriore e posteriore, nessuno). «Sconosciuto» quando nessuna fonte lo conferma: non tiriamo mai a indovinare.',
       '**Fonti**: osservazione nel gioco; i flag `FLAG_BOOT_IN_FRONT` e `FLAG_FRONT_BOOT` (bagagliaio anteriore) e `FLAG_NO_BOOT` (niente bagagliaio posteriore, solo auto) dei dati del gioco; il tipo di veicolo (moto e bici non hanno bagagliaio; aerei, barche, treni e rimorchi non sono interessati). Misurato in gioco (build 3889): posizione dei bone `boot`, `bonnet` ed `engine` e delle porte posteriori di carico.',
-      'Il file di dati [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) dà a ogni veicolo un campo `trunk` per gli script: `location`, `front`, `rear` (`null` = sconosciuto), le aperture del modello (`lids`: bone `bonnet`, `boot`, `boot2`), i flag del bagagliaio e le fonti.',
+      'Il file di dati [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) dà a ogni veicolo un campo `trunk` per gli script: `location`, `front`, `rear` (`null` = sconosciuto), le aperture del modello (`lids`: bone `bonnet`, `boot`, `boot2`), i flag del bagagliaio e le fonti.',
     ],
     enhancedHead: 'Solo Expanded & Enhanced',
     enhancedIntro: 'Questi veicoli esistono solo in GTA V Expanded & Enhanced Edition. Sono nei dati del gioco (pacchetto DLC `mpg9ec`) ma non compaiono su un server FiveM Legacy, qualunque sia il game build (verificato con il build 3889):',
@@ -493,7 +493,7 @@ const cs = {
     legend: [
       '**Kufr**: kde je kufr (vpředu, vzadu, vpředu i vzadu, žádný). „Neznámé“, když to žádný zdroj nepotvrzuje: nikdy nehádáme.',
       '**Zdroje**: pozorování ve hře; příznaky `FLAG_BOOT_IN_FRONT` a `FLAG_FRONT_BOOT` (kufr vpředu) a `FLAG_NO_BOOT` (vzadu kufr není, jen auta) z dat hry; typ vozidla (motorky a kola kufr nemají; letadla, lodě, vlaky a přívěsy se netýkají). Změřeno ve hře (build 3889): poloha kostí `boot`, `bonnet` a `engine` a zadních nákladních dveří.',
-      'Datový soubor [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) dává každému vozidlu pole `trunk` pro skripty: `location`, `front`, `rear` (`null` = neznámé), otvírací víka modelu (`lids`: kosti `bonnet`, `boot`, `boot2`), příznaky kufru a zdroje.',
+      'Datový soubor [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) dává každému vozidlu pole `trunk` pro skripty: `location`, `front`, `rear` (`null` = neznámé), otvírací víka modelu (`lids`: kosti `bonnet`, `boot`, `boot2`), příznaky kufru a zdroje.',
     ],
     enhancedHead: 'Jen Expanded & Enhanced',
     enhancedIntro: 'Tato vozidla existují jen v GTA V Expanded & Enhanced Edition. Jsou v datech hry (balíček DLC `mpg9ec`), ale na serveru FiveM Legacy se neobjeví při žádném game buildu (ověřeno na buildu 3889):',
@@ -546,7 +546,7 @@ const sv = {
     legend: [
       '**Bagageutrymme**: var bagageutrymmet sitter (fram, bak, fram och bak, inget). ”Okänt” när ingen källa bekräftar det: vi gissar aldrig.',
       '**Källor**: iakttagelse i spelet; flaggorna `FLAG_BOOT_IN_FRONT` och `FLAG_FRONT_BOOT` (bagage fram) och `FLAG_NO_BOOT` (inget bagage bak, bara bilar) i speldatan; fordonstypen (motorcyklar och cyklar har inget bagageutrymme; flygplan, båtar, tåg och släp berörs inte). Uppmätt i spelet (build 3889): läget för benen `boot`, `bonnet` och `engine` och för de bakre lastdörrarna.',
-      'Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) ger varje fordon ett fält `trunk` för skript: `location`, `front`, `rear` (`null` = okänt), modellens luckor (`lids`: benen `bonnet`, `boot`, `boot2`), bagageflaggorna och källorna.',
+      'Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) ger varje fordon ett fält `trunk` för skript: `location`, `front`, `rear` (`null` = okänt), modellens luckor (`lids`: benen `bonnet`, `boot`, `boot2`), bagageflaggorna och källorna.',
     ],
     enhancedHead: 'Bara Expanded & Enhanced',
     enhancedIntro: 'Dessa fordon finns bara i GTA V Expanded & Enhanced Edition. De finns i speldatan (DLC-paket `mpg9ec`) men dyker inte upp på en FiveM Legacy-server, oavsett game build (kontrollerat med build 3889):',
@@ -599,7 +599,7 @@ const da = {
     legend: [
       '**Bagagerum**: hvor bagagerummet sidder (foran, bagi, foran og bagi, intet). „Ukendt“, når ingen kilde bekræfter det: vi gætter aldrig.',
       '**Kilder**: iagttagelse i spillet; flagene `FLAG_BOOT_IN_FRONT` og `FLAG_FRONT_BOOT` (bagagerum foran) og `FLAG_NO_BOOT` (intet bagagerum bagi, kun biler) i spildataene; køretøjstypen (motorcykler og cykler har intet bagagerum; fly, både, tog og trailere er ikke omfattet). Målt i spillet (build 3889): placeringen af knoglerne `boot`, `bonnet` og `engine` og af de bageste lastdøre.',
-      'Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) giver hvert køretøj et felt `trunk` til scripts: `location`, `front`, `rear` (`null` = ukendt), modellens klapper (`lids`: knoglerne `bonnet`, `boot`, `boot2`), bagagerumsflagene og kilderne.',
+      'Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) giver hvert køretøj et felt `trunk` til scripts: `location`, `front`, `rear` (`null` = ukendt), modellens klapper (`lids`: knoglerne `bonnet`, `boot`, `boot2`), bagagerumsflagene og kilderne.',
     ],
     enhancedHead: 'Kun Expanded & Enhanced',
     enhancedIntro: 'Disse køretøjer findes kun i GTA V Expanded & Enhanced Edition. De står i spildataene (DLC-pakke `mpg9ec`), men dukker ikke op på en FiveM Legacy-server, uanset game build (tjekket med build 3889):',
@@ -652,7 +652,7 @@ const ro = {
     legend: [
       '**Portbagaj**: unde este portbagajul (față, spate, față și spate, niciunul). „Necunoscut” când nicio sursă nu o confirmă: nu ghicim niciodată.',
       '**Surse**: observație în joc; flagurile `FLAG_BOOT_IN_FRONT` și `FLAG_FRONT_BOOT` (portbagaj în față) și `FLAG_NO_BOOT` (fără portbagaj în spate, doar mașini) din datele jocului; tipul vehiculului (motocicletele și bicicletele nu au portbagaj; avioanele, bărcile, trenurile și remorcile nu sunt vizate). Măsurat în joc (build 3889): poziția oaselor `boot`, `bonnet` și `engine` și a ușilor spate de încărcare.',
-      'Fișierul de date [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) dă fiecărui vehicul un câmp `trunk` pentru scripturi: `location`, `front`, `rear` (`null` = necunoscut), capacele modelului (`lids`: oasele `bonnet`, `boot`, `boot2`), flagurile de portbagaj și sursele.',
+      'Fișierul de date [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) dă fiecărui vehicul un câmp `trunk` pentru scripturi: `location`, `front`, `rear` (`null` = necunoscut), capacele modelului (`lids`: oasele `bonnet`, `boot`, `boot2`), flagurile de portbagaj și sursele.',
     ],
     enhancedHead: 'Doar Expanded & Enhanced',
     enhancedIntro: 'Aceste vehicule există doar în GTA V Expanded & Enhanced Edition. Sunt în datele jocului (pachet DLC `mpg9ec`), dar nu apar pe un server FiveM Legacy, oricare ar fi game build-ul (verificat pe build 3889):',
@@ -705,7 +705,7 @@ const hu = {
     legend: [
       '**Csomagtartó**: hol van a csomagtartó (elöl, hátul, elöl és hátul, nincs). „Ismeretlen”, ha egyik forrás sem igazolja: sosem találgatunk.',
       '**Források**: megfigyelés a játékban; a játék adatainak `FLAG_BOOT_IN_FRONT` és `FLAG_FRONT_BOOT` (elöl csomagtartó) és `FLAG_NO_BOOT` (hátul nincs csomagtartó, csak autók) jelzői; a járműtípus (motoroknak és kerékpároknak nincs csomagtartójuk; repülők, hajók, vonatok és pótkocsik nem érintettek). Játékban mérve (build 3889): a `boot`, `bonnet` és `engine` csontok és a hátsó rakodóajtók helyzete.',
-      'A [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) adatfájl minden járműnek ad egy `trunk` mezőt szkriptekhez: `location`, `front`, `rear` (`null` = ismeretlen), a modell nyíló fedelei (`lids`: `bonnet`, `boot`, `boot2` csontok), a csomagtartó-jelzők és a források.',
+      'A [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) adatfájl minden járműnek ad egy `trunk` mezőt szkriptekhez: `location`, `front`, `rear` (`null` = ismeretlen), a modell nyíló fedelei (`lids`: `bonnet`, `boot`, `boot2` csontok), a csomagtartó-jelzők és a források.',
     ],
     enhancedHead: 'Csak Expanded & Enhanced',
     enhancedIntro: 'Ezek a járművek csak a GTA V Expanded & Enhanced Editionben léteznek. Benne vannak a játék adataiban (`mpg9ec` DLC-csomag), de FiveM Legacy szerveren nem jelennek meg, bármilyen game builddel (3889-es builden ellenőrizve):',

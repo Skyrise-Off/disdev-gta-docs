@@ -3,7 +3,7 @@ module.exports = {
   ui: {
     language: 'Språk',
     name: 'Svenska',
-    search: 'Sök i GTA Dev Docs',
+    search: 'Sök i DisDev GTA Docs',
     footer: 'Inte knuten till eller godkänd av Rockstar Games eller Take-Two Interactive. Endast fakta och länkar; källor på varje sida.',
     nav_footer: 'Inte knuten till Rockstar Games.',
     license: 'Våra texter, data och illustrationer släpps under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: fria att använda, ingen källhänvisning behövs. Länkade bilder (FiveM-dokumentationen, GTA Wiki) samt spelets namn och varumärken tillhör Rockstar Games och omfattas inte.',
@@ -21,7 +21,7 @@ module.exports = {
     notice: '**Ingen anknytning.** Den här webbplatsen är inte knuten till, godkänd eller stödd av Rockstar Games eller Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online och de nämnda namnen tillhör sina ägare.',
     images: '**Bilder.** Bilder på fordon och vapen samt märkeslogotyper visas från sina källwebbplatser (FiveM-dokumentationen, GTA Wiki); de tillhör Rockstar Games och lagras inte här. Illustrationerna på kategorikorten har skapats med AI (ChatGPT): de är inte Rockstar-grafik.',
     license: '**Licens.** Våra texter, datafiler, verktyg och kortillustrationer släpps under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (allmän egendom): använd dem fritt, ingen källhänvisning behövs. Länkade bilder samt spelets namn och varumärken tillhör Rockstar Games och omfattas inte.',
-    contribute: 'Vill du lägga till något? Se [hur man lägger till en sida](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) på GitHub.',
+    contribute: 'Vill du lägga till något? Se [hur man lägger till en sida](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) på GitHub.',
     gtavText: 'GTA V och GTA Online',
   },
   gtav: { intro: 'Välj en kategori.', cards: { vehicles: 'Katalog, märken, klasser', weapons: 'Vapen och deras tillverkare', natives: 'Natives och listor med speldata' } },

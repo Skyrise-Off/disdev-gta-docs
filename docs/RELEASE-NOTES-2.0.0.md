@@ -1,8 +1,8 @@
-# GTA Dev Docs 2.0.0
+# DisDev GTA Docs 2.0.0
 
 **New name, new address, a FiveM section and trunk facts measured in game.**
 
-The repository is now `gta-dev-docs` and the site lives at **https://skyrise-off.github.io/gta-dev-docs/**. The old Pages address does not redirect: update your bookmarks and links. Links to the old repository URL on GitHub do redirect.
+The repository is now `disdev-gta-docs` and the site lives at **https://skyrise-off.github.io/disdev-gta-docs/**. The old Pages address does not redirect: update your bookmarks and links. Links to the old repository URL on GitHub do redirect.
 
 ## Highlights
 

@@ -3,7 +3,7 @@ module.exports = {
   ui: {
     language: 'Nyelv',
     name: 'Magyar',
-    search: 'Keresés a GTA Dev Docs-ban',
+    search: 'Keresés a DisDev GTA Docs-ban',
     footer: 'Nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és nem általuk jóváhagyott. Csak tények és linkek; források minden oldalon.',
     nav_footer: 'Nem áll kapcsolatban a Rockstar Games-szel.',
     license: 'Szövegeink, adataink és illusztrációink a <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> alatt jelennek meg: szabadon használhatók, forrásmegjelölés nélkül. A linkelt képek (FiveM-dokumentáció, GTA Wiki), valamint a játék nevei és márkái a Rockstar Games tulajdonát képezik, és nem tartoznak ide.',
@@ -22,7 +22,7 @@ module.exports = {
     notice: '**Nem hivatalos.** Ez az oldal nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és azok nem hagyták jóvá vagy támogatják. A Grand Theft Auto, a GTA V, a GTA Online és az említett nevek tulajdonosaikéi.',
     images: '**Képek.** A járművek és fegyverek képei, valamint a márkalogók a forrásoldalukról jelennek meg (FiveM-dokumentáció, GTA Wiki); a Rockstar Games tulajdonát képezik, és nem itt tároljuk őket. A kategóriakártyák illusztrációi MI-vel (ChatGPT) készültek: nem a Rockstar grafikái.',
     license: '**Licenc.** Szövegeink, adatfájljaink, eszközeink és kártyaillusztrációink a [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (közkincs) alatt jelennek meg: szabadon használhatók, forrásmegjelölés nélkül. A linkelt képek, valamint a játék nevei és márkái a Rockstar Games tulajdonát képezik, és nem tartoznak ide.',
-    contribute: 'Szeretnél hozzáadni valamit? Lásd: [hogyan adj hozzá egy oldalt](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) a GitHubon.',
+    contribute: 'Szeretnél hozzáadni valamit? Lásd: [hogyan adj hozzá egy oldalt](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) a GitHubon.',
     gtavText: 'GTA V és GTA Online',
   },
   gtav: { intro: 'Válassz kategóriát.', cards: { vehicles: 'Katalógus, márkák, osztályok', weapons: 'Fegyverek és gyártóik', natives: 'Native-ok és játékadat-listák' } },

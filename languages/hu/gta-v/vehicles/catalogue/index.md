@@ -164,7 +164,7 @@ A márka nélküli járművek (156) a saját osztályukban szerepelnek „Nincs 
 
 - **Csomagtartó**: hol van a csomagtartó (elöl, hátul, elöl és hátul, nincs). „Ismeretlen”, ha egyik forrás sem igazolja: sosem találgatunk.
 - **Források**: megfigyelés a játékban; a játék adatainak `FLAG_BOOT_IN_FRONT` és `FLAG_FRONT_BOOT` (elöl csomagtartó) és `FLAG_NO_BOOT` (hátul nincs csomagtartó, csak autók) jelzői; a járműtípus (motoroknak és kerékpároknak nincs csomagtartójuk; repülők, hajók, vonatok és pótkocsik nem érintettek). Játékban mérve (build 3889): a `boot`, `bonnet` és `engine` csontok és a hátsó rakodóajtók helyzete.
-- A [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) adatfájl minden járműnek ad egy `trunk` mezőt szkriptekhez: `location`, `front`, `rear` (`null` = ismeretlen), a modell nyíló fedelei (`lids`: `bonnet`, `boot`, `boot2` csontok), a csomagtartó-jelzők és a források.
+- A [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) adatfájl minden járműnek ad egy `trunk` mezőt szkriptekhez: `location`, `front`, `rear` (`null` = ismeretlen), a modell nyíló fedelei (`lids`: `bonnet`, `boot`, `boot2` csontok), a csomagtartó-jelzők és a források.
 
 ## Csak Expanded & Enhanced
 

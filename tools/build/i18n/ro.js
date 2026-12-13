@@ -6,7 +6,7 @@ module.exports = {
   ui: {
     language: 'Limbă',
     name: 'Română',
-    search: 'Caută în GTA Dev Docs',
+    search: 'Caută în DisDev GTA Docs',
     footer: 'Fără legătură cu Rockstar Games sau Take-Two Interactive și neaprobat de acestea. Doar fapte și linkuri; surse pe fiecare pagină.',
     nav_footer: 'Fără legătură cu Rockstar Games.',
     license: 'Textele, datele și ilustrațiile noastre sunt publicate sub <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: utilizare liberă, fără atribuire. Imaginile legate (documentația FiveM, GTA Wiki), precum și numele și mărcile jocului aparțin Rockstar Games și nu sunt incluse.',
@@ -24,7 +24,7 @@ module.exports = {
     notice: '**Fără afiliere.** Acest site nu este afiliat, aprobat sau susținut de Rockstar Games sau Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online și numele citate aparțin proprietarilor lor.',
     images: '**Imagini.** Imaginile vehiculelor și armelor, precum și logourile mărcilor sunt afișate de pe site-urile sursă (documentația FiveM, GTA Wiki); aparțin Rockstar Games și nu sunt stocate aici. Ilustrațiile cardurilor de categorie au fost generate cu AI (ChatGPT): nu sunt grafică Rockstar.',
     license: '**Licență.** Textele, fișierele de date, uneltele și ilustrațiile cardurilor noastre sunt publicate sub [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domeniu public): folosiți-le liber, fără atribuire. Imaginile legate, precum și numele și mărcile jocului aparțin Rockstar Games și nu sunt incluse.',
-    contribute: 'Vreți să adăugați ceva? Vedeți [cum se adaugă o pagină](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) pe GitHub.',
+    contribute: 'Vreți să adăugați ceva? Vedeți [cum se adaugă o pagină](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) pe GitHub.',
     gtavText: 'GTA V și GTA Online',
   },
   gtav: { intro: 'Alegeți o categorie.', cards: { vehicles: 'Catalog, mărci, clase', weapons: 'Arme și producătorii lor', natives: 'Native și liste de date ale jocului' } },

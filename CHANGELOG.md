@@ -5,6 +5,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-13
+
+### Changed
+- Renamed to DisDev GTA Docs, new address: the repository is now `disdev-gta-docs` (formerly `gta-dev-docs`, site name GTA Dev Docs) and the site lives at https://skyrise-off.github.io/disdev-gta-docs/. The old Pages address does not redirect.
+- External links open in a new tab (`rel="noopener noreferrer"`), the header links to GitHub, Discord and Patreon included.
+
 ## [2.0.0] - 2026-12-13
 
 ### Added
@@ -22,7 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Patreon button in the header, next to Discord, and in the footer.
 
 ### Changed
-- The repository is renamed `gta-dev-docs`: the site moves to https://skyrise-off.github.io/gta-dev-docs/ (the old Pages address does not redirect).
+- The repository is renamed `gta-dev-docs` and the site moves to a new Pages address (the old one does not redirect); since 2.0.1 it is `disdev-gta-docs` at https://skyrise-off.github.io/disdev-gta-docs/.
 - Companies and product brands: each category is one real category: 64 company categories (banks, restaurants, gas stations, airlines…) and 14 brand kinds, every company in exactly one, translated in the 14 languages.
 - The site is now called GTA Dev Docs: documentation for FiveM and GTA developers about the GTA games, starting with GTA V.
 - Vehicle cards show the trunk place only (« Front », « Rear »…): the « Hide a person » row and the engine mention are gone; the fields stay in vehicles.json.
@@ -62,7 +68,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/gta-dev-docs/compare/v2.0.0...HEAD
-[2.0.0]: https://github.com/Skyrise-Off/gta-dev-docs/compare/v1.0.1...v2.0.0
-[1.0.1]: https://github.com/Skyrise-Off/gta-dev-docs/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/Skyrise-Off/gta-dev-docs/releases/tag/v1.0.0
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.0.0...v2.0.1
+[2.0.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v1.0.1...v2.0.0
+[1.0.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/Skyrise-Off/disdev-gta-docs/releases/tag/v1.0.0

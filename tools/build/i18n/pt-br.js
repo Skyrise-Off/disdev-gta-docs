@@ -3,7 +3,7 @@ module.exports = {
   ui: {
     language: 'Idioma',
     name: 'Português (Brasil)',
-    search: 'Pesquisar no GTA Dev Docs',
+    search: 'Pesquisar no DisDev GTA Docs',
     footer: 'Sem afiliação nem endosso da Rockstar Games ou da Take-Two Interactive. Apenas fatos e links; fontes em todas as páginas.',
     nav_footer: 'Sem afiliação com a Rockstar Games.',
     license: 'Nossos textos, dados e ilustrações são liberados sob <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: uso livre, sem necessidade de atribuição. As imagens vinculadas (documentação do FiveM, GTA Wiki) e os nomes e marcas do jogo pertencem à Rockstar Games e não estão incluídos.',
@@ -21,7 +21,7 @@ module.exports = {
     notice: '**Sem afiliação.** Este site não é afiliado, aprovado nem endossado pela Rockstar Games ou pela Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online e os nomes citados pertencem aos seus donos.',
     images: '**Imagens.** As fotos de veículos e armas e os logotipos das marcas são exibidos a partir dos sites de origem (documentação do FiveM, GTA Wiki); pertencem à Rockstar Games e não ficam armazenados aqui. As ilustrações dos cartões de categoria foram geradas por IA (ChatGPT): não são arte da Rockstar.',
     license: '**Licença.** Nossos textos, arquivos de dados, ferramentas e ilustrações dos cartões são liberados sob [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domínio público): use à vontade, sem necessidade de atribuição. As imagens vinculadas e os nomes e marcas do jogo pertencem à Rockstar Games e não estão incluídos.',
-    contribute: 'Quer acrescentar algo? Veja [como adicionar uma página](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) no GitHub.',
+    contribute: 'Quer acrescentar algo? Veja [como adicionar uma página](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) no GitHub.',
     gtavText: 'GTA V e GTA Online',
   },
   gtav: { intro: 'Escolha uma categoria.', cards: { vehicles: 'Catálogo, marcas, classes', weapons: 'Armas e seus fabricantes', natives: 'Natives e listas de dados do jogo' } },

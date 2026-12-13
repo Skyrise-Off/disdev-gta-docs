@@ -24,13 +24,13 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# GTA Dev Docs
+# DisDev GTA Docs
 
 Dokumentation til udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V: spildata, kodenavne, hashes og koordinater, hver oplysning med kilde.
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Ikke tilknyttet.** Dette websted er ikke tilknyttet, godkendt eller støttet af Rockstar Games eller Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online og de nævnte navne tilhører deres ejere.
 
@@ -38,4 +38,4 @@ Dokumentation til udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begynd
 
 **Licens.** Vores tekster, datafiler, værktøjer og kortillustrationer udgives under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain): brug dem frit, ingen kildeangivelse nødvendig. Linkede billeder samt spillets navne og mærker tilhører Rockstar Games og er ikke omfattet.
 
-Vil du tilføje noget? Se [hvordan man tilføjer en side](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) på GitHub.
+Vil du tilføje noget? Se [hvordan man tilføjer en side](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) på GitHub.

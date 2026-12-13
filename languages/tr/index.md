@@ -24,13 +24,13 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# GTA Dev Docs
+# DisDev GTA Docs
 
 FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında belgeler, GTA V ile başlıyor: oyun verileri, kod adları, hash değerleri ve koordinatlar, her bilgi kaynaklı.
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Bağlantılı değildir.** Bu site Rockstar Games veya Take-Two Interactive ile bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir. Grand Theft Auto, GTA V, GTA Online ve anılan adlar sahiplerine aittir.
 
@@ -38,4 +38,4 @@ FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında b
 
 **Lisans.** Metinlerimiz, veri dosyalarımız, araçlarımız ve kart çizimlerimiz [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (kamu malı) kapsamında yayımlanır: serbestçe kullanın, kaynak göstermek gerekmez. Bağlantı verilen görseller ile oyundaki adlar ve markalar Rockstar Games’e aittir ve bu kapsamda değildir.
 
-Bir şey eklemek mi istiyorsunuz? GitHub’da [sayfa nasıl eklenir](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) bölümüne bakın.
+Bir şey eklemek mi istiyorsunuz? GitHub’da [sayfa nasıl eklenir](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) bölümüne bakın.

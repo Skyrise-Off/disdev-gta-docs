@@ -1,7 +1,7 @@
 # GitHub Pages site (Jekyll + Just the Docs theme)
-title: GTA Dev Docs
+title: DisDev GTA Docs
 description: Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games).
-baseurl: /gta-dev-docs
+baseurl: /disdev-gta-docs
 url: https://skyrise-off.github.io
 lang: en
 remote_theme: just-the-docs/just-the-docs@v0.12.0

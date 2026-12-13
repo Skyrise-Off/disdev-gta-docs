@@ -4,7 +4,7 @@ module.exports = {
   ui: {
     language: 'Dil',
     name: 'Türkçe',
-    search: 'GTA Dev Docs içinde ara',
+    search: 'DisDev GTA Docs içinde ara',
     footer: 'Rockstar Games veya Take-Two Interactive ile bağlantılı değildir ve onlar tarafından onaylanmamıştır. Yalnızca bilgiler ve bağlantılar; her sayfada kaynaklar.',
     nav_footer: 'Rockstar Games ile bağlantılı değildir.',
     license: 'Metinlerimiz, verilerimiz ve çizimlerimiz <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> kapsamında yayımlanır: serbestçe kullanılabilir, kaynak göstermek gerekmez. Bağlantı verilen görseller (FiveM belgeleri, GTA Wiki) ile oyundaki adlar ve markalar Rockstar Games’e aittir ve bu kapsamda değildir.',
@@ -22,7 +22,7 @@ module.exports = {
     notice: '**Bağlantılı değildir.** Bu site Rockstar Games veya Take-Two Interactive ile bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir. Grand Theft Auto, GTA V, GTA Online ve anılan adlar sahiplerine aittir.',
     images: '**Görseller.** Araç ve silah resimleri ile marka logoları kaynak sitelerinden (FiveM belgeleri, GTA Wiki) gösterilir; Rockstar Games’e aittir ve burada saklanmaz. Kategori kartlarındaki çizimler yapay zekâ (ChatGPT) ile üretilmiştir: Rockstar çizimleri değildir.',
     license: '**Lisans.** Metinlerimiz, veri dosyalarımız, araçlarımız ve kart çizimlerimiz [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (kamu malı) kapsamında yayımlanır: serbestçe kullanın, kaynak göstermek gerekmez. Bağlantı verilen görseller ile oyundaki adlar ve markalar Rockstar Games’e aittir ve bu kapsamda değildir.',
-    contribute: 'Bir şey eklemek mi istiyorsunuz? GitHub’da [sayfa nasıl eklenir](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) bölümüne bakın.',
+    contribute: 'Bir şey eklemek mi istiyorsunuz? GitHub’da [sayfa nasıl eklenir](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) bölümüne bakın.',
     gtavText: 'GTA V ve GTA Online',
   },
   gtav: { intro: 'Bir kategori seçin.', cards: { vehicles: 'Katalog, markalar, sınıflar', weapons: 'Silahlar ve üreticileri', natives: 'Native’ler ve oyun verisi listeleri' } },

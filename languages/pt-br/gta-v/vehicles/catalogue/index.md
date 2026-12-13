@@ -164,7 +164,7 @@ Os 156 veículos sem marca estão na sua classe com a indicação “Sem marca�
 
 - **Porta-malas**: onde fica o porta-malas (frente, traseira, frente e traseira, nenhum). «Desconhecido» quando nenhuma fonte confirma: nunca adivinhamos.
 - **Fontes**: observação no jogo; as flags `FLAG_BOOT_IN_FRONT` e `FLAG_FRONT_BOOT` (porta-malas na frente) e `FLAG_NO_BOOT` (sem porta-malas atrás, só carros) dos dados do jogo; o tipo de veículo (motos e bicicletas não têm porta-malas; aviões, barcos, trens e reboques não se aplicam). Medido no jogo (build 3889): posição dos bones `boot`, `bonnet` e `engine` e das portas traseiras de carga.
-- O arquivo de dados [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) dá a cada veículo um campo `trunk` para scripts: `location`, `front`, `rear` (`null` = desconhecido), as tampas do modelo (`lids`: bones `bonnet`, `boot`, `boot2`), as flags de porta-malas e as fontes.
+- O arquivo de dados [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) dá a cada veículo um campo `trunk` para scripts: `location`, `front`, `rear` (`null` = desconhecido), as tampas do modelo (`lids`: bones `bonnet`, `boot`, `boot2`), as flags de porta-malas e as fontes.
 
 ## Só Expanded & Enhanced
 

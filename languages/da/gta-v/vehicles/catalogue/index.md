@@ -164,7 +164,7 @@ De 156 køretøjer uden mærke står i deres klasse med etiketten »Intet mærke
 
 - **Bagagerum**: hvor bagagerummet sidder (foran, bagi, foran og bagi, intet). „Ukendt“, når ingen kilde bekræfter det: vi gætter aldrig.
 - **Kilder**: iagttagelse i spillet; flagene `FLAG_BOOT_IN_FRONT` og `FLAG_FRONT_BOOT` (bagagerum foran) og `FLAG_NO_BOOT` (intet bagagerum bagi, kun biler) i spildataene; køretøjstypen (motorcykler og cykler har intet bagagerum; fly, både, tog og trailere er ikke omfattet). Målt i spillet (build 3889): placeringen af knoglerne `boot`, `bonnet` og `engine` og af de bageste lastdøre.
-- Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/gta-dev-docs/blob/main/tools/build/data/vehicles.json) giver hvert køretøj et felt `trunk` til scripts: `location`, `front`, `rear` (`null` = ukendt), modellens klapper (`lids`: knoglerne `bonnet`, `boot`, `boot2`), bagagerumsflagene og kilderne.
+- Datafilen [`vehicles.json`](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/tools/build/data/vehicles.json) giver hvert køretøj et felt `trunk` til scripts: `location`, `front`, `rear` (`null` = ukendt), modellens klapper (`lids`: knoglerne `bonnet`, `boot`, `boot2`), bagagerumsflagene og kilderne.
 
 ## Kun Expanded & Enhanced
 

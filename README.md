@@ -1,33 +1,33 @@
 <div align="center">
 
-<img src="assets/images/cards/gta-v.webp" alt="GTA Dev Docs: documentation for FiveM and GTA developers" width="100%">
+<img src="assets/images/cards/gta-v.webp" alt="DisDev GTA Docs: documentation for FiveM and GTA developers" width="100%">
 
 <br>
 
-# GTA Dev Docs
+# DisDev GTA Docs
 
-[![Website](https://img.shields.io/badge/website-online-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/)
-[![Languages](https://img.shields.io/badge/languages-14-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/fr/)
-[![Vehicles](https://img.shields.io/badge/vehicles-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/gta-v/vehicles/catalogue/)
-[![Weapons](https://img.shields.io/badge/weapons-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/gta-dev-docs/gta-v/weapons/)
+[![Website](https://img.shields.io/badge/website-online-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-gta-docs/)
+[![Languages](https://img.shields.io/badge/languages-14-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-gta-docs/fr/)
+[![Vehicles](https://img.shields.io/badge/vehicles-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-gta-docs/gta-v/vehicles/catalogue/)
+[![Weapons](https://img.shields.io/badge/weapons-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-gta-docs/gta-v/weapons/)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-DisDev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
-[![Release](https://img.shields.io/github/v/release/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/releases)
-[![Stars](https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/stargazers)
-[![Forks](https://img.shields.io/github/forks/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/forks)
-[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/watchers)
-[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/commits/main)
-[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs)
-[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/issues)
-[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/gta-dev-docs/graphs/contributors)
-[![Visitors](https://hits.sh/github.com/Skyrise-Off/gta-dev-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/gta-dev-docs/)
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/releases)
+[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/stargazers)
+[![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/forks)
+[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/watchers)
+[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/commits/main)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
+[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/issues)
+[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/graphs/contributors)
+[![Visitors](https://hits.sh/github.com/Skyrise-Off/disdev-gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/disdev-gta-docs/)
 
-**GTA Dev Docs — documentation for FiveM developers.** Game data of GTA V (vehicles, weapons, places, peds, IPLs, missions, companies) and the FiveM essentials (frameworks, libraries, tools, fxmanifest, state bags, OneSync, game builds). Facts and links, every source cited, free to reuse (CC0).
+**DisDev GTA Docs — documentation for FiveM developers.** Game data of GTA V (vehicles, weapons, places, peds, IPLs, missions, companies) and the FiveM essentials (frameworks, libraries, tools, fxmanifest, state bags, OneSync, game builds). Facts and links, every source cited, free to reuse (CC0).
 
-[Website](https://skyrise-off.github.io/gta-dev-docs/) · [What's inside](#whats-inside) · [Use the data](#use-the-data) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
+[Website](https://skyrise-off.github.io/disdev-gta-docs/) · [What's inside](#whats-inside) · [Use the data](#use-the-data) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
 
 </div>
 
@@ -67,7 +67,7 @@ Browse it on the website: every level is a grid of cards, down to the vehicle or
 
 ## Website
 
-**https://skyrise-off.github.io/gta-dev-docs/** (English; other languages under `/<code>/`, e.g. [`/fr/`](https://skyrise-off.github.io/gta-dev-docs/fr/), [`/de/`](https://skyrise-off.github.io/gta-dev-docs/de/), [`/pt-br/`](https://skyrise-off.github.io/gta-dev-docs/pt-br/))
+**https://skyrise-off.github.io/disdev-gta-docs/** (English; other languages under `/<code>/`, e.g. [`/fr/`](https://skyrise-off.github.io/disdev-gta-docs/fr/), [`/de/`](https://skyrise-off.github.io/disdev-gta-docs/de/), [`/pt-br/`](https://skyrise-off.github.io/disdev-gta-docs/pt-br/))
 
 > [!NOTE]
 > The translations other than English and French are machine-assisted. Corrections are welcome: edit `tools/build/i18n/<code>.js` and open a pull request.
@@ -104,7 +104,7 @@ The `trunk` field of a vehicle:
 ## How it is organised
 
 ```
-gta-dev-docs/
+disdev-gta-docs/
 ├── index.md, gta-v/, fivem/    English site (default language)
 ├── languages/<code>/           the 13 other languages, same paths; public URL /<code>/…
 ├── _includes/                  cards.html (card grid), language switcher, per-language navigation, theme overrides
@@ -164,13 +164,13 @@ Each page cites its sources and the date they were consulted.
 ## Help and support
 
 - **Question or missing data:** open a ticket on our [Discord](https://discord.gg/DrSNm7w7tP).
-- **Error in a page:** [open an issue](https://github.com/Skyrise-Off/gta-dev-docs/issues/new/choose).
+- **Error in a page:** [open an issue](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new/choose).
 
-If GTA Dev Docs saves you time, a star helps other developers find it. You can also support our free work on [Patreon](https://www.patreon.com/disdevoff): it is optional, and the documentation stays free and open for everyone.
+If DisDev GTA Docs saves you time, a star helps other developers find it. You can also support our free work on [Patreon](https://www.patreon.com/disdevoff): it is optional, and the documentation stays free and open for everyone.
 
 ## Compliance
 
-- **Fan-made and non-commercial.** GTA Dev Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and related names, logos and images are trademarks and/or © Take-Two Interactive / Rockstar Games. The site has no ads and sells nothing.
+- **Fan-made and non-commercial.** DisDev GTA Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and related names, logos and images are trademarks and/or © Take-Two Interactive / Rockstar Games. The site has no ads and sells nothing.
 - **Rockstar material** (pictures, logos) is only linked from its source sites, never stored in this repository and never covered by our CC0 licence. Rights holders can ask for removal through an issue or the Discord ticket channel; we remove on request.
 - **Hosting** follows the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), [Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies) and [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) (repository and site far under 1 GB).
 

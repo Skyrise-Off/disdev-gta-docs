@@ -3,7 +3,7 @@ module.exports = {
   ui: {
     language: 'Taal',
     name: 'Nederlands',
-    search: 'Zoeken in GTA Dev Docs',
+    search: 'Zoeken in DisDev GTA Docs',
     footer: 'Niet gelieerd aan of goedgekeurd door Rockstar Games of Take-Two Interactive. Alleen feiten en links; bronnen op elke pagina.',
     nav_footer: 'Niet gelieerd aan Rockstar Games.',
     license: 'Onze teksten, gegevens en illustraties vallen onder <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: vrij te gebruiken, naamsvermelding niet nodig. Gelinkte afbeeldingen (FiveM-documentatie, GTA Wiki) en de namen en merken van de game zijn van Rockstar Games en vallen daar niet onder.',
@@ -21,7 +21,7 @@ module.exports = {
     notice: '**Niet gelieerd.** Deze site is niet gelieerd aan, goedgekeurd of gesteund door Rockstar Games of Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online en de genoemde namen zijn eigendom van hun eigenaars.',
     images: '**Afbeeldingen.** Foto’s van voertuigen en wapens en merklogo’s worden getoond vanaf hun bronsites (FiveM-documentatie, GTA Wiki); ze zijn van Rockstar Games en worden hier niet opgeslagen. De illustraties van de categoriekaarten zijn met AI (ChatGPT) gemaakt: het is geen artwork van Rockstar.',
     license: '**Licentie.** Onze teksten, gegevensbestanden, tools en kaartillustraties vallen onder [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (publiek domein): vrij te gebruiken, naamsvermelding niet nodig. Gelinkte afbeeldingen en de namen en merken van de game zijn van Rockstar Games en vallen daar niet onder.',
-    contribute: 'Iets toevoegen? Zie [hoe je een pagina toevoegt](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) op GitHub.',
+    contribute: 'Iets toevoegen? Zie [hoe je een pagina toevoegt](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) op GitHub.',
     gtavText: 'GTA V en GTA Online',
   },
   gtav: { intro: 'Kies een categorie.', cards: { vehicles: 'Catalogus, merken, klassen', weapons: 'Wapens en hun fabrikanten', natives: 'Natives en gegevenslijsten van de game' } },

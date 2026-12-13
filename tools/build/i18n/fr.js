@@ -2,8 +2,8 @@
 module.exports = {
   ui: {
     language: 'Langue',
-    search: 'Rechercher dans GTA Dev Docs',
-    footer: 'Site de fan, non commercial. GTA Dev Docs n’est ni affilié, ni approuvé, ni sponsorisé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V et les noms, logos et images associés sont des marques et/ou © de Take-Two Interactive / Rockstar Games.',
+    search: 'Rechercher dans DisDev GTA Docs',
+    footer: 'Site de fan, non commercial. DisDev GTA Docs n’est ni affilié, ni approuvé, ni sponsorisé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V et les noms, logos et images associés sont des marques et/ou © de Take-Two Interactive / Rockstar Games.',
     nav_footer: 'Non affilié à Rockstar Games.',
     license: 'Nos textes, données et illustrations sont sous <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> : libres d’utilisation, sans attribution. Les images liées (documentation FiveM, GTA Wiki) ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés, pas plus que les icônes Tabler (MIT) et les logos GitHub, Discord et Patreon (voir THIRD-PARTY-NOTICES).',
   },
@@ -20,7 +20,7 @@ module.exports = {
     notice: "**Non-affiliation.** Ce site n'est ni affilié, ni approuvé, ni soutenu par Rockstar Games ou Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online et les noms cités appartiennent à leurs propriétaires.",
     images: "**Images.** Les photos de véhicules et d'armes et les logos des marques sont affichés depuis leurs sites d'origine (documentation FiveM, GTA Wiki) ; ils appartiennent à Rockstar Games et ne sont pas stockés ici. Les illustrations des cartes de catégories ont été générées par IA (ChatGPT) : ce ne sont pas des œuvres de Rockstar.",
     license: "**Licence.** Nos textes, fichiers de données, outils et illustrations des cartes sont sous [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domaine public) : libres d'utilisation, sans attribution. Les images liées ainsi que les noms et marques du jeu appartiennent à Rockstar Games et ne sont pas concernés.",
-    contribute: 'Envie d’ajouter quelque chose ? Voir [comment ajouter une page](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) sur GitHub.',
+    contribute: 'Envie d’ajouter quelque chose ? Voir [comment ajouter une page](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) sur GitHub.',
     gtavText: 'GTA V et GTA Online',
   },
   gtav: { intro: 'Choisir une catégorie.', cards: { vehicles: 'Catalogue, marques, classes', weapons: 'Armes et fabricants', natives: 'Natives et listes de données du jeu' } },

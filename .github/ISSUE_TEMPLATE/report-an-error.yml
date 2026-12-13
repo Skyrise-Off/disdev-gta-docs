@@ -8,7 +8,7 @@ body:
     attributes:
       label: Page
       description: URL of the page with the error.
-      placeholder: https://skyrise-off.github.io/gta-dev-docs/...
+      placeholder: https://skyrise-off.github.io/disdev-gta-docs/...
     validations:
       required: true
   - type: textarea

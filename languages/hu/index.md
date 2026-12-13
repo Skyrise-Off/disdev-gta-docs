@@ -24,13 +24,13 @@ generated: true
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# GTA Dev Docs
+# DisDev GTA Docs
 
 Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve: játékadatok, kódnevek, hashek és koordináták, minden adat forrással.
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/gta-dev-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/gta-dev-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/gta-dev-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs/stargazers"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
 
 **Nem hivatalos.** Ez az oldal nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és azok nem hagyták jóvá vagy támogatják. A Grand Theft Auto, a GTA V, a GTA Online és az említett nevek tulajdonosaikéi.
 
@@ -38,4 +38,4 @@ Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról,
 
 **Licenc.** Szövegeink, adatfájljaink, eszközeink és kártyaillusztrációink a [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (közkincs) alatt jelennek meg: szabadon használhatók, forrásmegjelölés nélkül. A linkelt képek, valamint a játék nevei és márkái a Rockstar Games tulajdonát képezik, és nem tartoznak ide.
 
-Szeretnél hozzáadni valamit? Lásd: [hogyan adj hozzá egy oldalt](https://github.com/Skyrise-Off/gta-dev-docs#add-a-page) a GitHubon.
+Szeretnél hozzáadni valamit? Lásd: [hogyan adj hozzá egy oldalt](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) a GitHubon.
