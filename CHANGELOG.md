@@ -5,6 +5,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.3.1] - 2026-12-13
+
+### Changed
+- The « no picture » placeholder is now a plain monochrome glyph (Tabler Icons `photo-off`, MIT) drawn in the muted text colour of the theme, dark on the light theme and light on the dark theme, instead of a coloured icon. The 11 other placeholder icons are unchanged.
+
+### Removed
+- `assets/images/placeholders/no-image.webp` (replaced by `_includes/no-image.html`).
+
 ## [2.3.0] - 2026-12-13
 
 ### Added
