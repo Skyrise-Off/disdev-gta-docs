@@ -15,7 +15,7 @@ cards:
     url: "/pt-br/fivem/"
     image: "https://github.com/citizenfx.png?size=160"
     fit: "contain"
-    text: "Frameworks, bibliotecas, ferramentas e o básico dos recursos do FiveM"
+    text: "Frameworks, bibliotecas, recursos, ferramentas e noções básicas de FiveM"
     icon: "code"
 icon: "home"
 lang: "pt-br"

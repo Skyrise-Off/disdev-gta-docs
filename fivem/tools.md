@@ -1,7 +1,7 @@
 ---
 title: "Developer tools"
 parent: "FiveM"
-nav_order: 5
+nav_order: 6
 icon: "tool"
 lang: "en"
 generated: true

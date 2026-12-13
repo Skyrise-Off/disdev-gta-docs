@@ -1,5 +1,5 @@
 // FiveM section: landing page, basics (one page per topic), frameworks (one page each + comparison),
-// libraries and developer tools (card grids). Facts: data/fivem.js; texts: i18n/fivem.js.
+// libraries, resources and developer tools (card grids). Facts: data/fivem.js; texts: i18n/fivem.js.
 const F = require('../data/fivem.js');
 const FX = require('../i18n/fivem.js');
 const TUTX = require('../i18n/fivem-tutorials.js');
@@ -300,7 +300,8 @@ ${callouts(text.trim())}${enNote}
     { title: T.basics, url: link(lang, '/fivem/basics/'), emoji: '{ }', text: X.cards.basics },
     { title: TX.title, url: link(lang, '/fivem/tutorials/'), emoji: '1·2·3', text: TX.card, badge: String(TUTORIALS.length) },
     { title: T.frameworks, url: link(lang, '/fivem/frameworks/'), emoji: 'FW', text: X.cards.frameworks, badge: String(F.frameworks.length) },
-    { title: T.libraries, url: link(lang, '/fivem/libraries.html'), emoji: 'ox', text: X.cards.libraries, badge: String(F.libraries.length) },
+    { title: T.libraries, url: link(lang, '/fivem/libraries.html'), emoji: 'lib', text: X.cards.libraries, badge: String(F.libraries.length) },
+    { title: T.resources, url: link(lang, '/fivem/resources.html'), emoji: 'ox', text: X.cards.resources, badge: String(F.resources.length) },
     { title: T.tools, url: link(lang, '/fivem/tools.html'), emoji: '⚒', text: X.cards.tools, badge: String(F.tools.length) },
   ] }, `
 # ${T.fivem}
@@ -460,7 +461,7 @@ ${keys.map(k => `| ${X.api[k]} | ${F.frameworks.map(f => `<code>${esc(f.api[k])}
 <small>${X.versionNote(F.DATE_FIVEM)}</small>
 `);
 
-  // ---------- libraries and tools (card grids) ----------
+  // ---------- libraries, resources and tools (card grids) ----------
   const grid = (items, card) => {
     const groups = [...new Set(items.map(x => x.group))];
     return groups.map(g => `## ${X.groups[g]}
@@ -479,8 +480,17 @@ ${grid(F.libraries, libCard)}${enNote}
 
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: GitHub, coxdocs.dev.</small>
 `);
+  page(lang, 'fivem/resources.md', { title: T.resources, parent: T.fivem, nav_order: 5 }, `
+# ${T.resources}
+
+${X.resourcesIntro}
+
+${grid(F.resources, libCard)}${enNote}
+
+<small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: GitHub, coxdocs.dev.</small>
+`);
   const toolCard = x => `<div class="vcard">${picture(x.owner ? `https://github.com/${x.owner}.png?size=160` : '', x.name, x.name.slice(0, 1), 'avatar')}<div class="vbody">${cardName(x.name, x.url)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.link, ext(x.url))}</dl></div></div>`;
-  page(lang, 'fivem/tools.md', { title: T.tools, parent: T.fivem, nav_order: 5 }, `
+  page(lang, 'fivem/tools.md', { title: T.tools, parent: T.fivem, nav_order: 6 }, `
 # ${T.tools}
 
 ${X.toolsIntro}

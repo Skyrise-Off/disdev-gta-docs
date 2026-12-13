@@ -15,7 +15,7 @@ cards:
     url: "/hu/fivem/"
     image: "https://github.com/citizenfx.png?size=160"
     fit: "contain"
-    text: "Keretrendszerek, könyvtárak, eszközök és a FiveM-erőforrások alapjai"
+    text: "Keretrendszerek, könyvtárak, erőforrások, eszközök és FiveM alapok"
     icon: "code"
 icon: "home"
 lang: "hu"

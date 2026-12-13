@@ -15,7 +15,7 @@ cards:
     url: "/cs/fivem/"
     image: "https://github.com/citizenfx.png?size=160"
     fit: "contain"
-    text: "Frameworky, knihovny, nástroje a základy zdrojů FiveM"
+    text: "Frameworky, knihovny, zdroje, nástroje a základy FiveM"
     icon: "code"
 icon: "home"
 lang: "cs"

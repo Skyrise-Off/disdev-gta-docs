@@ -15,7 +15,7 @@ cards:
     url: "/sv/fivem/"
     image: "https://github.com/citizenfx.png?size=160"
     fit: "contain"
-    text: "Ramverk, bibliotek, verktyg och grunderna i FiveM-resurser"
+    text: "Ramverk, bibliotek, resurser, verktyg och grunderna i FiveM"
     icon: "code"
 icon: "home"
 lang: "sv"

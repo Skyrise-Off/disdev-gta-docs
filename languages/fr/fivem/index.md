@@ -21,12 +21,18 @@ cards:
     text: "ESX Legacy, QBCore, Qbox, ox_core : joueur, métiers, argent, objets, callbacks, events"
     badge: "4"
     icon: "layout-grid"
-  - title: "Bibliothèques et ressources"
+  - title: "Bibliothèques"
     url: "/fr/fivem/libraries.html"
-    emoji: "ox"
-    text: "ox_lib, oxmysql, ox_inventory, ox_target et d'autres ressources courantes"
-    badge: "10"
+    emoji: "lib"
+    text: "ox_lib, oxmysql, PolyZone et autre code appelé par vos scripts"
+    badge: "5"
     icon: "puzzle"
+  - title: "Ressources"
+    url: "/fr/fivem/resources.html"
+    emoji: "ox"
+    text: "ox_inventory, ox_target, ox_doorlock, pma-voice et d'autres ressources prêtes à l'emploi"
+    badge: "8"
+    icon: "package"
   - title: "Outils de développement"
     url: "/fr/fivem/tools.html"
     emoji: "⚒"
@@ -43,6 +49,6 @@ generated: true
 
 # FiveM
 
-Référence pour les développeurs FiveM : le fonctionnement d'une ressource, les principaux frameworks et bibliothèques, et les outils de la communauté. Chaque page cite ses sources.
+Référence pour les développeurs FiveM : le fonctionnement d'une ressource, les principaux frameworks, bibliothèques et ressources, et les outils de la communauté. Chaque page cite ses sources.
 
 {% include cards.html items=page.cards %}

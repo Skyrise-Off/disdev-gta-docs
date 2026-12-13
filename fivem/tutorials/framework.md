@@ -70,7 +70,7 @@ ensure [qbx]
 
 ## 3. The ox resources
 
-Most modern scripts rely on the Overextended resources, whatever the framework (details in [Libraries and resources](../libraries.md)):
+Most modern scripts rely on the Overextended resources, whatever the framework (details in [Resources](../resources.md) and [Libraries](../libraries.md)):
 
 | Resource | What it does | Note |
 |---|---|---|

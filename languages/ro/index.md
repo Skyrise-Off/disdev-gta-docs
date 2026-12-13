@@ -15,7 +15,7 @@ cards:
     url: "/ro/fivem/"
     image: "https://github.com/citizenfx.png?size=160"
     fit: "contain"
-    text: "Frameworkuri, biblioteci, unelte și bazele resurselor FiveM"
+    text: "Frameworkuri, biblioteci, resurse, unelte și noțiunile de bază FiveM"
     icon: "code"
 icon: "home"
 lang: "ro"

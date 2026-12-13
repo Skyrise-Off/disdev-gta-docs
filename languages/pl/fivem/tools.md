@@ -1,7 +1,7 @@
 ---
 title: "Narzędzia deweloperskie"
 parent: "FiveM"
-nav_order: 5
+nav_order: 6
 permalink: "/pl/fivem/tools.html"
 icon: "tool"
 lang: "pl"

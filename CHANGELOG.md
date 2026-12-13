@@ -5,6 +5,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-13
+
+### Added
+- FiveM > Resources: a new page for the ready-to-use resources a server installs and runs (ox_inventory, ox_target, ox_doorlock, ox_fuel, bob74_ipl, pma-voice), same cards as before (purpose, licence, version, documentation, one line of usage).
+- A « DisDev » group, marked as made by the authors of this site, with our free public repositories (facts from their README, manifest and latest release): disdev-ox-target v1.2.0 (proximity fork of ox_target v1.18.1, MIT) and disdev-item-images v1.1.0 (182 item icons, CC BY 4.0) on the Resources page; disdev-gta5-minigames v2.1.0 (GTA V minigame screens with one export each, MIT) on the Libraries page.
+- Groups « Utility libraries », « Voice » and « DisDev » in the 14 languages; page icon for Resources (Tabler `package`).
+
+### Changed
+- FiveM > Libraries now lists only code other resources call: ox_lib, oxmysql, PolyZone, screenshot-basic (and disdev-gta5-minigames). The page keeps its address (`fivem/libraries.html`); card anchors of the moved resources now live on `fivem/resources.html`.
+- FiveM landing card, titles, intros and the home card text in the 14 languages; navigation order Libraries, Resources, Developer tools; the « Install a framework » tutorial links to both pages.
+
 ## [2.1.1] - 2026-12-13
 
 ### Fixed

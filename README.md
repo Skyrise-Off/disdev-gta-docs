@@ -25,7 +25,7 @@
 [![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/graphs/contributors)
 [![Visitors](https://hits.sh/github.com/Skyrise-Off/disdev-gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/disdev-gta-docs/)
 
-**DisDev GTA Docs — documentation for FiveM developers.** Game data of GTA V (vehicles, weapons, places, peds, IPLs, missions, companies) and the FiveM essentials (frameworks, libraries, tools, fxmanifest, state bags, OneSync, game builds). Facts and links, every source cited, free to reuse (CC0).
+**DisDev GTA Docs — documentation for FiveM developers.** Game data of GTA V (vehicles, weapons, places, peds, IPLs, missions, companies) and the FiveM essentials (frameworks, libraries, resources, tools, fxmanifest, state bags, OneSync, game builds). Facts and links, every source cited, free to reuse (CC0).
 
 [Website](https://skyrise-off.github.io/disdev-gta-docs/) · [What's inside](#whats-inside) · [Use the data](#use-the-data) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
 
@@ -51,7 +51,7 @@
 
 Browse it on the website: every level is a grid of cards, down to the vehicle or weapon you are looking for.
 
-- **FiveM.** The frameworks (ESX Legacy, QBCore, Qbox, ox_core, with ND and vRP in short) side by side with their API, accounts, events and tables; the core libraries (ox_lib, oxmysql, ox_inventory, ox_target…); developer tools; the basics (resource structure, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, game builds, a full `sv_enforceGameBuild` page with every build and what it adds, Asset Escrow); 12 step-by-step tutorials (install a server on Windows or Linux, the database, a framework, resources, vehicles, maps and MLOs, clothing, streaming limits, asset tools, updates, basic security).
+- **FiveM.** The frameworks (ESX Legacy, QBCore, Qbox, ox_core, with ND and vRP in short) side by side with their API, accounts, events and tables; the libraries scripts call (ox_lib, oxmysql, PolyZone…) and the ready-to-use resources (ox_inventory, ox_target, ox_doorlock, pma-voice…), each with a DisDev group for our free public ones; developer tools; the basics (resource structure, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, game builds, a full `sv_enforceGameBuild` page with every build and what it adds, Asset Escrow); 12 step-by-step tutorials (install a server on Windows or Linux, the database, a framework, resources, vehicles, maps and MLOs, clothing, streaming limits, asset tools, updates, basic security).
 - **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC, brand and trunk facts (front, rear or no trunk, measured in game on build 3889; `trunk` field of `vehicles.json` for scripts). Every vehicle has its own anchor (`super.html#adder`).
 - **Vehicle brands.** 65 brands with logo, real-world inspiration, games and model list, plus the brands of the other GTA games.
 - **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).
@@ -90,7 +90,7 @@ Every fact of the site comes from plain JSON files in [`tools/build/data/`](tool
 | `missions.json` | story, side, Strangers and Freaks, contact missions | `story`, `side`, `strangers`, `online` lists |
 | `heists.json` | 22 heists | `slug`, `name`, `game`, `update`, `year`, `setups`, `players`, `location` |
 | `companies.json`, `product-brands.json` | 605 companies, 183 product brands | `groups`: [{ `id`, `items` }] |
-| `fivem.js` | frameworks, libraries, tools, game builds | CommonJS module (`require`) |
+| `fivem.js` | frameworks, libraries, resources, tools, game builds | CommonJS module (`require`) |
 
 The `trunk` field of a vehicle:
 

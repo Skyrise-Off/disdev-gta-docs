@@ -71,7 +71,7 @@ ensure [qbx]
 
 ## 3. Les ressources ox
 
-La plupart des scripts modernes s'appuient sur les ressources d'Overextended, quel que soit le framework (détails dans [Bibliothèques et ressources](../libraries.md)) :
+La plupart des scripts modernes s'appuient sur les ressources d'Overextended, quel que soit le framework (détails dans [Ressources](../resources.md) et [Bibliothèques](../libraries.md)) :
 
 | Ressource | Rôle | À savoir |
 |---|---|---|

@@ -25,7 +25,7 @@
 [![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/graphs/contributors)
 [![Visitors](https://hits.sh/github.com/Skyrise-Off/disdev-gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/disdev-gta-docs/)
 
-**DisDev GTA Docs — la documentation des développeurs FiveM.** Les données de GTA V (véhicules, armes, lieux, PNJ, IPL, missions, entreprises) et l'essentiel de FiveM (frameworks, bibliothèques, outils, fxmanifest, state bags, OneSync, builds du jeu). Des faits et des liens, chaque source citée, libres de réutilisation (CC0).
+**DisDev GTA Docs — la documentation des développeurs FiveM.** Les données de GTA V (véhicules, armes, lieux, PNJ, IPL, missions, entreprises) et l'essentiel de FiveM (frameworks, bibliothèques, ressources, outils, fxmanifest, state bags, OneSync, builds du jeu). Des faits et des liens, chaque source citée, libres de réutilisation (CC0).
 
 [Site](https://skyrise-off.github.io/disdev-gta-docs/fr/) · [Contenu](#contenu) · [Utiliser les données](#utiliser-les-données) · [Ajouter une page](#ajouter-une-page) · [Licence](#licence) · [English](README.md)
 
@@ -36,7 +36,7 @@
 
 ## Contenu
 
-- **FiveM** : les frameworks (ESX Legacy, QBCore, Qbox, ox_core, ND et vRP en bref) comparés avec leur API, comptes, events et tables ; les bibliothèques de base (ox_lib, oxmysql, ox_inventory, ox_target…) ; les outils de développement ; les bases (structure d'une ressource, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, builds du jeu, une page complète sur `sv_enforceGameBuild` avec chaque build et ce qu'il ajoute, Asset Escrow) ; 12 tutoriels pas à pas (installer un serveur sous Windows ou Linux, la base de données, un framework, des ressources, des véhicules, des cartes et MLO, des vêtements, les limites du streaming, les outils pour les assets, les mises à jour, la sécurité de base).
+- **FiveM** : les frameworks (ESX Legacy, QBCore, Qbox, ox_core, ND et vRP en bref) comparés avec leur API, comptes, events et tables ; les bibliothèques que les scripts appellent (ox_lib, oxmysql, PolyZone…) et les ressources prêtes à l'emploi (ox_inventory, ox_target, ox_doorlock, pma-voice…), chacune avec un groupe DisDev pour nos ressources publiques gratuites ; les outils de développement ; les bases (structure d'une ressource, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, builds du jeu, une page complète sur `sv_enforceGameBuild` avec chaque build et ce qu'il ajoute, Asset Escrow) ; 12 tutoriels pas à pas (installer un serveur sous Windows ou Linux, la base de données, un framework, des ressources, des véhicules, des cartes et MLO, des vêtements, les limites du streaming, les outils pour les assets, les mises à jour, la sécurité de base).
 - **Catalogue des véhicules** : les 921 véhicules de GTA V et GTA Online, une page par classe, avec image, nom affiché, nom de modèle, hash, DLC, marque et données de coffre (avant, arrière ou aucun, mesurées en jeu sur le build 3889 ; champ `trunk` de `vehicles.json` pour les scripts).
 - **Marques de véhicules** : 65 marques avec logo, inspiration réelle, jeux et modèles, plus les marques des autres GTA.
 - **Armes** : 113 armes par catégorie (hash, modèle, DLC, groupe) et leurs fabricants.

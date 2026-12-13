@@ -15,7 +15,7 @@ cards:
     url: "/nl/fivem/"
     image: "https://github.com/citizenfx.png?size=160"
     fit: "contain"
-    text: "Frameworks, bibliotheken, tools en de basis van FiveM-resources"
+    text: "Frameworks, bibliotheken, resources, tools en de FiveM-basis"
     icon: "code"
 icon: "home"
 lang: "nl"
