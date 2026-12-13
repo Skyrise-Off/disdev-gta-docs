@@ -58,6 +58,13 @@ Toutes les données du site sont des fichiers JSON simples dans [`tools/build/da
 
 Les règles complètes sont dans le [README anglais](README.md#add-a-page) : sections générées par `node tools/build/build.js`, une page par langue au même chemin dans `languages/<code>/` (adresse publique `/<code>/…`), navigation par cartes, liens partout, des faits avec leurs sources, puis `node tools/check-links.js`.
 
+## Aide et soutien
+
+- **Question ou donnée manquante :** ouvre un ticket sur notre [Discord](https://discord.gg/DrSNm7w7tP).
+- **Erreur dans une page :** [ouvre une issue](https://github.com/Skyrise-Off/gta-dev-docs/issues/new/choose).
+
+Si GTA Dev Docs te fait gagner du temps, une étoile aide d'autres développeurs à le trouver. Tu peux aussi soutenir notre travail gratuit sur [Patreon](https://www.patreon.com/disdevoff) : c'est facultatif, et la documentation reste gratuite et ouverte à tous.
+
 ## Crédits, sources et conformité
 
 - Faits : [GTA Wiki](https://gta.fandom.com/) (Fandom, texte sous CC BY-SA 3.0 ; nous ne reprenons que des faits, reformulés) et [documentation FiveM](https://docs.fivem.net/docs/game-references/), avec la date de consultation sur chaque page.

@@ -42,6 +42,7 @@
 - [How it is organised](#how-it-is-organised)
 - [Add a page](#add-a-page)
 - [Credits and sources](#credits-and-sources)
+- [Help and support](#help-and-support)
 - [Compliance](#compliance)
 - [Security](#security)
 - [License](#license)
@@ -159,6 +160,13 @@ gta-dev-docs/
 | Badges | [shields.io](https://shields.io) (no cookies), visitor counter [hits.sh](https://hits.sh) in this README only | |
 
 Each page cites its sources and the date they were consulted.
+
+## Help and support
+
+- **Question or missing data:** open a ticket on our [Discord](https://discord.gg/DrSNm7w7tP).
+- **Error in a page:** [open an issue](https://github.com/Skyrise-Off/gta-dev-docs/issues/new/choose).
+
+If GTA Dev Docs saves you time, a star helps other developers find it. You can also support our free work on [Patreon](https://www.patreon.com/disdevoff): it is optional, and the documentation stays free and open for everyone.
 
 ## Compliance
 
