@@ -1,9 +1,9 @@
 // Places: section page, map zones, interiors and IPLs (game data dumps).
 // IPLs: one page for the IPLs with a known purpose (by kind), then one page per update that adds IPLs.
 const { zones, interiors, ipls, dlcPacks, esc, DATE_2, GTAV_LOGO } = require('../lib/data.js');
-const { dlcArt, placeFor, thumb, whereMap, PIN } = require('../lib/place-media.js');
+const { dlcArt, placeFor, placePic, whereMap, PIN } = require('../lib/place-media.js');
 const PLACE_UI = require('../i18n/place-ui.js');
-const { copyBtn } = require('../lib/html.js');
+const { copyBtn, row, codeRow, picture, cardName } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 
 // pack code -> group of the IPL pages: base game, title updates, one page per update with 5 IPLs or more, the rest together.
@@ -43,27 +43,39 @@ ${[...zones].sort(byName).map(z => `| \`${z.name.toUpperCase()}\` | ${esc(z.labe
 
 ${P.sources}
 `);
-  // Interiors: the picture of the place when the interior belongs to a known one, and the mini map of its first position.
-  const interiorPic = i => placeFor(null, i.name);
+  // Interiors and IPLs are cards (same look as the vehicle and weapon cards): picture of the place (or of the update, or the no-image glyph),
+  // name, area, pills, key identifier with a copy button, and the pin that opens the mini map of the position.
+  const short = label => label.replace(/\s*\(.*\)\s*$/, '');
+  const pill = (txt, title) => `<span class="dd-pill"${title ? ` title="${esc(title)}"` : ''}>${esc(txt)}</span>`;
+  const cardPic = (pl, dlcPack, alt) => pl ? picture(placePic(pl), alt, '', '') : dlcArt(dlcPack) ? picture(dlcArt(dlcPack).url, alt, '', 'cover') : picture(null, alt, t.words.noImage);
+  const posRow = (label, pos, w) => `<div><dt>${esc(label)}</dt><dd title="${esc(pos.join(', '))}"><code>${esc(pos.join(', '))}</code>${copyBtn(pos.join(', '), L)}${w.pin}</dd></div>`;
+  const card = (pic, title, area, pills, rows, map) => `<div class="vcard dd-place-card">${pic}<div class="vbody">${cardName(title)}<span class="vsub vsub--none">${area ? esc(area) : '&nbsp;'}</span>${pills ? `<span class="dd-pills">${pills}</span>` : ''}<dl class="vfields">${rows}</dl>${map}</div></div>`;
+  const interiorCard = i => {
+    const pl = placeFor(null, i.name), w = whereMap(i.positions[0], pl ? pl.name : i.name, U);
+    return card(cardPic(pl, packBase(i.dlc), pl ? pl.name : i.name), pl ? pl.name : i.name, pl ? i.name : '', pill(i.dlc) + pill(`${short(P.interiorsCols[3])}: ${i.positions.length}`),
+      codeRow(short(P.interiorsCols[0]), i.name, L) + (i.positions.length ? posRow(short(P.interiorsCols[2]), i.positions[0], w) : ''), w.map);
+  };
   page(lang, 'gta-v/places/interiors.md', { title: X.interiors, parent: X.places, grand_parent: T.gtav, nav_order: 2 }, `
 # ${X.interiors}
 
 ${P.interiorsIntro(interiors.length)}
 
-| ${P.interiorsCols.join(' | ')} |
-|---|---|---|---|
-${interiors.map(i => `| ${thumb(interiorPic(i), false, true)}<code>${i.name}</code> | <code>${i.dlc}</code> | ${i.positions.length ? `<code>${i.positions[0].join(', ')}</code> ${whereMap(i.positions[0], i.name, U)}` : '—'} | ${i.positions.length} |`).join('\n')}
+<div class="vgrid dd-pgrid">
+${interiors.map(interiorCard).join('\n')}
+</div>
 
 ${P.sources} ${U.credit}
 `);
 
   // ---------- IPLs ----------
-  const code = v => `<code>${esc(v)}</code>${copyBtn(v, L)}`;
-  const place = i => [i.label, i.group].filter(x => x && !/^Auto YMAP Group/.test(x)).map(esc).join(' · ') || '—';
-  const tableRow = (i, withKind, pics) => `| ${code(i.name)} | ${thumb(placeFor(i.group), pics)} ${place(i)} |${withKind ? ` ${esc(i.category || '—')} |` : ''} ${code(i.position.join(', '))} ${whereMap(i.position, i.label || i.group || i.name, U)} | ${i.interior ? `<code>${esc(i.interior)}</code>` : '—'} | <code>${esc(i.dlc)}</code> |`;
-  const table = (list, withKind) => { const pics = list.some(i => placeFor(i.group)); return `| ${I.cols.name} | ${I.cols.place} |${withKind ? ` ${I.cols.kind} |` : ''} ${I.cols.position} | ${I.cols.interior} | ${I.cols.dlc} |
-|---|---|${withKind ? '---|' : ''}---|---|---|
-${list.map(i => tableRow(i, withKind, pics)).join('\n')}`; };
+  const areaOf = i => i.label && i.group && !/^Auto YMAP Group/.test(i.group) ? i.group : '';
+  const titleOf = i => [i.label, i.group].find(x => x && !/^Auto YMAP Group/.test(x)) || i.name;
+  const iplCard = (i, withKind) => {
+    const pl = placeFor(i.group), title = titleOf(i), w = whereMap(i.position, title, U);
+    return card(cardPic(pl, packBase(i.dlc), title), title, areaOf(i), (withKind && i.category ? pill(i.category, I.cols.kind) : '') + pill(i.dlc, I.cols.dlc),
+      codeRow(I.cols.name, i.name, L) + posRow(short(I.cols.position), i.position, w) + (i.interior ? codeRow(short(I.cols.interior), i.interior, L) : ''), w.map);
+  };
+  const grid = (list, withKind) => `<div class="vgrid dd-pgrid">\n${list.map(i => iplCard(i, withKind)).join('\n')}\n</div>`;
   const named = ipls.filter(i => i.category);
   // Card picture of an update: its official artwork from the GTA Wiki; the base game shows the GTA V logo; otherwise the generic picture.
   const groupArt = g => { const a = dlcArt(g); return a ? { image: a.url } : g === 'base-game' ? { image: GTAV_LOGO, fit: 'logo', logo_w: 46 } : { image: '/assets/images/cards/places.webp' }; };
@@ -96,7 +108,7 @@ ${I.sources} ${sourcesLine(t, DATE_2)}
 
 ${I.namedIntro(named.length)}
 
-${CATEGORIES.map(c => `## ${esc(c)}\n\n${table(named.filter(i => i.category === c).sort(byName), false)}`).join('\n\n')}
+${CATEGORIES.map(c => `## ${esc(c)}\n\n${grid(named.filter(i => i.category === c).sort(byName), false)}`).join('\n\n')}
 
 ${I.sources} ${sourcesLine(t, DATE_2)}
 
@@ -109,7 +121,7 @@ ${U.credit}
 
 ${I.groupIntro(list.length, g === 'other-updates' ? [...new Set(list.map(i => i.dlc))].map(p => `\`${p}\``).join(', ') : [...new Set(list.map(i => i.dlc))].map(p => `\`${p}\``).join(', '))}
 
-${table(list, true)}
+${grid(list, true)}
 
 ${I.sources} ${sourcesLine(t, DATE_2)}
 

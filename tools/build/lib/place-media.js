@@ -28,11 +28,16 @@ const onMap = pos => {
   const u = (pos[0] - M.x0) / M.width, v = (M.y0 - pos[1]) / M.width;
   return u >= 0 && u <= 1 && v >= 0 && v <= 1 ? { u, v } : null;
 };
+// Returns { pin, map }: the pin button goes next to the coordinates, the (hidden) map at the end of the card.
 const whereMap = (pos, name, T) => {
   const p = onMap(pos);
-  if (!p) return '';
-  return `<span class="dd-where"><button type="button" class="dd-pin" aria-expanded="false" title="${esc(T.showMap)}" aria-label="${esc(T.showMap)}: ${esc(name)}">${T.pin}</button><span class="dd-map" hidden><img src="${wikiImg(M.file, 480)}" alt="${esc(T.mapAlt(name))}" width="240" height="240" loading="lazy" decoding="async"><i style="left:${(p.u * 100).toFixed(2)}%;top:${(p.v * 100).toFixed(2)}%"></i></span></span>`;
+  if (!p) return { pin: '', map: '' };
+  return {
+    pin: `<button type="button" class="dd-pin" aria-expanded="false" title="${esc(T.showMap)}" aria-label="${esc(T.showMap)}: ${esc(name)}">${T.pin}</button>`,
+    map: `<span class="dd-map" hidden><img src="${wikiImg(M.file, 480)}" alt="${esc(T.mapAlt(name))}" width="240" height="240" loading="lazy" decoding="async"><i style="left:${(p.u * 100).toFixed(2)}%;top:${(p.v * 100).toFixed(2)}%"></i></span>`,
+  };
 };
+const placePic = p => wikiImg(p.file, 480);
 const PIN = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 0 0-9 0c0 3.5 4.5 7.7 4.5 7.7Z"/><circle cx="8" cy="6.6" r="1.6" fill="currentColor"/></svg>';
 
-module.exports = { PP, wikiImg, dlcArt, placeFor, thumb, whereMap, onMap, PIN, mapPageUrl: wikiUrl(M.page), mapFileUrl: fileUrl(M.file.split('/').pop()) };
+module.exports = { PP, wikiImg, placePic, dlcArt, placeFor, thumb, whereMap, onMap, PIN, mapPageUrl: wikiUrl(M.page), mapFileUrl: fileUrl(M.file.split('/').pop()) };

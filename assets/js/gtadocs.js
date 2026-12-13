@@ -18,9 +18,8 @@
 
   // Mini map of the places tables: the pin button shows or hides the map (its picture loads on first show).
   function toggleMap(button) {
-    var box = button.parentNode, map = box.querySelector('.dd-map'), open = map.hidden;
+    var card = button.closest('.vcard'), map = card.querySelector('.dd-map'), open = map.hidden;
     map.hidden = !open;
-    box.classList.toggle('is-open', open);
     button.setAttribute('aria-expanded', String(open));
   }
 

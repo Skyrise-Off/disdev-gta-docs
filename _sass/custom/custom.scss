@@ -266,17 +266,17 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .vcard .vdesc { margin: 2px 0 6px; font-size: 0.8rem; line-height: 1.45; color: $dd-muted; }
 
 // ---- Places: picture of the place (GTA Wiki, linked) and the "where it is" mini map (CSS dot over the wiki's Los Santos map) ----
-.dd-pthumb { display: inline-block; flex: none; width: 56px; height: 36px; margin-right: 8px; vertical-align: middle; border-radius: 6px; overflow: hidden; background: $dd-media; }
-.dd-pthumb img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.dd-pthumb--none { background: none; }
-.dd-pthumb--end { float: right; margin: 0 0 0 8px; }
-.dd-where { display: inline-block; margin-left: 4px; vertical-align: middle; }
-.dd-where.is-open { display: block; margin: 6px 0 2px; }
-.dd-pin { display: block; padding: 3px; border: 0; border-radius: 6px; background: none; cursor: pointer; color: $dd-muted; }
+.dd-pin { flex: none; display: inline-flex; padding: 3px; border: 0; border-radius: 6px; background: none; cursor: pointer; color: $dd-muted; }
 .dd-pin svg { display: block; }
-.dd-pin:hover, .is-open > .dd-pin { color: $dd-strong; background: $dd-soft; }
+.dd-pin:hover, .dd-pin[aria-expanded="true"] { color: $dd-strong; background: $dd-edge; }
 .dd-pin:focus-visible { outline: 2px solid $dd-edge-strong; }
-.dd-map { position: relative; display: block; width: 240px; height: 240px; max-width: 100%; margin-top: 4px; border-radius: 8px; overflow: hidden; background: $dd-media; }
+.dd-map { position: relative; display: block; width: 100%; max-width: 240px; aspect-ratio: 1; margin: 8px auto 2px; border-radius: 8px; overflow: hidden; background: $dd-media; }
 .dd-map[hidden] { display: none; }
 .dd-map img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .dd-map i { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: #e5194a; border: 2px solid #fff; box-shadow: 0 0 0 4px rgba(229, 25, 74, 0.35); }
+// Place cards (IPLs and interiors) reuse the vehicle card; pills under the title.
+.dd-pills { display: flex; flex-wrap: wrap; gap: 4px; min-height: 22px; margin: 2px 0 0; }
+.dd-pill { max-width: 100%; padding: 1px 8px; overflow: hidden; border-radius: 999px; background: $dd-soft; border: 1px solid $dd-edge; font-size: 0.68rem; line-height: 1.6; white-space: nowrap; text-overflow: ellipsis; color: $dd-muted; }
+.dd-place-card .vsub { min-height: 1.3em; }
+.dd-pgrid { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
+.dd-place-card .vfields > div { grid-template-columns: 4.6rem minmax(0, 1fr); }
