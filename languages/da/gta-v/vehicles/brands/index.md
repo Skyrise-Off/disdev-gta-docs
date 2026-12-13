@@ -217,7 +217,7 @@ cards:
     badge: "32 modeller"
   - title: "Kraken"
     url: "/da/gta-v/vehicles/brands/kraken.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1b/Kraken-Preview-GTAO-Logo.png/revision/latest?cb=20180804123054"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/6/63/KrakenSubmersibles-GTAV-Logo.png/revision/latest?cb=20200517125254"
     fit: "logo"
     logo_w: 39
     text: "både"
