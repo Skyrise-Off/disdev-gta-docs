@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Missions: one page per GTA V story mission, side mission and Strangers and Freaks mission (giver, characters, location, unlock, rewards, gold medal objectives, picture, game script name checked in the decompiled scripts), grouped by part and by character; the GTA Online contact missions by contact.
 - Companies and Brands are now two sections with a card page per kind: 605 in-game businesses (logo, type, games, locations, parody, stock ticker; a page for the companies with a ticker or a known model) and 183 product brands, one page each, next to the vehicle brands and weapon manufacturers.
 - Places: the 895 IPLs by update and by purpose, with copy buttons, and how to load them (RequestIpl, RemoveIpl, IsIplActive).
+- Vehicle brands: a « Vehicles attributed by the GTA Wiki » grid on 14 brand pages for vehicles whose game data carries another badge or none (police cars, helicopters, bicycles, Steel Horse bikes…); Steel Horse, Jack Sheepe, PED Cycles, Vysser and Western Company now have their logo; new descriptions for Steel Horse, Jack Sheepe and PED Cycles.
 - Patreon button in the header, next to Discord, and in the footer.
 
 ### Changed

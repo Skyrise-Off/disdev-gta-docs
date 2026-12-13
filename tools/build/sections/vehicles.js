@@ -70,7 +70,8 @@ ${t.catalogue.sources} ${sourcesLine(t)}
   const modelLink = (spawn, label) => { const v = bySpawn[spawn]; return `[${label || v.name}](../catalogue/${CLASS_SLUG[v.class]}.md#${spawn})`; };
   const brandCards = brands.map(b => {
     const list = vehicles.filter(v => v.make === b.make && b.make);
-    return { title: b.name, url: link(lang, `/gta-v/vehicles/brands/${b.slug}.html`), ...(b.logo ? { image: b.logo, fit: 'logo', logo_w: logoWidth(b.logoRatio) } : { emoji: b.name[0] }), text: kinds(list).map(k => t.kinds[k]).join(', ') || t.words.noModel, badge: list.length ? n('model', list.length) : '' };
+    const all = list.concat(vehicles.filter(v => (b.related || []).includes(v.spawn)));
+    return { title: b.name, url: link(lang, `/gta-v/vehicles/brands/${b.slug}.html`), ...(b.logo ? { image: b.logo, fit: 'logo', logo_w: logoWidth(b.logoRatio) } : { emoji: b.name[0] }), text: kinds(all).map(k => t.kinds[k]).join(', ') || t.words.noModel, badge: list.length ? n('model', list.length) : '' };
   });
   const B = t.brands;
   const pick = v => typeof v === 'object' ? (v[lang] || (t.otherText || {})[v.en] || v.en) : v;
@@ -118,25 +119,25 @@ ${B.tableIntro(brands.length)} ${sourcesLine(t)}
 
 | ${B.tableCols.join(' | ')} |
 |---|---|---|---|
-${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''} | [${b.name}](${b.slug}.md) | ${b.inspiration || '—'} | ${kinds(vehicles.filter(v => v.make === b.make && b.make)).map(k => t.kinds[k]).join(', ') || '—'} |`).join('\n')}
+${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''} | [${b.name}](${b.slug}.md) | ${b.inspiration || '—'} | ${kinds(vehicles.filter(v => (v.make === b.make && b.make) || (b.related || []).includes(v.spawn))).map(k => t.kinds[k]).join(', ') || '—'} |`).join('\n')}
 `);
   const Br = t.brand;
   for (const b of brands) {
     const list = vehicles.filter(v => v.make === b.make && b.make).sort(byName);
     const notes = [];
-    if (b.wikiModels.length) notes.unshift(Br.wikiModels(b.wikiModels.map(m => modelLink(m.spawn, m.label)).join(', '), wikiUrl('Category:Vehicles manufactured by ' + b.wiki)));
-    if (b.slug === 'western' || b.slug === 'westerncompany') notes.push(Br.western('[Western Company](westerncompany.md)', '[Western Motorcycle Company](western.md)', ['maverick', 'cargobob', 'annihilator'].map(s => modelLink(s)).join(', ')));
+    const related = (b.related || []).map(s => vehicles.find(v => v.spawn === s)).filter(Boolean).sort(byName);
+    if (b.slug === 'western' || b.slug === 'westerncompany') notes.push(Br.western('[Western Company](westerncompany.md)', '[Western Motorcycle Company](western.md)', ['cargobob', 'annihilator'].map(s => modelLink(s)).join(', ')));
     if (b.slug === 'vomfeuer') notes.push(Br.vomfeuer);
     if (b.slug === 'coil') notes.push(Br.coil);
     if (b.slug === 'pedcycles') notes.push(Br.pedcycles);
     notes.push(`${t.words.sources}: GTA Wiki ([${b.wiki}](${wikiUrl(b.wiki).replace(/\(/g, '%28').replace(/\)/g, '%29')})). ${sourcesLine(t)}`);
-    const models = list.length ? `${Br.modelsIntro(list.length)}
-
-${Br.imagesLine}
-
-<div class="vgrid">
-${list.map(v => vehicleCard(v, t, L, { brands: '', catalogue: '../catalogue/' }, { nameHref: `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}` })).join('\n')}
-</div>` : '';
+    const grid = vs => `<div class="vgrid">
+${vs.map(v => vehicleCard(v, t, L, { brands: '', catalogue: '../catalogue/' }, { nameHref: `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}` })).join('\n')}
+</div>`;
+    const models = [
+      list.length ? `## ${Br.modelsHead}\n\n${Br.modelsIntro(list.length)}\n\n${Br.imagesLine}\n\n${grid(list)}` : '',
+      related.length ? `## ${Br.relatedHead}\n\n${Br.relatedIntro}${list.length ? '' : '\n\n' + Br.imagesLine}\n\n${grid(related)}` : '',
+    ].filter(Boolean).join('\n\n');
     page(lang, `gta-v/vehicles/brands/${b.slug}.md`, { title: b.name, parent: T.brands, grand_parent: T.vehicles, nav_exclude: true }, `
 # ${b.name}
 
@@ -151,12 +152,10 @@ ${[
   [Br.info[1], esc(b.games || '—')],
   [Br.info[2], esc(b.inspiration || '—')],
   [Br.info[3], b.make ? `<code>${b.make.startsWith('Western') ? 'Western' : b.make}</code>` : Br.noData],
-  [Br.info[4], kinds(list).map(k => t.kinds[k]).join(', ') || '—'],
+  [Br.info[4], kinds(list.concat(related)).map(k => t.kinds[k]).join(', ') || '—'],
   [Br.info[5], b.logoFile ? `<code>${esc(b.logoFile)}</code>` : '—'],
 ].map(([k, v]) => row(k, v)).join('\n')}
 </dl>
-
-## ${Br.modelsHead}
 
 ${models}
 

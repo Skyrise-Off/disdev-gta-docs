@@ -12,8 +12,10 @@
    "fr": "Constructeur américain connu pour ses berlines et SUV de luxe.",
    "en": "American maker known for its luxury sedans and SUVs."
   },
-  "wikiModels": [],
-  "logoRatio": 7.317
+  "logoRatio": 7.317,
+  "related": [
+   "policeold2"
+  ]
  },
  {
   "slug": "annis",
@@ -28,7 +30,6 @@
    "fr": "Constructeur japonais : coupés sportifs et berlines du quotidien.",
    "en": "Japanese maker of sport coupes and everyday sedans."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -44,7 +45,6 @@
    "fr": "Constructeur allemand haut de gamme : berlines, SUV, sportives et supersportives.",
    "en": "German premium maker: sedans, SUVs, sports cars and supercars."
   },
-  "wikiModels": [],
   "logoRatio": 5.203
  },
  {
@@ -60,7 +60,6 @@
    "fr": "Constructeur allemand de véhicules populaires, anciens et tout-terrain. Nom affiché en jeu : BF.",
    "en": "German maker of popular, vintage and off-road vehicles. Shown in game as BF."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -76,7 +75,6 @@
    "fr": "Constructeur sud-coréen de voitures courantes.",
    "en": "South Korean maker of everyday cars."
   },
-  "wikiModels": [],
   "logoRatio": 1.28
  },
  {
@@ -92,8 +90,11 @@
    "fr": "Constructeur américain : pick-up, muscle cars, sportives, vans et véhicules de police.",
    "en": "American maker: pickups, muscle cars, sports cars, vans and police vehicles."
   },
-  "wikiModels": [],
-  "logoRatio": 4.545
+  "logoRatio": 4.545,
+  "related": [
+   "fbi",
+   "ratloader"
+  ]
  },
  {
   "slug": "brute",
@@ -108,8 +109,17 @@
    "fr": "Constructeur américain de camions, vans de livraison, bus et engins.",
    "en": "American maker of trucks, delivery vans, buses and machinery."
   },
-  "wikiModels": [],
-  "logoRatio": 1
+  "logoRatio": 1,
+  "related": [
+   "ambulance",
+   "boxville2",
+   "riot",
+   "pbus",
+   "rentalbus",
+   "tourbus",
+   "utillitruck2",
+   "utillitruck"
+  ]
  },
  {
   "slug": "buckingham",
@@ -124,8 +134,12 @@
    "fr": "Constructeur aéronautique : avions et hélicoptères civils et militaires.",
    "en": "Aircraft maker: civilian and military planes and helicopters."
   },
-  "wikiModels": [],
-  "logoRatio": 6.883
+  "logoRatio": 6.883,
+  "related": [
+   "maverick",
+   "polmav",
+   "maverick2"
+  ]
  },
  {
   "slug": "canis",
@@ -140,7 +154,6 @@
    "fr": "Constructeur américain de 4x4 et de véhicules tout-terrain.",
    "en": "American maker of 4x4s and off-road vehicles."
   },
-  "wikiModels": [],
   "logoRatio": 1.037
  },
  {
@@ -156,7 +169,6 @@
    "fr": "Carrossier de corbillards (un seul modèle).",
    "en": "Hearse coachbuilder (a single model)."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -172,7 +184,6 @@
    "fr": "Constructeur de berlines, pick-up et sportives.",
    "en": "Maker of sedans, pickups and sports cars."
   },
-  "wikiModels": [],
   "logoRatio": 1.108
  },
  {
@@ -188,7 +199,6 @@
    "fr": "Constructeur américain de coupés anciens (GTA Online).",
    "en": "American maker of vintage coupes (GTA Online)."
   },
-  "wikiModels": [],
   "logoRatio": 3.704
  },
  {
@@ -204,7 +214,6 @@
    "fr": "Constructeur américain de voitures électriques ; la marque fabrique aussi des armes dans l'univers du jeu.",
    "en": "American maker of electric cars; the brand also makes weapons in the game world."
   },
-  "wikiModels": [],
   "logoRatio": 1.778
  },
  {
@@ -220,8 +229,13 @@
    "fr": "Constructeur américain généraliste : berlines, muscle cars, pick-up, vans, véhicules de service.",
    "en": "American mass-market maker: sedans, muscle cars, pickups, vans, service vehicles."
   },
-  "wikiModels": [],
-  "logoRatio": 1
+  "logoRatio": 1,
+  "related": [
+   "fbi2",
+   "policeold1",
+   "policet",
+   "sheriff2"
+  ]
  },
  {
   "slug": "dewbauchee",
@@ -236,7 +250,6 @@
    "fr": "Constructeur britannique de GT de luxe et de supersportives.",
    "en": "British maker of luxury GTs and supercars."
   },
-  "wikiModels": [],
   "logoRatio": 3.009
  },
  {
@@ -252,7 +265,6 @@
    "fr": "Constructeur japonais très varié : voitures, motos, bateaux, quads.",
    "en": "Japanese maker with a wide range: cars, motorcycles, boats, quads."
   },
-  "wikiModels": [],
   "logoRatio": 1.04
  },
  {
@@ -268,7 +280,6 @@
    "fr": "Constructeur américain de berlines, coupés et SUV de luxe.",
    "en": "American maker of luxury sedans, coupes and SUVs."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -284,7 +295,6 @@
    "fr": "Constructeur aéronautique et d'armement (GTA Online, 2024).",
    "en": "Aircraft and arms maker (GTA Online, 2024)."
   },
-  "wikiModels": [],
   "logoRatio": 1.851
  },
  {
@@ -300,7 +310,6 @@
    "fr": "Constructeur japonais de voitures de luxe et sportives.",
    "en": "Japanese maker of luxury and sport cars."
   },
-  "wikiModels": [],
   "logoRatio": 0.97
  },
  {
@@ -316,7 +325,6 @@
    "fr": "Constructeur britannique de berlines et SUV de très grand luxe.",
    "en": "British maker of ultra-luxury sedans and SUVs."
   },
-  "wikiModels": [],
   "logoRatio": 1.856
  },
  {
@@ -332,7 +340,6 @@
    "fr": "Constructeur japonais de SUV et coupés haut de gamme.",
    "en": "Japanese maker of premium SUVs and coupes."
   },
-  "wikiModels": [],
   "logoRatio": 1.724
  },
  {
@@ -348,7 +355,6 @@
    "fr": "Constructeur britannique de SUV de luxe.",
    "en": "British maker of luxury SUVs."
   },
-  "wikiModels": [],
   "logoRatio": 18.296
  },
  {
@@ -364,7 +370,6 @@
    "fr": "Constructeur italien de sportives, supersportives et hypercars.",
    "en": "Italian maker of sports cars, supercars and hypercars."
   },
-  "wikiModels": [],
   "logoRatio": 0.791
  },
  {
@@ -380,8 +385,13 @@
    "fr": "Constructeur américain de camions lourds, d'engins de chantier et de véhicules militaires.",
    "en": "American maker of heavy trucks, construction machinery and military vehicles."
   },
-  "wikiModels": [],
-  "logoRatio": 2.224
+  "logoRatio": 2.224,
+  "related": [
+   "airtug",
+   "handler",
+   "docktug",
+   "ripley"
+  ]
  },
  {
   "slug": "hijak",
@@ -396,7 +406,6 @@
    "fr": "Constructeur américain de coupés et sportives.",
    "en": "American maker of coupes and sports cars."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -412,7 +421,6 @@
    "fr": "Constructeur américain de muscle cars classiques.",
    "en": "American maker of classic muscle cars."
   },
-  "wikiModels": [],
   "logoRatio": 1.024
  },
  {
@@ -428,7 +436,6 @@
    "fr": "Constructeur américain de coupés sportifs (gamme Coquette).",
    "en": "American maker of sport coupes (Coquette line)."
   },
-  "wikiModels": [],
   "logoRatio": 1.898
  },
  {
@@ -438,22 +445,16 @@
   "make": "",
   "games": "GTA V, GTA Online",
   "inspiration": "John Deere",
-  "logo": "",
-  "logoFile": "",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/b/b6/JackSheepe-GTAV-Logo.png/revision/latest?cb=20190726112628",
+  "logoFile": "JackSheepe-GTAV-Logo.png",
   "desc": {
-   "fr": "Fabricant de matériel agricole (tondeuse, tracteur).",
-   "en": "Farm machinery maker (lawn mower, tractor)."
+   "fr": "Marque de machines agricoles calquée sur John Deere : Jack pour John, et un mouton à la place du cerf. Son seul véhicule dans GTA V est la tondeuse (Lawn Mower), nommée « Jacksheepe » quand on la choisit pour une course de GTA Online. Un atelier Jack Sheepe Servicing se trouve près de McKenzie Field à Grapeseed.",
+   "en": "Farm machinery brand modelled on John Deere: Jack stands for John and a sheep replaces the deer. Its one GTA V vehicle is the Lawn Mower, named \"Jacksheepe\" when picked for a GTA Online race. A Jack Sheepe Servicing site stands by McKenzie Field in Grapeseed."
   },
-  "wikiModels": [
-   {
-    "label": "Fieldmaster",
-    "spawn": "tractor2"
-   },
-   {
-    "label": "Mower",
-    "spawn": "mower"
-   }
-  ]
+  "related": [
+   "mower"
+  ],
+  "logoRatio": 1.074
  },
  {
   "slug": "jobuilt",
@@ -468,8 +469,12 @@
    "fr": "Constructeur américain de camions lourds et d'avions civils et militaires.",
    "en": "American maker of heavy trucks and civilian and military aircraft."
   },
-  "wikiModels": [],
-  "logoRatio": 1.845
+  "logoRatio": 1.845,
+  "related": [
+   "mammatus",
+   "lazer",
+   "velum"
+  ]
  },
  {
   "slug": "karin",
@@ -484,7 +489,6 @@
    "fr": "Constructeur japonais généraliste : berlines, SUV, coupés sportifs, pick-up.",
    "en": "Japanese mass-market maker: sedans, SUVs, sport coupes, pickups."
   },
-  "wikiModels": [],
   "logoRatio": 1.002
  },
  {
@@ -500,7 +504,6 @@
    "fr": "Fabricant de sous-marins de poche.",
    "en": "Maker of small submarines."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -516,7 +519,6 @@
    "fr": "Constructeur italien de berlines, coupés et SUV de luxe.",
    "en": "Italian maker of luxury sedans, coupes and SUVs."
   },
-  "wikiModels": [],
   "logoRatio": 3.306
  },
  {
@@ -532,7 +534,6 @@
    "fr": "Fabricant de motos de type chopper, basé à Liberty City. Nom affiché en jeu : LCC.",
    "en": "Chopper motorcycle maker based in Liberty City. Shown in game as LCC."
   },
-  "wikiModels": [],
   "logoRatio": 0.99
  },
  {
@@ -548,7 +549,6 @@
    "fr": "Groupe japonais : voitures, motos, camions et hélicoptères.",
    "en": "Japanese group: cars, motorcycles, trucks and helicopters."
   },
-  "wikiModels": [],
   "logoRatio": 1.563
  },
  {
@@ -564,7 +564,6 @@
    "fr": "Constructeur américain de gros SUV (gamme Patriot) et d'avions, surtout militaires.",
    "en": "American maker of large SUVs (Patriot line) and mostly military aircraft."
   },
-  "wikiModels": [],
   "logoRatio": 5.207
  },
  {
@@ -580,7 +579,6 @@
    "fr": "Constructeur britannique de petites voitures et de buggys (GTA Online).",
    "en": "British maker of small cars and buggies (GTA Online)."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -596,7 +594,6 @@
    "fr": "Constructeur américain de camions lourds et d'engins.",
    "en": "American maker of heavy trucks and machinery."
   },
-  "wikiModels": [],
   "logoRatio": 1.776
  },
  {
@@ -612,8 +609,13 @@
    "fr": "Groupe japonais : motos, quads, bateaux et aéronefs.",
    "en": "Japanese group: motorcycles, quads, boats and aircraft."
   },
-  "wikiModels": [],
-  "logoRatio": 3.125
+  "logoRatio": 3.125,
+  "related": [
+   "buzzard2",
+   "buzzard",
+   "caddy",
+   "caddy2"
+  ]
  },
  {
   "slug": "obey",
@@ -628,7 +630,6 @@
    "fr": "Constructeur allemand de berlines et SUV haut de gamme.",
    "en": "German maker of premium sedans and SUVs."
   },
-  "wikiModels": [],
   "logoRatio": 1.712
  },
  {
@@ -644,7 +645,6 @@
    "fr": "Constructeur britannique de coupés sportifs et de supersportives.",
    "en": "British maker of sport coupes and supercars."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -660,7 +660,6 @@
    "fr": "Constructeur suédois de supersportives et d'hypercars. Nom affiché en jeu : Overflod.",
    "en": "Swedish maker of supercars and hypercars. Shown in game as Overflod."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -670,26 +669,18 @@
   "make": "",
   "games": "GTA V, GTA Online",
   "inspiration": "BMC Switzerland",
-  "logo": "",
-  "logoFile": "",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/aa/PEDCycles-GTAV-Logo.png/revision/latest?cb=20240705071258",
+  "logoFile": "PEDCycles-GTAV-Logo.png",
   "desc": {
-   "fr": "Fabricant de vélos (marque beta selon le wiki, citée dans les données des courses).",
-   "en": "Bicycle maker (a beta brand according to the wiki, named in the race data)."
+   "fr": "Marque de vélos, sans doute calquée sur BMC Switzerland. Elle n'apparaît jamais à l'écran : son logo existe dans les fichiers de textures et sur le site Pedal and Metal Cycles, et des scripts de course de la fuite de 2023 lui attribuent le BMX, le Cruiser et le Scorcher.",
+   "en": "Bicycle brand, probably modelled on BMC Switzerland. It never appears on screen: its logo can be found on the Pedal and Metal Cycles website and inside the game textures, and race scripts from the 2023 leak give it the BMX, Cruiser and Scorcher."
   },
-  "wikiModels": [
-   {
-    "label": "BMX",
-    "spawn": "bmx"
-   },
-   {
-    "label": "Cruiser",
-    "spawn": "cruiser"
-   },
-   {
-    "label": "Scorcher",
-    "spawn": "scorcher"
-   }
-  ]
+  "related": [
+   "bmx",
+   "cruiser",
+   "scorcher"
+  ],
+  "logoRatio": 3.2
  },
  {
   "slug": "pegassi",
@@ -704,7 +695,6 @@
    "fr": "Constructeur italien de sportives, supersportives et motos.",
    "en": "Italian maker of sports cars, supercars and motorcycles."
   },
-  "wikiModels": [],
   "logoRatio": 0.793
  },
  {
@@ -720,7 +710,6 @@
    "fr": "Constructeur français, connu pour une petite voiture électrique (GTA Online).",
    "en": "French maker, known for a small electric car (GTA Online)."
   },
-  "wikiModels": [],
   "logoRatio": 1.57
  },
  {
@@ -736,7 +725,6 @@
    "fr": "Constructeur allemand de coupés sportifs (gamme Comet) et de SUV.",
    "en": "German maker of sport coupes (Comet line) and SUVs."
   },
-  "wikiModels": [],
   "logoRatio": 0.935
  },
  {
@@ -752,7 +740,6 @@
    "fr": "Constructeur italien de motos et de scooters.",
    "en": "Italian maker of motorcycles and scooters."
   },
-  "wikiModels": [],
   "logoRatio": 5.685
  },
  {
@@ -768,7 +755,6 @@
    "fr": "Constructeur britannique de supersportives orientées circuit.",
    "en": "British maker of track-focused supercars."
   },
-  "wikiModels": [],
   "logoRatio": 1.592
  },
  {
@@ -784,7 +770,6 @@
    "fr": "Constructeur russe : voitures bon marché, véhicules spéciaux, sous-marin militaire (GTA Online).",
    "en": "Russian maker: cheap cars, special vehicles, a military submarine (GTA Online)."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -800,7 +785,6 @@
    "fr": "Constructeur américain de véhicules de milieu de gamme.",
    "en": "American maker of mid-range vehicles."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -816,7 +800,6 @@
    "fr": "Groupe japonais : motos sportives et engins nautiques.",
    "en": "Japanese group: sport bikes and watercraft."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -832,7 +815,6 @@
    "fr": "Fabricant de jet-skis (gamme Seashark).",
    "en": "Jet ski maker (Seashark line)."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -848,7 +830,6 @@
    "fr": "Fabricant américain de tracteurs.",
    "en": "American tractor maker."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -858,22 +839,18 @@
   "make": "",
   "games": "GTA IV, The Lost and Damned, The Ballad of Gay Tony, GTA V, GTA Online",
   "inspiration": "American IronHorse",
-  "logo": "",
-  "logoFile": "",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/a/a6/SteelHorse-GTAO-Logo.png/revision/latest?cb=20200418162853",
+  "logoFile": "SteelHorse-GTAO-Logo.png",
   "desc": {
-   "fr": "Fabricant américain de motos chopper ; aucun logo visible sur ses modèles selon le wiki.",
-   "en": "American chopper maker; no logo is visible on its models according to the wiki."
+   "fr": "Marque de motos calquée sur American IronHorse, fabricant américain de choppers disparu ; « steel horse » est un vieil argot pour désigner une moto. Dans GTA V, aucune moto ne porte son logo. Le nom se voit sur un manuel et une affiche de la Hexer au Beeker's Garage de Paleto Bay, sur des casques de course, sur une veste d'écurie de course et, dans GTA Online, sur une pièce de cache de courroie des deux motos Zombie.",
+   "en": "Motorcycle brand modelled on the defunct US chopper maker American IronHorse; \"steel horse\" is old slang for a motorbike. In GTA V no bike wears its badge. The name shows up on a Hexer owner manual and a poster at Beeker's Garage in Paleto Bay, on racing helmets, on a racing team jacket, and in GTA Online on a belt cover part for the two Zombie bikes."
   },
-  "wikiModels": [
-   {
-    "label": "Hexer",
-    "spawn": "hexer"
-   },
-   {
-    "label": "Zombie",
-    "spawn": "zombiea"
-   }
-  ]
+  "related": [
+   "hexer",
+   "zombiea",
+   "zombieb"
+  ],
+  "logoRatio": 1.572
  },
  {
   "slug": "toundra",
@@ -888,7 +865,6 @@
    "fr": "Constructeur français de coupés sportifs (GTA Online).",
    "en": "French maker of sport coupes (GTA Online)."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -904,7 +880,6 @@
    "fr": "Constructeur français de supersportives de luxe.",
    "en": "French maker of luxury supercars."
   },
-  "wikiModels": [],
   "logoRatio": 1.803
  },
  {
@@ -920,7 +895,6 @@
    "fr": "Constructeur allemand de berlines, SUV et coupés sportifs haut de gamme. Nom affiché en jeu : Ubermacht.",
    "en": "German maker of premium sedans, SUVs and sport coupes. Shown in game as Ubermacht."
   },
-  "wikiModels": [],
   "logoRatio": 0.855
  },
  {
@@ -936,8 +910,13 @@
    "fr": "Constructeur américain généraliste : voitures, pick-up, vans, camions, véhicules de service.",
    "en": "American mass-market maker: cars, pickups, vans, trucks, service vehicles."
   },
-  "wikiModels": [],
-  "logoRatio": 1.848
+  "logoRatio": 1.848,
+  "related": [
+   "scrap",
+   "sheriff",
+   "taxi",
+   "utillitruck3"
+  ]
  },
  {
   "slug": "vomfeuer",
@@ -952,7 +931,6 @@
    "fr": "Fabricant d'armes autrichien ; n'apparaît comme marque que sur une remorque militaire dans les données.",
    "en": "Austrian arms maker; appears as a vehicle brand only on a military trailer in the game data."
   },
-  "wikiModels": [],
   "logoRatio": 3.872
  },
  {
@@ -968,7 +946,6 @@
    "fr": "Constructeur suédois de voitures familiales (berlines, breaks).",
    "en": "Swedish maker of family cars (sedans, wagons)."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -978,13 +955,13 @@
   "make": "Vysser",
   "games": "GTA Online",
   "inspiration": "Spyker",
-  "logo": "",
-  "logoFile": "",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/8/89/Vysser-GTAO-BadgeLogo.png/revision/latest?cb=20190723160633",
+  "logoFile": "Vysser-GTAO-BadgeLogo.png",
   "desc": {
    "fr": "Constructeur néerlandais, un coupé sportif (GTA Online).",
    "en": "Dutch maker, one sport coupe (GTA Online)."
   },
-  "wikiModels": []
+  "logoRatio": 1.974
  },
  {
   "slug": "weeny",
@@ -999,7 +976,6 @@
    "fr": "Constructeur britannique de petites citadines (gamme Issi).",
    "en": "British maker of small city cars (Issi line)."
   },
-  "wikiModels": [],
   "logoRatio": 1.827
  },
  {
@@ -1009,13 +985,24 @@
   "make": "Western Company",
   "games": "GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI",
   "inspiration": "Boeing, Sikorsky",
-  "logo": "",
+  "logo": "https://static.wikia.nocookie.net/gtawiki/images/6/68/WesternCompany-GTAO-Logo.png/revision/latest?cb=20200418183423",
   "logoFile": "WesternCompany-GTAO-Logo.png",
   "desc": {
    "fr": "Constructeur aéronautique américain : avions et hélicoptères militaires, de police et utilitaires.",
    "en": "American aircraft maker: military, police and utility planes and helicopters."
   },
-  "wikiModels": []
+  "related": [
+   "annihilator",
+   "cuban800",
+   "duster",
+   "stunt",
+   "annihilator2",
+   "cargobob",
+   "cargobob2",
+   "cargobob3",
+   "cargobob4"
+  ],
+  "logoRatio": 4.891
  },
  {
   "slug": "western",
@@ -1030,8 +1017,10 @@
    "fr": "Branche moto de Western Company : choppers, cruisers et motos de route.",
    "en": "Motorcycle branch of Western Company: choppers, cruisers and road bikes."
   },
-  "wikiModels": [],
-  "logoRatio": 1.39
+  "logoRatio": 1.39,
+  "related": [
+   "policeb"
+  ]
  },
  {
   "slug": "willard",
@@ -1046,7 +1035,6 @@
    "fr": "Constructeur américain de berlines et coupés de luxe.",
    "en": "American maker of luxury sedans and coupes."
   },
-  "wikiModels": [],
   "logoRatio": 1
  },
  {
@@ -1062,7 +1050,6 @@
    "fr": "Constructeur américain : camping-cars (gamme Journey) et break.",
    "en": "American maker: motorhomes (Journey line) and a station wagon."
   },
-  "wikiModels": [],
   "logoRatio": 1
  }
 ]

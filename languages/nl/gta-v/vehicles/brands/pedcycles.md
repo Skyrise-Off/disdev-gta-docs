@@ -12,24 +12,33 @@ generated: true
 
 # PED Cycles
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/aa/PEDCycles-GTAV-Logo.png/revision/latest?cb=20240705071258" alt="Logo PED Cycles" style="--logo-w: 71%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:PEDCycles-GTAV-Logo.png) (Rockstar Games)</small>
 
-Fietsfabrikant (een betamerk volgens de wiki, genoemd in de racegegevens).
+Fietsmerk, waarschijnlijk naar het voorbeeld van BMC Switzerland. Het is nooit in beeld: het logo zit in de textuurbestanden en op de website van Pedal and Metal Cycles, en racescripts uit het lek van 2023 kennen het de BMX, Cruiser en Scorcher toe.
 
 <dl class="dd-facts">
 <div><dt>Games (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Echte inspiratie (wiki)</dt><dd><span class="vval">BMC Switzerland</span></dd></div>
 <div><dt>Naam in de gamegegevens</dt><dd><span class="vval">— (geen model draagt dit embleem)</span></dd></div>
-<div><dt>Voertuigtypes</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Logo (bestandspagina op de wiki)</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Voertuigtypes</dt><dd><span class="vval">fietsen</span></dd></div>
+<div><dt>Logo (bestandspagina op de wiki)</dt><dd><span class="vval"><code>PEDCycles-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
-## Modellen
+## Voertuigen die de GTA Wiki toeschrijft
 
+Deze voertuigen hebben in de gamegegevens een ander embleem, of geen. De GTA Wiki schrijft ze voor GTA V en GTA Online aan dit merk toe.
 
+Afbeeldingen: [FiveM-documentatie](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/bmx.webp" alt="BMX" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../catalogue/cycles.html#bmx" title="BMX">BMX</a><span class="vsub vsub--none">Geen merk</span><dl class="vfields"><div><dt>Model</dt><dd title="bmx"><code>bmx</code><button type="button" class="vcopy" data-copy="bmx" data-done="Gekopieerd" aria-label="Kopiëren bmx" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="1131912276"><code>1131912276</code><button type="button" class="vcopy" data-copy="1131912276" data-done="Gekopieerd" aria-label="Kopiëren 1131912276" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Class</dt><dd><span class="vval"><a href="../catalogue/cycles.html">Cycles</a></span></dd></div><div><dt>Kofferbak</dt><dd title="Geen (Bron: voertuigtype)"><span class="vval">Geen</span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cruiser.webp" alt="Cruiser" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../catalogue/cycles.html#cruiser" title="Cruiser">Cruiser</a><span class="vsub vsub--none">Geen merk</span><dl class="vfields"><div><dt>Model</dt><dd title="cruiser"><code>cruiser</code><button type="button" class="vcopy" data-copy="cruiser" data-done="Gekopieerd" aria-label="Kopiëren cruiser" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="448402357"><code>448402357</code><button type="button" class="vcopy" data-copy="448402357" data-done="Gekopieerd" aria-label="Kopiëren 448402357" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Class</dt><dd><span class="vval"><a href="../catalogue/cycles.html">Cycles</a></span></dd></div><div><dt>Kofferbak</dt><dd title="Geen (Bron: voertuigtype)"><span class="vval">Geen</span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/scorcher.webp" alt="Scorcher" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../catalogue/cycles.html#scorcher" title="Scorcher">Scorcher</a><span class="vsub vsub--none">Geen merk</span><dl class="vfields"><div><dt>Model</dt><dd title="scorcher"><code>scorcher</code><button type="button" class="vcopy" data-copy="scorcher" data-done="Gekopieerd" aria-label="Kopiëren scorcher" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="4108429845"><code>4108429845</code><button type="button" class="vcopy" data-copy="4108429845" data-done="Gekopieerd" aria-label="Kopiëren 4108429845" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Class</dt><dd><span class="vval"><a href="../catalogue/cycles.html">Cycles</a></span></dd></div><div><dt>Kofferbak</dt><dd title="Geen (Bron: voertuigtype)"><span class="vval">Geen</span></dd></div></dl></div></div>
+</div>
 
 ## Opmerkingen
 
-- Geen model draagt dit embleem in de gamegegevens. De wiki koppelt het aan: [BMX](../catalogue/cycles.md#bmx), [Cruiser](../catalogue/cycles.md#cruiser), [Scorcher](../catalogue/cycles.md#scorcher) ([categorie](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_PED_Cycles)).
 - Een betamerk volgens de lijstpagina van de wiki.
 - Bronnen: GTA Wiki ([PED Cycles](https://gta.fandom.com/wiki/PED_Cycles)). Geraadpleegd op 2026-12-12.

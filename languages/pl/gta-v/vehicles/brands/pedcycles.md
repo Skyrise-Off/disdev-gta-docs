@@ -12,24 +12,33 @@ generated: true
 
 # PED Cycles
 
+<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/aa/PEDCycles-GTAV-Logo.png/revision/latest?cb=20240705071258" alt="Logo PED Cycles" style="--logo-w: 71%" loading="lazy" decoding="async"></span>
 
+<small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:PEDCycles-GTAV-Logo.png) (Rockstar Games)</small>
 
-Producent rowerów (marka z wersji beta według wiki, wymieniona w danych wyścigów).
+Marka rowerów, prawdopodobnie wzorowana na BMC Switzerland. Nigdy nie pojawia się na ekranie: jej logo jest w plikach tekstur i na stronie Pedal and Metal Cycles, a skrypty wyścigów z wycieku z 2023 roku przypisują jej BMX, Cruiser i Scorcher.
 
 <dl class="dd-facts">
 <div><dt>Gry (wiki)</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Inspiracja z prawdziwego świata (wiki)</dt><dd><span class="vval">BMC Switzerland</span></dd></div>
 <div><dt>Nazwa w danych gry</dt><dd><span class="vval">— (żaden model nie nosi tego znaczka)</span></dd></div>
-<div><dt>Typy pojazdów</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Logo (strona pliku na wiki)</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Typy pojazdów</dt><dd><span class="vval">rowery</span></dd></div>
+<div><dt>Logo (strona pliku na wiki)</dt><dd><span class="vval"><code>PEDCycles-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
-## Modele
+## Pojazdy przypisane przez GTA Wiki
 
+W danych gry te pojazdy mają inny znaczek albo żaden. GTA Wiki przypisuje je tej marce w GTA V i GTA Online.
 
+Obrazy: [dokumentacja FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).
+
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/bmx.webp" alt="BMX" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../catalogue/cycles.html#bmx" title="BMX">BMX</a><span class="vsub vsub--none">Bez marki</span><dl class="vfields"><div><dt>Model</dt><dd title="bmx"><code>bmx</code><button type="button" class="vcopy" data-copy="bmx" data-done="Skopiowano" aria-label="Kopiuj bmx" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="1131912276"><code>1131912276</code><button type="button" class="vcopy" data-copy="1131912276" data-done="Skopiowano" aria-label="Kopiuj 1131912276" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Class</dt><dd><span class="vval"><a href="../catalogue/cycles.html">Cycles</a></span></dd></div><div><dt>Bagażnik</dt><dd title="Brak (Źródło: typ pojazdu)"><span class="vval">Brak</span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/cruiser.webp" alt="Cruiser" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../catalogue/cycles.html#cruiser" title="Cruiser">Cruiser</a><span class="vsub vsub--none">Bez marki</span><dl class="vfields"><div><dt>Model</dt><dd title="cruiser"><code>cruiser</code><button type="button" class="vcopy" data-copy="cruiser" data-done="Skopiowano" aria-label="Kopiuj cruiser" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="448402357"><code>448402357</code><button type="button" class="vcopy" data-copy="448402357" data-done="Skopiowano" aria-label="Kopiuj 448402357" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Class</dt><dd><span class="vval"><a href="../catalogue/cycles.html">Cycles</a></span></dd></div><div><dt>Bagażnik</dt><dd title="Brak (Źródło: typ pojazdu)"><span class="vval">Brak</span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/scorcher.webp" alt="Scorcher" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../catalogue/cycles.html#scorcher" title="Scorcher">Scorcher</a><span class="vsub vsub--none">Bez marki</span><dl class="vfields"><div><dt>Model</dt><dd title="scorcher"><code>scorcher</code><button type="button" class="vcopy" data-copy="scorcher" data-done="Skopiowano" aria-label="Kopiuj scorcher" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="4108429845"><code>4108429845</code><button type="button" class="vcopy" data-copy="4108429845" data-done="Skopiowano" aria-label="Kopiuj 4108429845" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Class</dt><dd><span class="vval"><a href="../catalogue/cycles.html">Cycles</a></span></dd></div><div><dt>Bagażnik</dt><dd title="Brak (Źródło: typ pojazdu)"><span class="vval">Brak</span></dd></div></dl></div></div>
+</div>
 
 ## Uwagi
 
-- Żaden model nie nosi tego znaczka w danych gry. Wiki łączy markę z: [BMX](../catalogue/cycles.md#bmx), [Cruiser](../catalogue/cycles.md#cruiser), [Scorcher](../catalogue/cycles.md#scorcher) ([kategoria](https://gta.fandom.com/wiki/Category:Vehicles_manufactured_by_PED_Cycles)).
 - Marka z wersji beta według strony z listą na wiki.
 - Źródła: GTA Wiki ([PED Cycles](https://gta.fandom.com/wiki/PED_Cycles)). Sprawdzono 2026-12-12.
