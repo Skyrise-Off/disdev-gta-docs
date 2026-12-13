@@ -110,7 +110,7 @@ disdev-gta-docs/
 ├── _includes/                  cards.html (card grid), language switcher, per-language navigation, theme overrides
 ├── _sass/                      custom/custom.scss (cards, logos, lightbox…), color_schemes/ (purple accent per theme)
 ├── assets/js/                  gtadocs.js (copy, theme, lightbox, prefetch), search-<lang>.json, theme script override
-├── assets/images/              cards/ (AI illustrations, CC0), brand/ (site logo), icons.svg (Tabler, MIT)
+├── assets/images/              cards/ (AI illustrations, CC0), placeholders/ (AI icons for entries without a picture, CC0), brand/ (site logo), icons.svg (Tabler, MIT)
 ├── tools/
 │   ├── build/build.js          entry point: runs every section for every language
 │   ├── build/lib/              data.js (facts, constants, indexes), html.js (cards, logos), icons.js, writer.js (pages, search)
@@ -155,6 +155,7 @@ disdev-gta-docs/
 | Vehicle and weapon pictures | FiveM documentation (Cfx.re / Rockstar Games) | © Rockstar Games, linked from the source |
 | Brand logos, GTA V logo, heist pictures | GTA Wiki (Fandom), file pages linked on each page | © Rockstar Games, linked from the source |
 | Category illustrations | Generated with AI (ChatGPT) for this project | CC0 1.0, not Rockstar artwork |
+| Placeholder icons (entries without a picture) | Generated with AI (ChatGPT) for this project | CC0 1.0 |
 | Interface icons | [Tabler Icons](https://tabler.io/icons) | MIT, see [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md) |
 | GitHub and Discord glyphs | [Simple Icons](https://simpleicons.org) | Trademarks of their owners, used per their brand guidelines |
 | Badges | [shields.io](https://shields.io) (no cookies), visitor counter [hits.sh](https://hits.sh) in this README only | |

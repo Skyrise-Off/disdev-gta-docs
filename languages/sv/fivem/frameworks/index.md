@@ -27,7 +27,7 @@ cards:
     text: "ox_core"
   - title: "Jämförelse av ramverk"
     url: "/sv/fivem/frameworks/comparison.html"
-    emoji: "⇄"
+    placeholder: "compare"
     text: "Samma uppgift skriven för varje ramverk"
 permalink: "/sv/fivem/frameworks/"
 icon: "layout-grid"

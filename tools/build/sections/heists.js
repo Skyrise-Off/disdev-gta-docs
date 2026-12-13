@@ -16,7 +16,7 @@ const texts = lang => {
 function buildHeists(lang, h) {
   const X = texts(lang), U = X.ui;
   const list = (items, fmt) => items.length ? items.map(fmt).join(', ') : U.none;
-  const card = x => `<div class="vcard vcard--heist" id="${x.slug}">${h.picture(x.image, x.name, '', 'cover')}<div class="vbody">${h.cardName(x.name, `${x.slug}.html`)}<span class="vsub vsub--none">${h.esc(x.game)}</span><dl class="vfields vfields--wide">${[
+  const card = x => `<div class="vcard vcard--heist" id="${x.slug}">${h.picture(x.image, x.name, '', 'cover', 'mission')}<div class="vbody">${h.cardName(x.name, `${x.slug}.html`)}<span class="vsub vsub--none">${h.esc(x.game)}</span><dl class="vfields vfields--wide">${[
     h.row(U.update, h.esc(x.update), x.update),
     h.row(U.year, String(x.year)),
     h.row(U.setups, String(x.setups.length)),

@@ -45,10 +45,10 @@ module.exports = function buildCompanies(lang, s) {
       i.parody ? row(Z.parody, esc(i.parody), i.parody) : '',
       i.ticker ? row(Z.ticker, `<code>${esc(tickerText(i))}</code>`) : '',
     ];
-    return `<div class="vcard" id="${i.slug}">${picture(i.logo, i.name, Z.noLogo)}<div class="vbody">${cardName(i.name, url)}<span class="vsub vsub--none" title="${esc(i.type || '')}">${esc(i.type || dash)}</span><dl class="vfields">${rows.join('')}</dl></div></div>`;
+    return `<div class="vcard" id="${i.slug}">${picture(i.logo, i.name, Z.noLogo, '', 'company')}<div class="vbody">${cardName(i.name, url)}<span class="vsub vsub--none" title="${esc(i.type || '')}">${esc(i.type || dash)}</span><dl class="vfields">${rows.join('')}</dl></div></div>`;
   };
   const grid = (items, kind, base) => `<div class="vgrid">\n${items.map(i => card(i, kind, base)).join('\n')}\n</div>`;
-  const kindCard = (g, labels, dir, countText) => { const c = cover(g); return { title: labels[g.id], url: link(lang, `/gta-v/${dir}/${g.id}.html`), ...(c ? { image: c.logo, fit: 'logo', logo_w: logoWidth(c.logoRatio) } : { emoji: labels[g.id][0] }), text: countText(g.items.length) }; };
+  const kindCard = (g, labels, dir, countText) => { const c = cover(g); return { title: labels[g.id], url: link(lang, `/gta-v/${dir}/${g.id}.html`), ...(c ? { image: c.logo, fit: 'logo', logo_w: logoWidth(c.logoRatio) } : { placeholder: 'company' }), text: countText(g.items.length) }; };
   const detail = (i, kind, dir, parent, grand) => {
     const rel = related(i, '../../../');
     page(lang, `gta-v/${dir}/${i.group}/${i.slug}.md`, { title: i.name, parent, grand_parent: grand, nav_exclude: true }, `

@@ -2,6 +2,7 @@
 const fs = require('fs'), path = require('path');
 const { ROOT, DATE, LANGS } = require('./data.js');
 const { ICONS, iconForUrl } = require('./icons.js');
+const { placeholderUrl } = require('./html.js');
 
 // ---------- writing ----------
 let written = 0;
@@ -15,6 +16,8 @@ function page(lang, rel, front, body) {
   if (fs.existsSync(file) && !/^generated: true$/m.test(fs.readFileSync(file, 'utf8').split('\n---')[0])) return; // hand-written page
   if (ICONS[rel] && !front.icon) front = { ...front, icon: ICONS[rel] };
   if (front.cards) front = { ...front, cards: front.cards.map(c => c.icon || !iconForUrl(c.url) ? c : { ...c, icon: iconForUrl(c.url) }) };
+  // A card without a picture shows a placeholder icon (no-image by default): check the kind exists.
+  if (front.cards) for (const c of front.cards) if (!c.image) placeholderUrl(c.placeholder || 'no-image');
   const fm = Object.entries({ ...front, lang, generated: true }).filter(([, v]) => v !== undefined).map(([k, v]) => {
     if (k === 'cards') return 'cards:\n' + v.map(c => Object.entries(c).filter(([, x]) => x !== '' && x != null).map(([ck, cv], i) => (i ? '    ' : '  - ') + ck + ': ' + JSON.stringify(cv)).join('\n')).join('\n');
     return `${k}: ${typeof v === 'string' ? JSON.stringify(v) : v}`;

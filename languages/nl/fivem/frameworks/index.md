@@ -27,7 +27,7 @@ cards:
     text: "ox_core"
   - title: "Frameworks vergeleken"
     url: "/nl/fivem/frameworks/comparison.html"
-    emoji: "⇄"
+    placeholder: "compare"
     text: "Dezelfde taak voor elk framework"
 permalink: "/nl/fivem/frameworks/"
 icon: "layout-grid"

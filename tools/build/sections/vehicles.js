@@ -71,7 +71,7 @@ ${t.catalogue.sources}${wikiPictures(list, t)} ${sourcesLine(t)}
   const brandCards = brands.map(b => {
     const list = vehicles.filter(v => v.make === b.make && b.make);
     const all = list.concat(vehicles.filter(v => (b.related || []).includes(v.spawn)));
-    return { title: b.name, url: link(lang, `/gta-v/vehicles/brands/${b.slug}.html`), ...(b.logo ? { image: b.logo, fit: 'logo', logo_w: logoWidth(b.logoRatio) } : { emoji: b.name[0] }), text: kinds(all).map(k => t.kinds[k]).join(', ') || t.words.noModel, badge: list.length ? n('model', list.length) : '' };
+    return { title: b.name, url: link(lang, `/gta-v/vehicles/brands/${b.slug}.html`), ...(b.logo ? { image: b.logo, fit: 'logo', logo_w: logoWidth(b.logoRatio) } : { placeholder: 'brand' }), text: kinds(all).map(k => t.kinds[k]).join(', ') || t.words.noModel, badge: list.length ? n('model', list.length) : '' };
   });
   const B = t.brands;
   const pick = v => typeof v === 'object' ? (v[lang] || (t.otherText || {})[v.en] || v.en) : v;

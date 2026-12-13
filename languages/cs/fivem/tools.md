@@ -17,7 +17,7 @@ Weby a programy k hledání názvů modelů, úpravám mapy, čtení herních so
 ## Vyhledávací weby
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic vnopic">P</span><div class="vbody"><a class="vname" href="https://forge.plebmasters.de/" title="Plebmasters Forge">Plebmasters Forge</a><p class="vdesc">Search the game's peds, objects (props), vehicles and clothing with pictures, model names and hashes.</p><dl class="vfields"><div><dt>Odkaz</dt><dd><span class="vval"><a href="https://forge.plebmasters.de/" rel="noopener">forge.plebmasters.de</a></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic vnopic"><img src="{{ '/assets/images/placeholders/tool.webp' | relative_url }}" alt="" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="https://forge.plebmasters.de/" title="Plebmasters Forge">Plebmasters Forge</a><p class="vdesc">Search the game's peds, objects (props), vehicles and clothing with pictures, model names and hashes.</p><dl class="vfields"><div><dt>Odkaz</dt><dd><span class="vval"><a href="https://forge.plebmasters.de/" rel="noopener">forge.plebmasters.de</a></span></dd></div></dl></div></div>
 </div>
 
 ## Příručky
@@ -32,7 +32,7 @@ Weby a programy k hledání názvů modelů, úpravám mapy, čtení herních so
 
 <div class="vgrid">
 <div class="vcard"><span class="vpic vpic--avatar"><img src="https://github.com/dexyfex.png?size=160" alt="CodeWalker" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="https://github.com/dexyfex/CodeWalker" title="CodeWalker">CodeWalker</a><p class="vdesc">3D map viewer and editor for GTA V: browse the world, edit maps (YMAP, YTYP), explore the game archives (RPF Explorer). Windows. Licence: see the notice in its repository.</p><dl class="vfields"><div><dt>Odkaz</dt><dd><span class="vval"><a href="https://github.com/dexyfex/CodeWalker" rel="noopener">github.com/dexyfex/CodeWalker</a></span></dd></div></dl></div></div>
-<div class="vcard"><span class="vpic vnopic">O</span><div class="vbody"><a class="vname" href="https://openiv.com/" title="OpenIV">OpenIV</a><p class="vdesc">Archive tool for GTA games: open and extract RPF files, view models and textures. Freeware, closed source: read its terms before use.</p><dl class="vfields"><div><dt>Odkaz</dt><dd><span class="vval"><a href="https://openiv.com/" rel="noopener">openiv.com</a></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic vnopic"><img src="{{ '/assets/images/placeholders/tool.webp' | relative_url }}" alt="" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="https://openiv.com/" title="OpenIV">OpenIV</a><p class="vdesc">Archive tool for GTA games: open and extract RPF files, view models and textures. Freeware, closed source: read its terms before use.</p><dl class="vfields"><div><dt>Odkaz</dt><dd><span class="vval"><a href="https://openiv.com/" rel="noopener">openiv.com</a></span></dd></div></dl></div></div>
 </div>
 
 ## Serverové nástroje

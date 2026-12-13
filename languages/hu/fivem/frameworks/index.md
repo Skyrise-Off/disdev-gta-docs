@@ -27,7 +27,7 @@ cards:
     text: "ox_core"
   - title: "Keretrendszerek összehasonlítása"
     url: "/hu/fivem/frameworks/comparison.html"
-    emoji: "⇄"
+    placeholder: "compare"
     text: "Ugyanaz a feladat minden keretrendszerre megírva"
 permalink: "/hu/fivem/frameworks/"
 icon: "layout-grid"

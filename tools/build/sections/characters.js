@@ -45,7 +45,7 @@ ${C.pedsIntro(peds.length)}
 ${C.sources}
 `);
   GROUPS.forEach(([g], i) => {
-    const cards = list(g).map(p => `<div class="vcard" id="${p.model}">${picture(p.image ? FIVEM_PED(p.model) : p.imageUrl, p.model, t.words.noImage)}<div class="vbody">${cardName(p.name || p.model)}${p.name ? subtitle(p.model) : ''}<dl class="vfields">${codeRow('Model', p.model, L)}${codeRow('Hash', String(p.hash), L)}${row(C.type, `<code>${esc(p.type)}</code>`, p.type)}${row(C.dlc, `<code>${esc(p.dlc)}</code>`, p.dlc)}</dl></div></div>`);
+    const cards = list(g).map(p => `<div class="vcard" id="${p.model}">${picture(p.image ? FIVEM_PED(p.model) : p.imageUrl, p.model, t.words.noImage, '', 'person')}<div class="vbody">${cardName(p.name || p.model)}${p.name ? subtitle(p.model) : ''}<dl class="vfields">${codeRow('Model', p.model, L)}${codeRow('Hash', String(p.hash), L)}${row(C.type, `<code>${esc(p.type)}</code>`, p.type)}${row(C.dlc, `<code>${esc(p.dlc)}</code>`, p.dlc)}</dl></div></div>`);
     page(lang, `gta-v/characters/${g}.md`, { title: C.groups[g], parent: X.characters, grand_parent: T.gtav, nav_order: i + 1, nav_exclude: true }, `
 # ${C.groups[g]}
 

@@ -27,7 +27,7 @@ cards:
     text: "ox_core"
   - title: "Sammenligning af frameworks"
     url: "/da/fivem/frameworks/comparison.html"
-    emoji: "⇄"
+    placeholder: "compare"
     text: "Den samme opgave skrevet til hvert framework"
 permalink: "/da/fivem/frameworks/"
 icon: "layout-grid"

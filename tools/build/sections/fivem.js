@@ -274,7 +274,7 @@ ${sections}${enNote}
   const callouts = md => md.replace(/^!(tip|warning|note) (.+)$/gm, (m, k, text) => `{: .${k} }\n**${TX.labels[k]}${colon}** ${text}`);
   function buildTutorials() {
     page(lang, 'fivem/tutorials/index.md', { title: TX.title, parent: T.fivem, nav_order: 2, has_children: true, has_toc: false,
-      cards: TUTORIALS.map(slug => ({ title: TX.pages[slug][0], url: link(lang, `/fivem/tutorials/${slug}.html`), emoji: String(TUTORIALS.indexOf(slug) + 1), text: TX.pages[slug][1] })) }, `
+      cards: TUTORIALS.map(slug => ({ title: TX.pages[slug][0], url: link(lang, `/fivem/tutorials/${slug}.html`), placeholder: 'tutorial', number: String(TUTORIALS.indexOf(slug) + 1), text: TX.pages[slug][1] })) }, `
 # ${TX.title}
 
 ${TX.intro}
@@ -297,12 +297,12 @@ ${callouts(text.trim())}${enNote}
 
   // ---------- landing ----------
   page(lang, 'fivem/index.md', { title: T.fivem, nav_order: 3, has_children: true, has_toc: false, cards: [
-    { title: T.basics, url: link(lang, '/fivem/basics/'), emoji: '{ }', text: X.cards.basics },
-    { title: TX.title, url: link(lang, '/fivem/tutorials/'), emoji: '1·2·3', text: TX.card, badge: String(TUTORIALS.length) },
-    { title: T.frameworks, url: link(lang, '/fivem/frameworks/'), emoji: 'FW', text: X.cards.frameworks, badge: String(F.frameworks.length) },
-    { title: T.libraries, url: link(lang, '/fivem/libraries.html'), emoji: 'lib', text: X.cards.libraries, badge: String(F.libraries.length) },
-    { title: T.resources, url: link(lang, '/fivem/resources.html'), emoji: 'ox', text: X.cards.resources, badge: String(F.resources.length) },
-    { title: T.tools, url: link(lang, '/fivem/tools.html'), emoji: '⚒', text: X.cards.tools, badge: String(F.tools.length) },
+    { title: T.basics, url: link(lang, '/fivem/basics/'), placeholder: 'basics', text: X.cards.basics },
+    { title: TX.title, url: link(lang, '/fivem/tutorials/'), placeholder: 'tutorial', text: TX.card, badge: String(TUTORIALS.length) },
+    { title: T.frameworks, url: link(lang, '/fivem/frameworks/'), placeholder: 'framework', text: X.cards.frameworks, badge: String(F.frameworks.length) },
+    { title: T.libraries, url: link(lang, '/fivem/libraries.html'), placeholder: 'library', text: X.cards.libraries, badge: String(F.libraries.length) },
+    { title: T.resources, url: link(lang, '/fivem/resources.html'), placeholder: 'resource', text: X.cards.resources, badge: String(F.resources.length) },
+    { title: T.tools, url: link(lang, '/fivem/tools.html'), placeholder: 'tool', text: X.cards.tools, badge: String(F.tools.length) },
   ] }, `
 # ${T.fivem}
 
@@ -313,7 +313,7 @@ ${X.intro}
 
   // ---------- basics ----------
   page(lang, 'fivem/basics/index.md', { title: T.basics, parent: T.fivem, nav_order: 1, has_children: true, has_toc: false,
-    cards: BASICS.map(k => ({ title: pageTitle(k), url: link(lang, `/fivem/basics/${BASIC_FILE[k]}.html`), emoji: k === 'manifest' ? 'fx' : pageTitle(k).slice(0, 2) })) }, `
+    cards: BASICS.map(k => ({ title: pageTitle(k), url: link(lang, `/fivem/basics/${BASIC_FILE[k]}.html`), placeholder: 'basics' })) }, `
 # ${T.basics}
 
 ${X.basicsIntro}
@@ -386,7 +386,7 @@ ${P.escrowExample}
   // ---------- frameworks ----------
   const fwCard = f => ({ title: f.name, url: link(lang, `/fivem/frameworks/${f.slug}.html`), image: f.avatar, fit: 'contain', text: f.resource });
   page(lang, 'fivem/frameworks/index.md', { title: T.frameworks, parent: T.fivem, nav_order: 3, has_children: true, has_toc: false,
-    cards: [...F.frameworks.map(fwCard), { title: T.compare, url: link(lang, '/fivem/frameworks/comparison.html'), emoji: '⇄', text: X.cards.compare }] }, `
+    cards: [...F.frameworks.map(fwCard), { title: T.compare, url: link(lang, '/fivem/frameworks/comparison.html'), placeholder: 'compare', text: X.cards.compare }] }, `
 # ${T.frameworks}
 
 ${X.frameworksIntro}
@@ -471,7 +471,7 @@ ${keys.map(k => `| ${X.api[k]} | ${F.frameworks.map(f => `<code>${esc(f.api[k])}
 ${items.filter(x => x.group === g).map(card).join('\n')}
 </div>`).join('\n\n');
   };
-  const libCard = x => `<div class="vcard" id="${x.name.toLowerCase()}">${picture(`https://github.com/${x.owner}.png?size=160`, x.name, '', 'avatar')}<div class="vbody">${cardName(x.name, x.repo)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.licence, x.licence)}${row(X.lab.version, esc(x.version))}${row(X.lab.docs, ext(x.docs, X.lab.open))}<div><dt>${X.lab.usage}</dt><dd title="${esc(x.usage)}"><code>${esc(x.usage)}</code>${copyBtn(x.usage, L)}</dd></div></dl></div></div>`;
+  const libCard = x => `<div class="vcard" id="${x.name.toLowerCase()}">${picture(`https://github.com/${x.owner}.png?size=160`, x.name, '', 'avatar', 'library')}<div class="vbody">${cardName(x.name, x.repo)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.licence, x.licence)}${row(X.lab.version, esc(x.version))}${row(X.lab.docs, ext(x.docs, X.lab.open))}<div><dt>${X.lab.usage}</dt><dd title="${esc(x.usage)}"><code>${esc(x.usage)}</code>${copyBtn(x.usage, L)}</dd></div></dl></div></div>`;
   page(lang, 'fivem/libraries.md', { title: T.libraries, parent: T.fivem, nav_order: 4 }, `
 # ${T.libraries}
 
@@ -490,7 +490,7 @@ ${grid(F.resources, libCard, true)}${enNote}
 
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: GitHub, coxdocs.dev.</small>
 `);
-  const toolCard = x => `<div class="vcard">${picture(x.owner ? `https://github.com/${x.owner}.png?size=160` : '', x.name, x.name.slice(0, 1), 'avatar')}<div class="vbody">${cardName(x.name, x.url)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.link, ext(x.url))}</dl></div></div>`;
+  const toolCard = x => `<div class="vcard">${picture(x.owner ? `https://github.com/${x.owner}.png?size=160` : '', x.name, '', 'avatar', 'tool')}<div class="vbody">${cardName(x.name, x.url)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.link, ext(x.url))}</dl></div></div>`;
   page(lang, 'fivem/tools.md', { title: T.tools, parent: T.fivem, nav_order: 6 }, `
 # ${T.tools}
 

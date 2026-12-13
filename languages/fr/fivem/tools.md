@@ -17,7 +17,7 @@ Les sites et programmes pour trouver les noms de modèles, modifier la carte, li
 ## Sites de recherche
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic vnopic">P</span><div class="vbody"><a class="vname" href="https://forge.plebmasters.de/" title="Plebmasters Forge">Plebmasters Forge</a><p class="vdesc">Recherche dans les peds, objets (props), véhicules et vêtements du jeu, avec images, noms de modèles et hash.</p><dl class="vfields"><div><dt>Lien</dt><dd><span class="vval"><a href="https://forge.plebmasters.de/" rel="noopener">forge.plebmasters.de</a></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic vnopic"><img src="{{ '/assets/images/placeholders/tool.webp' | relative_url }}" alt="" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="https://forge.plebmasters.de/" title="Plebmasters Forge">Plebmasters Forge</a><p class="vdesc">Recherche dans les peds, objets (props), véhicules et vêtements du jeu, avec images, noms de modèles et hash.</p><dl class="vfields"><div><dt>Lien</dt><dd><span class="vval"><a href="https://forge.plebmasters.de/" rel="noopener">forge.plebmasters.de</a></span></dd></div></dl></div></div>
 </div>
 
 ## Références
@@ -32,7 +32,7 @@ Les sites et programmes pour trouver les noms de modèles, modifier la carte, li
 
 <div class="vgrid">
 <div class="vcard"><span class="vpic vpic--avatar"><img src="https://github.com/dexyfex.png?size=160" alt="CodeWalker" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="https://github.com/dexyfex/CodeWalker" title="CodeWalker">CodeWalker</a><p class="vdesc">Visionneuse et éditeur 3D de la carte de GTA V : parcourir le monde, modifier les cartes (YMAP, YTYP), explorer les archives du jeu (RPF Explorer). Windows. Licence : voir la notice de son dépôt.</p><dl class="vfields"><div><dt>Lien</dt><dd><span class="vval"><a href="https://github.com/dexyfex/CodeWalker" rel="noopener">github.com/dexyfex/CodeWalker</a></span></dd></div></dl></div></div>
-<div class="vcard"><span class="vpic vnopic">O</span><div class="vbody"><a class="vname" href="https://openiv.com/" title="OpenIV">OpenIV</a><p class="vdesc">Outil d'archives des jeux GTA : ouvrir et extraire les fichiers RPF, voir modèles et textures. Gratuit, code fermé : lisez ses conditions avant usage.</p><dl class="vfields"><div><dt>Lien</dt><dd><span class="vval"><a href="https://openiv.com/" rel="noopener">openiv.com</a></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic vnopic"><img src="{{ '/assets/images/placeholders/tool.webp' | relative_url }}" alt="" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="https://openiv.com/" title="OpenIV">OpenIV</a><p class="vdesc">Outil d'archives des jeux GTA : ouvrir et extraire les fichiers RPF, voir modèles et textures. Gratuit, code fermé : lisez ses conditions avant usage.</p><dl class="vfields"><div><dt>Lien</dt><dd><span class="vval"><a href="https://openiv.com/" rel="noopener">openiv.com</a></span></dd></div></dl></div></div>
 </div>
 
 ## Outils serveur

@@ -32,7 +32,7 @@ module.exports = function buildMissions(lang, s) {
   const unlockText = m => [...(m.unlockedBy || []), ...(m.unlockCond || [])].join(', ') || M.unknown;
   const join = (a, f = esc) => a && a.length ? a.map(f).join(', ') : dash;
   const scriptRow = m => m.scripts && m.scripts.length ? codeRow(M.script, m.scripts.find(x => x.id) ? m.scripts.find(x => x.id).file : m.scripts[0].file, L) : row(M.script, M.unknown);
-  const card = (m, depth, sub, rows) => `<div class="vcard vcard--heist" id="${m.slug}">${picture(m.image, m.name, t.words.noImage, 'cover')}<div class="vbody">${cardName(m.name, href(m, depth))}<span class="vsub vsub--none" title="${esc(sub)}">${esc(sub)}</span><dl class="vfields vfields--wide">${rows.join('')}</dl></div></div>`;
+  const card = (m, depth, sub, rows) => `<div class="vcard vcard--heist" id="${m.slug}">${picture(m.image, m.name, t.words.noImage, 'cover', 'mission')}<div class="vbody">${cardName(m.name, href(m, depth))}<span class="vsub vsub--none" title="${esc(sub)}">${esc(sub)}</span><dl class="vfields vfields--wide">${rows.join('')}</dl></div></div>`;
   const storyCard = (m, depth) => card(m, depth, m.giver || M.noGiver, [
     row(M.characters, join(m.characters), (m.characters || []).join(', ')),
     row(M.location, esc(m.location || M.unknown), m.location || ''),
