@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/hu/gta-v/missions/strangers-and-freaks/far-out.html"
 lang: "hu"
 generated: true
+nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

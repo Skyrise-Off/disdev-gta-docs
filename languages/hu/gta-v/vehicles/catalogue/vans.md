@@ -8,6 +8,7 @@ permalink: "/hu/gta-v/vehicles/catalogue/vans.html"
 icon: "truck-delivery"
 lang: "hu"
 generated: true
+nav_url: "/hu/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

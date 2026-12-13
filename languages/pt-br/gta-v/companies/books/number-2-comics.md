@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/pt-br/gta-v/companies/books/number-2-comics.html"
 lang: "pt-br"
 generated: true
+nav_url: "/pt-br/gta-v/companies/books.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

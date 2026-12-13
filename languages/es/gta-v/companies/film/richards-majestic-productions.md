@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/es/gta-v/companies/film/richards-majestic-productions.html"
 lang: "es"
 generated: true
+nav_url: "/es/gta-v/companies/film.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

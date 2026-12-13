@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/pt-br/gta-v/companies/law/slaughter-slaughter-and-slaughter.html"
 lang: "pt-br"
 generated: true
+nav_url: "/pt-br/gta-v/companies/law.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

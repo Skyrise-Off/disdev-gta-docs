@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/sv/gta-v/characters/other.html"
 lang: "sv"
 generated: true
+nav_url: "/sv/gta-v/characters/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

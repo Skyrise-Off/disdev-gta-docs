@@ -522,7 +522,7 @@ jtd.setTheme = function(theme) {
 // and not have the slash on GitHub Pages
 
 function navLink() {
-  var pathname = document.location.pathname;
+  var pathname = window.GTADOCS_NAV || document.location.pathname;
 
   var navLink = document.getElementById('site-nav').querySelector('a[href="' + pathname + '"]');
   if (navLink) {
@@ -552,7 +552,7 @@ function scrollNav() {
   const targetLink = navLink();
   if (targetLink) {
     targetLink.scrollIntoView({ block: "center" });
-    targetLink.removeAttribute('href');
+    if (!window.GTADOCS_NAV) targetLink.removeAttribute('href'); // keep the link of an ancestor shown for an excluded page
   }
 }
 

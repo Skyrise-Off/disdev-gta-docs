@@ -103,6 +103,7 @@ cards:
 permalink: "/nl/gta-v/weapons/manufacturers/hawk-and-little.html"
 lang: "nl"
 generated: true
+nav_url: "/nl/gta-v/weapons/manufacturers/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

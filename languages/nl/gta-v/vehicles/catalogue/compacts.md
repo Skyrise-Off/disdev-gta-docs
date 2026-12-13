@@ -8,6 +8,7 @@ permalink: "/nl/gta-v/vehicles/catalogue/compacts.html"
 icon: "car"
 lang: "nl"
 generated: true
+nav_url: "/nl/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

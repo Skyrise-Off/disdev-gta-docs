@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/fr/gta-v/brands/electronics/toshi.html"
 lang: "fr"
 generated: true
+nav_url: "/fr/gta-v/brands/electronics.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

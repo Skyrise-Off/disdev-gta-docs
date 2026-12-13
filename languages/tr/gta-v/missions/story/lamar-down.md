@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/tr/gta-v/missions/story/lamar-down.html"
 lang: "tr"
 generated: true
+nav_url: "/tr/gta-v/missions/story-mode.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

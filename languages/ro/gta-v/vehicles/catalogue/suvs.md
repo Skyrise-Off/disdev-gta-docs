@@ -8,6 +8,7 @@ permalink: "/ro/gta-v/vehicles/catalogue/suvs.html"
 icon: "car-suv"
 lang: "ro"
 generated: true
+nav_url: "/ro/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

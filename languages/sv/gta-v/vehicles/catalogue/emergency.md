@@ -8,6 +8,7 @@ permalink: "/sv/gta-v/vehicles/catalogue/emergency.html"
 icon: "ambulance"
 lang: "sv"
 generated: true
+nav_url: "/sv/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

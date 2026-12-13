@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/ro/gta-v/heists/the-merryweather-heist.html"
 lang: "ro"
 generated: true
+nav_url: "/ro/gta-v/heists/story-mode.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

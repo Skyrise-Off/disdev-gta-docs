@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/cs/gta-v/heists/the-data-breaches.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/heists/gta-online.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

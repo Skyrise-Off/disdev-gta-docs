@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/da/gta-v/weapons/details/weapon_heavysniper_mk2.html"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/weapons/sniper-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

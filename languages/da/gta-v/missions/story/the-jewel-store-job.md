@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/da/gta-v/missions/story/the-jewel-store-job.html"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/missions/story-mode.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

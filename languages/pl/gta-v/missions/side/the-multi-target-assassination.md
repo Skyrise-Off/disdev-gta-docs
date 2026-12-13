@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/pl/gta-v/missions/side/the-multi-target-assassination.html"
 lang: "pl"
 generated: true
+nav_url: "/pl/gta-v/missions/side-missions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

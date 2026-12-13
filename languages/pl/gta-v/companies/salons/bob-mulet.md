@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/pl/gta-v/companies/salons/bob-mulet.html"
 lang: "pl"
 generated: true
+nav_url: "/pl/gta-v/companies/salons.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

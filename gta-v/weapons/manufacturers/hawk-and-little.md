@@ -102,6 +102,7 @@ cards:
     icon: "bomb"
 lang: "en"
 generated: true
+nav_url: "/gta-v/weapons/manufacturers/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

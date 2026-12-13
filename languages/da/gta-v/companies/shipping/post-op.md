@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/da/gta-v/companies/shipping/post-op.html"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/companies/shipping.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

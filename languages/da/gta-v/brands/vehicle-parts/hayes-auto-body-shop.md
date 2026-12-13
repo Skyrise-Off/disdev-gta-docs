@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/da/gta-v/brands/vehicle-parts/hayes-auto-body-shop.html"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/brands/vehicle-parts.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

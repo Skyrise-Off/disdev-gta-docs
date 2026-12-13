@@ -6,6 +6,7 @@ nav_order: 2
 nav_exclude: true
 lang: "en"
 generated: true
+nav_url: "/gta-v/heists/story-mode.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

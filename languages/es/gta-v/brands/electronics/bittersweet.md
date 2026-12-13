@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/es/gta-v/brands/electronics/bittersweet.html"
 lang: "es"
 generated: true
+nav_url: "/es/gta-v/brands/electronics.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

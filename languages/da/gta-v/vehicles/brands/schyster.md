@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/da/gta-v/vehicles/brands/schyster.html"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/vehicles/brands/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

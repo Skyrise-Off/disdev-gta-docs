@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/de/gta-v/companies/utilities/los-santos-department-of-water-and-power.html"
 lang: "de"
 generated: true
+nav_url: "/de/gta-v/companies/utilities.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/ro/gta-v/weapons/details/weapon_unarmed.html"
 lang: "ro"
 generated: true
+nav_url: "/ro/gta-v/weapons/melee.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

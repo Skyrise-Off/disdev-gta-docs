@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/nl/gta-v/brands/other/freedom-fireworks.html"
 lang: "nl"
 generated: true
+nav_url: "/nl/gta-v/brands/other.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

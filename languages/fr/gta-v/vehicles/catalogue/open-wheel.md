@@ -8,6 +8,7 @@ permalink: "/fr/gta-v/vehicles/catalogue/open-wheel.html"
 icon: "steering-wheel"
 lang: "fr"
 generated: true
+nav_url: "/fr/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

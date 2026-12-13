@@ -8,6 +8,7 @@ permalink: "/da/gta-v/vehicles/catalogue/utility.html"
 icon: "tractor"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

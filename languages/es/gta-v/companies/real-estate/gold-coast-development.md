@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/es/gta-v/companies/real-estate/gold-coast-development.html"
 lang: "es"
 generated: true
+nav_url: "/es/gta-v/companies/real-estate.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

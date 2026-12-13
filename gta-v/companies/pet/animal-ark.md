@@ -5,6 +5,7 @@ grand_parent: "Companies"
 nav_exclude: true
 lang: "en"
 generated: true
+nav_url: "/gta-v/companies/pet.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

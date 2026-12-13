@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/pl/gta-v/places/ipls/mpheist4.html"
 lang: "pl"
 generated: true
+nav_url: "/pl/gta-v/places/ipls/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

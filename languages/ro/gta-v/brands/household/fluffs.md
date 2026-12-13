@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/ro/gta-v/brands/household/fluffs.html"
 lang: "ro"
 generated: true
+nav_url: "/ro/gta-v/brands/household.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/de/gta-v/brands/equipment/tossa-inc.html"
 lang: "de"
 generated: true
+nav_url: "/de/gta-v/brands/equipment.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

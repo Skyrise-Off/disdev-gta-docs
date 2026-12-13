@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/da/gta-v/companies/pharmacies/dollar-pills.html"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/companies/pharmacies.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

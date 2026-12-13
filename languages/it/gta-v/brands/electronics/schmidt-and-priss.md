@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/it/gta-v/brands/electronics/schmidt-and-priss.html"
 lang: "it"
 generated: true
+nav_url: "/it/gta-v/brands/electronics.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

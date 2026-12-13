@@ -8,6 +8,7 @@ permalink: "/de/gta-v/vehicles/catalogue/helicopters.html"
 icon: "helicopter"
 lang: "de"
 generated: true
+nav_url: "/de/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ permalink: "/pt-br/gta-v/vehicles/catalogue/trains.html"
 icon: "train"
 lang: "pt-br"
 generated: true
+nav_url: "/pt-br/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/pl/gta-v/companies/specialty-shops/scarper.html"
 lang: "pl"
 generated: true
+nav_url: "/pl/gta-v/companies/specialty-shops.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

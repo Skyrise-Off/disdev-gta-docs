@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/mpchristmas2017.html"
 lang: "hu"
 generated: true
+nav_url: "/hu/gta-v/places/ipls/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

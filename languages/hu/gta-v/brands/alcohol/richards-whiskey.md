@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/hu/gta-v/brands/alcohol/richards-whiskey.html"
 lang: "hu"
 generated: true
+nav_url: "/hu/gta-v/brands/alcohol.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

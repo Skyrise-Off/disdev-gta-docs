@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/pl/gta-v/brands/software/down-and-out.html"
 lang: "pl"
 generated: true
+nav_url: "/pl/gta-v/brands/software.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

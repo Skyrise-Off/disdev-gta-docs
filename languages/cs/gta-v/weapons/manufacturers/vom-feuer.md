@@ -151,6 +151,7 @@ cards:
 permalink: "/cs/gta-v/weapons/manufacturers/vom-feuer.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/weapons/manufacturers/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

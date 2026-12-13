@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/ro/gta-v/missions/strangers-and-freaks/closing-the-deal.html"
 lang: "ro"
 generated: true
+nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/pl/gta-v/heists/the-bogdan-problem.html"
 lang: "pl"
 generated: true
+nav_url: "/pl/gta-v/heists/gta-online.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

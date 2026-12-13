@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/tr/gta-v/weapons/details/weapon_tacticalrifle.html"
 lang: "tr"
 generated: true
+nav_url: "/tr/gta-v/weapons/assault-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

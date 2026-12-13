@@ -7,6 +7,7 @@ nav_exclude: true
 icon: "car-4wd"
 lang: "en"
 generated: true
+nav_url: "/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

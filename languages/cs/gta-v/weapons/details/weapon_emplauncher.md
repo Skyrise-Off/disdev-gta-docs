@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/cs/gta-v/weapons/details/weapon_emplauncher.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/weapons/heavy.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

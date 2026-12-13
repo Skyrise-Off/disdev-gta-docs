@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/cs/gta-v/missions/strangers-and-freaks/paparazzo-the-partnership.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

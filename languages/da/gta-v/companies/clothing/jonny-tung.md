@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/da/gta-v/companies/clothing/jonny-tung.html"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/companies/clothing.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

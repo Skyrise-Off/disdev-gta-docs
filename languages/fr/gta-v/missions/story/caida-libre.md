@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/fr/gta-v/missions/story/caida-libre.html"
 lang: "fr"
 generated: true
+nav_url: "/fr/gta-v/missions/story-mode.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

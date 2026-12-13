@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/it/gta-v/heists/the-fib-files.html"
 lang: "it"
 generated: true
+nav_url: "/it/gta-v/heists/gta-online.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

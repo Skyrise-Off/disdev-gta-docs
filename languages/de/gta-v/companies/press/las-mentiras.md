@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/de/gta-v/companies/press/las-mentiras.html"
 lang: "de"
 generated: true
+nav_url: "/de/gta-v/companies/press.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

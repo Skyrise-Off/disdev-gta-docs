@@ -8,6 +8,7 @@ permalink: "/it/gta-v/vehicles/catalogue/motorcycles.html"
 icon: "motorbike"
 lang: "it"
 generated: true
+nav_url: "/it/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/da/gta-v/brands/alcohol/vinewood.html"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/brands/alcohol.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

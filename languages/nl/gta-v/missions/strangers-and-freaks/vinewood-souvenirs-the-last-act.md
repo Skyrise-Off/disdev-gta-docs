@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/nl/gta-v/missions/strangers-and-freaks/vinewood-souvenirs-the-last-act.html"
 lang: "nl"
 generated: true
+nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/tr/gta-v/companies/tv-radio/conglomerated-national-television.html"
 lang: "tr"
 generated: true
+nav_url: "/tr/gta-v/companies/tv-radio.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

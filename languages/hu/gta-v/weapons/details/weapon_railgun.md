@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/hu/gta-v/weapons/details/weapon_railgun.html"
 lang: "hu"
 generated: true
+nav_url: "/hu/gta-v/weapons/heavy.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/ro/gta-v/companies/culture/dionysia-theatre.html"
 lang: "ro"
 generated: true
+nav_url: "/ro/gta-v/companies/culture.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

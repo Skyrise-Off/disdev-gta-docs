@@ -8,6 +8,7 @@ permalink: "/tr/gta-v/vehicles/catalogue/sports-classics.html"
 icon: "car"
 lang: "tr"
 generated: true
+nav_url: "/tr/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

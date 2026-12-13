@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/nl/gta-v/brands/soft-drinks/pm-tea.html"
 lang: "nl"
 generated: true
+nav_url: "/nl/gta-v/brands/soft-drinks.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

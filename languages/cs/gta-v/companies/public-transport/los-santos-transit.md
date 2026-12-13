@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/cs/gta-v/companies/public-transport/los-santos-transit.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/companies/public-transport.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

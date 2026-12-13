@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/cs/gta-v/brands/food/bitchn-dog-food.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/brands/food.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

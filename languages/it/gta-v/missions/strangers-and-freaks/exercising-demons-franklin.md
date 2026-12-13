@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/it/gta-v/missions/strangers-and-freaks/exercising-demons-franklin.html"
 lang: "it"
 generated: true
+nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

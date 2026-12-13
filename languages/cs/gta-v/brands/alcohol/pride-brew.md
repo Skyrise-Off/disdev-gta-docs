@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/cs/gta-v/brands/alcohol/pride-brew.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/brands/alcohol.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

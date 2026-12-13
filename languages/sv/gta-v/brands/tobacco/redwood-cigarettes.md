@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/sv/gta-v/brands/tobacco/redwood-cigarettes.html"
 lang: "sv"
 generated: true
+nav_url: "/sv/gta-v/brands/tobacco.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

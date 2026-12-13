@@ -91,6 +91,7 @@ cards:
 permalink: "/tr/gta-v/weapons/manufacturers/shrewsbury.html"
 lang: "tr"
 generated: true
+nav_url: "/tr/gta-v/weapons/manufacturers/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

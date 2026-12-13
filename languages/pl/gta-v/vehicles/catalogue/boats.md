@@ -8,6 +8,7 @@ permalink: "/pl/gta-v/vehicles/catalogue/boats.html"
 icon: "sailboat"
 lang: "pl"
 generated: true
+nav_url: "/pl/gta-v/vehicles/catalogue/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -6,6 +6,7 @@ const { placeholderUrl } = require('./html.js');
 
 // ---------- writing ----------
 let written = 0;
+const pending = []; // pages are written by flushPages(), once every page is known (nav_url needs the whole tree)
 const pageCount = () => written;
 // The first language is written at the root; the others in languages/<code>/ with a permalink
 // so that their public URL stays /<code>/<same path>.
@@ -22,12 +23,40 @@ function page(lang, rel, front, body) {
     if (k === 'cards') return 'cards:\n' + v.map(c => Object.entries(c).filter(([, x]) => x !== '' && x != null).map(([ck, cv], i) => (i ? '    ' : '  - ') + ck + ': ' + JSON.stringify(cv)).join('\n')).join('\n');
     return `${k}: ${typeof v === 'string' ? JSON.stringify(v) : v}`;
   }).join('\n');
-  fs.mkdirSync(path.dirname(file), { recursive: true });
   // Phones: theme switch and language menu at the top of the page, as in DisDev Item Images (the header tools are hidden there).
   const tools = '<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>';
-  fs.writeFileSync(file, `---\n${fm}\n---\n\n${tools}\n\n${body.trim()}\n`);
-  written++;
+  pending.push({ file, lang, front, fm, tools, body });
 }
+// Pages left out of the menu (nav_exclude) would collapse the sidebar: each one gets nav_url = the URL of its nearest
+// ancestor that is listed in the menu (found through parent / grand_parent titles), which the sidebar then expands and highlights.
+function flushPages() {
+  const byLang = {};
+  for (const r of pending) (byLang[r.lang] || (byLang[r.lang] = [])).push(r);
+  const urlOf = (r, rel) => r.front.permalink || pageUrl(rel);
+  for (const list of Object.values(byLang)) {
+    const relOf = r => path.relative(ROOT, r.file).replace(/\\/g, '/').replace(/^languages\/[\w-]+\//, '');
+    for (const r of list) r.rel = relOf(r);
+    for (const r of list) {
+      if (!r.front.nav_exclude || !r.front.parent) continue;
+      let cur = r, hops = 0, found = null;
+      while (cur && cur.front.parent && hops++ < 5) {
+        const c = list.filter(x => x !== cur && x.front.title === cur.front.parent && (x.front.parent || null) === (cur.front.grand_parent || null));
+        const listed = c.find(x => !x.front.nav_exclude);
+        if (listed) { found = listed; break; }
+        cur = c[0];
+      }
+      if (found) r.nav = urlOf(found, found.rel);
+    }
+  }
+  for (const r of pending) {
+    const fm = r.nav ? r.fm + '\nnav_url: ' + JSON.stringify(r.nav) : r.fm;
+    fs.mkdirSync(path.dirname(r.file), { recursive: true });
+    fs.writeFileSync(r.file, `---\n${fm}\n---\n\n${r.tools}\n\n${r.body.trim()}\n`);
+    written++;
+  }
+  pending.length = 0;
+}
+
 const link = (lang, p) => (lang === LANGS[0] ? '' : '/' + lang) + p; // site path for card urls
 const sourcesLine = (t, date = DATE) => `${t.words.consulted} ${date}.`;
 
@@ -38,4 +67,4 @@ function writeSearchData() {
   for (const lang of LANGS) fs.writeFileSync(path.join(ROOT, 'assets', 'js', `search-${lang}.json`), tpl.replace(/__LANG__/g, lang));
 }
 
-module.exports = { written, pageUrl, page, link, sourcesLine, writeSearchData, pageCount };
+module.exports = { written, pageUrl, page, flushPages, link, sourcesLine, writeSearchData, pageCount };

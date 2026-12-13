@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/it/gta-v/weapons/details/weapon_combatmg.html"
 lang: "it"
 generated: true
+nav_url: "/it/gta-v/weapons/machine-guns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/it/gta-v/companies/jewelry/vangelico.html"
 lang: "it"
 generated: true
+nav_url: "/it/gta-v/companies/jewelry.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

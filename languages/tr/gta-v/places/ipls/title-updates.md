@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/tr/gta-v/places/ipls/title-updates.html"
 lang: "tr"
 generated: true
+nav_url: "/tr/gta-v/places/ipls/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

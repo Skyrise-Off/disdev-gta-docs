@@ -8,7 +8,7 @@
 // - Only files whose front matter has `generated: true` are overwritten. Hand-written pages are left alone.
 const { LANGS, CARDS, CLASS_SLUG, KIND, KIND_ORDER, esc, bySpawn } = require('./lib/data.js');
 const { row, picture, cardName } = require('./lib/html.js');
-const { page, link, sourcesLine, writeSearchData, pageCount } = require('./lib/writer.js');
+const { page, link, sourcesLine, writeSearchData, pageCount, flushPages } = require('./lib/writer.js');
 const { buildHeists, heistTexts } = require('./sections/heists.js');
 const buildHome = require('./sections/home.js');
 const buildVehicles = require('./sections/vehicles.js');
@@ -48,5 +48,6 @@ for (const lang of LANGS) {
   buildFivem(lang, s);
   buildUiTexts(lang, s);
 }
+flushPages();
 writeSearchData();
 console.log(`${pageCount()} pages written for ${LANGS.join(', ')}`);

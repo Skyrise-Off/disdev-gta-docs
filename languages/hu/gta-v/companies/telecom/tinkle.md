@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/hu/gta-v/companies/telecom/tinkle.html"
 lang: "hu"
 generated: true
+nav_url: "/hu/gta-v/companies/telecom.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

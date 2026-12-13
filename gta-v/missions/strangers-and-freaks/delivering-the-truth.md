@@ -6,6 +6,7 @@ nav_order: 115
 nav_exclude: true
 lang: "en"
 generated: true
+nav_url: "/gta-v/missions/strangers-and-freaks.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

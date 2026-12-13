@@ -7,6 +7,7 @@ nav_exclude: true
 permalink: "/tr/gta-v/heists/series-a-funding.html"
 lang: "tr"
 generated: true
+nav_url: "/tr/gta-v/heists/gta-online.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

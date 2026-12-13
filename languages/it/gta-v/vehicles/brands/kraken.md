@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/it/gta-v/vehicles/brands/kraken.html"
 lang: "it"
 generated: true
+nav_url: "/it/gta-v/vehicles/brands/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/it/gta-v/brands/alcohol/pi-wasser.html"
 lang: "it"
 generated: true
+nav_url: "/it/gta-v/brands/alcohol.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/sv/gta-v/weapons/details/weapon_marksmanrifle.html"
 lang: "sv"
 generated: true
+nav_url: "/sv/gta-v/weapons/sniper-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

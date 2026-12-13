@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/da/gta-v/brands/food/ego-chaser-energy-bars.html"
 lang: "da"
 generated: true
+nav_url: "/da/gta-v/brands/food.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

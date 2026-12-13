@@ -49,6 +49,7 @@ cards:
 permalink: "/pt-br/gta-v/weapons/manufacturers/coil.html"
 lang: "pt-br"
 generated: true
+nav_url: "/pt-br/gta-v/weapons/manufacturers/"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

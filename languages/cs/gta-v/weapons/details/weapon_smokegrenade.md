@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/cs/gta-v/weapons/details/weapon_smokegrenade.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/weapons/thrown.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

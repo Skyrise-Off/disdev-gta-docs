@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/cs/gta-v/weapons/details/weapon_pumpshotgun_mk2.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/weapons/shotguns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/fr/gta-v/weapons/details/weapon_combatpdw.html"
 lang: "fr"
 generated: true
+nav_url: "/fr/gta-v/weapons/smgs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

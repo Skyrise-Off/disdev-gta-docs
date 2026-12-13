@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/pl/gta-v/brands/electronics/kakagawa.html"
 lang: "pl"
 generated: true
+nav_url: "/pl/gta-v/brands/electronics.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

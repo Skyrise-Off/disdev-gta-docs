@@ -6,6 +6,7 @@ nav_exclude: true
 permalink: "/cs/gta-v/companies/press/talkin-balls.html"
 lang: "cs"
 generated: true
+nav_url: "/cs/gta-v/companies/press.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

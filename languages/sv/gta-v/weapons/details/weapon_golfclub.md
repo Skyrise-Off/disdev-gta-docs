@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/sv/gta-v/weapons/details/weapon_golfclub.html"
 lang: "sv"
 generated: true
+nav_url: "/sv/gta-v/weapons/melee.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

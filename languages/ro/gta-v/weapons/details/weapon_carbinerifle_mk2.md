@@ -7,6 +7,7 @@ search_exclude: true
 permalink: "/ro/gta-v/weapons/details/weapon_carbinerifle_mk2.html"
 lang: "ro"
 generated: true
+nav_url: "/ro/gta-v/weapons/assault-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
