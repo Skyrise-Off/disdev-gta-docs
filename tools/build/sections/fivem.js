@@ -462,11 +462,12 @@ ${keys.map(k => `| ${X.api[k]} | ${F.frameworks.map(f => `<code>${esc(f.api[k])}
 `);
 
   // ---------- libraries, resources and tools (card grids) ----------
-  const grid = (items, card) => {
-    const groups = [...new Set(items.map(x => x.group))];
+  // 'two' = two cards per row on desktop (libraries, resources); the DisDev group always comes first
+  const grid = (items, card, two) => {
+    const groups = [...new Set(items.map(x => x.group))].sort((a, b) => (b === 'disdev') - (a === 'disdev'));
     return groups.map(g => `## ${X.groups[g]}
 
-<div class="vgrid">
+<div class="vgrid${two ? ' vgrid-two' : ''}${g === 'disdev' ? ' vgrid-disdev' : ''}">
 ${items.filter(x => x.group === g).map(card).join('\n')}
 </div>`).join('\n\n');
   };
@@ -476,7 +477,7 @@ ${items.filter(x => x.group === g).map(card).join('\n')}
 
 ${X.librariesIntro}
 
-${grid(F.libraries, libCard)}${enNote}
+${grid(F.libraries, libCard, true)}${enNote}
 
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: GitHub, coxdocs.dev.</small>
 `);
@@ -485,7 +486,7 @@ ${grid(F.libraries, libCard)}${enNote}
 
 ${X.resourcesIntro}
 
-${grid(F.resources, libCard)}${enNote}
+${grid(F.resources, libCard, true)}${enNote}
 
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: GitHub, coxdocs.dev.</small>
 `);

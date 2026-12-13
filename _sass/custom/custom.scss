@@ -40,6 +40,8 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 // ---- Catalogue cards (vehicles, weapons, heists): same surface as the Item Images item cards ----
 .vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(215px, 100%), 1fr)); gap: 16px; margin: 1rem 0 1.5rem; }
 .vcard { display: flex; flex-direction: column; min-width: 0; padding: 8px; border: 1px solid $dd-edge; border-radius: 16px; background: $dd-surface; box-shadow: $dd-shadow; scroll-margin-top: 4rem; transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease; }
+@media (min-width: 50rem) { .vgrid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.vgrid-disdev .vcard { border-color: $link-color; }
 .vgrid .vcard { content-visibility: auto; contain-intrinsic-size: auto 330px; }
 .vcard:target { border-color: $link-color; box-shadow: 0 0 0 2px $link-color; }
 @media (hover: hover) { .vcard:hover { border-color: rgba($link-color, 0.55); background: $dd-surface-hover; box-shadow: $dd-shadow-hover; } }

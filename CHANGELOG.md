@@ -5,6 +5,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.2.1] - 2026-12-13
+
+### Changed
+- FiveM > Resources: the DisDev group (our free public repositories) now comes first on the page, with a sober accent on its cards.
+- FiveM > Resources and Libraries: two cards per row on desktop, one on mobile.
+- disdev-gta5-minigames is a resource, not a library: it moved from the Libraries page to the DisDev group of the Resources page, next to disdev-ox-target (its card anchor now lives on `fivem/resources.html`).
+- disdev-item-images is a pack of pictures other resources use, so it moved from Resources to the DisDev group at the top of the Libraries page; it is now v1.2.0, 209 icons, licence CC0 1.0 (was CC BY 4.0, 182 icons).
+
+### Fixed
+- Compare links of the 2.1.1 and 2.2.0 releases in this changelog.
+
 ## [2.2.0] - 2026-12-13
 
 ### Added
@@ -99,7 +110,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.2.1...HEAD
+[2.2.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.2.0...v2.2.1
+[2.2.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.1.1...v2.2.0
+[2.1.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.1.0...v2.1.1
 [2.1.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.0.1...v2.1.0
 [2.0.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v1.0.1...v2.0.0
