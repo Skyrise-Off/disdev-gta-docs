@@ -22,7 +22,7 @@ generated: true
 <div><dt>Given by</dt><dd><span class="vval">Abigail Mathers</span></dd></div>
 <div><dt>Characters</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Location</dt><dd><span class="vval">Sonar Collections Dock, Paleto Cove</span></dd></div>
-<div><dt>Unlocked by</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Purchasing the Sonar Collections Dock</span></dd></div>
+<div><dt>Unlocked by</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Sonar Collections Dock bought</span></dd></div>
 <div><dt>Unlocks</dt><dd><span class="vval"><a href="../strangers-and-freaks/what-lies-beneath.html">What Lies Beneath</a></span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Consulted on 2026-12-13.</small>

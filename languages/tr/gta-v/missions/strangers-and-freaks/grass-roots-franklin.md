@@ -22,8 +22,8 @@ generated: true
 <div><dt>Seri</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Yer</dt><dd><span class="vval">Bilinmiyor</span></dd></div>
-<div><dt>Açan görev</dt><dd><span class="vval">Sinner Street, Textile City, Downtown Los Santos</span></dd></div>
+<div><dt>Yer</dt><dd><span class="vval">Sinner Street, Textile City, Downtown Los Santos</span></dd></div>
+<div><dt>Açan görev</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Franklin)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Franklin)). Erişim tarihi: 2026-12-13.</small>

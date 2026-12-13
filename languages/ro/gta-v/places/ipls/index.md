@@ -127,4 +127,4 @@ RequestIpl('trevorstrailertrash')
 
 {% include cards.html items=page.cards size="small" %}
 
-Surse: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); numele actualizărilor găsite prin pachetele DLC ale vehiculelor; natives: [FiveM native reference](https://docs.fivem.net/natives/).
+Surse: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); numele actualizărilor găsite prin pachetele DLC ale vehiculelor; natives: [FiveM native reference](https://docs.fivem.net/natives/). Consultat la 2026-12-13.

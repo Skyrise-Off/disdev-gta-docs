@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Merchandise
 
 
-<small>Források: GTA Wiki ([Backside Skateboards](https://gta.fandom.com/wiki/Backside_Skateboards)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Backside Skateboards](https://gta.fandom.com/wiki/Backside_Skateboards)). Megtekintve: 2026-12-13.</small>

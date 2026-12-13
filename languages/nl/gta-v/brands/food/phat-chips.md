@@ -37,4 +37,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 - Various flavors
 
 
-<small>Bronnen: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Geraadpleegd op 2026-12-13.</small>

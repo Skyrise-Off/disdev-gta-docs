@@ -69,4 +69,4 @@ generated: true
 <div class="vcard" id="wrist-action"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/86/WristAction-GTAV-Logo.png/revision/latest?cb=20200526175654" alt="Wrist Action" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Wrist Action">Wrist Action</span><span class="vsub vsub--none" title="Sports magazine">Sports magazine</span><dl class="vfields"><div><dt>Tipo</dt><dd title="Sports magazine"><span class="vval">Sports magazine</span></dd></div><div><dt>Juegos</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Lugares</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
 </div>
 
-Fuente: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) en el GTA Wiki y las categorías de tipo de cada página, leídas con la API de MediaWiki. Consultado el 2026-12-12.
+Fuente: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) en el GTA Wiki y las categorías de tipo de cada página, leídas con la API de MediaWiki. Consultado el 2026-12-13.

@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([PM Tea](https://gta.fandom.com/wiki/PM_Tea)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([PM Tea](https://gta.fandom.com/wiki/PM_Tea)). Navštíveno 2026-12-13.</small>

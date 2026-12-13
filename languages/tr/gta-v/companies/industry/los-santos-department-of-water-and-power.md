@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Los Santos Department of Water &amp; Power](https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Los Santos Department of Water &amp; Power](https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power)). Erişim tarihi: 2026-12-13.</small>

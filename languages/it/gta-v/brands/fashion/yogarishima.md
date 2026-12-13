@@ -35,4 +35,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Yogarishima](https://gta.fandom.com/wiki/Yogarishima)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Yogarishima](https://gta.fandom.com/wiki/Yogarishima)). Consultato il 2026-12-13.</small>

@@ -82,4 +82,4 @@ Företag och verksamheter i GTA V och GTA Online, efter typ. Varje kort anger lo
 
 {% include cards.html items=page.cards %}
 
-Källa: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) på GTA Wiki och typkategorierna för varje sida, lästa via MediaWikis API. Hämtad 2026-12-12.
+Källa: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) på GTA Wiki och typkategorierna för varje sida, lästa via MediaWikis API. Hämtad 2026-12-13.

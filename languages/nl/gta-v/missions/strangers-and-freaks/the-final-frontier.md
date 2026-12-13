@@ -23,7 +23,7 @@ generated: true
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Omega</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">RON Alternates Wind Farm</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, Collecting all the 50 Spaceship Parts</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, all 50 spaceship parts found</span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">Space Docker</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">Achievement From Beyond the Stars</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 De wiki noemt geen gouden-medaille-doel.
 
 
-<small>Bronnen: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Geraadpleegd op 2026-12-13.</small>

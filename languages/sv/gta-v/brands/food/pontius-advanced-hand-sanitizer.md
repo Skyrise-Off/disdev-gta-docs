@@ -32,4 +32,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 
-<small>Källor: GTA Wiki ([Pontius Advanced Hand Sanitizer](https://gta.fandom.com/wiki/Pontius_Advanced_Hand_Sanitizer)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Pontius Advanced Hand Sanitizer](https://gta.fandom.com/wiki/Pontius_Advanced_Hand_Sanitizer)). Hämtad 2026-12-13.</small>

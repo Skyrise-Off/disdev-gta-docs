@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Los Santos Department of Water &amp; Power](https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Los Santos Department of Water &amp; Power](https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power)). Consultato il 2026-12-13.</small>

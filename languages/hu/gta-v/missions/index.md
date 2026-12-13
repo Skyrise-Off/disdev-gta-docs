@@ -44,4 +44,4 @@ A GTA V összes küldetése: a történetküldetések (mindegyik külön oldalon
 
 A rablásoknak saját részük van: [Rablások](../heists/index.md). A történetküldetéseik oda mutatnak.
 
-Források: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Megtekintve: 2026-12-12.
+Források: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Megtekintve: 2026-12-13.

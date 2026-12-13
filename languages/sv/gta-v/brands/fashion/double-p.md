@@ -37,4 +37,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Merchandise
 
 
-<small>Källor: GTA Wiki ([Double-P](https://gta.fandom.com/wiki/Double-P)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Double-P](https://gta.fandom.com/wiki/Double-P)). Hämtad 2026-12-13.</small>

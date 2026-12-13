@@ -36,6 +36,6 @@ No gold medal objective listed by the wiki.
 
 ## Unlocked content
 
-- Access to GTA Online. (PS4/Xbox One/PC only)
+- Access to GTA Online
 
-<small>Sources: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Script names are the files of the game scripts (`.ysc`), checked in the public decompiled copy: the identifier in brackets is the mission string found in the script. Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Script names are the files of the game scripts (`.ysc`), checked in the public decompiled copy: the identifier in brackets is the mission string found in the script. Consulted on 2026-12-13.</small>

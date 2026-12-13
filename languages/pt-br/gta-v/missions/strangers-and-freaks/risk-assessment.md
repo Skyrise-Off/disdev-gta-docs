@@ -22,7 +22,7 @@ generated: true
 <div><dt>Série</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Passada por</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Local</dt><dd><span class="vval">*Vinewood Hills *Mount Chiliad</span></dd></div>
+<div><dt>Local</dt><dd><span class="vval">Vinewood Hills, Mount Chiliad</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Desbloqueia</dt><dd><span class="vval"><a href="../strangers-and-freaks/liquidity-risk.html">Liquidity Risk</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">Unlocks Parachute Jumps</span></dd></div>
@@ -33,9 +33,9 @@ generated: true
 
 ## Objetivos de medalha de ouro
 
-- **Free Faller**: Fall for 7 seconds before opening the parachute.
-- **Big Air**: Get 2 seconds of air during the bicycle race.
-- **Downhill King**: Win the bicycle race against Dom.
+- **Free Faller**: 7 s of free fall before the parachute opens.
+- **Big Air**: 2 s airborne in the bike race.
+- **Downhill King**: Beat Dom on the bike.
 
 
-<small>Fontes: GTA Wiki ([Risk Assessment](https://gta.fandom.com/wiki/Risk_Assessment)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Risk Assessment](https://gta.fandom.com/wiki/Risk_Assessment)). Consultado em 2026-12-13.</small>

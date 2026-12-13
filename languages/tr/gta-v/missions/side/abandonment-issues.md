@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Erişim tarihi: 2026-12-13.</small>

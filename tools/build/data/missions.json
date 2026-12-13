@@ -15,7 +15,7 @@
    "giverWiki": null,
    "reward": [],
    "unlocksContent": [
-    "Access to GTA Online. (PS4/Xbox One/PC only)"
+    "Access to GTA Online"
    ],
    "achievement": [],
    "unlockedBy": [],
@@ -47,8 +47,8 @@
    ],
    "unlocksContent": [
     "Barber Shops",
-    "Atomic Blimp (pre-order, Special/Collector's Edition, or Enhanced version bonus)",
-    "Stunt Plane Time Trials (pre-order, Special/Collector's Edition, or Enhanced version bonus)",
+    "Atomic Blimp",
+    "Stunt Plane Time Trials",
     "Ammu-Nation",
     "Ammu-Nation Shooting Ranges",
     "Los Santos Customs",
@@ -68,7 +68,7 @@
     "Peyote Plants",
     "Franklin's Safehouse",
     "Franklin's Buffalo S",
-    "Ability to play as Franklin"
+    "Franklin playable"
    ],
    "achievement": [
     "Welcome to Los Santos"
@@ -82,19 +82,19 @@
    "gold": [
     {
      "name": "Not a Scratch",
-     "goal": "Deliver the repossessed car with minimal damage."
+     "goal": "The repossessed car handed over almost intact."
     },
     {
      "name": "Focused Driver",
-     "goal": "Use Franklin's special ability for 7 seconds."
+     "goal": "Franklin's special ability on for 7 s."
     },
     {
      "name": "Winner",
-     "goal": "Win the race against Lamar."
+     "goal": "Beat Lamar in the race."
     },
     {
      "name": "We Come in Peace",
-     "goal": "Avoid hitting any aliens in the movie studio."
+     "goal": "Do not run over any alien in the film studio."
     }
    ],
    "scripts": [
@@ -119,9 +119,9 @@
    "reward": [],
    "unlocksContent": [
     "Letter Scraps",
-    "New weapons in Ammu-Nation.",
-    "Simeon Yetarian as a Director Mode character.",
-    "Lamar is available for friend activities."
+    "New weapons in Ammu-Nation",
+    "Director Mode: Simeon Yetarian",
+    "Lamar is available for friend activities"
    ],
    "achievement": [],
    "unlockedBy": [
@@ -134,19 +134,19 @@
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 06:30."
+     "goal": "Under 06:30 in total."
     },
     {
      "name": "Trail Blazer",
-     "goal": "Shoot the gasoline trail."
+     "goal": "Set the petrol trail alight with a shot."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 6 enemies with a headshot."
+     "goal": "6 headshot kills."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 70%."
+     "goal": "Shooting accuracy: 70% or better."
     }
    ],
    "scripts": [
@@ -163,7 +163,7 @@
    "part": "Los Santos, Part I",
    "giver": "Simeon Yetarian",
    "imageFile": "Complications-GTA5.jpg",
-   "location": "*Premium Deluxe Motorsport, Pillbox Hill (start and end) *De Santa Residence, Rockford Hills",
+   "location": "Premium Deluxe Motorsport, Pillbox Hill, De Santa Residence, Rockford Hills",
    "characters": [
     "Franklin Clinton",
     "Michael De Santa"
@@ -175,11 +175,11 @@
    "unlocksContent": [
     "Golf",
     "Tennis",
-    "Knuckle Dusters available at Ammu-Nation.",
-    "Michael De Santa as a Director Mode character.",
+    "Ammu-Nation: Knuckle Dusters",
+    "Director Mode: Michael De Santa",
     "Michael's safehouse",
     "Michael's Tailgater",
-    "Ability to play as Michael"
+    "Michael playable"
    ],
    "achievement": [],
    "unlockedBy": [
@@ -187,22 +187,22 @@
    ],
    "unlocks": [
     "Father/Son",
-    "Grass Roots for Michael",
-    "Exercising Demons for Michael",
+    "Grass Roots - Michael",
+    "Exercising Demons - Michael",
     "Seeking the Truth"
    ],
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 05:00."
+     "goal": "Under 05:00 in total."
     },
     {
      "name": "Can't Touch This",
-     "goal": "Take no damage during the fight with Simeon."
+     "goal": "Beat Simeon without taking a hit."
     },
     {
      "name": "Dirt Nap",
-     "goal": "Knock out the gardener with a stealth attack."
+     "goal": "Stealth takedown on the gardener."
     }
    ],
    "scripts": [
@@ -229,7 +229,7 @@
     "$2,000 (Franklin only)"
    ],
    "unlocksContent": [
-    "Jimmy De Santa as a Director Mode character (enhanced versions only)",
+    "Director Mode: Jimmy De Santa",
     "Los Santos Customs",
     "Garages",
     "Franklin able to hang out with Michael and Jimmy"
@@ -239,17 +239,17 @@
     "Complications"
    ],
    "unlocks": [
-    "Marriage Counseling (if Pulling Favors is completed first)",
-    "The Long Stretch (if Chop is completed first)"
+    "Marriage Counseling",
+    "The Long Stretch"
    ],
    "gold": [
     {
      "name": "Quick Catch",
-     "goal": "Rescue Jimmy within 10 seconds."
+     "goal": "Jimmy saved in under 10 s."
     },
     {
      "name": "Not a Scratch",
-     "goal": "Deliver Amanda's car with minimal damage."
+     "goal": "Amanda's car handed over almost intact."
     }
    ],
    "scripts": [
@@ -281,21 +281,21 @@
    ],
    "unlocks": [
     "Friend Request",
-    "Daddy's Little Girl (if Chop is completed first)",
+    "Daddy's Little Girl",
     "Chaos"
    ],
    "gold": [
     {
      "name": "Not a Scratch",
-     "goal": "Complete with minimal damage to the Bison."
+     "goal": "The Bison kept almost intact."
     },
     {
      "name": "Mission Time",
-     "goal": "Complete within 05:30."
+     "goal": "Under 05:30 in total."
     },
     {
      "name": "Drive-by Killer",
-     "goal": "Kill 3 enemies whilst in a vehicle."
+     "goal": "3 kills from a vehicle."
     }
    ],
    "scripts": [
@@ -312,14 +312,14 @@
    "part": "Los Santos, Part I",
    "giver": "Michael De Santa",
    "imageFile": "Daddy'sLittleGirl-GTA5.jpg",
-   "location": "*De Santa Residence, Rockford Hills *Mr. Spoke Bike Rental, Vespucci Beach *Pleasure Pier, Del Perro Pier, Del Perro *Dignity, Pacific Ocean *Vespucci Canals, Los Santos *Del Perro Beach, Del Perro",
+   "location": "De Santa Residence, Rockford Hills, Mr. Spoke Bike Rental, Vespucci Beach, Pleasure Pier, Del Perro Pier, Del Perro, Dignity, Pacific Ocean, Vespucci Canals, Los Santos, Del Perro Beach, Del Perro",
    "characters": [
     "Michael De Santa"
    ],
    "giverWiki": null,
    "reward": [
     "Triathlons",
-    "Tracey De Santa as a Director Mode character (enhanced version only)"
+    "Director Mode: Tracey De Santa (Enhanced)"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -328,21 +328,22 @@
     "Chop"
    ],
    "unlocks": [
-    "Carbine Rifles (Loud)",
-    "Bugstars Equipment and BZ Gas Grenades (Smart) (if Casing the Jewel Store is completed first)"
+    "Carbine Rifles",
+    "Bugstars Equipment",
+    "BZ Gas Grenades"
    ],
    "gold": [
     {
      "name": "Fastest Speed",
-     "goal": "Reach top speed on the Seashark."
+     "goal": "Max out the Seashark's speed."
     },
     {
      "name": "Stabilizer",
-     "goal": "Don't fall off the bicycle."
+     "goal": "Stay on the bike."
     },
     {
      "name": "Faster Than Fish",
-     "goal": "Swim to the boat within 01:00."
+     "goal": "Reach the boat swimming in under 01:00."
     }
    ],
    "scripts": [
@@ -373,21 +374,21 @@
     "Pulling Favors"
    ],
    "unlocks": [
-    "Daddy's Little Girl (if Marriage Counseling is completed first)",
-    "The Long Stretch (if Father/Son is completed first)"
+    "Daddy's Little Girl",
+    "The Long Stretch"
    ],
    "gold": [
     {
      "name": "Not a Scratch",
-     "goal": "Complete with minimal damage to Lamar's van."
+     "goal": "Lamar's van kept almost intact."
     },
     {
      "name": "Homedog",
-     "goal": "Enter Chop's perspective for 10 seconds."
+     "goal": "Chop's view used for 10 s."
     },
     {
      "name": "Advanced Reflexes",
-     "goal": "Use Franklin's special ability for 7 seconds."
+     "goal": "Franklin's special ability on for 7 s."
     }
    ],
    "scripts": [
@@ -404,40 +405,40 @@
    "part": "Los Santos, Part I",
    "giver": "Lamar Davis",
    "imageFile": "TheLongStretch-GTA5.jpg",
-   "location": "*Franklin's House, Strawberry (start and end) *Rogers Salvage & Scrap, La Puerta",
+   "location": "Franklin's House, Strawberry, Rogers Salvage & Scrap, La Puerta",
    "characters": [
     "Franklin Clinton"
    ],
    "giverWiki": null,
    "reward": [],
    "unlocksContent": [
-    "Lamar Davis and Stretch as Director Mode characters."
+    "Director Mode: Lamar Davis and Stretch"
    ],
    "achievement": [],
    "unlockedBy": [
     "Chop",
-    "Father/Son (if Chop is completed before Father/Son)",
-    "Friend Request (if Chop is completed after Father/Son)"
+    "Father/Son",
+    "Friend Request"
    ],
    "unlocks": [
-    "Hood Safari (if Three's Company is completed first)"
+    "Hood Safari"
    ],
    "gold": [
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 60%."
+     "goal": "Shooting accuracy: 60% or better."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 10 enemies with a headshot."
+     "goal": "10 headshot kills."
     },
     {
      "name": "Unmarked",
-     "goal": "Complete with minimal damage to health and armor."
+     "goal": "Lose little health and armour."
     },
     {
      "name": "Mission Time",
-     "goal": "Complete within 10:30."
+     "goal": "Under 10:30 in total."
     }
    ],
    "scripts": [
@@ -454,7 +455,7 @@
    "part": "Los Santos, Part I",
    "giver": "Lester Crest",
    "imageFile": "FriendRequest-GTA5.jpg",
-   "location": "*Lester's House, El Burro Heights, Los Santos (start) *Suburban, Hawick Avenue, Alta *Lifeinvader Office, Rockford Hills *De Santa Residence, Rockford Hills (end)",
+   "location": "Lester's House, El Burro Heights, Los Santos, Suburban, Hawick Avenue, Alta, Lifeinvader Office, Rockford Hills, De Santa Residence, Rockford Hills",
    "characters": [
     "Michael De Santa"
    ],
@@ -463,7 +464,7 @@
     "Clothing stores",
     "New items on Los Santos Customs",
     "Stock Market",
-    "Rickie Lukens can be hired as a hacker"
+    "Hacker for hire: Rickie Lukens"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -472,18 +473,18 @@
    ],
    "unlocks": [
     "Casing the Jewel Store",
-    "The Long Stretch (if Chop was not completed until Father/Son and is completed before this mission)",
+    "The Long Stretch",
     "The Good Husband",
     "Simeon Yetarian"
    ],
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 08:30."
+     "goal": "Under 08:30 in total."
     },
     {
      "name": "Popups Clear",
-     "goal": "Clear all popups within 32 seconds."
+     "goal": "Every pop-up closed in under 32 s."
     }
    ],
    "scripts": [
@@ -506,7 +507,7 @@
    ],
    "giverWiki": null,
    "reward": [
-    "Heist Crew Members as Director Mode characters."
+    "Director Mode: Heist Crew Members"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -514,17 +515,18 @@
     "Friend Request"
    ],
    "unlocks": [
-    "Carbine Rifles (Loud) or",
-    "Bugstars Equipment and BZ Gas Grenades (Smart) (if Daddy's Little Girl is completed first)"
+    "Carbine Rifles",
+    "Bugstars Equipment",
+    "BZ Gas Grenades"
    ],
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 08:00."
+     "goal": "Under 08:00 in total."
     },
     {
      "name": "Picture Perfect",
-     "goal": "Capture all three security features in one picture."
+     "goal": "One photo showing the three security features."
     }
    ],
    "scripts": [
@@ -546,7 +548,7 @@
    "giverWiki": null,
    "reward": [],
    "unlocksContent": [
-    "FIB (Granger)"
+    "FIB"
    ],
    "achievement": [],
    "unlockedBy": [
@@ -554,12 +556,12 @@
     "Daddy's Little Girl"
    ],
    "unlocks": [
-    "The Jewel Store Job (Loud approach)"
+    "The Jewel Store Job"
    ],
    "gold": [
     {
      "name": "Swift Getaway",
-     "goal": "Lose the wanted level within 2 minutes."
+     "goal": "Wanted level shaken off in under 02:00."
     }
    ],
    "scripts": [
@@ -587,12 +589,12 @@
     "Daddy's Little Girl"
    ],
    "unlocks": [
-    "The Jewel Store Job (if BZ Gas Grenades is completed first)"
+    "The Jewel Store Job"
    ],
    "gold": [
     {
      "name": "Sneaky Pest",
-     "goal": "Steal the Bugstars van without being detected."
+     "goal": "Take the Bugstars van unseen."
     }
    ],
    "scripts": [
@@ -622,12 +624,12 @@
     "Daddy's Little Girl"
    ],
    "unlocks": [
-    "The Jewel Store Job (if Bugstars Equipment is completed first)"
+    "The Jewel Store Job"
    ],
    "gold": [
     {
      "name": "Loose Cargo",
-     "goal": "Shoot open the back doors to release the cargo."
+     "goal": "Shoot the rear doors so the cargo falls out."
     }
    ],
    "scripts": [
@@ -645,7 +647,7 @@
    "giver": "Heists",
    "heist": "the-jewel-store-job",
    "imageFile": "TheJewelStoreJob-GTAV-Montage.jpg",
-   "location": "*Darnell Bros., La Mesa *Vangelico, Rockford Hills *Los Santos River, La Mesa",
+   "location": "Darnell Bros., La Mesa, Vangelico, Rockford Hills, Los Santos River, La Mesa",
    "characters": [
     "Michael De Santa",
     "Franklin Clinton"
@@ -653,15 +655,16 @@
    "giverWiki": null,
    "reward": [],
    "unlocksContent": [
-    "Carbine Rifle and Tear Gas available at Ammu-Nation",
-    "Special Carbine available at Ammu-Nation"
+    "Ammu-Nation: Carbine Rifle and Tear Gas",
+    "Ammu-Nation: Special Carbine"
    ],
    "achievement": [
     "Diamond Hard"
    ],
    "unlockedBy": [
-    "Carbine Rifles (Loud approach)",
-    "BZ Gas Grenades and Bugstars Equipment (Smart approach)"
+    "Carbine Rifles",
+    "BZ Gas Grenades",
+    "Bugstars Equipment"
    ],
    "unlocks": [
     "Mr. Philips",
@@ -670,15 +673,15 @@
    "gold": [
     {
      "name": "Quick Grab",
-     "goal": "Steal the jewelry within 50 seconds."
+     "goal": "Jewels grabbed in under 50 s."
     },
     {
      "name": "Protégé Protected",
-     "goal": "Protect Franklin during the LS River chase."
+     "goal": "Keep Franklin safe in the LS River chase."
     },
     {
      "name": "Clean Sweep",
-     "goal": "Steal the jewelry from all 20 glass cabinets."
+     "goal": "All 20 display cases emptied."
     }
    ],
    "scripts": [
@@ -699,16 +702,16 @@
    "part": "Blaine County, Part I",
    "giver": "Trevor Philips",
    "imageFile": "MrPhilips-GTA5.jpg",
-   "location": "*Michael's House, Rockford Hills (start) *McKenzie Field, Grapeseed *Stab City, Calafia Road, Blaine County *Route 68, Blaine County *Zancudo Avenue, Sandy Shores (end)",
+   "location": "Michael's House, Rockford Hills, McKenzie Field, Grapeseed, Stab City, Calafia Road, Blaine County, Route 68, Blaine County, Zancudo Avenue, Sandy Shores",
    "characters": [
     "Trevor Philips"
    ],
    "giverWiki": null,
    "reward": [
-    "Ability to play as Trevor.",
-    "Tattoo Parlors.",
-    "Offroad Races.",
-    "Sawed-Off Shotgun available at Ammu-Nation."
+    "Trevor playable",
+    "Tattoo Parlors",
+    "Offroad Races",
+    "Ammu-Nation: Sawed-Off Shotgun"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -723,23 +726,23 @@
    "gold": [
     {
      "name": "No Survivors",
-     "goal": "Kill all fleeing bikers."
+     "goal": "No biker gets away."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 12 enemies with a headshot."
+     "goal": "12 headshot kills."
     },
     {
      "name": "Mission Time",
-     "goal": "Complete within 12:00."
+     "goal": "Under 12:00 in total."
     },
     {
      "name": "Trailer Trashed",
-     "goal": "Cause $5,000 damage to Ortega's trailer."
+     "goal": "$5,000 of damage to Ortega's trailer."
     },
     {
      "name": "Lost and Damned",
-     "goal": "Kill Terry and Clay during the chase."
+     "goal": "Terry and Clay die in the chase."
     }
    ],
    "scripts": [
@@ -756,7 +759,7 @@
    "part": "Blaine County, Part I",
    "giver": "Trevor Philips",
    "imageFile": "NervousRon2-GTAV.jpg",
-   "location": "*Trevor's Trailer, Sandy Shores (start) *Sandy Shores Airfield *McKenzie Field Hangar (end)",
+   "location": "Trevor's Trailer, Sandy Shores, Sandy Shores Airfield, McKenzie Field Hangar",
    "characters": [
     "Trevor Philips"
    ],
@@ -770,30 +773,29 @@
     "Mr. Philips"
    ],
    "unlocks": [
-    "Crystal Maze (if Trevor Philips Industries is completed first)",
-    "Properties to buy",
+    "Crystal Maze",
     "Target Practice"
    ],
    "gold": [
     {
      "name": "Headshots",
-     "goal": "Kill 5 enemies with a headshot."
+     "goal": "5 headshot kills."
     },
     {
      "name": "Time",
-     "goal": "Complete within 12:30."
+     "goal": "Under 12:30 in total."
     },
     {
      "name": "Nervous Twitch",
-     "goal": "Win the race against Ron."
+     "goal": "Beat Ron in the race."
     },
     {
      "name": "6 Bridges, 1 Plane",
-     "goal": "Fly under any 6 bridges found along the flight path."
+     "goal": "Pass under 6 bridges on the flight path."
     },
     {
      "name": "Death on a Wing",
-     "goal": "Kill all bikers whilst lying on the plane wing."
+     "goal": "Every biker shot from the plane wing."
     }
    ],
    "scripts": [
@@ -810,13 +812,13 @@
    "part": "Blaine County, Part I",
    "giver": "Tao Cheng",
    "imageFile": "TrevorPhilipsIndustries-GTA5.png",
-   "location": "*Yellow Jack Inn, Sandy Shores *Liquor Ace, Algonquin Boulevard, Sandy Shores",
+   "location": "Yellow Jack Inn, Sandy Shores, Liquor Ace, Algonquin Boulevard, Sandy Shores",
    "characters": [],
    "giverWiki": null,
    "reward": [
-    "Tao Cheng as a contact for Trevor",
-    "Grenade Launcher available at Ammu-Nation",
-    "Hatchet available at Ammu-Nation"
+    "New contact for Trevor: Tao Cheng",
+    "Ammu-Nation: Grenade Launcher",
+    "Ammu-Nation: Hatchet"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -824,25 +826,25 @@
     "Mr. Philips"
    ],
    "unlocks": [
-    "Crystal Maze (if Nervous Ron is completed first)",
+    "Crystal Maze",
     "Rampages"
    ],
    "gold": [
     {
      "name": "Body Count",
-     "goal": "Kill 32 enemies."
+     "goal": "32 kills."
     },
     {
      "name": "Unmarked",
-     "goal": "Complete with minimal damage to health and armor."
+     "goal": "Lose little health and armour."
     },
     {
      "name": "Scrap Man",
-     "goal": "Destroy 6 Vehicles."
+     "goal": "6 vehicles wrecked."
     },
     {
      "name": "Time",
-     "goal": "Complete within 4:30"
+     "goal": "Under 4:30 in total."
     }
    ],
    "scripts": [
@@ -859,11 +861,11 @@
    "part": "Blaine County, Part I",
    "giver": "Tao Cheng",
    "imageFile": "CrystalMaze-GTA5.png",
-   "location": "*Yellow Jack Inn, Sandy Shores *O'Neil Ranch, Grapeseed",
+   "location": "Yellow Jack Inn, Sandy Shores, O'Neil Ranch, Grapeseed",
    "characters": [],
    "giverWiki": null,
    "reward": [
-    "Jerry Can available at Ammu-Nation",
+    "Ammu-Nation: Jerry Can",
     "Darts"
    ],
    "unlocksContent": [],
@@ -878,19 +880,19 @@
    "gold": [
     {
      "name": "Headshots",
-     "goal": "Kill 10 enemies with a headshot."
+     "goal": "10 headshot kills."
     },
     {
      "name": "Unmarked",
-     "goal": "Complete with minimal damage to health and armor."
+     "goal": "Lose little health and armour."
     },
     {
      "name": "2 Birds 1 Stone",
-     "goal": "Kill 2 enemies with one shot."
+     "goal": "Two kills with a single bullet."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 80%."
+     "goal": "Shooting accuracy: 80% or better."
     }
    ],
    "scripts": [
@@ -907,7 +909,7 @@
    "part": "Blaine County, Part I",
    "giver": "Trevor Philips",
    "imageFile": "FriendsReunited-GTA5.png",
-   "location": "*Trevor's Trailer, Sandy Shores *Stab City, Calafia Road, Blaine County *Marlowe Drive, Vinewood Hills *Floyd's Apartment, Goma Street, Vespucci Beach",
+   "location": "Trevor's Trailer, Sandy Shores, Stab City, Calafia Road, Blaine County, Marlowe Drive, Vinewood Hills, Floyd's Apartment, Goma Street, Vespucci Beach",
    "characters": [
     "Trevor Philips"
    ],
@@ -915,8 +917,8 @@
    "reward": [
     "Vespucci Beach safehouse",
     "Flight School",
-    "Ability to play in free mode as Franklin again",
-    "Sticky Bombs available at Ammu-Nation"
+    "Franklin playable again",
+    "Ammu-Nation: Sticky Bombs"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -930,19 +932,19 @@
    "gold": [
     {
      "name": "Headshots",
-     "goal": "Kill 5 enemies with a headshot."
+     "goal": "5 headshot kills."
     },
     {
      "name": "Mystery Gift",
-     "goal": "Destroy the trailers without being detected."
+     "goal": "Trailers blown up unseen."
     },
     {
      "name": "Unmarked",
-     "goal": "Complete with minimal damage to health and armor."
+     "goal": "Lose little health and armour."
     },
     {
      "name": "Perfect Gift",
-     "goal": "Destroy all trailers at once."
+     "goal": "Every trailer blown up in one go."
     }
    ],
    "scripts": [
@@ -959,17 +961,17 @@
    "part": "Los Santos, Part II",
    "giver": null,
    "imageFile": "FameOrShame-GTA5.jpg",
-   "location": "*De Santa Residence, Rockford Hills *Maze Bank Arena, La Puerta *Los Santos River, Mirror Park",
+   "location": "De Santa Residence, Rockford Hills, Maze Bank Arena, La Puerta, Los Santos River, Mirror Park",
    "characters": [
     "Michael De Santa",
     "Trevor Philips"
    ],
    "giverWiki": null,
    "reward": [
-    "Ability to play as Michael again",
-    "Trevor as a contact for Michael and vice versa",
-    "Jimmy as a contact for Trevor",
-    "Lazlow Jones and Fabien LaRouche as Director Mode characters."
+    "Michael playable again",
+    "Trevor and Michael in each other's contacts",
+    "New contact for Trevor: Jimmy",
+    "Director Mode: Lazlow Jones and Fabien LaRouche"
    ],
    "unlocksContent": [],
    "achievement": [
@@ -988,19 +990,19 @@
    "gold": [
     {
      "name": "Fastest Speed",
-     "goal": "Reach top speed in the Phantom."
+     "goal": "Max out the speed of the Phantom."
     },
     {
      "name": "Bearing Down",
-     "goal": "Stay close to Lazlow throughout the chase."
+     "goal": "Keep near Lazlow for the whole chase."
     },
     {
      "name": "No, I Can Park Here",
-     "goal": "Knock out the Event Coordinator."
+     "goal": "Event Coordinator knocked out."
     },
     {
      "name": "All Hooked Up",
-     "goal": "Don't unhook the trailer."
+     "goal": "Trailer stays hitched."
     }
    ],
    "scripts": [
@@ -1017,15 +1019,15 @@
    "part": "Los Santos, Part II",
    "giver": "Federal Investigation Bureau / Dave Norton",
    "imageFile": "DeadManWalking-Mission-GTAV.png",
-   "location": "*Galileo Observatory, Vinewood Hills *Los Santos County Coroner Office, Strawberry *Murrieta Oil Field, El Burro Heights",
+   "location": "Galileo Observatory, Vinewood Hills, Los Santos County Coroner Office, Strawberry, Murrieta Oil Field, El Burro Heights",
    "characters": [
     "Michael De Santa"
    ],
    "giverWiki": null,
    "reward": [
-    "Combat Pistol available at Ammu-Nation",
-    "Heavy Pistol available at Ammu-Nation",
-    "Dave Norton as a Director Mode character"
+    "Ammu-Nation: Combat Pistol",
+    "Ammu-Nation: Heavy Pistol",
+    "Director Mode: Dave Norton"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -1039,23 +1041,23 @@
    "gold": [
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 70%."
+     "goal": "Shooting accuracy: 70% or better."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 14 enemies with a headshot."
+     "goal": "14 headshot kills."
     },
     {
      "name": "Time",
-     "goal": "Complete within 09:30."
+     "goal": "Under 09:30 in total."
     },
     {
      "name": "Focused Killer",
-     "goal": "Kill 4 enemies using Michael's special ability."
+     "goal": "4 kills with Michael's special ability on."
     },
     {
      "name": "Unmarked",
-     "goal": "Complete with minimal damage to health and armor."
+     "goal": "Lose little health and armour."
     }
    ],
    "scripts": [
@@ -1072,7 +1074,7 @@
    "part": "Los Santos, Part II",
    "giver": "Federal Investigation Bureau / Dave Norton",
    "imageFile": "Three'sCompany-GTA5.png",
-   "location": "*FIB Headquarters *Downtown Los Santos *IAA Headquarters *Dutch London warehouse",
+   "location": "FIB Headquarters, Downtown Los Santos, IAA Headquarters, Dutch London warehouse",
    "characters": [
     "Michael De Santa",
     "Trevor Philips",
@@ -1083,7 +1085,7 @@
     "Frogger at Trevor's airfield",
     "AP Pistol",
     "Heavy Sniper",
-    "Franklin as a contact for Trevor and vice versa"
+    "Franklin and Trevor in each other's contacts"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -1094,20 +1096,20 @@
     "By the Book",
     "Hood Safari",
     "Paparazzo - The Partnership",
-    "Grass Roots for Trevor and Franklin"
+    "Grass Roots - Trevor"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 07:30."
+     "goal": "Under 07:30 in total."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 60%."
+     "goal": "Shooting accuracy: 60% or better."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 10 enemies with headshots."
+     "goal": "10 headshot kills."
     }
    ],
    "scripts": [
@@ -1124,7 +1126,7 @@
    "part": "Los Santos, Part II",
    "giver": "Federal Investigation Bureau / Steve Haines",
    "imageFile": "ByTheBook-Mission-GTAV.png",
-   "location": "*Dutch London warehouse, Banning *Caesars Place, Rockford Hills *Cool Beans, San Andreas Avenue, Del Perro *Chumash",
+   "location": "Dutch London warehouse, Banning, Caesars Place, Rockford Hills, Cool Beans, San Andreas Avenue, Del Perro, Chumash",
    "characters": [
     "Michael De Santa",
     "Trevor Philips"
@@ -1138,30 +1140,27 @@
    "unlockedBy": [
     "Three's Company"
    ],
-   "unlocks": [
-    "Blitz Play Intro (if Minisub and Cargobob (Offshore method only) are completed first)",
-    "The Merryweather Heist (if Minisub and Cargobob (Offshore method only) are completed first)"
-   ],
+   "unlocks": [],
    "gold": [
     {
      "name": "Don't Stop Me Now",
-     "goal": "Complete without Kerimov's heart stopping."
+     "goal": "Kerimov's heart never stops."
     },
     {
      "name": "Electrocutioner",
-     "goal": "Electrocute Kerimov."
+     "goal": "Use the electric shock on Kerimov."
     },
     {
      "name": "The Tooth Hurts",
-     "goal": "Pull out Kerimov's tooth."
+     "goal": "Use the pliers on Kerimov's tooth."
     },
     {
      "name": "Wrenched",
-     "goal": "Hit Kerimov with the wrench."
+     "goal": "Use the wrench on Kerimov."
     },
     {
      "name": "It's Legal!",
-     "goal": "Waterboard Kerimov."
+     "goal": "Use the water on Kerimov."
     }
    ],
    "scripts": [
@@ -1178,7 +1177,7 @@
    "part": "Los Santos, Part II",
    "giver": "Trevor Philips",
    "imageFile": "ScoutingThePort-GTA5.png",
-   "location": "*Floyd's Apartment, Vespucci Beach *Pier 400, Port of Los Santos *Los Santos Naval Port, Elysian Island",
+   "location": "Floyd's Apartment, Vespucci Beach, Pier 400, Port of Los Santos, Los Santos Naval Port, Elysian Island",
    "characters": [
     "Trevor Philips"
    ],
@@ -1191,24 +1190,24 @@
    ],
    "unlocks": [
     "Minisub",
-    "Cargobob (offshore)"
+    "Cargobob"
    ],
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 20:00."
+     "goal": "Under 20:00 in total."
     },
     {
      "name": "Employee of the Month",
-     "goal": "Complete without damaging the containers."
+     "goal": "No container damaged."
     },
     {
      "name": "Perfect Surveillance",
-     "goal": "Snap all 3 photographs of the boat as instructed."
+     "goal": "The 3 requested photos of the boat taken."
     },
     {
      "name": "An Honest Day's Work",
-     "goal": "Complete without causing a disturbance at the docks."
+     "goal": "No trouble caused at the docks."
     }
    ],
    "scripts": [
@@ -1225,7 +1224,7 @@
    "part": "Los Santos, Part II",
    "giver": "Trevor Philips",
    "imageFile": "Minisub-GTA5.png",
-   "location": "*Daisy Lee, Terminal *Plaice Place, Port of Los Santos",
+   "location": "Daisy Lee, Terminal, Plaice Place, Port of Los Santos",
    "characters": [
     "Trevor Philips"
    ],
@@ -1237,17 +1236,17 @@
     "Scouting the Port"
    ],
    "unlocks": [
-    "The Merryweather Heist (if By the Book and Cargobob are completed first) (The latter only during Offshore approach)",
-    "Blitz Play Intro (if By the Book and Cargobob are completed first) (The latter only during Offshore approach)"
+    "The Merryweather Heist",
+    "Blitz Play Intro"
    ],
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 08:30."
+     "goal": "Under 08:30 in total."
     },
     {
      "name": "No Boarding",
-     "goal": "Steal the Submersible without boarding the boat."
+     "goal": "Submersible taken without setting foot on the boat."
     }
    ],
    "scripts": [
@@ -1274,13 +1273,14 @@
     "Scouting the Port"
    ],
    "unlocks": [
-    "The Merryweather Heist (Offshore approach) if By the Book and Minisub are completed first) (Offshore approach)",
-    "Blitz Play Intro (Offshore approach) if By the Book and Minisub are completed first) (Offshore approach)"
+    "The Merryweather Heist",
+    "By the Book",
+    "Blitz Play Intro"
    ],
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 05:30."
+     "goal": "Under 05:30 in total."
     }
    ],
    "scripts": [
@@ -1298,7 +1298,7 @@
    "giver": "Heists",
    "heist": "the-merryweather-heist",
    "imageFile": "GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg",
-   "location": "*Floyd's Apartment (start) *SS Bulker *Pier 400 (end) (Freighter) *Sandy Shores Airfield (end) (Offshore)",
+   "location": "Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield",
    "characters": [
     "Trevor Philips",
     "Michael De Santa",
@@ -1313,48 +1313,47 @@
    "unlockedBy": [
     "By the Book",
     "Minisub",
-    "Cargobob (Only if the offshore method was selected)"
+    "Cargobob"
    ],
    "unlocks": [
-    "Blitz Play (if Trash Truck, Tow Truck, Boiler Suits, Masks, Getaway Vehicle, The Hotel Assassination ,Did Somebody Say Yoga? and Hood Safari are completed first)",
-    "Sonar Collections Dock"
+    "Blitz Play"
    ],
    "gold": [
     {
      "name": "Headshots",
-     "goal": "Kill 12 enemies with a headshot"
+     "goal": "12 headshot kills."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 80%"
+     "goal": "Shooting accuracy: 80% or better."
     },
     {
      "name": "Ninja",
-     "goal": "Kill 12 enemies using stealth attacks"
+     "goal": "12 stealth kills."
     },
     {
      "name": "No Alarms",
-     "goal": "Get to the ship interior without being detected"
+     "goal": "Reach the inside of the ship unseen."
     },
     {
      "name": "Container Hunter",
-     "goal": "Find the container within 60 seconds"
+     "goal": "Container located in under 60 s."
     },
     {
      "name": "Salvager",
-     "goal": "Find the container within 02:00"
+     "goal": "Container located in under 02:00."
     },
     {
      "name": "Time",
-     "goal": "Complete within 14:30"
+     "goal": "Under 14:30 in total."
     },
     {
      "name": "Show no Mercenary",
-     "goal": "Eliminate all pursuing Merryweather enemies"
+     "goal": "Every Merryweather pursuer killed."
     },
     {
      "name": "Weathering the Storm",
-     "goal": "Escape the pursuing Merryweather enemies in less than 4 minutes"
+     "goal": "Merryweather pursuers lost in under 04:00."
     }
    ],
    "scripts": [
@@ -1379,7 +1378,7 @@
    "part": "Los Santos, Part II",
    "giver": "Michael De Santa",
    "imageFile": "DidSomebodySayYoga-GTA5.jpg",
-   "location": "*De Santa Residence, Rockford Hills *Burger Shot, San Andreas Avenue, Vespucci Canals",
+   "location": "De Santa Residence, Rockford Hills, Burger Shot, San Andreas Avenue, Vespucci Canals",
    "characters": [
     "Michael De Santa"
    ],
@@ -1391,25 +1390,25 @@
     "Dead Man Walking"
    ],
    "unlocks": [
-    "Blitz Play (if Trash Truck, Tow Truck, Boiler Suits, Masks, Getaway Vehicle, The Hotel Assassination, Hood Safari and The Merryweather Heist are completed first)",
+    "Blitz Play",
     "Yoga"
    ],
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 15:00."
+     "goal": "Under 15:00 in total."
     },
     {
      "name": "Warrior",
-     "goal": "Complete the first Yoga position without fault."
+     "goal": "Yoga pose 1 done with no mistake."
     },
     {
      "name": "Triangle",
-     "goal": "Complete the second Yoga position without fault."
+     "goal": "Yoga pose 2 done with no mistake."
     },
     {
      "name": "Praise the Sun!",
-     "goal": "Complete the third Yoga position without fault."
+     "goal": "Yoga pose 3 done with no mistake."
     }
    ],
    "scripts": [
@@ -1435,7 +1434,7 @@
    "reward": [],
    "unlocksContent": [
     "Sea Races",
-    "Machine Pistol available at Ammu-Nation",
+    "Ammu-Nation: Machine Pistol",
     "Lamar and Trevor able to hang out"
    ],
    "achievement": [],
@@ -1444,20 +1443,20 @@
     "Three's Company"
    ],
    "unlocks": [
-    "Blitz Play (if Trash Truck, Tow Truck, Boiler Suits, Masks, Getaway Vehicle, The Hotel Assassination, Did Somebody Say Yoga? and The Merryweather Heist are completed first)"
+    "Blitz Play"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 07:00."
+     "goal": "Under 07:00 in total."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 70%."
+     "goal": "Shooting accuracy: 70% or better."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 12 enemies with a headshot."
+     "goal": "12 headshot kills."
     }
    ],
    "scripts": [
@@ -1474,7 +1473,7 @@
    "part": "Los Santos, Part II",
    "giver": "Lester Crest",
    "imageFile": "GTA5-mission-hotelassassination.jpg",
-   "location": "*Vespucci Beach *Von Crastenburg Hotel, Richman *Whispymound Drive, Vinewood Hills (end)",
+   "location": "Vespucci Beach, Von Crastenburg Hotel, Richman, Whispymound Drive, Vinewood Hills",
    "characters": [
     "Franklin Clinton"
    ],
@@ -1488,13 +1487,13 @@
     "Fame or Shame"
    ],
    "unlocks": [
-    "Blitz Play (if Trash Truck, Tow Truck, Boiler Suits, Masks, Getaway Vehicle, Did Somebody Say Yoga?, Hood Safari and The Merryweather Heist are completed first)",
+    "Blitz Play",
     "The Multi Target Assassination"
    ],
    "gold": [
     {
      "name": "Sniper Boy",
-     "goal": "Kill the target using a Sniper Rifle"
+     "goal": "Target killed with a sniper rifle."
     }
    ],
    "scripts": [
@@ -1511,7 +1510,7 @@
    "part": "Los Santos, Part II",
    "giver": "Federal Investigation Bureau / Steve Haines",
    "imageFile": "Blitz Play Intro Thumbnail.jpeg",
-   "location": "*Dutch London warehouse **Covington",
+   "location": "Dutch London warehouse,, Covington",
    "characters": [
     "Michael De Santa",
     "Franklin Clinton",
@@ -1519,14 +1518,14 @@
    ],
    "giverWiki": null,
    "reward": [
-    "Dave Norton as a contact for Franklin and Trevor"
+    "New contact for Franklin and Trevor: Dave Norton"
    ],
    "unlocksContent": [],
    "achievement": [],
    "unlockedBy": [
     "By the Book",
     "Minisub",
-    "Cargobob (offshore approach only)"
+    "Cargobob"
    ],
    "unlocks": [
     "Boiler Suits",
@@ -1564,16 +1563,16 @@
     "Blitz Play Intro"
    ],
    "unlocks": [
-    "Blitz Play (if Trash Truck, Tow Truck, Boiler Suits, Getaway Vehicle, The Hotel Assassination ,Did Somebody Say Yoga?, Hood Safari and The Merryweather Heist are completed first)"
+    "Blitz Play"
    ],
    "gold": [
     {
      "name": "Face Time",
-     "goal": "Purchase all masks within 20 seconds."
+     "goal": "All masks bought in under 20 s."
     },
     {
      "name": "Cliché",
-     "goal": "Purchase a white hockey mask for each character."
+     "goal": "A white hockey mask bought for each character."
     }
    ],
    "scripts": [
@@ -1590,7 +1589,7 @@
    "part": "Los Santos, Part II",
    "giver": "Federal Investigation Bureau / Heist Setups",
    "imageFile": "BoilerSuits-GTA5.png",
-   "location": "*Ammu-Nation, Strawberry",
+   "location": "Ammu-Nation, Strawberry",
    "characters": [
     "Michael De Santa",
     "Trevor Philips",
@@ -1604,16 +1603,16 @@
     "Blitz Play Intro"
    ],
    "unlocks": [
-    "Blitz Play (if Trash Truck, Tow Truck, Masks, Getaway Vehicle, The Hotel Assassination ,Did Somebody Say Yoga?, Hood Safari and The Merryweather Heist are completed first)"
+    "Blitz Play"
    ],
    "gold": [
     {
      "name": "Quick Shopper",
-     "goal": "Purchase all outfits within 30 seconds."
+     "goal": "All outfits bought in under 30 s."
     },
     {
      "name": "United Colors",
-     "goal": "Purchase a different color for each character."
+     "goal": "Each character gets a different colour."
     }
    ],
    "scripts": [
@@ -1630,7 +1629,7 @@
    "part": "Los Santos, Part II",
    "giver": "Federal Investigation Bureau / Heist Setups",
    "imageFile": "TrashTruck-GTA5.png",
-   "location": "East Vinewood , El Burro Heights",
+   "location": "East Vinewood, El Burro Heights",
    "characters": [
     "Michael De Santa",
     "Trevor Philips",
@@ -1644,20 +1643,20 @@
     "Blitz Play Intro"
    ],
    "unlocks": [
-    "Blitz Play (if Tow Truck, Boiler Suits, Masks, Getaway Vehicle, The Hotel Assassination ,Did Somebody Say Yoga?, Hood Safari and The Merryweather Heist are completed first)"
+    "Blitz Play"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 5:00."
+     "goal": "Under 5:00 in total."
     },
     {
      "name": "Undented",
-     "goal": "Deliver the Trashmaster with no damage."
+     "goal": "The Trashmaster handed over without a scratch."
     },
     {
      "name": "In The Dust",
-     "goal": "Reach top speed in the Trashmaster."
+     "goal": "Max out the speed of the Trashmaster."
     }
    ],
    "scripts": [
@@ -1674,7 +1673,7 @@
    "part": "Los Santos, Part II",
    "giver": "Federal Investigation Bureau / Heist Setups",
    "imageFile": "TowTruckMission-GTA5.png",
-   "location": "*Autopia Parkway, La Puerta, Los Santos *El Burro Heights",
+   "location": "Autopia Parkway, La Puerta, Los Santos, El Burro Heights",
    "characters": [
     "Michael De Santa",
     "Trevor Philips",
@@ -1688,20 +1687,20 @@
     "Blitz Play Intro"
    ],
    "unlocks": [
-    "Blitz Play (if Trash Truck, Boiler Suits, Masks, Getaway Vehicle, The Hotel Assassination ,Did Somebody Say Yoga?, Hood Safari and The Merryweather Heist are completed first)"
+    "Blitz Play"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 3:00."
+     "goal": "Under 3:00 in total."
     },
     {
      "name": "Not a Scratch",
-     "goal": "Deliver the Tow Truck with no damage."
+     "goal": "The Tow Truck handed over without a scratch."
     },
     {
      "name": "Truckin",
-     "goal": "Reach top speed in the Tow Truck."
+     "goal": "Max out the speed of the Tow Truck."
     }
    ],
    "scripts": [
@@ -1719,7 +1718,7 @@
    "giver": "Heists",
    "heist": "blitz-play",
    "imageFile": "BlitzPlay-Mission-GTAV.png",
-   "location": "*Dutch London warehouse *Cypress Flats *Devin Weston's Mansion",
+   "location": "Dutch London warehouse, Cypress Flats, Devin Weston's Mansion",
    "characters": [
     "Michael De Santa",
     "Franklin Clinton",
@@ -1742,29 +1741,29 @@
     "The Hotel Assassination",
     "Did Somebody Say Yoga?",
     "Hood Safari",
-    "The Merryweather Heist (PS4/Xbox One/PC)"
+    "The Merryweather Heist"
    ],
    "unlocks": [
     "Mr. Richards",
-    "I Fought the Law...",
+    "I Fought the Law..",
     "Death at Sea"
    ],
    "gold": [
     {
      "name": "Hawk Down",
-     "goal": "Shoot down the helicopter as Trevor."
+     "goal": "Trevor shoots the helicopter down."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 12 enemies with a headshot."
+     "goal": "12 headshot kills."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 60%."
+     "goal": "Shooting accuracy: 60% or better."
     },
     {
      "name": "Switcher",
-     "goal": "Switch character 10 times."
+     "goal": "10 character switches."
     }
    ],
    "scripts": [
@@ -1781,7 +1780,7 @@
    "part": "Los Santos, Part II",
    "giver": "Devin Weston",
    "imageFile": "IFoughtTheLaw-Mission-GTAV.png",
-   "location": "*Alta Construction Site *Senora Freeway *Cassidy Creek Bridge *Hayes Autos",
+   "location": "Alta Construction Site, Senora Freeway, Cassidy Creek Bridge, Hayes Autos",
    "characters": [
     "Franklin Clinton",
     "Michael De Santa",
@@ -1790,9 +1789,9 @@
    "giverWiki": null,
    "reward": [],
    "unlocksContent": [
-    "Final Upgrades at Los Santos Customs (limo window tints, 100% brakes, armor and engine upgrades etc.)",
+    "Final Upgrades at Los Santos Customs",
     "Nightstick at Ammu-Nation",
-    "Cheetah and Entity XF available on Legendary Motorsport website."
+    "Cheetah and Entity XF available on Legendary Motorsport website"
    ],
    "achievement": [],
    "unlockedBy": [
@@ -1800,28 +1799,28 @@
    ],
    "unlocks": [
     "Eye in the Sky",
-    "The Vice Assassination (if The Multi Target Assassination is completed first)"
+    "The Vice Assassination"
    ],
    "gold": [
     {
      "name": "Tight Squeeze",
-     "goal": "Race between the two trucks."
+     "goal": "Drive between the two trucks."
     },
     {
      "name": "Bus Passed",
-     "goal": "Race between the two buses."
+     "goal": "Drive between the two buses."
     },
     {
      "name": "Follow the Leader",
-     "goal": "Follow Trevor through the tunnel."
+     "goal": "Stay behind Trevor in the tunnel."
     },
     {
      "name": "Time",
-     "goal": "Complete within 12:00."
+     "goal": "Under 12:00 in total."
     },
     {
      "name": "Split Seconds",
-     "goal": "Use Franklin's special ability during the race."
+     "goal": "Franklin's special ability used in the race."
     }
    ],
    "scripts": [
@@ -1838,7 +1837,7 @@
    "part": "Los Santos, Part II",
    "giver": "Devin Weston",
    "imageFile": "Eyeinthesky-GTAV.jpg",
-   "location": "*Dutch London Street warehouse (Franklin) *Mission Row Police Station (Trevor) *Hawick *Los Santos International Airport",
+   "location": "Dutch London Street warehouse, Mission Row Police Station, Hawick, Los Santos International Airport",
    "characters": [
     "Franklin Clinton",
     "Trevor Philips"
@@ -1853,20 +1852,20 @@
     "I Fought the Law..."
    ],
    "unlocks": [
-    "Caida Libre (if Mr. Richards is completed first)"
+    "Caida Libre"
    ],
    "gold": [
     {
      "name": "Not a Scratch",
-     "goal": "Deliver the Z-Type with no damage"
+     "goal": "The Z-Type handed over without a scratch."
     },
     {
      "name": "Eavesdropper",
-     "goal": "Listen to 3 conversations"
+     "goal": "3 conversations overheard."
     },
     {
      "name": "I See You",
-     "goal": "Find Chad's hiding place on the 1st attempt"
+     "goal": "Chad's hiding spot found on the first try."
     }
    ],
    "scripts": [
@@ -1883,16 +1882,16 @@
    "part": "Los Santos, Part II",
    "giver": "Solomon Richards",
    "imageFile": "MrRichards-GTAV-Mission.jpg",
-   "location": "*Richards Majestic Productions, Backlot City *Innocence Boulevard, East Los Santos",
+   "location": "Richards Majestic Productions, Backlot City, Innocence Boulevard, East Los Santos",
    "characters": [
     "Michael De Santa"
    ],
    "giverWiki": null,
    "reward": [
-    "Solomon Richards as a contact for Michael",
+    "New contact for Michael: Solomon Richards",
     "Michael can access Backlot City",
-    "Solomon Richards as a Director Mode character.",
-    "Musket available at Ammu-Nation"
+    "Director Mode: Solomon Richards",
+    "Ammu-Nation: Musket"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -1900,25 +1899,25 @@
     "Blitz Play"
    ],
    "unlocks": [
-    "Caida Libre (if Eye in the Sky is completed first)",
+    "Caida Libre",
     "Negativity"
    ],
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 10:00."
+     "goal": "Under 10:00 in total."
     },
     {
      "name": "Silent Assassin",
-     "goal": "Kill 3 enemies using stealth attacks."
+     "goal": "3 stealth kills."
     },
     {
      "name": "Can't Touch This 2.0",
-     "goal": "Take no damage during the fight with Rocco."
+     "goal": "Beat Rocco without taking a hit."
     },
     {
      "name": "Perfect Touchdown",
-     "goal": "Land the Frogger without damaging it."
+     "goal": "Frogger landed undamaged."
     }
    ],
    "scripts": [
@@ -1935,14 +1934,15 @@
    "part": "Los Santos, Part II",
    "giver": "Martin Madrazo",
    "imageFile": "CaidaLibre-GTA5.png",
-   "location": "*La Fuente Blanca, Vinewood Hills *East Galileo Avenue, Vinewood Hills *Union Road, Blaine County *Stoner Cement Works, Senora Road",
+   "location": "La Fuente Blanca, Vinewood Hills, East Galileo Avenue, Vinewood Hills, Union Road, Blaine County, Stoner Cement Works, Senora Road",
    "characters": [
     "Michael De Santa",
     "Trevor Philips"
    ],
    "giverWiki": null,
    "reward": [
-    "Patricia Madrazo as a Director Mode character. (enhanced version only) Martin Madrazo as a contact for Trevor."
+    "Director Mode: Patricia Madrazo (Enhanced)",
+    "Martin Madrazo as a contact for Trevor"
    ],
    "unlocksContent": [],
    "achievement": [
@@ -1959,19 +1959,19 @@
    "gold": [
     {
      "name": "Floor It",
-     "goal": "Reach top speed on the Sanchez."
+     "goal": "Max out the speed of the Sanchez."
     },
     {
      "name": "Glued to the Seat",
-     "goal": "Don't fall off the Sanchez during the chase."
+     "goal": "Stay on the Sanchez for the whole chase."
     },
     {
      "name": "One Two Three",
-     "goal": "Shoot down the plane with 3 shots only."
+     "goal": "Plane downed with only 3 shots."
     },
     {
      "name": "Mission Time",
-     "goal": "Complete the mission in 9:45"
+     "goal": "Under 9:45 in total."
     }
    ],
    "scripts": [
@@ -1988,13 +1988,13 @@
    "part": "Los Santos, Part II",
    "giver": "Devin Weston",
    "imageFile": "DeepInside-GTA5.png",
-   "location": "*Richards Majestic Productions, Backlot City *Hayes Autos, Little Bighorn Avenue, South Los Santos",
+   "location": "Richards Majestic Productions, Backlot City, Hayes Autos, Little Bighorn Avenue, South Los Santos",
    "characters": [
     "Franklin Clinton"
    ],
    "giverWiki": null,
    "reward": [
-    "JB 700 available to buy at Legendary Motorsport."
+    "Legendary Motorsport: JB 700"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -2002,28 +2002,28 @@
     "Caida Libre"
    ],
    "unlocks": [
-    "Bury the Hatchet (if Surveying the Score is completed first)"
+    "Bury the Hatchet"
    ],
    "gold": [
     {
      "name": "Not a Scratch",
-     "goal": "Deliver the JB 700 with minimal damage."
+     "goal": "The JB 700 handed over almost intact."
     },
     {
      "name": "Fastest Speed",
-     "goal": "Reach top speed in the JB 700."
+     "goal": "Max out the speed of the JB 700."
     },
     {
      "name": "Stealthy Recasting",
-     "goal": "Knock out the actor with a stealth attack."
+     "goal": "Stealth takedown on the actor."
     },
     {
      "name": "Premature Ejector",
-     "goal": "Use the ejector seat within 10 seconds."
+     "goal": "Ejector seat used within 10 s."
     },
     {
      "name": "Second Strike",
-     "goal": "Run over the actor with the JB 700."
+     "goal": "Run the actor down with the JB 700."
     }
    ],
    "scripts": [
@@ -2040,16 +2040,16 @@
    "part": "Blaine County, Part II",
    "giver": "Trevor Philips",
    "imageFile": "Minor-turbulence.png",
-   "location": "*De Santa Residence, Rockford Hills *Trevor's Trailer, Zancudo Avenue, Sandy Shores *McKenzie Field, Grapeseed *Merryweather Cargo Plane, above Senora Freeway *East of Los Santos International Airport *High above the Alamo Sea *Sandy Shores",
+   "location": "De Santa Residence, Rockford Hills, Trevor's Trailer, Zancudo Avenue, Sandy Shores, McKenzie Field, Grapeseed, Merryweather Cargo Plane, above Senora Freeway, East of Los Santos International Airport, High above the Alamo Sea, Sandy Shores",
    "characters": [
     "Trevor Philips"
    ],
    "giverWiki": null,
    "reward": [
-    "Parachute available at Ammu-Nation",
-    "Homing Launcher available at Ammu-Nation ( )",
+    "Ammu-Nation: Parachute",
+    "Ammu-Nation ( ): Homing Launcher",
     "Railgun at Ammu-Nation",
-    "Ability to play as Michael and Trevor again"
+    "Michael and Trevor playable again"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -2061,16 +2061,16 @@
     "The Civil Border Patrol",
     "Risk Assessment",
     "Fucked Up",
-    "The Construction Assassination (if The Bus Assassination is completed first)"
+    "The Construction Assassination"
    ],
    "gold": [
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 80%."
+     "goal": "Shooting accuracy: 80% or better."
     },
     {
      "name": "Four Wheel Flier",
-     "goal": "Exit the cargo plane in the Mesa."
+     "goal": "Leave the cargo plane driving the Mesa."
     }
    ],
    "scripts": [
@@ -2087,7 +2087,7 @@
    "part": "Blaine County, Part II",
    "giver": "Federal Investigation Bureau / Steve Haines",
    "imageFile": "PaletoScoreSetup-GTA5.png",
-   "location": "*Liquor Ace, Sandy Shores *Paleto Boulevard, Paleto Bay *Blaine County Savings Bank, Paleto Bay",
+   "location": "Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay",
    "characters": [
     "Michael De Santa",
     "Trevor Philips"
@@ -2095,7 +2095,7 @@
    "giverWiki": null,
    "reward": [],
    "unlocksContent": [
-    "Heist Crew Members as Director Mode characters"
+    "Director Mode: Heist Crew Members"
    ],
    "achievement": [],
    "unlockedBy": [
@@ -2108,11 +2108,11 @@
    "gold": [
     {
      "name": "Leisurely Drive",
-     "goal": "Drive to the bank within 03:30."
+     "goal": "At the bank in under 03:30."
     },
     {
      "name": "Winner",
-     "goal": "Win the race back to the meth lab."
+     "goal": "First back to the meth lab."
     }
    ],
    "scripts": [
@@ -2143,16 +2143,16 @@
     "Paleto Score Setup"
    ],
    "unlocks": [
-    "The Paleto Score (If Predator is completed first)"
+    "The Paleto Score"
    ],
    "gold": [
     {
      "name": "Head Hunter",
-     "goal": "Kill 5 enemies with a headshot."
+     "goal": "5 headshot kills."
     },
     {
      "name": "Sticky Strategist",
-     "goal": "Stop the convoy using a sticky bomb trap."
+     "goal": "Convoy stopped with a sticky bomb trap."
     }
    ],
    "scripts": [
@@ -2169,7 +2169,7 @@
    "part": "Blaine County, Part II",
    "giver": "Trevor Philips",
    "imageFile": "PredatorMission-GTA5.png",
-   "location": "*Trevor's Trailer, Sandy Shores *Great Ocean Highway, North Chumash *Sandy Shores Airfield, Sandy Shores *Raton Canyon, Blaine County",
+   "location": "Trevor's Trailer, Sandy Shores, Great Ocean Highway, North Chumash, Sandy Shores Airfield, Sandy Shores, Raton Canyon, Blaine County",
    "characters": [
     "Trevor Philips",
     "Michael De Santa",
@@ -2183,25 +2183,25 @@
     "Paleto Score Setup"
    ],
    "unlocks": [
-    "The Paleto Score (If Military Hardware is completed first)",
-    "Exercising Demons for Franklin"
+    "The Paleto Score",
+    "Exercising Demons - Franklin"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 9:00."
+     "goal": "Under 9:00 in total."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 70%."
+     "goal": "Shooting accuracy: 70% or better."
     },
     {
      "name": "Headshots",
-     "goal": "Kill three enemies with a headshot."
+     "goal": "3 headshot kills."
     },
     {
      "name": "Thin the Herd",
-     "goal": "Don't kill any animals."
+     "goal": "No animal killed."
     }
    ],
    "scripts": [
@@ -2219,7 +2219,7 @@
    "giver": "Heists",
    "heist": "the-paleto-score",
    "imageFile": "ThePaletoScore-GTA5.png",
-   "location": "*Liquor Ace, Sandy Shores *Paleto Boulevard, Paleto Bay *Blaine County Savings Bank, Paleto Bay *Cluckin' Bell factory, Paleto Bay *Marina Drive, Sandy Shores",
+   "location": "Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay, Cluckin' Bell factory, Paleto Bay, Marina Drive, Sandy Shores",
    "characters": [
     "Michael De Santa",
     "Trevor Philips",
@@ -2243,19 +2243,19 @@
    "gold": [
     {
      "name": "Let it Rain",
-     "goal": "Fire over 4000 bullets."
+     "goal": "More than 4,000 rounds fired."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 50%."
+     "goal": "Shooting accuracy: 50% or better."
     },
     {
      "name": "Mission Time",
-     "goal": "Complete within 16:00."
+     "goal": "Under 16:00 in total."
     },
     {
      "name": "Collateral Damage",
-     "goal": "Cause $1,000,000 damage in Paleto Bay."
+     "goal": "$1,000,000 of damage in Paleto Bay."
     }
    ],
    "scripts": [
@@ -2276,7 +2276,7 @@
    "part": "Blaine County, Part II",
    "giver": "Trevor Philips",
    "imageFile": "Derailed-GTA5.png",
-   "location": "*Trevor's Trailer, Sandy Shores *Raton Canyon Bridge, Raton Canyon *Alamo Sea, East of Raton Canyon *North Chumash",
+   "location": "Trevor's Trailer, Sandy Shores, Raton Canyon Bridge, Raton Canyon, Alamo Sea, East of Raton Canyon, North Chumash",
    "characters": [
     "Trevor Philips",
     "Michael De Santa"
@@ -2294,15 +2294,15 @@
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 11:30"
+     "goal": "Under 11:30 in total."
     },
     {
      "name": "Fastest Speed",
-     "goal": "Reach top speed on the Sanchez"
+     "goal": "Max out the speed of the Sanchez."
     },
     {
      "name": "Better than CJ",
-     "goal": "Land on the train using the 1st jump."
+     "goal": "Land on the train with the first jump."
     }
    ],
    "scripts": [
@@ -2319,7 +2319,7 @@
    "part": "Blaine County, Part II",
    "giver": "Federal Investigation Bureau / Steve Haines",
    "imageFile": "MonkeyBusiness-GTA5.png",
-   "location": "*Cape Catfish, Blaine County (Start) *Humane Labs and Research, San Chianski Mountain Range *Sandy Shores Airfield *La Fuente Blanca, Senora Road (End)",
+   "location": "Cape Catfish, Blaine County, Humane Labs and Research, San Chianski Mountain Range, Sandy Shores Airfield, La Fuente Blanca, Senora Road",
    "characters": [
     "Michael De Santa",
     "Trevor Philips",
@@ -2343,19 +2343,19 @@
    "gold": [
     {
      "name": "Stunner",
-     "goal": "Stun 8 enemies with the Stun Gun."
+     "goal": "8 enemies stunned with the stun gun."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 15 enemies with a headshot."
+     "goal": "15 headshot kills."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 70%."
+     "goal": "Shooting accuracy: 70% or better."
     },
     {
      "name": "Mission Time",
-     "goal": "Complete within 13:30."
+     "goal": "Under 13:30 in total."
     }
    ],
    "scripts": [
@@ -2372,7 +2372,7 @@
    "part": "Los Santos, Part III",
    "giver": "Trevor Philips",
    "imageFile": "HangTen-Mission-GTAV.png",
-   "location": "*Floyd's Apartment, Vespucci Beach *Vanilla Unicorn. Elgin Avenue, Strawberry",
+   "location": "Floyd's Apartment, Vespucci Beach, Vanilla Unicorn. Elgin Avenue, Strawberry",
    "characters": [
     "Trevor Philips",
     "Michael De Santa"
@@ -2380,8 +2380,8 @@
    "giverWiki": null,
    "reward": [
     "New safehouse",
-    "Michael, Franklin and Trevor now have bonuses at Vanilla Unicorn",
-    "Mr. Raspberry Jam as a custom item for Trevor's Bodhi"
+    "Vanilla Unicorn bonuses for all three protagonists",
+    "Trevor's Bodhi: Mr. Raspberry Jam item"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -2395,7 +2395,7 @@
    "gold": [
     {
      "name": "Mission Time",
-     "goal": "Complete within 04:00."
+     "goal": "Under 04:00 in total."
     }
    ],
    "scripts": [
@@ -2428,29 +2428,29 @@
     "Hang Ten"
    ],
    "unlocks": [
-    "Bury the Hatchet (if Deep Inside is completed first)",
+    "Bury the Hatchet",
     "Surreal Estate"
    ],
    "gold": [
     {
      "name": "Perfect Distance",
-     "goal": "Follow the vans without being warned on distance."
+     "goal": "Tail the vans with no distance warning."
     },
     {
      "name": "Cavity Search",
-     "goal": "Find the construction hole within 20 seconds."
+     "goal": "Construction hole found in under 20 s."
     },
     {
      "name": "Under the Bridge",
-     "goal": "Fly under the bridge whilst following the security vans."
+     "goal": "Pass under the bridge while tailing the security vans."
     },
     {
      "name": "Tunnel Flight",
-     "goal": "Fly through the tunnel whilst following the security vans."
+     "goal": "Pass through the tunnel while tailing the security vans."
     },
     {
      "name": "Mission Time",
-     "goal": "Complete within 11:00."
+     "goal": "Under 11:00 in total."
     }
    ],
    "scripts": [
@@ -2467,14 +2467,14 @@
    "part": "Los Santos, Part III",
    "giver": "Michael De Santa",
    "imageFile": "BuryTheHatchet-Mission-GTAV.png",
-   "location": "*De Santa Residence, Rockford Hills , Michael *Los Santos International Airport *Cavalry Boulevard, Ludendorff, State of North Yankton , Trevor *Sandy Shores Airfield *Ludendorff Church and Cemetery, Ludendorff, State of North Yankton , After the shootout *Pacific Ocean, off the coast of North Chumash *Sandy Shores Airfield",
+   "location": "De Santa Residence, Rockford Hills, Michael, Los Santos International Airport, Cavalry Boulevard, Ludendorff, State of North Yankton, Trevor, Sandy Shores Airfield, Ludendorff Church and Cemetery, Ludendorff, State of North Yankton, After the shootout, Pacific Ocean, off the coast of North Chumash, Sandy Shores Airfield",
    "characters": [
     "Michael De Santa",
     "Trevor Philips"
    ],
    "giverWiki": null,
    "reward": [
-    "Wei Cheng as a contact for Trevor."
+    "New contact for Trevor: Wei Cheng"
    ],
    "unlocksContent": [],
    "achievement": [
@@ -2490,15 +2490,15 @@
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 11:00."
+     "goal": "Under 11:00 in total."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 20 enemies with a headshot."
+     "goal": "20 headshot kills."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 80%."
+     "goal": "Shooting accuracy: 80% or better."
     }
    ],
    "scripts": [
@@ -2515,14 +2515,14 @@
    "part": "Los Santos, Part III",
    "giver": "Devin Weston",
    "imageFile": "PackMan-Mission-GTAV.png",
-   "location": "*Lamar's House, Strawberry *Glass Heroes Auto Repairs, Strawberry *Hayes Autos, South Los Santos *Procopio Truck Stop, Senora Freeway (end)",
+   "location": "Lamar's House, Strawberry, Glass Heroes Auto Repairs, Strawberry, Hayes Autos, South Los Santos, Procopio Truck Stop, Senora Freeway",
    "characters": [
     "Franklin Clinton",
     "Trevor Philips"
    ],
    "giverWiki": null,
    "reward": [
-    "Monroe available to purchase from Legendary Motorsport."
+    "Monroe available to purchase from Legendary Motorsport"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -2535,15 +2535,15 @@
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 12:00"
+     "goal": "Under 12:00 in total."
     },
     {
      "name": "Not a Scratch",
-     "goal": "Complete with minimal damage to the JB 700"
+     "goal": "The JB 700 kept almost intact."
     },
     {
      "name": "Shredder",
-     "goal": "Take out 3 cop cars using the spikes"
+     "goal": "3 police cars stopped with the spike strips."
     }
    ],
    "scripts": [
@@ -2560,14 +2560,14 @@
    "part": "Los Santos, Part III",
    "giver": "Franklin Clinton",
    "imageFile": "FreshMeat-Mission-GTAV.png",
-   "location": "*Clinton Residence (Start) *Raven Slaughterhouse *Michael's Mansion (End)",
+   "location": "Clinton Residence, Raven Slaughterhouse, Michael's Mansion",
    "characters": [
     "Franklin Clinton",
     "Michael De Santa"
    ],
    "giverWiki": null,
    "reward": [
-    "Ability to play as Michael again"
+    "Michael playable again"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -2581,23 +2581,23 @@
    "gold": [
     {
      "name": "Switch Limiter",
-     "goal": "Don't switch more than 3 times"
+     "goal": "At most 3 character switches."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 70%"
+     "goal": "Shooting accuracy: 70% or better."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 10 enemies with headshots"
+     "goal": "10 headshot kills."
     },
     {
      "name": "Swift Rescue",
-     "goal": "Rescue Michael within 3:30"
+     "goal": "Michael saved in under 03:30."
     },
     {
      "name": "Sense of Direction",
-     "goal": "Don't use a map waypoint."
+     "goal": "No map waypoint used."
     }
    ],
    "scripts": [
@@ -2632,15 +2632,15 @@
    "gold": [
     {
      "name": "Eagle Eye",
-     "goal": "Check all license plates."
+     "goal": "Every licence plate checked."
     },
     {
      "name": "He Missed a Spot",
-     "goal": "Follow the janitor without being spotted."
+     "goal": "Tail the janitor unseen."
     },
     {
      "name": "Time",
-     "goal": "Complete within 09:00."
+     "goal": "Under 09:00 in total."
     }
    ],
    "scripts": [
@@ -2657,7 +2657,7 @@
    "part": "Los Santos, Part III",
    "giver": "Lester Crest",
    "imageFile": "ArchitectsPlans-Mission-GTAV.png",
-   "location": "*Mile High Club *Darnell Bros.",
+   "location": "Mile High Club, Darnell Bros.",
    "characters": [
     "Franklin Clinton"
    ],
@@ -2669,14 +2669,15 @@
     "Cleaning out the Bureau"
    ],
    "unlocks": [
-    "The Bureau Raid (Roof), or",
-    "Fire Truck, and Getaway Vehicle (Covert)",
-    "Legal Trouble (if The Ballad of Rocco and Reuniting the Family are completed first)"
+    "The Bureau Raid",
+    "Fire Truck",
+    "Getaway Vehicle",
+    "Legal Trouble"
    ],
    "gold": [
     {
      "name": "Quick Getaway",
-     "goal": "Leave the construction site within 45 seconds."
+     "goal": "Out of the construction site in under 45 s."
     }
    ],
    "scripts": [
@@ -2706,16 +2707,16 @@
     "Architect's Plans"
    ],
    "unlocks": [
-    "The Bureau Raid (if Getaway Vehicle is completed first)"
+    "The Bureau Raid"
    ],
    "gold": [
     {
      "name": "What is your Emergency?",
-     "goal": "Call 911 to contact the fire department."
+     "goal": "Dial 911 for the fire department."
     },
     {
      "name": "Not a Scratch",
-     "goal": "Deliver the Fire Truck with no damage."
+     "goal": "The Fire Truck handed over without a scratch."
     }
    ],
    "scripts": [
@@ -2736,7 +2737,7 @@
    "characters": [],
    "giverWiki": null,
    "reward": [
-    "Michael can hang out with Amanda and Jimmy again",
+    "Hang-outs with Amanda and Jimmy back for Michael",
     "The Tennis Court in Michael's Mansion becomes available again"
    ],
    "unlocksContent": [],
@@ -2746,14 +2747,14 @@
    ],
    "unlocks": [
     "Doting Dad",
-    "Legal Trouble (if The Ballad of Rocco and Architect's Plans are completed first)",
-    "Lamar Down (if The Wrap Up is completed first)",
-    "Exercising Demons for Trevor"
+    "Legal Trouble",
+    "Lamar Down",
+    "Exercising Demons - Trevor"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 10:30"
+     "goal": "Under 10:30 in total."
     }
    ],
    "scripts": [
@@ -2771,7 +2772,7 @@
    "giver": "Heists",
    "heist": "the-bureau-raid",
    "imageFile": "TheBureauRaid-GTAV-Thumbnail.jpg",
-   "location": "Covert *Darnell Bros. (start) *FIB Headquarters *Lester's House (end) ---- Roof *Darnell Bros. (start) *NOOSE Headquarters *FIB Headquarters *3671 Whispymound Drive (end)",
+   "location": "Covert, Darnell Bros., FIB Headquarters, Lester's House ---- Roof, Darnell Bros., NOOSE Headquarters, FIB Headquarters, 3671 Whispymound Drive",
    "characters": [
     "Michael De Santa",
     "Franklin Clinton"
@@ -2785,8 +2786,9 @@
     "The Government Gimps"
    ],
    "unlockedBy": [
-    "Architect's Plans (Roof)",
-    "Fire Truck and Getaway Vehicle (Covert)"
+    "Architect's Plans",
+    "Fire Truck",
+    "Getaway Vehicle"
    ],
    "unlocks": [
     "The Wrap Up",
@@ -2795,43 +2797,43 @@
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 18:00."
+     "goal": "Under 18:00 in total."
     },
     {
      "name": "Out of Breath",
-     "goal": "Escape with 40% oxygen remaining"
+     "goal": "Get out with 40% oxygen or more."
     },
     {
      "name": "You Missed a Spot",
-     "goal": "Complete the mopping section within 03:00"
+     "goal": "Mopping part done in under 03:00."
     },
     {
      "name": "Abseiler",
-     "goal": "Abseil down the elevator shaft within 30 seconds"
+     "goal": "Down the lift shaft on the rope in under 30 s."
     },
     {
      "name": "Time",
-     "goal": "Complete within 19:00"
+     "goal": "Under 19:00 in total."
     },
     {
      "name": "No Innocents",
-     "goal": "Don't kill any innocent civilians"
+     "goal": "No innocent bystander killed."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 20 enemies with a headshot"
+     "goal": "20 headshot kills."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 70%"
+     "goal": "Shooting accuracy: 70% or better."
     },
     {
      "name": "Perfect Drop",
-     "goal": "Land perfectly on the main section of the roof."
+     "goal": "Touch down on the main part of the roof."
     },
     {
      "name": "Hacker",
-     "goal": "Hack the system within 45 seconds"
+     "goal": "System hacked in under 45 s."
     }
    ],
    "scripts": [
@@ -2869,20 +2871,20 @@
     "The Bureau Raid"
    ],
    "unlocks": [
-    "Lamar Down (if Reuniting the Family is completed first)"
+    "Lamar Down"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 07:00"
+     "goal": "Under 07:00 in total."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 18 enemies with a headshot"
+     "goal": "18 headshot kills."
     },
     {
      "name": "Buzz Off!",
-     "goal": "Shoot down the pursuing helicopter"
+     "goal": "Pursuing helicopter downed."
     }
    ],
    "scripts": [
@@ -2899,7 +2901,7 @@
    "part": "Los Santos, Part III",
    "giver": "Franklin Clinton",
    "imageFile": "LamarDown-Mission-GTAV.png",
-   "location": "*3671 Whispymound Drive, Vinewood Hills *Paleto Forest Sawmill, Paleto Bay *Lamar Davis' House, Forum Drive",
+   "location": "3671 Whispymound Drive, Vinewood Hills, Paleto Forest Sawmill, Paleto Bay, Lamar Davis' House, Forum Drive",
    "characters": [
     "Franklin Clinton",
     "Michael De Santa",
@@ -2907,7 +2909,7 @@
    ],
    "giverWiki": null,
    "reward": [
-    "Tanisha Jackson as a Director Mode character. (enhanced version only)"
+    "Director Mode: Tanisha Jackson (Enhanced)"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -2916,24 +2918,24 @@
     "Reuniting the Family"
    ],
    "unlocks": [
-    "Meltdown (if Legal Trouble is completed first)"
+    "Meltdown"
    ],
    "gold": [
     {
      "name": "Headshots",
-     "goal": "Kill 18 enemies with a headshot"
+     "goal": "18 headshot kills."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 70%"
+     "goal": "Shooting accuracy: 70% or better."
     },
     {
      "name": "Three Way",
-     "goal": "Kill an enemy with all 3 characters"
+     "goal": "Each of the 3 characters kills at least one enemy."
     },
     {
      "name": "Time",
-     "goal": "Complete within 13:30"
+     "goal": "Under 13:30 in total."
     }
    ],
    "scripts": [
@@ -2962,12 +2964,12 @@
     "Fresh Meat"
    ],
    "unlocks": [
-    "Legal Trouble (if Reuniting the Family and Architect's Plans are completed first)"
+    "Legal Trouble"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 03:00"
+     "goal": "Under 03:00 in total."
     }
    ],
    "scripts": [
@@ -2984,7 +2986,7 @@
    "part": "Los Santos, Part III",
    "giver": "Solomon Richards",
    "imageFile": "LegalTrouble-GTAV-Mission.jpg",
-   "location": "*Richards Majestic Productions, Backlot City *Los Santos International Airport",
+   "location": "Richards Majestic Productions, Backlot City, Los Santos International Airport",
    "characters": [
     "Michael De Santa"
    ],
@@ -2998,24 +3000,24 @@
     "Architect's Plans"
    ],
    "unlocks": [
-    "Meltdown (if Lamar Down is completed first)"
+    "Meltdown"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 05:30."
+     "goal": "Under 05:30 in total."
     },
     {
      "name": "Floor It",
-     "goal": "Reach top speed in any car."
+     "goal": "Max out the speed of any car."
     },
     {
      "name": "Clean Escape",
-     "goal": "Lose the wanted level within 02:00."
+     "goal": "Wanted level shaken off in under 02:00."
     },
     {
      "name": "News Hound",
-     "goal": "View the Weazel News camera for 15 seconds."
+     "goal": "Weazel News camera view kept for 15 s."
     }
    ],
    "scripts": [
@@ -3032,7 +3034,7 @@
    "part": "Los Santos, Part III",
    "giver": "Michael De Santa",
    "imageFile": "Meltdown-Mission-GTAV.png",
-   "location": "*Ponsonbys, Portola Drive (Start) *Oriental Theater, Vinewood Boulevard *De Santa Residence, Rockford Hills (End)",
+   "location": "Ponsonbys, Portola Drive, Oriental Theater, Vinewood Boulevard, De Santa Residence, Rockford Hills",
    "characters": [
     "Michael De Santa"
    ],
@@ -3054,19 +3056,19 @@
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 6:30"
+     "goal": "Under 6:30 in total."
     },
     {
      "name": "Pedal to the Metal",
-     "goal": "Reach top speed in any vehicle"
+     "goal": "Max out the speed of any vehicle."
     },
     {
      "name": "Tier One Operator",
-     "goal": "Kill 12 enemies with a headshot"
+     "goal": "12 headshot kills."
     },
     {
      "name": "Headshot Rescue",
-     "goal": "Rescue Amanda and Tracey with a headshot"
+     "goal": "Amanda and Tracey freed with headshots."
     }
    ],
    "scripts": [
@@ -3097,8 +3099,11 @@
     "Meltdown"
    ],
    "unlocks": [
-    "Stingers and Gauntlet (subtle approach)",
-    "Getaway Vehicle, Driller and Sidetracked (obvious approach)"
+    "Stingers",
+    "Gauntlet",
+    "Getaway Vehicle",
+    "Driller",
+    "Sidetracked"
    ],
    "gold": [],
    "scripts": [],
@@ -3124,16 +3129,16 @@
     "Planning the Big Score"
    ],
    "unlocks": [
-    "The Big Score (Only if the three Gauntlet missions have already been completed)"
+    "The Big Score"
    ],
    "gold": [
     {
      "name": "Escapee",
-     "goal": "Steal the Police Transporter and escape within 02:00."
+     "goal": "Police Transporter taken and away in under 02:00."
     },
     {
      "name": "Not a Scratch",
-     "goal": "Deliver the Police Transporter with no damage."
+     "goal": "The Police Transporter handed over without a scratch."
     }
    ],
    "scripts": [
@@ -3150,7 +3155,7 @@
    "part": "Los Santos, Part III",
    "giver": "Lester Crest",
    "imageFile": "GTA 5-mission-gauntlets.jpg.jpg",
-   "location": "*Pillbox Hill *Rockford Hills *Mission Row",
+   "location": "Pillbox Hill, Rockford Hills, Mission Row",
    "characters": [
     "Michael De Santa",
     "Franklin Clinton",
@@ -3164,20 +3169,20 @@
     "Planning the Big Score"
    ],
    "unlocks": [
-    "The Big Score (only if Stingers has already been completed)"
+    "The Big Score"
    ],
    "gold": [
     {
      "name": "Mapped",
-     "goal": "Deliver the Gauntlet pictured in the email."
+     "goal": "Bring the Gauntlet shown in the email."
     },
     {
      "name": "Not a Scratch",
-     "goal": "Deliver the Gauntlet with no damage."
+     "goal": "The Gauntlet handed over without a scratch."
     },
     {
      "name": "Pimped Out",
-     "goal": "Spend $17000 modifying the Gauntlet."
+     "goal": "$17,000 spent on Gauntlet upgrades."
     }
    ],
    "scripts": [
@@ -3194,7 +3199,7 @@
    "part": "Los Santos, Part III",
    "giver": "Lester Crest",
    "imageFile": "Driller-GTAV-Thumbnail.jpg",
-   "location": "*La Mesa, East Los Santos",
+   "location": "La Mesa, East Los Santos",
    "characters": [
     "Michael De Santa",
     "Franklin Clinton",
@@ -3208,16 +3213,16 @@
     "Planning the Big Score"
    ],
    "unlocks": [
-    "The Big Score (only if Sidetracked and Getaway Vehicle have already been completed)"
+    "The Big Score"
    ],
    "gold": [
     {
      "name": "Sneak Thief",
-     "goal": "Steal the Cutter without being detected"
+     "goal": "Take the Cutter unseen."
     },
     {
      "name": "Time",
-     "goal": "Complete within 05:00"
+     "goal": "Under 05:00 in total."
     }
    ],
    "scripts": [
@@ -3234,7 +3239,7 @@
    "part": "Los Santos, Part III",
    "giver": "Lester Crest",
    "imageFile": "Sidetracked-GTAV-Thumbnail.jpg",
-   "location": "*Davis Quartz *Grand Senora Desert",
+   "location": "Davis Quartz, Grand Senora Desert",
    "characters": [
     "Michael De Santa",
     "Franklin Clinton",
@@ -3248,16 +3253,16 @@
     "Planning the Big Score"
    ],
    "unlocks": [
-    "The Big Score (only if Driller and Getaway Vehicle have already been completed)"
+    "The Big Score"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 04:30."
+     "goal": "Under 04:30 in total."
     },
     {
      "name": "Undetected",
-     "goal": "Steal the train without being detected."
+     "goal": "Take the train unseen."
     }
    ],
    "scripts": [
@@ -3275,7 +3280,7 @@
    "giver": "Heists",
    "heist": "the-big-score",
    "imageFile": "GTA5-mission-heist-thebigscore-custom.jpg",
-   "location": "Subtle *Vanilla Unicorn *Strawberry *De Santa Residence , Obvious *Vanilla Unicorn *Arcadius Business Center *McKenzie Field Hangar",
+   "location": "Subtle, Vanilla Unicorn, Strawberry, De Santa Residence, Obvious, Vanilla Unicorn, Arcadius Business Center, McKenzie Field Hangar",
    "characters": [
     "Michael De Santa",
     "Franklin Clinton",
@@ -3283,53 +3288,52 @@
    ],
    "giverWiki": null,
    "reward": [
-    "Advanced Rifle available at Ammu-Nation"
+    "Ammu-Nation: Advanced Rifle"
    ],
    "unlocksContent": [],
    "achievement": [
     "The Big One!"
    ],
    "unlockedBy": [
-    "Subtle",
     "Stingers",
-    "Gauntlet , Obvious",
+    "Gauntlet",
     "Getaway Vehicle",
     "Driller",
     "Sidetracked"
    ],
    "unlocks": [
-    "Something Sensible (Option A)",
-    "The Time's Come (Option B)",
-    "The Third Way (Option C)"
+    "Something Sensible",
+    "The Time's Come",
+    "The Third Way"
    ],
    "gold": [
     {
      "name": "Headshots",
-     "goal": "Kill 20 enemies with a headshot"
+     "goal": "20 headshot kills."
     },
     {
      "name": "Signal Man",
-     "goal": "Perform less than 10 traffic light changes"
+     "goal": "Fewer than 10 traffic light switches."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 60%"
+     "goal": "Shooting accuracy: 60% or better."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 20 enemies with a headshot"
+     "goal": "20 headshot kills."
     },
     {
      "name": "Time",
-     "goal": "Complete within 16:00"
+     "goal": "Under 16:00 in total."
     },
     {
      "name": "Cha-Ching",
-     "goal": "Drop the gold onto the train within 30 seconds"
+     "goal": "Gold dropped on the train in under 30 s."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 60%"
+     "goal": "Shooting accuracy: 60% or better."
     }
    ],
    "scripts": [
@@ -3364,8 +3368,8 @@
    ],
    "giverWiki": "* * Steve Haines",
    "reward": [
-    "The Big Score payout (Michael and Franklin only)",
-    "Gusenberg Sweeper available at Ammu-Nation (Enhanced edition)"
+    "Big Score cut paid to Michael and Franklin",
+    "Ammu-Nation (Enhanced edition): Gusenberg Sweeper"
    ],
    "unlocksContent": [],
    "achievement": [
@@ -3375,13 +3379,11 @@
    "unlockedBy": [
     "The Big Score"
    ],
-   "unlocks": [
-    "Story Complete"
-   ],
+   "unlocks": [],
    "gold": [
     {
      "name": "Judas!",
-     "goal": "Kill Trevor"
+     "goal": "Trevor must die."
     }
    ],
    "scripts": [
@@ -3408,8 +3410,8 @@
    ],
    "giverWiki": "* * Devin Weston",
    "reward": [
-    "The Big Score payout (Trevor and Franklin only)",
-    "Gusenberg Sweeper available at Ammu-Nation (Enhanced edition)"
+    "Big Score cut paid to Trevor and Franklin",
+    "Ammu-Nation (Enhanced edition): Gusenberg Sweeper"
    ],
    "unlocksContent": [],
    "achievement": [
@@ -3420,14 +3422,13 @@
     "The Big Score"
    ],
    "unlocks": [
-    "Story Complete",
     "Mrs. Philips",
-    "Hot Rod Blazer for Trevor"
+    "Hot Rod Blazer"
    ],
    "gold": [
     {
      "name": "Surpassed the Mentor",
-     "goal": "Kill Michael"
+     "goal": "Michael must die."
     }
    ],
    "scripts": [
@@ -3448,7 +3449,7 @@
    "part": "Los Santos, Part III",
    "giver": "Lester Crest",
    "imageFile": "TheThirdWay-GTAV-Thumbnail.jpg",
-   "location": "*Lester's House *Grand Banks Steel Foundry *Del Perro Pier *BJ Smith Recreational Center *Pacific Bluffs Country Club *Devin Weston's Mansion *Paleto Cove",
+   "location": "Lester's House, Grand Banks Steel Foundry, Del Perro Pier, BJ Smith Recreational Center, Pacific Bluffs Country Club, Devin Weston's Mansion, Paleto Cove",
    "characters": [
     "Franklin Clinton",
     "Michael De Santa",
@@ -3456,9 +3457,9 @@
    ],
    "giverWiki": "* *",
    "reward": [
-    "The Big Score payout",
-    "Gusenberg Sweeper available at Ammu-Nation (Enhanced edition)",
-    "Michael and Trevor can hang out with each other again"
+    "Big Score cut",
+    "Ammu-Nation (Enhanced edition): Gusenberg Sweeper",
+    "Hang-outs with each other back for Michael and Trevor"
    ],
    "unlocksContent": [],
    "achievement": [
@@ -3469,34 +3470,33 @@
     "The Big Score"
    ],
    "unlocks": [
-    "Story Complete",
     "Mrs. Philips",
-    "Hot Rod Blazer for Trevor"
+    "Hot Rod Blazer"
    ],
    "gold": [
     {
      "name": "Time",
-     "goal": "Complete within 21:30."
+     "goal": "Under 21:30 in total."
     },
     {
      "name": "Headshots",
-     "goal": "Kill 20 enemies with a headshot."
+     "goal": "20 headshot kills."
     },
     {
      "name": "Accuracy",
-     "goal": "Finish with a shooting accuracy of at least 70%."
+     "goal": "Shooting accuracy: 70% or better."
     },
     {
      "name": "Stick, Tick... Boom!",
-     "goal": "Kill Cheng with a Sticky Bomb."
+     "goal": "Cheng killed with a sticky bomb."
     },
     {
      "name": "Lead Lobotomy",
-     "goal": "Kill Steve Haines with a headshot."
+     "goal": "Steve Haines killed with a headshot."
     },
     {
      "name": "Stretched Out",
-     "goal": "Kill Stretch with a melee attack."
+     "goal": "Stretch killed in melee."
     }
    ],
    "scripts": [
@@ -3570,7 +3570,7 @@
    ],
    "giverWiki": "Jimmy De Santa",
    "reward": [
-    "Michael can hang out with Jimmy again"
+    "Hang-outs with Jimmy back for Michael"
    ],
    "unlocksContent": [],
    "achievement": [],
@@ -3695,7 +3695,7 @@
    "wiki": "The Hotel Assassination",
    "strand": "Lester's Assassinations",
    "imageFile": "GTA5-mission-hotelassassination.jpg",
-   "location": "*Vespucci Beach *Von Crastenburg Hotel, Richman *Whispymound Drive, Vinewood Hills (end)",
+   "location": "Vespucci Beach, Von Crastenburg Hotel, Richman, Whispymound Drive, Vinewood Hills",
    "characters": [
     "Franklin Clinton"
    ],
@@ -3709,13 +3709,13 @@
     "Fame or Shame"
    ],
    "unlocks": [
-    "Blitz Play (if Trash Truck, Tow Truck, Boiler Suits, Masks, Getaway Vehicle, Did Somebody Say Yoga?, Hood Safari and The Merryweather Heist are completed first)",
+    "Blitz Play",
     "The Multi Target Assassination"
    ],
    "gold": [
     {
      "name": "Sniper Boy",
-     "goal": "Kill the target using a Sniper Rifle"
+     "goal": "Target killed with a sniper rifle."
     }
    ],
    "scripts": [
@@ -3745,28 +3745,12 @@
     "The Hotel Assassination"
    ],
    "unlocks": [
-    "The Vice Assassination (if I Fought the Law... is completed first)"
+    "The Vice Assassination"
    ],
    "gold": [
     {
      "name": "Speedy Killer",
-     "goal": "Kill all targets as quickly as possible."
-    },
-    {
-     "name": "",
-     "goal": "#Bodybuilder- Use a car and pull up to the gym (shoot at the target using Franklin's ability then quickly drive off up the beach not the road)."
-    },
-    {
-     "name": "",
-     "goal": "#Yacht- Follow the beach and when the player can get as close as possible to the boat and use a sniper rifle. There is a couple on the boat; the target is the male. Alternatively, use a Homing Launcher, fire and forget, then head to the next target."
-    },
-    {
-     "name": "",
-     "goal": "#Window Cleaning Platform- Drive below the platform, get out, snipe the target, and drive off."
-    },
-    {
-     "name": "",
-     "goal": "#Biker- Use the vehicle to dismount the biker and shoot him if needed and quickly leave the area. This will also prevent a wanted level, because shooting him may attract one."
+     "goal": "Targets killed as fast as possible."
     }
    ],
    "scripts": [
@@ -3802,7 +3786,7 @@
    "gold": [
     {
      "name": "Clean Escape",
-     "goal": "Complete without alerting the cops."
+     "goal": "No police attention."
     }
    ],
    "scripts": [
@@ -3832,12 +3816,12 @@
     "The Vice Assassination"
    ],
    "unlocks": [
-    "The Construction Assassination (if Minor Turbulence is completed first)"
+    "The Construction Assassination"
    ],
    "gold": [
     {
      "name": "Hit and Run",
-     "goal": "Kill the target using the bus."
+     "goal": "Target killed with the bus."
     }
    ],
    "scripts": [
@@ -3871,7 +3855,7 @@
    "gold": [
     {
      "name": "No Fly Zone",
-     "goal": "Shoot down the target's helicopter. (Despite the objective, Franklin must also parachute if the target was taken out at the rooftop since taking the elevator down would render the gold medal objective voided, this can also be done at another building as well.)"
+     "goal": "Target's helicopter shot down."
     }
    ],
    "scripts": [
@@ -3892,7 +3876,6 @@
     {
      "name": "Death at Sea",
      "wiki": "Death at Sea",
-     "unlock": "After Blitz Play",
      "imageFile": "Death At Sea GTAVpc Mike Sceptical.png",
      "location": "Sonar Collections Dock, Paleto Cove",
      "characters": [
@@ -3903,19 +3886,20 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "Blitz Play",
-      "Purchasing the Sonar Collections Dock"
+      "Blitz Play"
      ],
      "unlocks": [
       "What Lies Beneath"
      ],
      "gold": [],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/7/70/Death_At_Sea_GTAVpc_Mike_Sceptical.png/revision/latest?cb=20150804121555"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/7/70/Death_At_Sea_GTAVpc_Mike_Sceptical.png/revision/latest?cb=20150804121555",
+     "unlockCond": [
+      "Sonar Collections Dock bought"
+     ]
     },
     {
      "name": "What Lies Beneath",
      "wiki": "What Lies Beneath",
-     "unlock": "After Death at Sea |}",
      "imageFile": "AbigailMathers-GTAV-Confront.png",
      "location": "Sonar Collections Dock, Paleto Cove",
      "characters": [
@@ -3950,7 +3934,6 @@
     {
      "name": "Grass Roots - Michael",
      "wiki": "Grass Roots#Michael",
-     "unlock": "After Complications/Pulling Favors",
      "imageFile": "Gtav grass roots.jpg",
      "location": null,
      "characters": [
@@ -3962,7 +3945,10 @@
      "reward": [],
      "unlocksContent": [],
      "achievement": [],
-     "unlockedBy": [],
+     "unlockedBy": [
+      "Complications",
+      "Pulling Favors"
+     ],
      "unlocks": [],
      "gold": [],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/4/4b/Gtav_grass_roots.jpg/revision/latest?cb=20130919214845"
@@ -3970,7 +3956,6 @@
     {
      "name": "Grass Roots - Trevor",
      "wiki": "Grass Roots#Trevor",
-     "unlock": "After Three's Company",
      "imageFile": "Gtav grass roots.jpg",
      "location": null,
      "characters": [
@@ -3982,7 +3967,9 @@
      "reward": [],
      "unlocksContent": [],
      "achievement": [],
-     "unlockedBy": [],
+     "unlockedBy": [
+      "Three's Company"
+     ],
      "unlocks": [],
      "gold": [],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/4/4b/Gtav_grass_roots.jpg/revision/latest?cb=20130919214845"
@@ -3990,9 +3977,8 @@
     {
      "name": "Grass Roots - Franklin",
      "wiki": "Grass Roots#Franklin",
-     "unlock": "Sinner Street, Textile City, Downtown Los Santos",
      "imageFile": "Gtav grass roots.jpg",
-     "location": null,
+     "location": "Sinner Street, Textile City, Downtown Los Santos",
      "characters": [
       "Michael",
       "Trevor",
@@ -4010,7 +3996,6 @@
     {
      "name": "Grass Roots - The Pickup",
      "wiki": "Grass Roots#Grass Roots - The Pickup",
-     "unlock": "After Grass Roots - Franklin",
      "imageFile": "Gtav grass roots.jpg",
      "location": null,
      "characters": [
@@ -4022,7 +4007,9 @@
      "reward": [],
      "unlocksContent": [],
      "achievement": [],
-     "unlockedBy": [],
+     "unlockedBy": [
+      "Grass Roots - Franklin"
+     ],
      "unlocks": [],
      "gold": [],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/4/4b/Gtav_grass_roots.jpg/revision/latest?cb=20130919214845"
@@ -4030,9 +4017,8 @@
     {
      "name": "Grass Roots - The Drag",
      "wiki": "Grass Roots#Grass Roots - The Drag",
-     "unlock": "Rogers Salvage and Scrap , Alta Street, La Puerta",
      "imageFile": "Gtav grass roots.jpg",
-     "location": null,
+     "location": "La Puerta, Alta Street: Rogers Salvage and Scrap",
      "characters": [
       "Michael",
       "Trevor",
@@ -4050,7 +4036,6 @@
     {
      "name": "Grass Roots - The Smoke-In",
      "wiki": "Grass Roots#Grass Roots - The Smoke-In",
-     "unlock": "After Grass Roots - The Pickup and Grass Roots - The Drag",
      "imageFile": "Gtav grass roots.jpg",
      "location": null,
      "characters": [
@@ -4062,7 +4047,10 @@
      "reward": [],
      "unlocksContent": [],
      "achievement": [],
-     "unlockedBy": [],
+     "unlockedBy": [
+      "Grass Roots - The Pickup",
+      "Grass Roots - The Drag"
+     ],
      "unlocks": [],
      "gold": [],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/4/4b/Gtav_grass_roots.jpg/revision/latest?cb=20130919214845"
@@ -4087,7 +4075,6 @@
     {
      "name": "Paparazzo",
      "wiki": "Paparazzo",
-     "unlock": "After Pulling Favors",
      "imageFile": "Paparazzo-GTAV.png",
      "location": "West Vinewood",
      "characters": [
@@ -4104,16 +4091,16 @@
      ],
      "unlocks": [
       "Paparazzo - The Sex Tape",
-      "Wildlife Photography Challenge (enhanced version only)"
+      "Wildlife Photography Challenge"
      ],
      "gold": [
       {
-       "name": "",
-       "goal": "Smack Down: Ensure Beverly takes out his rival on the 1st attempt."
+       "name": "Smack Down",
+       "goal": "Beverly gets his rival on the first try."
       },
       {
-       "name": "",
-       "goal": "Picture Perfect: Help Beverly snap and inspect 3 photographs."
+       "name": "Picture Perfect",
+       "goal": "Help Beverly take and check 3 photos."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/a/a0/Paparazzo-GTAV.png/revision/latest?cb=20150806152358"
@@ -4121,7 +4108,6 @@
     {
      "name": "Paparazzo - The Sex Tape",
      "wiki": "Paparazzo - The Sex Tape",
-     "unlock": "After Paparazzo",
      "imageFile": "PaparazzoTheSexTape-GTAV.png",
      "location": "West Vinewood, Los Santos, San Andreas",
      "characters": [
@@ -4139,12 +4125,12 @@
      ],
      "gold": [
       {
-       "name": "",
-       "goal": "Quick Dip: Jump in the pool whilst following Beverly."
+       "name": "Quick Dip",
+       "goal": "Jump into the pool while following Beverly."
       },
       {
-       "name": "",
-       "goal": "Money Shot: Achieve full facial recognition during chase."
+       "name": "Money Shot",
+       "goal": "Full face recognition reached in the chase."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/7/70/PaparazzoTheSexTape-GTAV.png/revision/latest?cb=20150806164435"
@@ -4152,7 +4138,6 @@
     {
      "name": "Paparazzo - The Partnership",
      "wiki": "Paparazzo - The Partnership",
-     "unlock": "After Paparazzo - The Sex Tape/Three's Company",
      "imageFile": "Paparazzo-ThePartnership-GTAV.png",
      "location": "West Vinewood",
      "characters": [
@@ -4176,9 +4161,8 @@
     {
      "name": "Paparazzo - The Meltdown",
      "wiki": "Paparazzo - The Meltdown",
-     "unlock": "After Paparazzo - The Partnership",
      "imageFile": "PoppyMitchell-GTAV-DrunkCuffed.png",
-     "location": "*Vinewood *Vinewood Hills *Downtown Vinewood",
+     "location": "Vinewood, Vinewood Hills, Downtown Vinewood",
      "characters": [
       "Franklin Clinton"
      ],
@@ -4190,16 +4174,16 @@
       "Paparazzo - The Partnership"
      ],
      "unlocks": [
-      "Paparazzo - Reality Check (if Paparazzo - The Highness is already completed)"
+      "Paparazzo - Reality Check"
      ],
      "gold": [
       {
        "name": "Thick of It",
-       "goal": "Stay close to Poppy throughout the chase."
+       "goal": "Keep near Poppy for the whole chase."
       },
       {
        "name": "DUI Diva",
-       "goal": "Snap Poppy after she's been cuffed."
+       "goal": "Photo of Poppy once she is handcuffed."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/e/e2/PoppyMitchell-GTAV-DrunkCuffed.png/revision/latest?cb=20171013010459"
@@ -4207,7 +4191,6 @@
     {
      "name": "Paparazzo - The Highness",
      "wiki": "Paparazzo - The Highness",
-     "unlock": "Mirror Park, East Vinewood",
      "imageFile": "PaparazzoTheHighness-GTAV.png",
      "location": "Mirror Park",
      "characters": [
@@ -4221,16 +4204,16 @@
       "Paparazzo - The Partnership"
      ],
      "unlocks": [
-      "Paparazzo - Reality Check (if Paparazzo - The Meltdown is already completed)"
+      "Paparazzo - Reality Check"
      ],
      "gold": [
       {
        "name": "Silent Snapper",
-       "goal": "Snap the princess without being detected."
+       "goal": "Photo of the princess taken unseen."
       },
       {
        "name": "Royal Drag",
-       "goal": "Snap the princess buying the drugs."
+       "goal": "Photo of the princess as she buys the drugs."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/3/35/PaparazzoTheHighness-GTAV.png/revision/latest?cb=20150806162619"
@@ -4238,7 +4221,6 @@
     {
      "name": "Paparazzo - Reality Check",
      "wiki": "Paparazzo - Reality Check",
-     "unlock": "After Paparazzo - The Meltdown/Paparazzo - The Highness",
      "imageFile": "PaparazzoRealityCheck-GTAV-KillBeverly.png",
      "location": "West Vinewood",
      "characters": [
@@ -4256,7 +4238,7 @@
      "gold": [
       {
        "name": "Explosive Action!",
-       "goal": "Kill Beverly and his crew with one shot"
+       "goal": "Beverly and his crew killed with one shot."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/c/ce/PaparazzoRealityCheck-GTAV-KillBeverly.png/revision/latest?cb=20150728174133"
@@ -4281,7 +4263,6 @@
     {
      "name": "The Civil Border Patrol",
      "wiki": "The Civil Border Patrol",
-     "unlock": "After Minor Turbulence",
      "imageFile": "TheCivilBorderPatrol-GTAV.png",
      "location": "Grand Senora Desert",
      "characters": [
@@ -4302,11 +4283,11 @@
      "gold": [
       {
        "name": "Mariachi My Ride",
-       "goal": "Steal the band's Tornado after stunning them"
+       "goal": "Stun the band, then take their Tornado."
       },
       {
        "name": "Stop the Music",
-       "goal": "Stop the band within 40 seconds"
+       "goal": "Band stopped in under 40 s."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/f/f1/TheCivilBorderPatrol-GTAV.png/revision/latest?cb=20140303191245"
@@ -4314,7 +4295,6 @@
     {
      "name": "An American Welcome",
      "wiki": "An American Welcome",
-     "unlock": "After The Civil Border Patrol",
      "imageFile": "AnAmericanWelcome-GTAV.png",
      "location": "Alamo Sea Blaine County",
      "characters": [
@@ -4335,15 +4315,15 @@
      "gold": [
       {
        "name": "Downed",
-       "goal": "Stop the 1st immigrant within 30 seconds."
+       "goal": "First immigrant stopped in under 30 s."
       },
       {
        "name": "Double Downed",
-       "goal": "Stop the 2nd group of immigrants within 55 seconds."
+       "goal": "Second immigrant group stopped in under 55 s."
       },
       {
        "name": "Shock and Awe",
-       "goal": "Use the stun gun to stop all immigrants."
+       "goal": "Every immigrant stopped with the stun gun."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/4/41/AnAmericanWelcome-GTAV.png/revision/latest?cb=20140303191425"
@@ -4351,7 +4331,6 @@
     {
      "name": "Minute Man Blues",
      "wiki": "Minute Man Blues",
-     "unlock": "After An American Welcome",
      "imageFile": "MinuteManBlues-GTAV.png",
      "location": "Paleto Bay",
      "characters": [
@@ -4368,11 +4347,11 @@
      "gold": [
       {
        "name": "What Goes Around...",
-       "goal": "Use the stun gun on Joe and Josef before killing them."
+       "goal": "Stun Joe and Josef before killing them."
       },
       {
        "name": "No Migration",
-       "goal": "Kill Joe and Josef before they leave the farm."
+       "goal": "Joe and Josef killed before they leave the farm."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/9/92/MinuteManBlues-GTAV.png/revision/latest?cb=20140303191611"
@@ -4394,7 +4373,6 @@
     {
      "name": "Target Practice",
      "wiki": "Target Practice",
-     "unlock": "After Nervous Ron",
      "imageFile": "Trevor encountering Cletus.png",
      "location": "Sandy Shores, Blaine County",
      "characters": [],
@@ -4411,15 +4389,15 @@
      "gold": [
       {
        "name": "2 for 1",
-       "goal": "Kill 2 coyotes with one shot."
+       "goal": "Two coyotes killed with one bullet."
       },
       {
        "name": "Pop! Pop!",
-       "goal": "Shoot all 3 tires with an accuracy of at least 75%."
+       "goal": "The 3 tyres shot with 75% accuracy or better."
       },
       {
        "name": "Bad Signal",
-       "goal": "Shoot all 3 satellite dishes without missing."
+       "goal": "The 3 satellite dishes shot with no miss."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/0/03/Trevor%26Cletus-GTAV.png/revision/latest?cb=20140122224653"
@@ -4427,7 +4405,6 @@
     {
      "name": "Fair Game",
      "wiki": "Fair Game",
-     "unlock": "After Target Practice",
      "imageFile": "FairGame-GTAV.jpg",
      "location": "Blaine County",
      "characters": [
@@ -4446,11 +4423,11 @@
      "gold": [
       {
        "name": "Downwind",
-       "goal": "Don't get detected by any Elk."
+       "goal": "No elk notices you."
       },
       {
        "name": "Heart Hunter",
-       "goal": "Kill 3 elk with a heart shot."
+       "goal": "3 elk killed with a shot to the heart."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/3/3a/FairGame-GTAV.jpg/revision/latest?cb=20140218063325"
@@ -4471,9 +4448,8 @@
     {
      "name": "Risk Assessment",
      "wiki": "Risk Assessment",
-     "unlock": "After Minor Turbulence",
      "imageFile": "RiskAssessment-GTAV-FirstCutscene.png",
-     "location": "*Vinewood Hills *Mount Chiliad",
+     "location": "Vinewood Hills, Mount Chiliad",
      "characters": [
       "Franklin Clinton"
      ],
@@ -4492,15 +4468,15 @@
      "gold": [
       {
        "name": "Free Faller",
-       "goal": "Fall for 7 seconds before opening the parachute."
+       "goal": "7 s of free fall before the parachute opens."
       },
       {
        "name": "Big Air",
-       "goal": "Get 2 seconds of air during the bicycle race."
+       "goal": "2 s airborne in the bike race."
       },
       {
        "name": "Downhill King",
-       "goal": "Win the bicycle race against Dom."
+       "goal": "Beat Dom on the bike."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/e/e8/RiskAssessment-GTAV-FirstCutscene.png/revision/latest?cb=20150529140048"
@@ -4508,9 +4484,8 @@
     {
      "name": "Liquidity Risk",
      "wiki": "Liquidity Risk",
-     "unlock": "After Risk Assessment",
      "imageFile": "LiquidityRisk-GTAV.png",
-     "location": "*Los Santos International Airport *Alamo Sea",
+     "location": "Los Santos International Airport, Alamo Sea",
      "characters": [
       "Franklin Clinton"
      ],
@@ -4527,11 +4502,11 @@
      "gold": [
       {
        "name": "Dive Bomber",
-       "goal": "Survive a water landing without opening the parachute"
+       "goal": "Land in water with the parachute closed."
       },
       {
        "name": "Sky Blazer",
-       "goal": "Perform 8 flips on the Blazer."
+       "goal": "8 flips on the Blazer."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/a/a0/LiquidityRisk-GTAV.png/revision/latest?cb=20150529151456"
@@ -4539,7 +4514,6 @@
     {
      "name": "Targeted Risk",
      "wiki": "Targeted Risk",
-     "unlock": "After Liquidity Risk",
      "imageFile": "TargetedRisk-GTAV.png",
      "location": "Maze Bank Tower, Downtown Los Santos",
      "characters": [
@@ -4553,12 +4527,12 @@
       "Liquidity Risk"
      ],
      "unlocks": [
-      "Uncalculated Risk (only occurs once the player has completed all parachute jumps.)"
+      "Uncalculated Risk"
      ],
      "gold": [
       {
        "name": "Dare Devil",
-       "goal": "Free fall for 8 seconds."
+       "goal": "8 s of free fall."
       },
       {
        "name": "Bullseye",
@@ -4570,9 +4544,8 @@
     {
      "name": "Uncalculated Risk",
      "wiki": "Uncalculated Risk",
-     "unlock": "After Targeted Risk/Completing all 13 parachute jumps",
      "imageFile": "Uncalculated Risk GTAVpc Jump.png",
-     "location": "*Land Act Reservoir *Land Act Dam",
+     "location": "Land Act Reservoir, Land Act Dam",
      "characters": [
       "Franklin Clinton"
      ],
@@ -4581,17 +4554,19 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "Targeted Risk",
-      "Completing all Parachute Jumps"
+      "Targeted Risk"
      ],
      "unlocks": [],
      "gold": [
       {
        "name": "Leap of Faith",
-       "goal": "Also jump from the Land Act Dam and land."
+       "goal": "Jump from the Land Act Dam too and land safely."
       }
      ],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/e/ef/Uncalculated_Risk_GTAVpc_Jump.png/revision/latest?cb=20150803210440"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/e/ef/Uncalculated_Risk_GTAVpc_Jump.png/revision/latest?cb=20150803210440",
+     "unlockCond": [
+      "the 13 parachute jumps done"
+     ]
     }
    ],
    "scripts": [
@@ -4611,7 +4586,6 @@
     {
      "name": "A Starlet in Vinewood",
      "wiki": "A Starlet in Vinewood",
-     "unlock": "Collecting all 50 letter scraps (after Repossession)",
      "imageFile": "LetterScraps-GTAV-DreyfussConfront.png",
      "location": "Vinewood Hills, Los Santos",
      "characters": [
@@ -4624,16 +4598,19 @@
       "A Mystery, Solved"
      ],
      "unlockedBy": [
-      "Collecting all 50 Letter Scraps (after Repossession)"
+      "Repossession"
      ],
      "unlocks": [],
      "gold": [
       {
        "name": "Cut!",
-       "goal": "Kill Dreyfuss"
+       "goal": "Dreyfuss must die."
       }
      ],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/f/fc/LetterScraps-GTAV-DreyfussConfront.png/revision/latest?cb=20150201021214"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/f/fc/LetterScraps-GTAV-DreyfussConfront.png/revision/latest?cb=20150201021214",
+     "unlockCond": [
+      "all 50 letter scraps found"
+     ]
     }
    ],
    "scripts": [
@@ -4650,7 +4627,6 @@
     {
      "name": "Seeking the Truth",
      "wiki": "Seeking the Truth",
-     "unlock": "Completing the evaluation on the Epsilon website (after Complications)",
      "imageFile": "Michael-GTAV-SeekingTruth.jpg",
      "location": "Raton Canyon",
      "characters": [
@@ -4661,19 +4637,20 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "Complications",
-      "Completing the \"Evaluate your Identity\" form on epsilonprogram.com"
+      "Complications"
      ],
      "unlocks": [
       "Accepting the Truth"
      ],
      "gold": [],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/3/3a/Michael-GTAV-SeekingTruth.jpg/revision/latest?cb=20131107021448"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/3/3a/Michael-GTAV-SeekingTruth.jpg/revision/latest?cb=20131107021448",
+     "unlockCond": [
+      "Epsilon website test passed"
+     ]
     },
     {
      "name": "Accepting the Truth",
      "wiki": "Accepting the Truth",
-     "unlock": "After Seeking the Truth and donating $500 to the Epsilon Program",
      "imageFile": "MichaelandMarnie.jpg",
      "location": "Vinewood",
      "characters": [
@@ -4690,12 +4667,14 @@
       "Assuming the Truth"
      ],
      "gold": [],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/5/52/MichaelandMarnie.jpg/revision/latest?cb=20131102020219"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/5/52/MichaelandMarnie.jpg/revision/latest?cb=20131102020219",
+     "unlockCond": [
+      "$500 given to the Epsilon Program"
+     ]
     },
     {
      "name": "Assuming the Truth",
      "wiki": "Assuming the Truth",
-     "unlock": "After Accepting the Truth and donating $5000 to the Epsilon Program",
      "imageFile": "AssumingTheTruth-GTAV.png",
      "location": "Grapeseed",
      "characters": [
@@ -4712,12 +4691,14 @@
       "Chasing the Truth"
      ],
      "gold": [],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/d/d7/AssumingTheTruth-GTAV.png/revision/latest?cb=20140331225334"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/d/d7/AssumingTheTruth-GTAV.png/revision/latest?cb=20140331225334",
+     "unlockCond": [
+      "$5,000 given to the Epsilon Program"
+     ]
     },
     {
      "name": "Chasing the Truth",
      "wiki": "Chasing the Truth",
-     "unlock": "After Assuming the Truth",
      "imageFile": "ChasingtheTruth-GTAV-EpsilonProgram.png",
      "location": "Grapeseed",
      "characters": [
@@ -4725,7 +4706,7 @@
      ],
      "giverWiki": "Marnie Allen",
      "reward": [
-      "Jimmy Boston as a contact for Michael"
+      "New contact for Michael: Jimmy Boston"
      ],
      "unlocksContent": [],
      "achievement": [],
@@ -4738,7 +4719,7 @@
      "gold": [
       {
        "name": "Use the Force",
-       "goal": "Find the object without using the detector."
+       "goal": "Object found without the detector."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/a/aa/ChasingtheTruth-GTAV-EpsilonProgram.png/revision/latest?cb=20140422234747"
@@ -4746,7 +4727,6 @@
     {
      "name": "Bearing the Truth",
      "wiki": "Bearing the Truth",
-     "unlock": "After Chasing the Truth and donating $10000 to the Epsilon Program",
      "imageFile": "BearingtheTruth-GTAV-EpsilonProgram.png",
      "location": "Vinewood",
      "characters": [
@@ -4754,7 +4734,7 @@
      ],
      "giverWiki": "Marnie Allen",
      "reward": [
-      "Cris Formage as a contact for Michael"
+      "New contact for Michael: Cris Formage"
      ],
      "unlocksContent": [],
      "achievement": [],
@@ -4765,14 +4745,16 @@
       "Delivering the Truth"
      ],
      "gold": [],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/3/30/BearingtheTruth-GTAV-EpsilonProgram.png/revision/latest?cb=20140422232141"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/3/30/BearingtheTruth-GTAV-EpsilonProgram.png/revision/latest?cb=20140422232141",
+     "unlockCond": [
+      "$10,000 given to the Epsilon Program"
+     ]
     },
     {
      "name": "Delivering the Truth",
      "wiki": "Delivering the Truth",
-     "unlock": "After Bearing the Truth",
      "imageFile": "DeliveringTheTruth-GTAV-Thumbnail.jpg",
-     "location": "*Fort Zancudo *Sandy Shores Airfield",
+     "location": "Fort Zancudo, Sandy Shores Airfield",
      "characters": [
       "Michael De Santa"
      ],
@@ -4789,11 +4771,11 @@
      "gold": [
       {
        "name": "Touchdown",
-       "goal": "Land the Velum without damaging it."
+       "goal": "Velum landed undamaged."
       },
       {
        "name": "Zondar the Bridge",
-       "goal": "Fly under a bridge along Lago Zancudo."
+       "goal": "Pass under a bridge on the Lago Zancudo."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/b/b4/DeliveringTheTruth-GTAV-Thumbnail.jpg/revision/latest?cb=20131107024018"
@@ -4801,7 +4783,6 @@
     {
      "name": "Exercising the Truth",
      "wiki": "Exercising the Truth",
-     "unlock": "After Delivering the Truth",
      "imageFile": "ExercisingTheTruth-GTAV.jpg",
      "location": "Grand Senora Desert",
      "characters": [
@@ -4823,7 +4804,6 @@
     {
      "name": "Unknowing the Truth",
      "wiki": "Unknowing the Truth",
-     "unlock": "After Exercising the Truth",
      "imageFile": "UnknowingTheTruth-GTAV.png",
      "location": "West Vinewood",
      "characters": [
@@ -4841,16 +4821,16 @@
       "Exercising the Truth"
      ],
      "unlocks": [
-      "Epsilon Tract collection challenge"
+      "Epsilon Tracts"
      ],
      "gold": [
       {
        "name": "Cult Intervention",
-       "goal": "Kill all Epsilon security."
+       "goal": "Every Epsilon guard killed."
       },
       {
        "name": "Show me the Money",
-       "goal": "Steal the Epsilon money and escape."
+       "goal": "Take the Epsilon money and get away."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/3/33/UnknowingTheTruth-GTAV.png/revision/latest?cb=20150304041647"
@@ -4878,7 +4858,6 @@
     {
      "name": "Shift Work",
      "wiki": "Hao Street Races",
-     "unlock": "After Pulling Favors",
      "imageFile": "Hao-Street-races GTAV.jpg",
      "location": null,
      "characters": [
@@ -4910,9 +4889,8 @@
     {
      "name": "Extra Commission",
      "wiki": "Extra Commission",
-     "unlock": "After Hang Ten",
      "imageFile": "ExtraСommission-GTAV.jpg",
-     "location": "*Vinewood *Rockford Hills",
+     "location": "Vinewood, Rockford Hills",
      "characters": [
       "Trevor Philips"
      ],
@@ -4923,21 +4901,13 @@
      "unlockedBy": [
       "Hang Ten"
      ],
-     "unlocks": [
-      "For Sale Signs"
-     ],
-     "gold": [
-      {
-       "name": "",
-       "goal": "None."
-      }
-     ],
+     "unlocks": [],
+     "gold": [],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/d/d8/Extra%D0%A1ommission-GTAV.jpg/revision/latest?cb=20131018225643"
     },
     {
      "name": "Closing the Deal",
      "wiki": "Closing the Deal",
-     "unlock": "After Extra Commission",
      "imageFile": "ClosingtheDeal-GTAV-Thumbnail.png",
      "location": "Los Santos",
      "characters": [
@@ -4948,7 +4918,7 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "Destroying all 15 For Sale Signs"
+      "Extra Commission"
      ],
      "unlocks": [
       "Surreal Estate"
@@ -4956,19 +4926,21 @@
      "gold": [
       {
        "name": "Pulverizer",
-       "goal": "Use a melee weapon to beat up Avery."
+       "goal": "Beat Avery up with a melee weapon."
       },
       {
        "name": "Seized",
-       "goal": "Stop Avery's car within 40 seconds."
+       "goal": "Avery's car stopped in under 40 s."
       }
      ],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/a/a1/ClosingtheDeal-GTAV-Thumbnail.png/revision/latest?cb=20211018014559"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/a/a1/ClosingtheDeal-GTAV-Thumbnail.png/revision/latest?cb=20211018014559",
+     "unlockCond": [
+      "all 15 For Sale signs destroyed"
+     ]
     },
     {
      "name": "Surreal Estate",
      "wiki": "Surreal Estate",
-     "unlock": "After Closing the Deal",
      "imageFile": "SurrealEstate-GTAV-Thumbnail.png",
      "location": "Rockford Hills",
      "characters": [
@@ -4988,11 +4960,11 @@
      "gold": [
       {
        "name": "Out of the Frying Pan",
-       "goal": "Complete without alerting the cops."
+       "goal": "No police attention."
       },
       {
        "name": "Pyromaniac",
-       "goal": "Pour the gasoline trail perfectly in one go."
+       "goal": "Petrol trail poured in one clean go."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/f/f7/SurrealEstate-GTAV-Thumbnail.png/revision/latest?cb=20211018022007"
@@ -5000,7 +4972,6 @@
     {
      "name": "Breach of Contract",
      "wiki": "Breach of Contract",
-     "unlock": "After Surreal Estate",
      "imageFile": "BreachofContract-GTAV-Thumbnail.png",
      "location": "Rockford Hills, Los Santos",
      "characters": [],
@@ -5015,11 +4986,11 @@
      "gold": [
       {
        "name": "Dirty Rat",
-       "goal": "Kill Josh."
+       "goal": "Josh must die."
       },
       {
        "name": "Hot Pursuit",
-       "goal": "Escape in the Police Interceptor."
+       "goal": "Get away in the Police Interceptor."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/e/ee/BreachofContract-GTAV-Thumbnail.png/revision/latest?cb=20211018040435"
@@ -5042,9 +5013,8 @@
     {
      "name": "Exercising Demons - Michael",
      "wiki": "Exercising Demons#Michael",
-     "unlock": "After Complications/Pulling Favors",
      "imageFile": "Exercising-demons-strangerfreak-side-mission-gtav.jpg",
-     "location": "*Pacific Bluffs (Michael) *North of Paleto Bay (Franklin) *Behind the Vinewood Sign (Trevor)",
+     "location": "Pacific Bluffs, North of Paleto Bay, Behind the Vinewood Sign",
      "characters": [
       "Michael",
       "Trevor",
@@ -5055,9 +5025,10 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "Complications (Michael)",
-      "Predator (Franklin)",
-      "Reuniting the Family (Trevor)"
+      "Complications",
+      "Predator",
+      "Reuniting the Family",
+      "Pulling Favors"
      ],
      "unlocks": [],
      "gold": [],
@@ -5066,9 +5037,8 @@
     {
      "name": "Exercising Demons - Franklin",
      "wiki": "Exercising Demons#Franklin",
-     "unlock": "After Predator",
      "imageFile": "Exercising-demons-strangerfreak-side-mission-gtav.jpg",
-     "location": "*Pacific Bluffs (Michael) *North of Paleto Bay (Franklin) *Behind the Vinewood Sign (Trevor)",
+     "location": "Pacific Bluffs, North of Paleto Bay, Behind the Vinewood Sign",
      "characters": [
       "Michael",
       "Trevor",
@@ -5079,9 +5049,9 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "Complications (Michael)",
-      "Predator (Franklin)",
-      "Reuniting the Family (Trevor)"
+      "Complications",
+      "Predator",
+      "Reuniting the Family"
      ],
      "unlocks": [],
      "gold": [],
@@ -5090,9 +5060,8 @@
     {
      "name": "Exercising Demons - Trevor",
      "wiki": "Exercising Demons#Trevor",
-     "unlock": "After Reuniting the Family",
      "imageFile": "Exercising-demons-strangerfreak-side-mission-gtav.jpg",
-     "location": "*Pacific Bluffs (Michael) *North of Paleto Bay (Franklin) *Behind the Vinewood Sign (Trevor)",
+     "location": "Pacific Bluffs, North of Paleto Bay, Behind the Vinewood Sign",
      "characters": [
       "Michael",
       "Trevor",
@@ -5103,9 +5072,9 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "Complications (Michael)",
-      "Predator (Franklin)",
-      "Reuniting the Family (Trevor)"
+      "Complications",
+      "Predator",
+      "Reuniting the Family"
      ],
      "unlocks": [],
      "gold": [],
@@ -5128,7 +5097,6 @@
     {
      "name": "Bail Bonds",
      "wiki": "Bail Bond",
-     "unlock": "Ralph Ostrowski",
      "imageFile": "BailBonds-GTAVe-Intro.png",
      "location": null,
      "characters": [
@@ -5151,7 +5119,6 @@
     {
      "name": "Larry Tupper",
      "wiki": "Larry Tupper",
-     "unlock": "",
      "imageFile": "LarryTupper-GTAV.png",
      "location": null,
      "characters": [],
@@ -5167,7 +5134,6 @@
     {
      "name": "Glenn Scoville",
      "wiki": "Glenn Scoville",
-     "unlock": "",
      "imageFile": "GlennScoville-GTAV.png",
      "location": null,
      "characters": [],
@@ -5183,7 +5149,6 @@
     {
      "name": "Curtis Weaver",
      "wiki": "Curtis Weaver",
-     "unlock": "",
      "imageFile": "CurtisWeaver-GTAV.png",
      "location": null,
      "characters": [],
@@ -5215,7 +5180,6 @@
     {
      "name": "Mrs. Philips",
      "wiki": "Mrs. Philips (mission)",
-     "unlock": "After The Time's Come or The Third Way",
      "imageFile": "Mrs.Phillips-Cutscene-GTAV.PNG",
      "location": "Trevor's Trailer, Sandy Shores",
      "characters": [
@@ -5226,8 +5190,8 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "The Time's Come If the player chose Option B (Kill Michael)",
-      "The Third Way If the player chose Option C (Deathwish)"
+      "The Time's Come",
+      "The Third Way"
      ],
      "unlocks": [],
      "gold": [],
@@ -5236,7 +5200,6 @@
     {
      "name": "Damaged Goods",
      "wiki": "Mrs. Philips (mission)",
-     "unlock": "After Mrs. Philips",
      "imageFile": "Mrs.Phillips-Cutscene-GTAV.PNG",
      "location": "Trevor's Trailer, Sandy Shores",
      "characters": [
@@ -5247,8 +5210,9 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "The Time's Come If the player chose Option B (Kill Michael)",
-      "The Third Way If the player chose Option C (Deathwish)"
+      "The Time's Come",
+      "The Third Way",
+      "Mrs. Philips"
      ],
      "unlocks": [],
      "gold": [],
@@ -5270,7 +5234,6 @@
     {
      "name": "Nigel and Mrs. Thornhill",
      "wiki": "Vinewood Souvenirs - Nigel and Mrs. Thornhill",
-     "unlock": "After Friends Reunited",
      "imageFile": "Vinewood Souvenirs GTAV Show Me The Map.png",
      "location": "North Sheldon Avenue, Vinewood Hills",
      "characters": [
@@ -5278,7 +5241,7 @@
      ],
      "giverWiki": "Nigel and Mrs. Thornhill",
      "reward": [
-      "Mrs. Thornhill as a Director Mode character."
+      "Director Mode: Mrs. Thornhill"
      ],
      "unlocksContent": [],
      "achievement": [],
@@ -5297,7 +5260,6 @@
     {
      "name": "Vinewood Souvenirs - Willie",
      "wiki": "Vinewood Souvenirs - Willie",
-     "unlock": "After Nigel and Mrs. Thornhill",
      "imageFile": "VinewoodSouvenirs-Willie-GTAVe.png",
      "location": "Tequi-la-la, West Vinewood",
      "characters": [
@@ -5311,16 +5273,16 @@
       "Nigel and Mrs. Thornhill"
      ],
      "unlocks": [
-      "Vinewood Souvenirs - Al Di Napoli (If Vinewood Souvenirs for Tyler, Kerry and Mark have already been completed)"
+      "Vinewood Souvenirs - Al Di Napoli"
      ],
      "gold": [
       {
        "name": "Fist Fury",
-       "goal": "Take no damage during the fight with Willie."
+       "goal": "Beat Willie without taking a hit."
       },
       {
        "name": "Entourage",
-       "goal": "Talk to the entourage."
+       "goal": "Speak with the entourage."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/5/56/VinewoodSouvenirs-Willie-GTAVe.png/revision/latest?cb=20240510064739"
@@ -5328,7 +5290,6 @@
     {
      "name": "Vinewood Souvenirs - Tyler",
      "wiki": "Vinewood Souvenirs - Tyler",
-     "unlock": "Greenwich Way, Rockford Hills",
      "imageFile": "VinewoodSouvenirs-Tyler-GTAV.png",
      "location": "Greenwich Way, Rockford Hills",
      "characters": [
@@ -5342,16 +5303,16 @@
       "Nigel and Mrs. Thornhill"
      ],
      "unlocks": [
-      "Vinewood Souvenirs - Al Di Napoli (If Vinewood Souvenirs for Willie, Kerry and Mark have already been completed)"
+      "Vinewood Souvenirs - Al Di Napoli"
      ],
      "gold": [
       {
        "name": "Weed Killer",
-       "goal": "Take out the Gardener with a stealth attack."
+       "goal": "Stealth takedown on the gardener."
       },
       {
        "name": "Pilferer",
-       "goal": "Steal the clothes without being detected."
+       "goal": "Clothes taken unseen."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/2/24/VinewoodSouvenirs-Tyler-GTAV.png/revision/latest?cb=20151014212938"
@@ -5359,7 +5320,6 @@
     {
      "name": "Vinewood Souvenirs - Kerry",
      "wiki": "Vinewood Souvenirs - Kerry",
-     "unlock": "Portola Drive, Downtown Los Santos",
      "imageFile": "VinewoodSouvenirsKerry-GTAV.png",
      "location": "Portola Drive, Downtown Los Santos",
      "characters": [
@@ -5373,12 +5333,12 @@
       "Nigel and Mrs. Thornhill"
      ],
      "unlocks": [
-      "Vinewood Souvenirs - Al Di Napoli (If the Vinewood Souvenirs for Willy, Tyler and Mark have already been completed)"
+      "Vinewood Souvenirs - Al Di Napoli"
      ],
      "gold": [
       {
        "name": "Hot on the Paws",
-       "goal": "Stay close to Dexie throughout the chase."
+       "goal": "Keep near Dexie for the whole chase."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/2/2a/VinewoodSouvenirsKerry-GTAV.png/revision/latest?cb=20140330212644"
@@ -5386,7 +5346,6 @@
     {
      "name": "Vinewood Souvenirs - Mark",
      "wiki": "Vinewood Souvenirs - Mark",
-     "unlock": "Los Santos Golf Club, Richman",
      "imageFile": "VinewoodSouvenirs-Mark-GTAV.png",
      "location": "Los Santos Golf Club, Richman",
      "characters": [
@@ -5400,20 +5359,20 @@
       "Nigel and Mrs. Thornhill"
      ],
      "unlocks": [
-      "Vinewood Souvenirs - Al Di Napoli (If Vinewood Souvenirs for Willy, Tyler and Kerry have already been completed)"
+      "Vinewood Souvenirs - Al Di Napoli"
      ],
      "gold": [
       {
        "name": "Under Par",
-       "goal": "Collect the golf club in less than 30 seconds."
+       "goal": "Golf club picked up in under 30 s."
       },
       {
        "name": "Hole in One",
-       "goal": "Kill Fostenburg with a headshot."
+       "goal": "Fostenburg killed with a headshot."
       },
       {
        "name": "Four!",
-       "goal": "Kill Fostenburg and his three security guards."
+       "goal": "Fostenburg and his three guards killed."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/9/91/VinewoodSouvenirs-Mark-GTAV.png/revision/latest?cb=20151014212611"
@@ -5421,7 +5380,6 @@
     {
      "name": "Vinewood Souvenirs - Al Di Napoli",
      "wiki": "Vinewood Souvenirs - Al Di Napoli",
-     "unlock": "After Vinewood Souvenirs - Willy/Vinewood Souvenirs - Tyler/Vinewood Souvenirs - Kerry/Vinewood Souvenirs - Mark",
      "imageFile": "AlDiNapoli-GTAV-VinewoodSouvenirs.png",
      "location": "Red Desert Avenue, Del Perro",
      "characters": [
@@ -5432,7 +5390,9 @@
      "unlocksContent": [],
      "achievement": [],
      "unlockedBy": [
-      "The Vinewood Souvenirs mission for Kerry, Mark, Tyler and Willie"
+      "Vinewood Souvenirs - Tyler",
+      "Vinewood Souvenirs - Kerry",
+      "Vinewood Souvenirs - Mark"
      ],
      "unlocks": [
       "Vinewood Souvenirs - The Last Act"
@@ -5440,15 +5400,15 @@
      "gold": [
       {
        "name": "Stalker",
-       "goal": "Stay close to Di Napoli."
+       "goal": "Keep near Di Napoli."
       },
       {
        "name": "Accident and Emergency",
-       "goal": "Avoid hitting anyone inside the hospital."
+       "goal": "Hit nobody inside the hospital."
       },
       {
        "name": "Not a Scratch",
-       "goal": "Complete with minimal damage to Nigel's car."
+       "goal": "Nigel's car kept almost intact."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/0/00/AlDiNapoli-GTAV-VinewoodSouvenirs.png/revision/latest?cb=20140330220338"
@@ -5456,9 +5416,8 @@
     {
      "name": "Vinewood Souvenirs - The Last Act",
      "wiki": "Vinewood Souvenirs - The Last Act",
-     "unlock": "After Vinewood Souvenirs - Al Di Napoli",
      "imageFile": "VinewoodSouvenirsTheLastAct-GTAV.jpg",
-     "location": "*Power Street, Strawberry, Los Santos (Start) *Palmer-Taylor Power Station, RON Alternates Wind Farm, Senora Way, Los Santos County (End; determinant)",
+     "location": "Power Street, Strawberry, Los Santos, Palmer-Taylor Power Station, RON Alternates Wind Farm, Senora Way, Los Santos County",
      "characters": [
       "Trevor Philips"
      ],
@@ -5475,12 +5434,12 @@
      "unlocks": [],
      "gold": [
       {
-       "name": "",
-       "goal": "Skin of your Teeth Exit the car just before the train hits."
+       "name": "Skin of your Teeth",
+       "goal": "Jump out of the car right before the train hits."
       },
       {
-       "name": "",
-       "goal": "Locomotivation Kill Al Di Napoli using the train."
+       "name": "Locomotivation",
+       "goal": "Al Di Napoli killed with the train."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/a/a1/VinewoodSouvenirsTheLastAct-GTAV.jpg/revision/latest?cb=20130526142009"
@@ -5506,7 +5465,6 @@
     {
      "name": "Far Out",
      "wiki": "Far Out",
-     "unlock": "After Fame or Shame",
      "imageFile": "Far-out.jpg",
      "location": "Sandy Shores",
      "characters": [
@@ -5528,7 +5486,6 @@
     {
      "name": "The Final Frontier",
      "wiki": "The Final Frontier",
-     "unlock": "After Far Out",
      "imageFile": "TheFinalFrontier-GTAV.jpg",
      "location": "RON Alternates Wind Farm",
      "characters": [
@@ -5543,12 +5500,14 @@
       "Achievement From Beyond the Stars"
      ],
      "unlockedBy": [
-      "Far Out",
-      "Collecting all the 50 Spaceship Parts"
+      "Far Out"
      ],
      "unlocks": [],
      "gold": [],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/e/ea/TheFinalFrontier-GTAV.jpg/revision/latest?cb=20140112202706"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/e/ea/TheFinalFrontier-GTAV.jpg/revision/latest?cb=20140112202706",
+     "unlockCond": [
+      "all 50 spaceship parts found"
+     ]
     }
    ],
    "scripts": [
@@ -5566,9 +5525,8 @@
     {
      "name": "Rednecks",
      "wiki": "Rampage (GTA V Missions)#Rampage: Rednecks",
-     "unlock": "Marina Drive, Sandy Shores",
      "imageFile": null,
-     "location": null,
+     "location": "Marina Drive, Sandy Shores",
      "characters": [
       "Trevor Philips"
      ],
@@ -5580,7 +5538,7 @@
       "Trevor Philips Industries"
      ],
      "unlocks": [
-      "Red Mist (20/)"
+      "Red Mist"
      ],
      "gold": [],
      "image": null
@@ -5588,9 +5546,8 @@
     {
      "name": "Vagos",
      "wiki": "Rampage (GTA V Missions)#Rampage: Vagos",
-     "unlock": "Jamestown Street, East Los Santos",
      "imageFile": null,
-     "location": null,
+     "location": "Jamestown Street, East Los Santos",
      "characters": [
       "Trevor Philips"
      ],
@@ -5602,7 +5559,7 @@
       "Trevor Philips Industries"
      ],
      "unlocks": [
-      "Red Mist (20/)"
+      "Red Mist"
      ],
      "gold": [],
      "image": null
@@ -5610,9 +5567,8 @@
     {
      "name": "Ballas",
      "wiki": "Rampage (GTA V Missions)#Rampage: Ballas",
-     "unlock": "Forum Drive, Chamberlain Hills",
      "imageFile": null,
-     "location": null,
+     "location": "Forum Drive, Chamberlain Hills",
      "characters": [
       "Trevor Philips"
      ],
@@ -5624,7 +5580,7 @@
       "Trevor Philips Industries"
      ],
      "unlocks": [
-      "Red Mist (20/)"
+      "Red Mist"
      ],
      "gold": [],
      "image": null
@@ -5632,9 +5588,8 @@
     {
      "name": "Military",
      "wiki": "Rampage (GTA V Missions)#Rampage: Military",
-     "unlock": "Route 68, Tongva Hills",
      "imageFile": null,
-     "location": null,
+     "location": "Route 68, Tongva Hills",
      "characters": [
       "Trevor Philips"
      ],
@@ -5646,7 +5601,7 @@
       "Trevor Philips Industries"
      ],
      "unlocks": [
-      "Red Mist (20/)"
+      "Red Mist"
      ],
      "gold": [],
      "image": null
@@ -5654,9 +5609,8 @@
     {
      "name": "Hipsters",
      "wiki": "Rampage (GTA V Missions)#Rampage: Hipsters",
-     "unlock": "Mirror Park Boulevard, Mirror Park |}",
      "imageFile": null,
-     "location": null,
+     "location": "Mirror Park Boulevard, Mirror Park",
      "characters": [
       "Trevor Philips"
      ],
@@ -5668,7 +5622,7 @@
       "Trevor Philips Industries"
      ],
      "unlocks": [
-      "Red Mist (20/)"
+      "Red Mist"
      ],
      "gold": [],
      "image": null
@@ -5692,7 +5646,6 @@
     {
      "name": "The Last One",
      "wiki": "The Last One",
-     "unlock": "After achieving 100% completion",
      "imageFile": "TheLastOne-GTA5-SS2-0.jpg",
      "location": "Mount Chiliad, Blaine County, San Andreas",
      "characters": [
@@ -5704,25 +5657,26 @@
      ],
      "unlocksContent": [],
      "achievement": [],
-     "unlockedBy": [
-      "100% Completion in GTA V"
-     ],
+     "unlockedBy": [],
      "unlocks": [],
      "gold": [
       {
        "name": "Wounded",
-       "goal": "Shoot the Sasquatch three times before catching it"
+       "goal": "3 shots on the Sasquatch before catching it."
       },
       {
        "name": "Hunter",
-       "goal": "Kill four animals whilst chasing the Sasquatch"
+       "goal": "4 animals killed during the Sasquatch chase."
       },
       {
        "name": "Mr Green",
-       "goal": "Go to the scat site on foot"
+       "goal": "Reach the scat site on foot."
       }
      ],
-     "image": "https://static.wikia.nocookie.net/gtawiki/images/3/32/TheLastOne-GTA5-SS2-0.jpg/revision/latest?cb=20170817141216"
+     "image": "https://static.wikia.nocookie.net/gtawiki/images/3/32/TheLastOne-GTA5-SS2-0.jpg/revision/latest?cb=20170817141216",
+     "unlockCond": [
+      "100% completion reached"
+     ]
     }
    ],
    "scripts": [
@@ -5739,7 +5693,6 @@
     {
      "name": "Pulling Favors",
      "wiki": "Pulling Favors",
-     "unlock": "After Repossession",
      "imageFile": "PullingFavors-GTAVe-SS7.png",
      "location": "Strawberry, South Los Santos",
      "characters": [
@@ -5755,7 +5708,7 @@
      "unlocks": [
       "Pulling Another Favor",
       "Chop",
-      "Marriage Counseling (If Father/Son is completed first)",
+      "Marriage Counseling",
       "Shift Work",
       "Exercising Demons - Michael",
       "Grass Roots - Michael",
@@ -5765,11 +5718,11 @@
      "gold": [
       {
        "name": "Mission Time",
-       "goal": "Complete within 05:00."
+       "goal": "Under 05:00 in total."
       },
       {
        "name": "Unhook Bonus",
-       "goal": "Keep the vehicle hooked until delivery."
+       "goal": "Vehicle stays on the hook up to the drop-off."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/e/e3/PullingFavors-GTAVe-SS7.png/revision/latest?cb=20220406134032"
@@ -5777,7 +5730,6 @@
     {
      "name": "Pulling Another Favor",
      "wiki": "Pulling Another Favor",
-     "unlock": "",
      "imageFile": "PullingAnotherFavor-GTAV.jpg",
      "location": "Strawberry",
      "characters": [
@@ -5796,11 +5748,11 @@
      "gold": [
       {
        "name": "Time",
-       "goal": "Complete within 05:30"
+       "goal": "Under 05:30 in total."
       },
       {
        "name": "Unhook Bonus",
-       "goal": "Keep the vehicle hooked until delivery"
+       "goal": "Vehicle stays on the hook up to the drop-off."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/d/d3/PullingAnotherFavor-GTAV.jpg/revision/latest?cb=20130926214746"
@@ -5808,9 +5760,8 @@
     {
      "name": "Pulling Favors Again",
      "wiki": "Pulling Favors Again",
-     "unlock": "After Pulling Another Favor",
      "imageFile": "PullingFavorsAgain-GTAV.jpg",
-     "location": "Transitory",
+     "location": "Varies",
      "characters": [
       "Franklin Clinton"
      ],
@@ -5827,11 +5778,11 @@
      "gold": [
       {
        "name": "Time",
-       "goal": "Complete within 07:00"
+       "goal": "Under 07:00 in total."
       },
       {
        "name": "Unhook Bonus",
-       "goal": "Keep the vehicle hooked until delivery"
+       "goal": "Vehicle stays on the hook up to the drop-off."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/7/79/PullingFavorsAgain-GTAV.jpg/revision/latest?cb=20130926233325"
@@ -5839,7 +5790,6 @@
     {
      "name": "Still Pulling Favors",
      "wiki": "Still Pulling Favors",
-     "unlock": "After Pulling Favors Again",
      "imageFile": "StillPullingFavors-GTAV.jpg",
      "location": "Spanish Avenue, Vinewood",
      "characters": [
@@ -5858,11 +5808,11 @@
      "gold": [
       {
        "name": "Time",
-       "goal": "Complete within 06:00"
+       "goal": "Under 06:00 in total."
       },
       {
        "name": "Unhook Bonus",
-       "goal": "Keep the vehicle hooked until delivery"
+       "goal": "Vehicle stays on the hook up to the drop-off."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/a/a2/StillPullingFavors-GTAV.jpg/revision/latest?cb=20130927223027"
@@ -5870,7 +5820,6 @@
     {
      "name": "Pulling One Last Favor",
      "wiki": "Pulling One Last Favor",
-     "unlock": "After Still Pulling Favors",
      "imageFile": "PullingOneLastFavor-GTAV.jpg",
      "location": "Strawberry",
      "characters": [
@@ -5884,16 +5833,16 @@
       "Still Pulling Favors"
      ],
      "unlocks": [
-      "LSPD Auto Impound (If Friends Reunited is completed first)"
+      "LSPD Auto Impound"
      ],
      "gold": [
       {
        "name": "Time",
-       "goal": "Complete within 05:00"
+       "goal": "Under 05:00 in total."
       },
       {
        "name": "Unhook Bonus",
-       "goal": "Keep the vehicle hooked until delivery"
+       "goal": "Vehicle stays on the hook up to the drop-off."
       }
      ],
      "image": "https://static.wikia.nocookie.net/gtawiki/images/9/9e/PullingOneLastFavor-GTAV.jpg/revision/latest?cb=20130927234048"

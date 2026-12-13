@@ -91,4 +91,4 @@ A GTA V és a GTA Online kitalált márkái: járműgyártók, fegyvergyártók 
 
 183 termékmárka, fajta szerint. Minden fajta egy kártyaoldalt nyit, minden márka a saját oldalát.
 
-Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája, a márkakategóriákkal (Fashion brands, Alcohol brands…) összevetve, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-12.
+Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája, a márkakategóriákkal (Fashion brands, Alcohol brands…) összevetve, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-13.

@@ -38,4 +38,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Shoes
 
 
-<small>Kaynaklar: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Erişim tarihi: 2026-12-13.</small>

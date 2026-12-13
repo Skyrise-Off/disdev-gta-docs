@@ -36,4 +36,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 
-<small>Źródła: GTA Wiki ([Fruit (HD Universe)](https://gta.fandom.com/wiki/Fruit_%28HD_Universe%29)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Fruit (HD Universe)](https://gta.fandom.com/wiki/Fruit_%28HD_Universe%29)). Sprawdzono 2026-12-13.</small>

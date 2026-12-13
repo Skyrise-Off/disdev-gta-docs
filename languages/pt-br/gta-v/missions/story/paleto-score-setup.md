@@ -22,7 +22,7 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Passada por</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
-<div><dt>Local</dt><dd><span class="vval">*Liquor Ace, Sandy Shores *Paleto Boulevard, Paleto Bay *Blaine County Savings Bank, Paleto Bay</span></dd></div>
+<div><dt>Local</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Desbloqueia</dt><dd><span class="vval"><a href="../story/predator.html">Predator</a>, <a href="../story/military-hardware.html">Military Hardware</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
@@ -33,11 +33,11 @@ generated: true
 
 ## Objetivos de medalha de ouro
 
-- **Leisurely Drive**: Drive to the bank within 03:30.
-- **Winner**: Win the race back to the meth lab.
+- **Leisurely Drive**: At the bank in under 03:30.
+- **Winner**: First back to the meth lab.
 
 ## Conteúdo desbloqueado
 
-- Heist Crew Members as Director Mode characters
+- Director Mode: Heist Crew Members
 
-<small>Fontes: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>

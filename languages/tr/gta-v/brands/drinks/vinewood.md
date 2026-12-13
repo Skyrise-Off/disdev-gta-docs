@@ -32,4 +32,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Vinewood (alcohol)](https://gta.fandom.com/wiki/Vinewood_%28alcohol%29)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Vinewood (alcohol)](https://gta.fandom.com/wiki/Vinewood_%28alcohol%29)). Erişim tarihi: 2026-12-13.</small>

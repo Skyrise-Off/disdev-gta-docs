@@ -37,4 +37,4 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 - Beauty products
 
 
-<small>Quellen: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Abgerufen am 2026-12-13.</small>

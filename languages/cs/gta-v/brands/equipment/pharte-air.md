@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Pharte Air Pro
 
 
-<small>Zdroje: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Navštíveno 2026-12-13.</small>

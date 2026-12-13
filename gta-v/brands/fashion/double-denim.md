@@ -34,4 +34,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([Double Denim](https://gta.fandom.com/wiki/Double_Denim)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Double Denim](https://gta.fandom.com/wiki/Double_Denim)). Consulted on 2026-12-13.</small>

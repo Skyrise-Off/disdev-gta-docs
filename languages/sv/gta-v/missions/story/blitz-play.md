@@ -22,9 +22,9 @@ generated: true
 <div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Dutch London warehouse *Cypress Flats *Devin Weston's Mansion</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/trash-truck.html">Trash Truck</a>, <a href="../story/tow-truck.html">Tow Truck</a>, <a href="../story/boiler-suits.html">Boiler Suits</a>, <a href="../story/masks.html">Masks</a>, Getaway Vehicle, <a href="../story/the-hotel-assassination.html">The Hotel Assassination</a>, <a href="../story/did-somebody-say-yoga.html">Did Somebody Say Yoga?</a>, <a href="../story/hood-safari.html">Hood Safari</a>, <a href="../story/the-merryweather-heist.html">The Merryweather Heist (PS4/Xbox One/PC)</a></span></dd></div>
-<div><dt>Låser upp</dt><dd><span class="vval"><a href="../story/mr-richards.html">Mr. Richards</a>, <a href="../story/i-fought-the-law.html">I Fought the Law...</a>, <a href="../strangers-and-freaks/death-at-sea.html">Death at Sea</a></span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Dutch London warehouse, Cypress Flats, Devin Weston's Mansion</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/trash-truck.html">Trash Truck</a>, <a href="../story/tow-truck.html">Tow Truck</a>, <a href="../story/boiler-suits.html">Boiler Suits</a>, <a href="../story/masks.html">Masks</a>, Getaway Vehicle, <a href="../story/the-hotel-assassination.html">The Hotel Assassination</a>, <a href="../story/did-somebody-say-yoga.html">Did Somebody Say Yoga?</a>, <a href="../story/hood-safari.html">Hood Safari</a>, <a href="../story/the-merryweather-heist.html">The Merryweather Heist</a></span></dd></div>
+<div><dt>Låser upp</dt><dd><span class="vval"><a href="../story/mr-richards.html">Mr. Richards</a>, I Fought the Law.., <a href="../strangers-and-freaks/death-at-sea.html">Death at Sea</a></span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">Four Weapons Unlocked: Assault Shotgun, Bullpup Shotgun, Combat MG, RPG</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">Blitzed</span></dd></div>
 <div><dt>Kupp</dt><dd><span class="vval"><a href="../../heists/blitz-play.html">Blitz Play</a></span></dd></div>
@@ -35,10 +35,10 @@ Det här uppdraget är en kupp: [Blitz Play](../../heists/blitz-play.md).
 
 ## Guldmedaljmål
 
-- **Hawk Down**: Shoot down the helicopter as Trevor.
-- **Headshots**: Kill 12 enemies with a headshot.
-- **Accuracy**: Finish with a shooting accuracy of at least 60%.
-- **Switcher**: Switch character 10 times.
+- **Hawk Down**: Trevor shoots the helicopter down.
+- **Headshots**: 12 headshot kills.
+- **Accuracy**: Shooting accuracy: 60% or better.
+- **Switcher**: 10 character switches.
 
 
-<small>Källor: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>

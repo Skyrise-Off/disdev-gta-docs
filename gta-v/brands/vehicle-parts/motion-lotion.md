@@ -36,4 +36,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Car care products
 
 
-<small>Sources: GTA Wiki ([Motion Lotion](https://gta.fandom.com/wiki/Motion_Lotion)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Motion Lotion](https://gta.fandom.com/wiki/Motion_Lotion)). Consulted on 2026-12-13.</small>

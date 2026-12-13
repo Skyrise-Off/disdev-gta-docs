@@ -34,4 +34,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 
-<small>Fontes: GTA Wiki ([Air Emu](https://gta.fandom.com/wiki/Air_Emu)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Air Emu](https://gta.fandom.com/wiki/Air_Emu)). Consultado em 2026-12-13.</small>

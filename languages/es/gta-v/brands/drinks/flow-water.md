@@ -37,4 +37,4 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 - Flavors
 
 
-<small>Fuentes: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Consultado el 2026-12-13.</small>

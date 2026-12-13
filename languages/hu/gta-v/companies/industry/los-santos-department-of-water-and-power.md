@@ -34,4 +34,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Los Santos Department of Water &amp; Power](https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Los Santos Department of Water &amp; Power](https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power)). Megtekintve: 2026-12-13.</small>

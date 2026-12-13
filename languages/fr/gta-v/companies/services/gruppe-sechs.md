@@ -37,4 +37,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 
-<small>Sources: GTA Wiki ([Gruppe Sechs (HD Universe)](https://gta.fandom.com/wiki/Gruppe_Sechs_%28HD_Universe%29)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Gruppe Sechs (HD Universe)](https://gta.fandom.com/wiki/Gruppe_Sechs_%28HD_Universe%29)). Consulté le 2026-12-13.</small>

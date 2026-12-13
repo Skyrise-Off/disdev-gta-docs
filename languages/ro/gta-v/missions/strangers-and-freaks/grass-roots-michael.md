@@ -23,7 +23,7 @@ generated: true
 <div><dt>Dată de</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Necunoscut</span></dd></div>
-<div><dt>Deblocată de</dt><dd><span class="vval">After Complications/Pulling Favors</span></dd></div>
+<div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, <a href="../strangers-and-freaks/pulling-favors.html">Pulling Favors</a></span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki-ul nu listează obiective pentru medalia de aur.
 
 
-<small>Surse: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Michael)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Michael)). Consultat la 2026-12-13.</small>

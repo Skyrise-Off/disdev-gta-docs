@@ -32,4 +32,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 
-<small>Fontes: GTA Wiki ([Little Lacy Surprise](https://gta.fandom.com/wiki/Little_Lacy_Surprise)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Little Lacy Surprise](https://gta.fandom.com/wiki/Little_Lacy_Surprise)). Consultado em 2026-12-13.</small>

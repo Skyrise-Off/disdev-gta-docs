@@ -37,4 +37,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Merchandise
 
 
-<small>Sources: GTA Wiki ([Hawaiian Snow](https://gta.fandom.com/wiki/Hawaiian_Snow)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Hawaiian Snow](https://gta.fandom.com/wiki/Hawaiian_Snow)). Consulted on 2026-12-13.</small>

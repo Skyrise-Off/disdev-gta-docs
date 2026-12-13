@@ -36,4 +36,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 
-<small>Fontes: GTA Wiki ([Fruit (HD Universe)](https://gta.fandom.com/wiki/Fruit_%28HD_Universe%29)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Fruit (HD Universe)](https://gta.fandom.com/wiki/Fruit_%28HD_Universe%29)). Consultado em 2026-12-13.</small>

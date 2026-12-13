@@ -37,4 +37,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Pharte Air Pro
 
 
-<small>Kilder: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Set den 2026-12-13.</small>

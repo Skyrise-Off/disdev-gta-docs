@@ -23,7 +23,7 @@ generated: true
 <div><dt>Passada por</dt><dd><span class="vval">Peter Dreyfuss</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Vinewood Hills, Los Santos</span></dd></div>
-<div><dt>Desbloqueada por</dt><dd><span class="vval">Collecting all 50 Letter Scraps (after Repossession)</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, all 50 letter scraps found</span></dd></div>
 <div><dt>Desbloqueia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Conquista</dt><dd><span class="vval">A Mystery, Solved</span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Objetivos de medalha de ouro
 
-- **Cut!**: Kill Dreyfuss
+- **Cut!**: Dreyfuss must die.
 
 
-<small>Fontes: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Consultado em 2026-12-13.</small>

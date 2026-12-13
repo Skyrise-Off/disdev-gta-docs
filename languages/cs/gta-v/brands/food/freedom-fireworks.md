@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Freedom Fireworks](https://gta.fandom.com/wiki/Freedom_Fireworks)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Freedom Fireworks](https://gta.fandom.com/wiki/Freedom_Fireworks)). Navštíveno 2026-12-13.</small>

@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Car care products
 
 
-<small>Források: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Megtekintve: 2026-12-13.</small>

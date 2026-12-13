@@ -36,4 +36,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Merchandise
 
 
-<small>Sources: GTA Wiki ([Backside Skateboards](https://gta.fandom.com/wiki/Backside_Skateboards)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Backside Skateboards](https://gta.fandom.com/wiki/Backside_Skateboards)). Consulted on 2026-12-13.</small>

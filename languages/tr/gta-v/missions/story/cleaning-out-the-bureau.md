@@ -33,9 +33,9 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- **Eagle Eye**: Check all license plates.
-- **He Missed a Spot**: Follow the janitor without being spotted.
-- **Time**: Complete within 09:00.
+- **Eagle Eye**: Every licence plate checked.
+- **He Missed a Spot**: Tail the janitor unseen.
+- **Time**: Under 09:00 in total.
 
 
-<small>Kaynaklar: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>

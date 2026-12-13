@@ -31,4 +31,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([Ego Chaser Energy Bars](https://gta.fandom.com/wiki/Ego_Chaser_Energy_Bars)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Ego Chaser Energy Bars](https://gta.fandom.com/wiki/Ego_Chaser_Energy_Bars)). Consulted on 2026-12-13.</small>

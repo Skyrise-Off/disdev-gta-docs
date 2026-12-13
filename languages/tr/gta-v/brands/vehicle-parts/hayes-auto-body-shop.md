@@ -35,4 +35,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Hayes Auto Body Shop](https://gta.fandom.com/wiki/Hayes_Auto_Body_Shop)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Hayes Auto Body Shop](https://gta.fandom.com/wiki/Hayes_Auto_Body_Shop)). Erişim tarihi: 2026-12-13.</small>

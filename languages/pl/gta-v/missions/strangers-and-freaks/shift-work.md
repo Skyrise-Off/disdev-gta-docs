@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Sprawdzono 2026-12-13.</small>

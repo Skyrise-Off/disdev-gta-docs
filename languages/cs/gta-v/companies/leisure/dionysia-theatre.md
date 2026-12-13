@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Dionysia Theatre](https://gta.fandom.com/wiki/Dionysia_Theatre)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Dionysia Theatre](https://gta.fandom.com/wiki/Dionysia_Theatre)). Navštíveno 2026-12-13.</small>

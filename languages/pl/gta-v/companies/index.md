@@ -82,4 +82,4 @@ Firmy i biznesy GTA V i GTA Online, według rodzaju. Każda karta podaje logo, r
 
 {% include cards.html items=page.cards %}
 
-Źródło: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki i kategorie typu każdej strony, odczytane przez API MediaWiki. Sprawdzono 2026-12-12.
+Źródło: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki i kategorie typu każdej strony, odczytane przez API MediaWiki. Sprawdzono 2026-12-13.

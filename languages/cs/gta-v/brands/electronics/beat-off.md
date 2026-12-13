@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Beat Off](https://gta.fandom.com/wiki/Beat_Off)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Beat Off](https://gta.fandom.com/wiki/Beat_Off)). Navštíveno 2026-12-13.</small>

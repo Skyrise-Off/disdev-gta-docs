@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([Doting Dad](https://gta.fandom.com/wiki/Doting_Dad)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Doting Dad](https://gta.fandom.com/wiki/Doting_Dad)). Erişim tarihi: 2026-12-13.</small>

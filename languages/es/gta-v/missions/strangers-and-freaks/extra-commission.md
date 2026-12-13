@@ -22,9 +22,9 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*Vinewood *Rockford Hills</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Vinewood, Rockford Hills</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
-<div><dt>Desbloquea</dt><dd><span class="vval">For Sale Signs</span></dd></div>
+<div><dt>Desbloquea</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts del juego</dt><dd><span class="vval">scripts de este personaje: <code>josh1</code>, <code>josh2</code>, <code>josh3</code>, <code>josh4</code>, <code>launcher_josh</code></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- None.
+El wiki no lista objetivos de medalla de oro.
 
 
-<small>Fuentes: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Consultado el 2026-12-13.</small>

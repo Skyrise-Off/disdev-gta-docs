@@ -37,4 +37,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Shoes
 
 
-<small>Fontes: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Consultado em 2026-12-13.</small>

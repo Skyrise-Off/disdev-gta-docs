@@ -398,4 +398,4 @@ generated: true
 
 Odměny jsou maxima z wiki; mění se s aktualizacemi a bonusovými týdny.
 
-Zdroje: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Navštíveno 2026-12-12.
+Zdroje: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Navštíveno 2026-12-13.

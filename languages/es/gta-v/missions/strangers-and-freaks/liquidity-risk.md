@@ -22,7 +22,7 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*Los Santos International Airport *Alamo Sea</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Los Santos International Airport, Alamo Sea</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../strangers-and-freaks/risk-assessment.html">Risk Assessment</a></span></dd></div>
 <div><dt>Desbloquea</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **Dive Bomber**: Survive a water landing without opening the parachute
-- **Sky Blazer**: Perform 8 flips on the Blazer.
+- **Dive Bomber**: Land in water with the parachute closed.
+- **Sky Blazer**: 8 flips on the Blazer.
 
 
-<small>Fuentes: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Consultado el 2026-12-13.</small>

@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Shark (company)](https://gta.fandom.com/wiki/Shark_%28company%29)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Shark (company)](https://gta.fandom.com/wiki/Shark_%28company%29)). Erişim tarihi: 2026-12-13.</small>

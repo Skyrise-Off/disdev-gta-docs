@@ -37,4 +37,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Designer fashion
 
 
-<small>Fontes: GTA Wiki ([Helga Kreppsohle](https://gta.fandom.com/wiki/Helga_Kreppsohle)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Helga Kreppsohle](https://gta.fandom.com/wiki/Helga_Kreppsohle)). Consultado em 2026-12-13.</small>

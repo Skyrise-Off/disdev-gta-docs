@@ -34,4 +34,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Pump &amp; Run Gymnasium](https://gta.fandom.com/wiki/Pump_&_Run_Gymnasium)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Pump &amp; Run Gymnasium](https://gta.fandom.com/wiki/Pump_&_Run_Gymnasium)). Megtekintve: 2026-12-13.</small>

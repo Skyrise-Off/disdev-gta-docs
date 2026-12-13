@@ -23,7 +23,7 @@ generated: true
 <div><dt>Characters</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Location</dt><dd><span class="vval">Strawberry</span></dd></div>
 <div><dt>Unlocked by</dt><dd><span class="vval"><a href="../strangers-and-freaks/still-pulling-favors.html">Still Pulling Favors</a></span></dd></div>
-<div><dt>Unlocks</dt><dd><span class="vval">LSPD Auto Impound (If Friends Reunited is completed first)</span></dd></div>
+<div><dt>Unlocks</dt><dd><span class="vval">LSPD Auto Impound</span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Game scripts</dt><dd><span class="vval">scripts of this character: <code>tonya1</code>, <code>tonya2</code>, <code>tonya3</code>, <code>tonya4</code>, <code>tonya5</code>, <code>launcher_tonya</code></span></dd></div>
@@ -32,8 +32,8 @@ generated: true
 
 ## Gold medal objectives
 
-- **Time**: Complete within 05:00
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 05:00 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Sources: GTA Wiki ([Pulling One Last Favor](https://gta.fandom.com/wiki/Pulling_One_Last_Favor)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Pulling One Last Favor](https://gta.fandom.com/wiki/Pulling_One_Last_Favor)). Consulted on 2026-12-13.</small>

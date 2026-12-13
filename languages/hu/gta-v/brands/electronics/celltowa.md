@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Celltowa Cellphone
 
 
-<small>Források: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Megtekintve: 2026-12-13.</small>

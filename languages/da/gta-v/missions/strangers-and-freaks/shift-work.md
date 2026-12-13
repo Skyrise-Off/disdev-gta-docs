@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Set den 2026-12-13.</small>

@@ -22,7 +22,7 @@ generated: true
 <div><dt>Série</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">*Los Santos International Airport *Alamo Sea</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">Los Santos International Airport, Alamo Sea</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/risk-assessment.html">Risk Assessment</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a></span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Cíle zlaté medaile
 
-- **Dive Bomber**: Survive a water landing without opening the parachute
-- **Sky Blazer**: Perform 8 flips on the Blazer.
+- **Dive Bomber**: Land in water with the parachute closed.
+- **Sky Blazer**: 8 flips on the Blazer.
 
 
-<small>Zdroje: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Navštíveno 2026-12-13.</small>

@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Negativity](https://gta.fandom.com/wiki/Negativity)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Negativity](https://gta.fandom.com/wiki/Negativity)). Consulted on 2026-12-13.</small>

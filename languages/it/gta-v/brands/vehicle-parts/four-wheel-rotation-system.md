@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Four Wheel Rotation System](https://gta.fandom.com/wiki/Four_Wheel_Rotation_System)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Four Wheel Rotation System](https://gta.fandom.com/wiki/Four_Wheel_Rotation_System)). Consultato il 2026-12-13.</small>

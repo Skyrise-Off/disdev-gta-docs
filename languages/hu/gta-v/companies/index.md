@@ -82,4 +82,4 @@ A GTA V és a GTA Online cégei és üzletei, fajta szerint. Minden kártya mega
 
 {% include cards.html items=page.cards %}
 
-Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája és az egyes oldalak típuskategóriái, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-12.
+Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája és az egyes oldalak típuskategóriái, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-13.

@@ -34,4 +34,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 
-<small>Źródła: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Sprawdzono 2026-12-13.</small>

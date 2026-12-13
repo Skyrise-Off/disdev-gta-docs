@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Schmidt &amp; Priss](https://gta.fandom.com/wiki/Schmidt_&_Priss)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Schmidt &amp; Priss](https://gta.fandom.com/wiki/Schmidt_&_Priss)). Consultato il 2026-12-13.</small>

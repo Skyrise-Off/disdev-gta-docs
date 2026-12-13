@@ -37,4 +37,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Car care products
 
 
-<small>Källor: GTA Wiki ([Motion Lotion](https://gta.fandom.com/wiki/Motion_Lotion)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Motion Lotion](https://gta.fandom.com/wiki/Motion_Lotion)). Hämtad 2026-12-13.</small>

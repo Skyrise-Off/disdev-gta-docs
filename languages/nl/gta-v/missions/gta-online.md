@@ -398,4 +398,4 @@ generated: true
 
 De beloningen zijn de maxima van de wiki; ze veranderen met updates en bonusweken.
 
-Bronnen: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Geraadpleegd op 2026-12-12.
+Bronnen: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Geraadpleegd op 2026-12-13.

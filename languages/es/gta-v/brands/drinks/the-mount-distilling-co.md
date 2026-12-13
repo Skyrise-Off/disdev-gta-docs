@@ -34,4 +34,4 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 
-<small>Fuentes: GTA Wiki ([The Mount Distilling Co.](https://gta.fandom.com/wiki/The_Mount_Distilling_Co.)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([The Mount Distilling Co.](https://gta.fandom.com/wiki/The_Mount_Distilling_Co.)). Consultado el 2026-12-13.</small>

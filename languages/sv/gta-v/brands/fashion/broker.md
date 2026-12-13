@@ -35,4 +35,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 
-<small>Källor: GTA Wiki ([Broker (brand)](https://gta.fandom.com/wiki/Broker_%28brand%29)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Broker (brand)](https://gta.fandom.com/wiki/Broker_%28brand%29)). Hämtad 2026-12-13.</small>

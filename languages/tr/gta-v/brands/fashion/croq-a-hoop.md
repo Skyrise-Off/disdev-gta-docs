@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Shoes
 
 
-<small>Kaynaklar: GTA Wiki ([Croq-A-Hoop](https://gta.fandom.com/wiki/Croq-A-Hoop)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Croq-A-Hoop](https://gta.fandom.com/wiki/Croq-A-Hoop)). Erişim tarihi: 2026-12-13.</small>

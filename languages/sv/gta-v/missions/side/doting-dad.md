@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Doting Dad](https://gta.fandom.com/wiki/Doting_Dad)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Doting Dad](https://gta.fandom.com/wiki/Doting_Dad)). Hämtad 2026-12-13.</small>

@@ -24,7 +24,7 @@ generated: true
 <div><dt>Personnages</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Tequi-la-la, West Vinewood</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/nigel-and-mrs-thornhill.html">Nigel and Mrs. Thornhill</a></span></dd></div>
-<div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli (If Vinewood Souvenirs for Tyler, Kerry and Mark have already been completed)</a></span></dd></div>
+<div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli</a></span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval">scripts de ce personnage: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Objectifs de médaille d’or
 
-- **Fist Fury**: Take no damage during the fight with Willie.
-- **Entourage**: Talk to the entourage.
+- **Fist Fury**: Beat Willie without taking a hit.
+- **Entourage**: Speak with the entourage.
 
 
-<small>Sources: GTA Wiki ([Vinewood Souvenirs - Willie](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Willie)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Vinewood Souvenirs - Willie](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Willie)). Consulté le 2026-12-13.</small>

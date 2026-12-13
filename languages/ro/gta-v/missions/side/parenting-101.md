@@ -25,7 +25,7 @@ generated: true
 <div><dt>Loc</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Recompensă</dt><dd><span class="vval">Michael can hang out with Jimmy again</span></dd></div>
+<div><dt>Recompensă</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">Necunoscut</span></dd></div>
 </dl>
@@ -36,4 +36,4 @@ generated: true
 Wiki-ul nu listează obiective pentru medalia de aur.
 
 
-<small>Surse: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Consultat la 2026-12-13.</small>

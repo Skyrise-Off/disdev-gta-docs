@@ -23,7 +23,7 @@ generated: true
 <div><dt>Auftraggeber</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Unbekannt</span></dd></div>
-<div><dt>Freigeschaltet durch</dt><dd><span class="vval">After Grass Roots - Franklin</span></dd></div>
+<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../strangers-and-freaks/grass-roots-franklin.html">Grass Roots - Franklin</a></span></dd></div>
 <div><dt>Schaltet frei</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belohnung</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
-<small>Quellen: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Pickup)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Pickup)). Abgerufen am 2026-12-13.</small>

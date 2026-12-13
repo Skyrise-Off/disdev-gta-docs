@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Flavors
 
 
-<small>Kaynaklar: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Erişim tarihi: 2026-12-13.</small>

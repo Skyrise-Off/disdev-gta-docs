@@ -22,9 +22,9 @@ generated: true
 <div><dt>Sorozat</dt><dd><span class="vval">Beverly Felton</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Beverly Felton</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Helyszín</dt><dd><span class="vval">*Vinewood *Vinewood Hills *Downtown Vinewood</span></dd></div>
+<div><dt>Helyszín</dt><dd><span class="vval">Vinewood, Vinewood Hills, Downtown Vinewood</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-the-partnership.html">Paparazzo - The Partnership</a></span></dd></div>
-<div><dt>Felold</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-reality-check.html">Paparazzo - Reality Check (if Paparazzo - The Highness is already completed)</a></span></dd></div>
+<div><dt>Felold</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-reality-check.html">Paparazzo - Reality Check</a></span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval">a szereplő szkriptjei: <code>paparazzo1</code>, <code>paparazzo2</code>, <code>paparazzo3</code>, <code>paparazzo3a</code>, <code>paparazzo3b</code>, <code>paparazzo4</code>, <code>launcher_paparazzo</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Thick of It**: Stay close to Poppy throughout the chase.
-- **DUI Diva**: Snap Poppy after she's been cuffed.
+- **Thick of It**: Keep near Poppy for the whole chase.
+- **DUI Diva**: Photo of Poppy once she is handcuffed.
 
 
-<small>Források: GTA Wiki ([Paparazzo - The Meltdown](https://gta.fandom.com/wiki/Paparazzo_-_The_Meltdown)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Paparazzo - The Meltdown](https://gta.fandom.com/wiki/Paparazzo_-_The_Meltdown)). Megtekintve: 2026-12-13.</small>

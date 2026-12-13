@@ -37,4 +37,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Shoes
 
 
-<small>Källor: GTA Wiki ([Croq-A-Hoop](https://gta.fandom.com/wiki/Croq-A-Hoop)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Croq-A-Hoop](https://gta.fandom.com/wiki/Croq-A-Hoop)). Hämtad 2026-12-13.</small>

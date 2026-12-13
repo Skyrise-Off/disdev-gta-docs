@@ -32,9 +32,9 @@ generated: true
 
 ## Gold medal objectives
 
-- **Downed**: Stop the 1st immigrant within 30 seconds.
-- **Double Downed**: Stop the 2nd group of immigrants within 55 seconds.
-- **Shock and Awe**: Use the stun gun to stop all immigrants.
+- **Downed**: First immigrant stopped in under 30 s.
+- **Double Downed**: Second immigrant group stopped in under 55 s.
+- **Shock and Awe**: Every immigrant stopped with the stun gun.
 
 
-<small>Sources: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Consulted on 2026-12-13.</small>

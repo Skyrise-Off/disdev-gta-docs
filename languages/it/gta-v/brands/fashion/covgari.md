@@ -37,4 +37,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 - Merchandise
 
 
-<small>Fonti: GTA Wiki ([Covgari](https://gta.fandom.com/wiki/Covgari)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Covgari](https://gta.fandom.com/wiki/Covgari)). Consultato il 2026-12-13.</small>

@@ -38,4 +38,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 - Whiz High Speed Phone
 
 
-<small>Źródła: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Sprawdzono 2026-12-13.</small>

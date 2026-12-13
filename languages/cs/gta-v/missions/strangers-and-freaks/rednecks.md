@@ -20,9 +20,9 @@ generated: true
 <div><dt>Série</dt><dd><span class="vval">Rampages</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Rampages</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">Neznámé</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">Marina Drive, Sandy Shores</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/trevor-philips-industries.html">Trevor Philips Industries</a></span></dd></div>
-<div><dt>Odemyká</dt><dd><span class="vval">Red Mist (20/)</span></dd></div>
+<div><dt>Odemyká</dt><dd><span class="vval">Red Mist</span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>rampage1</code>, <code>rampage2</code>, <code>rampage3</code>, <code>rampage4</code>, <code>rampage5</code>, <code>rampage_controller</code></span></dd></div>
@@ -34,4 +34,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([Rampage (GTA V Missions)](https://gta.fandom.com/wiki/Rampage_%28GTA_V_Missions%29#Rampage:_Rednecks)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Rampage (GTA V Missions)](https://gta.fandom.com/wiki/Rampage_%28GTA_V_Missions%29#Rampage:_Rednecks)). Navštíveno 2026-12-13.</small>

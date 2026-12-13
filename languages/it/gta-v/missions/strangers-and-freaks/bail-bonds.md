@@ -36,4 +36,4 @@ generated: true
 Il wiki non elenca obiettivi della medaglia d’oro.
 
 
-<small>Fonti: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Consultato il 2026-12-13.</small>

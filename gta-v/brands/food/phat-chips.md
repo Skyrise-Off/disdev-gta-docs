@@ -36,4 +36,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Various flavors
 
 
-<small>Sources: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Consulted on 2026-12-13.</small>

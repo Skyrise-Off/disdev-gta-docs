@@ -34,4 +34,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 
-<small>Kilder: GTA Wiki ([69 Brand](https://gta.fandom.com/wiki/69_Brand)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([69 Brand](https://gta.fandom.com/wiki/69_Brand)). Set den 2026-12-13.</small>

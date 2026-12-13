@@ -32,4 +32,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Ego Chaser Energy Bars](https://gta.fandom.com/wiki/Ego_Chaser_Energy_Bars)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Ego Chaser Energy Bars](https://gta.fandom.com/wiki/Ego_Chaser_Energy_Bars)). Consultat la 2026-12-13.</small>

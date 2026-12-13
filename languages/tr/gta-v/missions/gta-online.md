@@ -398,4 +398,4 @@ generated: true
 
 Ödüller wiki’deki en yüksek değerlerdir; güncellemeler ve bonus haftalarıyla değişir.
 
-Kaynaklar: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Erişim tarihi: 2026-12-12.
+Kaynaklar: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Erişim tarihi: 2026-12-13.

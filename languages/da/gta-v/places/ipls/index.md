@@ -127,4 +127,4 @@ RequestIpl('trevorstrailertrash')
 
 {% include cards.html items=page.cards size="small" %}
 
-Kilder: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); opdateringsnavne fundet via køretøjernes DLC-pakker; natives: [FiveM native reference](https://docs.fivem.net/natives/).
+Kilder: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); opdateringsnavne fundet via køretøjernes DLC-pakker; natives: [FiveM native reference](https://docs.fivem.net/natives/). Set den 2026-12-13.

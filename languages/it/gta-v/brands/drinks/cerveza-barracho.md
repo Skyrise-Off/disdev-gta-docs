@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Cerveza Barracho](https://gta.fandom.com/wiki/Cerveza_Barracho)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Cerveza Barracho](https://gta.fandom.com/wiki/Cerveza_Barracho)). Consultato il 2026-12-13.</small>

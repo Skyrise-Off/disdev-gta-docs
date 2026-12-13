@@ -22,8 +22,8 @@ generated: true
 <div><dt>Reeks</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Locatie</dt><dd><span class="vval">*Pacific Bluffs (Michael) *North of Paleto Bay (Franklin) *Behind the Vinewood Sign (Trevor)</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/complications.html">Complications (Michael)</a>, <a href="../story/predator.html">Predator (Franklin)</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family (Trevor)</a></span></dd></div>
+<div><dt>Locatie</dt><dd><span class="vval">Pacific Bluffs, North of Paleto Bay, Behind the Vinewood Sign</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, <a href="../story/predator.html">Predator</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family</a></span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 De wiki noemt geen gouden-medaille-doel.
 
 
-<small>Bronnen: GTA Wiki ([Exercising Demons](https://gta.fandom.com/wiki/Exercising_Demons#Franklin)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Exercising Demons](https://gta.fandom.com/wiki/Exercising_Demons#Franklin)). Geraadpleegd op 2026-12-13.</small>

@@ -22,7 +22,7 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*Ponsonbys, Portola Drive (Start) *Oriental Theater, Vinewood Boulevard *De Santa Residence, Rockford Hills (End)</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Ponsonbys, Portola Drive, Oriental Theater, Vinewood Boulevard, De Santa Residence, Rockford Hills</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/legal-trouble.html">Legal Trouble</a>, <a href="../story/lamar-down.html">Lamar Down</a></span></dd></div>
 <div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/planning-the-big-score.html">Planning the Big Score</a>, <a href="../side/parenting-101.html">Parenting 101</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">Tuxedo, Meltdown can be watched</span></dd></div>
@@ -33,10 +33,10 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **Time**: Complete within 6:30
-- **Pedal to the Metal**: Reach top speed in any vehicle
-- **Tier One Operator**: Kill 12 enemies with a headshot
-- **Headshot Rescue**: Rescue Amanda and Tracey with a headshot
+- **Time**: Under 6:30 in total.
+- **Pedal to the Metal**: Max out the speed of any vehicle.
+- **Tier One Operator**: 12 headshot kills.
+- **Headshot Rescue**: Amanda and Tracey freed with headshots.
 
 
-<small>Fuentes: GTA Wiki ([Meltdown (GTA V)](https://gta.fandom.com/wiki/Meltdown_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Meltdown (GTA V)](https://gta.fandom.com/wiki/Meltdown_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

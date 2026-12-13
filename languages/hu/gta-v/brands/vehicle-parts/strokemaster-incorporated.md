@@ -34,4 +34,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Strokemaster Incorporated](https://gta.fandom.com/wiki/Strokemaster_Incorporated)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Strokemaster Incorporated](https://gta.fandom.com/wiki/Strokemaster_Incorporated)). Megtekintve: 2026-12-13.</small>

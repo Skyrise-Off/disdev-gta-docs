@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Jakey's Lager](https://gta.fandom.com/wiki/Jakey's_Lager)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Jakey's Lager](https://gta.fandom.com/wiki/Jakey's_Lager)). Navštíveno 2026-12-13.</small>

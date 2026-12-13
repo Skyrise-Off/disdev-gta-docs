@@ -24,7 +24,7 @@ generated: true
 <div><dt>Szereplők</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Fort Zancudo</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/scouting-the-port.html">Scouting the Port</a></span></dd></div>
-<div><dt>Felold</dt><dd><span class="vval"><a href="../story/the-merryweather-heist.html">The Merryweather Heist (Offshore approach) if By the Book and Minisub are completed first) (Offshore approach)</a>, <a href="../story/blitz-play-intro.html">Blitz Play Intro (Offshore approach) if By the Book and Minisub are completed first) (Offshore approach)</a></span></dd></div>
+<div><dt>Felold</dt><dd><span class="vval"><a href="../story/the-merryweather-heist.html">The Merryweather Heist</a>, <a href="../story/by-the-book.html">By the Book</a>, <a href="../story/blitz-play-intro.html">Blitz Play Intro</a></span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval"><span class="dd-code"><code>docks_prep2b</code><button type="button" class="vcopy" data-copy="docks_prep2b" data-done="Másolva" aria-label="Másolás docks_prep2b" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/docks_prep2b.c">.c</a> <span class="muted">(M_ThePortOfLSHeistPrep2B)</span></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Mission Time**: Complete within 05:30.
+- **Mission Time**: Under 05:30 in total.
 
 
-<small>Források: GTA Wiki ([Cargobob (mission)](https://gta.fandom.com/wiki/Cargobob_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Cargobob (mission)](https://gta.fandom.com/wiki/Cargobob_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>

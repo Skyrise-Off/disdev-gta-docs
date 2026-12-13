@@ -33,7 +33,7 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Clean Escape**: Complete without alerting the cops.
+- **Clean Escape**: No police attention.
 
 
-<small>Források: GTA Wiki ([The Vice Assassination](https://gta.fandom.com/wiki/The_Vice_Assassination)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([The Vice Assassination](https://gta.fandom.com/wiki/The_Vice_Assassination)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>

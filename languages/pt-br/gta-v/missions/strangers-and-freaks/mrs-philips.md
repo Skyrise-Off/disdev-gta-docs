@@ -23,7 +23,7 @@ generated: true
 <div><dt>Passada por</dt><dd><span class="vval">Mrs. Philips</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores</span></dd></div>
-<div><dt>Desbloqueada por</dt><dd><span class="vval">The Time's Come If the player chose Option B (Kill Michael), The Third Way If the player chose Option C (Deathwish)</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/the-times-come.html">The Time's Come</a>, <a href="../story/the-third-way.html">The Third Way</a></span></dd></div>
 <div><dt>Desbloqueia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Conquista</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 O wiki não lista objetivos de medalha de ouro.
 
 
-<small>Fontes: GTA Wiki ([Mrs. Philips (mission)](https://gta.fandom.com/wiki/Mrs._Philips_%28mission%29)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Mrs. Philips (mission)](https://gta.fandom.com/wiki/Mrs._Philips_%28mission%29)). Consultado em 2026-12-13.</small>

@@ -22,8 +22,8 @@ generated: true
 <div><dt>Reihe</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Ort</dt><dd><span class="vval">*Land Act Reservoir *Land Act Dam</span></dd></div>
-<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, Completing all Parachute Jumps</span></dd></div>
+<div><dt>Ort</dt><dd><span class="vval">Land Act Reservoir, Land Act Dam</span></dd></div>
+<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, the 13 parachute jumps done</span></dd></div>
 <div><dt>Schaltet frei</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belohnung</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">—</span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Goldmedaillen-Ziele
 
-- **Leap of Faith**: Also jump from the Land Act Dam and land.
+- **Leap of Faith**: Jump from the Land Act Dam too and land safely.
 
 
-<small>Quellen: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Abgerufen am 2026-12-13.</small>

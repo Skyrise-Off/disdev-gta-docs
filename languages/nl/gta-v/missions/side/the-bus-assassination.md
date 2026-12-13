@@ -24,7 +24,7 @@ generated: true
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Downtown Los Santos</span></dd></div>
 <div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../side/the-vice-assassination.html">The Vice Assassination</a></span></dd></div>
-<div><dt>Ontgrendelt</dt><dd><span class="vval"><a href="../side/the-construction-assassination.html">The Construction Assassination (if Minor Turbulence is completed first)</a></span></dd></div>
+<div><dt>Ontgrendelt</dt><dd><span class="vval"><a href="../side/the-construction-assassination.html">The Construction Assassination</a></span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">$7,000</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelscripts</dt><dd><span class="vval"><span class="dd-code"><code>assassin_bus</code><button type="button" class="vcopy" data-copy="assassin_bus" data-done="Gekopieerd" aria-label="Kopiëren assassin_bus" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/assassin_bus.c">.c</a> <span class="muted">(M_ASS4)</span></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Gouden-medaille-doelen
 
-- **Hit and Run**: Kill the target using the bus.
+- **Hit and Run**: Target killed with the bus.
 
 
-<small>Bronnen: GTA Wiki ([The Bus Assassination](https://gta.fandom.com/wiki/The_Bus_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([The Bus Assassination](https://gta.fandom.com/wiki/The_Bus_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>

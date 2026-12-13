@@ -22,8 +22,8 @@ generated: true
 <div><dt>Série</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">Neznámé</span></dd></div>
-<div><dt>Odemyká ji</dt><dd><span class="vval">Rogers Salvage and Scrap , Alta Street, La Puerta</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">La Puerta, Alta Street: Rogers Salvage and Scrap</span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Drag)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Drag)). Navštíveno 2026-12-13.</small>

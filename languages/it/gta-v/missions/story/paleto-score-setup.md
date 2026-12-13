@@ -22,7 +22,7 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
-<div><dt>Luogo</dt><dd><span class="vval">*Liquor Ace, Sandy Shores *Paleto Boulevard, Paleto Bay *Blaine County Savings Bank, Paleto Bay</span></dd></div>
+<div><dt>Luogo</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay</span></dd></div>
 <div><dt>Sbloccata da</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Sblocca</dt><dd><span class="vval"><a href="../story/predator.html">Predator</a>, <a href="../story/military-hardware.html">Military Hardware</a></span></dd></div>
 <div><dt>Ricompensa</dt><dd><span class="vval">—</span></dd></div>
@@ -33,11 +33,11 @@ generated: true
 
 ## Obiettivi della medaglia d’oro
 
-- **Leisurely Drive**: Drive to the bank within 03:30.
-- **Winner**: Win the race back to the meth lab.
+- **Leisurely Drive**: At the bank in under 03:30.
+- **Winner**: First back to the meth lab.
 
 ## Contenuti sbloccati
 
-- Heist Crew Members as Director Mode characters
+- Director Mode: Heist Crew Members
 
-<small>Fonti: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>

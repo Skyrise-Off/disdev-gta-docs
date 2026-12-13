@@ -38,4 +38,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Products
 
 
-<small>Források: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Megtekintve: 2026-12-13.</small>

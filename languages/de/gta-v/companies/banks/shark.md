@@ -34,4 +34,4 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 
-<small>Quellen: GTA Wiki ([Shark (company)](https://gta.fandom.com/wiki/Shark_%28company%29)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Shark (company)](https://gta.fandom.com/wiki/Shark_%28company%29)). Abgerufen am 2026-12-13.</small>

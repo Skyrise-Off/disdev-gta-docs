@@ -25,7 +25,7 @@ generated: true
 <div><dt>Luogo</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Sbloccata da</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Sblocca</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Ricompensa</dt><dd><span class="vval">Michael can hang out with Jimmy again</span></dd></div>
+<div><dt>Ricompensa</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
 <div><dt>Obiettivo</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Script di gioco</dt><dd><span class="vval">Sconosciuto</span></dd></div>
 </dl>
@@ -36,4 +36,4 @@ generated: true
 Il wiki non elenca obiettivi della medaglia d’oro.
 
 
-<small>Fonti: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Consultato il 2026-12-13.</small>

@@ -33,7 +33,7 @@ generated: true
 
 ## Objetivos de medalha de ouro
 
-- **Clean Escape**: Complete without alerting the cops.
+- **Clean Escape**: No police attention.
 
 
-<small>Fontes: GTA Wiki ([The Vice Assassination](https://gta.fandom.com/wiki/The_Vice_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([The Vice Assassination](https://gta.fandom.com/wiki/The_Vice_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>

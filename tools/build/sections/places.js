@@ -1,8 +1,8 @@
 // Places: section page, map zones, interiors and IPLs (game data dumps).
 // IPLs: one page for the IPLs with a known purpose (by kind), then one page per update that adds IPLs.
-const { zones, interiors, ipls, dlcPacks, esc } = require('../lib/data.js');
+const { zones, interiors, ipls, dlcPacks, esc, DATE_2 } = require('../lib/data.js');
 const { copyBtn } = require('../lib/html.js');
-const { page, link } = require('../lib/writer.js');
+const { page, link, sourcesLine } = require('../lib/writer.js');
 
 // pack code -> group of the IPL pages: base game, title updates, one page per update with 5 IPLs or more, the rest together.
 const packBase = p => p.replace(/_g9ec$/, '');
@@ -13,7 +13,7 @@ const GROUPS = [...new Set(['base-game', 'title-updates', ...ipls.map(groupOf).f
 const CATEGORIES = [...new Set(ipls.filter(i => i.category).map(i => i.category))].sort();
 
 module.exports = function buildPlaces(lang, s) {
-  const { S, T, L } = s;
+  const { S, T, L, t } = s;
   const P = S.places, X = S.titles, I = S.ipl;
   const groupTitle = g => g === 'base-game' ? I.baseGame : g === 'title-updates' ? I.titleUpdates : g === 'other-updates' ? I.otherUpdates : dlcPacks[g];
   const pageTitle = g => `${X.ipls}: ${groupTitle(g)}`;
@@ -82,7 +82,7 @@ ${I.notes.map(x => '- ' + x).join('\n')}
 
 {% include cards.html items=page.cards size="small" %}
 
-${I.sources}
+${I.sources} ${sourcesLine(t, DATE_2)}
 `);
   page(lang, 'gta-v/places/ipls/named.md', { title: `${X.ipls}: ${I.namedTitle}`, parent: X.ipls, grand_parent: X.places, nav_exclude: true }, `
 # ${I.namedTitle}
@@ -91,7 +91,7 @@ ${I.namedIntro(named.length)}
 
 ${CATEGORIES.map(c => `## ${esc(c)}\n\n${table(named.filter(i => i.category === c).sort(byName), false)}`).join('\n\n')}
 
-${I.sources}
+${I.sources} ${sourcesLine(t, DATE_2)}
 `);
   GROUPS.forEach(g => {
     const list = ipls.filter(i => groupOf(i) === g).sort(byName);
@@ -102,7 +102,7 @@ ${I.groupIntro(list.length, g === 'other-updates' ? [...new Set(list.map(i => i.
 
 ${table(list, true)}
 
-${I.sources}
+${I.sources} ${sourcesLine(t, DATE_2)}
 `);
   });
 };

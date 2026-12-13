@@ -33,8 +33,8 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- **Time**: Complete within 06:00
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 06:00 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Kaynaklar: GTA Wiki ([Still Pulling Favors](https://gta.fandom.com/wiki/Still_Pulling_Favors)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Still Pulling Favors](https://gta.fandom.com/wiki/Still_Pulling_Favors)). Erişim tarihi: 2026-12-13.</small>

@@ -33,8 +33,8 @@ generated: true
 
 ## Obiettivi della medaglia d’oro
 
-- **Time**: Complete within 05:30
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 05:30 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Fonti: GTA Wiki ([Pulling Another Favor](https://gta.fandom.com/wiki/Pulling_Another_Favor)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Pulling Another Favor](https://gta.fandom.com/wiki/Pulling_Another_Favor)). Consultato il 2026-12-13.</small>

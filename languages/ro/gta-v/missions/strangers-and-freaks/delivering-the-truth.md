@@ -22,7 +22,7 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa</span></dd></div>
-<div><dt>Loc</dt><dd><span class="vval">*Fort Zancudo *Sandy Shores Airfield</span></dd></div>
+<div><dt>Loc</dt><dd><span class="vval">Fort Zancudo, Sandy Shores Airfield</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../strangers-and-freaks/bearing-the-truth.html">Bearing the Truth</a></span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval"><a href="../strangers-and-freaks/exercising-the-truth.html">Exercising the Truth</a></span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">—</span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Obiective pentru medalia de aur
 
-- **Touchdown**: Land the Velum without damaging it.
-- **Zondar the Bridge**: Fly under a bridge along Lago Zancudo.
+- **Touchdown**: Velum landed undamaged.
+- **Zondar the Bridge**: Pass under a bridge on the Lago Zancudo.
 
 
-<small>Surse: GTA Wiki ([Delivering the Truth](https://gta.fandom.com/wiki/Delivering_the_Truth)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Delivering the Truth](https://gta.fandom.com/wiki/Delivering_the_Truth)). Consultat la 2026-12-13.</small>

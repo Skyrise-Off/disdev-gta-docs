@@ -22,9 +22,9 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Vinewood *Rockford Hills</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Vinewood, Rockford Hills</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
-<div><dt>Låser upp</dt><dd><span class="vval">For Sale Signs</span></dd></div>
+<div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval">den här karaktärens skript: <code>josh1</code>, <code>josh2</code>, <code>josh3</code>, <code>josh4</code>, <code>launcher_josh</code></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Guldmedaljmål
 
-- None.
+Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Hämtad 2026-12-13.</small>

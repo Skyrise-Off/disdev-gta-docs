@@ -32,4 +32,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Little Lacy Surprise](https://gta.fandom.com/wiki/Little_Lacy_Surprise)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Little Lacy Surprise](https://gta.fandom.com/wiki/Little_Lacy_Surprise)). Navštíveno 2026-12-13.</small>

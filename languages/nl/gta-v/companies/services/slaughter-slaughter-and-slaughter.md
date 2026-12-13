@@ -34,4 +34,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 
-<small>Bronnen: GTA Wiki ([Slaughter, Slaughter &amp; Slaughter](https://gta.fandom.com/wiki/Slaughter,_Slaughter_&_Slaughter)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Slaughter, Slaughter &amp; Slaughter](https://gta.fandom.com/wiki/Slaughter,_Slaughter_&_Slaughter)). Geraadpleegd op 2026-12-13.</small>

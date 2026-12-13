@@ -22,9 +22,9 @@ generated: true
 <div><dt>Série</dt><dd><span class="vval">Beverly Felton</span></dd></div>
 <div><dt>Donnée par</dt><dd><span class="vval">Beverly Felton</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Lieu</dt><dd><span class="vval">*Vinewood *Vinewood Hills *Downtown Vinewood</span></dd></div>
+<div><dt>Lieu</dt><dd><span class="vval">Vinewood, Vinewood Hills, Downtown Vinewood</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-the-partnership.html">Paparazzo - The Partnership</a></span></dd></div>
-<div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-reality-check.html">Paparazzo - Reality Check (if Paparazzo - The Highness is already completed)</a></span></dd></div>
+<div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-reality-check.html">Paparazzo - Reality Check</a></span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval">scripts de ce personnage: <code>paparazzo1</code>, <code>paparazzo2</code>, <code>paparazzo3</code>, <code>paparazzo3a</code>, <code>paparazzo3b</code>, <code>paparazzo4</code>, <code>launcher_paparazzo</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Objectifs de médaille d’or
 
-- **Thick of It**: Stay close to Poppy throughout the chase.
-- **DUI Diva**: Snap Poppy after she's been cuffed.
+- **Thick of It**: Keep near Poppy for the whole chase.
+- **DUI Diva**: Photo of Poppy once she is handcuffed.
 
 
-<small>Sources: GTA Wiki ([Paparazzo - The Meltdown](https://gta.fandom.com/wiki/Paparazzo_-_The_Meltdown)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Paparazzo - The Meltdown](https://gta.fandom.com/wiki/Paparazzo_-_The_Meltdown)). Consulté le 2026-12-13.</small>

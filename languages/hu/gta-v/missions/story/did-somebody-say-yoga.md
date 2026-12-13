@@ -22,9 +22,9 @@ generated: true
 <div><dt>Rész</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa</span></dd></div>
-<div><dt>Helyszín</dt><dd><span class="vval">*De Santa Residence, Rockford Hills *Burger Shot, San Andreas Avenue, Vespucci Canals</span></dd></div>
+<div><dt>Helyszín</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Burger Shot, San Andreas Avenue, Vespucci Canals</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/dead-man-walking.html">Dead Man Walking</a></span></dd></div>
-<div><dt>Felold</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play (if Trash Truck, Tow Truck, Boiler Suits, Masks, Getaway Vehicle, The Hotel Assassination, Hood Safari and The Merryweather Heist are completed first)</a>, Yoga</span></dd></div>
+<div><dt>Felold</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Yoga</span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval"><span class="dd-code"><code>family5</code><button type="button" class="vcopy" data-copy="family5" data-done="Másolva" aria-label="Másolás family5" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/family5.c">.c</a> <span class="muted">(M_DidSomebodySayYoga)</span></span></dd></div>
@@ -33,10 +33,10 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Mission Time**: Complete within 15:00.
-- **Warrior**: Complete the first Yoga position without fault.
-- **Triangle**: Complete the second Yoga position without fault.
-- **Praise the Sun!**: Complete the third Yoga position without fault.
+- **Mission Time**: Under 15:00 in total.
+- **Warrior**: Yoga pose 1 done with no mistake.
+- **Triangle**: Yoga pose 2 done with no mistake.
+- **Praise the Sun!**: Yoga pose 3 done with no mistake.
 
 
-<small>Források: GTA Wiki ([Did Somebody Say Yoga?](https://gta.fandom.com/wiki/Did_Somebody_Say_Yoga?)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Did Somebody Say Yoga?](https://gta.fandom.com/wiki/Did_Somebody_Say_Yoga?)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>

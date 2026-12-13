@@ -34,4 +34,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 
-<small>Fontes: GTA Wiki ([Lobon Sportswear](https://gta.fandom.com/wiki/Lobon_Sportswear)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Lobon Sportswear](https://gta.fandom.com/wiki/Lobon_Sportswear)). Consultado em 2026-12-13.</small>

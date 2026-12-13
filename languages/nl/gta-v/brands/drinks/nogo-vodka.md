@@ -34,4 +34,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 
-<small>Bronnen: GTA Wiki ([Nogo Vodka](https://gta.fandom.com/wiki/Nogo_Vodka)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Nogo Vodka](https://gta.fandom.com/wiki/Nogo_Vodka)). Geraadpleegd op 2026-12-13.</small>

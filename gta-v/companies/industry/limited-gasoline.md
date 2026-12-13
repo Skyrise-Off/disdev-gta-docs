@@ -34,4 +34,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([Limited Gasoline](https://gta.fandom.com/wiki/Limited_Gasoline)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Limited Gasoline](https://gta.fandom.com/wiki/Limited_Gasoline)). Consulted on 2026-12-13.</small>

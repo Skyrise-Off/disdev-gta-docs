@@ -24,7 +24,7 @@ generated: true
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
-<div><dt>Deblochează</dt><dd><span class="vval">Stingers and Gauntlet (subtle approach), Getaway Vehicle, Driller and Sidetracked (obvious approach)</span></dd></div>
+<div><dt>Deblochează</dt><dd><span class="vval"><a href="../story/stingers.html">Stingers</a>, <a href="../story/gauntlet.html">Gauntlet</a>, Getaway Vehicle, <a href="../story/driller.html">Driller</a>, <a href="../story/sidetracked.html">Sidetracked</a></span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">Necunoscut</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki-ul nu listează obiective pentru medalia de aur.
 
 
-<small>Surse: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Consultat la 2026-12-13.</small>

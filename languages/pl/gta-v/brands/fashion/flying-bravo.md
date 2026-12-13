@@ -34,4 +34,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 
-<small>Źródła: GTA Wiki ([Flying Bravo](https://gta.fandom.com/wiki/Flying_Bravo)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Flying Bravo](https://gta.fandom.com/wiki/Flying_Bravo)). Sprawdzono 2026-12-13.</small>

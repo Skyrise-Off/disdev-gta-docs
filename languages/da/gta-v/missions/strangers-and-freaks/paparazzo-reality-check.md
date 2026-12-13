@@ -33,7 +33,7 @@ generated: true
 
 ## Guldmedaljemål
 
-- **Explosive Action!**: Kill Beverly and his crew with one shot
+- **Explosive Action!**: Beverly and his crew killed with one shot.
 
 
-<small>Kilder: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Set den 2026-12-13.</small>

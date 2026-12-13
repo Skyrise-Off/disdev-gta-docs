@@ -44,4 +44,4 @@ Toate misiunile din GTA V: misiunile din poveste (câte o pagină fiecare), misi
 
 Jafurile au secțiunea lor: [Jafuri](../heists/index.md). Misiunile lor din poveste trimit acolo.
 
-Surse: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consultat la 2026-12-12.
+Surse: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consultat la 2026-12-13.

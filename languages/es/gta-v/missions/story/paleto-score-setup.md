@@ -22,7 +22,7 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*Liquor Ace, Sandy Shores *Paleto Boulevard, Paleto Bay *Blaine County Savings Bank, Paleto Bay</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/predator.html">Predator</a>, <a href="../story/military-hardware.html">Military Hardware</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
@@ -33,11 +33,11 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **Leisurely Drive**: Drive to the bank within 03:30.
-- **Winner**: Win the race back to the meth lab.
+- **Leisurely Drive**: At the bank in under 03:30.
+- **Winner**: First back to the meth lab.
 
 ## Contenido desbloqueado
 
-- Heist Crew Members as Director Mode characters
+- Director Mode: Heist Crew Members
 
-<small>Fuentes: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

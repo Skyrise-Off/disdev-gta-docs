@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([The Nut House](https://gta.fandom.com/wiki/The_Nut_House)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([The Nut House](https://gta.fandom.com/wiki/The_Nut_House)). Erişim tarihi: 2026-12-13.</small>

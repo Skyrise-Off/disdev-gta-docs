@@ -36,4 +36,4 @@ generated: true
 Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
-<small>Quellen: GTA Wiki ([Far Out](https://gta.fandom.com/wiki/Far_Out)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Far Out](https://gta.fandom.com/wiki/Far_Out)). Abgerufen am 2026-12-13.</small>

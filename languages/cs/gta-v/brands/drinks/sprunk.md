@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Beverages
 
 
-<small>Zdroje: GTA Wiki ([Sprunk (HD Universe)](https://gta.fandom.com/wiki/Sprunk_%28HD_Universe%29)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Sprunk (HD Universe)](https://gta.fandom.com/wiki/Sprunk_%28HD_Universe%29)). Navštíveno 2026-12-13.</small>

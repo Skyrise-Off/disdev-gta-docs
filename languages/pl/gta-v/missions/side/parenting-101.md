@@ -25,7 +25,7 @@ generated: true
 <div><dt>Miejsce</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Nagroda</dt><dd><span class="vval">Michael can hang out with Jimmy again</span></dd></div>
+<div><dt>Nagroda</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval">Nieznane</span></dd></div>
 </dl>
@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Sprawdzono 2026-12-13.</small>

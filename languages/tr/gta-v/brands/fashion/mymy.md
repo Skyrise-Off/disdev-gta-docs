@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Merchandise
 
 
-<small>Kaynaklar: GTA Wiki ([MyMy](https://gta.fandom.com/wiki/MyMy)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([MyMy](https://gta.fandom.com/wiki/MyMy)). Erişim tarihi: 2026-12-13.</small>

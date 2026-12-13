@@ -21,9 +21,9 @@ generated: true
 <div><dt>Part</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
 <div><dt>Given by</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Characters</dt><dd><span class="vval">Franklin Clinton, Michael De Santa</span></dd></div>
-<div><dt>Location</dt><dd><span class="vval">*Premium Deluxe Motorsport, Pillbox Hill (start and end) *De Santa Residence, Rockford Hills</span></dd></div>
+<div><dt>Location</dt><dd><span class="vval">Premium Deluxe Motorsport, Pillbox Hill, De Santa Residence, Rockford Hills</span></dd></div>
 <div><dt>Unlocked by</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a></span></dd></div>
-<div><dt>Unlocks</dt><dd><span class="vval"><a href="../story/father-son.html">Father/Son</a>, Grass Roots for Michael, Exercising Demons for Michael, <a href="../strangers-and-freaks/seeking-the-truth.html">Seeking the Truth</a></span></dd></div>
+<div><dt>Unlocks</dt><dd><span class="vval"><a href="../story/father-son.html">Father/Son</a>, <a href="../strangers-and-freaks/grass-roots-michael.html">Grass Roots - Michael</a>, <a href="../strangers-and-freaks/exercising-demons-michael.html">Exercising Demons - Michael</a>, <a href="../strangers-and-freaks/seeking-the-truth.html">Seeking the Truth</a></span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">$300 (Franklin)</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Game scripts</dt><dd><span class="vval"><span class="dd-code"><code>armenian3</code><button type="button" class="vcopy" data-copy="armenian3" data-done="Copied" aria-label="Copy armenian3" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/armenian3.c">.c</a> <span class="muted">(M_Complications)</span></span></dd></div>
@@ -32,18 +32,18 @@ generated: true
 
 ## Gold medal objectives
 
-- **Mission Time**: Complete within 05:00.
-- **Can't Touch This**: Take no damage during the fight with Simeon.
-- **Dirt Nap**: Knock out the gardener with a stealth attack.
+- **Mission Time**: Under 05:00 in total.
+- **Can't Touch This**: Beat Simeon without taking a hit.
+- **Dirt Nap**: Stealth takedown on the gardener.
 
 ## Unlocked content
 
 - Golf
 - Tennis
-- Knuckle Dusters available at Ammu-Nation.
-- Michael De Santa as a Director Mode character.
+- Ammu-Nation: Knuckle Dusters
+- Director Mode: Michael De Santa
 - Michael's safehouse
 - Michael's Tailgater
-- Ability to play as Michael
+- Michael playable
 
-<small>Sources: GTA Wiki ([Complications](https://gta.fandom.com/wiki/Complications)), Sainan/GTA-V-Decompiled-Scripts. Script names are the files of the game scripts (`.ysc`), checked in the public decompiled copy: the identifier in brackets is the mission string found in the script. Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Complications](https://gta.fandom.com/wiki/Complications)), Sainan/GTA-V-Decompiled-Scripts. Script names are the files of the game scripts (`.ysc`), checked in the public decompiled copy: the identifier in brackets is the mission string found in the script. Consulted on 2026-12-13.</small>

@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Celltowa Cellphone
 
 
-<small>Kaynaklar: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Erişim tarihi: 2026-12-13.</small>

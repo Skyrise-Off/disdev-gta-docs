@@ -32,4 +32,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Pontius Advanced Hand Sanitizer](https://gta.fandom.com/wiki/Pontius_Advanced_Hand_Sanitizer)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Pontius Advanced Hand Sanitizer](https://gta.fandom.com/wiki/Pontius_Advanced_Hand_Sanitizer)). Consultato il 2026-12-13.</small>

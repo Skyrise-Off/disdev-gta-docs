@@ -37,6 +37,6 @@ Das Wiki nennt kein Goldmedaillen-Ziel.
 
 ## Freigeschaltete Inhalte
 
-- Access to GTA Online. (PS4/Xbox One/PC only)
+- Access to GTA Online
 
-<small>Quellen: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>

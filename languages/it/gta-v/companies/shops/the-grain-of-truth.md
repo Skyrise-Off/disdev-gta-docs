@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([The Grain of Truth](https://gta.fandom.com/wiki/The_Grain_of_Truth)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([The Grain of Truth](https://gta.fandom.com/wiki/The_Grain_of_Truth)). Consultato il 2026-12-13.</small>

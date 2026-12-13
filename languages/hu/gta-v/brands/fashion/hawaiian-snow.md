@@ -38,4 +38,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Merchandise
 
 
-<small>Források: GTA Wiki ([Hawaiian Snow](https://gta.fandom.com/wiki/Hawaiian_Snow)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Hawaiian Snow](https://gta.fandom.com/wiki/Hawaiian_Snow)). Megtekintve: 2026-12-13.</small>

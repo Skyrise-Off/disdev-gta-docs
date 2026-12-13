@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Various flavors
 
 
-<small>Kaynaklar: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Erişim tarihi: 2026-12-13.</small>

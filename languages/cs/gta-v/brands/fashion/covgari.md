@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Merchandise
 
 
-<small>Zdroje: GTA Wiki ([Covgari](https://gta.fandom.com/wiki/Covgari)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Covgari](https://gta.fandom.com/wiki/Covgari)). Navštíveno 2026-12-13.</small>

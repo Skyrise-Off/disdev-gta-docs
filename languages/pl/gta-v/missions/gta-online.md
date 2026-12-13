@@ -398,4 +398,4 @@ generated: true
 
 Nagrody to maksima z wiki; zmieniają się z aktualizacjami i tygodniami bonusowymi.
 
-Źródła: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Sprawdzono 2026-12-12.
+Źródła: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Sprawdzono 2026-12-13.

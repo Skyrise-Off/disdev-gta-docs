@@ -32,4 +32,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Ego Chaser Energy Bars](https://gta.fandom.com/wiki/Ego_Chaser_Energy_Bars)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Ego Chaser Energy Bars](https://gta.fandom.com/wiki/Ego_Chaser_Energy_Bars)). Megtekintve: 2026-12-13.</small>

@@ -33,4 +33,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([Slaughter, Slaughter &amp; Slaughter](https://gta.fandom.com/wiki/Slaughter,_Slaughter_&_Slaughter)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Slaughter, Slaughter &amp; Slaughter](https://gta.fandom.com/wiki/Slaughter,_Slaughter_&_Slaughter)). Consulted on 2026-12-13.</small>

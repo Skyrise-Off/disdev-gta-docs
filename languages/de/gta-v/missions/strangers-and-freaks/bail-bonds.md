@@ -36,4 +36,4 @@ generated: true
 Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
-<small>Quellen: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Abgerufen am 2026-12-13.</small>

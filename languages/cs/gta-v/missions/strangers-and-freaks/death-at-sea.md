@@ -23,7 +23,7 @@ generated: true
 <div><dt>Zadavatel</dt><dd><span class="vval">Abigail Mathers</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Sonar Collections Dock, Paleto Cove</span></dd></div>
-<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Purchasing the Sonar Collections Dock</span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Sonar Collections Dock bought</span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/what-lies-beneath.html">What Lies Beneath</a></span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Navštíveno 2026-12-13.</small>

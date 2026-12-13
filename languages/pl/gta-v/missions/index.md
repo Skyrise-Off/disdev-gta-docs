@@ -44,4 +44,4 @@ Wszystkie misje GTA V: misje fabularne (każda na osobnej stronie), misje pobocz
 
 Napady mają własną sekcję: [Napady](../heists/index.md). Ich misje fabularne do niej prowadzą.
 
-Źródła: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Sprawdzono 2026-12-12.
+Źródła: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Sprawdzono 2026-12-13.

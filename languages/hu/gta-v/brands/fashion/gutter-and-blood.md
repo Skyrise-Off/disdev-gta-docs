@@ -36,4 +36,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Gutter &amp; Blood](https://gta.fandom.com/wiki/Gutter_&_Blood)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Gutter &amp; Blood](https://gta.fandom.com/wiki/Gutter_&_Blood)). Megtekintve: 2026-12-13.</small>

@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Merchandise
 
 
-<small>Kaynaklar: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Erişim tarihi: 2026-12-13.</small>

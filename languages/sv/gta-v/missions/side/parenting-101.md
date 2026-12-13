@@ -25,7 +25,7 @@ generated: true
 <div><dt>Plats</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Belöning</dt><dd><span class="vval">Michael can hang out with Jimmy again</span></dd></div>
+<div><dt>Belöning</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval">Okänt</span></dd></div>
 </dl>
@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Hämtad 2026-12-13.</small>

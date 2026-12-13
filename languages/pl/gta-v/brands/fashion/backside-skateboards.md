@@ -37,4 +37,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 - Merchandise
 
 
-<small>Źródła: GTA Wiki ([Backside Skateboards](https://gta.fandom.com/wiki/Backside_Skateboards)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Backside Skateboards](https://gta.fandom.com/wiki/Backside_Skateboards)). Sprawdzono 2026-12-13.</small>

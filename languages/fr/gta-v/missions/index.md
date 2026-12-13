@@ -44,4 +44,4 @@ Toutes les missions de GTA V : les missions de l’histoire (une page chacune), 
 
 Les braquages ont leur section : [Braquages](../heists/index.md). Leurs missions de l’histoire y renvoient.
 
-Sources: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consulté le 2026-12-12.
+Sources: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consulté le 2026-12-13.

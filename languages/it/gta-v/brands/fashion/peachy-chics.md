@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Peachy Chics](https://gta.fandom.com/wiki/Peachy_Chics)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Peachy Chics](https://gta.fandom.com/wiki/Peachy_Chics)). Consultato il 2026-12-13.</small>

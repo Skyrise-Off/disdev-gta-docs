@@ -32,4 +32,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 
-<small>Kilder: GTA Wiki ([Vinewood (alcohol)](https://gta.fandom.com/wiki/Vinewood_%28alcohol%29)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Vinewood (alcohol)](https://gta.fandom.com/wiki/Vinewood_%28alcohol%29)). Set den 2026-12-13.</small>

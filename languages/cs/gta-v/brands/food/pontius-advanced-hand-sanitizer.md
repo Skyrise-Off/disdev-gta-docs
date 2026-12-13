@@ -32,4 +32,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Pontius Advanced Hand Sanitizer](https://gta.fandom.com/wiki/Pontius_Advanced_Hand_Sanitizer)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Pontius Advanced Hand Sanitizer](https://gta.fandom.com/wiki/Pontius_Advanced_Hand_Sanitizer)). Navštíveno 2026-12-13.</small>

@@ -21,7 +21,7 @@ generated: true
 <div><dt>Part</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Given by</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Characters</dt><dd><span class="vval">Trevor Philips, Michael De Santa</span></dd></div>
-<div><dt>Location</dt><dd><span class="vval">*Trevor's Trailer, Sandy Shores *Raton Canyon Bridge, Raton Canyon *Alamo Sea, East of Raton Canyon *North Chumash</span></dd></div>
+<div><dt>Location</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Raton Canyon Bridge, Raton Canyon, Alamo Sea, East of Raton Canyon, North Chumash</span></dd></div>
 <div><dt>Unlocked by</dt><dd><span class="vval"><a href="../story/the-paleto-score.html">The Paleto Score</a></span></dd></div>
 <div><dt>Unlocks</dt><dd><span class="vval"><a href="../story/monkey-business.html">Monkey Business</a></span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
@@ -32,9 +32,9 @@ generated: true
 
 ## Gold medal objectives
 
-- **Time**: Complete within 11:30
-- **Fastest Speed**: Reach top speed on the Sanchez
-- **Better than CJ**: Land on the train using the 1st jump.
+- **Time**: Under 11:30 in total.
+- **Fastest Speed**: Max out the speed of the Sanchez.
+- **Better than CJ**: Land on the train with the first jump.
 
 
-<small>Sources: GTA Wiki ([Derailed](https://gta.fandom.com/wiki/Derailed)), Sainan/GTA-V-Decompiled-Scripts. Script names are the files of the game scripts (`.ysc`), checked in the public decompiled copy: the identifier in brackets is the mission string found in the script. Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Derailed](https://gta.fandom.com/wiki/Derailed)), Sainan/GTA-V-Decompiled-Scripts. Script names are the files of the game scripts (`.ysc`), checked in the public decompiled copy: the identifier in brackets is the mission string found in the script. Consulted on 2026-12-13.</small>

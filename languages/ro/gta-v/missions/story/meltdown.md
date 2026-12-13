@@ -22,7 +22,7 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa</span></dd></div>
-<div><dt>Loc</dt><dd><span class="vval">*Ponsonbys, Portola Drive (Start) *Oriental Theater, Vinewood Boulevard *De Santa Residence, Rockford Hills (End)</span></dd></div>
+<div><dt>Loc</dt><dd><span class="vval">Ponsonbys, Portola Drive, Oriental Theater, Vinewood Boulevard, De Santa Residence, Rockford Hills</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/legal-trouble.html">Legal Trouble</a>, <a href="../story/lamar-down.html">Lamar Down</a></span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval"><a href="../story/planning-the-big-score.html">Planning the Big Score</a>, <a href="../side/parenting-101.html">Parenting 101</a></span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">Tuxedo, Meltdown can be watched</span></dd></div>
@@ -33,10 +33,10 @@ generated: true
 
 ## Obiective pentru medalia de aur
 
-- **Time**: Complete within 6:30
-- **Pedal to the Metal**: Reach top speed in any vehicle
-- **Tier One Operator**: Kill 12 enemies with a headshot
-- **Headshot Rescue**: Rescue Amanda and Tracey with a headshot
+- **Time**: Under 6:30 in total.
+- **Pedal to the Metal**: Max out the speed of any vehicle.
+- **Tier One Operator**: 12 headshot kills.
+- **Headshot Rescue**: Amanda and Tracey freed with headshots.
 
 
-<small>Surse: GTA Wiki ([Meltdown (GTA V)](https://gta.fandom.com/wiki/Meltdown_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Meltdown (GTA V)](https://gta.fandom.com/wiki/Meltdown_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>

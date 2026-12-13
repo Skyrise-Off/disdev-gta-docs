@@ -37,4 +37,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 - Beauty products
 
 
-<small>Bronnen: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Geraadpleegd op 2026-12-13.</small>

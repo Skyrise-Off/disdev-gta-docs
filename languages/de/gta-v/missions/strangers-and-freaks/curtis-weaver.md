@@ -36,4 +36,4 @@ generated: true
 Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
-<small>Quellen: GTA Wiki ([Curtis Weaver](https://gta.fandom.com/wiki/Curtis_Weaver)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Curtis Weaver](https://gta.fandom.com/wiki/Curtis_Weaver)). Abgerufen am 2026-12-13.</small>

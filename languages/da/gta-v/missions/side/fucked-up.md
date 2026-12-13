@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Set den 2026-12-13.</small>

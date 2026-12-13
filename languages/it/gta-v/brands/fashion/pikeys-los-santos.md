@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Pikeys Los Santos](https://gta.fandom.com/wiki/Pikeys_Los_Santos)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Pikeys Los Santos](https://gta.fandom.com/wiki/Pikeys_Los_Santos)). Consultato il 2026-12-13.</small>

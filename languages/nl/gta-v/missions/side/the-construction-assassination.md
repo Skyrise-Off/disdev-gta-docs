@@ -33,7 +33,7 @@ generated: true
 
 ## Gouden-medaille-doelen
 
-- **No Fly Zone**: Shoot down the target's helicopter. (Despite the objective, Franklin must also parachute if the target was taken out at the rooftop since taking the elevator down would render the gold medal objective voided, this can also be done at another building as well.)
+- **No Fly Zone**: Target's helicopter shot down.
 
 
-<small>Bronnen: GTA Wiki ([The Construction Assassination](https://gta.fandom.com/wiki/The_Construction_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([The Construction Assassination](https://gta.fandom.com/wiki/The_Construction_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>

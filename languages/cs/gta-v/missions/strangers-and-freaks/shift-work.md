@@ -36,4 +36,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Navštíveno 2026-12-13.</small>

@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Estancia Cigars](https://gta.fandom.com/wiki/Estancia_Cigars)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Estancia Cigars](https://gta.fandom.com/wiki/Estancia_Cigars)). Consultato il 2026-12-13.</small>

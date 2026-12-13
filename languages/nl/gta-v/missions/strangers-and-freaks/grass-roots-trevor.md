@@ -23,7 +23,7 @@ generated: true
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Onbekend</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval">After Three's Company</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/threes-company.html">Three's Company</a></span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 De wiki noemt geen gouden-medaille-doel.
 
 
-<small>Bronnen: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Trevor)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Trevor)). Geraadpleegd op 2026-12-13.</small>

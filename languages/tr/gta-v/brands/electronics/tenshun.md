@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Products
 
 
-<small>Kaynaklar: GTA Wiki ([Tenshun](https://gta.fandom.com/wiki/Tenshun)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Tenshun](https://gta.fandom.com/wiki/Tenshun)). Erişim tarihi: 2026-12-13.</small>

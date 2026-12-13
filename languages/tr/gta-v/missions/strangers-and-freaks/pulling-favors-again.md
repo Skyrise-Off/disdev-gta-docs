@@ -22,7 +22,7 @@ generated: true
 <div><dt>Seri</dt><dd><span class="vval">Tonya Wiggins</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Tonya Wiggins</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Yer</dt><dd><span class="vval">Transitory</span></dd></div>
+<div><dt>Yer</dt><dd><span class="vval">Varies</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../strangers-and-freaks/pulling-another-favor.html">Pulling Another Favor</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../strangers-and-freaks/still-pulling-favors.html">Still Pulling Favors</a></span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- **Time**: Complete within 07:00
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 07:00 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Kaynaklar: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Erişim tarihi: 2026-12-13.</small>

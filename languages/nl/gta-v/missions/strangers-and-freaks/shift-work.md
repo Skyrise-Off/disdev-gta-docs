@@ -36,4 +36,4 @@ generated: true
 De wiki noemt geen gouden-medaille-doel.
 
 
-<small>Bronnen: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Geraadpleegd op 2026-12-13.</small>

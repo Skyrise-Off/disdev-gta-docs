@@ -36,4 +36,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Navštíveno 2026-12-13.</small>

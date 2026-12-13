@@ -34,4 +34,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 
-<small>Bronnen: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Geraadpleegd op 2026-12-13.</small>

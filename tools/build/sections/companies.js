@@ -2,7 +2,7 @@
 // Each section: landing page with one card per kind, one page per kind (card grid), detail pages
 // (every product brand, and the companies with a stock ticker or a known real-world model).
 // Facts: tools/build/data/companies.json and product-brands.json (GTA Wiki infoboxes).
-const { companies, productBrands, brands, makers, wikiUrl, fileUrl, esc } = require('../lib/data.js');
+const { companies, productBrands, brands, makers, wikiUrl, fileUrl, esc, DATE_2 } = require('../lib/data.js');
 const { logoWidth, logoImg, row, picture, cardName } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 
@@ -23,7 +23,7 @@ const allCompanies = companies.groups.flatMap(g => g.items), allProducts = produ
 module.exports = function buildCompanies(lang, s) {
   const { S, L, T, t } = s;
   const C = S.companies, B = S.brands, X = S.titles, Z = S.bz;
-  const src = sourcesLine(t);
+  const src = sourcesLine(t, DATE_2);
   const dash = '—';
   const tickerText = i => i.ticker ? `${i.ticker.exchange}: ${i.ticker.symbol}` : dash;
   const gamesText = i => i.games && i.games.length ? i.games.join(', ') : dash;

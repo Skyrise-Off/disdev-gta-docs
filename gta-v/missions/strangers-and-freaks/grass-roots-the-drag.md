@@ -21,8 +21,8 @@ generated: true
 <div><dt>Strand</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Given by</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Characters</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Location</dt><dd><span class="vval">Unknown</span></dd></div>
-<div><dt>Unlocked by</dt><dd><span class="vval">Rogers Salvage and Scrap , Alta Street, La Puerta</span></dd></div>
+<div><dt>Location</dt><dd><span class="vval">La Puerta, Alta Street: Rogers Salvage and Scrap</span></dd></div>
+<div><dt>Unlocked by</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Unlocks</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Drag)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Drag)). Consulted on 2026-12-13.</small>

@@ -28,11 +28,11 @@ generated: true
 
 ## Steder
 
-- Dorset Drive and Mad Wayne Thunder Drive, Rockford Hills, Los Santos
+- Rockford Hills, Los Santos: Dorset Drive / Mad Wayne Thunder Drive
 - Pillbox Hill Garage, Los Santos
 
 Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her.
 
 
 
-<small>Kilder: GTA Wiki ([Mors Mutual Insurance](https://gta.fandom.com/wiki/Mors_Mutual_Insurance)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Mors Mutual Insurance](https://gta.fandom.com/wiki/Mors_Mutual_Insurance)). Set den 2026-12-13.</small>

@@ -23,7 +23,7 @@ generated: true
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Abigail Mathers</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Sonar Collections Dock, Paleto Cove</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Purchasing the Sonar Collections Dock</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Sonar Collections Dock bought</span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval"><a href="../strangers-and-freaks/what-lies-beneath.html">What Lies Beneath</a></span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Hämtad 2026-12-13.</small>

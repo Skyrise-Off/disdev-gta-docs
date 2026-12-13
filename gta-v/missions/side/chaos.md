@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Chaos](https://gta.fandom.com/wiki/Chaos)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Chaos](https://gta.fandom.com/wiki/Chaos)). Consulted on 2026-12-13.</small>

@@ -39,4 +39,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Tinkle Watersport Phone
 
 
-<small>Sources: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Consulted on 2026-12-13.</small>

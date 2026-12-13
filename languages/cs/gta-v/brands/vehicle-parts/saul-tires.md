@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Saul Tires](https://gta.fandom.com/wiki/Saul_Tires)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Saul Tires](https://gta.fandom.com/wiki/Saul_Tires)). Navštíveno 2026-12-13.</small>

@@ -24,7 +24,7 @@ generated: true
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
-<div><dt>Odemyká</dt><dd><span class="vval">Stingers and Gauntlet (subtle approach), Getaway Vehicle, Driller and Sidetracked (obvious approach)</span></dd></div>
+<div><dt>Odemyká</dt><dd><span class="vval"><a href="../story/stingers.html">Stingers</a>, <a href="../story/gauntlet.html">Gauntlet</a>, Getaway Vehicle, <a href="../story/driller.html">Driller</a>, <a href="../story/sidetracked.html">Sidetracked</a></span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">Neznámé</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Navštíveno 2026-12-13.</small>

@@ -37,4 +37,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 - Products
 
 
-<small>Sources: GTA Wiki ([Tenshun](https://gta.fandom.com/wiki/Tenshun)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Tenshun](https://gta.fandom.com/wiki/Tenshun)). Consulté le 2026-12-13.</small>

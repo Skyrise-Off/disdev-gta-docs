@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Pißwasser](https://gta.fandom.com/wiki/Pi%C3%9Fwasser)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Pißwasser](https://gta.fandom.com/wiki/Pi%C3%9Fwasser)). Navštíveno 2026-12-13.</small>

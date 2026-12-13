@@ -36,4 +36,4 @@ generated: true
 A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Megtekintve: 2026-12-13.</small>

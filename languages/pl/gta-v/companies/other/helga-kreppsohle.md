@@ -37,4 +37,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 - Designer fashion
 
 
-<small>Źródła: GTA Wiki ([Helga Kreppsohle](https://gta.fandom.com/wiki/Helga_Kreppsohle)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Helga Kreppsohle](https://gta.fandom.com/wiki/Helga_Kreppsohle)). Sprawdzono 2026-12-13.</small>

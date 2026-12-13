@@ -35,4 +35,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 
-<small>Källor: GTA Wiki ([Pure Lube](https://gta.fandom.com/wiki/Pure_Lube)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Pure Lube](https://gta.fandom.com/wiki/Pure_Lube)). Hämtad 2026-12-13.</small>

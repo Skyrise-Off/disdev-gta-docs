@@ -35,4 +35,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Erişim tarihi: 2026-12-13.</small>

@@ -22,7 +22,7 @@ generated: true
 <div><dt>Série</dt><dd><span class="vval">Tonya Wiggins</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Tonya Wiggins</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">Transitory</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">Varies</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/pulling-another-favor.html">Pulling Another Favor</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/still-pulling-favors.html">Still Pulling Favors</a></span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Cíle zlaté medaile
 
-- **Time**: Complete within 07:00
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 07:00 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Zdroje: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Navštíveno 2026-12-13.</small>

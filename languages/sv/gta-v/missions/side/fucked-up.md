@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Hämtad 2026-12-13.</small>

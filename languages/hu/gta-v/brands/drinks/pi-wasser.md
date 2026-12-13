@@ -34,4 +34,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Pißwasser](https://gta.fandom.com/wiki/Pi%C3%9Fwasser)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Pißwasser](https://gta.fandom.com/wiki/Pi%C3%9Fwasser)). Megtekintve: 2026-12-13.</small>

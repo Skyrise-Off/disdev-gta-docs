@@ -37,4 +37,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 
-<small>Källor: GTA Wiki ([Anna Rex](https://gta.fandom.com/wiki/Anna_Rex)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Anna Rex](https://gta.fandom.com/wiki/Anna_Rex)). Hämtad 2026-12-13.</small>

@@ -36,4 +36,4 @@ generated: true
 Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
-<small>Quellen: GTA Wiki ([Evil](https://gta.fandom.com/wiki/Evil)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Evil](https://gta.fandom.com/wiki/Evil)). Abgerufen am 2026-12-13.</small>

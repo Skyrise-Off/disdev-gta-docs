@@ -35,4 +35,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 
-<small>Bronnen: GTA Wiki ([The Cherry Popper Ice Cream Company (HD Universe)](https://gta.fandom.com/wiki/The_Cherry_Popper_Ice_Cream_Company_%28HD_Universe%29)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([The Cherry Popper Ice Cream Company (HD Universe)](https://gta.fandom.com/wiki/The_Cherry_Popper_Ice_Cream_Company_%28HD_Universe%29)). Geraadpleegd op 2026-12-13.</small>

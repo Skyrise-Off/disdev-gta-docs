@@ -35,4 +35,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 
-<small>Fontes: GTA Wiki ([Perseus](https://gta.fandom.com/wiki/Perseus)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Perseus](https://gta.fandom.com/wiki/Perseus)). Consultado em 2026-12-13.</small>

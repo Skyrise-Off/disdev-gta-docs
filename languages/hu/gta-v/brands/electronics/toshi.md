@@ -32,4 +32,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Toshi](https://gta.fandom.com/wiki/Toshi)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Toshi](https://gta.fandom.com/wiki/Toshi)). Megtekintve: 2026-12-13.</small>

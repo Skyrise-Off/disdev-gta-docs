@@ -35,4 +35,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([The Cherry Popper Ice Cream Company (HD Universe)](https://gta.fandom.com/wiki/The_Cherry_Popper_Ice_Cream_Company_%28HD_Universe%29)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([The Cherry Popper Ice Cream Company (HD Universe)](https://gta.fandom.com/wiki/The_Cherry_Popper_Ice_Cream_Company_%28HD_Universe%29)). Consultato il 2026-12-13.</small>

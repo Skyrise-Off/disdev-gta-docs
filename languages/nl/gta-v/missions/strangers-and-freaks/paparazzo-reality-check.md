@@ -33,7 +33,7 @@ generated: true
 
 ## Gouden-medaille-doelen
 
-- **Explosive Action!**: Kill Beverly and his crew with one shot
+- **Explosive Action!**: Beverly and his crew killed with one shot.
 
 
-<small>Bronnen: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Geraadpleegd op 2026-12-13.</small>

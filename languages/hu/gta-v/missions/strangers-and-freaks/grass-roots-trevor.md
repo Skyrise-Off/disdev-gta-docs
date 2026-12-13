@@ -23,7 +23,7 @@ generated: true
 <div><dt>Megbízó</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Ismeretlen</span></dd></div>
-<div><dt>Feloldja</dt><dd><span class="vval">After Three's Company</span></dd></div>
+<div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/threes-company.html">Three's Company</a></span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Trevor)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Trevor)). Megtekintve: 2026-12-13.</small>

@@ -24,7 +24,7 @@ generated: true
 <div><dt>Personnages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Strawberry</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/still-pulling-favors.html">Still Pulling Favors</a></span></dd></div>
-<div><dt>Débloque</dt><dd><span class="vval">LSPD Auto Impound (If Friends Reunited is completed first)</span></dd></div>
+<div><dt>Débloque</dt><dd><span class="vval">LSPD Auto Impound</span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval">scripts de ce personnage: <code>tonya1</code>, <code>tonya2</code>, <code>tonya3</code>, <code>tonya4</code>, <code>tonya5</code>, <code>launcher_tonya</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Objectifs de médaille d’or
 
-- **Time**: Complete within 05:00
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 05:00 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Sources: GTA Wiki ([Pulling One Last Favor](https://gta.fandom.com/wiki/Pulling_One_Last_Favor)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Pulling One Last Favor](https://gta.fandom.com/wiki/Pulling_One_Last_Favor)). Consulté le 2026-12-13.</small>

@@ -22,9 +22,9 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*Dutch London warehouse, Banning *Caesars Place, Rockford Hills *Cool Beans, San Andreas Avenue, Del Perro *Chumash</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Dutch London warehouse, Banning, Caesars Place, Rockford Hills, Cool Beans, San Andreas Avenue, Del Perro, Chumash</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/threes-company.html">Three's Company</a></span></dd></div>
-<div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/blitz-play-intro.html">Blitz Play Intro (if Minisub and Cargobob (Offshore method only) are completed first)</a>, <a href="../story/the-merryweather-heist.html">The Merryweather Heist (if Minisub and Cargobob (Offshore method only) are completed first)</a></span></dd></div>
+<div><dt>Desbloquea</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">Devin Weston as an actor in Director Mode</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts del juego</dt><dd><span class="vval"><span class="dd-code"><code>fbi3</code><button type="button" class="vcopy" data-copy="fbi3" data-done="Copiado" aria-label="Copiar fbi3" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/fbi3.c">.c</a> <span class="muted">(M_BTB)</span></span></dd></div>
@@ -33,11 +33,11 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **Don't Stop Me Now**: Complete without Kerimov's heart stopping.
-- **Electrocutioner**: Electrocute Kerimov.
-- **The Tooth Hurts**: Pull out Kerimov's tooth.
-- **Wrenched**: Hit Kerimov with the wrench.
-- **It's Legal!**: Waterboard Kerimov.
+- **Don't Stop Me Now**: Kerimov's heart never stops.
+- **Electrocutioner**: Use the electric shock on Kerimov.
+- **The Tooth Hurts**: Use the pliers on Kerimov's tooth.
+- **Wrenched**: Use the wrench on Kerimov.
+- **It's Legal!**: Use the water on Kerimov.
 
 
-<small>Fuentes: GTA Wiki ([By the Book](https://gta.fandom.com/wiki/By_the_Book)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([By the Book](https://gta.fandom.com/wiki/By_the_Book)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

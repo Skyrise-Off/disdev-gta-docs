@@ -23,7 +23,7 @@ generated: true
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Ukendt</span></dd></div>
-<div><dt>Låses op af</dt><dd><span class="vval">After Three's Company</span></dd></div>
+<div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/threes-company.html">Three's Company</a></span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belønning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Trevor)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Trevor)). Set den 2026-12-13.</small>

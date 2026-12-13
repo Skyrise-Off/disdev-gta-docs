@@ -37,4 +37,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 - Designer fashion
 
 
-<small>Sources: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Consulté le 2026-12-13.</small>

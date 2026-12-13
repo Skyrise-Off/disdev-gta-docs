@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Taco Bomb](https://gta.fandom.com/wiki/Taco_Bomb)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Taco Bomb](https://gta.fandom.com/wiki/Taco_Bomb)). Erişim tarihi: 2026-12-13.</small>

@@ -22,10 +22,10 @@ generated: true
 <div><dt>Część</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
-<div><dt>Miejsce</dt><dd><span class="vval">Subtle *Vanilla Unicorn *Strawberry *De Santa Residence , Obvious *Vanilla Unicorn *Arcadius Business Center *McKenzie Field Hangar</span></dd></div>
-<div><dt>Odblokowana przez</dt><dd><span class="vval">Subtle, <a href="../story/stingers.html">Stingers</a>, Gauntlet , Obvious, Getaway Vehicle, <a href="../story/driller.html">Driller</a>, <a href="../story/sidetracked.html">Sidetracked</a></span></dd></div>
-<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../story/something-sensible.html">Something Sensible (Option A)</a>, <a href="../story/the-times-come.html">The Time's Come (Option B)</a>, <a href="../story/the-third-way.html">The Third Way (Option C)</a></span></dd></div>
-<div><dt>Nagroda</dt><dd><span class="vval">Advanced Rifle available at Ammu-Nation</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">Subtle, Vanilla Unicorn, Strawberry, De Santa Residence, Obvious, Vanilla Unicorn, Arcadius Business Center, McKenzie Field Hangar</span></dd></div>
+<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/stingers.html">Stingers</a>, <a href="../story/gauntlet.html">Gauntlet</a>, Getaway Vehicle, <a href="../story/driller.html">Driller</a>, <a href="../story/sidetracked.html">Sidetracked</a></span></dd></div>
+<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../story/something-sensible.html">Something Sensible</a>, <a href="../story/the-times-come.html">The Time's Come</a>, <a href="../story/the-third-way.html">The Third Way</a></span></dd></div>
+<div><dt>Nagroda</dt><dd><span class="vval">Ammu-Nation: Advanced Rifle</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">The Big One!</span></dd></div>
 <div><dt>Napad</dt><dd><span class="vval"><a href="../../heists/the-big-score.html">The Big Score</a></span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval"><span class="dd-code"><code>finale_heist2_intro</code><button type="button" class="vcopy" data-copy="finale_heist2_intro" data-done="Skopiowano" aria-label="Kopiuj finale_heist2_intro" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/finale_heist2_intro.c">.c</a> <span class="muted">(wywnioskowane z numeracji)</span><br><span class="dd-code"><code>finale_heist2a</code><button type="button" class="vcopy" data-copy="finale_heist2a" data-done="Skopiowano" aria-label="Kopiuj finale_heist2a" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/finale_heist2a.c">.c</a> <span class="muted">(M_BigScoreSubtle)</span><br><span class="dd-code"><code>finale_heist2b</code><button type="button" class="vcopy" data-copy="finale_heist2b" data-done="Skopiowano" aria-label="Kopiuj finale_heist2b" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/finale_heist2b.c">.c</a> <span class="muted">(M_BigScoreObvious)</span><br><span class="dd-code"><code>heist_ctrl_finale</code><button type="button" class="vcopy" data-copy="heist_ctrl_finale" data-done="Skopiowano" aria-label="Kopiuj heist_ctrl_finale" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/heist_ctrl_finale.c">.c</a> <span class="muted">(wywnioskowane z numeracji)</span></span></dd></div>
@@ -35,13 +35,13 @@ Ta misja jest napadem: [The Big Score](../../heists/the-big-score.md).
 
 ## Cele złotego medalu
 
-- **Headshots**: Kill 20 enemies with a headshot
-- **Signal Man**: Perform less than 10 traffic light changes
-- **Accuracy**: Finish with a shooting accuracy of at least 60%
-- **Headshots**: Kill 20 enemies with a headshot
-- **Time**: Complete within 16:00
-- **Cha-Ching**: Drop the gold onto the train within 30 seconds
-- **Accuracy**: Finish with a shooting accuracy of at least 60%
+- **Headshots**: 20 headshot kills.
+- **Signal Man**: Fewer than 10 traffic light switches.
+- **Accuracy**: Shooting accuracy: 60% or better.
+- **Headshots**: 20 headshot kills.
+- **Time**: Under 16:00 in total.
+- **Cha-Ching**: Gold dropped on the train in under 30 s.
+- **Accuracy**: Shooting accuracy: 60% or better.
 
 
-<small>Źródła: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>

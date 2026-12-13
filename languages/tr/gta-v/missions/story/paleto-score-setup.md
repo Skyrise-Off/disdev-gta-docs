@@ -22,7 +22,7 @@ generated: true
 <div><dt>Bölüm</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
-<div><dt>Yer</dt><dd><span class="vval">*Liquor Ace, Sandy Shores *Paleto Boulevard, Paleto Bay *Blaine County Savings Bank, Paleto Bay</span></dd></div>
+<div><dt>Yer</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../story/predator.html">Predator</a>, <a href="../story/military-hardware.html">Military Hardware</a></span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
@@ -33,11 +33,11 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- **Leisurely Drive**: Drive to the bank within 03:30.
-- **Winner**: Win the race back to the meth lab.
+- **Leisurely Drive**: At the bank in under 03:30.
+- **Winner**: First back to the meth lab.
 
 ## Açılan içerik
 
-- Heist Crew Members as Director Mode characters
+- Director Mode: Heist Crew Members
 
-<small>Kaynaklar: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>

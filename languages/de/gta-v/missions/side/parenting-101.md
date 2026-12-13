@@ -25,7 +25,7 @@ generated: true
 <div><dt>Ort</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Schaltet frei</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Belohnung</dt><dd><span class="vval">Michael can hang out with Jimmy again</span></dd></div>
+<div><dt>Belohnung</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spielskripte</dt><dd><span class="vval">Unbekannt</span></dd></div>
 </dl>
@@ -36,4 +36,4 @@ generated: true
 Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
-<small>Quellen: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Abgerufen am 2026-12-13.</small>

@@ -22,8 +22,8 @@ generated: true
 <div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Darnell Bros., La Mesa *Vangelico, Rockford Hills *Los Santos River, La Mesa</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/carbine-rifles.html">Carbine Rifles (Loud approach)</a>, BZ Gas Grenades and Bugstars Equipment (Smart approach)</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Darnell Bros., La Mesa, Vangelico, Rockford Hills, Los Santos River, La Mesa</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/carbine-rifles.html">Carbine Rifles</a>, <a href="../story/bz-gas-grenades.html">BZ Gas Grenades</a>, <a href="../story/bugstars-equipment.html">Bugstars Equipment</a></span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a>, Crash Rescue</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">Diamond Hard</span></dd></div>
@@ -35,13 +35,13 @@ Det här uppdraget är en kupp: [The Jewel Store Job](../../heists/the-jewel-sto
 
 ## Guldmedaljmål
 
-- **Quick Grab**: Steal the jewelry within 50 seconds.
-- **Protégé Protected**: Protect Franklin during the LS River chase.
-- **Clean Sweep**: Steal the jewelry from all 20 glass cabinets.
+- **Quick Grab**: Jewels grabbed in under 50 s.
+- **Protégé Protected**: Keep Franklin safe in the LS River chase.
+- **Clean Sweep**: All 20 display cases emptied.
 
 ## Upplåst innehåll
 
-- Carbine Rifle and Tear Gas available at Ammu-Nation
-- Special Carbine available at Ammu-Nation
+- Ammu-Nation: Carbine Rifle and Tear Gas
+- Ammu-Nation: Special Carbine
 
-<small>Källor: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>

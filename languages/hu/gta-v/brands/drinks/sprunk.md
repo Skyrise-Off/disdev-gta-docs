@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Beverages
 
 
-<small>Források: GTA Wiki ([Sprunk (HD Universe)](https://gta.fandom.com/wiki/Sprunk_%28HD_Universe%29)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Sprunk (HD Universe)](https://gta.fandom.com/wiki/Sprunk_%28HD_Universe%29)). Megtekintve: 2026-12-13.</small>

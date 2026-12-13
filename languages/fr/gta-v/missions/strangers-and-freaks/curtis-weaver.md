@@ -36,4 +36,4 @@ generated: true
 Aucun objectif de médaille d’or listé par le wiki.
 
 
-<small>Sources: GTA Wiki ([Curtis Weaver](https://gta.fandom.com/wiki/Curtis_Weaver)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Curtis Weaver](https://gta.fandom.com/wiki/Curtis_Weaver)). Consulté le 2026-12-13.</small>

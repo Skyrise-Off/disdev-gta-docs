@@ -36,4 +36,4 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 
-<small>Quellen: GTA Wiki ([Ranch (HD Universe)](https://gta.fandom.com/wiki/Ranch_%28HD_Universe%29)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Ranch (HD Universe)](https://gta.fandom.com/wiki/Ranch_%28HD_Universe%29)). Abgerufen am 2026-12-13.</small>

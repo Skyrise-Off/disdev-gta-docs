@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Santo Capra](https://gta.fandom.com/wiki/Santo_Capra)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Santo Capra](https://gta.fandom.com/wiki/Santo_Capra)). Consultato il 2026-12-13.</small>

@@ -82,4 +82,4 @@ Firmele și afacerile din GTA V și GTA Online, pe tipuri. Fiecare card arată l
 
 {% include cards.html items=page.cards %}
 
-Sursă: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) pe GTA Wiki și categoriile de tip ale fiecărei pagini, citite prin API-ul MediaWiki. Consultat la 2026-12-12.
+Sursă: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) pe GTA Wiki și categoriile de tip ale fiecărei pagini, citite prin API-ul MediaWiki. Consultat la 2026-12-13.

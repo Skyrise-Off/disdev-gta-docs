@@ -37,4 +37,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Shoes
 
 
-<small>Sources: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Consulted on 2026-12-13.</small>

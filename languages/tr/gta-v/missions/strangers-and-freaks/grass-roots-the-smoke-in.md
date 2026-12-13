@@ -23,7 +23,7 @@ generated: true
 <div><dt>Görevi veren</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Bilinmiyor</span></dd></div>
-<div><dt>Açan görev</dt><dd><span class="vval">After Grass Roots - The Pickup and Grass Roots - The Drag</span></dd></div>
+<div><dt>Açan görev</dt><dd><span class="vval"><a href="../strangers-and-freaks/grass-roots-the-pickup.html">Grass Roots - The Pickup</a>, <a href="../strangers-and-freaks/grass-roots-the-drag.html">Grass Roots - The Drag</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Smoke-In)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Smoke-In)). Erişim tarihi: 2026-12-13.</small>

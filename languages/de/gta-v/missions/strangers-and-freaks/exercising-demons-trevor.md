@@ -22,8 +22,8 @@ generated: true
 <div><dt>Reihe</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Ort</dt><dd><span class="vval">*Pacific Bluffs (Michael) *North of Paleto Bay (Franklin) *Behind the Vinewood Sign (Trevor)</span></dd></div>
-<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../story/complications.html">Complications (Michael)</a>, <a href="../story/predator.html">Predator (Franklin)</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family (Trevor)</a></span></dd></div>
+<div><dt>Ort</dt><dd><span class="vval">Pacific Bluffs, North of Paleto Bay, Behind the Vinewood Sign</span></dd></div>
+<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, <a href="../story/predator.html">Predator</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family</a></span></dd></div>
 <div><dt>Schaltet frei</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belohnung</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
-<small>Quellen: GTA Wiki ([Exercising Demons](https://gta.fandom.com/wiki/Exercising_Demons#Trevor)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Exercising Demons](https://gta.fandom.com/wiki/Exercising_Demons#Trevor)). Abgerufen am 2026-12-13.</small>

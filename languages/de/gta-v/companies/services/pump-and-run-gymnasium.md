@@ -34,4 +34,4 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 
-<small>Quellen: GTA Wiki ([Pump &amp; Run Gymnasium](https://gta.fandom.com/wiki/Pump_&_Run_Gymnasium)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Pump &amp; Run Gymnasium](https://gta.fandom.com/wiki/Pump_&_Run_Gymnasium)). Abgerufen am 2026-12-13.</small>

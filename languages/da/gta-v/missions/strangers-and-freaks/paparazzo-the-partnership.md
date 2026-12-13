@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Paparazzo - The Partnership](https://gta.fandom.com/wiki/Paparazzo_-_The_Partnership)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Paparazzo - The Partnership](https://gta.fandom.com/wiki/Paparazzo_-_The_Partnership)). Set den 2026-12-13.</small>

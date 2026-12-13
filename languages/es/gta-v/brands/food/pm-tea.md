@@ -34,4 +34,4 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 
-<small>Fuentes: GTA Wiki ([PM Tea](https://gta.fandom.com/wiki/PM_Tea)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([PM Tea](https://gta.fandom.com/wiki/PM_Tea)). Consultado el 2026-12-13.</small>

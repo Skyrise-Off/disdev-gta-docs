@@ -63,4 +63,4 @@ generated: true
 <div class="vcard" id="white-bolt"><span class="vpic vnopic">Nincs logó</span><div class="vbody"><span class="vname" title="White Bolt">White Bolt</span><span class="vsub vsub--none" title="Railroad company">Railroad company</span><dl class="vfields"><div><dt>Típus</dt><dd title="Railroad company"><span class="vval">Railroad company</span></dd></div><div><dt>Játékok</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Helyszínek</dt><dd title="Los Santos"><span class="vval">Los Santos</span></dd></div></dl></div></div>
 </div>
 
-Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája és az egyes oldalak típuskategóriái, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-12.
+Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája és az egyes oldalak típuskategóriái, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-13.

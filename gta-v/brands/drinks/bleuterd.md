@@ -33,4 +33,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([Blêuter'd](https://gta.fandom.com/wiki/Bl%C3%AAuter'd)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Blêuter'd](https://gta.fandom.com/wiki/Bl%C3%AAuter'd)). Consulted on 2026-12-13.</small>

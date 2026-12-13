@@ -22,7 +22,7 @@ generated: true
 <div><dt>Del</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Cape Catfish, Blaine County (Start) *Humane Labs and Research, San Chianski Mountain Range *Sandy Shores Airfield *La Fuente Blanca, Senora Road (End)</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Cape Catfish, Blaine County, Humane Labs and Research, San Chianski Mountain Range, Sandy Shores Airfield, La Fuente Blanca, Senora Road</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/derailed.html">Derailed</a></span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">Michael has his Tailgater returned (with modifications), Michael and Trevor can freely re-enter Los Santos, Pistol .50 and Heavy Shotgun available in Ammu-Nation, Stun Gun available in Ammu-Nation (If The Civil Border Patrol has not been completed yet)</span></dd></div>
@@ -33,10 +33,10 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Stunner**: Stun 8 enemies with the Stun Gun.
-- **Headshots**: Kill 15 enemies with a headshot.
-- **Accuracy**: Finish with a shooting accuracy of at least 70%.
-- **Mission Time**: Complete within 13:30.
+- **Stunner**: 8 enemies stunned with the stun gun.
+- **Headshots**: 15 headshot kills.
+- **Accuracy**: Shooting accuracy: 70% or better.
+- **Mission Time**: Under 13:30 in total.
 
 
-<small>Källor: GTA Wiki ([Monkey Business](https://gta.fandom.com/wiki/Monkey_Business)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Monkey Business](https://gta.fandom.com/wiki/Monkey_Business)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>

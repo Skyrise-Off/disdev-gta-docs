@@ -22,9 +22,9 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*Richards Majestic Productions, Backlot City *Los Santos International Airport</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Los Santos International Airport</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/the-ballad-of-rocco.html">The Ballad of Rocco</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family</a>, <a href="../story/architects-plans.html">Architect's Plans</a></span></dd></div>
-<div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown (if Lamar Down is completed first)</a></span></dd></div>
+<div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts del juego</dt><dd><span class="vval"><span class="dd-code"><code>solomon3</code><button type="button" class="vcopy" data-copy="solomon3" data-done="Copiado" aria-label="Copiar solomon3" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/solomon3.c">.c</a> <span class="muted">(M_LegalTrouble)</span></span></dd></div>
@@ -33,10 +33,10 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **Time**: Complete within 05:30.
-- **Floor It**: Reach top speed in any car.
-- **Clean Escape**: Lose the wanted level within 02:00.
-- **News Hound**: View the Weazel News camera for 15 seconds.
+- **Time**: Under 05:30 in total.
+- **Floor It**: Max out the speed of any car.
+- **Clean Escape**: Wanted level shaken off in under 02:00.
+- **News Hound**: Weazel News camera view kept for 15 s.
 
 
-<small>Fuentes: GTA Wiki ([Legal Trouble](https://gta.fandom.com/wiki/Legal_Trouble)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Legal Trouble](https://gta.fandom.com/wiki/Legal_Trouble)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

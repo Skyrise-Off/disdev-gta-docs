@@ -22,7 +22,7 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Los Santos International Airport *Alamo Sea</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Los Santos International Airport, Alamo Sea</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/risk-assessment.html">Risk Assessment</a></span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a></span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Dive Bomber**: Survive a water landing without opening the parachute
-- **Sky Blazer**: Perform 8 flips on the Blazer.
+- **Dive Bomber**: Land in water with the parachute closed.
+- **Sky Blazer**: 8 flips on the Blazer.
 
 
-<small>Källor: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Hämtad 2026-12-13.</small>

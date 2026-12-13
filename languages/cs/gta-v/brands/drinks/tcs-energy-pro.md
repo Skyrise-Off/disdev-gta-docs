@@ -32,4 +32,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([TCS Energy Pro](https://gta.fandom.com/wiki/TCS_Energy_Pro)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([TCS Energy Pro](https://gta.fandom.com/wiki/TCS_Energy_Pro)). Navštíveno 2026-12-13.</small>

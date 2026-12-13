@@ -23,7 +23,7 @@ generated: true
 <div><dt>Görevi veren</dt><dd><span class="vval">Peter Dreyfuss</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Vinewood Hills, Los Santos</span></dd></div>
-<div><dt>Açan görev</dt><dd><span class="vval">Collecting all 50 Letter Scraps (after Repossession)</span></dd></div>
+<div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, all 50 letter scraps found</span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">A Mystery, Solved</span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- **Cut!**: Kill Dreyfuss
+- **Cut!**: Dreyfuss must die.
 
 
-<small>Kaynaklar: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Erişim tarihi: 2026-12-13.</small>

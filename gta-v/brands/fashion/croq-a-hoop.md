@@ -36,4 +36,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Shoes
 
 
-<small>Sources: GTA Wiki ([Croq-A-Hoop](https://gta.fandom.com/wiki/Croq-A-Hoop)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Croq-A-Hoop](https://gta.fandom.com/wiki/Croq-A-Hoop)). Consulted on 2026-12-13.</small>

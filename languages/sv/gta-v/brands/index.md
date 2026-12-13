@@ -91,4 +91,4 @@ Fiktiva märken i GTA V och GTA Online: fordonstillverkare, vapentillverkare och
 
 183 produktmärken, efter slag. Varje typ öppnar en sida med kort, och varje märke en egen sida.
 
-Källa: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) på GTA Wiki, korsad med dess märkeskategorier (Fashion brands, Alcohol brands…), lästa via MediaWikis API. Hämtad 2026-12-12.
+Källa: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) på GTA Wiki, korsad med dess märkeskategorier (Fashion brands, Alcohol brands…), lästa via MediaWikis API. Hämtad 2026-12-13.

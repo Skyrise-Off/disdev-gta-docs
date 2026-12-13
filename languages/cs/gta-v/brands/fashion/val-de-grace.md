@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Val-de-Grâce](https://gta.fandom.com/wiki/Val-de-Gr%C3%A2ce)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Val-de-Grâce](https://gta.fandom.com/wiki/Val-de-Gr%C3%A2ce)). Navštíveno 2026-12-13.</small>

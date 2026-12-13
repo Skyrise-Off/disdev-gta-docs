@@ -37,4 +37,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 - Car care products
 
 
-<small>Źródła: GTA Wiki ([Motion Lotion](https://gta.fandom.com/wiki/Motion_Lotion)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Motion Lotion](https://gta.fandom.com/wiki/Motion_Lotion)). Sprawdzono 2026-12-13.</small>

@@ -33,7 +33,7 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Explosive Action!**: Kill Beverly and his crew with one shot
+- **Explosive Action!**: Beverly and his crew killed with one shot.
 
 
-<small>Források: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Megtekintve: 2026-12-13.</small>

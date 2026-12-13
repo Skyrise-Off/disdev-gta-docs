@@ -34,4 +34,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 
-<small>Bronnen: GTA Wiki ([Farshtunken International](https://gta.fandom.com/wiki/Farshtunken_International)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Farshtunken International](https://gta.fandom.com/wiki/Farshtunken_International)). Geraadpleegd op 2026-12-13.</small>

@@ -34,4 +34,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 
-<small>Sources: GTA Wiki ([Redwood Cigarettes](https://gta.fandom.com/wiki/Redwood_Cigarettes)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Redwood Cigarettes](https://gta.fandom.com/wiki/Redwood_Cigarettes)). Consulté le 2026-12-13.</small>

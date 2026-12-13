@@ -195,4 +195,4 @@ generated: true
 <div class="vcard" id="zip"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/a5/ZIP-GTAV-Logo.png/revision/latest?cb=20150605190020" alt="ZIP" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="ZIP">ZIP</span><span class="vsub vsub--none" title="Clothing store">Clothing store</span><dl class="vfields"><div><dt>Art</dt><dd title="Clothing store"><span class="vval">Clothing store</span></dd></div><div><dt>Spiele</dt><dd title="GTA V, GTA Online"><span class="vval">GTA V, GTA Online</span></dd></div><div><dt>Orte</dt><dd title="Del Perro, Los Santos County, San Andreas"><span class="vval">Del Perro, Los Santos County, San Andreas</span></dd></div></dl></div></div>
 </div>
 
-Quelle: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) im GTA Wiki und die Typkategorien jeder Seite, gelesen über die MediaWiki-API. Abgerufen am 2026-12-12.
+Quelle: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) im GTA Wiki und die Typkategorien jeder Seite, gelesen über die MediaWiki-API. Abgerufen am 2026-12-13.

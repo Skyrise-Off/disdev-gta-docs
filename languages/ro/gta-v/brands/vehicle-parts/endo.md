@@ -37,4 +37,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 - Wheels
 
 
-<small>Surse: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Consultat la 2026-12-13.</small>

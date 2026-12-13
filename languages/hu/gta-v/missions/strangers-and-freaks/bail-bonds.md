@@ -36,4 +36,4 @@ generated: true
 A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Megtekintve: 2026-12-13.</small>

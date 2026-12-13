@@ -36,4 +36,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Designer fashion
 
 
-<small>Sources: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Consulted on 2026-12-13.</small>

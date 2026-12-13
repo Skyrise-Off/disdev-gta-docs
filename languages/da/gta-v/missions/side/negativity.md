@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Negativity](https://gta.fandom.com/wiki/Negativity)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Negativity](https://gta.fandom.com/wiki/Negativity)). Set den 2026-12-13.</small>

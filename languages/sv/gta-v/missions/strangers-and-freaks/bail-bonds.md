@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Hämtad 2026-12-13.</small>

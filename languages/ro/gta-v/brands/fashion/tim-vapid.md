@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Tim Vapid (business)](https://gta.fandom.com/wiki/Tim_Vapid_%28business%29)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Tim Vapid (business)](https://gta.fandom.com/wiki/Tim_Vapid_%28business%29)). Consultat la 2026-12-13.</small>

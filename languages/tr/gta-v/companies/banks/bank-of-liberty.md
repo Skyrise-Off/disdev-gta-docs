@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Bank of Liberty (HD Universe)](https://gta.fandom.com/wiki/Bank_of_Liberty_%28HD_Universe%29)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Bank of Liberty (HD Universe)](https://gta.fandom.com/wiki/Bank_of_Liberty_%28HD_Universe%29)). Erişim tarihi: 2026-12-13.</small>

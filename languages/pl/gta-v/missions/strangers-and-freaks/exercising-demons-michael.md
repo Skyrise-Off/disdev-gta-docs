@@ -22,8 +22,8 @@ generated: true
 <div><dt>Seria</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Miejsce</dt><dd><span class="vval">*Pacific Bluffs (Michael) *North of Paleto Bay (Franklin) *Behind the Vinewood Sign (Trevor)</span></dd></div>
-<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/complications.html">Complications (Michael)</a>, <a href="../story/predator.html">Predator (Franklin)</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family (Trevor)</a></span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">Pacific Bluffs, North of Paleto Bay, Behind the Vinewood Sign</span></dd></div>
+<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, <a href="../story/predator.html">Predator</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family</a>, <a href="../strangers-and-freaks/pulling-favors.html">Pulling Favors</a></span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Exercising Demons](https://gta.fandom.com/wiki/Exercising_Demons#Michael)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Exercising Demons](https://gta.fandom.com/wiki/Exercising_Demons#Michael)). Sprawdzono 2026-12-13.</small>

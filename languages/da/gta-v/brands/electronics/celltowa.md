@@ -37,4 +37,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Celltowa Cellphone
 
 
-<small>Kilder: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Set den 2026-12-13.</small>

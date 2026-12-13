@@ -32,4 +32,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 
-<small>Fontes: GTA Wiki ([Sludgie](https://gta.fandom.com/wiki/Sludgie)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Sludgie](https://gta.fandom.com/wiki/Sludgie)). Consultado em 2026-12-13.</small>

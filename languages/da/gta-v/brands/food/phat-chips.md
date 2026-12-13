@@ -37,4 +37,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Various flavors
 
 
-<small>Kilder: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Set den 2026-12-13.</small>

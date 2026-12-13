@@ -23,7 +23,7 @@ generated: true
 <div><dt>Görevi veren</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Grapeseed</span></dd></div>
-<div><dt>Açan görev</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
+<div><dt>Açan görev</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a>, $5,000 given to the Epsilon Program</span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a></span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([Assuming the Truth](https://gta.fandom.com/wiki/Assuming_the_Truth)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Assuming the Truth](https://gta.fandom.com/wiki/Assuming_the_Truth)). Erişim tarihi: 2026-12-13.</small>

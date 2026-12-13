@@ -31,4 +31,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([TCS Energy Pro](https://gta.fandom.com/wiki/TCS_Energy_Pro)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([TCS Energy Pro](https://gta.fandom.com/wiki/TCS_Energy_Pro)). Consulted on 2026-12-13.</small>

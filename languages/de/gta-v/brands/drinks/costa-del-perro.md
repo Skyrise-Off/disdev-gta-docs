@@ -34,4 +34,4 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 
-<small>Quellen: GTA Wiki ([Costa Del Perro](https://gta.fandom.com/wiki/Costa_Del_Perro)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Costa Del Perro](https://gta.fandom.com/wiki/Costa_Del_Perro)). Abgerufen am 2026-12-13.</small>

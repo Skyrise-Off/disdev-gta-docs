@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Gastro Band](https://gta.fandom.com/wiki/Gastro_Band)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Gastro Band](https://gta.fandom.com/wiki/Gastro_Band)). Erişim tarihi: 2026-12-13.</small>

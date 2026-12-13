@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Bitch'n' Dog Food (HD Universe)](https://gta.fandom.com/wiki/Bitch'n'_Dog_Food_%28HD_Universe%29)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Bitch'n' Dog Food (HD Universe)](https://gta.fandom.com/wiki/Bitch'n'_Dog_Food_%28HD_Universe%29)). Consultato il 2026-12-13.</small>

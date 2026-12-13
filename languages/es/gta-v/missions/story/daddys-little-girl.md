@@ -22,10 +22,10 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*De Santa Residence, Rockford Hills *Mr. Spoke Bike Rental, Vespucci Beach *Pleasure Pier, Del Perro Pier, Del Perro *Dignity, Pacific Ocean *Vespucci Canals, Los Santos *Del Perro Beach, Del Perro</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Mr. Spoke Bike Rental, Vespucci Beach, Pleasure Pier, Del Perro Pier, Del Perro, Dignity, Pacific Ocean, Vespucci Canals, Los Santos, Del Perro Beach, Del Perro</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/marriage-counseling.html">Marriage Counseling</a>, <a href="../story/chop.html">Chop</a></span></dd></div>
-<div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/carbine-rifles.html">Carbine Rifles (Loud)</a>, Bugstars Equipment and BZ Gas Grenades (Smart) (if Casing the Jewel Store is completed first)</span></dd></div>
-<div><dt>Recompensa</dt><dd><span class="vval">Triathlons, Tracey De Santa as a Director Mode character (enhanced version only)</span></dd></div>
+<div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/carbine-rifles.html">Carbine Rifles</a>, <a href="../story/bugstars-equipment.html">Bugstars Equipment</a>, <a href="../story/bz-gas-grenades.html">BZ Gas Grenades</a></span></dd></div>
+<div><dt>Recompensa</dt><dd><span class="vval">Triathlons, Director Mode: Tracey De Santa (Enhanced)</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts del juego</dt><dd><span class="vval"><span class="dd-code"><code>family2</code><button type="button" class="vcopy" data-copy="family2" data-done="Copiado" aria-label="Copiar family2" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/family2.c">.c</a> <span class="muted">(M_DaddysLittleGirl)</span></span></dd></div>
 </dl>
@@ -33,9 +33,9 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **Fastest Speed**: Reach top speed on the Seashark.
-- **Stabilizer**: Don't fall off the bicycle.
-- **Faster Than Fish**: Swim to the boat within 01:00.
+- **Fastest Speed**: Max out the Seashark's speed.
+- **Stabilizer**: Stay on the bike.
+- **Faster Than Fish**: Reach the boat swimming in under 01:00.
 
 
-<small>Fuentes: GTA Wiki ([Daddy's Little Girl](https://gta.fandom.com/wiki/Daddy's_Little_Girl)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Daddy's Little Girl](https://gta.fandom.com/wiki/Daddy's_Little_Girl)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

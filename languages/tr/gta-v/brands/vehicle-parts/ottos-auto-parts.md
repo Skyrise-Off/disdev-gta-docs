@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Otto's Auto Parts](https://gta.fandom.com/wiki/Otto's_Auto_Parts)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Otto's Auto Parts](https://gta.fandom.com/wiki/Otto's_Auto_Parts)). Erişim tarihi: 2026-12-13.</small>

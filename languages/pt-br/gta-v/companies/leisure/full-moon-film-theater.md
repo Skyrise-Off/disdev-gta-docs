@@ -34,4 +34,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 
-<small>Fontes: GTA Wiki ([Full Moon Film Theater](https://gta.fandom.com/wiki/Full_Moon_Film_Theater)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Full Moon Film Theater](https://gta.fandom.com/wiki/Full_Moon_Film_Theater)). Consultado em 2026-12-13.</small>

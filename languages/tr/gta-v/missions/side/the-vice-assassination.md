@@ -33,7 +33,7 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- **Clean Escape**: Complete without alerting the cops.
+- **Clean Escape**: No police attention.
 
 
-<small>Kaynaklar: GTA Wiki ([The Vice Assassination](https://gta.fandom.com/wiki/The_Vice_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([The Vice Assassination](https://gta.fandom.com/wiki/The_Vice_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>

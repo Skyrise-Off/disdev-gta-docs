@@ -33,7 +33,7 @@ generated: true
 
 ## Objectifs de médaille d’or
 
-- **Explosive Action!**: Kill Beverly and his crew with one shot
+- **Explosive Action!**: Beverly and his crew killed with one shot.
 
 
-<small>Sources: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Consulté le 2026-12-13.</small>

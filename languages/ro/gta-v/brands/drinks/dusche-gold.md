@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Dusche Gold](https://gta.fandom.com/wiki/Dusche_Gold)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Dusche Gold](https://gta.fandom.com/wiki/Dusche_Gold)). Consultat la 2026-12-13.</small>

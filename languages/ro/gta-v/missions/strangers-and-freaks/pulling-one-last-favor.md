@@ -24,7 +24,7 @@ generated: true
 <div><dt>Personaje</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Strawberry</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../strangers-and-freaks/still-pulling-favors.html">Still Pulling Favors</a></span></dd></div>
-<div><dt>Deblochează</dt><dd><span class="vval">LSPD Auto Impound (If Friends Reunited is completed first)</span></dd></div>
+<div><dt>Deblochează</dt><dd><span class="vval">LSPD Auto Impound</span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">scripturile acestui personaj: <code>tonya1</code>, <code>tonya2</code>, <code>tonya3</code>, <code>tonya4</code>, <code>tonya5</code>, <code>launcher_tonya</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Obiective pentru medalia de aur
 
-- **Time**: Complete within 05:00
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 05:00 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Surse: GTA Wiki ([Pulling One Last Favor](https://gta.fandom.com/wiki/Pulling_One_Last_Favor)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Pulling One Last Favor](https://gta.fandom.com/wiki/Pulling_One_Last_Favor)). Consultat la 2026-12-13.</small>

@@ -36,4 +36,4 @@ generated: true
 O wiki não lista objetivos de medalha de ouro.
 
 
-<small>Fontes: GTA Wiki ([Far Out](https://gta.fandom.com/wiki/Far_Out)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Far Out](https://gta.fandom.com/wiki/Far_Out)). Consultado em 2026-12-13.</small>

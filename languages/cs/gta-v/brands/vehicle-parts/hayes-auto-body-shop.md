@@ -35,4 +35,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Hayes Auto Body Shop](https://gta.fandom.com/wiki/Hayes_Auto_Body_Shop)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Hayes Auto Body Shop](https://gta.fandom.com/wiki/Hayes_Auto_Body_Shop)). Navštíveno 2026-12-13.</small>

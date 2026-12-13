@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([Paparazzo - The Partnership](https://gta.fandom.com/wiki/Paparazzo_-_The_Partnership)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Paparazzo - The Partnership](https://gta.fandom.com/wiki/Paparazzo_-_The_Partnership)). Erişim tarihi: 2026-12-13.</small>

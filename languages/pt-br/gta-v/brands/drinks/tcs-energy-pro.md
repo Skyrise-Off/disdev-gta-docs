@@ -32,4 +32,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 
-<small>Fontes: GTA Wiki ([TCS Energy Pro](https://gta.fandom.com/wiki/TCS_Energy_Pro)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([TCS Energy Pro](https://gta.fandom.com/wiki/TCS_Energy_Pro)). Consultado em 2026-12-13.</small>

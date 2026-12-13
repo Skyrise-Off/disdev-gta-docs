@@ -37,4 +37,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 - Merchandise
 
 
-<small>Sources: GTA Wiki ([Double-P](https://gta.fandom.com/wiki/Double-P)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Double-P](https://gta.fandom.com/wiki/Double-P)). Consulté le 2026-12-13.</small>

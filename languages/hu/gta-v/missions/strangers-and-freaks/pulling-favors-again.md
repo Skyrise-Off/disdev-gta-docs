@@ -22,7 +22,7 @@ generated: true
 <div><dt>Sorozat</dt><dd><span class="vval">Tonya Wiggins</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Tonya Wiggins</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Helyszín</dt><dd><span class="vval">Transitory</span></dd></div>
+<div><dt>Helyszín</dt><dd><span class="vval">Varies</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/pulling-another-favor.html">Pulling Another Favor</a></span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval"><a href="../strangers-and-freaks/still-pulling-favors.html">Still Pulling Favors</a></span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Time**: Complete within 07:00
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 07:00 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Források: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Megtekintve: 2026-12-13.</small>

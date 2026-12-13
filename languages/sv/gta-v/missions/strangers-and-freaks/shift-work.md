@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Hao Street Races](https://gta.fandom.com/wiki/Hao_Street_Races)). Hämtad 2026-12-13.</small>

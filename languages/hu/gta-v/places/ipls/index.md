@@ -127,4 +127,4 @@ RequestIpl('trevorstrailertrash')
 
 {% include cards.html items=page.cards size="small" %}
 
-Források: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); a frissítések nevei a járművek DLC-csomagjai alapján; natives: [FiveM native reference](https://docs.fivem.net/natives/).
+Források: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); a frissítések nevei a járművek DLC-csomagjai alapján; natives: [FiveM native reference](https://docs.fivem.net/natives/). Megtekintve: 2026-12-13.

@@ -37,4 +37,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Designer fashion
 
 
-<small>Källor: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Hämtad 2026-12-13.</small>

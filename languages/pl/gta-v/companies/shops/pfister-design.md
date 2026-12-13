@@ -34,4 +34,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 
-<small>Źródła: GTA Wiki ([Pfister Design](https://gta.fandom.com/wiki/Pfister_Design)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Pfister Design](https://gta.fandom.com/wiki/Pfister_Design)). Sprawdzono 2026-12-13.</small>

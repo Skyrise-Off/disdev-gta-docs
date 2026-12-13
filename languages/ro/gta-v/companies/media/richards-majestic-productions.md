@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Richards Majestic Productions](https://gta.fandom.com/wiki/Richards_Majestic_Productions)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Richards Majestic Productions](https://gta.fandom.com/wiki/Richards_Majestic_Productions)). Consultat la 2026-12-13.</small>

@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Pharte Air Pro
 
 
-<small>Kaynaklar: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Erişim tarihi: 2026-12-13.</small>

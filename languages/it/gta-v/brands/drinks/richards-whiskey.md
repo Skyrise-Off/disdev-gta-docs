@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Richard's Whiskey](https://gta.fandom.com/wiki/Richard's_Whiskey)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Richard's Whiskey](https://gta.fandom.com/wiki/Richard's_Whiskey)). Consultato il 2026-12-13.</small>

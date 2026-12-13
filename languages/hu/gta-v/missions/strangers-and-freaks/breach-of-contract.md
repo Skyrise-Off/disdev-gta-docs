@@ -33,8 +33,8 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Dirty Rat**: Kill Josh.
-- **Hot Pursuit**: Escape in the Police Interceptor.
+- **Dirty Rat**: Josh must die.
+- **Hot Pursuit**: Get away in the Police Interceptor.
 
 
-<small>Források: GTA Wiki ([Breach of Contract](https://gta.fandom.com/wiki/Breach_of_Contract)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Breach of Contract](https://gta.fandom.com/wiki/Breach_of_Contract)). Megtekintve: 2026-12-13.</small>

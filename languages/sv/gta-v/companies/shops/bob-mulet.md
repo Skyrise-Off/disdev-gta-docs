@@ -37,4 +37,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Beauty products
 
 
-<small>Källor: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Hämtad 2026-12-13.</small>

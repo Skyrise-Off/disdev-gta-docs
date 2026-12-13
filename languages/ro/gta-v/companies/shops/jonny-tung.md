@@ -37,4 +37,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 - Shoes
 
 
-<small>Surse: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Consultat la 2026-12-13.</small>

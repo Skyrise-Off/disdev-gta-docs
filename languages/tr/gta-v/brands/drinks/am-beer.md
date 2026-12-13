@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Products
 
 
-<small>Kaynaklar: GTA Wiki ([A.M. Beer](https://gta.fandom.com/wiki/A.M._Beer)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([A.M. Beer](https://gta.fandom.com/wiki/A.M._Beer)). Erişim tarihi: 2026-12-13.</small>

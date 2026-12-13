@@ -38,4 +38,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Pharmaceuticals
 
 
-<small>Fontes: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Consultado em 2026-12-13.</small>

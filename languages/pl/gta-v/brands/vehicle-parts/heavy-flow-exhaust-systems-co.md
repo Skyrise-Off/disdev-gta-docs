@@ -34,4 +34,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 
-<small>Źródła: GTA Wiki ([Heavy Flow Exhaust Systems Co.](https://gta.fandom.com/wiki/Heavy_Flow_Exhaust_Systems_Co.)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Heavy Flow Exhaust Systems Co.](https://gta.fandom.com/wiki/Heavy_Flow_Exhaust_Systems_Co.)). Sprawdzono 2026-12-13.</small>

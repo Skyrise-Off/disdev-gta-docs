@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Sprawdzono 2026-12-13.</small>

@@ -35,4 +35,4 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 
-<small>Fuentes: GTA Wiki ([Gussét](https://gta.fandom.com/wiki/Guss%C3%A9t)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Gussét](https://gta.fandom.com/wiki/Guss%C3%A9t)). Consultado el 2026-12-13.</small>

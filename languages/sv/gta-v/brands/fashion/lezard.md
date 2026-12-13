@@ -37,4 +37,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Merchandise
 
 
-<small>Källor: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Hämtad 2026-12-13.</small>

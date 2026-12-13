@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Celltowa Cellphone
 
 
-<small>Zdroje: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Navštíveno 2026-12-13.</small>

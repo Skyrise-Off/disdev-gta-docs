@@ -23,7 +23,7 @@ generated: true
 <div><dt>Dată de</dt><dd><span class="vval">Omega</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">RON Alternates Wind Farm</span></dd></div>
-<div><dt>Deblocată de</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, Collecting all the 50 Spaceship Parts</span></dd></div>
+<div><dt>Deblocată de</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, all 50 spaceship parts found</span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">Space Docker</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">Achievement From Beyond the Stars</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki-ul nu listează obiective pentru medalia de aur.
 
 
-<small>Surse: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Consultat la 2026-12-13.</small>

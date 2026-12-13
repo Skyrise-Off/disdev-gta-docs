@@ -37,4 +37,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Products
 
 
-<small>Källor: GTA Wiki ([Tenshun](https://gta.fandom.com/wiki/Tenshun)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Tenshun](https://gta.fandom.com/wiki/Tenshun)). Hämtad 2026-12-13.</small>

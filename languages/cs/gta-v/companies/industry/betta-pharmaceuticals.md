@@ -38,4 +38,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Pharmaceuticals
 
 
-<small>Zdroje: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Navštíveno 2026-12-13.</small>

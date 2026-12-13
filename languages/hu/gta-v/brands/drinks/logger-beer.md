@@ -34,4 +34,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Logger Beer](https://gta.fandom.com/wiki/Logger_Beer)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Logger Beer](https://gta.fandom.com/wiki/Logger_Beer)). Megtekintve: 2026-12-13.</small>

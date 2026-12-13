@@ -34,4 +34,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 
-<small>Kilder: GTA Wiki ([Richard's Whiskey](https://gta.fandom.com/wiki/Richard's_Whiskey)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Richard's Whiskey](https://gta.fandom.com/wiki/Richard's_Whiskey)). Set den 2026-12-13.</small>

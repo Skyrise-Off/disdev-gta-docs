@@ -44,4 +44,4 @@ Tutte le missioni di GTA V: le missioni della storia (una pagina ciascuna), le m
 
 I colpi hanno una sezione propria: [Colpi](../heists/index.md). Le loro missioni della storia vi rimandano.
 
-Fonti: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consultato il 2026-12-12.
+Fonti: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consultato il 2026-12-13.

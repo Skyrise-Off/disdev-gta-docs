@@ -22,9 +22,9 @@ generated: true
 <div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Dutch London warehouse, Banning *Caesars Place, Rockford Hills *Cool Beans, San Andreas Avenue, Del Perro *Chumash</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Dutch London warehouse, Banning, Caesars Place, Rockford Hills, Cool Beans, San Andreas Avenue, Del Perro, Chumash</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/threes-company.html">Three's Company</a></span></dd></div>
-<div><dt>Låser upp</dt><dd><span class="vval"><a href="../story/blitz-play-intro.html">Blitz Play Intro (if Minisub and Cargobob (Offshore method only) are completed first)</a>, <a href="../story/the-merryweather-heist.html">The Merryweather Heist (if Minisub and Cargobob (Offshore method only) are completed first)</a></span></dd></div>
+<div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">Devin Weston as an actor in Director Mode</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval"><span class="dd-code"><code>fbi3</code><button type="button" class="vcopy" data-copy="fbi3" data-done="Kopierat" aria-label="Kopiera fbi3" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/fbi3.c">.c</a> <span class="muted">(M_BTB)</span></span></dd></div>
@@ -33,11 +33,11 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Don't Stop Me Now**: Complete without Kerimov's heart stopping.
-- **Electrocutioner**: Electrocute Kerimov.
-- **The Tooth Hurts**: Pull out Kerimov's tooth.
-- **Wrenched**: Hit Kerimov with the wrench.
-- **It's Legal!**: Waterboard Kerimov.
+- **Don't Stop Me Now**: Kerimov's heart never stops.
+- **Electrocutioner**: Use the electric shock on Kerimov.
+- **The Tooth Hurts**: Use the pliers on Kerimov's tooth.
+- **Wrenched**: Use the wrench on Kerimov.
+- **It's Legal!**: Use the water on Kerimov.
 
 
-<small>Källor: GTA Wiki ([By the Book](https://gta.fandom.com/wiki/By_the_Book)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([By the Book](https://gta.fandom.com/wiki/By_the_Book)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>

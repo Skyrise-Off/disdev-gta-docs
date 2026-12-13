@@ -32,4 +32,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Ego Chaser Energy Bars](https://gta.fandom.com/wiki/Ego_Chaser_Energy_Bars)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Ego Chaser Energy Bars](https://gta.fandom.com/wiki/Ego_Chaser_Energy_Bars)). Erişim tarihi: 2026-12-13.</small>

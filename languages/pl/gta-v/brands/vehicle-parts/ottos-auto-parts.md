@@ -34,4 +34,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 
-<small>Źródła: GTA Wiki ([Otto's Auto Parts](https://gta.fandom.com/wiki/Otto's_Auto_Parts)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Otto's Auto Parts](https://gta.fandom.com/wiki/Otto's_Auto_Parts)). Sprawdzono 2026-12-13.</small>

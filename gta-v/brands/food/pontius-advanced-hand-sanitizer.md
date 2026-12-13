@@ -31,4 +31,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([Pontius Advanced Hand Sanitizer](https://gta.fandom.com/wiki/Pontius_Advanced_Hand_Sanitizer)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Pontius Advanced Hand Sanitizer](https://gta.fandom.com/wiki/Pontius_Advanced_Hand_Sanitizer)). Consulted on 2026-12-13.</small>

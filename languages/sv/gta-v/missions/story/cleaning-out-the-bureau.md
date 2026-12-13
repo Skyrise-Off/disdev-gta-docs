@@ -33,9 +33,9 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Eagle Eye**: Check all license plates.
-- **He Missed a Spot**: Follow the janitor without being spotted.
-- **Time**: Complete within 09:00.
+- **Eagle Eye**: Every licence plate checked.
+- **He Missed a Spot**: Tail the janitor unseen.
+- **Time**: Under 09:00 in total.
 
 
-<small>Källor: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>

@@ -38,4 +38,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Shoes
 
 
-<small>Kilder: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Set den 2026-12-13.</small>

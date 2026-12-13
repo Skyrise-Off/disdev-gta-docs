@@ -24,7 +24,7 @@ generated: true
 <div><dt>Karakterler</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Greenwich Way, Rockford Hills</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../strangers-and-freaks/nigel-and-mrs-thornhill.html">Nigel and Mrs. Thornhill</a></span></dd></div>
-<div><dt>Açtıkları</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli (If Vinewood Souvenirs for Willie, Kerry and Mark have already been completed)</a></span></dd></div>
+<div><dt>Açtıkları</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli</a></span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval">bu karakterin betikleri: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- **Weed Killer**: Take out the Gardener with a stealth attack.
-- **Pilferer**: Steal the clothes without being detected.
+- **Weed Killer**: Stealth takedown on the gardener.
+- **Pilferer**: Clothes taken unseen.
 
 
-<small>Kaynaklar: GTA Wiki ([Vinewood Souvenirs - Tyler](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Tyler)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Vinewood Souvenirs - Tyler](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Tyler)). Erişim tarihi: 2026-12-13.</small>

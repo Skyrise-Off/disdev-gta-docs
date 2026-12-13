@@ -23,7 +23,7 @@ generated: true
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Raton Canyon</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Completing the &quot;Evaluate your Identity&quot; form on epsilonprogram.com</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Epsilon website test passed</span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Hämtad 2026-12-13.</small>

@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Merchandise
 
 
-<small>Kaynaklar: GTA Wiki ([Backside Skateboards](https://gta.fandom.com/wiki/Backside_Skateboards)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Backside Skateboards](https://gta.fandom.com/wiki/Backside_Skateboards)). Erişim tarihi: 2026-12-13.</small>

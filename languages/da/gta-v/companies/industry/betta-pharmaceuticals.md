@@ -38,4 +38,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Pharmaceuticals
 
 
-<small>Kilder: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Set den 2026-12-13.</small>

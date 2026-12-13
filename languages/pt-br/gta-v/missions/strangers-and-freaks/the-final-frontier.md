@@ -23,7 +23,7 @@ generated: true
 <div><dt>Passada por</dt><dd><span class="vval">Omega</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">RON Alternates Wind Farm</span></dd></div>
-<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, Collecting all the 50 Spaceship Parts</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, all 50 spaceship parts found</span></dd></div>
 <div><dt>Desbloqueia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">Space Docker</span></dd></div>
 <div><dt>Conquista</dt><dd><span class="vval">Achievement From Beyond the Stars</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 O wiki não lista objetivos de medalha de ouro.
 
 
-<small>Fontes: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Consultado em 2026-12-13.</small>

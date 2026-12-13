@@ -23,7 +23,7 @@ generated: true
 <div><dt>Megbízó</dt><dd><span class="vval">Mrs. Philips</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores</span></dd></div>
-<div><dt>Feloldja</dt><dd><span class="vval">The Time's Come If the player chose Option B (Kill Michael), The Third Way If the player chose Option C (Deathwish)</span></dd></div>
+<div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/the-times-come.html">The Time's Come</a>, <a href="../story/the-third-way.html">The Third Way</a></span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([Mrs. Philips (mission)](https://gta.fandom.com/wiki/Mrs._Philips_%28mission%29)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Mrs. Philips (mission)](https://gta.fandom.com/wiki/Mrs._Philips_%28mission%29)). Megtekintve: 2026-12-13.</small>

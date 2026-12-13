@@ -36,4 +36,4 @@ generated: true
 De wiki noemt geen gouden-medaille-doel.
 
 
-<small>Bronnen: GTA Wiki ([Glenn Scoville](https://gta.fandom.com/wiki/Glenn_Scoville)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Glenn Scoville](https://gta.fandom.com/wiki/Glenn_Scoville)). Geraadpleegd op 2026-12-13.</small>

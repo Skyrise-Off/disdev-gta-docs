@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Larry Tupper](https://gta.fandom.com/wiki/Larry_Tupper)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Larry Tupper](https://gta.fandom.com/wiki/Larry_Tupper)). Consulted on 2026-12-13.</small>

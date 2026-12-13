@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Otto's Auto Parts](https://gta.fandom.com/wiki/Otto's_Auto_Parts)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Otto's Auto Parts](https://gta.fandom.com/wiki/Otto's_Auto_Parts)). Consultat la 2026-12-13.</small>

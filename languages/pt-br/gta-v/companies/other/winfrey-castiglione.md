@@ -37,4 +37,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Designer fashion
 
 
-<small>Fontes: GTA Wiki ([Winfrey Castiglione](https://gta.fandom.com/wiki/Winfrey_Castiglione)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Winfrey Castiglione](https://gta.fandom.com/wiki/Winfrey_Castiglione)). Consultado em 2026-12-13.</small>

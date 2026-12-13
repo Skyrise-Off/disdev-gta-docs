@@ -22,9 +22,9 @@ generated: true
 <div><dt>Seri</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Yer</dt><dd><span class="vval">*Vinewood *Rockford Hills</span></dd></div>
+<div><dt>Yer</dt><dd><span class="vval">Vinewood, Rockford Hills</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
-<div><dt>Açtıkları</dt><dd><span class="vval">For Sale Signs</span></dd></div>
+<div><dt>Açtıkları</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval">bu karakterin betikleri: <code>josh1</code>, <code>josh2</code>, <code>josh3</code>, <code>josh4</code>, <code>launcher_josh</code></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- None.
+Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Erişim tarihi: 2026-12-13.</small>

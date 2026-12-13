@@ -44,4 +44,4 @@ Alle missies van GTA V: de verhaalmissies (elk een eigen pagina), de nevenmissie
 
 Overvallen hebben een eigen sectie: [Overvallen](../heists/index.md). Hun verhaalmissies linken ernaar.
 
-Bronnen: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Geraadpleegd op 2026-12-12.
+Bronnen: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Geraadpleegd op 2026-12-13.

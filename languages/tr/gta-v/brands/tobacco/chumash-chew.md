@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Chumash Chew](https://gta.fandom.com/wiki/Chumash_Chew)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Chumash Chew](https://gta.fandom.com/wiki/Chumash_Chew)). Erişim tarihi: 2026-12-13.</small>

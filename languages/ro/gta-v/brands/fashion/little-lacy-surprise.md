@@ -32,4 +32,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Little Lacy Surprise](https://gta.fandom.com/wiki/Little_Lacy_Surprise)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Little Lacy Surprise](https://gta.fandom.com/wiki/Little_Lacy_Surprise)). Consultat la 2026-12-13.</small>

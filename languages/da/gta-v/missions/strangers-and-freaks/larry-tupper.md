@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Larry Tupper](https://gta.fandom.com/wiki/Larry_Tupper)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Larry Tupper](https://gta.fandom.com/wiki/Larry_Tupper)). Set den 2026-12-13.</small>

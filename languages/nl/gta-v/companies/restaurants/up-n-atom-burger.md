@@ -34,4 +34,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 
-<small>Bronnen: GTA Wiki ([Up-n-Atom Burger](https://gta.fandom.com/wiki/Up-n-Atom_Burger)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Up-n-Atom Burger](https://gta.fandom.com/wiki/Up-n-Atom_Burger)). Geraadpleegd op 2026-12-13.</small>

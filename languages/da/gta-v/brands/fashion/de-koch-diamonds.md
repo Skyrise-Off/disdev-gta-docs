@@ -36,4 +36,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 
-<small>Kilder: GTA Wiki ([De Koch Diamonds](https://gta.fandom.com/wiki/De_Koch_Diamonds)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([De Koch Diamonds](https://gta.fandom.com/wiki/De_Koch_Diamonds)). Set den 2026-12-13.</small>

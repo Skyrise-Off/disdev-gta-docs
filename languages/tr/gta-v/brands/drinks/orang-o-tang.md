@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Products
 
 
-<small>Kaynaklar: GTA Wiki ([Orang-O-Tang](https://gta.fandom.com/wiki/Orang-O-Tang)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Orang-O-Tang](https://gta.fandom.com/wiki/Orang-O-Tang)). Erişim tarihi: 2026-12-13.</small>

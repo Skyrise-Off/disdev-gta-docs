@@ -24,7 +24,7 @@ generated: true
 <div><dt>Postacie</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Maze Bank Tower, Downtown Los Santos</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../strangers-and-freaks/liquidity-risk.html">Liquidity Risk</a></span></dd></div>
-<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../strangers-and-freaks/uncalculated-risk.html">Uncalculated Risk (only occurs once the player has completed all parachute jumps.)</a></span></dd></div>
+<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../strangers-and-freaks/uncalculated-risk.html">Uncalculated Risk</a></span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval">skrypty tej postaci: <code>extreme1</code>, <code>extreme2</code>, <code>extreme3</code>, <code>extreme4</code>, <code>launcher_extreme</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Cele złotego medalu
 
-- **Dare Devil**: Free fall for 8 seconds.
+- **Dare Devil**: 8 s of free fall.
 - **Bullseye**: Land on the Flatbed.
 
 
-<small>Źródła: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Sprawdzono 2026-12-13.</small>

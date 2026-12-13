@@ -38,4 +38,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Products
 
 
-<small>Kaynaklar: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Erişim tarihi: 2026-12-13.</small>

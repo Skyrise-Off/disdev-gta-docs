@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Anna Rex](https://gta.fandom.com/wiki/Anna_Rex)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Anna Rex](https://gta.fandom.com/wiki/Anna_Rex)). Megtekintve: 2026-12-13.</small>

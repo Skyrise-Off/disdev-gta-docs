@@ -91,4 +91,4 @@ Marcas fictícias do GTA V e GTA Online: fabricantes de veículos, fabricantes d
 
 183 marcas de produtos, por tipo. Cada tipo abre uma página de cartões, e cada marca a sua própria página.
 
-Fonte: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) no GTA Wiki, cruzada com suas categorias de marcas (Fashion brands, Alcohol brands…), lidas pela API do MediaWiki. Consultado em 2026-12-12.
+Fonte: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) no GTA Wiki, cruzada com suas categorias de marcas (Fashion brands, Alcohol brands…), lidas pela API do MediaWiki. Consultado em 2026-12-13.

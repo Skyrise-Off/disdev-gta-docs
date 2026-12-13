@@ -38,4 +38,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Shoes
 
 
-<small>Források: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Megtekintve: 2026-12-13.</small>

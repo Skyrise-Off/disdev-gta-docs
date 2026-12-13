@@ -23,7 +23,7 @@ generated: true
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Mrs. Philips</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval">The Time's Come If the player chose Option B (Kill Michael), The Third Way If the player chose Option C (Deathwish)</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/the-times-come.html">The Time's Come</a>, <a href="../story/the-third-way.html">The Third Way</a>, <a href="../strangers-and-freaks/mrs-philips.html">Mrs. Philips</a></span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 De wiki noemt geen gouden-medaille-doel.
 
 
-<small>Bronnen: GTA Wiki ([Mrs. Philips (mission)](https://gta.fandom.com/wiki/Mrs._Philips_%28mission%29)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Mrs. Philips (mission)](https://gta.fandom.com/wiki/Mrs._Philips_%28mission%29)). Geraadpleegd op 2026-12-13.</small>

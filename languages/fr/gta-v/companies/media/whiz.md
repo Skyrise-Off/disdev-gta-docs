@@ -38,4 +38,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 - Whiz High Speed Phone
 
 
-<small>Sources: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Consulté le 2026-12-13.</small>

@@ -37,4 +37,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Car care products
 
 
-<small>Fontes: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Consultado em 2026-12-13.</small>

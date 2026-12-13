@@ -33,8 +33,8 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Time**: Complete within 05:30
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 05:30 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Källor: GTA Wiki ([Pulling Another Favor](https://gta.fandom.com/wiki/Pulling_Another_Favor)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Pulling Another Favor](https://gta.fandom.com/wiki/Pulling_Another_Favor)). Hämtad 2026-12-13.</small>

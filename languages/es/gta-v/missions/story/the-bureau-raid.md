@@ -22,8 +22,8 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">Covert *Darnell Bros. (start) *FIB Headquarters *Lester's House (end) ---- Roof *Darnell Bros. (start) *NOOSE Headquarters *FIB Headquarters *3671 Whispymound Drive (end)</span></dd></div>
-<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/architects-plans.html">Architect's Plans (Roof)</a>, Fire Truck and Getaway Vehicle (Covert)</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Covert, Darnell Bros., FIB Headquarters, Lester's House ---- Roof, Darnell Bros., NOOSE Headquarters, FIB Headquarters, 3671 Whispymound Drive</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/architects-plans.html">Architect's Plans</a>, <a href="../story/fire-truck.html">Fire Truck</a>, Getaway Vehicle</span></dd></div>
 <div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/the-wrap-up.html">The Wrap Up</a>, <a href="../side/abandonment-issues.html">Abandonment Issues</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">$149,392 - $242,346 (Franklin only)</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">The Government Gimps</span></dd></div>
@@ -35,16 +35,16 @@ Esta misión es un golpe: [The Bureau Raid](../../heists/the-bureau-raid.md).
 
 ## Objetivos de medalla de oro
 
-- **Time**: Complete within 18:00.
-- **Out of Breath**: Escape with 40% oxygen remaining
-- **You Missed a Spot**: Complete the mopping section within 03:00
-- **Abseiler**: Abseil down the elevator shaft within 30 seconds
-- **Time**: Complete within 19:00
-- **No Innocents**: Don't kill any innocent civilians
-- **Headshots**: Kill 20 enemies with a headshot
-- **Accuracy**: Finish with a shooting accuracy of at least 70%
-- **Perfect Drop**: Land perfectly on the main section of the roof.
-- **Hacker**: Hack the system within 45 seconds
+- **Time**: Under 18:00 in total.
+- **Out of Breath**: Get out with 40% oxygen or more.
+- **You Missed a Spot**: Mopping part done in under 03:00.
+- **Abseiler**: Down the lift shaft on the rope in under 30 s.
+- **Time**: Under 19:00 in total.
+- **No Innocents**: No innocent bystander killed.
+- **Headshots**: 20 headshot kills.
+- **Accuracy**: Shooting accuracy: 70% or better.
+- **Perfect Drop**: Touch down on the main part of the roof.
+- **Hacker**: System hacked in under 45 s.
 
 
-<small>Fuentes: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

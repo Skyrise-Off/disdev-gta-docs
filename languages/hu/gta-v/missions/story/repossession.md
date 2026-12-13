@@ -33,16 +33,16 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Mission Time**: Complete within 06:30.
-- **Trail Blazer**: Shoot the gasoline trail.
-- **Headshots**: Kill 6 enemies with a headshot.
-- **Accuracy**: Finish with a shooting accuracy of at least 70%.
+- **Mission Time**: Under 06:30 in total.
+- **Trail Blazer**: Set the petrol trail alight with a shot.
+- **Headshots**: 6 headshot kills.
+- **Accuracy**: Shooting accuracy: 70% or better.
 
 ## Feloldott tartalom
 
 - Letter Scraps
-- New weapons in Ammu-Nation.
-- Simeon Yetarian as a Director Mode character.
-- Lamar is available for friend activities.
+- New weapons in Ammu-Nation
+- Director Mode: Simeon Yetarian
+- Lamar is available for friend activities
 
-<small>Források: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>

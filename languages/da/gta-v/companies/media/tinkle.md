@@ -40,4 +40,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Tinkle Watersport Phone
 
 
-<small>Kilder: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Set den 2026-12-13.</small>

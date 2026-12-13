@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Glenn Scoville](https://gta.fandom.com/wiki/Glenn_Scoville)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Glenn Scoville](https://gta.fandom.com/wiki/Glenn_Scoville)). Hämtad 2026-12-13.</small>

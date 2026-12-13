@@ -23,7 +23,7 @@ generated: true
 <div><dt>Zadavatel</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Grapeseed</span></dd></div>
-<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a>, $5,000 given to the Epsilon Program</span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a></span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([Assuming the Truth](https://gta.fandom.com/wiki/Assuming_the_Truth)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Assuming the Truth](https://gta.fandom.com/wiki/Assuming_the_Truth)). Navštíveno 2026-12-13.</small>

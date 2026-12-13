@@ -37,4 +37,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Beauty products
 
 
-<small>Kilder: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Set den 2026-12-13.</small>

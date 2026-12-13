@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Wheels
 
 
-<small>Kaynaklar: GTA Wiki ([LozSpeed](https://gta.fandom.com/wiki/LozSpeed)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([LozSpeed](https://gta.fandom.com/wiki/LozSpeed)). Erişim tarihi: 2026-12-13.</small>

@@ -36,4 +36,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Merchandise
 
 
-<small>Sources: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Consulted on 2026-12-13.</small>

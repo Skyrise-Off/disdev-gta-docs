@@ -37,4 +37,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 - Various flavors
 
 
-<small>Fonti: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Consultato il 2026-12-13.</small>

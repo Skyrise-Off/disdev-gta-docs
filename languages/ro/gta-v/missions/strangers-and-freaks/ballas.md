@@ -20,9 +20,9 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Rampages</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Rampages</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Loc</dt><dd><span class="vval">Necunoscut</span></dd></div>
+<div><dt>Loc</dt><dd><span class="vval">Forum Drive, Chamberlain Hills</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/trevor-philips-industries.html">Trevor Philips Industries</a></span></dd></div>
-<div><dt>Deblochează</dt><dd><span class="vval">Red Mist (20/)</span></dd></div>
+<div><dt>Deblochează</dt><dd><span class="vval">Red Mist</span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">scripturile acestui personaj: <code>rampage1</code>, <code>rampage2</code>, <code>rampage3</code>, <code>rampage4</code>, <code>rampage5</code>, <code>rampage_controller</code></span></dd></div>
@@ -34,4 +34,4 @@ generated: true
 Wiki-ul nu listează obiective pentru medalia de aur.
 
 
-<small>Surse: GTA Wiki ([Rampage (GTA V Missions)](https://gta.fandom.com/wiki/Rampage_%28GTA_V_Missions%29#Rampage:_Ballas)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Rampage (GTA V Missions)](https://gta.fandom.com/wiki/Rampage_%28GTA_V_Missions%29#Rampage:_Ballas)). Consultat la 2026-12-13.</small>

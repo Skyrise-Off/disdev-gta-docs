@@ -36,4 +36,4 @@ generated: true
 El wiki no lista objetivos de medalla de oro.
 
 
-<small>Fuentes: GTA Wiki ([Glenn Scoville](https://gta.fandom.com/wiki/Glenn_Scoville)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Glenn Scoville](https://gta.fandom.com/wiki/Glenn_Scoville)). Consultado el 2026-12-13.</small>

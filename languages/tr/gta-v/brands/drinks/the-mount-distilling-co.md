@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([The Mount Distilling Co.](https://gta.fandom.com/wiki/The_Mount_Distilling_Co.)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([The Mount Distilling Co.](https://gta.fandom.com/wiki/The_Mount_Distilling_Co.)). Erişim tarihi: 2026-12-13.</small>

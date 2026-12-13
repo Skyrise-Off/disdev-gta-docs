@@ -91,4 +91,4 @@ Mărci fictive din GTA V și GTA Online: producători de vehicule, producători 
 
 183 mărci de produse, pe tipuri. Fiecare tip deschide o pagină de carduri, iar fiecare marcă pagina ei.
 
-Sursă: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) pe GTA Wiki, încrucișată cu categoriile sale de mărci (Fashion brands, Alcohol brands…), citite prin API-ul MediaWiki. Consultat la 2026-12-12.
+Sursă: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) pe GTA Wiki, încrucișată cu categoriile sale de mărci (Fashion brands, Alcohol brands…), citite prin API-ul MediaWiki. Consultat la 2026-12-13.

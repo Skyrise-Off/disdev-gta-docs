@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Car care products
 
 
-<small>Zdroje: GTA Wiki ([Motion Lotion](https://gta.fandom.com/wiki/Motion_Lotion)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Motion Lotion](https://gta.fandom.com/wiki/Motion_Lotion)). Navštíveno 2026-12-13.</small>

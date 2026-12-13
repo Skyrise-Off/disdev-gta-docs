@@ -26,7 +26,7 @@ function page(lang, rel, front, body) {
   written++;
 }
 const link = (lang, p) => (lang === LANGS[0] ? '' : '/' + lang) + p; // site path for card urls
-const sourcesLine = t => `${t.words.consulted} ${DATE}.`;
+const sourcesLine = (t, date = DATE) => `${t.words.consulted} ${date}.`;
 
 // ---------- search: one small index per language (Just the Docs builds one index for the whole site) ----------
 // tools/build/templates/search-data.json is the theme's v0.12.0 template filtered on page.lang.

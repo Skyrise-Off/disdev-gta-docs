@@ -22,9 +22,9 @@ generated: true
 <div><dt>Sorozat</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Helyszín</dt><dd><span class="vval">*Vinewood *Rockford Hills</span></dd></div>
+<div><dt>Helyszín</dt><dd><span class="vval">Vinewood, Rockford Hills</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
-<div><dt>Felold</dt><dd><span class="vval">For Sale Signs</span></dd></div>
+<div><dt>Felold</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval">a szereplő szkriptjei: <code>josh1</code>, <code>josh2</code>, <code>josh3</code>, <code>josh4</code>, <code>launcher_josh</code></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Aranyérem-célok
 
-- None.
+A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Megtekintve: 2026-12-13.</small>

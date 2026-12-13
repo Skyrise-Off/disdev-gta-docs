@@ -33,16 +33,16 @@ generated: true
 
 ## Obiettivi della medaglia d’oro
 
-- **Mission Time**: Complete within 06:30.
-- **Trail Blazer**: Shoot the gasoline trail.
-- **Headshots**: Kill 6 enemies with a headshot.
-- **Accuracy**: Finish with a shooting accuracy of at least 70%.
+- **Mission Time**: Under 06:30 in total.
+- **Trail Blazer**: Set the petrol trail alight with a shot.
+- **Headshots**: 6 headshot kills.
+- **Accuracy**: Shooting accuracy: 70% or better.
 
 ## Contenuti sbloccati
 
 - Letter Scraps
-- New weapons in Ammu-Nation.
-- Simeon Yetarian as a Director Mode character.
-- Lamar is available for friend activities.
+- New weapons in Ammu-Nation
+- Director Mode: Simeon Yetarian
+- Lamar is available for friend activities
 
-<small>Fonti: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>

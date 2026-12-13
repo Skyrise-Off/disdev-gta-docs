@@ -90,4 +90,4 @@ Fictional brands of GTA V and GTA Online: vehicle makers, weapon makers and the 
 
 183 brands of products, by kind. Each kind opens a page of cards, and each brand its own page.
 
-Source: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) on the GTA Wiki, crossed with its brand categories (Fashion brands, Alcohol brands…), read through the MediaWiki API. Consulted on 2026-12-12.
+Source: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) on the GTA Wiki, crossed with its brand categories (Fashion brands, Alcohol brands…), read through the MediaWiki API. Consulted on 2026-12-13.

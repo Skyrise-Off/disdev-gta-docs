@@ -36,4 +36,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 
-<small>Bronnen: GTA Wiki ([Blarneys Stout](https://gta.fandom.com/wiki/Blarneys_Stout)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Blarneys Stout](https://gta.fandom.com/wiki/Blarneys_Stout)). Geraadpleegd op 2026-12-13.</small>

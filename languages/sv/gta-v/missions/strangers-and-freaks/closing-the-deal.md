@@ -23,7 +23,7 @@ generated: true
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Los Santos</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval">Destroying all 15 For Sale Signs</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/extra-commission.html">Extra Commission</a>, all 15 For Sale signs destroyed</span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval"><a href="../strangers-and-freaks/surreal-estate.html">Surreal Estate</a></span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Pulverizer**: Use a melee weapon to beat up Avery.
-- **Seized**: Stop Avery's car within 40 seconds.
+- **Pulverizer**: Beat Avery up with a melee weapon.
+- **Seized**: Avery's car stopped in under 40 s.
 
 
-<small>Källor: GTA Wiki ([Closing the Deal](https://gta.fandom.com/wiki/Closing_the_Deal)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Closing the Deal](https://gta.fandom.com/wiki/Closing_the_Deal)). Hämtad 2026-12-13.</small>

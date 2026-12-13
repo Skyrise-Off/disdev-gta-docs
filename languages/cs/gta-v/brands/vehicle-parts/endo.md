@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Wheels
 
 
-<small>Zdroje: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Navštíveno 2026-12-13.</small>

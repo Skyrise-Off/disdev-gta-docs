@@ -23,7 +23,7 @@ generated: true
 <div><dt>Characters</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Location</dt><dd><span class="vval">Mirror Park</span></dd></div>
 <div><dt>Unlocked by</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-the-partnership.html">Paparazzo - The Partnership</a></span></dd></div>
-<div><dt>Unlocks</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-reality-check.html">Paparazzo - Reality Check (if Paparazzo - The Meltdown is already completed)</a></span></dd></div>
+<div><dt>Unlocks</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-reality-check.html">Paparazzo - Reality Check</a></span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Game scripts</dt><dd><span class="vval">scripts of this character: <code>paparazzo1</code>, <code>paparazzo2</code>, <code>paparazzo3</code>, <code>paparazzo3a</code>, <code>paparazzo3b</code>, <code>paparazzo4</code>, <code>launcher_paparazzo</code></span></dd></div>
@@ -32,8 +32,8 @@ generated: true
 
 ## Gold medal objectives
 
-- **Silent Snapper**: Snap the princess without being detected.
-- **Royal Drag**: Snap the princess buying the drugs.
+- **Silent Snapper**: Photo of the princess taken unseen.
+- **Royal Drag**: Photo of the princess as she buys the drugs.
 
 
-<small>Sources: GTA Wiki ([Paparazzo - The Highness](https://gta.fandom.com/wiki/Paparazzo_-_The_Highness)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Paparazzo - The Highness](https://gta.fandom.com/wiki/Paparazzo_-_The_Highness)). Consulted on 2026-12-13.</small>

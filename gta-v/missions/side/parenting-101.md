@@ -24,7 +24,7 @@ generated: true
 <div><dt>Location</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Unlocked by</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Unlocks</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Reward</dt><dd><span class="vval">Michael can hang out with Jimmy again</span></dd></div>
+<div><dt>Reward</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Game scripts</dt><dd><span class="vval">Unknown</span></dd></div>
 </dl>
@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Consulted on 2026-12-13.</small>

@@ -127,4 +127,4 @@ RequestIpl('trevorstrailertrash')
 
 {% include cards.html items=page.cards size="small" %}
 
-Kaynaklar: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); güncelleme adları araçların DLC paketleriyle eşleştirildi; native’ler: [FiveM native reference](https://docs.fivem.net/natives/).
+Kaynaklar: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); güncelleme adları araçların DLC paketleriyle eşleştirildi; native’ler: [FiveM native reference](https://docs.fivem.net/natives/). Erişim tarihi: 2026-12-13.

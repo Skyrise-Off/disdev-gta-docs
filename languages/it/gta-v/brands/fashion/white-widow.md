@@ -35,4 +35,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([White Widow](https://gta.fandom.com/wiki/White_Widow)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([White Widow](https://gta.fandom.com/wiki/White_Widow)). Consultato il 2026-12-13.</small>

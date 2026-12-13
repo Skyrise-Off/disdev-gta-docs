@@ -34,4 +34,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 
-<small>Bronnen: GTA Wiki ([Sentinel Tuning Division](https://gta.fandom.com/wiki/Sentinel_Tuning_Division)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Sentinel Tuning Division](https://gta.fandom.com/wiki/Sentinel_Tuning_Division)). Geraadpleegd op 2026-12-13.</small>

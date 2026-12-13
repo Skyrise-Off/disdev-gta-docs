@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Set den 2026-12-13.</small>

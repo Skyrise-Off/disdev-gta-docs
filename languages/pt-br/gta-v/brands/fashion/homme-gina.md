@@ -38,4 +38,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Shoes
 
 
-<small>Fontes: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Consultado em 2026-12-13.</small>

@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([The Mount Distilling Co.](https://gta.fandom.com/wiki/The_Mount_Distilling_Co.)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([The Mount Distilling Co.](https://gta.fandom.com/wiki/The_Mount_Distilling_Co.)). Consultat la 2026-12-13.</small>

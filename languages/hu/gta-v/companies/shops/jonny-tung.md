@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Shoes
 
 
-<small>Források: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Megtekintve: 2026-12-13.</small>

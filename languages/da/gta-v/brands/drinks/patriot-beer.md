@@ -32,4 +32,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 
-<small>Kilder: GTA Wiki ([Patriot Beer](https://gta.fandom.com/wiki/Patriot_Beer)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Patriot Beer](https://gta.fandom.com/wiki/Patriot_Beer)). Set den 2026-12-13.</small>

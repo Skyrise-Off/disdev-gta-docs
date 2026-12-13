@@ -29,4 +29,4 @@ generated: true
 <div class="vcard" id="veneer"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/3/34/Veneer-Logo.png/revision/latest?cb=20240122034040" alt="Veneer" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="care/veneer.html" title="Veneer">Veneer</a><span class="vsub vsub--none" title="Cosmetics Company">Cosmetics Company</span><dl class="vfields"><div><dt>Art</dt><dd title="Cosmetics Company"><span class="vval">Cosmetics Company</span></dd></div><div><dt>Spiele</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Orte</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
 </div>
 
-Quelle: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) im GTA Wiki, gekreuzt mit seinen Markenkategorien (Fashion brands, Alcohol brands…), gelesen über die MediaWiki-API. Abgerufen am 2026-12-12.
+Quelle: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) im GTA Wiki, gekreuzt mit seinen Markenkategorien (Fashion brands, Alcohol brands…), gelesen über die MediaWiki-API. Abgerufen am 2026-12-13.

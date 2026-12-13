@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Trey Baker](https://gta.fandom.com/wiki/Trey_Baker)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Trey Baker](https://gta.fandom.com/wiki/Trey_Baker)). Navštíveno 2026-12-13.</small>

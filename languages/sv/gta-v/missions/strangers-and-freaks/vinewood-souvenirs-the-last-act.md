@@ -22,7 +22,7 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Nigel</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Nigel</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Power Street, Strawberry, Los Santos (Start) *Palmer-Taylor Power Station, RON Alternates Wind Farm, Senora Way, Los Santos County (End; determinant)</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Power Street, Strawberry, Los Santos, Palmer-Taylor Power Station, RON Alternates Wind Farm, Senora Way, Los Santos County</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli</a></span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">$3,000 (If he is released immediately), $10,000 (If he is released close to the train tracks)</span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Guldmedaljmål
 
-- Skin of your Teeth Exit the car just before the train hits.
-- Locomotivation Kill Al Di Napoli using the train.
+- **Skin of your Teeth**: Jump out of the car right before the train hits.
+- **Locomotivation**: Al Di Napoli killed with the train.
 
 
-<small>Källor: GTA Wiki ([Vinewood Souvenirs - The Last Act](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_The_Last_Act)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Vinewood Souvenirs - The Last Act](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_The_Last_Act)). Hämtad 2026-12-13.</small>

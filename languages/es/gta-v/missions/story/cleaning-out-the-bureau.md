@@ -33,9 +33,9 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **Eagle Eye**: Check all license plates.
-- **He Missed a Spot**: Follow the janitor without being spotted.
-- **Time**: Complete within 09:00.
+- **Eagle Eye**: Every licence plate checked.
+- **He Missed a Spot**: Tail the janitor unseen.
+- **Time**: Under 09:00 in total.
 
 
-<small>Fuentes: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

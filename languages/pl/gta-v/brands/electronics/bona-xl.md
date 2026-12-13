@@ -34,4 +34,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 
-<small>Źródła: GTA Wiki ([Bona XL](https://gta.fandom.com/wiki/Bona_XL)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Bona XL](https://gta.fandom.com/wiki/Bona_XL)). Sprawdzono 2026-12-13.</small>

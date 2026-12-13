@@ -34,4 +34,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 
-<small>Sources: GTA Wiki ([Val-de-Grâce](https://gta.fandom.com/wiki/Val-de-Gr%C3%A2ce)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Val-de-Grâce](https://gta.fandom.com/wiki/Val-de-Gr%C3%A2ce)). Consulté le 2026-12-13.</small>

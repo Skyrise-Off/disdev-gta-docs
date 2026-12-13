@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Curtis Weaver](https://gta.fandom.com/wiki/Curtis_Weaver)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Curtis Weaver](https://gta.fandom.com/wiki/Curtis_Weaver)). Consulted on 2026-12-13.</small>

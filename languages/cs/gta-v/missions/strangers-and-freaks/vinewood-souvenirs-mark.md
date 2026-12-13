@@ -24,7 +24,7 @@ generated: true
 <div><dt>Postavy</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Los Santos Golf Club, Richman</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/nigel-and-mrs-thornhill.html">Nigel and Mrs. Thornhill</a></span></dd></div>
-<div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli (If Vinewood Souvenirs for Willy, Tyler and Kerry have already been completed)</a></span></dd></div>
+<div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli</a></span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
@@ -33,9 +33,9 @@ generated: true
 
 ## Cíle zlaté medaile
 
-- **Under Par**: Collect the golf club in less than 30 seconds.
-- **Hole in One**: Kill Fostenburg with a headshot.
-- **Four!**: Kill Fostenburg and his three security guards.
+- **Under Par**: Golf club picked up in under 30 s.
+- **Hole in One**: Fostenburg killed with a headshot.
+- **Four!**: Fostenburg and his three guards killed.
 
 
-<small>Zdroje: GTA Wiki ([Vinewood Souvenirs - Mark](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Mark)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Vinewood Souvenirs - Mark](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Mark)). Navštíveno 2026-12-13.</small>

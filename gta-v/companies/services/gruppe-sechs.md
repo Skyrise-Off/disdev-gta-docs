@@ -36,4 +36,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([Gruppe Sechs (HD Universe)](https://gta.fandom.com/wiki/Gruppe_Sechs_%28HD_Universe%29)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Gruppe Sechs (HD Universe)](https://gta.fandom.com/wiki/Gruppe_Sechs_%28HD_Universe%29)). Consulted on 2026-12-13.</small>

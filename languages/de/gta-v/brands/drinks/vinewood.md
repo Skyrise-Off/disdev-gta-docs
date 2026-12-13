@@ -32,4 +32,4 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 
-<small>Quellen: GTA Wiki ([Vinewood (alcohol)](https://gta.fandom.com/wiki/Vinewood_%28alcohol%29)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Vinewood (alcohol)](https://gta.fandom.com/wiki/Vinewood_%28alcohol%29)). Abgerufen am 2026-12-13.</small>

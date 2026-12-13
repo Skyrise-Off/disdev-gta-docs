@@ -34,4 +34,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([White Widow](https://gta.fandom.com/wiki/White_Widow)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([White Widow](https://gta.fandom.com/wiki/White_Widow)). Consulted on 2026-12-13.</small>

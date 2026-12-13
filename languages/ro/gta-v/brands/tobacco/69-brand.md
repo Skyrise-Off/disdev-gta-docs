@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([69 Brand](https://gta.fandom.com/wiki/69_Brand)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([69 Brand](https://gta.fandom.com/wiki/69_Brand)). Consultat la 2026-12-13.</small>

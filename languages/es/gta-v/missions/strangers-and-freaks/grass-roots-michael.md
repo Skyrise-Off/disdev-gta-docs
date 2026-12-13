@@ -23,7 +23,7 @@ generated: true
 <div><dt>Encargada por</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Desconocido</span></dd></div>
-<div><dt>Desbloqueada por</dt><dd><span class="vval">After Complications/Pulling Favors</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, <a href="../strangers-and-freaks/pulling-favors.html">Pulling Favors</a></span></dd></div>
 <div><dt>Desbloquea</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 El wiki no lista objetivos de medalla de oro.
 
 
-<small>Fuentes: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Michael)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Michael)). Consultado el 2026-12-13.</small>

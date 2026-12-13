@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Merchandise
 
 
-<small>Források: GTA Wiki ([Covgari](https://gta.fandom.com/wiki/Covgari)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Covgari](https://gta.fandom.com/wiki/Covgari)). Megtekintve: 2026-12-13.</small>

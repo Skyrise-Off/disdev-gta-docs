@@ -36,4 +36,4 @@ generated: true
 De wiki noemt geen gouden-medaille-doel.
 
 
-<small>Bronnen: GTA Wiki ([Chaos](https://gta.fandom.com/wiki/Chaos)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Chaos](https://gta.fandom.com/wiki/Chaos)). Geraadpleegd op 2026-12-13.</small>

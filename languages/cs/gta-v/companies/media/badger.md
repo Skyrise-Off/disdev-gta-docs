@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Products
 
 
-<small>Zdroje: GTA Wiki ([Badger](https://gta.fandom.com/wiki/Badger)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Badger](https://gta.fandom.com/wiki/Badger)). Navštíveno 2026-12-13.</small>

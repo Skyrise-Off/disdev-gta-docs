@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Sprawdzono 2026-12-13.</small>

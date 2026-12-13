@@ -36,4 +36,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Dollar Pills](https://gta.fandom.com/wiki/Dollar_Pills)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Dollar Pills](https://gta.fandom.com/wiki/Dollar_Pills)). Consultat la 2026-12-13.</small>

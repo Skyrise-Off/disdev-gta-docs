@@ -37,4 +37,4 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 
-<small>Quellen: GTA Wiki ([Post OP](https://gta.fandom.com/wiki/Post_OP)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Post OP](https://gta.fandom.com/wiki/Post_OP)). Abgerufen am 2026-12-13.</small>

@@ -36,4 +36,4 @@ generated: true
 A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([Exercising the Truth](https://gta.fandom.com/wiki/Exercising_the_Truth)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Exercising the Truth](https://gta.fandom.com/wiki/Exercising_the_Truth)). Megtekintve: 2026-12-13.</small>

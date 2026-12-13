@@ -23,9 +23,9 @@ generated: true
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Vinewood</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a></span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a>, $10,000 given to the Epsilon Program</span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval"><a href="../strangers-and-freaks/delivering-the-truth.html">Delivering the Truth</a></span></dd></div>
-<div><dt>Beloning</dt><dd><span class="vval">Cris Formage as a contact for Michael</span></dd></div>
+<div><dt>Beloning</dt><dd><span class="vval">New contact for Michael: Cris Formage</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelscripts</dt><dd><span class="vval">scripts van dit personage: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
 </dl>
@@ -36,4 +36,4 @@ generated: true
 De wiki noemt geen gouden-medaille-doel.
 
 
-<small>Bronnen: GTA Wiki ([Bearing the Truth](https://gta.fandom.com/wiki/Bearing_the_Truth)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Bearing the Truth](https://gta.fandom.com/wiki/Bearing_the_Truth)). Geraadpleegd op 2026-12-13.</small>

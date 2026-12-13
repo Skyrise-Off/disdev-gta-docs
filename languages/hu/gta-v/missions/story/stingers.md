@@ -24,7 +24,7 @@ generated: true
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Los Santos</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/planning-the-big-score.html">Planning the Big Score</a></span></dd></div>
-<div><dt>Felold</dt><dd><span class="vval"><a href="../story/the-big-score.html">The Big Score (Only if the three Gauntlet missions have already been completed)</a></span></dd></div>
+<div><dt>Felold</dt><dd><span class="vval"><a href="../story/the-big-score.html">The Big Score</a></span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval"><span class="dd-code"><code>finale_heist_prepa</code><button type="button" class="vcopy" data-copy="finale_heist_prepa" data-done="Másolva" aria-label="Másolás finale_heist_prepa" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/finale_heist_prepa.c">.c</a> <span class="muted">(M_STS)</span></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Escapee**: Steal the Police Transporter and escape within 02:00.
-- **Not a Scratch**: Deliver the Police Transporter with no damage.
+- **Escapee**: Police Transporter taken and away in under 02:00.
+- **Not a Scratch**: The Police Transporter handed over without a scratch.
 
 
-<small>Források: GTA Wiki ([Stingers](https://gta.fandom.com/wiki/Stingers)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Stingers](https://gta.fandom.com/wiki/Stingers)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>

@@ -34,4 +34,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Full Moon Film Theater](https://gta.fandom.com/wiki/Full_Moon_Film_Theater)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Full Moon Film Theater](https://gta.fandom.com/wiki/Full_Moon_Film_Theater)). Megtekintve: 2026-12-13.</small>

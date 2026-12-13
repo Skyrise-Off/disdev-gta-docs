@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Sprawdzono 2026-12-13.</small>

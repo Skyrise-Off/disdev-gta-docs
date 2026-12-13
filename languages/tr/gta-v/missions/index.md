@@ -44,4 +44,4 @@ GTA V’in tüm görevleri: hikâye görevleri (her biri ayrı sayfada), yan gö
 
 Soygunların kendi bölümü var: [Soygunlar](../heists/index.md). Hikâye görevleri oraya bağlanır.
 
-Kaynaklar: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Erişim tarihi: 2026-12-12.
+Kaynaklar: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Erişim tarihi: 2026-12-13.

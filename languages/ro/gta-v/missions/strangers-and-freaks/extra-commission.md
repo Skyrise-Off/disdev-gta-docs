@@ -22,9 +22,9 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Loc</dt><dd><span class="vval">*Vinewood *Rockford Hills</span></dd></div>
+<div><dt>Loc</dt><dd><span class="vval">Vinewood, Rockford Hills</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
-<div><dt>Deblochează</dt><dd><span class="vval">For Sale Signs</span></dd></div>
+<div><dt>Deblochează</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">scripturile acestui personaj: <code>josh1</code>, <code>josh2</code>, <code>josh3</code>, <code>josh4</code>, <code>launcher_josh</code></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Obiective pentru medalia de aur
 
-- None.
+Wiki-ul nu listează obiective pentru medalia de aur.
 
 
-<small>Surse: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Consultat la 2026-12-13.</small>

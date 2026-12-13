@@ -53,4 +53,4 @@ generated: true
 <div class="vcard" id="vinewood"><span class="vpic vnopic">Fără logo</span><div class="vbody"><a class="vname" href="drinks/vinewood.html" title="Vinewood">Vinewood</a><span class="vsub vsub--none" title="ALCOHOL">ALCOHOL</span><dl class="vfields"><div><dt>Tip</dt><dd title="ALCOHOL"><span class="vval">ALCOHOL</span></dd></div><div><dt>Jocuri</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Locuri</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
 </div>
 
-Sursă: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) pe GTA Wiki, încrucișată cu categoriile sale de mărci (Fashion brands, Alcohol brands…), citite prin API-ul MediaWiki. Consultat la 2026-12-12.
+Sursă: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) pe GTA Wiki, încrucișată cu categoriile sale de mărci (Fashion brands, Alcohol brands…), citite prin API-ul MediaWiki. Consultat la 2026-12-13.

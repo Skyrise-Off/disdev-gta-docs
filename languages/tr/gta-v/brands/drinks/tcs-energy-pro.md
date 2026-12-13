@@ -32,4 +32,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([TCS Energy Pro](https://gta.fandom.com/wiki/TCS_Energy_Pro)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([TCS Energy Pro](https://gta.fandom.com/wiki/TCS_Energy_Pro)). Erişim tarihi: 2026-12-13.</small>

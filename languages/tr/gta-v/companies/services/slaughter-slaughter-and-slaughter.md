@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Slaughter, Slaughter &amp; Slaughter](https://gta.fandom.com/wiki/Slaughter,_Slaughter_&_Slaughter)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Slaughter, Slaughter &amp; Slaughter](https://gta.fandom.com/wiki/Slaughter,_Slaughter_&_Slaughter)). Erişim tarihi: 2026-12-13.</small>

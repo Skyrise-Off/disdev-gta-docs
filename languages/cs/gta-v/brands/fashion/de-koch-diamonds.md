@@ -36,4 +36,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([De Koch Diamonds](https://gta.fandom.com/wiki/De_Koch_Diamonds)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([De Koch Diamonds](https://gta.fandom.com/wiki/De_Koch_Diamonds)). Navštíveno 2026-12-13.</small>

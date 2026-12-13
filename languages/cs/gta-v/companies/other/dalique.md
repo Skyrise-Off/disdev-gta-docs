@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Designer fashion
 
 
-<small>Zdroje: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Navštíveno 2026-12-13.</small>

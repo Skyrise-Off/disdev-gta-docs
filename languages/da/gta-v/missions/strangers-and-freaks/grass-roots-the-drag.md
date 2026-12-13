@@ -22,8 +22,8 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Sted</dt><dd><span class="vval">Ukendt</span></dd></div>
-<div><dt>Låses op af</dt><dd><span class="vval">Rogers Salvage and Scrap , Alta Street, La Puerta</span></dd></div>
+<div><dt>Sted</dt><dd><span class="vval">La Puerta, Alta Street: Rogers Salvage and Scrap</span></dd></div>
+<div><dt>Låses op af</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belønning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Drag)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Drag)). Set den 2026-12-13.</small>

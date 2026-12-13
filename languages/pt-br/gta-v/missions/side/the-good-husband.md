@@ -36,4 +36,4 @@ generated: true
 O wiki não lista objetivos de medalha de ouro.
 
 
-<small>Fontes: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Consultado em 2026-12-13.</small>

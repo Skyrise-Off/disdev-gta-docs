@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Hercules Power Fuel](https://gta.fandom.com/wiki/Hercules_Power_Fuel)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Hercules Power Fuel](https://gta.fandom.com/wiki/Hercules_Power_Fuel)). Erişim tarihi: 2026-12-13.</small>

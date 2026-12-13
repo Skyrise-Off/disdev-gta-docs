@@ -36,4 +36,4 @@ generated: true
 A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([Doting Dad](https://gta.fandom.com/wiki/Doting_Dad)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Doting Dad](https://gta.fandom.com/wiki/Doting_Dad)). Megtekintve: 2026-12-13.</small>

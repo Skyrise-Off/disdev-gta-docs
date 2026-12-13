@@ -22,9 +22,9 @@ generated: true
 <div><dt>Série</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Donnée par</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Lieu</dt><dd><span class="vval">*Vinewood *Rockford Hills</span></dd></div>
+<div><dt>Lieu</dt><dd><span class="vval">Vinewood, Rockford Hills</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
-<div><dt>Débloque</dt><dd><span class="vval">For Sale Signs</span></dd></div>
+<div><dt>Débloque</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval">scripts de ce personnage: <code>josh1</code>, <code>josh2</code>, <code>josh3</code>, <code>josh4</code>, <code>launcher_josh</code></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Objectifs de médaille d’or
 
-- None.
+Aucun objectif de médaille d’or listé par le wiki.
 
 
-<small>Sources: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Consulté le 2026-12-13.</small>

@@ -25,7 +25,7 @@ generated: true
 <div><dt>Místo</dt><dd><span class="vval">Grapeseed</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/assuming-the-truth.html">Assuming the Truth</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/bearing-the-truth.html">Bearing the Truth</a></span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">Jimmy Boston as a contact for Michael</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">New contact for Michael: Jimmy Boston</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
 </dl>
@@ -33,7 +33,7 @@ generated: true
 
 ## Cíle zlaté medaile
 
-- **Use the Force**: Find the object without using the detector.
+- **Use the Force**: Object found without the detector.
 
 
-<small>Zdroje: GTA Wiki ([Chasing the Truth](https://gta.fandom.com/wiki/Chasing_the_Truth)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Chasing the Truth](https://gta.fandom.com/wiki/Chasing_the_Truth)). Navštíveno 2026-12-13.</small>

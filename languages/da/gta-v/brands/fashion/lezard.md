@@ -37,4 +37,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Merchandise
 
 
-<small>Kilder: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Set den 2026-12-13.</small>

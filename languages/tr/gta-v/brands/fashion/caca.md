@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Merchandise
 
 
-<small>Kaynaklar: GTA Wiki ([Caca](https://gta.fandom.com/wiki/Caca)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Caca](https://gta.fandom.com/wiki/Caca)). Erişim tarihi: 2026-12-13.</small>

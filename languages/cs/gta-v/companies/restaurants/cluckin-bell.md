@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Cluckin' Bell (HD Universe)](https://gta.fandom.com/wiki/Cluckin'_Bell_%28HD_Universe%29)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Cluckin' Bell (HD Universe)](https://gta.fandom.com/wiki/Cluckin'_Bell_%28HD_Universe%29)). Navštíveno 2026-12-13.</small>

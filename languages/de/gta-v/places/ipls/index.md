@@ -127,4 +127,4 @@ RequestIpl('trevorstrailertrash')
 
 {% include cards.html items=page.cards size="small" %}
 
-Quellen: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); Update-Namen über die DLC-Pakete der Fahrzeuge zugeordnet; Natives: [FiveM native reference](https://docs.fivem.net/natives/).
+Quellen: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); Update-Namen über die DLC-Pakete der Fahrzeuge zugeordnet; Natives: [FiveM native reference](https://docs.fivem.net/natives/). Abgerufen am 2026-12-13.

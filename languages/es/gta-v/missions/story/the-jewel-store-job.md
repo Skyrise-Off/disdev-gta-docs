@@ -22,8 +22,8 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*Darnell Bros., La Mesa *Vangelico, Rockford Hills *Los Santos River, La Mesa</span></dd></div>
-<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/carbine-rifles.html">Carbine Rifles (Loud approach)</a>, BZ Gas Grenades and Bugstars Equipment (Smart approach)</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Darnell Bros., La Mesa, Vangelico, Rockford Hills, Los Santos River, La Mesa</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/carbine-rifles.html">Carbine Rifles</a>, <a href="../story/bz-gas-grenades.html">BZ Gas Grenades</a>, <a href="../story/bugstars-equipment.html">Bugstars Equipment</a></span></dd></div>
 <div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a>, Crash Rescue</span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">Diamond Hard</span></dd></div>
@@ -35,13 +35,13 @@ Esta misión es un golpe: [The Jewel Store Job](../../heists/the-jewel-store-job
 
 ## Objetivos de medalla de oro
 
-- **Quick Grab**: Steal the jewelry within 50 seconds.
-- **Protégé Protected**: Protect Franklin during the LS River chase.
-- **Clean Sweep**: Steal the jewelry from all 20 glass cabinets.
+- **Quick Grab**: Jewels grabbed in under 50 s.
+- **Protégé Protected**: Keep Franklin safe in the LS River chase.
+- **Clean Sweep**: All 20 display cases emptied.
 
 ## Contenido desbloqueado
 
-- Carbine Rifle and Tear Gas available at Ammu-Nation
-- Special Carbine available at Ammu-Nation
+- Ammu-Nation: Carbine Rifle and Tear Gas
+- Ammu-Nation: Special Carbine
 
-<small>Fuentes: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

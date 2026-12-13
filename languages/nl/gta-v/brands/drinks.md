@@ -53,4 +53,4 @@ generated: true
 <div class="vcard" id="vinewood"><span class="vpic vnopic">Geen logo</span><div class="vbody"><a class="vname" href="drinks/vinewood.html" title="Vinewood">Vinewood</a><span class="vsub vsub--none" title="ALCOHOL">ALCOHOL</span><dl class="vfields"><div><dt>Soort</dt><dd title="ALCOHOL"><span class="vval">ALCOHOL</span></dd></div><div><dt>Games</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Locaties</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
 </div>
 
-Bron: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) op de GTA Wiki, gekruist met de merkcategorieën (Fashion brands, Alcohol brands…), gelezen via de MediaWiki-API. Geraadpleegd op 2026-12-12.
+Bron: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) op de GTA Wiki, gekruist met de merkcategorieën (Fashion brands, Alcohol brands…), gelezen via de MediaWiki-API. Geraadpleegd op 2026-12-13.

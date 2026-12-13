@@ -37,4 +37,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 - Merchandise
 
 
-<small>Surse: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Consultat la 2026-12-13.</small>

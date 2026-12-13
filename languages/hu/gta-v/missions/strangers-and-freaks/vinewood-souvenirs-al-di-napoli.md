@@ -23,7 +23,7 @@ generated: true
 <div><dt>Megbízó</dt><dd><span class="vval">Nigel</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Red Desert Avenue, Del Perro</span></dd></div>
-<div><dt>Feloldja</dt><dd><span class="vval">The Vinewood Souvenirs mission for Kerry, Mark, Tyler and Willie</span></dd></div>
+<div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-tyler.html">Vinewood Souvenirs - Tyler</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-kerry.html">Vinewood Souvenirs - Kerry</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-mark.html">Vinewood Souvenirs - Mark</a></span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-the-last-act.html">Vinewood Souvenirs - The Last Act</a></span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
@@ -33,9 +33,9 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Stalker**: Stay close to Di Napoli.
-- **Accident and Emergency**: Avoid hitting anyone inside the hospital.
-- **Not a Scratch**: Complete with minimal damage to Nigel's car.
+- **Stalker**: Keep near Di Napoli.
+- **Accident and Emergency**: Hit nobody inside the hospital.
+- **Not a Scratch**: Nigel's car kept almost intact.
 
 
-<small>Források: GTA Wiki ([Vinewood Souvenirs - Al Di Napoli](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Al_Di_Napoli)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Vinewood Souvenirs - Al Di Napoli](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Al_Di_Napoli)). Megtekintve: 2026-12-13.</small>

@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Erişim tarihi: 2026-12-13.</small>

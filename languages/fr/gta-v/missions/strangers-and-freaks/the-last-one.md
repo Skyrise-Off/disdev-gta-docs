@@ -23,7 +23,7 @@ generated: true
 <div><dt>Donnée par</dt><dd><span class="vval">Sasquatch Hunter</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Mount Chiliad, Blaine County, San Andreas</span></dd></div>
-<div><dt>Débloquée par</dt><dd><span class="vval">100% Completion in GTA V</span></dd></div>
+<div><dt>Débloquée par</dt><dd><span class="vval">100% completion reached</span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">Golden Peyote Plants will spawn if the player has collected all 27 Peyote Plants (enhanced version only)</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
@@ -33,9 +33,9 @@ generated: true
 
 ## Objectifs de médaille d’or
 
-- **Wounded**: Shoot the Sasquatch three times before catching it
-- **Hunter**: Kill four animals whilst chasing the Sasquatch
-- **Mr Green**: Go to the scat site on foot
+- **Wounded**: 3 shots on the Sasquatch before catching it.
+- **Hunter**: 4 animals killed during the Sasquatch chase.
+- **Mr Green**: Reach the scat site on foot.
 
 
-<small>Sources: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Consulté le 2026-12-13.</small>

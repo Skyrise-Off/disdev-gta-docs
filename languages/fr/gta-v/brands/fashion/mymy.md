@@ -37,4 +37,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 - Merchandise
 
 
-<small>Sources: GTA Wiki ([MyMy](https://gta.fandom.com/wiki/MyMy)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([MyMy](https://gta.fandom.com/wiki/MyMy)). Consulté le 2026-12-13.</small>

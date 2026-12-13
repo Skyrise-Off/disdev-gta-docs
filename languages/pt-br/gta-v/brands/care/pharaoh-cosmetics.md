@@ -38,4 +38,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Products
 
 
-<small>Fontes: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Consultado em 2026-12-13.</small>

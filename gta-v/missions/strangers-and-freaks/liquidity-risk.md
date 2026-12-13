@@ -21,7 +21,7 @@ generated: true
 <div><dt>Strand</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Given by</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Characters</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Location</dt><dd><span class="vval">*Los Santos International Airport *Alamo Sea</span></dd></div>
+<div><dt>Location</dt><dd><span class="vval">Los Santos International Airport, Alamo Sea</span></dd></div>
 <div><dt>Unlocked by</dt><dd><span class="vval"><a href="../strangers-and-freaks/risk-assessment.html">Risk Assessment</a></span></dd></div>
 <div><dt>Unlocks</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a></span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
@@ -32,8 +32,8 @@ generated: true
 
 ## Gold medal objectives
 
-- **Dive Bomber**: Survive a water landing without opening the parachute
-- **Sky Blazer**: Perform 8 flips on the Blazer.
+- **Dive Bomber**: Land in water with the parachute closed.
+- **Sky Blazer**: 8 flips on the Blazer.
 
 
-<small>Sources: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Consulted on 2026-12-13.</small>

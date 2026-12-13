@@ -37,4 +37,4 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 - Pharte Air Pro
 
 
-<small>Fuentes: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Consultado el 2026-12-13.</small>

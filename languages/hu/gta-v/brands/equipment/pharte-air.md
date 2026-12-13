@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Pharte Air Pro
 
 
-<small>Források: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Megtekintve: 2026-12-13.</small>

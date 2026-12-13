@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Flying Bravo](https://gta.fandom.com/wiki/Flying_Bravo)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Flying Bravo](https://gta.fandom.com/wiki/Flying_Bravo)). Navštíveno 2026-12-13.</small>

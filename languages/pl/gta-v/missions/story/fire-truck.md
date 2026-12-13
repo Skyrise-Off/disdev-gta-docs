@@ -24,7 +24,7 @@ generated: true
 <div><dt>Postacie</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Los Santos</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/architects-plans.html">Architect's Plans</a></span></dd></div>
-<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../story/the-bureau-raid.html">The Bureau Raid (if Getaway Vehicle is completed first)</a></span></dd></div>
+<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../story/the-bureau-raid.html">The Bureau Raid</a></span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval"><span class="dd-code"><code>agency_prep1</code><button type="button" class="vcopy" data-copy="agency_prep1" data-done="Skopiowano" aria-label="Kopiuj agency_prep1" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/agency_prep1.c">.c</a> <span class="muted">(M_TheAgencyHeistPrep1)</span></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Cele złotego medalu
 
-- **What is your Emergency?**: Call 911 to contact the fire department.
-- **Not a Scratch**: Deliver the Fire Truck with no damage.
+- **What is your Emergency?**: Dial 911 for the fire department.
+- **Not a Scratch**: The Fire Truck handed over without a scratch.
 
 
-<small>Źródła: GTA Wiki ([Fire Truck (mission)](https://gta.fandom.com/wiki/Fire_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Fire Truck (mission)](https://gta.fandom.com/wiki/Fire_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>

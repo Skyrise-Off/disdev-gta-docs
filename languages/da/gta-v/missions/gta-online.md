@@ -398,4 +398,4 @@ generated: true
 
 Belønningerne er wikiens højeste værdier; de ændrer sig med opdateringer og bonusuger.
 
-Kilder: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Set den 2026-12-12.
+Kilder: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Set den 2026-12-13.

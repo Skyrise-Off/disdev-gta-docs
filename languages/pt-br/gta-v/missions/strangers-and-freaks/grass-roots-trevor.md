@@ -23,7 +23,7 @@ generated: true
 <div><dt>Passada por</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Desconhecido</span></dd></div>
-<div><dt>Desbloqueada por</dt><dd><span class="vval">After Three's Company</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/threes-company.html">Three's Company</a></span></dd></div>
 <div><dt>Desbloqueia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Conquista</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 O wiki não lista objetivos de medalha de ouro.
 
 
-<small>Fontes: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Trevor)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Trevor)). Consultado em 2026-12-13.</small>

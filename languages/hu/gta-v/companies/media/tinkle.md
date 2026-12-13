@@ -40,4 +40,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Tinkle Watersport Phone
 
 
-<small>Források: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Megtekintve: 2026-12-13.</small>

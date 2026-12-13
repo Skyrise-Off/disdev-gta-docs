@@ -35,4 +35,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Eris (HD Universe)](https://gta.fandom.com/wiki/Eris_%28HD_Universe%29)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Eris (HD Universe)](https://gta.fandom.com/wiki/Eris_%28HD_Universe%29)). Megtekintve: 2026-12-13.</small>

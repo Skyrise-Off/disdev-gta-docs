@@ -44,4 +44,4 @@ Alla uppdrag i GTA V: storyuppdragen (en sida var), sidouppdragen, Strangers and
 
 Kupper har en egen sektion: [Kupper](../heists/index.md). Deras storyuppdrag länkar dit.
 
-Källor: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Hämtad 2026-12-12.
+Källor: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Hämtad 2026-12-13.

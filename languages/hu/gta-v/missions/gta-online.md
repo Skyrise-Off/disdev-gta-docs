@@ -398,4 +398,4 @@ generated: true
 
 A jutalmak a wiki legnagyobb értékei; frissítésekkel és bónuszhetekkel változnak.
 
-Források: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Megtekintve: 2026-12-12.
+Források: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Megtekintve: 2026-12-13.

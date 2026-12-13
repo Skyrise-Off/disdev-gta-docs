@@ -38,4 +38,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Merchandise
 
 
-<small>Zdroje: GTA Wiki ([Hawaiian Snow](https://gta.fandom.com/wiki/Hawaiian_Snow)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Hawaiian Snow](https://gta.fandom.com/wiki/Hawaiian_Snow)). Navštíveno 2026-12-13.</small>

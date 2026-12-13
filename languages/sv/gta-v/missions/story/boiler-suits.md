@@ -22,9 +22,9 @@ generated: true
 <div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Ammu-Nation, Strawberry</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Ammu-Nation, Strawberry</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/blitz-play-intro.html">Blitz Play Intro</a></span></dd></div>
-<div><dt>Låser upp</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play (if Trash Truck, Tow Truck, Masks, Getaway Vehicle, The Hotel Assassination ,Did Somebody Say Yoga?, Hood Safari and The Merryweather Heist are completed first)</a></span></dd></div>
+<div><dt>Låser upp</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a></span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval"><span class="dd-code"><code>fbi4_prep5</code><button type="button" class="vcopy" data-copy="fbi4_prep5" data-done="Kopierat" aria-label="Kopiera fbi4_prep5" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/fbi4_prep5.c">.c</a> <span class="muted">(M_BS)</span></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Quick Shopper**: Purchase all outfits within 30 seconds.
-- **United Colors**: Purchase a different color for each character.
+- **Quick Shopper**: All outfits bought in under 30 s.
+- **United Colors**: Each character gets a different colour.
 
 
-<small>Källor: GTA Wiki ([Boiler Suits](https://gta.fandom.com/wiki/Boiler_Suits)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Boiler Suits](https://gta.fandom.com/wiki/Boiler_Suits)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>

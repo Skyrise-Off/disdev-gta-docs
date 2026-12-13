@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Car care products
 
 
-<small>Kaynaklar: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Erişim tarihi: 2026-12-13.</small>

@@ -36,4 +36,4 @@ generated: true
 A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([Far Out](https://gta.fandom.com/wiki/Far_Out)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Far Out](https://gta.fandom.com/wiki/Far_Out)). Megtekintve: 2026-12-13.</small>

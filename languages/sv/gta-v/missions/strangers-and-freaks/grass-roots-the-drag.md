@@ -22,8 +22,8 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">Okänt</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval">Rogers Salvage and Scrap , Alta Street, La Puerta</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">La Puerta, Alta Street: Rogers Salvage and Scrap</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Drag)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Drag)). Hämtad 2026-12-13.</small>

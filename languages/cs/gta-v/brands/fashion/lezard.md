@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Merchandise
 
 
-<small>Zdroje: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Navštíveno 2026-12-13.</small>

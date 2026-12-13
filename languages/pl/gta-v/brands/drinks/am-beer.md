@@ -37,4 +37,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 - Products
 
 
-<small>Źródła: GTA Wiki ([A.M. Beer](https://gta.fandom.com/wiki/A.M._Beer)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([A.M. Beer](https://gta.fandom.com/wiki/A.M._Beer)). Sprawdzono 2026-12-13.</small>

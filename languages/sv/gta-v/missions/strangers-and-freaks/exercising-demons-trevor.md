@@ -22,8 +22,8 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Mary-Ann Quinn</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Pacific Bluffs (Michael) *North of Paleto Bay (Franklin) *Behind the Vinewood Sign (Trevor)</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/complications.html">Complications (Michael)</a>, <a href="../story/predator.html">Predator (Franklin)</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family (Trevor)</a></span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Pacific Bluffs, North of Paleto Bay, Behind the Vinewood Sign</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, <a href="../story/predator.html">Predator</a>, <a href="../story/reuniting-the-family.html">Reuniting the Family</a></span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Exercising Demons](https://gta.fandom.com/wiki/Exercising_Demons#Trevor)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Exercising Demons](https://gta.fandom.com/wiki/Exercising_Demons#Trevor)). Hämtad 2026-12-13.</small>

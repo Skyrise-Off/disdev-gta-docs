@@ -22,9 +22,9 @@ generated: true
 <div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Franklin's House, Strawberry (start and end) *Rogers Salvage &amp; Scrap, La Puerta</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/chop.html">Chop</a>, <a href="../story/father-son.html">Father/Son (if Chop is completed before Father/Son)</a>, <a href="../story/friend-request.html">Friend Request (if Chop is completed after Father/Son)</a></span></dd></div>
-<div><dt>Låser upp</dt><dd><span class="vval"><a href="../story/hood-safari.html">Hood Safari (if Three's Company is completed first)</a></span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Franklin's House, Strawberry, Rogers Salvage &amp; Scrap, La Puerta</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/chop.html">Chop</a>, <a href="../story/father-son.html">Father/Son</a>, <a href="../story/friend-request.html">Friend Request</a></span></dd></div>
+<div><dt>Låser upp</dt><dd><span class="vval"><a href="../story/hood-safari.html">Hood Safari</a></span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval"><span class="dd-code"><code>lamar1</code><button type="button" class="vcopy" data-copy="lamar1" data-done="Kopierat" aria-label="Kopiera lamar1" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/lamar1.c">.c</a> <span class="muted">(M_TheLongStretch)</span></span></dd></div>
@@ -33,13 +33,13 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Accuracy**: Finish with a shooting accuracy of at least 60%.
-- **Headshots**: Kill 10 enemies with a headshot.
-- **Unmarked**: Complete with minimal damage to health and armor.
-- **Mission Time**: Complete within 10:30.
+- **Accuracy**: Shooting accuracy: 60% or better.
+- **Headshots**: 10 headshot kills.
+- **Unmarked**: Lose little health and armour.
+- **Mission Time**: Under 10:30 in total.
 
 ## Upplåst innehåll
 
-- Lamar Davis and Stretch as Director Mode characters.
+- Director Mode: Lamar Davis and Stretch
 
-<small>Källor: GTA Wiki ([The Long Stretch](https://gta.fandom.com/wiki/The_Long_Stretch)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([The Long Stretch](https://gta.fandom.com/wiki/The_Long_Stretch)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>

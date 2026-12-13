@@ -23,7 +23,7 @@ generated: true
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Nigel</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Red Desert Avenue, Del Perro</span></dd></div>
-<div><dt>Låses op af</dt><dd><span class="vval">The Vinewood Souvenirs mission for Kerry, Mark, Tyler and Willie</span></dd></div>
+<div><dt>Låses op af</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-tyler.html">Vinewood Souvenirs - Tyler</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-kerry.html">Vinewood Souvenirs - Kerry</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-mark.html">Vinewood Souvenirs - Mark</a></span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-the-last-act.html">Vinewood Souvenirs - The Last Act</a></span></dd></div>
 <div><dt>Belønning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
@@ -33,9 +33,9 @@ generated: true
 
 ## Guldmedaljemål
 
-- **Stalker**: Stay close to Di Napoli.
-- **Accident and Emergency**: Avoid hitting anyone inside the hospital.
-- **Not a Scratch**: Complete with minimal damage to Nigel's car.
+- **Stalker**: Keep near Di Napoli.
+- **Accident and Emergency**: Hit nobody inside the hospital.
+- **Not a Scratch**: Nigel's car kept almost intact.
 
 
-<small>Kilder: GTA Wiki ([Vinewood Souvenirs - Al Di Napoli](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Al_Di_Napoli)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Vinewood Souvenirs - Al Di Napoli](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Al_Di_Napoli)). Set den 2026-12-13.</small>

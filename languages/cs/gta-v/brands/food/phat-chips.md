@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Various flavors
 
 
-<small>Zdroje: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Navštíveno 2026-12-13.</small>

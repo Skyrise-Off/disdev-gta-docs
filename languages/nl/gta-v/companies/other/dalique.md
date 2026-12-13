@@ -37,4 +37,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 - Designer fashion
 
 
-<small>Bronnen: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Geraadpleegd op 2026-12-13.</small>

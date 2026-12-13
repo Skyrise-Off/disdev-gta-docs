@@ -34,4 +34,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 
-<small>Kilder: GTA Wiki ([Augury Insurance](https://gta.fandom.com/wiki/Augury_Insurance)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Augury Insurance](https://gta.fandom.com/wiki/Augury_Insurance)). Set den 2026-12-13.</small>

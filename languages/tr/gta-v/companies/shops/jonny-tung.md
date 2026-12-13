@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Shoes
 
 
-<small>Kaynaklar: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Erişim tarihi: 2026-12-13.</small>

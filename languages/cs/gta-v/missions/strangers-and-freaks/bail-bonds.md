@@ -36,4 +36,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Navštíveno 2026-12-13.</small>

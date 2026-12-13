@@ -37,4 +37,4 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 - Celltowa Cellphone
 
 
-<small>Fuentes: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Consultado el 2026-12-13.</small>

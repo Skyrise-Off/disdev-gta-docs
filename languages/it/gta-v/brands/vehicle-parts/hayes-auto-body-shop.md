@@ -35,4 +35,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Hayes Auto Body Shop](https://gta.fandom.com/wiki/Hayes_Auto_Body_Shop)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Hayes Auto Body Shop](https://gta.fandom.com/wiki/Hayes_Auto_Body_Shop)). Consultato il 2026-12-13.</small>

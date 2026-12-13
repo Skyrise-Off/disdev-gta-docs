@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Merchandise
 
 
-<small>Zdroje: GTA Wiki ([MyMy](https://gta.fandom.com/wiki/MyMy)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([MyMy](https://gta.fandom.com/wiki/MyMy)). Navštíveno 2026-12-13.</small>

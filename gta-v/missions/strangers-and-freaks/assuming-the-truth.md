@@ -22,7 +22,7 @@ generated: true
 <div><dt>Given by</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Characters</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Location</dt><dd><span class="vval">Grapeseed</span></dd></div>
-<div><dt>Unlocked by</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
+<div><dt>Unlocked by</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a>, $5,000 given to the Epsilon Program</span></dd></div>
 <div><dt>Unlocks</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a></span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Assuming the Truth](https://gta.fandom.com/wiki/Assuming_the_Truth)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Assuming the Truth](https://gta.fandom.com/wiki/Assuming_the_Truth)). Consulted on 2026-12-13.</small>

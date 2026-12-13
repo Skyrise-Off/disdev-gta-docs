@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Designer fashion
 
 
-<small>Kaynaklar: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Erişim tarihi: 2026-12-13.</small>

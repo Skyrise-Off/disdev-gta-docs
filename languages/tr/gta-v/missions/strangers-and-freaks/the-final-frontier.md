@@ -23,7 +23,7 @@ generated: true
 <div><dt>Görevi veren</dt><dd><span class="vval">Omega</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">RON Alternates Wind Farm</span></dd></div>
-<div><dt>Açan görev</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, Collecting all the 50 Spaceship Parts</span></dd></div>
+<div><dt>Açan görev</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, all 50 spaceship parts found</span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">Space Docker</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">Achievement From Beyond the Stars</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Erişim tarihi: 2026-12-13.</small>

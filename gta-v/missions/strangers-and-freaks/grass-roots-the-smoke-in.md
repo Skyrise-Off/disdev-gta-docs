@@ -22,7 +22,7 @@ generated: true
 <div><dt>Given by</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Characters</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
 <div><dt>Location</dt><dd><span class="vval">Unknown</span></dd></div>
-<div><dt>Unlocked by</dt><dd><span class="vval">After Grass Roots - The Pickup and Grass Roots - The Drag</span></dd></div>
+<div><dt>Unlocked by</dt><dd><span class="vval"><a href="../strangers-and-freaks/grass-roots-the-pickup.html">Grass Roots - The Pickup</a>, <a href="../strangers-and-freaks/grass-roots-the-drag.html">Grass Roots - The Drag</a></span></dd></div>
 <div><dt>Unlocks</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Smoke-In)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Grass_Roots_-_The_Smoke-In)). Consulted on 2026-12-13.</small>

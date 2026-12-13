@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([Evil](https://gta.fandom.com/wiki/Evil)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Evil](https://gta.fandom.com/wiki/Evil)). Erişim tarihi: 2026-12-13.</small>

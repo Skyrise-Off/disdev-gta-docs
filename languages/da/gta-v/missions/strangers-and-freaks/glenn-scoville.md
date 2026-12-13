@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Glenn Scoville](https://gta.fandom.com/wiki/Glenn_Scoville)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Glenn Scoville](https://gta.fandom.com/wiki/Glenn_Scoville)). Set den 2026-12-13.</small>

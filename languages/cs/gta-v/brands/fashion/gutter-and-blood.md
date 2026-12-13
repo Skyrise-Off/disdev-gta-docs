@@ -36,4 +36,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Gutter &amp; Blood](https://gta.fandom.com/wiki/Gutter_&_Blood)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Gutter &amp; Blood](https://gta.fandom.com/wiki/Gutter_&_Blood)). Navštíveno 2026-12-13.</small>

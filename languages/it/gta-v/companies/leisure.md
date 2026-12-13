@@ -54,4 +54,4 @@ generated: true
 <div class="vcard" id="yucca-motel"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/9a/YuccaSign-GTAV.jpeg/revision/latest?cb=20150215073056" alt="Yucca Motel" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Yucca Motel">Yucca Motel</span><span class="vsub vsub--none" title="Motel">Motel</span><dl class="vfields"><div><dt>Tipo</dt><dd title="Motel"><span class="vval">Motel</span></dd></div><div><dt>Giochi</dt><dd title="GTA V, GTA Online"><span class="vval">GTA V, GTA Online</span></dd></div><div><dt>Luoghi</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
 </div>
 
-Fonte: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sul GTA Wiki e le categorie di tipo di ogni pagina, lette tramite l’API MediaWiki. Consultato il 2026-12-12.
+Fonte: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sul GTA Wiki e le categorie di tipo di ogni pagina, lette tramite l’API MediaWiki. Consultato il 2026-12-13.

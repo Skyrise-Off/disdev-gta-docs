@@ -37,4 +37,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Beverages
 
 
-<small>Fontes: GTA Wiki ([Sprunk (HD Universe)](https://gta.fandom.com/wiki/Sprunk_%28HD_Universe%29)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Sprunk (HD Universe)](https://gta.fandom.com/wiki/Sprunk_%28HD_Universe%29)). Consultado em 2026-12-13.</small>

@@ -127,4 +127,4 @@ RequestIpl('trevorstrailertrash')
 
 {% include cards.html items=page.cards size="small" %}
 
-Källor: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); uppdateringsnamn matchade via fordonens DLC-paket; natives: [FiveM native reference](https://docs.fivem.net/natives/).
+Källor: [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717); uppdateringsnamn matchade via fordonens DLC-paket; natives: [FiveM native reference](https://docs.fivem.net/natives/). Hämtad 2026-12-13.

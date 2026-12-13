@@ -35,4 +35,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Derriere](https://gta.fandom.com/wiki/Derriere)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Derriere](https://gta.fandom.com/wiki/Derriere)). Megtekintve: 2026-12-13.</small>

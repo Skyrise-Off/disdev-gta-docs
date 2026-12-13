@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Post OP](https://gta.fandom.com/wiki/Post_OP)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Post OP](https://gta.fandom.com/wiki/Post_OP)). Megtekintve: 2026-12-13.</small>

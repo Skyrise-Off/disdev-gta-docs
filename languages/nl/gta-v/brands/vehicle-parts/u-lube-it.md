@@ -37,4 +37,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 - Car care products
 
 
-<small>Bronnen: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Geraadpleegd op 2026-12-13.</small>

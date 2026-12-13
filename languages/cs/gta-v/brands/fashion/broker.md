@@ -35,4 +35,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Broker (brand)](https://gta.fandom.com/wiki/Broker_%28brand%29)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Broker (brand)](https://gta.fandom.com/wiki/Broker_%28brand%29)). Navštíveno 2026-12-13.</small>

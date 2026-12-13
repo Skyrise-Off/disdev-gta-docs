@@ -35,4 +35,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([White Widow](https://gta.fandom.com/wiki/White_Widow)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([White Widow](https://gta.fandom.com/wiki/White_Widow)). Navštíveno 2026-12-13.</small>

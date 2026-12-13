@@ -33,8 +33,8 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- **Mariachi My Ride**: Steal the band's Tornado after stunning them
-- **Stop the Music**: Stop the band within 40 seconds
+- **Mariachi My Ride**: Stun the band, then take their Tornado.
+- **Stop the Music**: Band stopped in under 40 s.
 
 
-<small>Kaynaklar: GTA Wiki ([The Civil Border Patrol](https://gta.fandom.com/wiki/The_Civil_Border_Patrol)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([The Civil Border Patrol](https://gta.fandom.com/wiki/The_Civil_Border_Patrol)). Erişim tarihi: 2026-12-13.</small>

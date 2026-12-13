@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Los Santos Transit](https://gta.fandom.com/wiki/Los_Santos_Transit)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Los Santos Transit](https://gta.fandom.com/wiki/Los_Santos_Transit)). Navštíveno 2026-12-13.</small>

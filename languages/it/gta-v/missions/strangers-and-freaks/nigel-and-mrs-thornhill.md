@@ -25,7 +25,7 @@ generated: true
 <div><dt>Luogo</dt><dd><span class="vval">North Sheldon Avenue, Vinewood Hills</span></dd></div>
 <div><dt>Sbloccata da</dt><dd><span class="vval"><a href="../story/friends-reunited.html">Friends Reunited</a></span></dd></div>
 <div><dt>Sblocca</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-willie.html">Vinewood Souvenirs - Willie</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-tyler.html">Vinewood Souvenirs - Tyler</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-kerry.html">Vinewood Souvenirs - Kerry</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-mark.html">Vinewood Souvenirs - Mark</a></span></dd></div>
-<div><dt>Ricompensa</dt><dd><span class="vval">Mrs. Thornhill as a Director Mode character.</span></dd></div>
+<div><dt>Ricompensa</dt><dd><span class="vval">Director Mode: Mrs. Thornhill</span></dd></div>
 <div><dt>Obiettivo</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Script di gioco</dt><dd><span class="vval">script di questo personaggio: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
 </dl>
@@ -36,4 +36,4 @@ generated: true
 Il wiki non elenca obiettivi della medaglia d’oro.
 
 
-<small>Fonti: GTA Wiki ([Vinewood Souvenirs - Nigel and Mrs. Thornhill](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Nigel_and_Mrs._Thornhill)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Vinewood Souvenirs - Nigel and Mrs. Thornhill](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Nigel_and_Mrs._Thornhill)). Consultato il 2026-12-13.</small>

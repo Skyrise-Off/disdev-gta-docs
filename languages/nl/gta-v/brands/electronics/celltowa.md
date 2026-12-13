@@ -37,4 +37,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 - Celltowa Cellphone
 
 
-<small>Bronnen: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Celltowa](https://gta.fandom.com/wiki/Celltowa)). Geraadpleegd op 2026-12-13.</small>

@@ -1,7 +1,7 @@
 // Missions: GTA V story missions (one page each, grouped by part), side missions, Strangers and Freaks
 // (one page each, grouped by character) and the GTA Online contact missions (tables by contact).
 // Facts: tools/build/data/missions.json (GTA Wiki infoboxes and lists; script names checked in the decompiled game scripts).
-const { missions, wikiUrl, esc, ART } = require('../lib/data.js');
+const { missions, wikiUrl, esc, ART, DATE_2 } = require('../lib/data.js');
 const { row, codeRow, copyBtn, picture, cardName } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 
@@ -23,12 +23,13 @@ const PART_ORDER = [...new Set(story.map(m => m.part))];
 module.exports = function buildMissions(lang, s) {
   const { S, L, T, t } = s;
   const M = S.mx, X = S.titles;
-  const src = sourcesLine(t);
+  const src = sourcesLine(t, DATE_2);
   const dash = '—';
   // link from a page in gta-v/missions/<dir>/ (depth 1) or gta-v/missions/ (depth 0) to a mission page
   const href = (m, depth) => `${depth ? '../' : ''}${m.dir}/${m.slug}.html`;
   // "Repossession" -> link when we have the mission, plain text otherwise
   const mlink = (name, depth) => { const m = byName[name.replace(/\s*\(.*\)$/, '').toLowerCase()]; return m ? `<a href="${href(m, depth)}">${esc(name)}</a>` : esc(name); };
+  const unlockText = m => [...(m.unlockedBy || []), ...(m.unlockCond || [])].join(', ') || M.unknown;
   const join = (a, f = esc) => a && a.length ? a.map(f).join(', ') : dash;
   const scriptRow = m => m.scripts && m.scripts.length ? codeRow(M.script, m.scripts.find(x => x.id) ? m.scripts.find(x => x.id).file : m.scripts[0].file, L) : row(M.script, M.unknown);
   const card = (m, depth, sub, rows) => `<div class="vcard vcard--heist" id="${m.slug}">${picture(m.image, m.name, t.words.noImage, 'cover')}<div class="vbody">${cardName(m.name, href(m, depth))}<span class="vsub vsub--none" title="${esc(sub)}">${esc(sub)}</span><dl class="vfields vfields--wide">${rows.join('')}</dl></div></div>`;
@@ -42,7 +43,7 @@ module.exports = function buildMissions(lang, s) {
   const sfCard = m => card(m, 0, m.strand, [
     row(M.characters, join(m.characters), (m.characters || []).join(', ')),
     row(M.location, esc(m.location || M.unknown), m.location || ''),
-    row(M.unlock, esc(m.unlock || M.unknown), m.unlock || ''),
+    row(M.unlock, esc(unlockText(m)), unlockText(m)),
     row(M.goldCount, String((m.gold || []).length)),
   ]);
   const grid = cards => `<div class="vgrid">\n${cards.join('\n')}\n</div>`;
@@ -138,7 +139,7 @@ ${M.sources}: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_M
       [M.giver, esc(m.giver || (m.kind === 'strangers' ? m.strand : M.noGiver))],
       [M.characters, join(m.characters)],
       [M.location, esc(m.location || M.unknown)],
-      [M.unlockedBy, m.unlockedBy && m.unlockedBy.length ? m.unlockedBy.map(x => mlink(x, 1)).join(', ') : esc(m.unlock || dash)],
+      [M.unlockedBy, [...(m.unlockedBy || []).map(x => mlink(x, 1)), ...(m.unlockCond || []).map(esc)].join(', ') || dash],
       [M.unlocks, m.unlocks && m.unlocks.length ? m.unlocks.map(x => mlink(x, 1)).join(', ') : dash],
       [M.reward, join(m.reward)],
       [M.achievement, join(m.achievement)],

@@ -24,7 +24,7 @@ generated: true
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">West Vinewood</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/exercising-the-truth.html">Exercising the Truth</a></span></dd></div>
-<div><dt>Låser upp</dt><dd><span class="vval">Epsilon Tract collection challenge</span></dd></div>
+<div><dt>Låser upp</dt><dd><span class="vval">Epsilon Tracts</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">$2,100,000 (options 3 &amp; 4)</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">Kifflom! (30/)</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval">den här karaktärens skript: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Cult Intervention**: Kill all Epsilon security.
-- **Show me the Money**: Steal the Epsilon money and escape.
+- **Cult Intervention**: Every Epsilon guard killed.
+- **Show me the Money**: Take the Epsilon money and get away.
 
 
-<small>Källor: GTA Wiki ([Unknowing the Truth](https://gta.fandom.com/wiki/Unknowing_the_Truth)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Unknowing the Truth](https://gta.fandom.com/wiki/Unknowing_the_Truth)). Hämtad 2026-12-13.</small>

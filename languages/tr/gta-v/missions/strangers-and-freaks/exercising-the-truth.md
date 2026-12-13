@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([Exercising the Truth](https://gta.fandom.com/wiki/Exercising_the_Truth)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Exercising the Truth](https://gta.fandom.com/wiki/Exercising_the_Truth)). Erişim tarihi: 2026-12-13.</small>

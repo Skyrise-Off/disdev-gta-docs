@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Exercising the Truth](https://gta.fandom.com/wiki/Exercising_the_Truth)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Exercising the Truth](https://gta.fandom.com/wiki/Exercising_the_Truth)). Set den 2026-12-13.</small>

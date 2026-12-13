@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Universal Uniform](https://gta.fandom.com/wiki/Universal_Uniform)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Universal Uniform](https://gta.fandom.com/wiki/Universal_Uniform)). Erişim tarihi: 2026-12-13.</small>

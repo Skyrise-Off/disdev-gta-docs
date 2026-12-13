@@ -38,4 +38,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 - Whiz High Speed Phone
 
 
-<small>Bronnen: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Geraadpleegd op 2026-12-13.</small>

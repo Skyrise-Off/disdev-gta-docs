@@ -38,4 +38,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Whiz High Speed Phone
 
 
-<small>Zdroje: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Navštíveno 2026-12-13.</small>

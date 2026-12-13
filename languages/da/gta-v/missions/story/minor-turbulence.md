@@ -22,10 +22,10 @@ generated: true
 <div><dt>Del</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Sted</dt><dd><span class="vval">*De Santa Residence, Rockford Hills *Trevor's Trailer, Zancudo Avenue, Sandy Shores *McKenzie Field, Grapeseed *Merryweather Cargo Plane, above Senora Freeway *East of Los Santos International Airport *High above the Alamo Sea *Sandy Shores</span></dd></div>
+<div><dt>Sted</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Trevor's Trailer, Zancudo Avenue, Sandy Shores, McKenzie Field, Grapeseed, Merryweather Cargo Plane, above Senora Freeway, East of Los Santos International Airport, High above the Alamo Sea, Sandy Shores</span></dd></div>
 <div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/caida-libre.html">Caida Libre</a></span></dd></div>
-<div><dt>Låser op</dt><dd><span class="vval"><a href="../story/paleto-score-setup.html">Paleto Score Setup</a>, <a href="../strangers-and-freaks/the-civil-border-patrol.html">The Civil Border Patrol</a>, <a href="../strangers-and-freaks/risk-assessment.html">Risk Assessment</a>, <a href="../side/fucked-up.html">Fucked Up</a>, <a href="../side/the-construction-assassination.html">The Construction Assassination (if The Bus Assassination is completed first)</a></span></dd></div>
-<div><dt>Belønning</dt><dd><span class="vval">Parachute available at Ammu-Nation, Homing Launcher available at Ammu-Nation ( ), Railgun at Ammu-Nation, Ability to play as Michael and Trevor again</span></dd></div>
+<div><dt>Låser op</dt><dd><span class="vval"><a href="../story/paleto-score-setup.html">Paleto Score Setup</a>, <a href="../strangers-and-freaks/the-civil-border-patrol.html">The Civil Border Patrol</a>, <a href="../strangers-and-freaks/risk-assessment.html">Risk Assessment</a>, <a href="../side/fucked-up.html">Fucked Up</a>, <a href="../side/the-construction-assassination.html">The Construction Assassination</a></span></dd></div>
+<div><dt>Belønning</dt><dd><span class="vval">Ammu-Nation: Parachute, Ammu-Nation ( ): Homing Launcher, Railgun at Ammu-Nation, Michael and Trevor playable again</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spilscripts</dt><dd><span class="vval"><span class="dd-code"><code>exile1</code><button type="button" class="vcopy" data-copy="exile1" data-done="Kopieret" aria-label="Kopiér exile1" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/exile1.c">.c</a> <span class="muted">(M_EX1)</span></span></dd></div>
 </dl>
@@ -33,8 +33,8 @@ generated: true
 
 ## Guldmedaljemål
 
-- **Accuracy**: Finish with a shooting accuracy of at least 80%.
-- **Four Wheel Flier**: Exit the cargo plane in the Mesa.
+- **Accuracy**: Shooting accuracy: 80% or better.
+- **Four Wheel Flier**: Leave the cargo plane driving the Mesa.
 
 
-<small>Kilder: GTA Wiki ([Minor Turbulence](https://gta.fandom.com/wiki/Minor_Turbulence)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Minor Turbulence](https://gta.fandom.com/wiki/Minor_Turbulence)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>

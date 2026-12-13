@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Bilkinton Research](https://gta.fandom.com/wiki/Bilkinton_Research)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Bilkinton Research](https://gta.fandom.com/wiki/Bilkinton_Research)). Navštíveno 2026-12-13.</small>

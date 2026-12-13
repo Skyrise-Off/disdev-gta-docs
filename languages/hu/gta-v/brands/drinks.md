@@ -53,4 +53,4 @@ generated: true
 <div class="vcard" id="vinewood"><span class="vpic vnopic">Nincs logó</span><div class="vbody"><a class="vname" href="drinks/vinewood.html" title="Vinewood">Vinewood</a><span class="vsub vsub--none" title="ALCOHOL">ALCOHOL</span><dl class="vfields"><div><dt>Típus</dt><dd title="ALCOHOL"><span class="vval">ALCOHOL</span></dd></div><div><dt>Játékok</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Helyszínek</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
 </div>
 
-Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája, a márkakategóriákkal (Fashion brands, Alcohol brands…) összevetve, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-12.
+Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája, a márkakategóriákkal (Fashion brands, Alcohol brands…) összevetve, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-13.

@@ -4,6 +4,7 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..', '..');
 const DATA = p => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', p), 'utf8'));
 const DATE = '2026-12-12'; // date the sources were consulted
+const DATE_2 = '2026-12-13'; // missions, companies, product brands and IPLs (second data pass)
 const LANGS = [...fs.readFileSync(path.join(ROOT, '_config.yml'), 'utf8').matchAll(/^\s+- code: ([\w-]+)/gm)].map(m => m[1]);
 
 const vehicles = DATA('vehicles.json');
@@ -62,4 +63,4 @@ for (const m of makers) for (const t of m.wikiWeapons) makerOf[t.replace(/ \(HD 
 const weaponCat = w => WEAPON_CATS.find(c => c[1].includes(w.group));
 for (const w of weapons) if (!weaponCat(w)) throw new Error('no category for weapon group ' + w.group);
 
-module.exports = { ROOT, DATA, DATE, LANGS, vehicles, CARDS, COMPONENTS, brands, others, weapons, makers, zones, interiors, peds, missions, companies, productBrands, ipls, dlcPacks, LINKS, FIVEM_PED, CLASSES, CLASS_SLUG, CLASS_PIC, KIND, KIND_ORDER, WEAPON_CATS, FIVEM_VEHICLE, GTAV_LOGO, ART, wikiUrl, fileUrl, esc, dlcLabel, brandByMake, bySpawn, byName, makerOf, weaponCat };
+module.exports = { ROOT, DATA, DATE, DATE_2, LANGS, vehicles, CARDS, COMPONENTS, brands, others, weapons, makers, zones, interiors, peds, missions, companies, productBrands, ipls, dlcPacks, LINKS, FIVEM_PED, CLASSES, CLASS_SLUG, CLASS_PIC, KIND, KIND_ORDER, WEAPON_CATS, FIVEM_VEHICLE, GTAV_LOGO, ART, wikiUrl, fileUrl, esc, dlcLabel, brandByMake, bySpawn, byName, makerOf, weaponCat };

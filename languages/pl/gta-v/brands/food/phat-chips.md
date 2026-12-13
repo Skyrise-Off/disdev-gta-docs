@@ -37,4 +37,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 - Various flavors
 
 
-<small>Źródła: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Sprawdzono 2026-12-13.</small>

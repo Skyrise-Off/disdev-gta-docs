@@ -24,7 +24,7 @@ generated: true
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
 <div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
-<div><dt>Låser op</dt><dd><span class="vval">Stingers and Gauntlet (subtle approach), Getaway Vehicle, Driller and Sidetracked (obvious approach)</span></dd></div>
+<div><dt>Låser op</dt><dd><span class="vval"><a href="../story/stingers.html">Stingers</a>, <a href="../story/gauntlet.html">Gauntlet</a>, Getaway Vehicle, <a href="../story/driller.html">Driller</a>, <a href="../story/sidetracked.html">Sidetracked</a></span></dd></div>
 <div><dt>Belønning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spilscripts</dt><dd><span class="vval">Ukendt</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Set den 2026-12-13.</small>

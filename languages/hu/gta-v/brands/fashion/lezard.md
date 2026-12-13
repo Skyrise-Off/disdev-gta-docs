@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Merchandise
 
 
-<small>Források: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Megtekintve: 2026-12-13.</small>

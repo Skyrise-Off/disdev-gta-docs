@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Curtis Weaver](https://gta.fandom.com/wiki/Curtis_Weaver)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Curtis Weaver](https://gta.fandom.com/wiki/Curtis_Weaver)). Sprawdzono 2026-12-13.</small>

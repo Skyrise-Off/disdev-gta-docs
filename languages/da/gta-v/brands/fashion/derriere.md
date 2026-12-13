@@ -35,4 +35,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 
-<small>Kilder: GTA Wiki ([Derriere](https://gta.fandom.com/wiki/Derriere)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Derriere](https://gta.fandom.com/wiki/Derriere)). Set den 2026-12-13.</small>

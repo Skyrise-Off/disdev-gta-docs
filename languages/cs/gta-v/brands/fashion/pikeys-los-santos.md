@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Pikeys Los Santos](https://gta.fandom.com/wiki/Pikeys_Los_Santos)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Pikeys Los Santos](https://gta.fandom.com/wiki/Pikeys_Los_Santos)). Navštíveno 2026-12-13.</small>

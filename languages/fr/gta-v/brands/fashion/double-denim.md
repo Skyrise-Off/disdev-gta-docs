@@ -35,4 +35,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 
-<small>Sources: GTA Wiki ([Double Denim](https://gta.fandom.com/wiki/Double_Denim)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Double Denim](https://gta.fandom.com/wiki/Double_Denim)). Consulté le 2026-12-13.</small>

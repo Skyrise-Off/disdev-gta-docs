@@ -24,7 +24,7 @@ generated: true
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">West Vinewood</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/pulling-favors.html">Pulling Favors</a></span></dd></div>
-<div><dt>Låser upp</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-the-sex-tape.html">Paparazzo - The Sex Tape</a>, Wildlife Photography Challenge (enhanced version only)</span></dd></div>
+<div><dt>Låser upp</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-the-sex-tape.html">Paparazzo - The Sex Tape</a>, Wildlife Photography Challenge</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">PCJ 600</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval">den här karaktärens skript: <code>paparazzo1</code>, <code>paparazzo2</code>, <code>paparazzo3</code>, <code>paparazzo3a</code>, <code>paparazzo3b</code>, <code>paparazzo4</code>, <code>launcher_paparazzo</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Guldmedaljmål
 
-- Smack Down: Ensure Beverly takes out his rival on the 1st attempt.
-- Picture Perfect: Help Beverly snap and inspect 3 photographs.
+- **Smack Down**: Beverly gets his rival on the first try.
+- **Picture Perfect**: Help Beverly take and check 3 photos.
 
 
-<small>Källor: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Hämtad 2026-12-13.</small>

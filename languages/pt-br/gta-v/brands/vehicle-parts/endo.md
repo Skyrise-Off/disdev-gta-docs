@@ -37,4 +37,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Wheels
 
 
-<small>Fontes: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Consultado em 2026-12-13.</small>

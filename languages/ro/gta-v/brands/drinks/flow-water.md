@@ -37,4 +37,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 - Flavors
 
 
-<small>Surse: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Consultat la 2026-12-13.</small>

@@ -36,4 +36,4 @@ generated: true
 Wiki-ul nu listează obiective pentru medalia de aur.
 
 
-<small>Surse: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Consultat la 2026-12-13.</small>

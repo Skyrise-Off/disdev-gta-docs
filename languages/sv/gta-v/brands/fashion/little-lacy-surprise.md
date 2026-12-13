@@ -32,4 +32,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 
-<small>Källor: GTA Wiki ([Little Lacy Surprise](https://gta.fandom.com/wiki/Little_Lacy_Surprise)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Little Lacy Surprise](https://gta.fandom.com/wiki/Little_Lacy_Surprise)). Hämtad 2026-12-13.</small>

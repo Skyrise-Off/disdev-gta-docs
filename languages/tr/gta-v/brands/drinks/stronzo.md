@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Stronzo](https://gta.fandom.com/wiki/Stronzo)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Stronzo](https://gta.fandom.com/wiki/Stronzo)). Erişim tarihi: 2026-12-13.</small>

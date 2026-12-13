@@ -22,7 +22,7 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*Liquor Ace, Sandy Shores *Paleto Boulevard, Paleto Bay *Blaine County Savings Bank, Paleto Bay *Cluckin' Bell factory, Paleto Bay *Marina Drive, Sandy Shores</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay, Cluckin' Bell factory, Paleto Bay, Marina Drive, Sandy Shores</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/predator.html">Predator</a>, <a href="../story/military-hardware.html">Military Hardware</a></span></dd></div>
 <div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/derailed.html">Derailed</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">$464,395</span></dd></div>
@@ -35,10 +35,10 @@ Esta misión es un golpe: [The Paleto Score](../../heists/the-paleto-score.md).
 
 ## Objetivos de medalla de oro
 
-- **Let it Rain**: Fire over 4000 bullets.
-- **Accuracy**: Finish with a shooting accuracy of at least 50%.
-- **Mission Time**: Complete within 16:00.
-- **Collateral Damage**: Cause $1,000,000 damage in Paleto Bay.
+- **Let it Rain**: More than 4,000 rounds fired.
+- **Accuracy**: Shooting accuracy: 50% or better.
+- **Mission Time**: Under 16:00 in total.
+- **Collateral Damage**: $1,000,000 of damage in Paleto Bay.
 
 
-<small>Fuentes: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

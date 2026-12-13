@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Chaos](https://gta.fandom.com/wiki/Chaos)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Chaos](https://gta.fandom.com/wiki/Chaos)). Set den 2026-12-13.</small>

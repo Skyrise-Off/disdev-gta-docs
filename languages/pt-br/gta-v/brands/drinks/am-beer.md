@@ -37,4 +37,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Products
 
 
-<small>Fontes: GTA Wiki ([A.M. Beer](https://gta.fandom.com/wiki/A.M._Beer)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([A.M. Beer](https://gta.fandom.com/wiki/A.M._Beer)). Consultado em 2026-12-13.</small>

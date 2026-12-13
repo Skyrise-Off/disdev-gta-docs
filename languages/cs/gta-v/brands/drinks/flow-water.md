@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Flavors
 
 
-<small>Zdroje: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Navštíveno 2026-12-13.</small>

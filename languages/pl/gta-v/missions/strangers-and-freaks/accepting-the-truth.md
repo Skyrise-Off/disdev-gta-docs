@@ -23,7 +23,7 @@ generated: true
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Vinewood</span></dd></div>
-<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../strangers-and-freaks/seeking-the-truth.html">Seeking the Truth</a></span></dd></div>
+<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../strangers-and-freaks/seeking-the-truth.html">Seeking the Truth</a>, $500 given to the Epsilon Program</span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../strangers-and-freaks/assuming-the-truth.html">Assuming the Truth</a></span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Accepting the Truth](https://gta.fandom.com/wiki/Accepting_the_Truth)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Accepting the Truth](https://gta.fandom.com/wiki/Accepting_the_Truth)). Sprawdzono 2026-12-13.</small>

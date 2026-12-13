@@ -36,4 +36,4 @@ generated: true
 Aucun objectif de médaille d’or listé par le wiki.
 
 
-<small>Sources: GTA Wiki ([Chaos](https://gta.fandom.com/wiki/Chaos)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Chaos](https://gta.fandom.com/wiki/Chaos)). Consulté le 2026-12-13.</small>

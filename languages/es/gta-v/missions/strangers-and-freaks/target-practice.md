@@ -33,9 +33,9 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **2 for 1**: Kill 2 coyotes with one shot.
-- **Pop! Pop!**: Shoot all 3 tires with an accuracy of at least 75%.
-- **Bad Signal**: Shoot all 3 satellite dishes without missing.
+- **2 for 1**: Two coyotes killed with one bullet.
+- **Pop! Pop!**: The 3 tyres shot with 75% accuracy or better.
+- **Bad Signal**: The 3 satellite dishes shot with no miss.
 
 
-<small>Fuentes: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Consultado el 2026-12-13.</small>

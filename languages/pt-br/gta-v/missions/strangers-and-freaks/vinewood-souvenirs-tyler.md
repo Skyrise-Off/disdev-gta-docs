@@ -24,7 +24,7 @@ generated: true
 <div><dt>Personagens</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Greenwich Way, Rockford Hills</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../strangers-and-freaks/nigel-and-mrs-thornhill.html">Nigel and Mrs. Thornhill</a></span></dd></div>
-<div><dt>Desbloqueia</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli (If Vinewood Souvenirs for Willie, Kerry and Mark have already been completed)</a></span></dd></div>
+<div><dt>Desbloqueia</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Conquista</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts do jogo</dt><dd><span class="vval">scripts deste personagem: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Objetivos de medalha de ouro
 
-- **Weed Killer**: Take out the Gardener with a stealth attack.
-- **Pilferer**: Steal the clothes without being detected.
+- **Weed Killer**: Stealth takedown on the gardener.
+- **Pilferer**: Clothes taken unseen.
 
 
-<small>Fontes: GTA Wiki ([Vinewood Souvenirs - Tyler](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Tyler)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Vinewood Souvenirs - Tyler](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Tyler)). Consultado em 2026-12-13.</small>

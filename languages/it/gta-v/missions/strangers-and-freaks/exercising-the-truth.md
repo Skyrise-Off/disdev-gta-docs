@@ -36,4 +36,4 @@ generated: true
 Il wiki non elenca obiettivi della medaglia d’oro.
 
 
-<small>Fonti: GTA Wiki ([Exercising the Truth](https://gta.fandom.com/wiki/Exercising_the_Truth)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Exercising the Truth](https://gta.fandom.com/wiki/Exercising_the_Truth)). Consultato il 2026-12-13.</small>

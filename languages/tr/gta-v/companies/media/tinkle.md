@@ -40,4 +40,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Tinkle Watersport Phone
 
 
-<small>Kaynaklar: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Erişim tarihi: 2026-12-13.</small>

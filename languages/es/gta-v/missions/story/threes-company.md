@@ -22,10 +22,10 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Federal Investigation Bureau / Dave Norton</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
-<div><dt>Lugar</dt><dd><span class="vval">*FIB Headquarters *Downtown Los Santos *IAA Headquarters *Dutch London warehouse</span></dd></div>
+<div><dt>Lugar</dt><dd><span class="vval">FIB Headquarters, Downtown Los Santos, IAA Headquarters, Dutch London warehouse</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/dead-man-walking.html">Dead Man Walking</a></span></dd></div>
-<div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/by-the-book.html">By the Book</a>, <a href="../story/hood-safari.html">Hood Safari</a>, <a href="../strangers-and-freaks/paparazzo-the-partnership.html">Paparazzo - The Partnership</a>, Grass Roots for Trevor and Franklin</span></dd></div>
-<div><dt>Recompensa</dt><dd><span class="vval">Frogger at Trevor's airfield, AP Pistol, Heavy Sniper, Franklin as a contact for Trevor and vice versa</span></dd></div>
+<div><dt>Desbloquea</dt><dd><span class="vval"><a href="../story/by-the-book.html">By the Book</a>, <a href="../story/hood-safari.html">Hood Safari</a>, <a href="../strangers-and-freaks/paparazzo-the-partnership.html">Paparazzo - The Partnership</a>, <a href="../strangers-and-freaks/grass-roots-trevor.html">Grass Roots - Trevor</a></span></dd></div>
+<div><dt>Recompensa</dt><dd><span class="vval">Frogger at Trevor's airfield, AP Pistol, Heavy Sniper, Franklin and Trevor in each other's contacts</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts del juego</dt><dd><span class="vval"><span class="dd-code"><code>fbi2</code><button type="button" class="vcopy" data-copy="fbi2" data-done="Copiado" aria-label="Copiar fbi2" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/fbi2.c">.c</a> <span class="muted">(M_FIB2)</span></span></dd></div>
 </dl>
@@ -33,9 +33,9 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **Time**: Complete within 07:30.
-- **Accuracy**: Finish with a shooting accuracy of at least 60%.
-- **Headshots**: Kill 10 enemies with headshots.
+- **Time**: Under 07:30 in total.
+- **Accuracy**: Shooting accuracy: 60% or better.
+- **Headshots**: 10 headshot kills.
 
 
-<small>Fuentes: GTA Wiki ([Three's Company](https://gta.fandom.com/wiki/Three's_Company)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Three's Company](https://gta.fandom.com/wiki/Three's_Company)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>

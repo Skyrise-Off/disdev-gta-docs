@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Couture Criminalli](https://gta.fandom.com/wiki/Couture_Criminalli)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Couture Criminalli](https://gta.fandom.com/wiki/Couture_Criminalli)). Consultato il 2026-12-13.</small>

@@ -23,7 +23,7 @@ generated: true
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Omega</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">RON Alternates Wind Farm</span></dd></div>
-<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, Collecting all the 50 Spaceship Parts</span></dd></div>
+<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, all 50 spaceship parts found</span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">Space Docker</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">Achievement From Beyond the Stars</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Sprawdzono 2026-12-13.</small>

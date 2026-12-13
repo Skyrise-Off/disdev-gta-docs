@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Diego's Garage](https://gta.fandom.com/wiki/Diego's_Garage)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Diego's Garage](https://gta.fandom.com/wiki/Diego's_Garage)). Navštíveno 2026-12-13.</small>

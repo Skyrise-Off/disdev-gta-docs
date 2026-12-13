@@ -35,4 +35,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Hayes Auto Body Shop](https://gta.fandom.com/wiki/Hayes_Auto_Body_Shop)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Hayes Auto Body Shop](https://gta.fandom.com/wiki/Hayes_Auto_Body_Shop)). Megtekintve: 2026-12-13.</small>

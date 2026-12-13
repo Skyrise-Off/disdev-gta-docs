@@ -37,4 +37,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 - Wheels
 
 
-<small>Kaynaklar: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Erişim tarihi: 2026-12-13.</small>

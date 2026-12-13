@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Gastro Band](https://gta.fandom.com/wiki/Gastro_Band)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Gastro Band](https://gta.fandom.com/wiki/Gastro_Band)). Consultat la 2026-12-13.</small>

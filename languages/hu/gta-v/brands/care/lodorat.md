@@ -34,4 +34,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([L'Odorat](https://gta.fandom.com/wiki/L'Odorat)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([L'Odorat](https://gta.fandom.com/wiki/L'Odorat)). Megtekintve: 2026-12-13.</small>

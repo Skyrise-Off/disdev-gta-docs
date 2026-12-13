@@ -91,4 +91,4 @@ Smyšlené značky GTA V a GTA Online: výrobci vozidel, výrobci zbraní a zna�
 
 Značky výrobků (183) podle druhu. Každý druh otevře stránku karet a každá značka vlastní stránku.
 
-Zdroj: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki, propojeno s jeho kategoriemi značek (Fashion brands, Alcohol brands…), načteno přes MediaWiki API. Navštíveno 2026-12-12.
+Zdroj: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki, propojeno s jeho kategoriemi značek (Fashion brands, Alcohol brands…), načteno přes MediaWiki API. Navštíveno 2026-12-13.

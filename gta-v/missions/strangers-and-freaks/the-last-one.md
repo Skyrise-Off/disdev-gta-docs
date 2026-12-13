@@ -22,7 +22,7 @@ generated: true
 <div><dt>Given by</dt><dd><span class="vval">Sasquatch Hunter</span></dd></div>
 <div><dt>Characters</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Location</dt><dd><span class="vval">Mount Chiliad, Blaine County, San Andreas</span></dd></div>
-<div><dt>Unlocked by</dt><dd><span class="vval">100% Completion in GTA V</span></dd></div>
+<div><dt>Unlocked by</dt><dd><span class="vval">100% completion reached</span></dd></div>
 <div><dt>Unlocks</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Reward</dt><dd><span class="vval">Golden Peyote Plants will spawn if the player has collected all 27 Peyote Plants (enhanced version only)</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
@@ -32,9 +32,9 @@ generated: true
 
 ## Gold medal objectives
 
-- **Wounded**: Shoot the Sasquatch three times before catching it
-- **Hunter**: Kill four animals whilst chasing the Sasquatch
-- **Mr Green**: Go to the scat site on foot
+- **Wounded**: 3 shots on the Sasquatch before catching it.
+- **Hunter**: 4 animals killed during the Sasquatch chase.
+- **Mr Green**: Reach the scat site on foot.
 
 
-<small>Sources: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Consulted on 2026-12-13.</small>

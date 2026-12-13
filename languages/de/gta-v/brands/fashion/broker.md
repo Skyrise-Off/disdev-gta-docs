@@ -35,4 +35,4 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 
-<small>Quellen: GTA Wiki ([Broker (brand)](https://gta.fandom.com/wiki/Broker_%28brand%29)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Broker (brand)](https://gta.fandom.com/wiki/Broker_%28brand%29)). Abgerufen am 2026-12-13.</small>

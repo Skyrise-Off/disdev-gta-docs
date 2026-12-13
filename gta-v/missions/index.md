@@ -43,4 +43,4 @@ Every mission of GTA V: the story missions (one page each), the side missions, S
 
 Heists have their own section: [Heists](../heists/index.md). Their story missions link to it.
 
-Sources: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consulted on 2026-12-12.
+Sources: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consulted on 2026-12-13.

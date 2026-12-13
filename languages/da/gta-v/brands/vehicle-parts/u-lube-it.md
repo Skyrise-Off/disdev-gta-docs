@@ -37,4 +37,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Car care products
 
 
-<small>Kilder: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Set den 2026-12-13.</small>

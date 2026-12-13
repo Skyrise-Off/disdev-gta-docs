@@ -37,4 +37,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 - Merchandise
 
 
-<small>Fonti: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Lézard](https://gta.fandom.com/wiki/L%C3%A9zard)). Consultato il 2026-12-13.</small>

@@ -398,4 +398,4 @@ generated: true
 
 As recompensas são os máximos do wiki; mudam com as atualizações e as semanas de bônus.
 
-Fontes: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Consultado em 2026-12-12.
+Fontes: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Consultado em 2026-12-13.

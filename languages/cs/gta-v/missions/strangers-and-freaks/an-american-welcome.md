@@ -33,9 +33,9 @@ generated: true
 
 ## Cíle zlaté medaile
 
-- **Downed**: Stop the 1st immigrant within 30 seconds.
-- **Double Downed**: Stop the 2nd group of immigrants within 55 seconds.
-- **Shock and Awe**: Use the stun gun to stop all immigrants.
+- **Downed**: First immigrant stopped in under 30 s.
+- **Double Downed**: Second immigrant group stopped in under 55 s.
+- **Shock and Awe**: Every immigrant stopped with the stun gun.
 
 
-<small>Zdroje: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Navštíveno 2026-12-13.</small>

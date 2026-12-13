@@ -22,8 +22,8 @@ generated: true
 <div><dt>Reeks</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Locatie</dt><dd><span class="vval">*Land Act Reservoir *Land Act Dam</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, Completing all Parachute Jumps</span></dd></div>
+<div><dt>Locatie</dt><dd><span class="vval">Land Act Reservoir, Land Act Dam</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, the 13 parachute jumps done</span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Gouden-medaille-doelen
 
-- **Leap of Faith**: Also jump from the Land Act Dam and land.
+- **Leap of Faith**: Jump from the Land Act Dam too and land safely.
 
 
-<small>Bronnen: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Geraadpleegd op 2026-12-13.</small>

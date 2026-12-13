@@ -82,4 +82,4 @@ GTA V ve GTA Online’ın şirketleri ve işletmeleri, türe göre. Her kart log
 
 {% include cards.html items=page.cards %}
 
-Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi ve her sayfanın tür kategorileri, MediaWiki API ile okundu. Erişim tarihi: 2026-12-12.
+Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi ve her sayfanın tür kategorileri, MediaWiki API ile okundu. Erişim tarihi: 2026-12-13.

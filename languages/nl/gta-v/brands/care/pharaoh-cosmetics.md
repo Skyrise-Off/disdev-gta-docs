@@ -38,4 +38,4 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 - Products
 
 
-<small>Bronnen: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Geraadpleegd op 2026-12-13.</small>

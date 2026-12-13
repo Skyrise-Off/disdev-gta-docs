@@ -24,7 +24,7 @@ generated: true
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Los Santos</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/architects-plans.html">Architect's Plans</a></span></dd></div>
-<div><dt>Açtıkları</dt><dd><span class="vval"><a href="../story/the-bureau-raid.html">The Bureau Raid (if Getaway Vehicle is completed first)</a></span></dd></div>
+<div><dt>Açtıkları</dt><dd><span class="vval"><a href="../story/the-bureau-raid.html">The Bureau Raid</a></span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval"><span class="dd-code"><code>agency_prep1</code><button type="button" class="vcopy" data-copy="agency_prep1" data-done="Kopyalandı" aria-label="Kopyala agency_prep1" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/agency_prep1.c">.c</a> <span class="muted">(M_TheAgencyHeistPrep1)</span></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Altın madalya hedefleri
 
-- **What is your Emergency?**: Call 911 to contact the fire department.
-- **Not a Scratch**: Deliver the Fire Truck with no damage.
+- **What is your Emergency?**: Dial 911 for the fire department.
+- **Not a Scratch**: The Fire Truck handed over without a scratch.
 
 
-<small>Kaynaklar: GTA Wiki ([Fire Truck (mission)](https://gta.fandom.com/wiki/Fire_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Fire Truck (mission)](https://gta.fandom.com/wiki/Fire_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>

@@ -38,4 +38,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Shoes
 
 
-<small>Källor: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Homme Gina](https://gta.fandom.com/wiki/Homme_Gina)). Hämtad 2026-12-13.</small>

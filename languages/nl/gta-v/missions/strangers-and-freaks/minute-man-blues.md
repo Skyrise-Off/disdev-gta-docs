@@ -33,8 +33,8 @@ generated: true
 
 ## Gouden-medaille-doelen
 
-- **What Goes Around...**: Use the stun gun on Joe and Josef before killing them.
-- **No Migration**: Kill Joe and Josef before they leave the farm.
+- **What Goes Around...**: Stun Joe and Josef before killing them.
+- **No Migration**: Joe and Josef killed before they leave the farm.
 
 
-<small>Bronnen: GTA Wiki ([Minute Man Blues](https://gta.fandom.com/wiki/Minute_Man_Blues)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Minute Man Blues](https://gta.fandom.com/wiki/Minute_Man_Blues)). Geraadpleegd op 2026-12-13.</small>

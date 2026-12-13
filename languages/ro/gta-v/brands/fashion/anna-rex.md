@@ -37,4 +37,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Anna Rex](https://gta.fandom.com/wiki/Anna_Rex)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Anna Rex](https://gta.fandom.com/wiki/Anna_Rex)). Consultat la 2026-12-13.</small>

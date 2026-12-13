@@ -22,7 +22,7 @@ generated: true
 <div><dt>Deel</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
-<div><dt>Locatie</dt><dd><span class="vval">*Liquor Ace, Sandy Shores *Paleto Boulevard, Paleto Bay *Blaine County Savings Bank, Paleto Bay *Cluckin' Bell factory, Paleto Bay *Marina Drive, Sandy Shores</span></dd></div>
+<div><dt>Locatie</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay, Cluckin' Bell factory, Paleto Bay, Marina Drive, Sandy Shores</span></dd></div>
 <div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/predator.html">Predator</a>, <a href="../story/military-hardware.html">Military Hardware</a></span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval"><a href="../story/derailed.html">Derailed</a></span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">$464,395</span></dd></div>
@@ -35,10 +35,10 @@ Deze missie is een overval: [The Paleto Score](../../heists/the-paleto-score.md)
 
 ## Gouden-medaille-doelen
 
-- **Let it Rain**: Fire over 4000 bullets.
-- **Accuracy**: Finish with a shooting accuracy of at least 50%.
-- **Mission Time**: Complete within 16:00.
-- **Collateral Damage**: Cause $1,000,000 damage in Paleto Bay.
+- **Let it Rain**: More than 4,000 rounds fired.
+- **Accuracy**: Shooting accuracy: 50% or better.
+- **Mission Time**: Under 16:00 in total.
+- **Collateral Damage**: $1,000,000 of damage in Paleto Bay.
 
 
-<small>Bronnen: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>

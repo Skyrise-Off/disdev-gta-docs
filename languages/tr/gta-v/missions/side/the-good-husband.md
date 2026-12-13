@@ -36,4 +36,4 @@ generated: true
 Wiki altın madalya hedefi listelemiyor.
 
 
-<small>Kaynaklar: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Erişim tarihi: 2026-12-13.</small>

@@ -82,4 +82,4 @@ Firmy a podniky GTA V a GTA Online, podle druhu. Každá karta uvádí logo, dru
 
 {% include cards.html items=page.cards %}
 
-Zdroj: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki a typové kategorie každé stránky, načteno přes MediaWiki API. Navštíveno 2026-12-12.
+Zdroj: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki a typové kategorie každé stránky, načteno přes MediaWiki API. Navštíveno 2026-12-13.

@@ -20,9 +20,9 @@ generated: true
 <div><dt>Série</dt><dd><span class="vval">Rampages</span></dd></div>
 <div><dt>Donnée par</dt><dd><span class="vval">Rampages</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Lieu</dt><dd><span class="vval">Inconnu</span></dd></div>
+<div><dt>Lieu</dt><dd><span class="vval">Mirror Park Boulevard, Mirror Park</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/trevor-philips-industries.html">Trevor Philips Industries</a></span></dd></div>
-<div><dt>Débloque</dt><dd><span class="vval">Red Mist (20/)</span></dd></div>
+<div><dt>Débloque</dt><dd><span class="vval">Red Mist</span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval">scripts de ce personnage: <code>rampage1</code>, <code>rampage2</code>, <code>rampage3</code>, <code>rampage4</code>, <code>rampage5</code>, <code>rampage_controller</code></span></dd></div>
@@ -34,4 +34,4 @@ generated: true
 Aucun objectif de médaille d’or listé par le wiki.
 
 
-<small>Sources: GTA Wiki ([Rampage (GTA V Missions)](https://gta.fandom.com/wiki/Rampage_%28GTA_V_Missions%29#Rampage:_Hipsters)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Rampage (GTA V Missions)](https://gta.fandom.com/wiki/Rampage_%28GTA_V_Missions%29#Rampage:_Hipsters)). Consulté le 2026-12-13.</small>

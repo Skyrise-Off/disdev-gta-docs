@@ -24,7 +24,7 @@ generated: true
 <div><dt>Charaktere</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
 <div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
-<div><dt>Schaltet frei</dt><dd><span class="vval">Stingers and Gauntlet (subtle approach), Getaway Vehicle, Driller and Sidetracked (obvious approach)</span></dd></div>
+<div><dt>Schaltet frei</dt><dd><span class="vval"><a href="../story/stingers.html">Stingers</a>, <a href="../story/gauntlet.html">Gauntlet</a>, Getaway Vehicle, <a href="../story/driller.html">Driller</a>, <a href="../story/sidetracked.html">Sidetracked</a></span></dd></div>
 <div><dt>Belohnung</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spielskripte</dt><dd><span class="vval">Unbekannt</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
-<small>Quellen: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Abgerufen am 2026-12-13.</small>

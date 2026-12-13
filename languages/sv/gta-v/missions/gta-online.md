@@ -398,4 +398,4 @@ generated: true
 
 Belöningarna är wikins högsta värden; de ändras med uppdateringar och bonusveckor.
 
-Källor: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Hämtad 2026-12-12.
+Källor: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Hämtad 2026-12-13.

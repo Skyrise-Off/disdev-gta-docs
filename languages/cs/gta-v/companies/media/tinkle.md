@@ -40,4 +40,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Tinkle Watersport Phone
 
 
-<small>Zdroje: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Navštíveno 2026-12-13.</small>

@@ -63,4 +63,4 @@ generated: true
 <div class="vcard" id="white-bolt"><span class="vpic vnopic">Pas de logo</span><div class="vbody"><span class="vname" title="White Bolt">White Bolt</span><span class="vsub vsub--none" title="Railroad company">Railroad company</span><dl class="vfields"><div><dt>Type</dt><dd title="Railroad company"><span class="vval">Railroad company</span></dd></div><div><dt>Jeux</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Lieux</dt><dd title="Los Santos"><span class="vval">Los Santos</span></dd></div></dl></div></div>
 </div>
 
-Source : [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sur le GTA Wiki et les catégories de type de chaque page, lues par l’API MediaWiki. Consulté le 2026-12-12.
+Source : [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sur le GTA Wiki et les catégories de type de chaque page, lues par l’API MediaWiki. Consulté le 2026-12-13.

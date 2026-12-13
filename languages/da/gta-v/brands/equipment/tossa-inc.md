@@ -34,4 +34,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 
-<small>Kilder: GTA Wiki ([Tossa Inc.](https://gta.fandom.com/wiki/Tossa_Inc.)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Tossa Inc.](https://gta.fandom.com/wiki/Tossa_Inc.)). Set den 2026-12-13.</small>

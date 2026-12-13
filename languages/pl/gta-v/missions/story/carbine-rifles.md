@@ -24,7 +24,7 @@ generated: true
 <div><dt>Postacie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Los Santos</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/casing-the-jewel-store.html">Casing the Jewel Store</a>, <a href="../story/daddys-little-girl.html">Daddy's Little Girl</a></span></dd></div>
-<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../story/the-jewel-store-job.html">The Jewel Store Job (Loud approach)</a></span></dd></div>
+<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../story/the-jewel-store-job.html">The Jewel Store Job</a></span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval"><span class="dd-code"><code>jewelry_prep1b</code><button type="button" class="vcopy" data-copy="jewelry_prep1b" data-done="Skopiowano" aria-label="Kopiuj jewelry_prep1b" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/jewelry_prep1b.c">.c</a> <span class="muted">(M_JewelStoreJobPrep1B)</span></span></dd></div>
@@ -33,10 +33,10 @@ generated: true
 
 ## Cele złotego medalu
 
-- **Swift Getaway**: Lose the wanted level within 2 minutes.
+- **Swift Getaway**: Wanted level shaken off in under 02:00.
 
 ## Odblokowana zawartość
 
-- FIB (Granger)
+- FIB
 
-<small>Źródła: GTA Wiki ([Carbine Rifles](https://gta.fandom.com/wiki/Carbine_Rifles)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Carbine Rifles](https://gta.fandom.com/wiki/Carbine_Rifles)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>

@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Products
 
 
-<small>Források: GTA Wiki ([Orang-O-Tang](https://gta.fandom.com/wiki/Orang-O-Tang)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Orang-O-Tang](https://gta.fandom.com/wiki/Orang-O-Tang)). Megtekintve: 2026-12-13.</small>

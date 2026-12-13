@@ -34,4 +34,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 
-<small>Sources: GTA Wiki ([The Nut House](https://gta.fandom.com/wiki/The_Nut_House)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([The Nut House](https://gta.fandom.com/wiki/The_Nut_House)). Consulté le 2026-12-13.</small>

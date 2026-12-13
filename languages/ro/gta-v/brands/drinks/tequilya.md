@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Tequilya](https://gta.fandom.com/wiki/Tequilya)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Tequilya](https://gta.fandom.com/wiki/Tequilya)). Consultat la 2026-12-13.</small>

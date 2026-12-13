@@ -35,4 +35,4 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 
-<small>Quellen: GTA Wiki ([Pipe Dreams](https://gta.fandom.com/wiki/Pipe_Dreams)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Pipe Dreams](https://gta.fandom.com/wiki/Pipe_Dreams)). Abgerufen am 2026-12-13.</small>

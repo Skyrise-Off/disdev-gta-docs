@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Le Chien](https://gta.fandom.com/wiki/Le_Chien)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Le Chien](https://gta.fandom.com/wiki/Le_Chien)). Erişim tarihi: 2026-12-13.</small>

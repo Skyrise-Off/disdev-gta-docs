@@ -24,7 +24,7 @@ generated: true
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Los Santos</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a></span></dd></div>
-<div><dt>Odemyká</dt><dd><span class="vval"><a href="../story/marriage-counseling.html">Marriage Counseling (if Pulling Favors is completed first)</a>, <a href="../story/the-long-stretch.html">The Long Stretch (if Chop is completed first)</a></span></dd></div>
+<div><dt>Odemyká</dt><dd><span class="vval"><a href="../story/marriage-counseling.html">Marriage Counseling</a>, <a href="../story/the-long-stretch.html">The Long Stretch</a></span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">$2,000 (Franklin only)</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval"><span class="dd-code"><code>family1</code><button type="button" class="vcopy" data-copy="family1" data-done="Zkopírováno" aria-label="Kopírovat family1" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/family1.c">.c</a> <span class="muted">(M_FatherAndSon)</span></span></dd></div>
@@ -33,14 +33,14 @@ generated: true
 
 ## Cíle zlaté medaile
 
-- **Quick Catch**: Rescue Jimmy within 10 seconds.
-- **Not a Scratch**: Deliver Amanda's car with minimal damage.
+- **Quick Catch**: Jimmy saved in under 10 s.
+- **Not a Scratch**: Amanda's car handed over almost intact.
 
 ## Odemčený obsah
 
-- Jimmy De Santa as a Director Mode character (enhanced versions only)
+- Director Mode: Jimmy De Santa
 - Los Santos Customs
 - Garages
 - Franklin able to hang out with Michael and Jimmy
 
-<small>Zdroje: GTA Wiki ([Father/Son](https://gta.fandom.com/wiki/Father/Son)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Father/Son](https://gta.fandom.com/wiki/Father/Son)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>

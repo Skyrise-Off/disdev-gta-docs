@@ -397,4 +397,4 @@ generated: true
 
 Rewards are the wiki's maximum values; they change with updates and bonus weeks.
 
-Sources: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Consulted on 2026-12-12.
+Sources: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Consulted on 2026-12-13.

@@ -33,8 +33,8 @@ generated: true
 
 ## Objectifs de médaille d’or
 
-- **Out of the Frying Pan**: Complete without alerting the cops.
-- **Pyromaniac**: Pour the gasoline trail perfectly in one go.
+- **Out of the Frying Pan**: No police attention.
+- **Pyromaniac**: Petrol trail poured in one clean go.
 
 
-<small>Sources: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Consulté le 2026-12-13.</small>

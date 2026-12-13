@@ -398,4 +398,4 @@ generated: true
 
 Recompensele sunt maximele de pe wiki; se schimbă cu actualizările și săptămânile bonus.
 
-Surse: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Consultat la 2026-12-12.
+Surse: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Consultat la 2026-12-13.

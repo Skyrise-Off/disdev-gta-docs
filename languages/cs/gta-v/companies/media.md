@@ -69,4 +69,4 @@ generated: true
 <div class="vcard" id="wrist-action"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/86/WristAction-GTAV-Logo.png/revision/latest?cb=20200526175654" alt="Wrist Action" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Wrist Action">Wrist Action</span><span class="vsub vsub--none" title="Sports magazine">Sports magazine</span><dl class="vfields"><div><dt>Druh</dt><dd title="Sports magazine"><span class="vval">Sports magazine</span></dd></div><div><dt>Hry</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Místa</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
 </div>
 
-Zdroj: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki a typové kategorie každé stránky, načteno přes MediaWiki API. Navštíveno 2026-12-12.
+Zdroj: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki a typové kategorie každé stránky, načteno přes MediaWiki API. Navštíveno 2026-12-13.

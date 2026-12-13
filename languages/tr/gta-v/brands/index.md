@@ -91,4 +91,4 @@ GTA V ve GTA Online’ın kurgusal markaları: araç üreticileri, silah üretic
 
 Türe göre 183 ürün markası. Her tür bir kart sayfası, her marka kendi sayfasını açar.
 
-Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi, marka kategorileriyle (Fashion brands, Alcohol brands…) kesiştirildi, MediaWiki API ile okundu. Erişim tarihi: 2026-12-12.
+Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi, marka kategorileriyle (Fashion brands, Alcohol brands…) kesiştirildi, MediaWiki API ile okundu. Erişim tarihi: 2026-12-13.

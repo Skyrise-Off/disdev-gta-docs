@@ -37,4 +37,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Post OP](https://gta.fandom.com/wiki/Post_OP)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Post OP](https://gta.fandom.com/wiki/Post_OP)). Consultat la 2026-12-13.</small>

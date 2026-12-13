@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Flavors
 
 
-<small>Források: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Megtekintve: 2026-12-13.</small>

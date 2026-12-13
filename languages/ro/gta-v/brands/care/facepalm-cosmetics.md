@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Facepalm Cosmetics](https://gta.fandom.com/wiki/Facepalm_Cosmetics)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Facepalm Cosmetics](https://gta.fandom.com/wiki/Facepalm_Cosmetics)). Consultat la 2026-12-13.</small>

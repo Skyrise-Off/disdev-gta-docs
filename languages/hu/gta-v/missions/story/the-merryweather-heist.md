@@ -22,9 +22,9 @@ generated: true
 <div><dt>Rész</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
-<div><dt>Helyszín</dt><dd><span class="vval">*Floyd's Apartment (start) *SS Bulker *Pier 400 (end) (Freighter) *Sandy Shores Airfield (end) (Offshore)</span></dd></div>
-<div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/by-the-book.html">By the Book</a>, <a href="../story/minisub.html">Minisub</a>, <a href="../story/cargobob.html">Cargobob (Only if the offshore method was selected)</a></span></dd></div>
-<div><dt>Felold</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play (if Trash Truck, Tow Truck, Boiler Suits, Masks, Getaway Vehicle, The Hotel Assassination ,Did Somebody Say Yoga? and Hood Safari are completed first)</a>, Sonar Collections Dock</span></dd></div>
+<div><dt>Helyszín</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
+<div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/by-the-book.html">By the Book</a>, <a href="../story/minisub.html">Minisub</a>, <a href="../story/cargobob.html">Cargobob</a></span></dd></div>
+<div><dt>Felold</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a></span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">Subversive</span></dd></div>
 <div><dt>Rablás</dt><dd><span class="vval"><a href="../../heists/the-merryweather-heist.html">The Merryweather Heist</a></span></dd></div>
@@ -35,15 +35,15 @@ Ez a küldetés rablás: [The Merryweather Heist](../../heists/the-merryweather-
 
 ## Aranyérem-célok
 
-- **Headshots**: Kill 12 enemies with a headshot
-- **Accuracy**: Finish with a shooting accuracy of at least 80%
-- **Ninja**: Kill 12 enemies using stealth attacks
-- **No Alarms**: Get to the ship interior without being detected
-- **Container Hunter**: Find the container within 60 seconds
-- **Salvager**: Find the container within 02:00
-- **Time**: Complete within 14:30
-- **Show no Mercenary**: Eliminate all pursuing Merryweather enemies
-- **Weathering the Storm**: Escape the pursuing Merryweather enemies in less than 4 minutes
+- **Headshots**: 12 headshot kills.
+- **Accuracy**: Shooting accuracy: 80% or better.
+- **Ninja**: 12 stealth kills.
+- **No Alarms**: Reach the inside of the ship unseen.
+- **Container Hunter**: Container located in under 60 s.
+- **Salvager**: Container located in under 02:00.
+- **Time**: Under 14:30 in total.
+- **Show no Mercenary**: Every Merryweather pursuer killed.
+- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
 
 
-<small>Források: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>

@@ -32,4 +32,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Patriot Beer](https://gta.fandom.com/wiki/Patriot_Beer)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Patriot Beer](https://gta.fandom.com/wiki/Patriot_Beer)). Erişim tarihi: 2026-12-13.</small>

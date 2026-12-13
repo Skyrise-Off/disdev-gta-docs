@@ -36,4 +36,4 @@ generated: true
 Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
-<small>Quellen: GTA Wiki ([Paparazzo - The Partnership](https://gta.fandom.com/wiki/Paparazzo_-_The_Partnership)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Paparazzo - The Partnership](https://gta.fandom.com/wiki/Paparazzo_-_The_Partnership)). Abgerufen am 2026-12-13.</small>

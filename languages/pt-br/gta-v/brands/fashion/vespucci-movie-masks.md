@@ -34,4 +34,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 
-<small>Fontes: GTA Wiki ([Vespucci Movie Masks](https://gta.fandom.com/wiki/Vespucci_Movie_Masks)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Vespucci Movie Masks](https://gta.fandom.com/wiki/Vespucci_Movie_Masks)). Consultado em 2026-12-13.</small>

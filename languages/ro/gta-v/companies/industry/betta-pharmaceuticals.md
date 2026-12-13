@@ -38,4 +38,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 - Pharmaceuticals
 
 
-<small>Surse: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Consultat la 2026-12-13.</small>

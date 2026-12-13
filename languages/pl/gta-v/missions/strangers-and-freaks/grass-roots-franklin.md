@@ -22,8 +22,8 @@ generated: true
 <div><dt>Seria</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Barry</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Michael, Trevor, Franklin</span></dd></div>
-<div><dt>Miejsce</dt><dd><span class="vval">Nieznane</span></dd></div>
-<div><dt>Odblokowana przez</dt><dd><span class="vval">Sinner Street, Textile City, Downtown Los Santos</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">Sinner Street, Textile City, Downtown Los Santos</span></dd></div>
+<div><dt>Odblokowana przez</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Franklin)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Grass Roots](https://gta.fandom.com/wiki/Grass_Roots#Franklin)). Sprawdzono 2026-12-13.</small>

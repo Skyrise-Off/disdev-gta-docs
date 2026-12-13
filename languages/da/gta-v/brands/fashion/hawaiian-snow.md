@@ -38,4 +38,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Merchandise
 
 
-<small>Kilder: GTA Wiki ([Hawaiian Snow](https://gta.fandom.com/wiki/Hawaiian_Snow)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Hawaiian Snow](https://gta.fandom.com/wiki/Hawaiian_Snow)). Set den 2026-12-13.</small>

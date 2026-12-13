@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Pacific Standard Public Deposit Bank](https://gta.fandom.com/wiki/Pacific_Standard_Public_Deposit_Bank)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Pacific Standard Public Deposit Bank](https://gta.fandom.com/wiki/Pacific_Standard_Public_Deposit_Bank)). Navštíveno 2026-12-13.</small>

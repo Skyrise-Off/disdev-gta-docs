@@ -36,4 +36,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Blarneys Stout](https://gta.fandom.com/wiki/Blarneys_Stout)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Blarneys Stout](https://gta.fandom.com/wiki/Blarneys_Stout)). Navštíveno 2026-12-13.</small>

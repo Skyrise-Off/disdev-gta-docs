@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Shoes
 
 
-<small>Zdroje: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Navštíveno 2026-12-13.</small>

@@ -36,4 +36,4 @@ generated: true
 A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([Larry Tupper](https://gta.fandom.com/wiki/Larry_Tupper)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Larry Tupper](https://gta.fandom.com/wiki/Larry_Tupper)). Megtekintve: 2026-12-13.</small>

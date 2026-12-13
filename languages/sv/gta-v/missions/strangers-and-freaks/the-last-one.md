@@ -23,7 +23,7 @@ generated: true
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Sasquatch Hunter</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Mount Chiliad, Blaine County, San Andreas</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval">100% Completion in GTA V</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval">100% completion reached</span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">Golden Peyote Plants will spawn if the player has collected all 27 Peyote Plants (enhanced version only)</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
@@ -33,9 +33,9 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Wounded**: Shoot the Sasquatch three times before catching it
-- **Hunter**: Kill four animals whilst chasing the Sasquatch
-- **Mr Green**: Go to the scat site on foot
+- **Wounded**: 3 shots on the Sasquatch before catching it.
+- **Hunter**: 4 animals killed during the Sasquatch chase.
+- **Mr Green**: Reach the scat site on foot.
 
 
-<small>Källor: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Hämtad 2026-12-13.</small>

@@ -36,4 +36,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Fruit (HD Universe)](https://gta.fandom.com/wiki/Fruit_%28HD_Universe%29)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Fruit (HD Universe)](https://gta.fandom.com/wiki/Fruit_%28HD_Universe%29)). Consultat la 2026-12-13.</small>

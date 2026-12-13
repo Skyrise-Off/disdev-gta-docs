@@ -34,4 +34,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Auto Exotic](https://gta.fandom.com/wiki/Auto_Exotic)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Auto Exotic](https://gta.fandom.com/wiki/Auto_Exotic)). Megtekintve: 2026-12-13.</small>

@@ -24,7 +24,7 @@ generated: true
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Richards Majestic Productions, Backlot City</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/fresh-meat.html">Fresh Meat</a></span></dd></div>
-<div><dt>Felold</dt><dd><span class="vval"><a href="../story/legal-trouble.html">Legal Trouble (if Reuniting the Family and Architect's Plans are completed first)</a></span></dd></div>
+<div><dt>Felold</dt><dd><span class="vval"><a href="../story/legal-trouble.html">Legal Trouble</a></span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval"><span class="dd-code"><code>solomon2</code><button type="button" class="vcopy" data-copy="solomon2" data-done="Másolva" aria-label="Másolás solomon2" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/solomon2.c">.c</a> <span class="muted">(M_TheBalladOfRocco)</span></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Aranyérem-célok
 
-- **Time**: Complete within 03:00
+- **Time**: Under 03:00 in total.
 
 
-<small>Források: GTA Wiki ([The Ballad of Rocco](https://gta.fandom.com/wiki/The_Ballad_of_Rocco)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([The Ballad of Rocco](https://gta.fandom.com/wiki/The_Ballad_of_Rocco)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>

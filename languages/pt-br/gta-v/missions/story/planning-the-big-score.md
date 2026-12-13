@@ -24,7 +24,7 @@ generated: true
 <div><dt>Personagens</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
-<div><dt>Desbloqueia</dt><dd><span class="vval">Stingers and Gauntlet (subtle approach), Getaway Vehicle, Driller and Sidetracked (obvious approach)</span></dd></div>
+<div><dt>Desbloqueia</dt><dd><span class="vval"><a href="../story/stingers.html">Stingers</a>, <a href="../story/gauntlet.html">Gauntlet</a>, Getaway Vehicle, <a href="../story/driller.html">Driller</a>, <a href="../story/sidetracked.html">Sidetracked</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Conquista</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts do jogo</dt><dd><span class="vval">Desconhecido</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 O wiki não lista objetivos de medalha de ouro.
 
 
-<small>Fontes: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Consultado em 2026-12-13.</small>

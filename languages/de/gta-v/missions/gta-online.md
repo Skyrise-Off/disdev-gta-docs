@@ -398,4 +398,4 @@ generated: true
 
 Die Belohnungen sind die Höchstwerte des Wikis; sie ändern sich mit Updates und Bonuswochen.
 
-Quellen: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Abgerufen am 2026-12-12.
+Quellen: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_Missions). Abgerufen am 2026-12-13.

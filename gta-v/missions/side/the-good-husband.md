@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Consulted on 2026-12-13.</small>

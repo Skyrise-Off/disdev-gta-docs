@@ -34,4 +34,4 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 
-<small>Fuentes: GTA Wiki ([Benedict Light Beer](https://gta.fandom.com/wiki/Benedict_Light_Beer)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Benedict Light Beer](https://gta.fandom.com/wiki/Benedict_Light_Beer)). Consultado el 2026-12-13.</small>

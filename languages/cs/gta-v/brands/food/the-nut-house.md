@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([The Nut House](https://gta.fandom.com/wiki/The_Nut_House)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([The Nut House](https://gta.fandom.com/wiki/The_Nut_House)). Navštíveno 2026-12-13.</small>

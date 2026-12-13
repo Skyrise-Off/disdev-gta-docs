@@ -33,8 +33,8 @@ generated: true
 
 ## Cíle zlaté medaile
 
-- Quick Dip: Jump in the pool whilst following Beverly.
-- Money Shot: Achieve full facial recognition during chase.
+- **Quick Dip**: Jump into the pool while following Beverly.
+- **Money Shot**: Full face recognition reached in the chase.
 
 
-<small>Zdroje: GTA Wiki ([Paparazzo - The Sex Tape](https://gta.fandom.com/wiki/Paparazzo_-_The_Sex_Tape)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Paparazzo - The Sex Tape](https://gta.fandom.com/wiki/Paparazzo_-_The_Sex_Tape)). Navštíveno 2026-12-13.</small>

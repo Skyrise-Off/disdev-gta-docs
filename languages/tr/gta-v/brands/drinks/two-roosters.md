@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Two Roosters](https://gta.fandom.com/wiki/Two_Roosters)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Two Roosters](https://gta.fandom.com/wiki/Two_Roosters)). Erişim tarihi: 2026-12-13.</small>

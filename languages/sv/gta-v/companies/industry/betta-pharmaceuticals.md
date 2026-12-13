@@ -38,4 +38,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Pharmaceuticals
 
 
-<small>Källor: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Hämtad 2026-12-13.</small>

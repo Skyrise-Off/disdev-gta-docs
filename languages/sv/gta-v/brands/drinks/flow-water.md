@@ -37,4 +37,4 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 - Flavors
 
 
-<small>Källor: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Flow Water](https://gta.fandom.com/wiki/Flow_Water)). Hämtad 2026-12-13.</small>

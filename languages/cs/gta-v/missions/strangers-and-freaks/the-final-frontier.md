@@ -23,7 +23,7 @@ generated: true
 <div><dt>Zadavatel</dt><dd><span class="vval">Omega</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">RON Alternates Wind Farm</span></dd></div>
-<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, Collecting all the 50 Spaceship Parts</span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, all 50 spaceship parts found</span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">Space Docker</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">Achievement From Beyond the Stars</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Navštíveno 2026-12-13.</small>

@@ -33,8 +33,8 @@ generated: true
 
 ## Guldmedaljemål
 
-- **Out of the Frying Pan**: Complete without alerting the cops.
-- **Pyromaniac**: Pour the gasoline trail perfectly in one go.
+- **Out of the Frying Pan**: No police attention.
+- **Pyromaniac**: Petrol trail poured in one clean go.
 
 
-<small>Kilder: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Set den 2026-12-13.</small>

@@ -25,7 +25,7 @@ generated: true
 <div><dt>Helyszín</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Jutalom</dt><dd><span class="vval">Michael can hang out with Jimmy again</span></dd></div>
+<div><dt>Jutalom</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval">Ismeretlen</span></dd></div>
 </dl>
@@ -36,4 +36,4 @@ generated: true
 A wiki nem sorol fel aranyérem-célt.
 
 
-<small>Források: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Megtekintve: 2026-12-13.</small>

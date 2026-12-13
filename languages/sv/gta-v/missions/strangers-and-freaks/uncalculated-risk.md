@@ -22,8 +22,8 @@ generated: true
 <div><dt>Serie</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">*Land Act Reservoir *Land Act Dam</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, Completing all Parachute Jumps</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Land Act Reservoir, Land Act Dam</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, the 13 parachute jumps done</span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Leap of Faith**: Also jump from the Land Act Dam and land.
+- **Leap of Faith**: Jump from the Land Act Dam too and land safely.
 
 
-<small>Källor: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Hämtad 2026-12-13.</small>

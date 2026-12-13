@@ -22,9 +22,9 @@ generated: true
 <div><dt>Reeks</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Locatie</dt><dd><span class="vval">*Vinewood *Rockford Hills</span></dd></div>
+<div><dt>Locatie</dt><dd><span class="vval">Vinewood, Rockford Hills</span></dd></div>
 <div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
-<div><dt>Ontgrendelt</dt><dd><span class="vval">For Sale Signs</span></dd></div>
+<div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelscripts</dt><dd><span class="vval">scripts van dit personage: <code>josh1</code>, <code>josh2</code>, <code>josh3</code>, <code>josh4</code>, <code>launcher_josh</code></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Gouden-medaille-doelen
 
-- None.
+De wiki noemt geen gouden-medaille-doel.
 
 
-<small>Bronnen: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Geraadpleegd op 2026-12-12.</small>
+<small>Bronnen: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Geraadpleegd op 2026-12-13.</small>

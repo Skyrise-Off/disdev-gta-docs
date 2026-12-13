@@ -37,4 +37,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Post OP](https://gta.fandom.com/wiki/Post_OP)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Post OP](https://gta.fandom.com/wiki/Post_OP)). Navštíveno 2026-12-13.</small>

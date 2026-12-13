@@ -22,7 +22,7 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Michael De Santa</span></dd></div>
-<div><dt>Luogo</dt><dd><span class="vval">*Ponsonbys, Portola Drive (Start) *Oriental Theater, Vinewood Boulevard *De Santa Residence, Rockford Hills (End)</span></dd></div>
+<div><dt>Luogo</dt><dd><span class="vval">Ponsonbys, Portola Drive, Oriental Theater, Vinewood Boulevard, De Santa Residence, Rockford Hills</span></dd></div>
 <div><dt>Sbloccata da</dt><dd><span class="vval"><a href="../story/legal-trouble.html">Legal Trouble</a>, <a href="../story/lamar-down.html">Lamar Down</a></span></dd></div>
 <div><dt>Sblocca</dt><dd><span class="vval"><a href="../story/planning-the-big-score.html">Planning the Big Score</a>, <a href="../side/parenting-101.html">Parenting 101</a></span></dd></div>
 <div><dt>Ricompensa</dt><dd><span class="vval">Tuxedo, Meltdown can be watched</span></dd></div>
@@ -33,10 +33,10 @@ generated: true
 
 ## Obiettivi della medaglia d’oro
 
-- **Time**: Complete within 6:30
-- **Pedal to the Metal**: Reach top speed in any vehicle
-- **Tier One Operator**: Kill 12 enemies with a headshot
-- **Headshot Rescue**: Rescue Amanda and Tracey with a headshot
+- **Time**: Under 6:30 in total.
+- **Pedal to the Metal**: Max out the speed of any vehicle.
+- **Tier One Operator**: 12 headshot kills.
+- **Headshot Rescue**: Amanda and Tracey freed with headshots.
 
 
-<small>Fonti: GTA Wiki ([Meltdown (GTA V)](https://gta.fandom.com/wiki/Meltdown_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Meltdown (GTA V)](https://gta.fandom.com/wiki/Meltdown_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>

@@ -37,4 +37,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Merchandise
 
 
-<small>Kilder: GTA Wiki ([MyMy](https://gta.fandom.com/wiki/MyMy)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([MyMy](https://gta.fandom.com/wiki/MyMy)). Set den 2026-12-13.</small>

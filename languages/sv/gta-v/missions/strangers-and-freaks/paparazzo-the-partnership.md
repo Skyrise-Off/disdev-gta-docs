@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Paparazzo - The Partnership](https://gta.fandom.com/wiki/Paparazzo_-_The_Partnership)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Paparazzo - The Partnership](https://gta.fandom.com/wiki/Paparazzo_-_The_Partnership)). Hämtad 2026-12-13.</small>

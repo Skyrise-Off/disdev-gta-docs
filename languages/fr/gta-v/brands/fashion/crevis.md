@@ -35,4 +35,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 
-<small>Sources: GTA Wiki ([Crevis](https://gta.fandom.com/wiki/Crevis)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Crevis](https://gta.fandom.com/wiki/Crevis)). Consulté le 2026-12-13.</small>

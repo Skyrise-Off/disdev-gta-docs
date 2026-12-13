@@ -81,4 +81,4 @@ Businesses and companies of GTA V and GTA Online, by kind. Each card gives the l
 
 {% include cards.html items=page.cards %}
 
-Source: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) on the GTA Wiki and the type categories of each page, read through the MediaWiki API. Consulted on 2026-12-12.
+Source: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) on the GTA Wiki and the type categories of each page, read through the MediaWiki API. Consulted on 2026-12-13.

@@ -28,11 +28,11 @@ generated: true
 
 ## Lugares
 
-- Dorset Drive and Mad Wayne Thunder Drive, Rockford Hills, Los Santos
+- Rockford Hills, Los Santos: Dorset Drive / Mad Wayne Thunder Drive
 - Pillbox Hill Garage, Los Santos
 
 Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí siguen siendo desconocidas.
 
 
 
-<small>Fuentes: GTA Wiki ([Mors Mutual Insurance](https://gta.fandom.com/wiki/Mors_Mutual_Insurance)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Mors Mutual Insurance](https://gta.fandom.com/wiki/Mors_Mutual_Insurance)). Consultado el 2026-12-13.</small>

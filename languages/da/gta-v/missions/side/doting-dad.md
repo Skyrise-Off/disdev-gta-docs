@@ -36,4 +36,4 @@ generated: true
 Wikien angiver ingen guldmedaljemål.
 
 
-<small>Kilder: GTA Wiki ([Doting Dad](https://gta.fandom.com/wiki/Doting_Dad)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Doting Dad](https://gta.fandom.com/wiki/Doting_Dad)). Set den 2026-12-13.</small>

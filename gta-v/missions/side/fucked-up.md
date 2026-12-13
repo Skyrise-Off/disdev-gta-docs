@@ -35,4 +35,4 @@ generated: true
 No gold medal objective listed by the wiki.
 
 
-<small>Sources: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Consulted on 2026-12-13.</small>

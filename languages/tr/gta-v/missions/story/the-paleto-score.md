@@ -22,7 +22,7 @@ generated: true
 <div><dt>Bölüm</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
-<div><dt>Yer</dt><dd><span class="vval">*Liquor Ace, Sandy Shores *Paleto Boulevard, Paleto Bay *Blaine County Savings Bank, Paleto Bay *Cluckin' Bell factory, Paleto Bay *Marina Drive, Sandy Shores</span></dd></div>
+<div><dt>Yer</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay, Cluckin' Bell factory, Paleto Bay, Marina Drive, Sandy Shores</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/predator.html">Predator</a>, <a href="../story/military-hardware.html">Military Hardware</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../story/derailed.html">Derailed</a></span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">$464,395</span></dd></div>
@@ -35,10 +35,10 @@ Bu görev bir soygundur: [The Paleto Score](../../heists/the-paleto-score.md).
 
 ## Altın madalya hedefleri
 
-- **Let it Rain**: Fire over 4000 bullets.
-- **Accuracy**: Finish with a shooting accuracy of at least 50%.
-- **Mission Time**: Complete within 16:00.
-- **Collateral Damage**: Cause $1,000,000 damage in Paleto Bay.
+- **Let it Rain**: More than 4,000 rounds fired.
+- **Accuracy**: Shooting accuracy: 50% or better.
+- **Mission Time**: Under 16:00 in total.
+- **Collateral Damage**: $1,000,000 of damage in Paleto Bay.
 
 
-<small>Kaynaklar: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>

@@ -36,4 +36,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 - Wheels
 
 
-<small>Sources: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Endo](https://gta.fandom.com/wiki/Endo)). Consulted on 2026-12-13.</small>

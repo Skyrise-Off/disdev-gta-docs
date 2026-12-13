@@ -63,4 +63,4 @@ generated: true
 <div class="vcard" id="white-bolt"><span class="vpic vnopic">Geen logo</span><div class="vbody"><span class="vname" title="White Bolt">White Bolt</span><span class="vsub vsub--none" title="Railroad company">Railroad company</span><dl class="vfields"><div><dt>Soort</dt><dd title="Railroad company"><span class="vval">Railroad company</span></dd></div><div><dt>Games</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Locaties</dt><dd title="Los Santos"><span class="vval">Los Santos</span></dd></div></dl></div></div>
 </div>
 
-Bron: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) op de GTA Wiki en de typecategorieën van elke pagina, gelezen via de MediaWiki-API. Geraadpleegd op 2026-12-12.
+Bron: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) op de GTA Wiki en de typecategorieën van elke pagina, gelezen via de MediaWiki-API. Geraadpleegd op 2026-12-13.

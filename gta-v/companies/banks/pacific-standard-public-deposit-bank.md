@@ -33,4 +33,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([Pacific Standard Public Deposit Bank](https://gta.fandom.com/wiki/Pacific_Standard_Public_Deposit_Bank)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Pacific Standard Public Deposit Bank](https://gta.fandom.com/wiki/Pacific_Standard_Public_Deposit_Bank)). Consulted on 2026-12-13.</small>

@@ -22,9 +22,9 @@ generated: true
 <div><dt>Seria</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Miejsce</dt><dd><span class="vval">*Vinewood *Rockford Hills</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">Vinewood, Rockford Hills</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
-<div><dt>Odblokowuje</dt><dd><span class="vval">For Sale Signs</span></dd></div>
+<div><dt>Odblokowuje</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval">skrypty tej postaci: <code>josh1</code>, <code>josh2</code>, <code>josh3</code>, <code>josh4</code>, <code>launcher_josh</code></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Cele złotego medalu
 
-- None.
+Wiki nie podaje celów złotego medalu.
 
 
-<small>Źródła: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Extra Commission](https://gta.fandom.com/wiki/Extra_Commission)). Sprawdzono 2026-12-13.</small>

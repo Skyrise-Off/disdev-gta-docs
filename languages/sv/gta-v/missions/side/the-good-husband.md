@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([The Good Husband](https://gta.fandom.com/wiki/The_Good_Husband)). Hämtad 2026-12-13.</small>

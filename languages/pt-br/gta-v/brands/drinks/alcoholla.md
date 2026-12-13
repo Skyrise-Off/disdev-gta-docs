@@ -37,4 +37,4 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 - Products
 
 
-<small>Fontes: GTA Wiki ([Alcoholla](https://gta.fandom.com/wiki/Alcoholla)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Alcoholla](https://gta.fandom.com/wiki/Alcoholla)). Consultado em 2026-12-13.</small>

@@ -33,8 +33,8 @@ generated: true
 
 ## Goldmedaillen-Ziele
 
-- **What Goes Around...**: Use the stun gun on Joe and Josef before killing them.
-- **No Migration**: Kill Joe and Josef before they leave the farm.
+- **What Goes Around...**: Stun Joe and Josef before killing them.
+- **No Migration**: Joe and Josef killed before they leave the farm.
 
 
-<small>Quellen: GTA Wiki ([Minute Man Blues](https://gta.fandom.com/wiki/Minute_Man_Blues)). Abgerufen am 2026-12-12.</small>
+<small>Quellen: GTA Wiki ([Minute Man Blues](https://gta.fandom.com/wiki/Minute_Man_Blues)). Abgerufen am 2026-12-13.</small>

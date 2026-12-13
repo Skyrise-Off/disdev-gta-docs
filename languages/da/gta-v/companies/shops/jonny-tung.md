@@ -37,4 +37,4 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 - Shoes
 
 
-<small>Kilder: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Set den 2026-12-12.</small>
+<small>Kilder: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Set den 2026-12-13.</small>

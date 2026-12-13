@@ -82,4 +82,4 @@ Bedrijven en zaken van GTA V en GTA Online, per soort. Elke kaart geeft het logo
 
 {% include cards.html items=page.cards %}
 
-Bron: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) op de GTA Wiki en de typecategorieën van elke pagina, gelezen via de MediaWiki-API. Geraadpleegd op 2026-12-12.
+Bron: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) op de GTA Wiki en de typecategorieën van elke pagina, gelezen via de MediaWiki-API. Geraadpleegd op 2026-12-13.

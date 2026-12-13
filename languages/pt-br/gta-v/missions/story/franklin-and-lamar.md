@@ -33,16 +33,16 @@ generated: true
 
 ## Objetivos de medalha de ouro
 
-- **Not a Scratch**: Deliver the repossessed car with minimal damage.
-- **Focused Driver**: Use Franklin's special ability for 7 seconds.
-- **Winner**: Win the race against Lamar.
-- **We Come in Peace**: Avoid hitting any aliens in the movie studio.
+- **Not a Scratch**: The repossessed car handed over almost intact.
+- **Focused Driver**: Franklin's special ability on for 7 s.
+- **Winner**: Beat Lamar in the race.
+- **We Come in Peace**: Do not run over any alien in the film studio.
 
 ## Conteúdo desbloqueado
 
 - Barber Shops
-- Atomic Blimp (pre-order, Special/Collector's Edition, or Enhanced version bonus)
-- Stunt Plane Time Trials (pre-order, Special/Collector's Edition, or Enhanced version bonus)
+- Atomic Blimp
+- Stunt Plane Time Trials
 - Ammu-Nation
 - Ammu-Nation Shooting Ranges
 - Los Santos Customs
@@ -62,6 +62,6 @@ generated: true
 - Peyote Plants
 - Franklin's Safehouse
 - Franklin's Buffalo S
-- Ability to play as Franklin
+- Franklin playable
 
-<small>Fontes: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>

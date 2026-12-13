@@ -37,4 +37,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 - Various flavors
 
 
-<small>Források: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Phat Chips](https://gta.fandom.com/wiki/Phat_Chips)). Megtekintve: 2026-12-13.</small>

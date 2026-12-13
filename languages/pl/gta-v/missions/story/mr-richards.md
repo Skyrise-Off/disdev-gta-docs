@@ -22,10 +22,10 @@ generated: true
 <div><dt>Część</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Michael De Santa</span></dd></div>
-<div><dt>Miejsce</dt><dd><span class="vval">*Richards Majestic Productions, Backlot City *Innocence Boulevard, East Los Santos</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Innocence Boulevard, East Los Santos</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a></span></dd></div>
-<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../story/caida-libre.html">Caida Libre (if Eye in the Sky is completed first)</a>, <a href="../side/negativity.html">Negativity</a></span></dd></div>
-<div><dt>Nagroda</dt><dd><span class="vval">Solomon Richards as a contact for Michael, Michael can access Backlot City, Solomon Richards as a Director Mode character., Musket available at Ammu-Nation</span></dd></div>
+<div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../story/caida-libre.html">Caida Libre</a>, <a href="../side/negativity.html">Negativity</a></span></dd></div>
+<div><dt>Nagroda</dt><dd><span class="vval">New contact for Michael: Solomon Richards, Michael can access Backlot City, Director Mode: Solomon Richards, Ammu-Nation: Musket</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval"><span class="dd-code"><code>solomon1</code><button type="button" class="vcopy" data-copy="solomon1" data-done="Skopiowano" aria-label="Kopiuj solomon1" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/solomon1.c">.c</a> <span class="muted">(M_MrRichards)</span></span></dd></div>
 </dl>
@@ -33,10 +33,10 @@ generated: true
 
 ## Cele złotego medalu
 
-- **Mission Time**: Complete within 10:00.
-- **Silent Assassin**: Kill 3 enemies using stealth attacks.
-- **Can't Touch This 2.0**: Take no damage during the fight with Rocco.
-- **Perfect Touchdown**: Land the Frogger without damaging it.
+- **Mission Time**: Under 10:00 in total.
+- **Silent Assassin**: 3 stealth kills.
+- **Can't Touch This 2.0**: Beat Rocco without taking a hit.
+- **Perfect Touchdown**: Frogger landed undamaged.
 
 
-<small>Źródła: GTA Wiki ([Mr. Richards](https://gta.fandom.com/wiki/Mr._Richards)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Mr. Richards](https://gta.fandom.com/wiki/Mr._Richards)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>

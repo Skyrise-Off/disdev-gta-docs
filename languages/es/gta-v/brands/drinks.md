@@ -53,4 +53,4 @@ generated: true
 <div class="vcard" id="vinewood"><span class="vpic vnopic">Sin logo</span><div class="vbody"><a class="vname" href="drinks/vinewood.html" title="Vinewood">Vinewood</a><span class="vsub vsub--none" title="ALCOHOL">ALCOHOL</span><dl class="vfields"><div><dt>Tipo</dt><dd title="ALCOHOL"><span class="vval">ALCOHOL</span></dd></div><div><dt>Juegos</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Lugares</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
 </div>
 
-Fuente: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) en el GTA Wiki, cruzada con sus categorías de marcas (Fashion brands, Alcohol brands…), leídas con la API de MediaWiki. Consultado el 2026-12-12.
+Fuente: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) en el GTA Wiki, cruzada con sus categorías de marcas (Fashion brands, Alcohol brands…), leídas con la API de MediaWiki. Consultado el 2026-12-13.

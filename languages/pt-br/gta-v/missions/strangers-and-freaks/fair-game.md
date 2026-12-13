@@ -33,8 +33,8 @@ generated: true
 
 ## Objetivos de medalha de ouro
 
-- **Downwind**: Don't get detected by any Elk.
-- **Heart Hunter**: Kill 3 elk with a heart shot.
+- **Downwind**: No elk notices you.
+- **Heart Hunter**: 3 elk killed with a shot to the heart.
 
 
-<small>Fontes: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Consultado em 2026-12-13.</small>

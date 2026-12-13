@@ -23,7 +23,7 @@ generated: true
 <div><dt>Donnée par</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Raton Canyon</span></dd></div>
-<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Completing the &quot;Evaluate your Identity&quot; form on epsilonprogram.com</span></dd></div>
+<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Epsilon website test passed</span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Aucun objectif de médaille d’or listé par le wiki.
 
 
-<small>Sources: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Consulté le 2026-12-13.</small>

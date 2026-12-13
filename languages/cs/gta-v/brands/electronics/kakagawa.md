@@ -39,4 +39,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 - Products
 
 
-<small>Zdroje: GTA Wiki ([Kakagawa](https://gta.fandom.com/wiki/Kakagawa)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Kakagawa](https://gta.fandom.com/wiki/Kakagawa)). Navštíveno 2026-12-13.</small>

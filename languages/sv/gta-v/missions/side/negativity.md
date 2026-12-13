@@ -36,4 +36,4 @@ generated: true
 Wikin listar inga guldmedaljmål.
 
 
-<small>Källor: GTA Wiki ([Negativity](https://gta.fandom.com/wiki/Negativity)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Negativity](https://gta.fandom.com/wiki/Negativity)). Hämtad 2026-12-13.</small>

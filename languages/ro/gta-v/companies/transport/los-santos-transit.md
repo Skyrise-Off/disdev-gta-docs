@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Los Santos Transit](https://gta.fandom.com/wiki/Los_Santos_Transit)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Los Santos Transit](https://gta.fandom.com/wiki/Los_Santos_Transit)). Consultat la 2026-12-13.</small>

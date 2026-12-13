@@ -34,4 +34,4 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 
-<small>Sources: GTA Wiki ([Pacific Standard Public Deposit Bank](https://gta.fandom.com/wiki/Pacific_Standard_Public_Deposit_Bank)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Pacific Standard Public Deposit Bank](https://gta.fandom.com/wiki/Pacific_Standard_Public_Deposit_Bank)). Consulté le 2026-12-13.</small>

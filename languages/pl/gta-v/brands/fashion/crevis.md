@@ -35,4 +35,4 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 
-<small>Źródła: GTA Wiki ([Crevis](https://gta.fandom.com/wiki/Crevis)). Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Crevis](https://gta.fandom.com/wiki/Crevis)). Sprawdzono 2026-12-13.</small>

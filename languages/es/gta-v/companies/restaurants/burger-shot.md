@@ -37,4 +37,4 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 
-<small>Fuentes: GTA Wiki ([Burger Shot (HD Universe)](https://gta.fandom.com/wiki/Burger_Shot_%28HD_Universe%29)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Burger Shot (HD Universe)](https://gta.fandom.com/wiki/Burger_Shot_%28HD_Universe%29)). Consultado el 2026-12-13.</small>

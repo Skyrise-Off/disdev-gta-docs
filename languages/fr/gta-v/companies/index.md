@@ -82,4 +82,4 @@ Entreprises et commerces de GTA V et GTA Online, par genre. Chaque carte donne l
 
 {% include cards.html items=page.cards %}
 
-Source : [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sur le GTA Wiki et les catégories de type de chaque page, lues par l’API MediaWiki. Consulté le 2026-12-12.
+Source : [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sur le GTA Wiki et les catégories de type de chaque page, lues par l’API MediaWiki. Consulté le 2026-12-13.

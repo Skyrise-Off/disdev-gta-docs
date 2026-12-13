@@ -34,4 +34,4 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 
-<small>Kaynaklar: GTA Wiki ([Richard's Whiskey](https://gta.fandom.com/wiki/Richard's_Whiskey)). Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([Richard's Whiskey](https://gta.fandom.com/wiki/Richard's_Whiskey)). Erişim tarihi: 2026-12-13.</small>

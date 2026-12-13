@@ -24,7 +24,7 @@ generated: true
 <div><dt>Karaktärer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Portola Drive, Downtown Los Santos</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/nigel-and-mrs-thornhill.html">Nigel and Mrs. Thornhill</a></span></dd></div>
-<div><dt>Låser upp</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli (If the Vinewood Souvenirs for Willy, Tyler and Mark have already been completed)</a></span></dd></div>
+<div><dt>Låser upp</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli</a></span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval">den här karaktärens skript: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Guldmedaljmål
 
-- **Hot on the Paws**: Stay close to Dexie throughout the chase.
+- **Hot on the Paws**: Keep near Dexie for the whole chase.
 
 
-<small>Källor: GTA Wiki ([Vinewood Souvenirs - Kerry](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Kerry)). Hämtad 2026-12-12.</small>
+<small>Källor: GTA Wiki ([Vinewood Souvenirs - Kerry](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Kerry)). Hämtad 2026-12-13.</small>

@@ -34,4 +34,4 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 
-<small>Fonti: GTA Wiki ([Los Santos Customs](https://gta.fandom.com/wiki/Los_Santos_Customs)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Los Santos Customs](https://gta.fandom.com/wiki/Los_Santos_Customs)). Consultato il 2026-12-13.</small>

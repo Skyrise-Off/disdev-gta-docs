@@ -21,10 +21,10 @@ generated: true
 <div><dt>Part</dt><dd><span class="vval">Blaine County, Part I</span></dd></div>
 <div><dt>Given by</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Characters</dt><dd><span class="vval">Trevor Philips</span></dd></div>
-<div><dt>Location</dt><dd><span class="vval">*Michael's House, Rockford Hills (start) *McKenzie Field, Grapeseed *Stab City, Calafia Road, Blaine County *Route 68, Blaine County *Zancudo Avenue, Sandy Shores (end)</span></dd></div>
+<div><dt>Location</dt><dd><span class="vval">Michael's House, Rockford Hills, McKenzie Field, Grapeseed, Stab City, Calafia Road, Blaine County, Route 68, Blaine County, Zancudo Avenue, Sandy Shores</span></dd></div>
 <div><dt>Unlocked by</dt><dd><span class="vval"><a href="../story/the-jewel-store-job.html">The Jewel Store Job</a></span></dd></div>
 <div><dt>Unlocks</dt><dd><span class="vval"><a href="../story/trevor-philips-industries.html">Trevor Philips Industries</a>, <a href="../story/nervous-ron.html">Nervous Ron</a>, Bail Bond</span></dd></div>
-<div><dt>Reward</dt><dd><span class="vval">Ability to play as Trevor., Tattoo Parlors., Offroad Races., Sawed-Off Shotgun available at Ammu-Nation.</span></dd></div>
+<div><dt>Reward</dt><dd><span class="vval">Trevor playable, Tattoo Parlors, Offroad Races, Ammu-Nation: Sawed-Off Shotgun</span></dd></div>
 <div><dt>Achievement</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Game scripts</dt><dd><span class="vval"><span class="dd-code"><code>trevor1</code><button type="button" class="vcopy" data-copy="trevor1" data-done="Copied" aria-label="Copy trevor1" title="Copy"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/trevor1.c">.c</a> <span class="muted">(M_MrPhilips)</span></span></dd></div>
 </dl>
@@ -32,11 +32,11 @@ generated: true
 
 ## Gold medal objectives
 
-- **No Survivors**: Kill all fleeing bikers.
-- **Headshots**: Kill 12 enemies with a headshot.
-- **Mission Time**: Complete within 12:00.
-- **Trailer Trashed**: Cause $5,000 damage to Ortega's trailer.
-- **Lost and Damned**: Kill Terry and Clay during the chase.
+- **No Survivors**: No biker gets away.
+- **Headshots**: 12 headshot kills.
+- **Mission Time**: Under 12:00 in total.
+- **Trailer Trashed**: $5,000 of damage to Ortega's trailer.
+- **Lost and Damned**: Terry and Clay die in the chase.
 
 
-<small>Sources: GTA Wiki ([Mr. Philips](https://gta.fandom.com/wiki/Mr._Philips)), Sainan/GTA-V-Decompiled-Scripts. Script names are the files of the game scripts (`.ysc`), checked in the public decompiled copy: the identifier in brackets is the mission string found in the script. Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Mr. Philips](https://gta.fandom.com/wiki/Mr._Philips)), Sainan/GTA-V-Decompiled-Scripts. Script names are the files of the game scripts (`.ysc`), checked in the public decompiled copy: the identifier in brackets is the mission string found in the script. Consulted on 2026-12-13.</small>

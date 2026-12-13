@@ -36,4 +36,4 @@ Locations are the places named by the GTA Wiki; it gives no map coordinates, so 
 
 
 
-<small>Sources: GTA Wiki ([Anna Rex](https://gta.fandom.com/wiki/Anna_Rex)). Consulted on 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Anna Rex](https://gta.fandom.com/wiki/Anna_Rex)). Consulted on 2026-12-13.</small>

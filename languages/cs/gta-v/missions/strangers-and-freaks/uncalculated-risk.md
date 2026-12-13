@@ -22,8 +22,8 @@ generated: true
 <div><dt>Série</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">*Land Act Reservoir *Land Act Dam</span></dd></div>
-<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, Completing all Parachute Jumps</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">Land Act Reservoir, Land Act Dam</span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, the 13 parachute jumps done</span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
@@ -33,7 +33,7 @@ generated: true
 
 ## Cíle zlaté medaile
 
-- **Leap of Faith**: Also jump from the Land Act Dam and land.
+- **Leap of Faith**: Jump from the Land Act Dam too and land safely.
 
 
-<small>Zdroje: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Navštíveno 2026-12-13.</small>

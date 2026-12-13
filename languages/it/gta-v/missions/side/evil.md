@@ -36,4 +36,4 @@ generated: true
 Il wiki non elenca obiettivi della medaglia d’oro.
 
 
-<small>Fonti: GTA Wiki ([Evil](https://gta.fandom.com/wiki/Evil)). Consultato il 2026-12-12.</small>
+<small>Fonti: GTA Wiki ([Evil](https://gta.fandom.com/wiki/Evil)). Consultato il 2026-12-13.</small>

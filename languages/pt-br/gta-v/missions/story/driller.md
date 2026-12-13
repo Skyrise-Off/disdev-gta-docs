@@ -22,9 +22,9 @@ generated: true
 <div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
 <div><dt>Passada por</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
-<div><dt>Local</dt><dd><span class="vval">*La Mesa, East Los Santos</span></dd></div>
+<div><dt>Local</dt><dd><span class="vval">La Mesa, East Los Santos</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/planning-the-big-score.html">Planning the Big Score</a></span></dd></div>
-<div><dt>Desbloqueia</dt><dd><span class="vval"><a href="../story/the-big-score.html">The Big Score (only if Sidetracked and Getaway Vehicle have already been completed)</a></span></dd></div>
+<div><dt>Desbloqueia</dt><dd><span class="vval"><a href="../story/the-big-score.html">The Big Score</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Conquista</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts do jogo</dt><dd><span class="vval"><span class="dd-code"><code>finale_heist_prepb</code><button type="button" class="vcopy" data-copy="finale_heist_prepb" data-done="Copiado" aria-label="Copiar finale_heist_prepb" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/finale_heist_prepb.c">.c</a> <span class="muted">(M_FINPRB)</span></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Objetivos de medalha de ouro
 
-- **Sneak Thief**: Steal the Cutter without being detected
-- **Time**: Complete within 05:00
+- **Sneak Thief**: Take the Cutter unseen.
+- **Time**: Under 05:00 in total.
 
 
-<small>Fontes: GTA Wiki ([Driller](https://gta.fandom.com/wiki/Driller)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-12.</small>
+<small>Fontes: GTA Wiki ([Driller](https://gta.fandom.com/wiki/Driller)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>

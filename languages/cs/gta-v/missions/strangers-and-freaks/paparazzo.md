@@ -24,7 +24,7 @@ generated: true
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">West Vinewood</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/pulling-favors.html">Pulling Favors</a></span></dd></div>
-<div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-the-sex-tape.html">Paparazzo - The Sex Tape</a>, Wildlife Photography Challenge (enhanced version only)</span></dd></div>
+<div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/paparazzo-the-sex-tape.html">Paparazzo - The Sex Tape</a>, Wildlife Photography Challenge</span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">PCJ 600</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>paparazzo1</code>, <code>paparazzo2</code>, <code>paparazzo3</code>, <code>paparazzo3a</code>, <code>paparazzo3b</code>, <code>paparazzo4</code>, <code>launcher_paparazzo</code></span></dd></div>
@@ -33,8 +33,8 @@ generated: true
 
 ## Cíle zlaté medaile
 
-- Smack Down: Ensure Beverly takes out his rival on the 1st attempt.
-- Picture Perfect: Help Beverly snap and inspect 3 photographs.
+- **Smack Down**: Beverly gets his rival on the first try.
+- **Picture Perfect**: Help Beverly take and check 3 photos.
 
 
-<small>Zdroje: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Navštíveno 2026-12-13.</small>

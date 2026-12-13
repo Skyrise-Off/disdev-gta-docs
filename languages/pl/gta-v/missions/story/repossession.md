@@ -33,16 +33,16 @@ generated: true
 
 ## Cele złotego medalu
 
-- **Mission Time**: Complete within 06:30.
-- **Trail Blazer**: Shoot the gasoline trail.
-- **Headshots**: Kill 6 enemies with a headshot.
-- **Accuracy**: Finish with a shooting accuracy of at least 70%.
+- **Mission Time**: Under 06:30 in total.
+- **Trail Blazer**: Set the petrol trail alight with a shot.
+- **Headshots**: 6 headshot kills.
+- **Accuracy**: Shooting accuracy: 70% or better.
 
 ## Odblokowana zawartość
 
 - Letter Scraps
-- New weapons in Ammu-Nation.
-- Simeon Yetarian as a Director Mode character.
-- Lamar is available for friend activities.
+- New weapons in Ammu-Nation
+- Director Mode: Simeon Yetarian
+- Lamar is available for friend activities
 
-<small>Źródła: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-12.</small>
+<small>Źródła: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>

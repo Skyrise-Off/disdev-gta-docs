@@ -34,4 +34,4 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 
-<small>Források: GTA Wiki ([Costa Del Perro](https://gta.fandom.com/wiki/Costa_Del_Perro)). Megtekintve: 2026-12-12.</small>
+<small>Források: GTA Wiki ([Costa Del Perro](https://gta.fandom.com/wiki/Costa_Del_Perro)). Megtekintve: 2026-12-13.</small>

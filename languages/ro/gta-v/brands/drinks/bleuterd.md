@@ -34,4 +34,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Blêuter'd](https://gta.fandom.com/wiki/Bl%C3%AAuter'd)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Blêuter'd](https://gta.fandom.com/wiki/Bl%C3%AAuter'd)). Consultat la 2026-12-13.</small>

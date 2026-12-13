@@ -44,4 +44,4 @@ Alle missioner i GTA V: historiemissionerne (en side hver), sidemissionerne, Str
 
 Kup har deres egen sektion: [Kup](../heists/index.md). Deres historiemissioner linker dertil.
 
-Kilder: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Set den 2026-12-12.
+Kilder: [GTA Wiki](https://gta.fandom.com/wiki/Missions_in_GTA_V), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Set den 2026-12-13.

@@ -22,8 +22,8 @@ generated: true
 <div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
-<div><dt>Yer</dt><dd><span class="vval">*Darnell Bros., La Mesa *Vangelico, Rockford Hills *Los Santos River, La Mesa</span></dd></div>
-<div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/carbine-rifles.html">Carbine Rifles (Loud approach)</a>, BZ Gas Grenades and Bugstars Equipment (Smart approach)</span></dd></div>
+<div><dt>Yer</dt><dd><span class="vval">Darnell Bros., La Mesa, Vangelico, Rockford Hills, Los Santos River, La Mesa</span></dd></div>
+<div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/carbine-rifles.html">Carbine Rifles</a>, <a href="../story/bz-gas-grenades.html">BZ Gas Grenades</a>, <a href="../story/bugstars-equipment.html">Bugstars Equipment</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a>, Crash Rescue</span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">Diamond Hard</span></dd></div>
@@ -35,13 +35,13 @@ Bu görev bir soygundur: [The Jewel Store Job](../../heists/the-jewel-store-job.
 
 ## Altın madalya hedefleri
 
-- **Quick Grab**: Steal the jewelry within 50 seconds.
-- **Protégé Protected**: Protect Franklin during the LS River chase.
-- **Clean Sweep**: Steal the jewelry from all 20 glass cabinets.
+- **Quick Grab**: Jewels grabbed in under 50 s.
+- **Protégé Protected**: Keep Franklin safe in the LS River chase.
+- **Clean Sweep**: All 20 display cases emptied.
 
 ## Açılan içerik
 
-- Carbine Rifle and Tear Gas available at Ammu-Nation
-- Special Carbine available at Ammu-Nation
+- Ammu-Nation: Carbine Rifle and Tear Gas
+- Ammu-Nation: Special Carbine
 
-<small>Kaynaklar: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-12.</small>
+<small>Kaynaklar: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>

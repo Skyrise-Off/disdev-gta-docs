@@ -34,4 +34,4 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 
-<small>Zdroje: GTA Wiki ([Genic](https://gta.fandom.com/wiki/Genic)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Genic](https://gta.fandom.com/wiki/Genic)). Navštíveno 2026-12-13.</small>

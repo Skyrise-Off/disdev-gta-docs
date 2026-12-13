@@ -33,8 +33,8 @@ generated: true
 
 ## Objetivos de medalla de oro
 
-- **Time**: Complete within 06:00
-- **Unhook Bonus**: Keep the vehicle hooked until delivery
+- **Time**: Under 06:00 in total.
+- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
 
 
-<small>Fuentes: GTA Wiki ([Still Pulling Favors](https://gta.fandom.com/wiki/Still_Pulling_Favors)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Still Pulling Favors](https://gta.fandom.com/wiki/Still_Pulling_Favors)). Consultado el 2026-12-13.</small>

@@ -36,4 +36,4 @@ generated: true
 Aucun objectif de médaille d’or listé par le wiki.
 
 
-<small>Sources: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Fucked Up](https://gta.fandom.com/wiki/Fucked_Up)). Consulté le 2026-12-13.</small>

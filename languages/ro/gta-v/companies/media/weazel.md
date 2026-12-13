@@ -35,4 +35,4 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 
-<small>Surse: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Consultat la 2026-12-12.</small>
+<small>Surse: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Consultat la 2026-12-13.</small>

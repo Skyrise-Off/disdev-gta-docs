@@ -53,4 +53,4 @@ generated: true
 <div class="vcard" id="vinewood"><span class="vpic vnopic">Logo yok</span><div class="vbody"><a class="vname" href="drinks/vinewood.html" title="Vinewood">Vinewood</a><span class="vsub vsub--none" title="ALCOHOL">ALCOHOL</span><dl class="vfields"><div><dt>Tür</dt><dd title="ALCOHOL"><span class="vval">ALCOHOL</span></dd></div><div><dt>Oyunlar</dt><dd title="—"><span class="vval">—</span></dd></div><div><dt>Yerler</dt><dd><span class="vval">—</span></dd></div></dl></div></div>
 </div>
 
-Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi, marka kategorileriyle (Fashion brands, Alcohol brands…) kesiştirildi, MediaWiki API ile okundu. Erişim tarihi: 2026-12-12.
+Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi, marka kategorileriyle (Fashion brands, Alcohol brands…) kesiştirildi, MediaWiki API ile okundu. Erişim tarihi: 2026-12-13.

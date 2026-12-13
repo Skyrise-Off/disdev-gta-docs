@@ -38,4 +38,4 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 - Whiz High Speed Phone
 
 
-<small>Fuentes: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Consultado el 2026-12-12.</small>
+<small>Fuentes: GTA Wiki ([Whiz](https://gta.fandom.com/wiki/Whiz)). Consultado el 2026-12-13.</small>

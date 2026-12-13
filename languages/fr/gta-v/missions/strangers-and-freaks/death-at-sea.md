@@ -23,7 +23,7 @@ generated: true
 <div><dt>Donnée par</dt><dd><span class="vval">Abigail Mathers</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Sonar Collections Dock, Paleto Cove</span></dd></div>
-<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Purchasing the Sonar Collections Dock</span></dd></div>
+<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Sonar Collections Dock bought</span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/what-lies-beneath.html">What Lies Beneath</a></span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
@@ -36,4 +36,4 @@ generated: true
 Aucun objectif de médaille d’or listé par le wiki.
 
 
-<small>Sources: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Consulté le 2026-12-12.</small>
+<small>Sources: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Consulté le 2026-12-13.</small>

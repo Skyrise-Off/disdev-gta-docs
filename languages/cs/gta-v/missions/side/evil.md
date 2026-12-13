@@ -36,4 +36,4 @@ generated: true
 Wiki neuvádí žádný cíl zlaté medaile.
 
 
-<small>Zdroje: GTA Wiki ([Evil](https://gta.fandom.com/wiki/Evil)). Navštíveno 2026-12-12.</small>
+<small>Zdroje: GTA Wiki ([Evil](https://gta.fandom.com/wiki/Evil)). Navštíveno 2026-12-13.</small>
