@@ -5,6 +5,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-13
+
+### Added
+- IPL index: the card of each update with its own page shows the update's official artwork from the GTA Wiki (18 updates: Heists, Executives and Other Criminals, Further Adventures in Finance and Felony, Import/Export, Gunrunning, The Doomsday Heist, After Hours, Arena War, The Diamond Casino & Resort, Los Santos Tuners, The Contract, Los Santos Drug Wars, The Chop Shop, Bottom Dollar Bounties, Agents of Sabotage, Money Fronts, A Safehouse in the Hills, The Cayo Perico Heist); the base game card shows the GTA V logo. Cards without a known artwork keep the generic picture.
+- Pictures of places: 19 known places (Arcadius Business Center, Maze Bank Tower, Lombank West, Maze Bank West, Diamond Casino & Resort, Bunkers, USS Luxington, Union Depository, Pillbox Hill Medical Center, Dignity, North Yankton, O'Neil Ranch, Trevor's Trailer…) get a small picture from the GTA Wiki in the Place column of the IPL pages (172 of the 279 named IPLs, which are the only IPLs of these places) and on the interiors page (43 of 385 interiors, those held by one of these IPLs). One picture serves every row of its place; each picture links to its wiki page. Nothing is matched by guess: places without a confirmed wiki match have no picture.
+- Where it is: a pin button next to every position inside the city of Los Santos (507 IPLs of 895, 281 interiors of 385) opens a small map: the wiki's Los Santos satellite map with a CSS-positioned dot. Nothing is loaded until the button is opened. The map covers the city only, so positions in Blaine County and beyond have no pin.
+- New texts in the 14 languages (`tools/build/i18n/place-ui.js`), data in `tools/build/data/place-pictures.json` (wiki page and file of each picture, calibration of the map).
+
 ## [2.3.2] - 2026-12-13
 
 ### Fixed

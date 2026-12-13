@@ -1,0 +1,50 @@
+{
+ "source": "Pictures are linked from the GTA Wiki (gta.fandom.com), never copied. Each entry names the wiki page and the file of its infobox or article picture (folder/file as in static.wikia.nocookie.net/gtawiki/images/). Only matches checked on the wiki are listed.",
+ "dlc": {
+  "mpheist": { "page": "GTA Online: Heists", "file": "0/02/HeistsUpdate-GTAO-Artwork.jpg" },
+  "mpapartment": { "page": "GTA Online: Executives and Other Criminals", "file": "3/30/Executives_And_Other_Criminals.jpg" },
+  "mpexecutive": { "page": "GTA Online: Further Adventures in Finance and Felony", "file": "7/7c/GTAOFAFF-Artwork-GTAO.jpg" },
+  "mpimportexport": { "page": "GTA Online: Import/Export", "file": "d/de/ImportExport-GTAO-Artwork.jpg" },
+  "mpgunrunning": { "page": "GTA Online: Gunrunning", "file": "3/39/Gunrunning-GTAO-Artwork.jpg" },
+  "mpchristmas2017": { "page": "GTA Online: The Doomsday Heist", "file": "a/a3/TheDoomsdayHeist-GTAO-Artwork.png" },
+  "mpbattle": { "page": "GTA Online: After Hours", "file": "1/1c/AfterHours-GTAO-Artwork.jpg" },
+  "mpchristmas2018": { "page": "GTA Online: Arena War", "file": "2/28/ArenaWar-GTAO-PosterOfficial.jpg" },
+  "mpvinewood": { "page": "GTA Online: The Diamond Casino & Resort", "file": "d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg" },
+  "mptuner": { "page": "GTA Online: Los Santos Tuners", "file": "6/68/GTAOnline-LosSantosTuners-Artwork.jpg" },
+  "mpsecurity": { "page": "GTA Online: The Contract", "file": "1/1c/GTAOnline-TheContract-Artwork.jpg" },
+  "mpchristmas3": { "page": "GTA Online: Los Santos Drug Wars", "file": "7/7d/LosSantosDrugWars-GTAOe-AnnouncementArtwork.jpg" },
+  "mp2023_02": { "page": "GTA Online: The Chop Shop", "file": "c/c5/TheChopShop-GTAO-Artwork.jpg" },
+  "mp2024_01": { "page": "GTA Online: Bottom Dollar Bounties", "file": "9/9c/BottomDollarBounties-GTAO-Artwork.jpg" },
+  "mp2024_02": { "page": "GTA Online: Agents of Sabotage", "file": "2/24/AgentsOfSabotage-GTAO-Artwork.jpg" },
+  "mp2025_01": { "page": "GTA Online: Money Fronts", "file": "6/61/MoneyFronts-GTAO-Artwork.jpg" },
+  "mp2025_02": { "page": "GTA Online: A Safehouse in the Hills", "file": "2/2c/ASafehouseInTheHills-GTAO-Artwork.png" },
+  "mpheist4": { "page": "GTA Online: The Cayo Perico Heist", "file": "5/55/TheCayoPericoHeist-GTAO-Artwork.jpg" }
+ },
+ "places": {
+  "North Yankton": { "page": "State of North Yankton", "file": "a/a5/StateofNorthYankton-GTAOe-GTAVe-Montage.jpg" },
+  "Union Depository": { "page": "Union Depository", "file": "e/e4/UnionDepository-GTAV-Logo.png" },
+  "Simeons Showroom": { "page": "Premium Deluxe Motorsport", "file": "1/1d/PremiumDeluxeMotorsport-GTAOe-Logo.png" },
+  "Pillbox Hospital": { "page": "Pillbox Hill Medical Center", "file": "a/a7/PillboxHillMedicalCenter-GTAV.png" },
+  "Coroner Morgue": { "page": "Los Santos County Coroner Office", "file": "8/89/LosSantosCountyCoronerOffice-GTAV.png" },
+  "Live Invader": { "page": "Lifeinvader Office", "file": "d/df/LifeinvaderOffice-GTAV.png" },
+  "Fame Or Shame": { "page": "Fame or Shame", "file": "0/09/FameorShame-GTAV-Logo.png" },
+  "Dignity Yacht": { "page": "Dignity", "file": "1/1d/Dignity-GTAV-front.jpg" },
+  "Cluckin Bell": { "page": "Clucking Bell Farms", "file": "f/f4/CluckingBellFarms-GTAOe-Exterior.png" },
+  "ONeils Farm": { "page": "O'Neil Ranch", "file": "5/5e/O%27NeilHouse-GTAV.png" },
+  "Trevors Trailer": { "page": "Trevor's Trailer", "file": "b/b2/TrevorTrailer-GTAV.png" },
+  "Maze Bank West": { "page": "Maze Bank West", "file": "d/dc/MazeBankWest-GTAV.png" },
+  "Lom Bank": { "page": "Lombank West", "file": "f/f9/LombankWest-GTAV.png" },
+  "Maze Bank Building": { "page": "Maze Bank Tower", "file": "a/af/MazeBankTower-GTAV-Overview.png" },
+  "Arcadius Business Centre": { "page": "Arcadius Business Center", "file": "d/d6/ArcadiusBusinessCenter-GTAV-Logo.png" },
+  "Online Bunkers": { "page": "Bunkers", "file": "f/f9/Gunrunning-GTAO-OfficialScreen-Bunker.jpg" },
+  "Diamond Casino & Resort": { "page": "GTA Online: The Diamond Casino & Resort", "file": "d/d2/TheDiamondCasino%26Resort-GTAO-PosterOfficial.jpg" },
+  "Aircraft Carrier": { "page": "USS Luxington ATT-16", "file": "f/f9/USSLuxington-GTAO-front.jpg" },
+  "Carwash": { "page": "Hands On Car Wash", "file": "0/02/HandOnCarWash-GTAV-Logo.png" }
+ },
+ "map": {
+  "page": "Los Santos (HD Universe)",
+  "file": "2/2e/LosSantos-GTAV-SatelliteMap.jpg",
+  "x0": -2770, "y0": 1315, "width": 5400,
+  "calibration": "Linear game-to-map transform (x0, y0 = game coordinates of the top-left corner, width = game units across the square map). Fitted on 14 landmarks (Del Perro pier, Maze Bank Arena, Kortz Center, Maze Bank Tower, LSIA terminal, port terminal, Diamond Casino, GWC golf course, Rockford Plaza, Pillbox Hill, Mission Row, Vespucci police, Mirror Park, Del Perro cemetery) and checked on screenshots."
+ }
+}
