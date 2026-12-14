@@ -1,26 +1,16 @@
 ---
+layout: null
 title: "Lure Predator"
-parent: "Marcas de vehículos"
-grand_parent: "Vehículos y marcas"
-nav_exclude: true
 permalink: "/es/gta-vi/vehicles/brands/lure-predator.html"
 lang: "es"
+nav_exclude: true
+search_exclude: true
+sitemap: false
 generated: true
-nav_url: "/es/gta-vi/vehicles/brands/"
 ---
-
-<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
-
-# Lure Predator
-
-
-
-<dl class="dd-facts">
-<div><dt>Vehículos</dt><dd><span class="vval">0</span></dd></div>
-<div><dt>Clases</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Lure_Predator" target="_blank" rel="noopener">Lure Predator</a></span></dd></div>
-</dl>
-
-Todavía no hay vehículos de esta marca en la lista de la wiki.
-
-<small>Nombres e imágenes: wiki de GTA (gta.fandom.com), consultada el 14 de diciembre de 2026, sin verificar con Rockstar. Imágenes enlazadas, nunca copiadas (Rockstar Games).</small>
+<!doctype html>
+<meta charset="utf-8">
+<title>Lure Predator</title>
+<link rel="canonical" href='{{ "/es/gta-vi/vehicles/brands/" | relative_url }}'>
+<meta http-equiv="refresh" content="0; url={{ "/es/gta-vi/vehicles/brands/" | relative_url }}">
+<p><a href='{{ "/es/gta-vi/vehicles/brands/" | relative_url }}'>Lure Predator</a></p>

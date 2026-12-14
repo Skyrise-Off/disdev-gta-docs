@@ -1,26 +1,16 @@
 ---
+layout: null
 title: "Sirius"
-parent: "Marki pojazdów"
-grand_parent: "Pojazdy i marki"
-nav_exclude: true
 permalink: "/pl/gta-vi/vehicles/brands/sirius.html"
 lang: "pl"
+nav_exclude: true
+search_exclude: true
+sitemap: false
 generated: true
-nav_url: "/pl/gta-vi/vehicles/brands/"
 ---
-
-<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
-
-# Sirius
-
-
-
-<dl class="dd-facts">
-<div><dt>Pojazdy</dt><dd><span class="vval">0</span></dd></div>
-<div><dt>Klasy</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Sirius" target="_blank" rel="noopener">Sirius</a></span></dd></div>
-</dl>
-
-Na liście wiki nie ma jeszcze pojazdu tej marki.
-
-<small>Nazwy i obrazy: wiki GTA (gta.fandom.com), sprawdzone 14 grudnia 2026, niepotwierdzone przez Rockstar. Obrazy linkowane, nigdy kopiowane (Rockstar Games).</small>
+<!doctype html>
+<meta charset="utf-8">
+<title>Sirius</title>
+<link rel="canonical" href='{{ "/pl/gta-vi/vehicles/brands/" | relative_url }}'>
+<meta http-equiv="refresh" content="0; url={{ "/pl/gta-vi/vehicles/brands/" | relative_url }}">
+<p><a href='{{ "/pl/gta-vi/vehicles/brands/" | relative_url }}'>Sirius</a></p>

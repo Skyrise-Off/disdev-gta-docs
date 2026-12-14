@@ -1,26 +1,16 @@
 ---
+layout: null
 title: "Western Company"
-parent: "Mărci de vehicule"
-grand_parent: "Vehicule și mărci"
-nav_exclude: true
 permalink: "/ro/gta-vi/vehicles/brands/westerncompany.html"
 lang: "ro"
+nav_exclude: true
+search_exclude: true
+sitemap: false
 generated: true
-nav_url: "/ro/gta-vi/vehicles/brands/"
 ---
-
-<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
-
-# Western Company
-
-<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/68/WesternCompany-GTAO-Logo.png/revision/latest?cb=20200418183423" alt="Logo Western Company" style="--logo-w: 85%" loading="lazy" decoding="async"></span>
-
-<dl class="dd-facts">
-<div><dt>Vehicule</dt><dd><span class="vval">0</span></dd></div>
-<div><dt>Clase</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Western_Company" target="_blank" rel="noopener">Western Company</a></span></dd></div>
-</dl>
-
-Încă niciun vehicul al acestei mărci în lista wiki-ului.
-
-<small>Nume și imagini: wiki-ul GTA (gta.fandom.com), consultat pe 14 decembrie 2026, neverificate la Rockstar. Imaginile sunt legate, niciodată copiate (Rockstar Games).</small>
+<!doctype html>
+<meta charset="utf-8">
+<title>Western Company</title>
+<link rel="canonical" href='{{ "/ro/gta-vi/vehicles/brands/" | relative_url }}'>
+<meta http-equiv="refresh" content="0; url={{ "/ro/gta-vi/vehicles/brands/" | relative_url }}">
+<p><a href='{{ "/ro/gta-vi/vehicles/brands/" | relative_url }}'>Western Company</a></p>

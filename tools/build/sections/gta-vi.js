@@ -50,8 +50,11 @@ VEHICLES.forEach(([cls, names, suffix], ci) => names.forEach(raw => {
   const brand = brandByName[knownNames.find(k => rest.startsWith(`${k} `))];
   CARS.push({ name, isNew: /\sVI$/.test(raw), year, brand, cls: CLASSES[ci], id: slugify(name), pic: PICS.vehicles[cls][raw] });
 }));
-const BRANDS = Object.values(brandByName).map(b => ({ ...b, cars: CARS.filter(c => c.brand === b) }))
+const ALL_BRANDS = Object.values(brandByName).map(b => ({ ...b, cars: CARS.filter(c => c.brand === b) }))
   .filter(b => b.listed || b.cars.length).sort((a, b) => a.name.localeCompare(b.name));
+// A brand page needs vehicles to show: brands the wiki lists without any vehicle yet have no page (their old address redirects to the brands index).
+const BRANDS = ALL_BRANDS.filter(b => b.cars.length);
+const EMPTY_BRANDS = ALL_BRANDS.filter(b => !b.cars.length);
 const byName = (a, b) => a.name.replace(/^'\d\d /, '').localeCompare(b.name.replace(/^'\d\d /, '')) || a.name.localeCompare(b.name);
 const newCount = list => list.filter(c => c.isNew).length;
 
@@ -182,6 +185,7 @@ ${U.brandsIntro(BRANDS.length)}
 
 <small>${esc(U.credit)}</small>
 `);
+  for (const b of EMPTY_BRANDS) redirectPage(lang, `gta-vi/vehicles/brands/${b.slug}.md`, b.name, link(lang, '/gta-vi/vehicles/brands/'));
   for (const b of BRANDS) {
     const list = b.cars.slice().sort(byName);
     const classes = CLASSES.filter(c => list.some(x => x.cls === c));
@@ -196,7 +200,9 @@ ${factsList([
   ['GTA Wiki', `<a href="${wikiUrl(b.wiki)}" target="_blank" rel="noopener">${esc(b.wiki.replace(/_/g, ' '))}</a>`],
 ])}
 
-${list.length ? `${U.brandModels(list.length)}\n\n${grid(list, U, t, { catalogue: '../catalogue/', brands: '' })}` : U.brandNone}
+${U.brandModels(list.length)}
+
+${grid(list, U, t, { catalogue: '../catalogue/', brands: '' })}
 
 <small>${esc(U.credit)}</small>
 `);

@@ -1,26 +1,16 @@
 ---
+layout: null
 title: "Shitzu"
-parent: "Voertuigmerken"
-grand_parent: "Voertuigen en merken"
-nav_exclude: true
 permalink: "/nl/gta-vi/vehicles/brands/shitzu.html"
 lang: "nl"
+nav_exclude: true
+search_exclude: true
+sitemap: false
 generated: true
-nav_url: "/nl/gta-vi/vehicles/brands/"
 ---
-
-<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
-
-# Shitzu
-
-<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/49/Logo-IV-Shitzu.png/revision/latest?cb=20181212074216" alt="Logo Shitzu" style="--logo-w: 39%" loading="lazy" decoding="async"></span>
-
-<dl class="dd-facts">
-<div><dt>Voertuigen</dt><dd><span class="vval">0</span></dd></div>
-<div><dt>Klassen</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Shitzu" target="_blank" rel="noopener">Shitzu</a></span></dd></div>
-</dl>
-
-Nog geen voertuig van dit merk in de wikilijst.
-
-<small>Namen en afbeeldingen: GTA-wiki (gta.fandom.com), geraadpleegd op 14 december 2026, niet bij Rockstar gecontroleerd. Afbeeldingen gelinkt, nooit gekopieerd (Rockstar Games).</small>
+<!doctype html>
+<meta charset="utf-8">
+<title>Shitzu</title>
+<link rel="canonical" href='{{ "/nl/gta-vi/vehicles/brands/" | relative_url }}'>
+<meta http-equiv="refresh" content="0; url={{ "/nl/gta-vi/vehicles/brands/" | relative_url }}">
+<p><a href='{{ "/nl/gta-vi/vehicles/brands/" | relative_url }}'>Shitzu</a></p>

@@ -1,26 +1,16 @@
 ---
+layout: null
 title: "Liberty City Cycles (LCC)"
-parent: "Marchi di veicoli"
-grand_parent: "Veicoli e marchi"
-nav_exclude: true
 permalink: "/it/gta-vi/vehicles/brands/lcc.html"
 lang: "it"
+nav_exclude: true
+search_exclude: true
+sitemap: false
 generated: true
-nav_url: "/it/gta-vi/vehicles/brands/"
 ---
-
-<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
-
-# Liberty City Cycles (LCC)
-
-<span class="dd-logo dd-logo--lg"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/Logo2-IV-LCC.png/revision/latest?cb=20130616145923" alt="Logo Liberty City Cycles (LCC)" style="--logo-w: 39%" loading="lazy" decoding="async"></span>
-
-<dl class="dd-facts">
-<div><dt>Veicoli</dt><dd><span class="vval">0</span></dd></div>
-<div><dt>Classi</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Liberty_City_Cycles" target="_blank" rel="noopener">Liberty City Cycles</a></span></dd></div>
-</dl>
-
-Ancora nessun veicolo di questo marchio nell'elenco della wiki.
-
-<small>Nomi e immagini: wiki di GTA (gta.fandom.com), consultata il 14 dicembre 2026, non verificati con Rockstar. Immagini collegate, mai copiate (Rockstar Games).</small>
+<!doctype html>
+<meta charset="utf-8">
+<title>Liberty City Cycles (LCC)</title>
+<link rel="canonical" href='{{ "/it/gta-vi/vehicles/brands/" | relative_url }}'>
+<meta http-equiv="refresh" content="0; url={{ "/it/gta-vi/vehicles/brands/" | relative_url }}">
+<p><a href='{{ "/it/gta-vi/vehicles/brands/" | relative_url }}'>Liberty City Cycles (LCC)</a></p>

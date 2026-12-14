@@ -10,9 +10,6 @@ cards:
     url: "/pl/gta-vi/vehicles/brands/1776.html"
     placeholder: "brand"
     badge: "1 pojazd"
-  - title: "Airgator Airboats"
-    url: "/pl/gta-vi/vehicles/brands/airgator-airboats.html"
-    placeholder: "brand"
   - title: "Albany"
     url: "/pl/gta-vi/vehicles/brands/albany.html"
     image: "https://static.wikia.nocookie.net/gtawiki/images/d/d1/Albany-GTAO-TextLogo.png/revision/latest?cb=20210827091242"
@@ -65,11 +62,6 @@ cards:
     fit: "logo"
     logo_w: 85
     badge: "7 pojazdów"
-  - title: "Canis"
-    url: "/pl/gta-vi/vehicles/brands/canis.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/a/ad/Canis-GTAO-Logo.png/revision/latest?cb=20180728205935"
-    fit: "logo"
-    logo_w: 40
   - title: "Cartright"
     url: "/pl/gta-vi/vehicles/brands/cartright.html"
     placeholder: "brand"
@@ -80,9 +72,6 @@ cards:
     fit: "logo"
     logo_w: 76
     badge: "1 pojazd"
-  - title: "Crest Kayaks"
-    url: "/pl/gta-vi/vehicles/brands/crest-kayaks.html"
-    placeholder: "brand"
   - title: "Decker"
     url: "/pl/gta-vi/vehicles/brands/decker.html"
     placeholder: "brand"
@@ -115,22 +104,12 @@ cards:
     fit: "logo"
     logo_w: 38
     badge: "2 pojazdy"
-  - title: "Enus"
-    url: "/pl/gta-vi/vehicles/brands/enus.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/1/1f/Enus-GTAO-Logo.png/revision/latest?cb=20200515065839"
-    fit: "logo"
-    logo_w: 54
   - title: "Fathom"
     url: "/pl/gta-vi/vehicles/brands/fathom.html"
     image: "https://static.wikia.nocookie.net/gtawiki/images/a/ae/Fathom-GTAO-Logo.png/revision/latest?cb=20181211201002"
     fit: "logo"
     logo_w: 52
     badge: "1 pojazd"
-  - title: "Gallivanter"
-    url: "/pl/gta-vi/vehicles/brands/gallivanter.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/d/d1/Gallivanter-GTAO-Logo.png/revision/latest?cb=20200418195300"
-    fit: "logo"
-    logo_w: 85
   - title: "Granforma"
     url: "/pl/gta-vi/vehicles/brands/granforma.html"
     placeholder: "brand"
@@ -189,23 +168,10 @@ cards:
     fit: "logo"
     logo_w: 39
     badge: "1 pojazd"
-  - title: "Lampadati"
-    url: "/pl/gta-vi/vehicles/brands/lampadati.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/6/69/Lampadati-GTAO-Logo2.png/revision/latest?cb=20200204200019"
-    fit: "logo"
-    logo_w: 72
   - title: "Lapwing"
     url: "/pl/gta-vi/vehicles/brands/lapwing.html"
     placeholder: "brand"
     badge: "5 pojazdów"
-  - title: "Liberty City Cycles (LCC)"
-    url: "/pl/gta-vi/vehicles/brands/lcc.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/5/5f/Logo2-IV-LCC.png/revision/latest?cb=20130616145923"
-    fit: "logo"
-    logo_w: 39
-  - title: "Lure Predator"
-    url: "/pl/gta-vi/vehicles/brands/lure-predator.html"
-    placeholder: "brand"
   - title: "Maibatsu"
     url: "/pl/gta-vi/vehicles/brands/maibatsu.html"
     image: "https://static.wikia.nocookie.net/gtawiki/images/b/b0/Maibatsu-GTAV-Logo.png/revision/latest?cb=20180722191815"
@@ -244,11 +210,6 @@ cards:
     fit: "logo"
     logo_w: 52
     badge: "1 pojazd"
-  - title: "Ocelot"
-    url: "/pl/gta-vi/vehicles/brands/ocelot.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/7/76/Ocelot-GTAO-Logo.png/revision/latest?cb=20200418172823"
-    fit: "logo"
-    logo_w: 39
   - title: "Pegassi"
     url: "/pl/gta-vi/vehicles/brands/pegassi.html"
     image: "https://static.wikia.nocookie.net/gtawiki/images/4/42/Pegassi-GTAO-Logo.png/revision/latest?cb=20200519135219"
@@ -265,11 +226,6 @@ cards:
     url: "/pl/gta-vi/vehicles/brands/piccia.html"
     placeholder: "brand"
     badge: "1 pojazd"
-  - title: "Principe"
-    url: "/pl/gta-vi/vehicles/brands/principe.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/7/77/Principe-GTAO-Logo.png/revision/latest?cb=20200418181722"
-    fit: "logo"
-    logo_w: 85
   - title: "Progen"
     url: "/pl/gta-vi/vehicles/brands/progen.html"
     image: "https://static.wikia.nocookie.net/gtawiki/images/9/9b/Progen-GTAO-Logo.png/revision/latest?cb=20200418161843"
@@ -280,24 +236,6 @@ cards:
     url: "/pl/gta-vi/vehicles/brands/pussycat.html"
     placeholder: "brand"
     badge: "1 pojazd"
-  - title: "Schyster"
-    url: "/pl/gta-vi/vehicles/brands/schyster.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/c/c2/Logo-IV-Schyster.png/revision/latest?cb=20181212080815"
-    fit: "logo"
-    logo_w: 39
-  - title: "Shitzu"
-    url: "/pl/gta-vi/vehicles/brands/shitzu.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/4/49/Logo-IV-Shitzu.png/revision/latest?cb=20181212074216"
-    fit: "logo"
-    logo_w: 39
-  - title: "Sirius"
-    url: "/pl/gta-vi/vehicles/brands/sirius.html"
-    placeholder: "brand"
-  - title: "Speedophile"
-    url: "/pl/gta-vi/vehicles/brands/speedophile.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/4/45/Speedophile-Preview-GTAO-Logo.png/revision/latest?cb=20180802004136"
-    fit: "logo"
-    logo_w: 39
   - title: "Stanley"
     url: "/pl/gta-vi/vehicles/brands/stanley.html"
     image: "https://static.wikia.nocookie.net/gtawiki/images/6/69/Logo-stanley.png/revision/latest?cb=20150314235816"
@@ -322,21 +260,6 @@ cards:
     fit: "logo"
     logo_w: 54
     badge: "11 pojazdów"
-  - title: "Vulcar"
-    url: "/pl/gta-vi/vehicles/brands/vulcar.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/6/68/Vulcar-GTAV-Logo.png/revision/latest?cb=20181211201331"
-    fit: "logo"
-    logo_w: 39
-  - title: "Western Company"
-    url: "/pl/gta-vi/vehicles/brands/westerncompany.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/6/68/WesternCompany-GTAO-Logo.png/revision/latest?cb=20200418183423"
-    fit: "logo"
-    logo_w: 85
-  - title: "Western Motorcycle Company"
-    url: "/pl/gta-vi/vehicles/brands/western.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/6/68/WMC-GTAO-Logo.png/revision/latest?cb=20200205080924"
-    fit: "logo"
-    logo_w: 47
   - title: "Whiffler"
     url: "/pl/gta-vi/vehicles/brands/whiffler.html"
     placeholder: "brand"
@@ -347,11 +270,6 @@ cards:
     fit: "logo"
     logo_w: 39
     badge: "1 pojazd"
-  - title: "Zirconium"
-    url: "/pl/gta-vi/vehicles/brands/zirconium.html"
-    image: "https://static.wikia.nocookie.net/gtawiki/images/7/78/Zirconium-Preview-GTAO-Logo.png/revision/latest?cb=20180802004510"
-    fit: "logo"
-    logo_w: 39
 permalink: "/pl/gta-vi/vehicles/brands/"
 icon: "tag"
 lang: "pl"
@@ -362,7 +280,7 @@ generated: true
 
 # Marki pojazdów
 
-Marki (68): podane przez wiki GTA dla GTA VI i znalezione w nazwach pojazdów.
+Marki (50): podane przez wiki GTA dla GTA VI i znalezione w nazwach pojazdów.
 
 {% include cards.html items=page.cards size="small" %}
 
