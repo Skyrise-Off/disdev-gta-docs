@@ -64,7 +64,7 @@ const vehicleCard = (v, t, L, dirs, opts = {}) => {
   const cls = `<a href="${dirs.catalogue}${CLASS_SLUG[v.class]}.html">${CLASSES[v.class]}</a>`;
   const edition = v.edition === 'enhanced' ? row(L.trunk.edition, esc(L.trunk.enhanced), L.trunk.enhancedLong) : '';
   return vcard({ id: opts.withId ? v.spawn : '', media: picture(v.image ? FIVEM_VEHICLE(v.spawn) : v.imageUrl, v.name, t.words.noImage),
-    body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row('Class', cls)}${edition}${trunkRows(v.trunk, L.trunk)}</dl>` });
+    body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row(L.labelClass, cls)}${edition}${trunkRows(v.trunk, L.trunk)}</dl>` });
 };
 
 // ---------- weapon components and tints (FiveM documentation) ----------
