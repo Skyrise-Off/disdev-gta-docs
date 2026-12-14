@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - One short sentence on both pages explaining the difference: an IPL is a map file loaded with RequestIpl, an interior (MLO) is a room already in the map, reached by its interior id and dressed with entity sets.
 
 ### Changed
+- The Interiors page is organised like the IPL pages: an index of cards by update, one page per update (8 groups), cards with the update artwork or the no-picture glyph, mini map pin (287 of 296), sections by kind of place, search and filters.
 - Interiors are back as their own page (the 2.4.1 merge mixed two different things). The IPL pages list only the 895 IPLs of the data (an interior that an IPL holds stays on that IPL's card). The Interiors page lists the 296 interiors that no IPL holds, by update, with the right way to use them (GetInteriorAtCoords, entity sets, RefreshInterior), never RequestIpl. Same cards, same menu entry in the 14 languages, old address works again.
 
 ### Removed

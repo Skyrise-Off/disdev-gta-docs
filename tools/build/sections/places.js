@@ -58,7 +58,7 @@ ${P.sources}
   const card = (pic, title, area, pills, rows, map) => `<div class="vcard dd-place-card">${pic}<div class="vbody">${cardName(title)}<span class="vsub vsub--none">${area ? esc(area) : '&nbsp;'}</span>${pills ? `<span class="dd-pills">${pills}</span>` : ''}<dl class="vfields">${rows}</dl>${map}</div></div>`;
   const interiorCard = i => {
     const w = whereMap(i.positions[0], i.name, U);
-    return card(cardPic(null, packBase(i.dlc), i.name), i.name, '', pill(short(I.cols.interior)) + pill(i.dlc, I.cols.dlc) + pill(`${short(P.interiorsCols[3])}: ${i.positions.length}`),
+    return card(cardPic(placeFor(null, i.name), packBase(i.dlc), i.name), i.name, '', pill(short(I.cols.interior)) + pill(i.dlc, I.cols.dlc) + pill(`${short(P.interiorsCols[3])}: ${i.positions.length}`),
       codeRow(short(P.interiorsCols[0]), i.name, L) + (i.positions.length ? posRow(short(P.interiorsCols[2]), i.positions[0], w) : ''), w.map);
   };
 
@@ -139,17 +139,33 @@ ${U.credit}
   for (const i of FREE_INTERIORS) ipacks[packBase(i.dlc)] = (ipacks[packBase(i.dlc)] || 0) + 1;
   const iGroup = i => { const p = packBase(i.dlc); return p === 'basegame' ? 'base-game' : /^patchday/.test(p) ? 'title-updates' : ipacks[p] >= 5 && dlcPacks[p] ? p : 'other-updates'; };
   const iOrder = ['base-game', 'title-updates', ...[...new Set(FREE_INTERIORS.map(iGroup))].filter(g => !['base-game', 'title-updates', 'other-updates'].includes(g)).sort(), 'other-updates'];
-  page(lang, 'gta-v/places/interiors.md', { title: X.interiors, parent: X.places, grand_parent: T.gtav, nav_order: 2 }, `
+  const iTitle = g => `${X.interiors}: ${groupTitle(g)}`;
+  const iArt = g => groupArt(g);
+  page(lang, 'gta-v/places/interiors.md', { title: X.interiors, parent: X.places, grand_parent: T.gtav, nav_order: 2, has_children: false, has_toc: false, cards: iOrder.map(g => ({ title: groupTitle(g), url: link(lang, `/gta-v/places/interiors/${g}.html`), ...iArt(g), badge: String(FREE_INTERIORS.filter(i => iGroup(i) === g).length) })) }, `
 # ${X.interiors}
 
 ${P.interiorsIntro(FREE_INTERIORS.length)} ${B.diff}
 
 ${B.noiplNote}
 
-${browse(FREE_INTERIORS.slice().sort(byName), iGroup, iOrder, groupTitle, interiorCard)}
+## ${I.browseHead}
+
+{% include cards.html items=page.cards size="small" %}
+
+${P.sources}
+`);
+  iOrder.forEach(g => {
+    const list = FREE_INTERIORS.filter(i => iGroup(i) === g).sort(byName);
+    page(lang, `gta-v/places/interiors/${g}.md`, { title: iTitle(g), parent: X.interiors, grand_parent: X.places, nav_exclude: true }, `
+# ${esc(groupTitle(g))}
+
+${P.interiorsIntro(list.length)} ${[...new Set(list.map(i => i.dlc))].map(c => "`" + c + "`").join(", ")}
+
+${browse(list, kindOf, KINDS, k => B.kinds[k], interiorCard)}
 
 ${P.sources}
 
 ${U.credit}
 `);
+  });
 };
