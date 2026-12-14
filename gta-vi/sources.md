@@ -1,7 +1,7 @@
 ---
 title: "Sources"
 parent: "GTA VI"
-nav_order: 5
+nav_order: 6
 icon: "book"
 lang: "en"
 generated: true
@@ -28,7 +28,12 @@ Every fact of the GTA VI section comes from one of these sources, all consulted 
 ## GTA Wiki (reference of this project)
 
 - [GTA Wiki: Grand Theft Auto VI](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI): general article, pictures.
+- [GTA Wiki: Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI): the vehicle names, classes and "new in GTA VI" marks of the [Vehicles](vehicles.md) page, and the vehicle systems of [Gameplay](gameplay.md). Wiki text is CC BY-SA; we copy names only.
 - [GTA Wiki: Vehicle manufacturers](https://gta.fandom.com/wiki/Vehicle_Manufacturers): the "games" column of each brand, read through the wiki on 12 December 2026.
+
+## GTABase (fan database, not official)
+
+- [GTABase: GTA 6](https://www.gtabase.com/fr/gta-6/) and [GTABase: vehicles](https://www.gtabase.com/fr/gta-6/vehicules/): general gameplay facts on [Gameplay](gameplay.md), marked "not verified". The site says its databases are protected, so we copied no list, name or number from them and link only.
 
 ## Press and others
 

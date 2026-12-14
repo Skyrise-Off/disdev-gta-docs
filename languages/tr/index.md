@@ -19,7 +19,7 @@ cards:
     icon: "code"
   - title: "GTA VI"
     url: "/tr/gta-vi/"
-    text: "Çıkış, mekânlar, karakterler ve markalar"
+    text: "Çıkış, mekânlar, karakterler, araçlar ve oynanış"
     icon: "beach"
 icon: "home"
 lang: "tr"

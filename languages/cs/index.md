@@ -19,7 +19,7 @@ cards:
     icon: "code"
   - title: "GTA VI"
     url: "/cs/gta-vi/"
-    text: "Vydání, místa, postavy a značky"
+    text: "Vydání, místa, postavy, vozidla a hratelnost"
     icon: "beach"
 icon: "home"
 lang: "cs"

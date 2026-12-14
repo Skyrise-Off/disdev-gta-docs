@@ -19,7 +19,7 @@ cards:
     icon: "code"
   - title: "GTA VI"
     url: "/gta-vi/"
-    text: "Release, locations, characters and brands"
+    text: "Release, locations, characters, vehicles and gameplay"
     icon: "beach"
 icon: "home"
 lang: "en"

@@ -19,7 +19,7 @@ cards:
     icon: "code"
   - title: "GTA VI"
     url: "/hu/gta-vi/"
-    text: "Megjelenés, helyszínek, szereplők és márkák"
+    text: "Megjelenés, helyszínek, szereplők, járművek és játékmenet"
     icon: "beach"
 icon: "home"
 lang: "hu"

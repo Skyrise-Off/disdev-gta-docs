@@ -19,7 +19,7 @@ cards:
     icon: "code"
   - title: "GTA VI"
     url: "/ro/gta-vi/"
-    text: "Lansare, locuri, personaje și mărci"
+    text: "Lansare, locuri, personaje, vehicule și gameplay"
     icon: "beach"
 icon: "home"
 lang: "ro"
