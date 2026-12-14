@@ -7,7 +7,7 @@ const VI = require('./gta-vi.js');
 
 module.exports = function buildHome(lang, s) {
   const { t, S, HX, T, n } = s;
-  page(lang, 'index.md', { title: T.home, nav_order: 1, permalink: link(lang, '/'), cards: [{ title: 'GTA V', url: link(lang, '/gta-v/'), image: GTAV_LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(674 / 515), text: t.home.gtavText }, { title: 'FiveM', url: link(lang, '/fivem/'), image: 'https://github.com/citizenfx.png?size=160', fit: 'contain', text: (FX[lang] || FX.en).homeText }, { title: 'GTA VI', url: link(lang, '/gta-vi/'), text: VI.homeText(lang) }] }, `
+  page(lang, 'index.md', { title: T.home, nav_order: 1, permalink: link(lang, '/'), cards: [{ title: 'GTA V', url: link(lang, '/gta-v/'), image: GTAV_LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(674 / 515), text: t.home.gtavText }, { title: 'FiveM', url: link(lang, '/fivem/'), image: 'https://github.com/citizenfx.png?size=160', fit: 'contain', text: (FX[lang] || FX.en).homeText }, { title: 'GTA VI', url: link(lang, '/gta-vi/'), image: VI.homeImage, text: VI.homeText(lang) }] }, `
 # DisDev GTA Docs
 
 ${t.home.intro}

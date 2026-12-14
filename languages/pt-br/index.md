@@ -19,6 +19,7 @@ cards:
     icon: "code"
   - title: "GTA VI"
     url: "/pt-br/gta-vi/"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/25/GTAVI-CoverArt.jpg/revision/latest/scale-to-width-down/480"
     text: "Lançamento, locais, personagens, veículos e jogabilidade"
     icon: "beach"
 icon: "home"

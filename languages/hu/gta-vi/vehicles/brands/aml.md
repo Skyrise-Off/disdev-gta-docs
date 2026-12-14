@@ -1,0 +1,31 @@
+---
+title: "AML"
+parent: "Járműmárkák"
+grand_parent: "Járművek és márkák"
+nav_exclude: true
+permalink: "/hu/gta-vi/vehicles/brands/aml.html"
+lang: "hu"
+generated: true
+nav_url: "/hu/gta-vi/vehicles/brands/"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# AML
+
+
+
+<dl class="dd-facts">
+<div><dt>Járművek</dt><dd><span class="vval">2</span></dd></div>
+<div><dt>Osztályok</dt><dd><span class="vval"><a href="../catalogue/trains.html">Trains</a></span></dd></div>
+<div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/AML" target="_blank" rel="noopener">AML</a></span></dd></div>
+</dl>
+
+2 jármű ettől a márkától a wiki listájában.
+
+<div class="vgrid">
+<div class="vcard" id="aml-205"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/f9/1010_train.png/revision/latest/scale-to-width-down/320" alt="AML 205" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="AML 205">AML 205</span><a class="vsub" href="aml.html"><span>AML</span></a><span class="vnew">Új a GTA VI-ban</span><dl class="vfields"><div><dt>Osztály</dt><dd><span class="vval"><a href="../catalogue/trains.html">Trains</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/AML_205" target="_blank" rel="noopener">AML 205</a></span></dd></div></dl></div></div>
+<div class="vcard" id="aml-c2"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/b/b7/5010_traincar2.png/revision/latest/scale-to-width-down/320" alt="AML C2" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="AML C2">AML C2</span><a class="vsub" href="aml.html"><span>AML</span></a><span class="vnew">Új a GTA VI-ban</span><dl class="vfields"><div><dt>Osztály</dt><dd><span class="vval"><a href="../catalogue/trains.html">Trains</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/AML_C2" target="_blank" rel="noopener">AML C2</a></span></dd></div></dl></div></div>
+</div>
+
+<small>Nevek és képek: GTA wiki (gta.fandom.com), megtekintve 2026. december 14-én, a Rockstarnál nem ellenőrizve. A képek hivatkozottak, soha nem másoltak (Rockstar Games).</small>

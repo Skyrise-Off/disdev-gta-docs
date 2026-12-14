@@ -310,3 +310,8 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .dd-browse.is-filtering .dd-sec .vgrid > .vcard:nth-child(n+13) { display: flex; }
 .dd-browse.is-filtering .dd-all { display: none; }
 .dd-browse .vcard[hidden], .dd-browse .dd-sec[hidden] { display: none; }
+
+// ---- GTA VI: "new in GTA VI" badge, class icon when the wiki has no picture, portraits framed on the face ----
+.vnew { align-self: flex-start; margin: 2px 0 0; padding: 1px 8px; border-radius: 999px; font-size: 0.7rem; line-height: 1.5; font-weight: 600; color: $link-color; background: rgba($link-color, 0.12); }
+.vnopic--glyph .icon { width: auto; height: 38%; aspect-ratio: 1; color: $dd-muted; }
+.vpic--portrait img { object-position: center 15%; }

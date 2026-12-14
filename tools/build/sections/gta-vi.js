@@ -1,81 +1,210 @@
-// GTA VI section: home page with cards + 6 pages (overview, locations, characters, vehicles and brands, gameplay, sources).
-// Bodies are in data/gta-vi/<slug>.en.md (English for every language, with the English note). Only facts with a public source:
-// anything unconfirmed is left out (see the "Not listed" notes inside the pages). The brand tables come from data/brands.json and
-// data/other-brands.json (the GTA Wiki "games" field), so they follow the data of the GTA V section.
+// GTA VI section: its own documentation, with no link to the GTA V pages (only the site menu is shared).
+// Home page with illustrated cards + overview, locations, characters, gameplay, sources, and the vehicles part:
+// gta-vi/vehicles/ (cards) -> catalogue (one page per class, one card per vehicle), brands (one page per brand), classes.
+// Bodies are in data/gta-vi/<slug>.en.md (English for every language, with the English note). Only facts with a public source.
+// Vehicle names: data/gta-vi-vehicles.js. Pictures: data/gta-vi-pictures.json and data/gta-vi-media.js, linked from the GTA Wiki,
+// never copied. Brands: data/brands.json and data/other-brands.json entries whose wiki "games" field names GTA VI, plus the
+// brands found in the vehicle names; a brand reuses the wiki logo URL only, its page is a GTA VI page.
 const fs = require('fs');
 const path = require('path');
 const VI = require('../i18n/gta-vi.js');
 const { brands, others, wikiUrl, esc } = require('../lib/data.js');
-const { page, link } = require('../lib/writer.js');
+const { wikiImg } = require('../lib/place-media.js');
+const { logoWidth, logoImg, row, cardName, subtitle } = require('../lib/html.js');
+const { page, link, redirectPage } = require('../lib/writer.js');
 const FX = require('../i18n/fivem.js');
 
-const DIR = path.join(__dirname, '..', 'data', 'gta-vi');
+const DIR = path.join(__dirname, '..', 'data');
 const VEHICLES = require('../data/gta-vi-vehicles.js');
+const PICS = JSON.parse(fs.readFileSync(path.join(DIR, 'gta-vi-pictures.json'), 'utf8'));
+const MEDIA = require('../data/gta-vi-media.js');
 const PAGES = ['overview', 'locations', 'characters', 'vehicles', 'gameplay', 'sources']; // order of VI[lang].pages
 const TITLE = 'GTA VI'; // the name of the game is not translated
-const read = f => fs.readFileSync(path.join(DIR, `${f}.en.md`), 'utf8');
+const read = f => fs.readFileSync(path.join(DIR, 'gta-vi', `${f}.en.md`), 'utf8').split('\n').slice(1).join('\n').trim();
 const inGtaVi = games => typeof games === 'string' && /\bGTA VI\b/.test(games);
 const plain = name => (typeof name === 'string' ? name : name.en);
+const slugify = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const pic = (entry, width = 480) => (entry ? wikiImg(entry[1], width) : undefined);
 
-// Tables of the vehicles page.
-const brandTable = () => {
-  const rows = brands.filter(b => inGtaVi(b.games)).sort((a, b) => a.name.localeCompare(b.name))
-    .map(b => `| [${b.name}](../gta-v/vehicles/brands/${b.slug}.md) | ${b.inspiration || '—'} | [Wiki](${wikiUrl(b.wiki)}) |`);
-  return `${rows.length} brands.\n\n| Brand (page of this site) | Real-world inspiration (wiki) | GTA Wiki |\n|---|---|---|\n${rows.join('\n')}`;
-};
-const otherTable = () => {
-  const rows = others.other.filter(o => inGtaVi(o.games)).sort((a, b) => plain(a.name).localeCompare(plain(b.name)))
-    .map(o => `| ${esc(plain(o.name))} | ${o.inspiration || '—'} | [Wiki](${wikiUrl(o.wiki)}) |`);
-  return `${rows.length} brands.\n\n| Brand | Real-world inspiration (wiki) | GTA Wiki |\n|---|---|---|\n${rows.join('\n')}`;
-};
+// ---------- vehicles ----------
+// Icon of each class (assets/images/icons.svg, Tabler): card title, and the picture of a vehicle the wiki has no picture of.
+const CLASS_ICON = { Coupes: 'car', 'Muscle cars': 'car', 'Off-road': 'car-4wd', Pickups: 'car-4wd', Sedans: 'car', 'Sports cars': 'car', Supercars: 'car', SUVs: 'car-suv', Vans: 'truck-delivery', 'Motorcycles and bicycles': 'motorbike', Watercraft: 'sailboat', Aircraft: 'plane', Trucks: 'truck', Utility: 'tool', Emergency: 'ambulance', Military: 'tank', Industrial: 'bulldozer', Transport: 'bus', Trains: 'train', Trailers: 'truck', Miscellaneous: 'steering-wheel' };
+const CLASSES = VEHICLES.map(([name]) => ({ name, slug: slugify(name), icon: CLASS_ICON[name] || 'car' }));
 
-// Table of every vehicle name the GTA Wiki lists, one sub-table per class (data/gta-vi-vehicles.js).
-// "New in GTA VI" = the wiki's trailing "VI" mark. The brand is the leading word(s) when they are a known brand, else "—".
-const brandNames = () => {
-  const names = brands.map(b => b.name).concat(others.other.map(o => plain(o.name)), VEHICLES.extraBrands);
-  return Array.from(new Set(names)).sort((a, b) => b.length - a.length);
+// Brands: the site's brand data listed by the wiki for GTA VI, and every brand prefix of a vehicle name.
+const BRAND_SRC = brands.map(b => ({ name: b.name, slug: b.slug, wiki: b.wiki, logo: b.logo, logoRatio: b.logoRatio, listed: inGtaVi(b.games) }))
+  .concat(others.other.map(o => ({ name: plain(o.name), slug: slugify(plain(o.name)), wiki: o.wiki, listed: inGtaVi(o.games) })))
+  .concat(VEHICLES.extraBrands.map(n => ({ name: n, slug: slugify(n), wiki: n.replace(/ /g, '_'), listed: false })));
+const brandByName = {};
+for (const b of BRAND_SRC) if (!brandByName[b.name]) brandByName[b.name] = b;
+const knownNames = Object.keys(brandByName).sort((a, b) => b.length - a.length);
+
+// One record per vehicle of the wiki list. "New in GTA VI" = the wiki's trailing "VI" mark; 'NN = model year.
+const CARS = [];
+VEHICLES.forEach(([cls, names, suffix], ci) => names.forEach(raw => {
+  const name = raw.replace(/\sVI$/, '') + (suffix || '');
+  const year = (name.match(/^'(\d\d)\s/) || [])[1];
+  const rest = name.replace(/^'\d\d\s/, '');
+  const brand = brandByName[knownNames.find(k => rest.startsWith(`${k} `))];
+  CARS.push({ name, isNew: /\sVI$/.test(raw), year, brand, cls: CLASSES[ci], id: slugify(name), pic: PICS.vehicles[cls][raw] });
+}));
+const BRANDS = Object.values(brandByName).map(b => ({ ...b, cars: CARS.filter(c => c.brand === b) }))
+  .filter(b => b.listed || b.cars.length).sort((a, b) => a.name.localeCompare(b.name));
+const byName = (a, b) => a.name.replace(/^'\d\d /, '').localeCompare(b.name.replace(/^'\d\d /, '')) || a.name.localeCompare(b.name);
+const newCount = list => list.filter(c => c.isNew).length;
+
+// Card of one vehicle (same component as the GTA V catalogue). dirs: path from the current page to the catalogue and brands folders.
+const carCard = (c, U, t, dirs) => {
+  const media = c.pic
+    ? `<span class="vpic"><img src="${pic(c.pic, 320)}" alt="${esc(c.name)}" width="160" height="90" loading="lazy" decoding="async"></span>`
+    : `<span class="vpic vnopic vnopic--glyph" role="img" aria-label="${esc(t.words.noImage)}" title="${esc(t.words.noImage)}">{% include icon.html name="${c.cls.icon}" %}</span>`;
+  const sub = c.brand ? subtitle(c.brand.name, `${dirs.brands}${c.brand.slug}.html`, c.brand.logo) : subtitle(t.words.noBrand);
+  const fields = [
+    row(U.cls, `<a href="${dirs.catalogue}${c.cls.slug}.html">${esc(c.cls.name)}</a>`),
+    c.year ? row(U.year, `'${c.year}`) : '',
+    row('GTA Wiki', c.pic && c.pic[0] ? `<a href="${wikiUrl(c.pic[0].replace(/ /g, '_'))}" target="_blank" rel="noopener">${esc(c.pic[0])}</a>` : `<a href="https://gta.fandom.com/wiki/Vehicles_in_GTA_VI" target="_blank" rel="noopener">Vehicles in GTA VI</a>`),
+  ].join('');
+  return `<div class="vcard" id="${c.id}">${media}<div class="vbody">${cardName(c.name)}${sub}${c.isNew ? `<span class="vnew">${esc(U.isNew)}</span>` : ''}<dl class="vfields">${fields}</dl></div></div>`;
 };
-const vehicleTable = () => {
-  const known = brandNames();
-  let total = 0;
-  const parts = VEHICLES.map(([cls, names, suffix]) => {
-    const rows = names.map(raw => {
-      const isNew = /\sVI$/.test(raw);
-      const shown = raw.replace(/\sVI$/, '') + (suffix || '');
-      const rest = shown.replace(/^'\d\d\s/, '');
-      const brand = known.find(k => rest.startsWith(`${k} `));
-      return `| ${shown} | ${brand || '—'} | ${isNew ? 'Yes' : ''} |`;
-    });
-    total += rows.length;
-    return `### ${cls} (${rows.length})\n\n| Vehicle | Brand | New in GTA VI |\n|---|---|---|\n${rows.join('\n')}`;
-  });
-  return `${total} entries in ${VEHICLES.length} classes.\n\n${parts.join('\n\n')}`;
-};
-const standoutList = () => VEHICLES.standout.map(n => `- ${n}`).join('\n');
+const grid = (list, U, t, dirs) => `<div class="vgrid">\n${list.map(c => carCard(c, U, t, dirs)).join('\n')}\n</div>`;
+// Picture of a class card: its first vehicle with a picture.
+const classPic = cls => (CARS.find(c => c.cls === cls && c.pic) || {}).pic;
+
+// ---------- locations and characters: cards with the official picture ----------
+const mediaCard = ([name, desc, wiki, file], fit) => `<div class="vcard"><span class="vpic vpic--cover${fit ? ' vpic--' + fit : ''}"><img src="${wikiImg(file, 480)}" alt="${esc(name)}" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody">${cardName(name)}${subtitle('GTA Wiki', wikiUrl(wiki.replace(/ /g, '_')))}<p class="vdesc">${esc(desc)}</p></div></div>`;
+const mediaGrid = (list, fit) => `<div class="vgrid">\n${list.map(x => mediaCard(x, fit)).join('\n')}\n</div>`;
 
 module.exports = function buildGtaVi(lang, s) {
-  const { t } = s;
-  const G = VI[lang];
+  const { t, n } = s;
+  const G = VI[lang], U = G.ui;
   const note = lang === 'en' ? '' : `\n\n<small>${esc((FX[lang] || FX.en).englishNote)}</small>`;
-  page(lang, 'gta-vi/index.md', { title: TITLE, nav_order: 4, has_children: true, has_toc: false, cards: PAGES.map((slug, i) => ({ title: G.pages[i][0], url: link(lang, `/gta-vi/${slug}.html`), text: G.pages[i][1] })) }, `
+  const P = PICS.pages;
+  const title = i => G.pages[i][0];
+
+  // Home of the section: one illustrated card per page.
+  const art = { overview: { image: pic(P.overview) }, locations: { image: pic(P.locations) }, characters: { image: pic(P.characters) },
+    vehicles: { image: pic(P.vehicles), fit: 'contain', badge: n('vehicle', CARS.length) }, gameplay: { image: pic(P.gameplay) },
+    sources: { image: wikiImg(P.logo[1], 480), fit: 'logo', tone: 'dark', logo_w: logoWidth(807 / 540) } };
+  page(lang, 'gta-vi/index.md', { title: TITLE, nav_order: 4, has_children: true, has_toc: false,
+    cards: PAGES.map((slug, i) => ({ title: title(i), url: link(lang, slug === 'vehicles' ? '/gta-vi/vehicles/' : `/gta-vi/${slug}.html`), text: G.pages[i][1], ...art[slug] })) }, `
 # ${TITLE}
 
-${t.gtav.intro}
+<img class="dd-banner" src="${wikiImg(P.banner[1], 960)}" alt="" width="960" height="540">
+
+${U.intro}
 
 {% include cards.html items=page.cards %}
+
+<small>${esc(U.credit)}</small>
 `);
+
+  // Overview, locations, characters, gameplay, sources.
   PAGES.forEach((slug, i) => {
-    let body = read(slug).split('\n').slice(1).join('\n').trim();
-    if (slug === 'vehicles') {
-      body = body.replace('<!--VEHICLES-->', vehicleTable).replace('<!--STANDOUT-->', standoutList)
-        .replace('<!--BRANDS-->', brandTable).replace('<!--OTHERS-->', otherTable);
-    }
-    page(lang, `gta-vi/${slug}.md`, { title: G.pages[i][0], parent: TITLE, nav_order: i + 1 }, `
-# ${G.pages[i][0]}
+    if (slug === 'vehicles') return;
+    const body = read(slug).replace('<!--REGIONS-->', () => mediaGrid(MEDIA.regions))
+      .replace('<!--PROTAGONISTS-->', () => mediaGrid(MEDIA.protagonists, 'portrait')).replace('<!--SUPPORTING-->', () => mediaGrid(MEDIA.supporting, 'portrait'));
+    page(lang, `gta-vi/${slug}.md`, { title: title(i), parent: TITLE, nav_order: i + 1 }, `
+# ${title(i)}
 
 ${body}${note}
 `);
   });
+
+  // Vehicles: index with three cards.
+  const V = title(3);
+  const pegassi = BRANDS.find(b => b.slug === 'pegassi');
+  page(lang, 'gta-vi/vehicles/index.md', { title: V, parent: TITLE, nav_order: 4, has_children: true, has_toc: false, cards: [
+    { title: U.catalogue, url: link(lang, '/gta-vi/vehicles/catalogue/'), image: pic(P.vehicles), fit: 'contain', text: U.catalogueCard(CARS.length, CLASSES.length) },
+    { title: U.brands, url: link(lang, '/gta-vi/vehicles/brands/'), ...(pegassi && pegassi.logo ? { image: pegassi.logo, fit: 'logo', logo_w: logoWidth(pegassi.logoRatio) } : { placeholder: 'brand' }), text: U.brandsCard(BRANDS.length) },
+    { title: U.classes, url: link(lang, '/gta-vi/vehicles/classes.html'), image: pic(classPic(CLASSES.find(c => c.name === 'Emergency'))), fit: 'contain', text: U.classesCard(CLASSES.length) },
+  ] }, `
+# ${V}
+
+${read('vehicles').replace('<!--CARDS-->', '{% include cards.html items=page.cards %}')}${note}
+`);
+  redirectPage(lang, 'gta-vi/vehicles.md', V, link(lang, '/gta-vi/vehicles/'));
+
+  // Catalogue: one card per class, then the standout vehicles.
+  const standout = VEHICLES.standout.map(name => ({ name, pic: PICS.standout[name] }));
+  page(lang, 'gta-vi/vehicles/catalogue/index.md', { title: U.catalogue, parent: V, grand_parent: TITLE, nav_order: 1, has_children: true, has_toc: false,
+    cards: CLASSES.map(c => { const list = CARS.filter(x => x.cls === c); const p = classPic(c);
+      return { title: c.name, url: link(lang, `/gta-vi/vehicles/catalogue/${c.slug}.html`), icon: c.icon, ...(p ? { image: pic(p), fit: 'contain' } : {}), badge: n('vehicle', list.length) }; }) }, `
+# ${U.catalogue}
+
+${U.catalogueIntro(CARS.length)}
+
+{% include cards.html items=page.cards %}
+
+## ${U.standout}
+
+${U.standoutIntro}
+
+<div class="vgrid">
+${standout.map(x => `<div class="vcard">${x.pic ? `<span class="vpic vpic--cover"><img src="${pic(x.pic, 480)}" alt="${esc(x.name)}" width="160" height="90" loading="lazy" decoding="async"></span>` : `<span class="vpic vnopic vnopic--glyph" role="img" aria-label="${esc(t.words.noImage)}" title="${esc(t.words.noImage)}">{% include icon.html name="car" %}</span>`}<div class="vbody">${cardName(x.name)}${subtitle('GTA Wiki', 'https://gta.fandom.com/wiki/Vehicles_in_GTA_VI')}</div></div>`).join('\n')}
+</div>
+
+<small>${esc(U.credit)}</small>
+`);
+  CLASSES.forEach((c, i) => {
+    const list = CARS.filter(x => x.cls === c).sort(byName);
+    page(lang, `gta-vi/vehicles/catalogue/${c.slug}.md`, { title: c.name, parent: U.catalogue, grand_parent: V, nav_order: i + 1, nav_exclude: true, icon: c.icon }, `
+# ${c.name}
+
+${U.classIntro(list.length, newCount(list))} [${U.catalogue}](index.md) · [${U.classes}](../classes.md) · [${U.brands}](../brands/index.md)
+
+${grid(list, U, t, { catalogue: '', brands: '../brands/' })}
+
+<small>${esc(U.credit)}</small>
+`);
+  });
+
+  // Classes: table with the counts.
+  page(lang, 'gta-vi/vehicles/classes.md', { title: U.classes, parent: V, grand_parent: TITLE, nav_order: 3 }, `
+# ${U.classes}
+
+${U.classesIntro}
+
+| ${U.classesCols.join(' | ')} |
+|---|---|---|
+${CLASSES.map(c => { const list = CARS.filter(x => x.cls === c); return `| [${c.name}](catalogue/${c.slug}.md) | ${list.length} | ${newCount(list)} |`; }).join('\n')}
+
+<small>${esc(U.credit)}</small>
+`);
+
+  // Brands: cards, then one page per brand with its vehicles.
+  page(lang, 'gta-vi/vehicles/brands/index.md', { title: U.brands, parent: V, grand_parent: TITLE, nav_order: 2, has_children: true, has_toc: false,
+    cards: BRANDS.map(b => ({ title: b.name, url: link(lang, `/gta-vi/vehicles/brands/${b.slug}.html`), ...(b.logo ? { image: b.logo, fit: 'logo', logo_w: logoWidth(b.logoRatio) } : { placeholder: 'brand' }), badge: b.cars.length ? n('vehicle', b.cars.length) : '' })) }, `
+# ${U.brands}
+
+${U.brandsIntro(BRANDS.length)}
+
+{% include cards.html items=page.cards size="small" %}
+
+<small>${esc(U.credit)}</small>
+`);
+  for (const b of BRANDS) {
+    const list = b.cars.slice().sort(byName);
+    const classes = CLASSES.filter(c => list.some(x => x.cls === c));
+    page(lang, `gta-vi/vehicles/brands/${b.slug}.md`, { title: b.name, parent: U.brands, grand_parent: V, nav_exclude: true }, `
+# ${b.name}
+
+${b.logo ? logoImg(b.logo, 'Logo ' + b.name, b.logoRatio, 'lg') : ''}
+
+<dl class="dd-facts">
+${[
+  [U.facts[0], String(list.length)],
+  [U.facts[1], classes.map(c => `<a href="../catalogue/${c.slug}.html">${esc(c.name)}</a>`).join(', ') || '—'],
+  ['GTA Wiki', `<a href="${wikiUrl(b.wiki)}" target="_blank" rel="noopener">${esc(b.wiki.replace(/_/g, ' '))}</a>`],
+].map(([k, v]) => row(k, v)).join('\n')}
+</dl>
+
+${list.length ? `${U.brandModels(list.length)}\n\n${grid(list, U, t, { catalogue: '../catalogue/', brands: '' })}` : U.brandNone}
+
+<small>${esc(U.credit)}</small>
+`);
+  }
 };
 module.exports.homeText = lang => VI[lang].home;
 module.exports.TITLE = TITLE;
+module.exports.homeImage = pic(PICS.pages.overview);
+module.exports.CARS = CARS;

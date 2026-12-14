@@ -3,6 +3,7 @@ title: "Spelupplägg"
 parent: "GTA VI"
 nav_order: 5
 permalink: "/sv/gta-vi/gameplay.html"
+icon: "device-gamepad-2"
 lang: "sv"
 generated: true
 ---
@@ -46,7 +47,7 @@ Gameplay systems reported for GTA VI. Everything on this page comes from the com
 
 | System | What the sources say | Source |
 |---|---|---|
-| Handling and damage | Heavier, more realistic handling than GTA V; an overturned vehicle can be flipped back; more detailed crash damage. | GTABase (not verified) |
+| Handling and damage | Heavier, more realistic handling; an overturned vehicle can be flipped back; more detailed crash damage. | GTABase (not verified) |
 | Fuel | Cars and motorbikes use fuel (low-fuel warning, fuel stations); electric vehicles recharge at charging stations. | GTABase (not verified) |
 | Vehicle security | A parked vehicle may be locked, alarmed, keyless or fitted with a tracker. The player scans it with the WAiNK app, can hotwire it, and needs a key cloner for keyless models. | GTA Wiki, GTABase (not verified) |
 | Trackers | Three kinds: none (the vehicle can be registered or sold); standard (blocks modification until it is registered, which is done at a Pay 'n' Spray once available); advanced (alerts the police when the vehicle slows or stops, and needs story progress before it can be registered or sold). | GTA Wiki (not verified) |

@@ -7,25 +7,37 @@ cards:
   - title: "Genel bakış ve çıkış"
     url: "/tr/gta-vi/overview.html"
     text: "Çıkış, platformlar, ertelemeler ve resmî olarak bilinenler."
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/25/GTAVI-CoverArt.jpg/revision/latest/scale-to-width-down/480"
     icon: "rocket"
   - title: "Mekânlar"
     url: "/tr/gta-vi/locations.html"
     text: "Leonida, Vice City ve Rockstar’ın gösterdiği bölgeler."
+    image: "https://static.wikia.nocookie.net/gtawiki/images/f/fa/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS8.jpg/revision/latest/scale-to-width-down/480"
     icon: "map-pin"
   - title: "Karakterler"
     url: "/tr/gta-vi/characters.html"
     text: "Rockstar’ın tanıttığı kahramanlar ve ana karakterler."
+    image: "https://static.wikia.nocookie.net/gtawiki/images/9/99/Artwork-JasonandLuciaTrailer2-GTAVI.jpg/revision/latest/scale-to-width-down/480"
     icon: "users"
   - title: "Araçlar ve markalar"
-    url: "/tr/gta-vi/vehicles.html"
+    url: "/tr/gta-vi/vehicles/"
     text: "GTA Wiki’nin GTA VI için listelediği tüm araçlar ve markalar."
+    image: "https://static.wikia.nocookie.net/gtawiki/images/0/00/Declasse_Akane.png/revision/latest/scale-to-width-down/480"
+    fit: "contain"
+    badge: "306 araç"
     icon: "car"
   - title: "Oynanış"
     url: "/tr/gta-vi/gameplay.html"
     text: "Topluluğun bildirdiği sistemler: polis arama seviyesi, araç güvenliği, garajlar, günlük yaşam."
+    image: "https://static.wikia.nocookie.net/gtawiki/images/c/c9/OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS5.jpg/revision/latest/scale-to-width-down/480"
+    icon: "device-gamepad-2"
   - title: "Kaynaklar"
     url: "/tr/gta-vi/sources.html"
     text: "Her bilginin kaynağı ve başvuru tarihleri."
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480"
+    fit: "logo"
+    tone: "dark"
+    logo_w: 48
     icon: "book"
 permalink: "/tr/gta-vi/"
 icon: "beach"
@@ -37,6 +49,10 @@ generated: true
 
 # GTA VI
 
-Bir kategori seçin.
+<img class="dd-banner" src="https://static.wikia.nocookie.net/gtawiki/images/0/05/Artwork-Trailer1-original-GTAVI.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540">
+
+GTA VI hakkında herkese açık bilgiler: çıkış, mekânlar, karakterler, araçlar ve oynanış. Her bilginin kaynağı var.
 
 {% include cards.html items=page.cards %}
+
+<small>Adlar ve görseller: GTA Wiki (gta.fandom.com), 14 Aralık 2026 tarihinde bakıldı, Rockstar ile doğrulanmadı. Görseller bağlantılıdır, asla kopyalanmaz (Rockstar Games).</small>

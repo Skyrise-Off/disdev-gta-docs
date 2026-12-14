@@ -1,0 +1,30 @@
+---
+title: "Hulls"
+parent: "Mărci de vehicule"
+grand_parent: "Vehicule și mărci"
+nav_exclude: true
+permalink: "/ro/gta-vi/vehicles/brands/hulls.html"
+lang: "ro"
+generated: true
+nav_url: "/ro/gta-vi/vehicles/brands/"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Hulls
+
+
+
+<dl class="dd-facts">
+<div><dt>Vehicule</dt><dd><span class="vval">1</span></dd></div>
+<div><dt>Clase</dt><dd><span class="vval"><a href="../catalogue/transport.html">Transport</a></span></dd></div>
+<div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Hulls" target="_blank" rel="noopener">Hulls</a></span></dd></div>
+</dl>
+
+1 vehicule ale acestei mărci în lista wiki-ului.
+
+<div class="vgrid">
+<div class="vcard" id="hulls-seacab"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/7/70/Hulls_Seacab.png/revision/latest/scale-to-width-down/320" alt="Hulls Seacab" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Hulls Seacab">Hulls Seacab</span><a class="vsub" href="hulls.html"><span>Hulls</span></a><span class="vnew">Nou în GTA VI</span><dl class="vfields"><div><dt>Clasă</dt><dd><span class="vval"><a href="../catalogue/transport.html">Transport</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Seacab" target="_blank" rel="noopener">Seacab</a></span></dd></div></dl></div></div>
+</div>
+
+<small>Nume și imagini: wiki-ul GTA (gta.fandom.com), consultat pe 14 decembrie 2026, neverificate la Rockstar. Imaginile sunt legate, niciodată copiate (Rockstar Games).</small>

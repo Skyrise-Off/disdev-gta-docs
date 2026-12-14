@@ -18,14 +18,14 @@ GTA VI takes place in Leonida, a fictional US state, with Vice City as its main 
 
 On 6 May 2025 Rockstar presented six regions of Leonida ([Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi)); the official site names the same places ([Vice City page](https://www.rockstargames.com/VI/vice-city)). The short descriptions are ours, from those sources.
 
-| Region | What Rockstar shows |
-|---|---|
-| Vice City | The main city. Named areas: Ocean Beach, Little Cuba, the Tisha-Wocka flea market, VC Port. |
-| Leonida Keys | A beach and island area that mirrors the Florida Keys: boating, retirees, sea turtles. |
-| Grassrivers | A swamp region with dangerous wildlife. |
-| Port Gellhorn | A former holiday spot with abandoned shops. |
-| Ambrosia | Called the heart of Leonida: factories, traditional values, a local biker gang. |
-| Mount Kalaga National Park | Wilderness with trails for hunting, fishing and off-roading. |
+<div class="vgrid">
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/2/2c/ViceCity-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Vice City" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Vice City">Vice City</span><a class="vsub" href="https://gta.fandom.com/wiki/Vice_City_(HD_Universe)"><span>GTA Wiki</span></a><p class="vdesc">The main city. Named areas: Ocean Beach, Little Cuba, the Tisha-Wocka flea market, VC Port.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/59/LeonidaKeys-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Leonida Keys" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Leonida Keys">Leonida Keys</span><a class="vsub" href="https://gta.fandom.com/wiki/Leonida_Keys"><span>GTA Wiki</span></a><p class="vdesc">A beach and island area that mirrors the Florida Keys: boating, retirees, sea turtles.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/d3/Grassrivers-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Grassrivers" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Grassrivers">Grassrivers</span><a class="vsub" href="https://gta.fandom.com/wiki/Grassrivers"><span>GTA Wiki</span></a><p class="vdesc">A swamp region with dangerous wildlife.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/9f/PortGellhorn-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Port Gellhorn" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Port Gellhorn">Port Gellhorn</span><a class="vsub" href="https://gta.fandom.com/wiki/Port_Gellhorn"><span>GTA Wiki</span></a><p class="vdesc">A former holiday spot with abandoned shops.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/60/Ambrosia-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Ambrosia" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Ambrosia">Ambrosia</span><a class="vsub" href="https://gta.fandom.com/wiki/Ambrosia"><span>GTA Wiki</span></a><p class="vdesc">Called the heart of Leonida: factories, traditional values, a local biker gang.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/1e/MountKalaga-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Mount Kalaga National Park" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Mount Kalaga National Park">Mount Kalaga National Park</span><a class="vsub" href="https://gta.fandom.com/wiki/Mount_Kalaga_National_Park"><span>GTA Wiki</span></a><p class="vdesc">Wilderness with trails for hunting, fishing and off-roading.</p></div></div>
+</div>
 
 ## Other named places
 
@@ -41,8 +41,8 @@ The [GTA Wiki article](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) (read 14
 
 ## Not available yet
 
-No coordinates, zone names, interior ids or IPL names for GTA VI are public in our sources. When game data or data dumps exist, this page gets the same tables as [GTA V Places](../gta-v/places/index.md). For the GTA V equivalents see [zones](../gta-v/places/zones.md) and [interiors](../gta-v/places/interiors.md).
+No coordinates, zone names, interior ids or IPL names for GTA VI are public in our sources. This page will list them when game data is available.
 
-Pictures: Rockstar's official screenshots and the [GTA Wiki article on GTA VI](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) show the regions; we link and never copy them.
+Pictures: official Rockstar postcards hosted by the [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI), linked and never copied.
 
 <small>Descrierile tehnice sunt în engleză.</small>
