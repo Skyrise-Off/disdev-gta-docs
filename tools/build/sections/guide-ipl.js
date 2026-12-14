@@ -11,7 +11,7 @@ const DIR = path.join(__dirname, '..', 'data', 'guide-ipl');
 const PAGES = [['01-concepts', 'concepts'], ['02-loading-ipls', 'loading-ipls'], ['03-entity-sets-and-styles', 'entity-sets-and-styles'], ['04-recipes', 'recipes'], ['05-troubleshooting', 'troubleshooting'], ['06-performance-and-good-practice', 'performance'], ['07-using-disdev-ipl', 'using-disdev-ipl']];
 const read = f => fs.readFileSync(path.join(DIR, `${f}.en.md`), 'utf8');
 // Links between the guide pages: 02-loading-ipls.md -> loading-ipls.md
-const links = md => PAGES.reduce((s, [file, slug]) => s.split(`${file}.md`).join(`${slug}.md`), md);
+const links = md => md.replace(/\]\(guide:([a-z-]+)/g, "]($1.md");
 
 const guideTitle = lang => GUIDE[lang][0];
 const guideCard = (lang, url) => ({ title: GUIDE[lang][0], url, image: '/assets/images/cards/places.webp', text: GUIDE[lang][1], badge: String(PAGES.length) });
