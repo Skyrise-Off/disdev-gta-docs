@@ -5,8 +5,8 @@ const { PP, wikiImg, dlcArt, placeFor, placePic, whereMap, PIN } = require('../l
 const PLACE_UI = require('../i18n/place-ui.js');
 const BROWSE = require('../i18n/place-browse.js');
 const { KINDS, kindOf } = require('../lib/place-kinds.js');
-const { copyBtn, row, codeRow, picture, cardName } = require('../lib/html.js');
-const { page, link, sourcesLine, redirectPage } = require('../lib/writer.js');
+const { copyBtn, codeRow, picture, cardName } = require('../lib/html.js');
+const { page, link, sourcesLine } = require('../lib/writer.js');
 const buildGuide = require('./guide-ipl.js');
 
 // pack code -> group of the IPL pages: base game, title updates, one page per update with 5 IPLs or more, the rest together.
@@ -19,7 +19,6 @@ const packCount = {};
 for (const i of ALL) packCount[packBase(i.dlc)] = (packCount[packBase(i.dlc)] || 0) + 1;
 const groupOf = i => { const p = packBase(i.dlc); return p === 'basegame' ? 'base-game' : /^patchday/.test(p) ? 'title-updates' : packCount[p] >= 5 && dlcPacks[p] ? p : 'other-updates'; };
 const GROUPS = [...new Set(['base-game', 'title-updates', ...ALL.map(groupOf).filter(g => !['base-game', 'title-updates', 'other-updates'].includes(g)).sort((a, b) => ALL.findIndex(i => groupOf(i) === a) - ALL.findIndex(i => groupOf(i) === b)), 'other-updates'])].filter(g => ALL.some(i => groupOf(i) === g));
-const CATEGORIES = [...new Set(ipls.filter(i => i.category).map(i => i.category))].sort();
 
 module.exports = function buildPlaces(lang, s) {
   const { S, T, L, t } = s;

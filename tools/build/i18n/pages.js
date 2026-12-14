@@ -63,7 +63,6 @@ const en = {
 const N = '`RequestIpl(name)` (`REQUEST_IPL`, `0x41B4893843BBDB74`), `RemoveIpl(name)` (`REMOVE_IPL`, `0xEE6C5AD3ECE0A82D`), `IsIplActive(name)` (`IS_IPL_ACTIVE`, `0x88A741E44A2B3495`)';
 const SRC = '[DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) (`ipls.json`, v3717)';
 const NATREF = '[FiveM native reference](https://docs.fivem.net/natives/)';
-const SAINAN = '[Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts)';
 
 const fr = {
   titles: { ipls: 'IPL' },

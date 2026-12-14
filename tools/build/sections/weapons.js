@@ -1,7 +1,7 @@
 // Weapons: section page, one page per category and per weapon (components, tints), all components, manufacturers.
 const fs = require('fs'), path = require('path');
 const { ROOT, COMPONENTS, brands, others, weapons, makers, WEAPON_CATS, wikiUrl, fileUrl, esc, dlcLabel, makerOf, weaponCat } = require('../lib/data.js');
-const { logoWidth, logoImg, joaat, copyBtn, row, codeRow, picture, cardName, subtitle, COMP_TYPES, compType, compAnchor, compIndex, swatch, wikiPictures } = require('../lib/html.js');
+const { logoWidth, logoImg, joaat, copyBtn, row, codeRow, vgrid, picture, cardName, subtitle, COMP_TYPES, compType, compAnchor, compIndex, swatch, wikiPictures } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 
 module.exports = function buildWeapons(lang, s) {
@@ -46,9 +46,7 @@ ${W.sources} ${sourcesLine(t)}
 
 ${W.catIntro(list.length)} ${W.backLinks}
 
-<div class="vgrid">
-${cards.join('\n')}
-</div>
+${vgrid(cards)}
 
 ${W.sources}${wikiPictures(list, t)} ${sourcesLine(t)}
 `);

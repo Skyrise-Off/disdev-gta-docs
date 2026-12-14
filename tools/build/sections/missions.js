@@ -2,7 +2,7 @@
 // (one page each, grouped by character) and the GTA Online contact missions (tables by contact).
 // Facts: tools/build/data/missions.json (GTA Wiki infoboxes and lists; script names checked in the decompiled game scripts).
 const { missions, wikiUrl, esc, ART, DATE_2 } = require('../lib/data.js');
-const { row, codeRow, copyBtn, picture, cardName } = require('../lib/html.js');
+const { row, codeRow, vgrid, factsList, copyBtn, picture, cardName } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 
 const slug = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/['’.]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -46,7 +46,7 @@ module.exports = function buildMissions(lang, s) {
     row(M.unlock, esc(unlockText(m)), unlockText(m)),
     row(M.goldCount, String((m.gold || []).length)),
   ]);
-  const grid = cards => `<div class="vgrid">\n${cards.join('\n')}\n</div>`;
+  const grid = vgrid;
   const onlineCount = missions.online.reduce((n, c) => n + c.groups.reduce((k, g) => k + g.missions.length, 0), 0);
   const pic = name => (ALL.find(m => m.name === name) || {}).image;
 
@@ -151,9 +151,7 @@ ${M.sources}: [GTA Wiki, Contact Missions](https://gta.fandom.com/wiki/Contact_M
 
 ${m.image ? `<img class="dd-banner dd-banner--photo" src="${m.image}" alt="${esc(m.name)}" width="1200" height="675" loading="lazy">\n\n${imageCredit(m, M.image)}` : ''}
 
-<dl class="dd-facts">
-${facts.map(([k, v]) => row(k, v)).join('\n')}
-</dl>
+${factsList(facts)}
 
 ${m.heist ? `${M.heistLine(`[${m.name}](../../heists/${m.heist}.md)`)}\n` : ''}
 ## ${M.gold}

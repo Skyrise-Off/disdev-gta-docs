@@ -1,6 +1,6 @@
 // Pictures of places and the "where it is" mini map. Everything is linked from the GTA Wiki, nothing is copied or generated:
 // the dot of the mini map is a CSS-positioned element over the wiki's Los Santos satellite map.
-const { DATA, ipls, wikiUrl, fileUrl, esc } = require('./data.js');
+const { DATA, ipls, wikiUrl, esc } = require('./data.js');
 
 const PP = DATA('place-pictures.json');
 const IMG_BASE = 'https://static.wikia.nocookie.net/gtawiki/images/';
@@ -40,4 +40,4 @@ const whereMap = (pos, name, T) => {
 const placePic = p => wikiImg(p.file, 480);
 const PIN = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 0 0-9 0c0 3.5 4.5 7.7 4.5 7.7Z"/><circle cx="8" cy="6.6" r="1.6" fill="currentColor"/></svg>';
 
-module.exports = { PP, wikiImg, placePic, dlcArt, placeFor, thumb, whereMap, onMap, PIN, mapPageUrl: wikiUrl(M.page), mapFileUrl: fileUrl(M.file.split('/').pop()) };
+module.exports = { PP, wikiImg, placePic, dlcArt, placeFor, thumb, whereMap, onMap, PIN };

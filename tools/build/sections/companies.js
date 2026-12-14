@@ -3,7 +3,7 @@
 // (every product brand, and the companies with a stock ticker or a known real-world model).
 // Facts: tools/build/data/companies.json and product-brands.json (GTA Wiki infoboxes).
 const { companies, productBrands, brands, makers, wikiUrl, fileUrl, esc, DATE_2 } = require('../lib/data.js');
-const { logoWidth, logoImg, row, picture, cardName } = require('../lib/html.js');
+const { logoWidth, logoImg, row, vcard, vgrid, factsList, picture, cardName } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 
 const slug = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/['’.!]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'x';
@@ -18,7 +18,6 @@ const withSlugs = groups => { const seen = {}; for (const g of groups) for (cons
 withSlugs(companies.groups); withSlugs(productBrands.groups);
 const hasPage = (i, kind) => kind === 'brand' || !!(i.ticker || i.parody);
 // same name elsewhere on the site (vehicle brand, weapon maker, company, product brand)
-const allCompanies = companies.groups.flatMap(g => g.items), allProducts = productBrands.groups.flatMap(g => g.items);
 
 module.exports = function buildCompanies(lang, s) {
   const { S, L, T, t } = s;
@@ -45,9 +44,10 @@ module.exports = function buildCompanies(lang, s) {
       i.parody ? row(Z.parody, esc(i.parody), i.parody) : '',
       i.ticker ? row(Z.ticker, `<code>${esc(tickerText(i))}</code>`) : '',
     ];
-    return `<div class="vcard" id="${i.slug}">${picture(i.logo, i.name, Z.noLogo, '', 'company')}<div class="vbody">${cardName(i.name, url)}<span class="vsub vsub--none" title="${esc(i.type || '')}">${esc(i.type || dash)}</span><dl class="vfields">${rows.join('')}</dl></div></div>`;
+    return vcard({ id: i.slug, media: picture(i.logo, i.name, Z.noLogo, '', 'company'),
+      body: `${cardName(i.name, url)}<span class="vsub vsub--none" title="${esc(i.type || '')}">${esc(i.type || dash)}</span><dl class="vfields">${rows.join('')}</dl>` });
   };
-  const grid = (items, kind, base) => `<div class="vgrid">\n${items.map(i => card(i, kind, base)).join('\n')}\n</div>`;
+  const grid = (items, kind, base) => vgrid(items.map(i => card(i, kind, base)));
   const kindCard = (g, labels, dir, countText) => { const c = cover(g); return { title: labels[g.id], url: link(lang, `/gta-v/${dir}/${g.id}.html`), ...(c ? { image: c.logo, fit: 'logo', logo_w: logoWidth(c.logoRatio) } : { placeholder: 'company' }), text: countText(g.items.length) }; };
   const detail = (i, kind, dir, parent, grand) => {
     const rel = related(i, '../../../');
@@ -58,8 +58,7 @@ ${i.logo ? `${logoImg(i.logo, 'Logo ' + i.name, i.logoRatio, 'lg')}
 
 <small>${Z.logoSource}: [GTA Wiki](${fileUrl(i.logoFile)}) (Rockstar Games)</small>` : ''}
 
-<dl class="dd-facts">
-${[
+${factsList([
   [Z.type, esc(i.type || dash)],
   [Z.games, esc(gamesText(i))],
   [Z.parody, esc(i.parody || dash)],
@@ -67,8 +66,7 @@ ${[
   [Z.ticker, i.ticker ? `<code>${esc(tickerText(i))}</code>` : dash],
   [Z.status, esc(i.status || dash)],
   [Z.logoFile, i.logoFile ? `<code>${esc(i.logoFile)}</code>` : dash],
-].map(([k, v]) => row(k, v)).join('\n')}
-</dl>
+])}
 
 ## ${Z.locations}
 

@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const GUIDE = require('../i18n/guide-ipl.js');
-const { page, link } = require('../lib/writer.js');
+const { page } = require('../lib/writer.js');
 const { esc } = require('../lib/data.js');
 const FX = require('../i18n/fivem.js');
 

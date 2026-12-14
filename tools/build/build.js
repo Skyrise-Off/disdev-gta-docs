@@ -6,9 +6,8 @@
 //   weapon groups, file and anchor names) are never translated.
 // - The first language is written at the site root, the others in languages/<lang>/ (public URL /<lang>/, same paths).
 // - Only files whose front matter has `generated: true` are overwritten. Hand-written pages are left alone.
-const { LANGS, CARDS, CLASS_SLUG, KIND, KIND_ORDER, esc, bySpawn } = require('./lib/data.js');
-const { row, picture, cardName } = require('./lib/html.js');
-const { page, link, sourcesLine, writeSearchData, pageCount, flushPages } = require('./lib/writer.js');
+const { LANGS, CARDS, KIND, KIND_ORDER } = require('./lib/data.js');
+const { writeSearchData, pageCount, flushPages } = require('./lib/writer.js');
 const { buildHeists, heistTexts } = require('./sections/heists.js');
 const buildHome = require('./sections/home.js');
 const buildGtaVi = require('./sections/gta-vi.js');
@@ -40,9 +39,7 @@ for (const lang of LANGS) {
   buildGtaVi(lang, s);
   buildVehicles(lang, s);
   buildWeapons(lang, s);
-  buildHeists(lang, { page, link, esc, row, picture, cardName, T, L, sourcesLine: sourcesLine(t),
-    vehicleUrl: spawn => `../vehicles/catalogue/${CLASS_SLUG[bySpawn[spawn].class]}.md#${spawn}`,
-    weaponUrl: hash => `../weapons/details/${hash.toLowerCase()}.md` });
+  buildHeists(lang, s);
   buildPlaces(lang, s);
   buildCharacters(lang, s);
   buildMissions(lang, s);

@@ -7,7 +7,7 @@ const GB = require('../data/fivem-gamebuild.js');
 const { TUTORIALS, TUTORIAL_SOURCES } = require('../data/tutorials/index.js');
 const fs = require('fs'), path = require('path');
 const { esc, ROOT, vehicles, weapons, peds, ipls, CLASS_SLUG, byName } = require('../lib/data.js');
-const { copyBtn, row, picture, cardName } = require('../lib/html.js');
+const { copyBtn, row, vcard, vgrid, factsList, picture, cardName } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
 
 const code = (v, L) => `<code>${esc(v)}</code>${copyBtn(v, L)}`;
@@ -407,15 +407,13 @@ ${F.otherFrameworks.map(o => `| ${o.name} | ${tx(o.what)} | ${o.licence} | ${o.v
 
 ${tx(f.what)}
 
-<dl class="dd-facts">
-${[
-  row(X.lab.licence, f.licence),
-  row(X.lab.version, esc(f.version)),
-  row(X.lab.repo, ext(f.repo)),
-  row(X.lab.docs, ext(f.docs)),
-  row(X.lab.deps, f.deps.map(d => `<code>${esc(d)}</code>`).join(', ')),
-].join('\n')}
-</dl>
+${factsList([
+  [X.lab.licence, f.licence],
+  [X.lab.version, esc(f.version)],
+  [X.lab.repo, ext(f.repo)],
+  [X.lab.docs, ext(f.docs)],
+  [X.lab.deps, f.deps.map(d => `<code>${esc(d)}</code>`).join(', ')],
+])}
 
 ## ${X.lab.install}
 
@@ -467,11 +465,9 @@ ${keys.map(k => `| ${X.api[k]} | ${F.frameworks.map(f => `<code>${esc(f.api[k])}
     const groups = [...new Set(items.map(x => x.group))].sort((a, b) => (b === 'disdev') - (a === 'disdev'));
     return groups.map(g => `## ${X.groups[g]}
 
-<div class="vgrid${two ? ' vgrid-two' : ''}${g === 'disdev' ? ' vgrid-disdev' : ''}">
-${items.filter(x => x.group === g).map(card).join('\n')}
-</div>`).join('\n\n');
+${vgrid(items.filter(x => x.group === g).map(card), `${two ? ' vgrid-two' : ''}${g === 'disdev' ? ' vgrid-disdev' : ''}`)}`).join('\n\n');
   };
-  const libCard = x => `<div class="vcard" id="${x.name.toLowerCase()}">${picture(`https://github.com/${x.owner}.png?size=160`, x.name, '', 'avatar', 'library')}<div class="vbody">${cardName(x.name, x.repo)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.licence, x.licence)}${row(X.lab.version, esc(x.version))}${row(X.lab.docs, ext(x.docs, X.lab.open))}<div><dt>${X.lab.usage}</dt><dd title="${esc(x.usage)}"><code>${esc(x.usage)}</code>${copyBtn(x.usage, L)}</dd></div></dl></div></div>`;
+  const libCard = x => vcard({ id: x.name.toLowerCase(), media: picture(`https://github.com/${x.owner}.png?size=160`, x.name, '', 'avatar', 'library'), body: `${cardName(x.name, x.repo)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.licence, x.licence)}${row(X.lab.version, esc(x.version))}${row(X.lab.docs, ext(x.docs, X.lab.open))}<div><dt>${X.lab.usage}</dt><dd title="${esc(x.usage)}"><code>${esc(x.usage)}</code>${copyBtn(x.usage, L)}</dd></div></dl>` });
   page(lang, 'fivem/libraries.md', { title: T.libraries, parent: T.fivem, nav_order: 4 }, `
 # ${T.libraries}
 
@@ -490,7 +486,7 @@ ${grid(F.resources, libCard, true)}${enNote}
 
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: GitHub, coxdocs.dev.</small>
 `);
-  const toolCard = x => `<div class="vcard">${picture(x.owner ? `https://github.com/${x.owner}.png?size=160` : '', x.name, '', 'avatar', 'tool')}<div class="vbody">${cardName(x.name, x.url)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.link, ext(x.url))}</dl></div></div>`;
+  const toolCard = x => vcard({ media: picture(x.owner ? `https://github.com/${x.owner}.png?size=160` : '', x.name, '', 'avatar', 'tool'), body: `${cardName(x.name, x.url)}<p class="vdesc">${mdInline(tx(x.what))}</p><dl class="vfields">${row(X.lab.link, ext(x.url))}</dl>` });
   page(lang, 'fivem/tools.md', { title: T.tools, parent: T.fivem, nav_order: 6 }, `
 # ${T.tools}
 

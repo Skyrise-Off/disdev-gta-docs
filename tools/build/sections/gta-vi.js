@@ -10,7 +10,7 @@ const path = require('path');
 const VI = require('../i18n/gta-vi.js');
 const { brands, others, wikiUrl, esc } = require('../lib/data.js');
 const { wikiImg } = require('../lib/place-media.js');
-const { logoWidth, logoImg, row, cardName, subtitle } = require('../lib/html.js');
+const { logoWidth, logoImg, row, vcard, vgrid, factsList, glyphPicture, cardName, subtitle } = require('../lib/html.js');
 const { page, link, redirectPage } = require('../lib/writer.js');
 const FX = require('../i18n/fivem.js');
 
@@ -25,6 +25,8 @@ const inGtaVi = games => typeof games === 'string' && /\bGTA VI\b/.test(games);
 const plain = name => (typeof name === 'string' ? name : name.en);
 const slugify = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const pic = (entry, width = 480) => (entry ? wikiImg(entry[1], width) : undefined);
+// Picture span of a card: the wiki picture at the given URL (modifier = extra class, for example ' vpic--cover').
+const photo = (url, alt, modifier = '') => `<span class="vpic${modifier}"><img src="${url}" alt="${esc(alt)}" width="160" height="90" loading="lazy" decoding="async"></span>`;
 
 // ---------- vehicles ----------
 // Icon of each class (assets/images/icons.svg, Tabler): card title, and the picture of a vehicle the wiki has no picture of.
@@ -55,24 +57,23 @@ const newCount = list => list.filter(c => c.isNew).length;
 
 // Card of one vehicle (same component as the GTA V catalogue). dirs: path from the current page to the catalogue and brands folders.
 const carCard = (c, U, t, dirs) => {
-  const media = c.pic
-    ? `<span class="vpic"><img src="${pic(c.pic, 320)}" alt="${esc(c.name)}" width="160" height="90" loading="lazy" decoding="async"></span>`
-    : `<span class="vpic vnopic vnopic--glyph" role="img" aria-label="${esc(t.words.noImage)}" title="${esc(t.words.noImage)}">{% include icon.html name="${c.cls.icon}" %}</span>`;
+  const media = c.pic ? photo(pic(c.pic, 320), c.name) : glyphPicture(c.cls.icon, t.words.noImage);
   const sub = c.brand ? subtitle(c.brand.name, `${dirs.brands}${c.brand.slug}.html`, c.brand.logo) : subtitle(t.words.noBrand);
   const fields = [
     row(U.cls, `<a href="${dirs.catalogue}${c.cls.slug}.html">${esc(c.cls.name)}</a>`),
     c.year ? row(U.year, `'${c.year}`) : '',
     row('GTA Wiki', c.pic && c.pic[0] ? `<a href="${wikiUrl(c.pic[0].replace(/ /g, '_'))}" target="_blank" rel="noopener">${esc(c.pic[0])}</a>` : `<a href="https://gta.fandom.com/wiki/Vehicles_in_GTA_VI" target="_blank" rel="noopener">Vehicles in GTA VI</a>`),
   ].join('');
-  return `<div class="vcard" id="${c.id}">${media}<div class="vbody">${cardName(c.name)}${sub}${c.isNew ? `<span class="vnew">${esc(U.isNew)}</span>` : ''}<dl class="vfields">${fields}</dl></div></div>`;
+  return vcard({ id: c.id, media, body: `${cardName(c.name)}${sub}${c.isNew ? `<span class="vnew">${esc(U.isNew)}</span>` : ''}<dl class="vfields">${fields}</dl>` });
 };
-const grid = (list, U, t, dirs) => `<div class="vgrid">\n${list.map(c => carCard(c, U, t, dirs)).join('\n')}\n</div>`;
+const grid = (list, U, t, dirs) => vgrid(list.map(c => carCard(c, U, t, dirs)));
 // Picture of a class card: its first vehicle with a picture.
 const classPic = cls => (CARS.find(c => c.cls === cls && c.pic) || {}).pic;
 
 // ---------- locations and characters: cards with the official picture ----------
-const mediaCard = ([name, desc, wiki, file], fit) => `<div class="vcard"><span class="vpic vpic--cover${fit ? ' vpic--' + fit : ''}"><img src="${wikiImg(file, 480)}" alt="${esc(name)}" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody">${cardName(name)}${subtitle('GTA Wiki', wikiUrl(wiki.replace(/ /g, '_')))}<p class="vdesc">${esc(desc)}</p></div></div>`;
-const mediaGrid = (list, fit) => `<div class="vgrid">\n${list.map(x => mediaCard(x, fit)).join('\n')}\n</div>`;
+const mediaCard = ([name, desc, wiki, file], fit) => vcard({ media: photo(wikiImg(file, 480), name, ` vpic--cover${fit ? ' vpic--' + fit : ''}`),
+  body: `${cardName(name)}${subtitle('GTA Wiki', wikiUrl(wiki.replace(/ /g, '_')))}<p class="vdesc">${esc(desc)}</p>` });
+const mediaGrid = (list, fit) => vgrid(list.map(x => mediaCard(x, fit)));
 
 module.exports = function buildGtaVi(lang, s) {
   const { t, n } = s;
@@ -139,9 +140,8 @@ ${U.catalogueIntro(CARS.length)}
 
 ${U.standoutIntro}
 
-<div class="vgrid">
-${standout.map(x => `<div class="vcard">${x.pic ? `<span class="vpic vpic--cover"><img src="${pic(x.pic, 480)}" alt="${esc(x.name)}" width="160" height="90" loading="lazy" decoding="async"></span>` : `<span class="vpic vnopic vnopic--glyph" role="img" aria-label="${esc(t.words.noImage)}" title="${esc(t.words.noImage)}">{% include icon.html name="car" %}</span>`}<div class="vbody">${cardName(x.name)}${subtitle('GTA Wiki', 'https://gta.fandom.com/wiki/Vehicles_in_GTA_VI')}</div></div>`).join('\n')}
-</div>
+${vgrid(standout.map(x => vcard({ media: x.pic ? photo(pic(x.pic, 480), x.name, ' vpic--cover') : glyphPicture('car', t.words.noImage),
+  body: `${cardName(x.name)}${subtitle('GTA Wiki', 'https://gta.fandom.com/wiki/Vehicles_in_GTA_VI')}` })))}
 
 <small>${esc(U.credit)}</small>
 `);
@@ -190,13 +190,11 @@ ${U.brandsIntro(BRANDS.length)}
 
 ${b.logo ? logoImg(b.logo, 'Logo ' + b.name, b.logoRatio, 'lg') : ''}
 
-<dl class="dd-facts">
-${[
+${factsList([
   [U.facts[0], String(list.length)],
   [U.facts[1], classes.map(c => `<a href="../catalogue/${c.slug}.html">${esc(c.name)}</a>`).join(', ') || '—'],
   ['GTA Wiki', `<a href="${wikiUrl(b.wiki)}" target="_blank" rel="noopener">${esc(b.wiki.replace(/_/g, ' '))}</a>`],
-].map(([k, v]) => row(k, v)).join('\n')}
-</dl>
+])}
 
 ${list.length ? `${U.brandModels(list.length)}\n\n${grid(list, U, t, { catalogue: '../catalogue/', brands: '' })}` : U.brandNone}
 

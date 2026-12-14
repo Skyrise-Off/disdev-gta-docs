@@ -1,6 +1,6 @@
 // Vehicles: section page, classes, catalogue (one page per class), brands (index, table, one page per brand).
 const { vehicles, brands, others, CLASSES, CLASS_SLUG, CLASS_PIC, FIVEM_VEHICLE, wikiUrl, fileUrl, esc, bySpawn, byName } = require('../lib/data.js');
-const { logoWidth, logoImg, row, vehicleCard, wikiPictures } = require('../lib/html.js');
+const { logoWidth, logoImg, row, vgrid, factsList, vehicleCard, wikiPictures } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 
 module.exports = function buildVehicles(lang, s) {
@@ -58,9 +58,7 @@ ${t.catalogue.sources} ${sourcesLine(t)}
 
 ${t.catalogue.classIntro(list.length, i)} ${t.catalogue.backLinks}
 
-<div class="vgrid">
-${cards.join('\n')}
-</div>
+${vgrid(cards)}
 
 ${t.catalogue.sources}${wikiPictures(list, t)} ${sourcesLine(t)}
 `);
@@ -131,9 +129,7 @@ ${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''}
     if (b.slug === 'coil') notes.push(Br.coil);
     if (b.slug === 'pedcycles') notes.push(Br.pedcycles);
     notes.push(`${t.words.sources}: GTA Wiki ([${b.wiki}](${wikiUrl(b.wiki).replace(/\(/g, '%28').replace(/\)/g, '%29')})). ${sourcesLine(t)}`);
-    const grid = vs => `<div class="vgrid">
-${vs.map(v => vehicleCard(v, t, L, { brands: '', catalogue: '../catalogue/' }, { nameHref: `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}` })).join('\n')}
-</div>`;
+    const grid = vs => vgrid(vs.map(v => vehicleCard(v, t, L, { brands: '', catalogue: '../catalogue/' }, { nameHref: `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}` })));
     const models = [
       list.length ? `## ${Br.modelsHead}\n\n${Br.modelsIntro(list.length)}\n\n${Br.imagesLine}${wikiPictures([...list, ...related], t)}\n\n${grid(list)}` : '',
       related.length ? `## ${Br.relatedHead}\n\n${Br.relatedIntro}${list.length ? '' : '\n\n' + Br.imagesLine + wikiPictures(related, t)}\n\n${grid(related)}` : '',
@@ -147,15 +143,13 @@ ${b.logo ? `${logoImg(b.logo, 'Logo ' + b.name, b.logoRatio, 'lg')}
 
 ${b.desc[lang] || (t.brandDesc || {})[b.slug] || b.desc.en}
 
-<dl class="dd-facts">
-${[
+${factsList([
   [Br.info[1], esc(b.games || '—')],
   [Br.info[2], esc(b.inspiration || '—')],
   [Br.info[3], b.make ? `<code>${b.make.startsWith('Western') ? 'Western' : b.make}</code>` : Br.noData],
   [Br.info[4], kinds(list.concat(related)).map(k => t.kinds[k]).join(', ') || '—'],
   [Br.info[5], b.logoFile ? `<code>${esc(b.logoFile)}</code>` : '—'],
-].map(([k, v]) => row(k, v)).join('\n')}
-</dl>
+])}
 
 ${models}
 

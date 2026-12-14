@@ -37,6 +37,12 @@ const placeholder = (kind, label) => {
 const picture = (src, alt, label, fit, kind = 'no-image') => src
   ? `<span class="vpic${fit ? ' vpic--' + fit : ''}"><img src="${src}" alt="${esc(alt)}" width="160" height="90" loading="lazy" decoding="async"></span>`
   : placeholder(kind, label);
+// Shared page pieces: the grid of catalogue cards, one card (media + body) and the fact list of a detail page.
+const vgrid = (cards, modifier = '') => `<div class="vgrid${modifier}">\n${cards.join('\n')}\n</div>`;
+const vcard = ({ id, media, body }) => `<div class="vcard"${id ? ` id="${id}"` : ''}>${media}<div class="vbody">${body}</div></div>`;
+const factsList = pairs => `<dl class="dd-facts">\n${pairs.map(([label, html, title]) => row(label, html, title)).join('\n')}\n</dl>`;
+// Glyph shown instead of a picture: a Tabler icon of the sprite (for example the vehicle class), with its accessible label.
+const glyphPicture = (icon, label) => `<span class="vpic vnopic vnopic--glyph" role="img" aria-label="${esc(label)}" title="${esc(label)}">{% include icon.html name="${icon}" %}</span>`;
 const cardName = (name, href) => href ? `<a class="vname" href="${href}" title="${esc(name)}">${esc(name)}</a>` : `<span class="vname" title="${esc(name)}">${esc(name)}</span>`;
 // Credit line for the pictures linked from the GTA Wiki when the FiveM documentation has none (vehicles and peds: imageUrl, weapons: imgFile).
 const wikiPictures = (list, t) => list.some(x => x.imageUrl || x.imgFile) ? ' ' + t.words.wikiPictures : '';
@@ -57,7 +63,8 @@ const vehicleCard = (v, t, L, dirs, opts = {}) => {
   const sub = b ? subtitle(b.name, `${dirs.brands}${b.slug}.html`, b.logo) : subtitle(t.words.noBrand);
   const cls = `<a href="${dirs.catalogue}${CLASS_SLUG[v.class]}.html">${CLASSES[v.class]}</a>`;
   const edition = v.edition === 'enhanced' ? row(L.trunk.edition, esc(L.trunk.enhanced), L.trunk.enhancedLong) : '';
-  return `<div class="vcard"${opts.withId ? ` id="${v.spawn}"` : ''}>${picture(v.image ? FIVEM_VEHICLE(v.spawn) : v.imageUrl, v.name, t.words.noImage)}<div class="vbody">${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row('Class', cls)}${edition}${trunkRows(v.trunk, L.trunk)}</dl></div></div>`;
+  return vcard({ id: opts.withId ? v.spawn : '', media: picture(v.image ? FIVEM_VEHICLE(v.spawn) : v.imageUrl, v.name, t.words.noImage),
+    body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row('Class', cls)}${edition}${trunkRows(v.trunk, L.trunk)}</dl>` });
 };
 
 // ---------- weapon components and tints (FiveM documentation) ----------
@@ -81,4 +88,4 @@ const swatch = name => {
   return `<span class="tint-swatch" style="background: ${bg}" aria-hidden="true"></span>`;
 };
 
-module.exports = { PLACEHOLDERS, placeholderUrl, wikiPictures, trunkPlace, logoWidth, logoImg, joaat, COPY_ICON, copyBtn, row, codeRow, picture, cardName, subtitle, vehicleCard, COMP_TYPES, compType, compAnchor, compIndex, TINT_COLORS, swatch };
+module.exports = { vgrid, vcard, factsList, glyphPicture, PLACEHOLDERS, placeholderUrl, wikiPictures, trunkPlace, logoWidth, logoImg, joaat, COPY_ICON, copyBtn, row, codeRow, picture, cardName, subtitle, vehicleCard, COMP_TYPES, compType, compAnchor, compIndex, TINT_COLORS, swatch };
