@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/weapons/thrown.html"
 <div><dt>Hash key</dt><dd title="600439132"><code>600439132</code><button type="button" class="vcopy" data-copy="600439132" data-done="Copiat" aria-label="Copiază 600439132" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_am_baseball"><code>w_am_baseball</code><button type="button" class="vcopy" data-copy="w_am_baseball" data-done="Copiat" aria-label="Copiază w_am_baseball" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
-<div><dt>Group</dt><dd><span class="vval"><a href="../thrown.html#weapon_ball">Thrown</a></span></dd></div>
+<div><dt>Grup</dt><dd><span class="vval"><a href="../thrown.html#weapon_ball">Thrown</a></span></dd></div>
 <div><dt>Producător</dt><dd><span class="vval">Nenumit de wiki</span></dd></div>
 </dl>
 </div>

@@ -46,7 +46,7 @@ You need [Node.js](https://nodejs.org) 18 or later. From the repository root:
 npm run build                 # regenerates every page in every language, then checks links, anchors, cards, menus
 ```
 
-The check must end with `0 problem(s)`. Then commit with a short English message and open a pull request.
+The build ends with two checks, both must report `0 problem(s)`: `tools/check-links.js` (links, anchors, cards, menus, sprite, every page in every language) and `tools/check-i18n.js` (no text key missing in a language, no text left identical to English, no page without its translation; the short list of allowed identical texts is in the script, with the reason for each group). Then commit with a short English message and open a pull request.
 
 ## Code of conduct
 

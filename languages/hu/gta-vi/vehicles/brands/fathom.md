@@ -17,14 +17,14 @@ nav_url: "/hu/gta-vi/vehicles/brands/"
 
 <dl class="dd-facts">
 <div><dt>Járművek</dt><dd><span class="vval">1</span></dd></div>
-<div><dt>Osztályok</dt><dd><span class="vval"><a href="../catalogue/coupes.html">Coupes</a></span></dd></div>
+<div><dt>Osztályok</dt><dd><span class="vval"><a href="../catalogue/coupes.html">Kupék</a></span></dd></div>
 <div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Fathom" target="_blank" rel="noopener">Fathom</a></span></dd></div>
 </dl>
 
 1 jármű ettől a márkától a wiki listájában.
 
 <div class="vgrid">
-<div class="vcard" id="fathom-fr36"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/7/7f/Fathom_FR36.png/revision/latest/scale-to-width-down/320" alt="Fathom FR36" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Fathom FR36">Fathom FR36</span><a class="vsub" href="fathom.html"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/ae/Fathom-GTAO-Logo.png/revision/latest?cb=20181211201002" alt="" loading="lazy" decoding="async"><span>Fathom</span></a><dl class="vfields"><div><dt>Osztály</dt><dd><span class="vval"><a href="../catalogue/coupes.html">Coupes</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/FR36" target="_blank" rel="noopener">FR36</a></span></dd></div></dl></div></div>
+<div class="vcard" id="fathom-fr36"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/7/7f/Fathom_FR36.png/revision/latest/scale-to-width-down/320" alt="Fathom FR36" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Fathom FR36">Fathom FR36</span><a class="vsub" href="fathom.html"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/ae/Fathom-GTAO-Logo.png/revision/latest?cb=20181211201002" alt="" loading="lazy" decoding="async"><span>Fathom</span></a><dl class="vfields"><div><dt>Osztály</dt><dd><span class="vval"><a href="../catalogue/coupes.html">Kupék</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/FR36" target="_blank" rel="noopener">FR36</a></span></dd></div></dl></div></div>
 </div>
 
 <small>Nevek és képek: GTA wiki (gta.fandom.com), megtekintve 2026. december 14-én, a Rockstarnál nem ellenőrizve. A képek hivatkozottak, soha nem másoltak (Rockstar Games).</small>

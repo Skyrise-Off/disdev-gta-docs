@@ -12,40 +12,38 @@ generated: true
 
 # Hakkında ve katkı
 
-DisDev GTA Docs is a free reference for people who write FiveM scripts and GTA mods. It gathers what a developer looks up every day: model names and hashes, DLC, weapon components, map zones and IPLs, missions, and the FiveM building blocks (frameworks, libraries, resources, `fxmanifest.lua`, state bags, OneSync, game builds). Every page cites its sources.
+DisDev GTA Docs, FiveM betikleri ve GTA modları yazanlar için ücretsiz bir başvuru kaynağıdır. Bir geliştiricinin her gün baktığı şeyleri toplar: model adları ve hash’ler, DLC, silah bileşenleri, harita bölgeleri ve IPL’ler, görevler ve FiveM’in yapı taşları (framework’ler, kütüphaneler, kaynaklar, `fxmanifest.lua`, state bag’ler, OneSync, oyun build’leri). Her sayfa kaynaklarını belirtir.
 
-It is made by [DisDev](https://discord.gg/DrSNm7w7tP), a studio that builds FiveM scripts, and published as open data: the whole site is built from plain JSON files that you can read or copy.
+Site, FiveM betikleri geliştiren bir stüdyo olan [DisDev](https://discord.gg/DrSNm7w7tP) tarafından hazırlanır ve açık veri olarak yayımlanır: her şey, okuyabileceğiniz veya kopyalayabileceğiniz basit JSON dosyalarından üretilir.
 
-## What is inside
+## İçindekiler
 
-- **GTA V**: 921 vehicles, 113 weapons with their components and tints, 1,109 ped models, 895 IPLs and interiors, 97 map zones, 22 heists, story and online missions, in-game companies and brands.
-- **FiveM**: frameworks side by side (ESX Legacy, QBCore, Qbox, ox_core), libraries, resources, tools, the basics and 12 step-by-step tutorials.
-- **GTA VI**: what is public so far, with its own pages, sourced and dated. Rumours are left out.
-- **14 languages**: English, Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Code names (classes, model names, hashes, DLC) are never translated.
+- **GTA V**: 921 araç, bileşenleri ve tonlarıyla 113 silah, 1,109 ped modeli, 895 IPL, 97 harita bölgesi, 22 soygun, hikâye ve çevrimiçi görevler, oyundaki şirketler ve markalar.
+- **FiveM**: yan yana framework’ler (ESX Legacy, QBCore, Qbox, ox_core), kütüphaneler, kaynaklar, araçlar, temel bilgiler ve 12 adım adım rehber.
+- **GTA VI**: şimdiye kadar kamuya açık olanlar, kendi sayfalarında, kaynak ve tarihle. Söylentiler dışarıda bırakılır.
+- **14 dil**: English, Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Kod adları (sınıflar, model adları, hash’ler, DLC) asla çevrilmez.
 
-## Sources, licence and attribution
+## Kaynaklar, lisans ve atıf
 
-- **Our texts, data files, tools and card illustrations** are released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain): use them freely, no credit needed.
-- **Facts from the GTA Wiki** (gta.fandom.com) are restated in our own words; the wiki's text is available under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) and each page links to the article it comes from.
-- **Pictures** (vehicles, weapons, logos, GTA VI artwork) are only linked from their source sites (the FiveM documentation and the GTA Wiki), never copied here. They belong to Rockstar Games.
-- **Interface icons**: [Tabler Icons](https://tabler.io/icons) (MIT). Details in the [third-party notices](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/THIRD-PARTY-NOTICES.md).
+- **Metinlerimiz, veri dosyalarımız, araçlarımız ve kart çizimlerimiz** [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (kamu malı) altındadır: özgürce kullanın, atıf gerekmez.
+- **GTA Wiki** (gta.fandom.com) bilgilerini kendi sözcüklerimizle aktarırız; wiki metni [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) altındadır ve her sayfa kaynak makaleye bağlanır.
+- **Görseller** (araçlar, silahlar, logolar, GTA VI görselleri) yalnızca kaynak sitelerinden (FiveM belgeleri ve GTA Wiki) bağlanır, burada asla kopyalanmaz. Rockstar Games’e aittir.
+- **Arayüz simgeleri**: [Tabler Icons](https://tabler.io/icons) (MIT). Ayrıntılar [üçüncü taraf bildirimlerinde](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/THIRD-PARTY-NOTICES.md).
 
-## Not affiliated
+## Bağlantı yok
 
-DisDev GTA Docs is a fan-made, non-commercial project. It is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online, GTA VI and the names quoted belong to their owners. The site has no ads and sells nothing. Rights holders can ask for the removal of a link or a text through a [GitHub issue](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new/choose) or a ticket on [Discord](https://discord.gg/DrSNm7w7tP); we act on it.
+DisDev GTA Docs, ticari olmayan bir hayran projesidir. Rockstar Games veya Take-Two Interactive ile bağlantılı değildir; onlar tarafından onaylanmamış, desteklenmemiş veya sponsor edilmemiştir. Grand Theft Auto, GTA V, GTA Online, GTA VI ve anılan adlar sahiplerine aittir. Sitede reklam yoktur ve hiçbir şey satılmaz. Hak sahipleri bir bağlantının veya metnin kaldırılmasını bir [GitHub issue’su](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new/choose) ya da [Discord](https://discord.gg/DrSNm7w7tP) üzerinden bir ticket ile isteyebilir; talebi yerine getiririz.
 
-## Contribute
+## Katkıda bulunun
 
-Anyone can help, no account on our side needed:
+Herkes yardım edebilir, bizde hesap gerekmez:
 
-- **A wrong hash, a missing model, a broken picture**: [report an error](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=report-an-error.yml).
-- **Something missing**: [report missing data](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=missing-data.yml) or [suggest a page](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=suggest-a-page.yml).
-- **A translation to fix**: [open a translation issue](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=translation-fix.yml), or send a pull request on `tools/build/i18n/<code>.js`.
-- **A pull request**: the [contributing guide](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/CONTRIBUTING.md) explains the rules (facts only, sources always, pictures linked and never stored) and how to build the site (`npm run build`).
-- **A question**: open a ticket on [Discord](https://discord.gg/DrSNm7w7tP).
+- **Yanlış bir hash, eksik bir model, bozuk bir görsel**: [hata bildirin](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=report-an-error.yml).
+- **Bir şey eksik**: [eksik veriyi bildirin](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=missing-data.yml) veya [bir sayfa önerin](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=suggest-a-page.yml).
+- **Düzeltilecek bir çeviri**: [çeviri issue’su açın](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=translation-fix.yml) ya da `tools/build/i18n/<code>.js` için pull request gönderin.
+- **Bir pull request**: [katkı rehberi](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/CONTRIBUTING.md) kuralları (yalnızca olgular, her zaman kaynak, görseller bağlanır ve asla saklanmaz) ve siteyi üretmeyi (`npm run build`) anlatır.
+- **Bir soru**: [Discord](https://discord.gg/DrSNm7w7tP) üzerinden ticket açın.
 
-## Support the project
+## Projeyi destekleyin
 
-If the documentation saves you time, a star on [GitHub](https://github.com/Skyrise-Off/disdev-gta-docs) helps other developers find it. You can also support our free work on [Patreon](https://www.patreon.com/disdevoff): it is optional, and the documentation stays free for everyone.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+Belgeler size zaman kazandırıyorsa, [GitHub](https://github.com/Skyrise-Off/disdev-gta-docs)’da bir yıldız başka geliştiricilerin onu bulmasına yardım eder. Ücretsiz çalışmamızı [Patreon](https://www.patreon.com/disdevoff)’da da destekleyebilirsiniz: isteğe bağlıdır ve belgeler herkes için ücretsiz kalır.

@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/weapons/sniper-rifles.html"
 <div><dt>Hash key</dt><dd title="177293209"><code>177293209</code><button type="button" class="vcopy" data-copy="177293209" data-done="Kopyalandı" aria-label="Kopyala 177293209" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_sr_heavysnipermk2"><code>w_sr_heavysnipermk2</code><button type="button" class="vcopy" data-copy="w_sr_heavysnipermk2" data-done="Kopyalandı" aria-label="Kopyala w_sr_heavysnipermk2" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>DLC</dt><dd><span class="vval">mpgunrunning</span></dd></div>
-<div><dt>Group</dt><dd><span class="vval"><a href="../sniper-rifles.html#weapon_heavysniper_mk2">Sniper</a></span></dd></div>
+<div><dt>Grup</dt><dd><span class="vval"><a href="../sniper-rifles.html#weapon_heavysniper_mk2">Sniper</a></span></dd></div>
 <div><dt>Üretici</dt><dd><span class="vval"><a href="../manufacturers/vom-feuer.html">Vom Feuer</a></span></dd></div>
 </dl>
 </div>

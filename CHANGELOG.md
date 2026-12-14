@@ -5,6 +5,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.7.1] - 2026-12-14
+
+### Added
+- Translation check (`tools/check-i18n.js`, run by `npm run build`): fails on a text key missing in one of the 14 languages, a text left identical to English (short list of allowed names and loan words), or a generated page without its translation or with an untranslated title, card, badge or field label.
+- The About page is written in each of the 14 languages (no English body left).
+
+### Fixed
+- Labels still in English in every language: "Class" (vehicle cards and brand pages) and "Group" (weapon cards and pages).
+- GTA VI vehicle classes (Coupes, Sedans, Utility, Emergency…) are translated in the 14 languages (addresses unchanged).
+
 ## [2.7.0] - 2026-12-14
 
 ### Added

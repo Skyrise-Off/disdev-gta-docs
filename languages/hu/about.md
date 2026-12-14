@@ -12,40 +12,38 @@ generated: true
 
 # A projektről és közreműködés
 
-DisDev GTA Docs is a free reference for people who write FiveM scripts and GTA mods. It gathers what a developer looks up every day: model names and hashes, DLC, weapon components, map zones and IPLs, missions, and the FiveM building blocks (frameworks, libraries, resources, `fxmanifest.lua`, state bags, OneSync, game builds). Every page cites its sources.
+A DisDev GTA Docs ingyenes referencia mindenkinek, aki FiveM-szkripteket és GTA-modokat ír. Összegyűjti, amit a fejlesztők nap mint nap keresnek: modellnevek és hash-ek, DLC, fegyverkomponensek, térképzónák és IPL-ek, küldetések, valamint a FiveM építőkövei (keretrendszerek, könyvtárak, erőforrások, `fxmanifest.lua`, state bag-ek, OneSync, játék-build-ek). Minden oldal megnevezi a forrásait.
 
-It is made by [DisDev](https://discord.gg/DrSNm7w7tP), a studio that builds FiveM scripts, and published as open data: the whole site is built from plain JSON files that you can read or copy.
+Az oldalt a [DisDev](https://discord.gg/DrSNm7w7tP) készíti, egy FiveM-szkriptekkel foglalkozó stúdió, és nyílt adatként teszi közzé: minden egyszerű JSON-fájlokból készül, amelyeket elolvashat vagy átmásolhat.
 
-## What is inside
+## Mit tartalmaz
 
-- **GTA V**: 921 vehicles, 113 weapons with their components and tints, 1,109 ped models, 895 IPLs and interiors, 97 map zones, 22 heists, story and online missions, in-game companies and brands.
-- **FiveM**: frameworks side by side (ESX Legacy, QBCore, Qbox, ox_core), libraries, resources, tools, the basics and 12 step-by-step tutorials.
-- **GTA VI**: what is public so far, with its own pages, sourced and dated. Rumours are left out.
-- **14 languages**: English, Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Code names (classes, model names, hashes, DLC) are never translated.
+- **GTA V**: 921 jármű, 113 fegyver komponensekkel és árnyalatokkal, 1,109 ped-modell, 895 IPL, 97 térképzóna, 22 rablás, történeti és online küldetések, a játék cégei és márkái.
+- **FiveM**: egymás mellett a keretrendszerek (ESX Legacy, QBCore, Qbox, ox_core), könyvtárak, erőforrások, eszközök, az alapok és 12 lépésről lépésre útmutató.
+- **GTA VI**: ami eddig nyilvános, saját oldalakon, forrással és dátummal. A pletykák kimaradnak.
+- **14 nyelv**: English, Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. A kódnevek (osztályok, modellnevek, hash-ek, DLC) soha nincsenek lefordítva.
 
-## Sources, licence and attribution
+## Források, licenc és forrásmegjelölés
 
-- **Our texts, data files, tools and card illustrations** are released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain): use them freely, no credit needed.
-- **Facts from the GTA Wiki** (gta.fandom.com) are restated in our own words; the wiki's text is available under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) and each page links to the article it comes from.
-- **Pictures** (vehicles, weapons, logos, GTA VI artwork) are only linked from their source sites (the FiveM documentation and the GTA Wiki), never copied here. They belong to Rockstar Games.
-- **Interface icons**: [Tabler Icons](https://tabler.io/icons) (MIT). Details in the [third-party notices](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/THIRD-PARTY-NOTICES.md).
+- **Saját szövegeink, adatfájljaink, eszközeink és kártyaillusztrációink** a [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (közkincs) alatt állnak: szabadon használhatók, megjelölés nélkül.
+- **A GTA Wiki** (gta.fandom.com) tényeit saját szavainkkal adjuk vissza; a wiki szövege [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) alatt érhető el, és minden oldal az eredeti cikkre mutat.
+- **A képek** (járművek, fegyverek, logók, GTA VI-anyagok) csak a forrásoldalaikról (FiveM-dokumentáció és GTA Wiki) vannak hivatkozva, itt soha nincsenek másolva. A Rockstar Games tulajdonai.
+- **Felületi ikonok**: [Tabler Icons](https://tabler.io/icons) (MIT). Részletek a [harmadik felekre vonatkozó közleményekben](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/THIRD-PARTY-NOTICES.md).
 
-## Not affiliated
+## Nincs kapcsolat
 
-DisDev GTA Docs is a fan-made, non-commercial project. It is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online, GTA VI and the names quoted belong to their owners. The site has no ads and sells nothing. Rights holders can ask for the removal of a link or a text through a [GitHub issue](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new/choose) or a ticket on [Discord](https://discord.gg/DrSNm7w7tP); we act on it.
+A DisDev GTA Docs nem kereskedelmi rajongói projekt. Nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és ők nem hagyták jóvá, nem szponzorálják és nem támogatják. A Grand Theft Auto, a GTA V, a GTA Online, a GTA VI és az említett nevek tulajdonosaiké. Az oldalon nincs reklám, és semmit sem árul. A jogtulajdonosok egy [GitHub-issue](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new/choose) vagy egy [Discord](https://discord.gg/DrSNm7w7tP)-ticket útján kérhetik egy hivatkozás vagy szöveg eltávolítását; eleget teszünk neki.
 
-## Contribute
+## Közreműködés
 
-Anyone can help, no account on our side needed:
+Bárki segíthet, nálunk nem kell fiók:
 
-- **A wrong hash, a missing model, a broken picture**: [report an error](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=report-an-error.yml).
-- **Something missing**: [report missing data](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=missing-data.yml) or [suggest a page](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=suggest-a-page.yml).
-- **A translation to fix**: [open a translation issue](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=translation-fix.yml), or send a pull request on `tools/build/i18n/<code>.js`.
-- **A pull request**: the [contributing guide](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/CONTRIBUTING.md) explains the rules (facts only, sources always, pictures linked and never stored) and how to build the site (`npm run build`).
-- **A question**: open a ticket on [Discord](https://discord.gg/DrSNm7w7tP).
+- **Hibás hash, hiányzó modell, törött kép**: [hiba jelentése](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=report-an-error.yml).
+- **Valami hiányzik**: [hiányzó adat jelentése](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=missing-data.yml) vagy [oldal javaslata](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=suggest-a-page.yml).
+- **Javítandó fordítás**: [fordítási issue nyitása](https://github.com/Skyrise-Off/disdev-gta-docs/issues/new?template=translation-fix.yml), vagy pull request a `tools/build/i18n/<code>.js` fájlra.
+- **Pull request**: a [közreműködési útmutató](https://github.com/Skyrise-Off/disdev-gta-docs/blob/main/CONTRIBUTING.md) leírja a szabályokat (csak tények, mindig források, a képek hivatkozva, soha nem tárolva) és az oldal előállítását (`npm run build`).
+- **Kérdés**: nyisson jegyet a [Discordon](https://discord.gg/DrSNm7w7tP).
 
-## Support the project
+## A projekt támogatása
 
-If the documentation saves you time, a star on [GitHub](https://github.com/Skyrise-Off/disdev-gta-docs) helps other developers find it. You can also support our free work on [Patreon](https://www.patreon.com/disdevoff): it is optional, and the documentation stays free for everyone.
-
-<small>A műszaki leírások angol nyelvűek.</small>
+Ha a dokumentáció időt spórol Önnek, egy csillag a [GitHubon](https://github.com/Skyrise-Off/disdev-gta-docs) segít másoknak megtalálni. Ingyenes munkánkat a [Patreonon](https://www.patreon.com/disdevoff) is támogathatja: ez önkéntes, és a dokumentáció mindenki számára ingyenes marad.

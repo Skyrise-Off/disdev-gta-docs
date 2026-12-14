@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/weapons/pistols.html"
 <div><dt>Hash key</dt><dd title="2939590305"><code>2939590305</code><button type="button" class="vcopy" data-copy="2939590305" data-done="Gekopieerd" aria-label="Kopiëren 2939590305" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_pi_raygun"><code>w_pi_raygun</code><button type="button" class="vcopy" data-copy="w_pi_raygun" data-done="Gekopieerd" aria-label="Kopiëren w_pi_raygun" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>DLC</dt><dd><span class="vval">mpchristmas2018</span></dd></div>
-<div><dt>Group</dt><dd><span class="vval"><a href="../pistols.html#weapon_raypistol">Pistol</a></span></dd></div>
+<div><dt>Groep</dt><dd><span class="vval"><a href="../pistols.html#weapon_raypistol">Pistol</a></span></dd></div>
 <div><dt>Fabrikant</dt><dd><span class="vval">Niet genoemd door de wiki</span></dd></div>
 </dl>
 </div>

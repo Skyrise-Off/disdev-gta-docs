@@ -17,15 +17,15 @@ nav_url: "/hu/gta-vi/vehicles/brands/"
 
 <dl class="dd-facts">
 <div><dt>Járművek</dt><dd><span class="vval">2</span></dd></div>
-<div><dt>Osztályok</dt><dd><span class="vval"><a href="../catalogue/trucks.html">Trucks</a></span></dd></div>
+<div><dt>Osztályok</dt><dd><span class="vval"><a href="../catalogue/trucks.html">Teherautók</a></span></dd></div>
 <div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Cartright" target="_blank" rel="noopener">Cartright</a></span></dd></div>
 </dl>
 
 2 jármű ettől a márkától a wiki listájában.
 
 <div class="vgrid">
-<div class="vcard" id="cartright-biff"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/1a/Cartright_Biff.png/revision/latest/scale-to-width-down/320" alt="Cartright Biff" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Cartright Biff">Cartright Biff</span><a class="vsub" href="cartright.html"><span>Cartright</span></a><dl class="vfields"><div><dt>Osztály</dt><dd><span class="vval"><a href="../catalogue/trucks.html">Trucks</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Biff" target="_blank" rel="noopener">Biff</a></span></dd></div></dl></div></div>
-<div class="vcard" id="cartright-hauler"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/42/Cartright_Hauler.png/revision/latest/scale-to-width-down/320" alt="Cartright Hauler" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Cartright Hauler">Cartright Hauler</span><a class="vsub" href="cartright.html"><span>Cartright</span></a><dl class="vfields"><div><dt>Osztály</dt><dd><span class="vval"><a href="../catalogue/trucks.html">Trucks</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Hauler" target="_blank" rel="noopener">Hauler</a></span></dd></div></dl></div></div>
+<div class="vcard" id="cartright-biff"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/1a/Cartright_Biff.png/revision/latest/scale-to-width-down/320" alt="Cartright Biff" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Cartright Biff">Cartright Biff</span><a class="vsub" href="cartright.html"><span>Cartright</span></a><dl class="vfields"><div><dt>Osztály</dt><dd><span class="vval"><a href="../catalogue/trucks.html">Teherautók</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Biff" target="_blank" rel="noopener">Biff</a></span></dd></div></dl></div></div>
+<div class="vcard" id="cartright-hauler"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/4/42/Cartright_Hauler.png/revision/latest/scale-to-width-down/320" alt="Cartright Hauler" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Cartright Hauler">Cartright Hauler</span><a class="vsub" href="cartright.html"><span>Cartright</span></a><dl class="vfields"><div><dt>Osztály</dt><dd><span class="vval"><a href="../catalogue/trucks.html">Teherautók</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Hauler" target="_blank" rel="noopener">Hauler</a></span></dd></div></dl></div></div>
 </div>
 
 <small>Nevek és képek: GTA wiki (gta.fandom.com), megtekintve 2026. december 14-én, a Rockstarnál nem ellenőrizve. A képek hivatkozottak, soha nem másoltak (Rockstar Games).</small>

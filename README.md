@@ -120,7 +120,8 @@ disdev-gta-docs/
 │   ├── build/data/             facts (*.json, fivem*.js) and page bodies (about/, gta-vi/, guide-ipl/, tutorials/)
 │   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), sections.js (places, characters, companies, brands, trunk facts), pages.js (mission, company, brand and IPL pages), heists/<lang>.json
 │   ├── build/templates/        search-data.json (per-language search index template)
-│   └── check-links.js          links, anchors, cards, menus, every page in every language
+│   ├── check-links.js          links, anchors, cards, menus, every page in every language
+│   └── check-i18n.js           translations: missing keys, texts left in English, pages without their translation
 ├── .github/                    Pages workflow, issue and PR templates, funding
 ├── docs/                       maintainer notes (RELEASE-POST.md), not part of the site
 ├── CHANGELOG.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, THIRD-PARTY-NOTICES.md, LICENSE

@@ -21,7 +21,7 @@ nav_url: "/es/gta-v/weapons/assault-rifles.html"
 <div><dt>Hash key</dt><dd title="1649403952"><code>1649403952</code><button type="button" class="vcopy" data-copy="1649403952" data-done="Copiado" aria-label="Copiar 1649403952" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_ar_assaultrifle_smg"><code>w_ar_assaultrifle_smg</code><button type="button" class="vcopy" data-copy="w_ar_assaultrifle_smg" data-done="Copiado" aria-label="Copiar w_ar_assaultrifle_smg" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>DLC</dt><dd><span class="vval">mplowrider2</span></dd></div>
-<div><dt>Group</dt><dd><span class="vval"><a href="../assault-rifles.html#weapon_compactrifle">Rifle</a></span></dd></div>
+<div><dt>Grupo</dt><dd><span class="vval"><a href="../assault-rifles.html#weapon_compactrifle">Rifle</a></span></dd></div>
 <div><dt>Fabricante</dt><dd><span class="vval"><a href="../manufacturers/shrewsbury.html">Shrewsbury</a></span></dd></div>
 </dl>
 </div>

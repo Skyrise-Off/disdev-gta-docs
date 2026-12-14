@@ -21,7 +21,7 @@ nav_url: "/fr/gta-v/weapons/machine-guns.html"
 <div><dt>Hash key</dt><dd title="2634544996"><code>2634544996</code><button type="button" class="vcopy" data-copy="2634544996" data-done="Copié" aria-label="Copier 2634544996" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_mg_mg"><code>w_mg_mg</code><button type="button" class="vcopy" data-copy="w_mg_mg" data-done="Copié" aria-label="Copier w_mg_mg" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
-<div><dt>Group</dt><dd><span class="vval"><a href="../machine-guns.html#weapon_mg">Machine gun</a></span></dd></div>
+<div><dt>Groupe</dt><dd><span class="vval"><a href="../machine-guns.html#weapon_mg">Machine gun</a></span></dd></div>
 <div><dt>Fabricant</dt><dd><span class="vval"><a href="../manufacturers/shrewsbury.html">Shrewsbury</a></span></dd></div>
 </dl>
 </div>

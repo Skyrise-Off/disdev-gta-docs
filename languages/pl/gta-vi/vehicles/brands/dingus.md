@@ -17,14 +17,14 @@ nav_url: "/pl/gta-vi/vehicles/brands/"
 
 <dl class="dd-facts">
 <div><dt>Pojazdy</dt><dd><span class="vval">1</span></dd></div>
-<div><dt>Klasy</dt><dd><span class="vval"><a href="../catalogue/emergency.html">Emergency</a></span></dd></div>
+<div><dt>Klasy</dt><dd><span class="vval"><a href="../catalogue/emergency.html">Służby ratunkowe</a></span></dd></div>
 <div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Dingus" target="_blank" rel="noopener">Dingus</a></span></dd></div>
 </dl>
 
 Pojazdy tej marki na liście wiki: 1.
 
 <div class="vgrid">
-<div class="vcard" id="dingus-garda"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/eb/Dingus_Garda.png/revision/latest/scale-to-width-down/320" alt="Dingus Garda" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Dingus Garda">Dingus Garda</span><a class="vsub" href="dingus.html"><span>Dingus</span></a><span class="vnew">Nowość w GTA VI</span><dl class="vfields"><div><dt>Klasa</dt><dd><span class="vval"><a href="../catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Garda" target="_blank" rel="noopener">Garda</a></span></dd></div></dl></div></div>
+<div class="vcard" id="dingus-garda"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/eb/Dingus_Garda.png/revision/latest/scale-to-width-down/320" alt="Dingus Garda" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Dingus Garda">Dingus Garda</span><a class="vsub" href="dingus.html"><span>Dingus</span></a><span class="vnew">Nowość w GTA VI</span><dl class="vfields"><div><dt>Klasa</dt><dd><span class="vval"><a href="../catalogue/emergency.html">Służby ratunkowe</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Garda" target="_blank" rel="noopener">Garda</a></span></dd></div></dl></div></div>
 </div>
 
 <small>Nazwy i obrazy: wiki GTA (gta.fandom.com), sprawdzone 14 grudnia 2026, niepotwierdzone przez Rockstar. Obrazy linkowane, nigdy kopiowane (Rockstar Games).</small>
