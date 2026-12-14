@@ -32,7 +32,7 @@ module.exports = function buildGtaVi(lang, s) {
   const { t } = s;
   const G = VI[lang];
   const note = lang === 'en' ? '' : `\n\n<small>${esc((FX[lang] || FX.en).englishNote)}</small>`;
-  page(lang, 'gta-vi/index.md', { title: TITLE, nav_order: 3, has_children: true, has_toc: false, cards: PAGES.map((slug, i) => ({ title: G.pages[i][0], url: link(lang, `/gta-vi/${slug}.html`), text: G.pages[i][1] })) }, `
+  page(lang, 'gta-vi/index.md', { title: TITLE, nav_order: 4, has_children: true, has_toc: false, cards: PAGES.map((slug, i) => ({ title: G.pages[i][0], url: link(lang, `/gta-vi/${slug}.html`), text: G.pages[i][1] })) }, `
 # ${TITLE}
 
 ${t.gtav.intro}

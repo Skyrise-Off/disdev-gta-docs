@@ -296,7 +296,7 @@ ${callouts(text.trim())}${enNote}
   buildTutorials();
 
   // ---------- landing ----------
-  page(lang, 'fivem/index.md', { title: T.fivem, nav_order: 4, has_children: true, has_toc: false, cards: [
+  page(lang, 'fivem/index.md', { title: T.fivem, nav_order: 3, has_children: true, has_toc: false, cards: [
     { title: T.basics, url: link(lang, '/fivem/basics/'), placeholder: 'basics', text: X.cards.basics },
     { title: TX.title, url: link(lang, '/fivem/tutorials/'), placeholder: 'tutorial', text: TX.card, badge: String(TUTORIALS.length) },
     { title: T.frameworks, url: link(lang, '/fivem/frameworks/'), placeholder: 'framework', text: X.cards.frameworks, badge: String(F.frameworks.length) },
