@@ -5,6 +5,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.5.0] - 2026-12-14
+
+### Added
+- IPL pages and Interiors page: each long list is split into collapsible sections (with their count) by what the place is (offices, homes, garages and bunkers, shops and clubs, heists and missions, map changes) or, for interiors, by update. The first 12 cards of a section are shown, then a Show all (n) button. A search box filters the cards live, filter chips show one section only, and jump links lead to each section. The page with 279 named IPLs went from about 35,000 px to about 10,000 px of scrolling. Texts in the 14 languages.
+- One short sentence on both pages explaining the difference: an IPL is a map file loaded with RequestIpl, an interior (MLO) is a room already in the map, reached by its interior id and dressed with entity sets.
+
+### Changed
+- Interiors are back as their own page (the 2.4.1 merge mixed two different things). The IPL pages list only the 895 IPLs of the data (an interior that an IPL holds stays on that IPL's card). The Interiors page lists the 296 interiors that no IPL holds, by update, with the right way to use them (GetInteriorAtCoords, entity sets, RefreshInterior), never RequestIpl. Same cards, same menu entry in the 14 languages, old address works again.
+
+### Removed
+- The group pages mp2023_01, mpbiker and mpheist3 of the IPL section (they only held interiors).
+
 ## [2.4.1] - 2026-12-14
 
 ### Changed
@@ -153,7 +165,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.4.1...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.5.0...HEAD
+[2.5.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.4.1...v2.5.0
 [2.4.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.4.0...v2.4.1
 [2.4.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.3.2...v2.4.0
 [2.3.2]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.3.1...v2.3.2

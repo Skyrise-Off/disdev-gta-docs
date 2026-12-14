@@ -10,11 +10,50 @@
   document.addEventListener('click', function (e) {
     var copy = e.target.closest('.vcopy');
     if (copy) { copyValue(copy); return; }
+    var chip = e.target.closest('.dd-chip');
+    if (chip) { pickChip(chip); return; }
+    var more = e.target.closest('.dd-all');
+    if (more) { toggleAll(more); return; }
     var pin = e.target.closest('.dd-pin');
     if (pin) { toggleMap(pin); return; }
     if (e.target.closest('.theme-toggle')) { toggleTheme(); return; }
     if (e.target.closest('.to-top')) window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
   });
+
+  // IPL pages: filter chips, live search and `Show all` of the sections (.dd-browse). Cards are hidden with the hidden attribute.
+  document.addEventListener('input', function (e) {
+    if (e.target.classList && e.target.classList.contains('dd-search')) applyBrowse(e.target.closest('.dd-browse') || document.querySelector('.dd-browse'));
+  });
+  function pickChip(chip) {
+    var box = document.querySelector('.dd-browse');
+    chip.parentNode.querySelectorAll('.dd-chip').forEach(function (c) { c.classList.toggle('is-on', c === chip); });
+    applyBrowse(box);
+  }
+  function toggleAll(button) {
+    var sec = button.closest('.dd-sec'), all = sec.classList.toggle('is-all');
+    button.textContent = all ? button.getAttribute('data-less') : button.getAttribute('data-more');
+  }
+  function applyBrowse(box) {
+    if (!box) return;
+    var input = document.querySelector('.dd-search'), q = input ? input.value.trim().toLowerCase() : '';
+    var on = document.querySelector('.dd-chip.is-on'), kind = on ? on.getAttribute('data-k') : 'all';
+    var shown = 0;
+    box.classList.toggle('is-filtering', q !== '' || kind !== 'all');
+    box.querySelectorAll('.dd-sec').forEach(function (sec) {
+      var n = 0, inKind = kind === 'all' || sec.getAttribute('data-k') === kind;
+      sec.querySelectorAll('.vcard').forEach(function (card) {
+        if (card._t === undefined) card._t = card.textContent.toLowerCase();
+        var ok = inKind && (q === '' || card._t.indexOf(q) !== -1);
+        card.hidden = !ok;
+        if (ok) n++;
+      });
+      sec.hidden = n === 0;
+      sec.querySelector('.dd-count').textContent = n;
+      shown += n;
+    });
+    var empty = box.querySelector('.dd-empty');
+    if (empty) empty.hidden = shown > 0;
+  }
 
   // Mini map of the places tables: the pin button shows or hides the map (its picture loads on first show).
   function toggleMap(button) {

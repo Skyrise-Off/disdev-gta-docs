@@ -8,7 +8,7 @@ const ICONS = {
   'index.md': 'home', 'gta-v/index.md': 'device-gamepad-2', 'gta-v/vehicles/index.md': 'car', 'gta-v/vehicles/catalogue/index.md': 'layout-grid',
   'gta-v/vehicles/brands/index.md': 'tag', 'gta-v/vehicles/brands/table.md': 'list-details', 'gta-v/vehicles/classes.md': 'list-details',
   'gta-v/weapons/index.md': 'crosshair', 'gta-v/weapons/manufacturers/index.md': 'building-factory-2', 'gta-v/weapons/components.md': 'puzzle',
-  'gta-v/places/index.md': 'map-pin', 'gta-v/places/zones.md': 'world', 'gta-v/characters/index.md': 'users',
+  'gta-v/places/index.md': 'map-pin', 'gta-v/places/zones.md': 'world', 'gta-v/places/interiors.md': 'home', 'gta-v/characters/index.md': 'users',
   'gta-v/companies/index.md': 'building-store', 'gta-v/brands/index.md': 'tag',
   'gta-v/heists/index.md': 'moneybag', 'gta-v/heists/story-mode.md': 'device-gamepad-2', 'gta-v/heists/gta-online.md': 'world', 'gta-v/missions/index.md': 'flag', 'gta-v/natives-and-data/index.md': 'code',
 };

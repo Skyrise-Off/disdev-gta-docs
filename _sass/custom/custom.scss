@@ -280,3 +280,33 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .dd-place-card .vsub { min-height: 1.3em; }
 .dd-pgrid { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); }
 .dd-place-card .vfields > div { grid-template-columns: 4.6rem minmax(0, 1fr); }
+
+// ---- IPL pages: sections by kind of place, search box, filter chips, jump links, "show all" ----
+.dd-toolbar { display: flex; flex-direction: column; gap: 10px; margin: 1rem 0 1.25rem; }
+.dd-search { width: 100%; max-width: 26rem; padding: 8px 12px; border: 1px solid $dd-edge-strong; border-radius: 8px; background: $dd-surface; color: $dd-strong; font: inherit; font-size: 0.9rem; }
+.dd-search:focus-visible { outline: 2px solid $link-color; outline-offset: 1px; }
+.dd-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.dd-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid $dd-edge-strong; border-radius: 999px; background: none; color: $dd-muted; font: inherit; font-size: 0.8rem; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease; }
+.dd-chip b { font-weight: 600; font-size: 0.72rem; opacity: 0.8; }
+.dd-chip:hover { background: $dd-soft; color: $dd-strong; }
+.dd-chip.is-on { background: $link-color; border-color: $link-color; color: $dd-surface; }
+.dd-chip:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+.dd-jump { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; font-size: 0.8rem; color: $dd-muted; }
+.dd-jump a { text-decoration: none; }
+.dd-sec { margin: 0 0 1.25rem; border-top: 1px solid $dd-edge; scroll-margin-top: 4rem; }
+.dd-sec > summary { display: flex; align-items: center; gap: 10px; padding: 12px 2px; list-style: none; cursor: pointer; }
+.dd-sec > summary::-webkit-details-marker { display: none; }
+.dd-sec > summary::before { content: ""; flex: none; width: 8px; height: 8px; border-right: 2px solid $dd-muted; border-bottom: 2px solid $dd-muted; transform: rotate(-45deg); transition: transform 0.15s ease; }
+.dd-sec[open] > summary::before { transform: rotate(45deg); }
+.dd-sec-title { font-size: 1.15rem; font-weight: 600; color: $dd-strong; }
+.dd-count { padding: 1px 9px; border-radius: 999px; background: $dd-soft; border: 1px solid $dd-edge; font-size: 0.75rem; color: $dd-muted; }
+.dd-sec > summary:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; border-radius: 6px; }
+.dd-note { margin: 0 0 8px; padding: 10px 14px; border-left: 3px solid $link-color; border-radius: 4px; background: $dd-soft; font-size: 0.85rem; line-height: 1.5; color: $dd-muted; }
+.dd-all { display: block; margin: 4px auto 6px; padding: 8px 20px; border: 1px solid $dd-edge-strong; border-radius: 999px; background: none; color: $link-color; font: inherit; font-size: 0.85rem; cursor: pointer; }
+.dd-all:hover { background: $dd-soft; }
+.dd-empty { margin: 1rem 0; color: $dd-muted; }
+.dd-browse .vgrid { margin-top: 0.25rem; }
+.dd-sec:not(.is-all) .vgrid > .vcard:nth-child(n+13) { display: none; }
+.dd-browse.is-filtering .dd-sec .vgrid > .vcard:nth-child(n+13) { display: flex; }
+.dd-browse.is-filtering .dd-all { display: none; }
+.dd-browse .vcard[hidden], .dd-browse .dd-sec[hidden] { display: none; }

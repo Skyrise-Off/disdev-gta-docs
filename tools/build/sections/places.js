@@ -1,8 +1,10 @@
-// Places: section page, map zones and IPLs (game data dumps). The interiors that no IPL holds are listed with the IPLs (one section, no separate Interiors page).
+// Places: section page, map zones, IPLs and interiors (game data dumps). IPLs = map files loaded with RequestIpl; interiors = rooms already in the map, only those that no IPL holds.
 // IPLs: one page for the IPLs with a known purpose (by kind), then one page per update that adds IPLs.
 const { zones, interiors, ipls, dlcPacks, esc, DATE_2, GTAV_LOGO } = require('../lib/data.js');
 const { dlcArt, placeFor, placePic, whereMap, PIN } = require('../lib/place-media.js');
 const PLACE_UI = require('../i18n/place-ui.js');
+const BROWSE = require('../i18n/place-browse.js');
+const { KINDS, kindOf } = require('../lib/place-kinds.js');
 const { copyBtn, row, codeRow, picture, cardName } = require('../lib/html.js');
 const { page, link, sourcesLine, redirectPage } = require('../lib/writer.js');
 
@@ -10,7 +12,8 @@ const { page, link, sourcesLine, redirectPage } = require('../lib/writer.js');
 const packBase = p => p.replace(/_g9ec$/, '');
 // Interiors held by an IPL appear inside the IPL's card; the others become cards of their own (kind: 'interior').
 const heldInteriors = new Set(ipls.filter(i => i.interior).map(i => i.interior));
-const ALL = [...ipls, ...interiors.filter(i => !heldInteriors.has(i.name)).map(i => ({ ...i, kind: 'interior' }))];
+const ALL = ipls;
+const FREE_INTERIORS = interiors.filter(i => !heldInteriors.has(i.name));
 const packCount = {};
 for (const i of ALL) packCount[packBase(i.dlc)] = (packCount[packBase(i.dlc)] || 0) + 1;
 const groupOf = i => { const p = packBase(i.dlc); return p === 'basegame' ? 'base-game' : /^patchday/.test(p) ? 'title-updates' : packCount[p] >= 5 && dlcPacks[p] ? p : 'other-updates'; };
@@ -26,6 +29,7 @@ module.exports = function buildPlaces(lang, s) {
   page(lang, 'gta-v/places/index.md', { title: X.places, parent: T.gtav, nav_order: 2, has_children: true, has_toc: false, cards: [
     { title: X.zones, url: link(lang, '/gta-v/places/zones.html'), image: '/assets/images/cards/places.webp', text: P.zonesText(zones.length) },
     { title: X.ipls, url: link(lang, '/gta-v/places/ipls/'), image: '/assets/images/cards/places.webp', text: I.cardText(ALL.length) },
+    { title: X.interiors, url: link(lang, '/gta-v/places/interiors.html'), image: '/assets/images/cards/places.webp', text: P.interiorsText(FREE_INTERIORS.length) },
   ] }, `
 # ${X.places}
 
@@ -57,8 +61,6 @@ ${P.sources}
     return card(cardPic(null, packBase(i.dlc), i.name), i.name, '', pill(short(I.cols.interior)) + pill(i.dlc, I.cols.dlc) + pill(`${short(P.interiorsCols[3])}: ${i.positions.length}`),
       codeRow(short(P.interiorsCols[0]), i.name, L) + (i.positions.length ? posRow(short(P.interiorsCols[2]), i.positions[0], w) : ''), w.map);
   };
-  // The old Interiors page is gone: its address redirects to the IPL index (no 404 for existing links).
-  redirectPage(lang, 'gta-v/places/interiors.md', X.interiors, link(lang, '/gta-v/places/ipls/'));
 
   // ---------- IPLs ----------
   const areaOf = i => i.label && i.group && !/^Auto YMAP Group/.test(i.group) ? i.group : '';
@@ -67,6 +69,17 @@ ${P.sources}
     const pl = placeFor(i.group), title = titleOf(i), w = whereMap(i.position, title, U);
     return card(cardPic(pl, packBase(i.dlc), title), title, areaOf(i), (withKind && i.category ? pill(i.category, I.cols.kind) : '') + pill(i.dlc, I.cols.dlc),
       codeRow(I.cols.name, i.name, L) + posRow(short(I.cols.position), i.position, w) + (i.interior ? codeRow(short(I.cols.interior), i.interior, L) : ''), w.map);
+  };
+  // Long lists: sections by what the place is (collapsible, first 12 cards then « Show all »), search box, filter chips and jump links (assets/js/gtadocs.js).
+  const B = BROWSE[lang];
+  // sectionOf(entry) = key of its section, order = keys in display order, label(key) = section title, draw(entry) = its card.
+  const browse = (list, sectionOf, order, label, draw) => {
+    const by = {};
+    for (const e of list) (by[sectionOf(e)] = by[sectionOf(e)] || []).push(e);
+    const keys = order.filter(k => by[k]);
+    const toolbar = list.length > 12 ? `<div class="dd-toolbar"><input type="search" class="dd-search" placeholder="${esc(B.search)}" aria-label="${esc(B.search)}">${keys.length > 1 ? `<div class="dd-chips" role="group"><button type="button" class="dd-chip is-on" data-k="all">${esc(B.all)} <b>${list.length}</b></button>${keys.map(k => `<button type="button" class="dd-chip" data-k="${k}">${esc(label(k))} <b>${by[k].length}</b></button>`).join('')}</div><nav class="dd-jump" aria-label="${esc(B.jump)}"><span>${esc(B.jump)}</span>${keys.map(k => `<a href="#k-${k}">${esc(label(k))}</a>`).join('')}</nav>` : ''}</div>` : '';
+    const sec = k => `<details class="dd-sec" id="k-${k}" data-k="${k}" open><summary><span class="dd-sec-title">${esc(label(k))}</span><span class="dd-count">${by[k].length}</span></summary><div class="vgrid dd-pgrid">\n${by[k].map(draw).join('\n')}\n</div>${by[k].length > 12 ? `<button type="button" class="dd-all" data-more="${esc(B.showAll.replace('{n}', by[k].length))}" data-less="${esc(B.showLess)}">${esc(B.showAll.replace('{n}', by[k].length))}</button>` : ''}</details>`;
+    return `<div class="dd-browse">${toolbar}\n${keys.map(sec).join('\n')}\n<p class="dd-empty" hidden>${esc(B.empty)}</p></div>`;
   };
   const grid = (list, withKind) => `<div class="vgrid dd-pgrid">\n${list.map(i => i.kind === 'interior' ? interiorCard(i) : iplCard(i, withKind)).join('\n')}\n</div>`;
   const named = ipls.filter(i => i.category);
@@ -78,7 +91,7 @@ ${P.sources}
   ] }, `
 # ${X.ipls}
 
-${I.intro(ipls.length)} ${U.interiorNote}
+${I.intro(ipls.length)} ${B.diff}
 
 ## ${I.nativesHead}
 
@@ -101,7 +114,7 @@ ${I.sources} ${sourcesLine(t, DATE_2)}
 
 ${I.namedIntro(named.length)}
 
-${CATEGORIES.map(c => `## ${esc(c)}\n\n${grid(named.filter(i => i.category === c).sort(byName), false)}`).join('\n\n')}
+${browse(named.slice().sort(byName), kindOf, KINDS, k => B.kinds[k], e => iplCard(e, true))}
 
 ${I.sources} ${sourcesLine(t, DATE_2)}
 
@@ -114,11 +127,29 @@ ${U.credit}
 
 ${I.groupIntro(list.length, g === 'other-updates' ? [...new Set(list.map(i => i.dlc))].map(p => `\`${p}\``).join(', ') : [...new Set(list.map(i => i.dlc))].map(p => `\`${p}\``).join(', '))}
 
-${grid(list, true)}
+${browse(list, kindOf, KINDS, k => B.kinds[k], e => iplCard(e, true))}
 
 ${I.sources} ${sourcesLine(t, DATE_2)}
 
 ${U.credit}
 `);
   });
+  // ---------- Interiors (rooms already in the map, no RequestIpl; only those that no IPL holds) ----------
+  const ipacks = {};
+  for (const i of FREE_INTERIORS) ipacks[packBase(i.dlc)] = (ipacks[packBase(i.dlc)] || 0) + 1;
+  const iGroup = i => { const p = packBase(i.dlc); return p === 'basegame' ? 'base-game' : /^patchday/.test(p) ? 'title-updates' : ipacks[p] >= 5 && dlcPacks[p] ? p : 'other-updates'; };
+  const iOrder = ['base-game', 'title-updates', ...[...new Set(FREE_INTERIORS.map(iGroup))].filter(g => !['base-game', 'title-updates', 'other-updates'].includes(g)).sort(), 'other-updates'];
+  page(lang, 'gta-v/places/interiors.md', { title: X.interiors, parent: X.places, grand_parent: T.gtav, nav_order: 2 }, `
+# ${X.interiors}
+
+${P.interiorsIntro(FREE_INTERIORS.length)} ${B.diff}
+
+${B.noiplNote}
+
+${browse(FREE_INTERIORS.slice().sort(byName), iGroup, iOrder, groupTitle, interiorCard)}
+
+${P.sources}
+
+${U.credit}
+`);
 };
