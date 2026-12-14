@@ -71,5 +71,12 @@ for (const x of Object.values(meta)) {
   if (!langs.includes(x.fm.lang)) fail(x.rel, 'missing or unknown lang');
   for (const l of langs) { const u = (l === langs[0] ? '' : '/' + l) + bare(x.url); if (!byUrl[u]) fail(x.rel, `no ${l} version (${u})`); }
 }
+// The icon sprite must stay well-formed SVG: one broken tag hides every icon after it.
+const sprite = fs.readFileSync(path.join(root, 'assets/images/icons.svg'), 'utf8');
+const symbols = sprite.match(/<symbol\b[^>]*>/g) || [];
+for (const tag of symbols) if (/"[\w-]+=/.test(tag) || !/^<symbol id="[^"]+" /.test(tag)) fail('assets/images/icons.svg', `malformed tag ${tag.slice(0, 40)}`);
+if (symbols.length !== (sprite.match(/<\/symbol>/g) || []).length) fail('assets/images/icons.svg', 'unbalanced <symbol> tags');
+const spriteIds = new Set(symbols.map(t => (t.match(/id="([^"]+)"/) || [])[1]));
+for (const x of Object.values(meta)) { const ic = x.fm.icon; if (ic && !spriteIds.has(ic)) fail(x.rel, `icon "${ic}" missing from the sprite`); }
 console.log(`${pages.length} pages, ${errors} problem(s)`);
 process.exit(errors ? 1 : 0);
