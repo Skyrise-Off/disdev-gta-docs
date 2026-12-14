@@ -87,7 +87,7 @@ ${P.sources}
   const named = ipls.filter(i => i.category);
   // Card picture of an update: its official artwork from the GTA Wiki; the base game shows the GTA V logo; otherwise the generic picture.
   const groupArt = g => { const a = dlcArt(g); return a ? { image: a.url } : g === 'base-game' ? { image: GTAV_LOGO, fit: 'logo', logo_w: 46 } : { image: '/assets/images/cards/places.webp' }; };
-  page(lang, 'gta-v/places/ipls/index.md', { title: X.ipls, parent: X.places, grand_parent: T.gtav, nav_order: 3, has_children: false, has_toc: false, cards: [
+  page(lang, 'gta-v/places/ipls/index.md', { title: X.ipls, parent: X.places, grand_parent: T.gtav, nav_order: 2, has_children: false, has_toc: false, cards: [
     { title: I.namedTitle, url: link(lang, '/gta-v/places/ipls/named.html'), image: '/assets/images/cards/places.webp', badge: String(named.length) },
     ...GROUPS.map(g => ({ title: groupTitle(g), url: link(lang, `/gta-v/places/ipls/${g}.html`), ...groupArt(g), badge: String(ALL.filter(i => groupOf(i) === g).length) })),
   ] }, `
@@ -143,7 +143,7 @@ ${U.credit}
   const iOrder = ['base-game', 'title-updates', ...[...new Set(FREE_INTERIORS.map(iGroup))].filter(g => !['base-game', 'title-updates', 'other-updates'].includes(g)).sort(), 'other-updates'].filter(g => FREE_INTERIORS.some(i => iGroup(i) === g));
   const iTitle = g => `${X.interiors}: ${groupTitle(g)}`;
   const iArt = g => groupArt(g);
-  page(lang, 'gta-v/places/interiors.md', { title: X.interiors, parent: X.places, grand_parent: T.gtav, nav_order: 2, has_children: false, has_toc: false, cards: iOrder.map(g => ({ title: groupTitle(g), url: link(lang, `/gta-v/places/interiors/${g}.html`), ...iArt(g), badge: String(FREE_INTERIORS.filter(i => iGroup(i) === g).length) })) }, `
+  page(lang, 'gta-v/places/interiors.md', { title: X.interiors, parent: X.places, grand_parent: T.gtav, nav_order: 3, has_children: false, has_toc: false, cards: iOrder.map(g => ({ title: groupTitle(g), url: link(lang, `/gta-v/places/interiors/${g}.html`), ...iArt(g), badge: String(FREE_INTERIORS.filter(i => iGroup(i) === g).length) })) }, `
 # ${X.interiors}
 
 ${P.interiorsIntro(FREE_INTERIORS.length)} ${B.diff}

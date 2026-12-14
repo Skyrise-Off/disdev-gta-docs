@@ -2,7 +2,7 @@
 title: "IPL"
 parent: "Miejsca"
 grand_parent: "GTA V"
-nav_order: 3
+nav_order: 2
 has_children: false
 has_toc: false
 cards:
