@@ -17,6 +17,7 @@ Object.assign(ICONS, { 'gta-vi/index.md': 'beach', 'gta-vi/overview.md': 'rocket
 Object.assign(ICONS, { 'gta-vi/vehicles/index.md': 'car', 'gta-vi/vehicles/catalogue/index.md': 'layout-grid', 'gta-vi/vehicles/brands/index.md': 'tag', 'gta-vi/vehicles/classes.md': 'list-details' });
 ICONS['gta-v/places/ipls/index.md'] = 'list-details';
 ICONS['gta-v/places/guide/index.md'] = 'book';
+ICONS['about.md'] = 'users';
 Object.assign(ICONS, { 'fivem/index.md': 'code', 'fivem/basics/index.md': 'list-details', 'fivem/frameworks/index.md': 'layout-grid', 'fivem/libraries.md': 'puzzle', 'fivem/resources.md': 'package', 'fivem/tools.md': 'tool', 'fivem/tutorials/index.md': 'rocket' });
 for (const p of ['story-mode', 'side-missions', 'strangers-and-freaks']) ICONS['gta-v/missions/' + p + '.md'] = 'flag';
 ICONS['gta-v/missions/gta-online.md'] = 'world';

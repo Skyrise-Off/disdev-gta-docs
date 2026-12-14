@@ -19,6 +19,7 @@ const buildCharacters = require('./sections/characters.js');
 const buildMissions = require('./sections/missions.js');
 const buildCompanies = require('./sections/companies.js');
 const buildFivem = require('./sections/fivem.js');
+const buildAbout = require('./sections/about.js');
 const SECTIONS = require('./i18n/sections.js');
 const PAGES = require('./i18n/pages.js'); // texts of the mission, company, brand and IPL pages
 const GROUPS = require('./i18n/groups.js'); // names of the company categories and brand kinds
@@ -45,6 +46,7 @@ for (const lang of LANGS) {
   buildMissions(lang, s);
   buildCompanies(lang, s);
   buildFivem(lang, s);
+  buildAbout(lang, s);
   buildUiTexts(lang, s);
 }
 flushPages();

@@ -44,3 +44,5 @@ Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, na począte
 **Licencja.** Nasze teksty, pliki danych, narzędzia i ilustracje kart udostępniamy na licencji [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domena publiczna): korzystaj swobodnie, bez podawania autora. Podlinkowane obrazy oraz nazwy i marki z gry należą do Rockstar Games i nie są nią objęte.
 
 Chcesz coś dodać? Zobacz, [jak dodać stronę](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) na GitHubie.
+
+O projekcie, jego źródłach i sposobach pomocy: [O projekcie i jak pomóc](about.md)

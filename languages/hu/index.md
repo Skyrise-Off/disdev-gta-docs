@@ -44,3 +44,5 @@ Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról,
 **Licenc.** Szövegeink, adatfájljaink, eszközeink és kártyaillusztrációink a [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (közkincs) alatt jelennek meg: szabadon használhatók, forrásmegjelölés nélkül. A linkelt képek, valamint a játék nevei és márkái a Rockstar Games tulajdonát képezik, és nem tartoznak ide.
 
 Szeretnél hozzáadni valamit? Lásd: [hogyan adj hozzá egy oldalt](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) a GitHubon.
+
+A projektről, forrásairól és a közreműködésről: [A projektről és közreműködés](about.md)

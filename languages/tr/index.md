@@ -44,3 +44,5 @@ FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında b
 **Lisans.** Metinlerimiz, veri dosyalarımız, araçlarımız ve kart çizimlerimiz [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (kamu malı) kapsamında yayımlanır: serbestçe kullanın, kaynak göstermek gerekmez. Bağlantı verilen görseller ile oyundaki adlar ve markalar Rockstar Games’e aittir ve bu kapsamda değildir.
 
 Bir şey eklemek mi istiyorsunuz? GitHub’da [sayfa nasıl eklenir](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page) bölümüne bakın.
+
+Proje, kaynakları ve nasıl katkı verileceği: [Hakkında ve katkı](about.md)

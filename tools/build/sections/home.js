@@ -4,6 +4,7 @@ const { logoWidth } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
 const FX = require('../i18n/fivem.js');
 const VI = require('./gta-vi.js');
+const { homeLine: aboutLine } = require('./about.js');
 
 module.exports = function buildHome(lang, s) {
   const { t, S, HX, T, n } = s;
@@ -23,6 +24,8 @@ ${t.home.images}
 ${t.home.license}
 
 ${t.home.contribute}
+
+${aboutLine(lang)}
 `);
   const C = t.gtav.cards;
   page(lang, 'gta-v/index.md', { title: T.gtav, nav_order: 2, has_children: true, has_toc: false, cards: [

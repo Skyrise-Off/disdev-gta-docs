@@ -44,3 +44,5 @@ Dokumentace pro vývojáře skriptů FiveM a módů GTA o hrách GTA, začínám
 **Licence.** Naše texty, datové soubory, nástroje a ilustrace karet jsou zveřejněny pod licencí [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (volné dílo): používejte je volně, bez nutnosti uvádět autora. Odkazované obrázky a názvy a značky ze hry patří společnosti Rockstar Games a licence se na ně nevztahuje.
 
 Chcete něco přidat? Podívejte se na GitHubu, [jak přidat stránku](https://github.com/Skyrise-Off/disdev-gta-docs#add-a-page).
+
+O projektu, jeho zdrojích a jak přispět: [O projektu a jak přispět](about.md)
