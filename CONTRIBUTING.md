@@ -16,6 +16,7 @@ Thanks for helping! DisDev GTA Docs is a facts-and-links documentation on the GT
 4. **Every page exists in every language**, at the same path: English at the root, the others in `languages/<code>/` (public URL `/<code>/…`). Translate prose, titles and labels; never translate code names (vehicle classes, model names, hashes, DLC names, weapon groups, component names, file names and anchors). Heist, mission and place names stay in English.
 5. **Navigation uses cards** (`_includes/cards.html`), tables are for real data only.
 6. **GTA only.** The content is about the game; nothing else.
+7. **GTA VI stands on its own.** Its pages (`gta-vi/`) never link to the GTA V pages: the section has its own vehicle catalogue, brands and classes. Only facts with a public source are accepted, with the date you read it; rumours are not.
 
 ## Generated pages
 
@@ -26,8 +27,16 @@ Most pages are generated. Do not edit a page whose front matter has `generated: 
 | Facts | `tools/build/data/*.json` |
 | Texts per language | `tools/build/i18n/<code>.js`, `tools/build/i18n/cards.js`, `tools/build/i18n/sections.js`, `tools/build/i18n/pages.js` (missions, companies, brands, IPLs), `tools/build/i18n/heists/<code>.json`, `tools/build/i18n/fivem.js` and `tools/build/i18n/fivem-tutorials.js` (FiveM section) |
 | FiveM tutorials | one body per page and language in `tools/build/data/tutorials/<slug>.en.md` and `<slug>.fr.md` (the other languages read the English body), order and sources in `tools/build/data/tutorials/index.js`; a line `!tip`, `!warning` or `!note` becomes a callout |
+| About page, GTA VI and IPL guide bodies | `tools/build/data/about/`, `tools/build/data/gta-vi/`, `tools/build/data/guide-ipl/` (Markdown, one file per page; English, and French for the About page) |
 | Page layout | `tools/build/sections/*.js`, shared pieces in `tools/build/lib/` |
 | Styles, theme overrides | `_sass/custom/`, `_includes/` |
+
+## Before you open a pull request
+
+- Change the data or the texts, never a generated page.
+- Run `npm run build` and check that the diff only contains what you meant to change.
+- Keep commit messages short and in English (`fix(vehicles): correct the hash of …`).
+- One topic per pull request.
 
 ## Build and check
 

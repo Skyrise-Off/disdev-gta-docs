@@ -57,7 +57,8 @@ Browse it on the website: every level is a grid of cards, down to the vehicle or
 - **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).
 - **Weapon components and tints.** Every weapon has its own page: components by type (component name, hash, other weapons that accept it) and tints with their index.
 - **Heists.** All 22 heists of GTA V story mode and GTA Online, from The Jewel Store Job to The Kortz Center Heist: update, year, setups, players, location, approaches, crew, linked vehicles and weapons.
-- **GTA VI.** Release and platforms, the regions of Leonida and Vice City, the characters presented by Rockstar and the vehicle brands listed by the GTA Wiki, with a sources page. Facts with a public source only; rumours are left out.
+- **GTA VI.** Its own section, with no link to the GTA V pages: release and platforms, the regions of Leonida and Vice City, the characters presented by Rockstar, gameplay, and a vehicle catalogue (classes, cards, brands) taken from the GTA Wiki, with a sources page and consultation dates. Facts with a public source only; rumours are left out.
+- **About and contributing.** One page for what the site is, its sources and licences, the non-affiliation notice and how to help ([`about.md`](about.md)).
 - **Everything is cross-linked.** A class, a brand, a model or a weapon always links to its page or card.
 - **14 languages.** English (default), Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Same pages, same URLs and anchors; code names (classes, model names, hashes, DLC) stay in English everywhere.
 - **Places.** The 97 map zones (name returned by `GET_NAME_OF_ZONE`, display name, centre), the 895 IPLs by update (map files loaded with , sections by kind of place, live search and filters), and on their own page the 296 interiors no IPL holds (rooms already in the map, used with their interior id and entity sets). Cards show a picture of the place when known, name and position with copy buttons, interior, DLC pack, and a small map of the position, with how to load IPLs (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
@@ -106,7 +107,7 @@ The `trunk` field of a vehicle:
 
 ```
 disdev-gta-docs/
-├── index.md, gta-v/, fivem/    English site (default language)
+├── index.md, about.md, gta-v/, gta-vi/, fivem/    English site (default language)
 ├── languages/<code>/           the 13 other languages, same paths; public URL /<code>/…
 ├── _includes/                  cards.html (card grid), language switcher, per-language navigation, theme overrides
 ├── _sass/                      custom/custom.scss (cards, logos, lightbox…), color_schemes/ (purple accent per theme)
@@ -115,13 +116,13 @@ disdev-gta-docs/
 ├── tools/
 │   ├── build/build.js          entry point: runs every section for every language
 │   ├── build/lib/              data.js (facts, constants, indexes), html.js (cards, logos), icons.js, writer.js (pages, search)
-│   ├── build/sections/         home.js, vehicles.js, weapons.js, heists.js, places.js, characters.js, missions.js, companies.js, fivem.js, uitexts.js
-│   ├── build/data/             facts (*.json)
+│   ├── build/sections/         one file per part of the site: home.js, about.js, vehicles.js, weapons.js, heists.js, places.js, guide-ipl.js, characters.js, missions.js, companies.js, gta-vi.js, fivem.js, uitexts.js
+│   ├── build/data/             facts (*.json, fivem*.js) and page bodies (about/, gta-vi/, guide-ipl/, tutorials/)
 │   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), sections.js (places, characters, companies, brands, trunk facts), pages.js (mission, company, brand and IPL pages), heists/<lang>.json
 │   ├── build/templates/        search-data.json (per-language search index template)
 │   └── check-links.js          links, anchors, cards, menus, every page in every language
 ├── .github/                    Pages workflow, issue and PR templates, funding
-├── docs/                       release notes (not part of the site)
+├── docs/                       maintainer notes (RELEASE-POST.md), not part of the site
 ├── CHANGELOG.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, THIRD-PARTY-NOTICES.md, LICENSE
 └── package.json                npm run build = build + check (no dependencies)
 ```
