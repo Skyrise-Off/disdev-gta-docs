@@ -6,6 +6,10 @@ nav_order: 2
 has_children: true
 has_toc: false
 cards:
+  - title: "1776"
+    url: "/gta-vi/vehicles/brands/1776.html"
+    placeholder: "brand"
+    badge: "1 vehicle"
   - title: "Airgator Airboats"
     url: "/gta-vi/vehicles/brands/airgator-airboats.html"
     placeholder: "brand"
@@ -24,6 +28,10 @@ cards:
     image: "https://static.wikia.nocookie.net/gtawiki/images/3/3c/Annis-Logo-GTAO.png/revision/latest?cb=20181211200139"
     fit: "logo"
     logo_w: 39
+    badge: "1 vehicle"
+  - title: "Ascot"
+    url: "/gta-vi/vehicles/brands/ascot.html"
+    placeholder: "brand"
     badge: "1 vehicle"
   - title: "Benefactor"
     url: "/gta-vi/vehicles/brands/benefactor.html"
@@ -214,6 +222,10 @@ cards:
     url: "/gta-vi/vehicles/brands/mer-can.html"
     placeholder: "brand"
     badge: "2 vehicles"
+  - title: "Meteor"
+    url: "/gta-vi/vehicles/brands/meteor.html"
+    placeholder: "brand"
+    badge: "1 vehicle"
   - title: "MTL"
     url: "/gta-vi/vehicles/brands/mtl.html"
     image: "https://static.wikia.nocookie.net/gtawiki/images/6/6f/Logo-IV-MTL.png/revision/latest?cb=20220518142213"
@@ -263,6 +275,10 @@ cards:
     image: "https://static.wikia.nocookie.net/gtawiki/images/9/9b/Progen-GTAO-Logo.png/revision/latest?cb=20200418161843"
     fit: "logo"
     logo_w: 50
+    badge: "1 vehicle"
+  - title: "Pussycat"
+    url: "/gta-vi/vehicles/brands/pussycat.html"
+    placeholder: "brand"
     badge: "1 vehicle"
   - title: "Schyster"
     url: "/gta-vi/vehicles/brands/schyster.html"
@@ -345,7 +361,7 @@ generated: true
 
 # Vehicle brands
 
-64 brands: those the GTA Wiki lists for GTA VI and those found in the names of its vehicles.
+68 brands: those the GTA Wiki lists for GTA VI and those found in the names of its vehicles.
 
 {% include cards.html items=page.cards size="small" %}
 

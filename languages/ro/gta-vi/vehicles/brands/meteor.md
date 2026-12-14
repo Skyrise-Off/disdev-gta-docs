@@ -1,0 +1,30 @@
+---
+title: "Meteor"
+parent: "Mărci de vehicule"
+grand_parent: "Vehicule și mărci"
+nav_exclude: true
+permalink: "/ro/gta-vi/vehicles/brands/meteor.html"
+lang: "ro"
+generated: true
+nav_url: "/ro/gta-vi/vehicles/brands/"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Meteor
+
+
+
+<dl class="dd-facts">
+<div><dt>Vehicule</dt><dd><span class="vval">1</span></dd></div>
+<div><dt>Clase</dt><dd><span class="vval"><a href="../catalogue/aircraft.html">Aircraft</a></span></dd></div>
+<div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Meteor" target="_blank" rel="noopener">Meteor</a></span></dd></div>
+</dl>
+
+1 vehicule ale acestei mărci în lista wiki-ului.
+
+<div class="vgrid">
+<div class="vcard" id="meteor-duster"><span class="vpic"><img src="https://static.wikia.nocookie.net/gtawiki/images/8/89/Meteor_Duster.png/revision/latest/scale-to-width-down/320" alt="Meteor Duster" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Meteor Duster">Meteor Duster</span><a class="vsub" href="meteor.html"><span>Meteor</span></a><dl class="vfields"><div><dt>Clasă</dt><dd><span class="vval"><a href="../catalogue/aircraft.html">Aircraft</a></span></dd></div><div><dt>GTA Wiki</dt><dd><span class="vval"><a href="https://gta.fandom.com/wiki/Duster" target="_blank" rel="noopener">Duster</a></span></dd></div></dl></div></div>
+</div>
+
+<small>Nume și imagini: wiki-ul GTA (gta.fandom.com), consultat pe 14 decembrie 2026, neverificate la Rockstar. Imaginile sunt legate, niciodată copiate (Rockstar Games).</small>

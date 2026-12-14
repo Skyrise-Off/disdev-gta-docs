@@ -16,7 +16,7 @@ cards:
     image: "https://static.wikia.nocookie.net/gtawiki/images/4/42/Pegassi-GTAO-Logo.png/revision/latest?cb=20200519135219"
     fit: "logo"
     logo_w: 31
-    text: "64 marchi e i loro veicoli."
+    text: "68 marchi e i loro veicoli."
     icon: "tag"
   - title: "Classi di veicoli"
     url: "/it/gta-vi/vehicles/classes.html"

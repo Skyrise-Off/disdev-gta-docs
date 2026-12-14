@@ -6,6 +6,10 @@ nav_order: 2
 has_children: true
 has_toc: false
 cards:
+  - title: "1776"
+    url: "/cs/gta-vi/vehicles/brands/1776.html"
+    placeholder: "brand"
+    badge: "1 vozidlo"
   - title: "Airgator Airboats"
     url: "/cs/gta-vi/vehicles/brands/airgator-airboats.html"
     placeholder: "brand"
@@ -24,6 +28,10 @@ cards:
     image: "https://static.wikia.nocookie.net/gtawiki/images/3/3c/Annis-Logo-GTAO.png/revision/latest?cb=20181211200139"
     fit: "logo"
     logo_w: 39
+    badge: "1 vozidlo"
+  - title: "Ascot"
+    url: "/cs/gta-vi/vehicles/brands/ascot.html"
+    placeholder: "brand"
     badge: "1 vozidlo"
   - title: "Benefactor"
     url: "/cs/gta-vi/vehicles/brands/benefactor.html"
@@ -214,6 +222,10 @@ cards:
     url: "/cs/gta-vi/vehicles/brands/mer-can.html"
     placeholder: "brand"
     badge: "2 vozidla"
+  - title: "Meteor"
+    url: "/cs/gta-vi/vehicles/brands/meteor.html"
+    placeholder: "brand"
+    badge: "1 vozidlo"
   - title: "MTL"
     url: "/cs/gta-vi/vehicles/brands/mtl.html"
     image: "https://static.wikia.nocookie.net/gtawiki/images/6/6f/Logo-IV-MTL.png/revision/latest?cb=20220518142213"
@@ -263,6 +275,10 @@ cards:
     image: "https://static.wikia.nocookie.net/gtawiki/images/9/9b/Progen-GTAO-Logo.png/revision/latest?cb=20200418161843"
     fit: "logo"
     logo_w: 50
+    badge: "1 vozidlo"
+  - title: "Pussycat"
+    url: "/cs/gta-vi/vehicles/brands/pussycat.html"
+    placeholder: "brand"
     badge: "1 vozidlo"
   - title: "Schyster"
     url: "/cs/gta-vi/vehicles/brands/schyster.html"
@@ -346,7 +362,7 @@ generated: true
 
 # Značky vozidel
 
-Značky (64): ty, které wiki GTA uvádí pro GTA VI, a ty z názvů vozidel.
+Značky (68): ty, které wiki GTA uvádí pro GTA VI, a ty z názvů vozidel.
 
 {% include cards.html items=page.cards size="small" %}
 

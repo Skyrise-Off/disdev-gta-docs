@@ -16,7 +16,7 @@ cards:
     image: "https://static.wikia.nocookie.net/gtawiki/images/4/42/Pegassi-GTAO-Logo.png/revision/latest?cb=20200519135219"
     fit: "logo"
     logo_w: 31
-    text: "64 márka és járműveik."
+    text: "68 márka és járműveik."
     icon: "tag"
   - title: "Járműosztályok"
     url: "/hu/gta-vi/vehicles/classes.html"

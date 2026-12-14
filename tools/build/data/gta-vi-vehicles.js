@@ -26,8 +26,8 @@ module.exports = [
   ['Miscellaneous', ['Inflatable Flamingo VI', 'Inflatable Tow Ring VI', 'Wheelchair VI']],
 ];
 
-// Brand prefixes of the list above that the site brand data may not carry. Used only to split "Brand Model" in the table.
-module.exports.extraBrands = ['Mer-Can', 'Hauners', 'Whiffler', 'Lapwing', 'Dingus', 'Hulls', 'Bottcher', 'Decker', 'Cartright', 'Piccia', 'Granforma', 'Truffade', 'Jack Sheepe', 'Stanley', 'Mammoth','Nagasaki', 'Interstate', 'JoBuilt', 'Brute', 'MTL', 'HVY', 'BF', 'AML'];
+// Brand prefixes of the list above that the site brand data may not carry (the brand links of the wiki gallery captions). Used to split "Brand Model".
+module.exports.extraBrands = ['Ascot', 'Meteor', 'Pussycat', '1776', 'Mer-Can', 'Hauners', 'Whiffler', 'Lapwing', 'Dingus', 'Hulls', 'Bottcher', 'Decker', 'Cartright', 'Piccia', 'Granforma', 'Truffade', 'Jack Sheepe', 'Stanley', 'Mammoth','Nagasaki', 'Interstate', 'JoBuilt', 'Brute', 'MTL', 'HVY', 'BF', 'AML'];
 
 // Named special versions ("Standout Vehicles"), recorded separately in the in-game collection; not counted in the table.
 module.exports.standout = ["Dante's Vitello", "Andrew Node's Thrax", '1010 Cheetah', 'Honeycomb Emerus', 'Royal Ruby Emerus', 'Gentrifier Comet', 'Black Widow Emerus', 'Chameleon Elegy'];
