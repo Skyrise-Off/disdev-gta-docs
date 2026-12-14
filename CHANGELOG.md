@@ -5,8 +5,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.7.0] - 2026-12-14
+
 ### Added
 - GTA VI section (same level as GTA V): overview and release (release 19 November 2026 on PlayStation 5 and Xbox Series X|S, announcement history, what is known about FiveM and Cfx.re: no announcement), locations (Leonida, Vice City and the six regions shown by Rockstar), characters (Rockstar's official biographies), vehicle brands (GTA Wiki data) and sources with consultation dates. Only sourced facts; rumours are left out and gaps are marked. Titles and cards in the 14 languages, bodies in English with the usual English note. New card on the home page, new Tabler icon `beach`; the FiveM section moves one place down in the menu.
+- GTA VI vehicles: a catalogue of its own (306 vehicles in 21 classes, one card each, with the wiki picture when there is one), vehicle brands (one page per brand with its vehicles), classes, a gameplay page, and illustrated cards for every page of the section. The section has its own pages and no link to GTA V.
+- About and contributing page in 14 languages (what the site is, sources and licences, non-affiliation, how to contribute), linked from the home page and the menu.
+- Sources page (Natives and data): the FiveM game references, ped models and controls.
+
+### Changed
+- Pull request checklist and the GTA VI rule in CONTRIBUTING; README and README.fr describe GTA VI and the About page.
+- Generator refactored: the grid of cards, one card and the list of facts are shared by GTA V, GTA VI and FiveM (the generated pages are byte-identical), the heists section takes the same arguments as the others, dead code removed.
+
+### Removed
+- 18 GTA VI brand pages that listed a brand without any vehicle (50 brands remain). Their old addresses redirect to the brands index.
+- The old release notes of 2.0.0 and 2.0.1 from `docs/` (the GitHub Releases hold them).
 
 ## [2.6.0] - 2026-12-14
 
@@ -178,7 +191,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.6.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.0...HEAD
+[2.7.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.5.1...v2.6.0
 [2.5.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.5.0...v2.5.1
 [2.5.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.4.1...v2.5.0
