@@ -4,7 +4,7 @@
   "description": "Build tools of DisDev GTA Docs (no dependencies). The site itself is built by GitHub Pages (Jekyll).",
   "license": "CC0-1.0",
   "scripts": {
-    "build": "node tools/build/build.js && node tools/check-links.js",
-    "check": "node tools/check-links.js"
+    "build": "node tools/build/build.js && node tools/check-links.js && node tools/check-i18n.js",
+    "check": "node tools/check-links.js && node tools/check-i18n.js"
   }
 }
