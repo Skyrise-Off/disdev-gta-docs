@@ -94,6 +94,9 @@ module.exports = {
       ['[Documentazione FiveM: modelli di veicoli](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/)', 'Nomi dei modelli, hash, DLC e immagini dei veicoli'],
       ['[Documentazione FiveM: armi](https://docs.fivem.net/docs/game-references/weapon-models/)', 'Hash, modelli, DLC e immagini delle armi'],
       ['[DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps)', 'Liste estratte dal gioco: veicoli, oggetti, ped, armi, animazioni, particelle, suoni, IPL…'],
+      ['[Documentazione FiveM: riferimenti del gioco](https://docs.fivem.net/docs/game-references/)', 'Blip, marker, controlli, componenti dei ped, audio e altro'],
+      ['[Documentazione FiveM: modelli di ped](https://docs.fivem.net/docs/game-references/ped-models/)', 'Nomi, hash e immagini dei modelli di ped'],
+      ['[Documentazione FiveM: controlli](https://docs.fivem.net/docs/game-references/controls/)', 'ID dei controlli per le native di input'],
     ],
   },
   brandDesc: {

@@ -20,3 +20,6 @@ Veřejné technické zdroje o GTA V (nativy, seznamy modelů, animace, zvuky…)
 | [Dokumentace FiveM: modely vozidel](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) | Názvy modelů, hashe, DLC a obrázky vozidel |
 | [Dokumentace FiveM: zbraně](https://docs.fivem.net/docs/game-references/weapon-models/) | Hashe, modely, DLC a obrázky zbraní |
 | [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) | Seznamy vytažené ze hry: vozidla, objekty, pedy, zbraně, animace, částice, zvuky, IPL… |
+| [Dokumentace FiveM: reference hry](https://docs.fivem.net/docs/game-references/) | Blipy, markery, ovládání, komponenty pedů, zvuk a další |
+| [Dokumentace FiveM: modely pedů](https://docs.fivem.net/docs/game-references/ped-models/) | Názvy, hashe a obrázky modelů pedů |
+| [Dokumentace FiveM: ovládání](https://docs.fivem.net/docs/game-references/controls/) | ID ovládacích prvků pro nativy vstupu |

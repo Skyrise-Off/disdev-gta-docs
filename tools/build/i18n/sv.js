@@ -94,6 +94,9 @@ module.exports = {
       ['[FiveM-dokumentationen: fordonsmodeller](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/)', 'Modellnamn, hashar, DLC och bilder på fordon'],
       ['[FiveM-dokumentationen: vapen](https://docs.fivem.net/docs/game-references/weapon-models/)', 'Vapnens hashar, modeller, DLC och bilder'],
       ['[DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps)', 'Listor extraherade ur spelet: fordon, objekt, peds, vapen, animationer, partiklar, ljud, IPL:er…'],
+      ['[FiveM-dokumentation: spelreferenser](https://docs.fivem.net/docs/game-references/)', 'Blips, markörer, kontroller, ped-komponenter, ljud och mer'],
+      ['[FiveM-dokumentation: ped-modeller](https://docs.fivem.net/docs/game-references/ped-models/)', 'Namn, hashar och bilder för ped-modeller'],
+      ['[FiveM-dokumentation: kontroller](https://docs.fivem.net/docs/game-references/controls/)', 'Kontroll-ID för indata-natives'],
     ],
   },
   brandDesc: {

@@ -20,3 +20,6 @@ Publiczne źródła techniczne o GTA V (natywne funkcje, listy modeli, animacje,
 | [Dokumentacja FiveM: modele pojazdów](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) | Nazwy modeli, hashe, DLC i obrazy pojazdów |
 | [Dokumentacja FiveM: broń](https://docs.fivem.net/docs/game-references/weapon-models/) | Hashe, modele, DLC i obrazy broni |
 | [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) | Listy wyciągnięte z gry: pojazdy, obiekty, pedy, broń, animacje, cząsteczki, dźwięki, IPL… |
+| [Dokumentacja FiveM: odniesienia do gry](https://docs.fivem.net/docs/game-references/) | Blipy, markery, kontrolki, komponenty pedów, dźwięk i więcej |
+| [Dokumentacja FiveM: modele pedów](https://docs.fivem.net/docs/game-references/ped-models/) | Nazwy, hashe i obrazy modeli pedów |
+| [Dokumentacja FiveM: kontrolki](https://docs.fivem.net/docs/game-references/controls/) | Identyfikatory kontrolek dla natives wejścia |

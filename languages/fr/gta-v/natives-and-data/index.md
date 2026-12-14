@@ -20,3 +20,6 @@ Sources techniques publiques sur GTA V (natives, listes de modèles, animations,
 | [Documentation FiveM : modèles de véhicules](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) | Noms de modèle, hash, DLC et images des véhicules |
 | [Documentation FiveM : armes](https://docs.fivem.net/docs/game-references/weapon-models/) | Hash, modèles, DLC et images des armes |
 | [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) | Listes extraites du jeu : véhicules, objets, PNJ, armes, animations, particules, sons, IPL… |
+| [Documentation FiveM : références du jeu](https://docs.fivem.net/docs/game-references/) | Blips, markers, contrôles, composants de peds, audio et plus |
+| [Documentation FiveM : modèles de peds](https://docs.fivem.net/docs/game-references/ped-models/) | Noms, hash et images des modèles de peds |
+| [Documentation FiveM : contrôles](https://docs.fivem.net/docs/game-references/controls/) | Identifiants de contrôles des natives de saisie |

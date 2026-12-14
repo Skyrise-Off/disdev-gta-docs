@@ -20,3 +20,6 @@ generated: true
 | [FiveM-Dokumentation: Fahrzeugmodelle](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) | Modellnamen, Hashes, DLC und Bilder der Fahrzeuge |
 | [FiveM-Dokumentation: Waffen](https://docs.fivem.net/docs/game-references/weapon-models/) | Hashes, Modelle, DLC und Bilder der Waffen |
 | [DurtyFree/gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps) | Aus dem Spiel extrahierte Listen: Fahrzeuge, Objekte, Peds, Waffen, Animationen, Partikel, Sounds, IPLs… |
+| [FiveM-Dokumentation: Spielreferenzen](https://docs.fivem.net/docs/game-references/) | Blips, Marker, Steuerungen, Ped-Komponenten, Audio und mehr |
+| [FiveM-Dokumentation: Ped-Modelle](https://docs.fivem.net/docs/game-references/ped-models/) | Namen, Hashes und Bilder der Ped-Modelle |
+| [FiveM-Dokumentation: Steuerungen](https://docs.fivem.net/docs/game-references/controls/) | Steuerungs-IDs für die Eingabe-Natives |
