@@ -175,7 +175,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.5.1...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.6.0...HEAD
+[2.6.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.5.1...v2.6.0
 [2.5.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.5.0...v2.5.1
 [2.5.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.4.1...v2.5.0
 [2.4.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.4.0...v2.4.1
