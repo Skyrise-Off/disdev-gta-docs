@@ -138,7 +138,7 @@ ${U.credit}
   const ipacks = {};
   for (const i of FREE_INTERIORS) ipacks[packBase(i.dlc)] = (ipacks[packBase(i.dlc)] || 0) + 1;
   const iGroup = i => { const p = packBase(i.dlc); return p === 'basegame' ? 'base-game' : /^patchday/.test(p) ? 'title-updates' : ipacks[p] >= 5 && dlcPacks[p] ? p : 'other-updates'; };
-  const iOrder = ['base-game', 'title-updates', ...[...new Set(FREE_INTERIORS.map(iGroup))].filter(g => !['base-game', 'title-updates', 'other-updates'].includes(g)).sort(), 'other-updates'];
+  const iOrder = ['base-game', 'title-updates', ...[...new Set(FREE_INTERIORS.map(iGroup))].filter(g => !['base-game', 'title-updates', 'other-updates'].includes(g)).sort(), 'other-updates'].filter(g => FREE_INTERIORS.some(i => iGroup(i) === g));
   const iTitle = g => `${X.interiors}: ${groupTitle(g)}`;
   const iArt = g => groupArt(g);
   page(lang, 'gta-v/places/interiors.md', { title: X.interiors, parent: X.places, grand_parent: T.gtav, nav_order: 2, has_children: false, has_toc: false, cards: iOrder.map(g => ({ title: groupTitle(g), url: link(lang, `/gta-v/places/interiors/${g}.html`), ...iArt(g), badge: String(FREE_INTERIORS.filter(i => iGroup(i) === g).length) })) }, `

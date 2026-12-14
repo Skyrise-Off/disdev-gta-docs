@@ -12,10 +12,6 @@ cards:
     fit: "logo"
     logo_w: 46
     badge: "203"
-  - title: "Aggiornamenti del gioco base"
-    url: "/it/gta-v/places/interiors/title-updates.html"
-    image: "/assets/images/cards/places.webp"
-    badge: "0"
   - title: "The Chop Shop"
     url: "/it/gta-v/places/interiors/mp2023_02.html"
     image: "https://static.wikia.nocookie.net/gtawiki/images/c/c5/TheChopShop-GTAO-Artwork.jpg/revision/latest/scale-to-width-down/480"
