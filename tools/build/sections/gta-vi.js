@@ -8,6 +8,7 @@
 const fs = require('fs');
 const path = require('path');
 const VI = require('../i18n/gta-vi.js');
+const CLASS_NAMES = require('../i18n/gta-vi-classes.js');
 const { brands, others, wikiUrl, esc } = require('../lib/data.js');
 const { wikiImg } = require('../lib/place-media.js');
 const { logoWidth, logoImg, row, vcard, vgrid, factsList, glyphPicture, cardName, subtitle } = require('../lib/html.js');
@@ -63,7 +64,7 @@ const carCard = (c, U, t, dirs) => {
   const media = c.pic ? photo(pic(c.pic, 320), c.name) : glyphPicture(c.cls.icon, t.words.noImage);
   const sub = c.brand ? subtitle(c.brand.name, `${dirs.brands}${c.brand.slug}.html`, c.brand.logo) : subtitle(t.words.noBrand);
   const fields = [
-    row(U.cls, `<a href="${dirs.catalogue}${c.cls.slug}.html">${esc(c.cls.name)}</a>`),
+    row(U.cls, `<a href="${dirs.catalogue}${c.cls.slug}.html">${esc(U.className(c.cls))}</a>`),
     c.year ? row(U.year, `'${c.year}`) : '',
     row('GTA Wiki', c.pic && c.pic[0] ? `<a href="${wikiUrl(c.pic[0].replace(/ /g, '_'))}" target="_blank" rel="noopener">${esc(c.pic[0])}</a>` : `<a href="https://gta.fandom.com/wiki/Vehicles_in_GTA_VI" target="_blank" rel="noopener">Vehicles in GTA VI</a>`),
   ].join('');
@@ -80,7 +81,8 @@ const mediaGrid = (list, fit) => vgrid(list.map(x => mediaCard(x, fit)));
 
 module.exports = function buildGtaVi(lang, s) {
   const { t, n } = s;
-  const G = VI[lang], U = G.ui;
+  const G = VI[lang];
+  const U = { ...G.ui, className: cls => CLASS_NAMES[lang][CLASSES.indexOf(cls)] }; // the class names are translated, their addresses stay in English
   const note = lang === 'en' ? '' : `\n\n<small>${esc((FX[lang] || FX.en).englishNote)}</small>`;
   const P = PICS.pages;
   const title = i => G.pages[i][0];
@@ -132,7 +134,7 @@ ${read('vehicles').replace('<!--CARDS-->', '{% include cards.html items=page.car
   const standout = VEHICLES.standout.map(name => ({ name, pic: PICS.standout[name] }));
   page(lang, 'gta-vi/vehicles/catalogue/index.md', { title: U.catalogue, parent: V, grand_parent: TITLE, nav_order: 1, has_children: true, has_toc: false,
     cards: CLASSES.map(c => { const list = CARS.filter(x => x.cls === c); const p = classPic(c);
-      return { title: c.name, url: link(lang, `/gta-vi/vehicles/catalogue/${c.slug}.html`), icon: c.icon, ...(p ? { image: pic(p), fit: 'contain' } : {}), badge: n('vehicle', list.length) }; }) }, `
+      return { title: U.className(c), url: link(lang, `/gta-vi/vehicles/catalogue/${c.slug}.html`), icon: c.icon, ...(p ? { image: pic(p), fit: 'contain' } : {}), badge: n('vehicle', list.length) }; }) }, `
 # ${U.catalogue}
 
 ${U.catalogueIntro(CARS.length)}
@@ -150,8 +152,8 @@ ${vgrid(standout.map(x => vcard({ media: x.pic ? photo(pic(x.pic, 480), x.name, 
 `);
   CLASSES.forEach((c, i) => {
     const list = CARS.filter(x => x.cls === c).sort(byName);
-    page(lang, `gta-vi/vehicles/catalogue/${c.slug}.md`, { title: c.name, parent: U.catalogue, grand_parent: V, nav_order: i + 1, nav_exclude: true, icon: c.icon }, `
-# ${c.name}
+    page(lang, `gta-vi/vehicles/catalogue/${c.slug}.md`, { title: U.className(c), parent: U.catalogue, grand_parent: V, nav_order: i + 1, nav_exclude: true, icon: c.icon }, `
+# ${U.className(c)}
 
 ${U.classIntro(list.length, newCount(list))} [${U.catalogue}](index.md) · [${U.classes}](../classes.md) · [${U.brands}](../brands/index.md)
 
@@ -169,7 +171,7 @@ ${U.classesIntro}
 
 | ${U.classesCols.join(' | ')} |
 |---|---|---|
-${CLASSES.map(c => { const list = CARS.filter(x => x.cls === c); return `| [${c.name}](catalogue/${c.slug}.md) | ${list.length} | ${newCount(list)} |`; }).join('\n')}
+${CLASSES.map(c => { const list = CARS.filter(x => x.cls === c); return `| [${U.className(c)}](catalogue/${c.slug}.md) | ${list.length} | ${newCount(list)} |`; }).join('\n')}
 
 <small>${esc(U.credit)}</small>
 `);
@@ -196,7 +198,7 @@ ${b.logo ? logoImg(b.logo, 'Logo ' + b.name, b.logoRatio, 'lg') : ''}
 
 ${factsList([
   [U.facts[0], String(list.length)],
-  [U.facts[1], classes.map(c => `<a href="../catalogue/${c.slug}.html">${esc(c.name)}</a>`).join(', ') || '—'],
+  [U.facts[1], classes.map(c => `<a href="../catalogue/${c.slug}.html">${esc(U.className(c))}</a>`).join(', ') || '—'],
   ['GTA Wiki', `<a href="${wikiUrl(b.wiki)}" target="_blank" rel="noopener">${esc(b.wiki.replace(/_/g, ' '))}</a>`],
 ])}
 
