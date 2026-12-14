@@ -1,0 +1,37 @@
+# O projekcie i jak pomóc
+
+DisDev GTA Docs to bezpłatne źródło informacji dla osób piszących skrypty FiveM i mody do GTA. Zbiera to, czego programista szuka codziennie: nazwy modeli i hashe, DLC, komponenty broni, strefy mapy i IPL-e, misje oraz elementy FiveM (frameworki, biblioteki, zasoby, `fxmanifest.lua`, state bagi, OneSync, buildy gry). Każda strona podaje swoje źródła.
+
+Serwis tworzy [DisDev](%DISCORD%), studio skryptów FiveM, i udostępnia jako otwarte dane: wszystko jest generowane z prostych plików JSON, które można czytać i kopiować.
+
+## Co zawiera
+
+- **GTA V**: %VEHICLES% pojazdów, %WEAPONS% broni z komponentami i odcieniami, %PEDS% modeli pedów, %IPLS% IPL-i, 97 stref mapy, 22 napady, misje fabularne i online, firmy i marki z gry.
+- **FiveM**: frameworki obok siebie (ESX Legacy, QBCore, Qbox, ox_core), biblioteki, zasoby, narzędzia, podstawy i 12 samouczków krok po kroku.
+- **GTA VI**: to, co jest dotąd publiczne, na osobnych stronach, ze źródłem i datą. Plotki zostają poza serwisem.
+- **14 języków**: English, Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Nazwy kodowe (klasy, nazwy modeli, hashe, DLC) nigdy nie są tłumaczone.
+
+## Źródła, licencja i uznanie autorstwa
+
+- **Nasze teksty, pliki danych, narzędzia i ilustracje kart** są udostępnione na licencji [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (domena publiczna): korzystaj swobodnie, bez wskazywania autora.
+- **Fakty z GTA Wiki** (gta.fandom.com) podajemy własnymi słowami; tekst wiki jest dostępny na licencji [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), a każda strona odsyła do artykułu źródłowego.
+- **Obrazy** (pojazdy, bronie, logo, grafiki GTA VI) są tylko linkowane z ich serwisów źródłowych (dokumentacja FiveM i GTA Wiki), nigdy tu nie kopiowane. Należą do Rockstar Games.
+- **Ikony interfejsu**: [Tabler Icons](https://tabler.io/icons) (MIT). Szczegóły w [informacjach o treściach osób trzecich](%GITHUB%/blob/main/THIRD-PARTY-NOTICES.md).
+
+## Brak powiązań
+
+DisDev GTA Docs to niekomercyjny projekt fanów. Nie jest powiązany z Rockstar Games ani Take-Two Interactive, przez nie zatwierdzony, sponsorowany ani wspierany. Grand Theft Auto, GTA V, GTA Online, GTA VI i wymienione nazwy należą do ich właścicieli. Serwis nie ma reklam i niczego nie sprzedaje. Właściciele praw mogą poprosić o usunięcie linku lub tekstu przez [zgłoszenie na GitHubie](%GITHUB%/issues/new/choose) lub ticket na [Discordzie](%DISCORD%); reagujemy na to.
+
+## Jak pomóc
+
+Każdy może pomóc, bez konta u nas:
+
+- **Błędny hash, brakujący model, uszkodzony obraz**: [zgłoś błąd](%GITHUB%/issues/new?template=report-an-error.yml).
+- **Czegoś brakuje**: [zgłoś brakujące dane](%GITHUB%/issues/new?template=missing-data.yml) lub [zaproponuj stronę](%GITHUB%/issues/new?template=suggest-a-page.yml).
+- **Tłumaczenie do poprawy**: [otwórz zgłoszenie tłumaczenia](%GITHUB%/issues/new?template=translation-fix.yml) lub wyślij pull request do `tools/build/i18n/<code>.js`.
+- **Pull request**: [przewodnik współtworzenia](%GITHUB%/blob/main/CONTRIBUTING.md) opisuje zasady (tylko fakty, zawsze źródła, obrazy linkowane, nigdy przechowywane) i budowanie serwisu (`npm run build`).
+- **Pytanie**: otwórz ticket na [Discordzie](%DISCORD%).
+
+## Wesprzyj projekt
+
+Jeśli dokumentacja oszczędza Ci czas, gwiazdka na [GitHubie](%GITHUB%) pomaga innym programistom ją znaleźć. Naszą bezpłatną pracę możesz też wesprzeć na [Patreonie](%PATREON%): to dobrowolne, a dokumentacja pozostaje bezpłatna dla wszystkich.

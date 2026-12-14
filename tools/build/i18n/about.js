@@ -1,5 +1,5 @@
 // Texts of the About page, every language: [page title, sentence linking to it from the home page].
-// The page body is data/about/about.<en|fr>.md (the other languages show the English body with the English note).
+// The page body is data/about/about.<lang>.md.
 module.exports = {
   en: ['About and contributing', 'About this project, its sources and how to contribute:'],
   fr: ['À propos et contribuer', 'À propos du projet, ses sources et comment contribuer :'],
