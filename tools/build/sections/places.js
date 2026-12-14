@@ -7,6 +7,7 @@ const BROWSE = require('../i18n/place-browse.js');
 const { KINDS, kindOf } = require('../lib/place-kinds.js');
 const { copyBtn, row, codeRow, picture, cardName } = require('../lib/html.js');
 const { page, link, sourcesLine, redirectPage } = require('../lib/writer.js');
+const buildGuide = require('./guide-ipl.js');
 
 // pack code -> group of the IPL pages: base game, title updates, one page per update with 5 IPLs or more, the rest together.
 const packBase = p => p.replace(/_g9ec$/, '');
@@ -30,6 +31,7 @@ module.exports = function buildPlaces(lang, s) {
     { title: X.zones, url: link(lang, '/gta-v/places/zones.html'), image: '/assets/images/cards/places.webp', text: P.zonesText(zones.length) },
     { title: X.ipls, url: link(lang, '/gta-v/places/ipls/'), image: '/assets/images/cards/places.webp', text: I.cardText(ALL.length) },
     { title: X.interiors, url: link(lang, '/gta-v/places/interiors.html'), image: '/assets/images/cards/places.webp', text: P.interiorsText(FREE_INTERIORS.length) },
+    buildGuide.card(lang, link(lang, '/gta-v/places/guide/')),
   ] }, `
 # ${X.places}
 
@@ -168,4 +170,5 @@ ${P.sources}
 ${U.credit}
 `);
   });
+  buildGuide(lang, s);
 };

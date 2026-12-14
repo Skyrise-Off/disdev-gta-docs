@@ -20,6 +20,11 @@ cards:
     image: "/assets/images/cards/places.webp"
     text: "296 interiors with their positions"
     icon: "home"
+  - title: "Developer guide"
+    url: "/gta-v/places/guide/"
+    image: "/assets/images/cards/places.webp"
+    text: "How IPLs, interiors and entity sets work, with recipes and troubleshooting."
+    badge: "7"
 icon: "map-pin"
 lang: "en"
 generated: true

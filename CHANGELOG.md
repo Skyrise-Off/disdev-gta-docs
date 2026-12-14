@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.6.0] - 2026-12-14
+
+### Added
+- Places > Developer guide: seven pages for FiveM developers on IPLs and interiors (concepts, loading and removing IPLs, entity sets, tints and styles, recipes, troubleshooting, performance and good practice, using DisDev IPL) plus an index. Native references link to the public FiveM natives pages and manuals. Points the authors could not confirm are shown as visible "Not verified yet" notes, never as facts. Titles and cards in the 14 languages; the page bodies are in English with the usual English note.
+
 ## [2.5.1] - 2026-12-14
 
 ### Changed
