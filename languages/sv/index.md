@@ -11,6 +11,10 @@ cards:
     logo_w: 45
     text: "GTA V och GTA Online"
     icon: "device-gamepad-2"
+  - title: "GTA VI"
+    url: "/sv/gta-vi/"
+    text: "Release, platser, karaktärer och märken"
+    icon: "beach"
   - title: "FiveM"
     url: "/sv/fivem/"
     image: "https://github.com/citizenfx.png?size=160"

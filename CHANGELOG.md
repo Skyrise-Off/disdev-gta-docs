@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+- GTA VI section (same level as GTA V): overview and release (release 19 November 2026 on PlayStation 5 and Xbox Series X|S, announcement history, what is known about FiveM and Cfx.re: no announcement), locations (Leonida, Vice City and the six regions shown by Rockstar), characters (Rockstar's official biographies), vehicle brands (GTA Wiki data) and sources with consultation dates. Only sourced facts; rumours are left out and gaps are marked. Titles and cards in the 14 languages, bodies in English with the usual English note. New card on the home page, new Tabler icon `beach`; the FiveM section moves one place down in the menu.
+
 ## [2.6.0] - 2026-12-14
 
 ### Added

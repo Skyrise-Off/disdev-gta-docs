@@ -1,0 +1,38 @@
+---
+title: "Locations"
+parent: "GTA VI"
+nav_order: 2
+icon: "map-pin"
+lang: "en"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Locations
+
+GTA VI takes place in Leonida, a fictional US state, with Vice City as its main city. Leonida is a fictional counterpart of Florida; the names below are the ones Rockstar uses. Last check: 14 December 2026.
+
+## The six regions
+
+On 6 May 2025 Rockstar presented six regions of Leonida ([Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi)); the official site names the same places ([Vice City page](https://www.rockstargames.com/VI/vice-city)). The short descriptions are ours, from those sources.
+
+| Region | What Rockstar shows |
+|---|---|
+| Vice City | The main city. Named areas: Ocean Beach, Little Cuba, the Tisha-Wocka flea market, VC Port. |
+| Leonida Keys | A beach and island area that mirrors the Florida Keys: boating, retirees, sea turtles. |
+| Grassrivers | A swamp region with dangerous wildlife. |
+| Port Gellhorn | A former holiday spot with abandoned shops. |
+| Ambrosia | Called the heart of Leonida: factories, traditional values, a local biker gang. |
+| Mount Kalaga National Park | Wilderness with trails for hunting, fishing and off-roading. |
+
+## Other named places
+
+- **Leonida Penitentiary**: the prison where Lucia served her sentence, according to her [official biography](https://www.rockstargames.com/VI/lucia).
+- **Florida Keys**: where Jason worked for local smugglers before the story, same biography page.
+
+## Not available yet
+
+No coordinates, zone names, interior ids or IPL names for GTA VI are public in our sources. When game data or data dumps exist, this page gets the same tables as [GTA V Places](../gta-v/places/index.md). For the GTA V equivalents see [zones](../gta-v/places/zones.md) and [interiors](../gta-v/places/interiors.md).
+
+Pictures: Rockstar's official screenshots and the [GTA Wiki article on GTA VI](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) show the regions; we link and never copy them.

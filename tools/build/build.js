@@ -11,6 +11,7 @@ const { row, picture, cardName } = require('./lib/html.js');
 const { page, link, sourcesLine, writeSearchData, pageCount, flushPages } = require('./lib/writer.js');
 const { buildHeists, heistTexts } = require('./sections/heists.js');
 const buildHome = require('./sections/home.js');
+const buildGtaVi = require('./sections/gta-vi.js');
 const buildVehicles = require('./sections/vehicles.js');
 const buildWeapons = require('./sections/weapons.js');
 const buildUiTexts = require('./sections/uitexts.js');
@@ -36,6 +37,7 @@ for (const lang of LANGS) {
   const s = { t, L, S, HX, T, n, kinds };
 
   buildHome(lang, s);
+  buildGtaVi(lang, s);
   buildVehicles(lang, s);
   buildWeapons(lang, s);
   buildHeists(lang, { page, link, esc, row, picture, cardName, T, L, sourcesLine: sourcesLine(t),

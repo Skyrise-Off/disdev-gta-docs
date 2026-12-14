@@ -13,6 +13,7 @@ const ICONS = {
   'gta-v/heists/index.md': 'moneybag', 'gta-v/heists/story-mode.md': 'device-gamepad-2', 'gta-v/heists/gta-online.md': 'world', 'gta-v/missions/index.md': 'flag', 'gta-v/natives-and-data/index.md': 'code',
 };
 CLASS_SLUG.forEach((c, i) => { ICONS[`gta-v/vehicles/catalogue/${c}.md`] = CLASS_ICON[i]; });
+Object.assign(ICONS, { 'gta-vi/index.md': 'beach', 'gta-vi/overview.md': 'rocket', 'gta-vi/locations.md': 'map-pin', 'gta-vi/characters.md': 'users', 'gta-vi/vehicles.md': 'car', 'gta-vi/sources.md': 'book' });
 ICONS['gta-v/places/ipls/index.md'] = 'list-details';
 ICONS['gta-v/places/guide/index.md'] = 'book';
 Object.assign(ICONS, { 'fivem/index.md': 'code', 'fivem/basics/index.md': 'list-details', 'fivem/frameworks/index.md': 'layout-grid', 'fivem/libraries.md': 'puzzle', 'fivem/resources.md': 'package', 'fivem/tools.md': 'tool', 'fivem/tutorials/index.md': 'rocket' });
