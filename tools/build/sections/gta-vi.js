@@ -1,4 +1,4 @@
-// GTA VI section: home page with cards + 5 pages (overview, locations, characters, vehicles and brands, sources).
+// GTA VI section: home page with cards + 6 pages (overview, locations, characters, vehicles and brands, gameplay, sources).
 // Bodies are in data/gta-vi/<slug>.en.md (English for every language, with the English note). Only facts with a public source:
 // anything unconfirmed is left out (see the "Not listed" notes inside the pages). The brand tables come from data/brands.json and
 // data/other-brands.json (the GTA Wiki "games" field), so they follow the data of the GTA V section.
@@ -10,7 +10,8 @@ const { page, link } = require('../lib/writer.js');
 const FX = require('../i18n/fivem.js');
 
 const DIR = path.join(__dirname, '..', 'data', 'gta-vi');
-const PAGES = ['overview', 'locations', 'characters', 'vehicles', 'sources']; // order of VI[lang].pages
+const VEHICLES = require('../data/gta-vi-vehicles.js');
+const PAGES = ['overview', 'locations', 'characters', 'vehicles', 'gameplay', 'sources']; // order of VI[lang].pages
 const TITLE = 'GTA VI'; // the name of the game is not translated
 const read = f => fs.readFileSync(path.join(DIR, `${f}.en.md`), 'utf8');
 const inGtaVi = games => typeof games === 'string' && /\bGTA VI\b/.test(games);
@@ -28,6 +29,30 @@ const otherTable = () => {
   return `${rows.length} brands.\n\n| Brand | Real-world inspiration (wiki) | GTA Wiki |\n|---|---|---|\n${rows.join('\n')}`;
 };
 
+// Table of every vehicle name the GTA Wiki lists, one sub-table per class (data/gta-vi-vehicles.js).
+// "New in GTA VI" = the wiki's trailing "VI" mark. The brand is the leading word(s) when they are a known brand, else "—".
+const brandNames = () => {
+  const names = brands.map(b => b.name).concat(others.other.map(o => plain(o.name)), VEHICLES.extraBrands);
+  return Array.from(new Set(names)).sort((a, b) => b.length - a.length);
+};
+const vehicleTable = () => {
+  const known = brandNames();
+  let total = 0;
+  const parts = VEHICLES.map(([cls, names, suffix]) => {
+    const rows = names.map(raw => {
+      const isNew = /\sVI$/.test(raw);
+      const shown = raw.replace(/\sVI$/, '') + (suffix || '');
+      const rest = shown.replace(/^'\d\d\s/, '');
+      const brand = known.find(k => rest.startsWith(`${k} `));
+      return `| ${shown} | ${brand || '—'} | ${isNew ? 'Yes' : ''} |`;
+    });
+    total += rows.length;
+    return `### ${cls} (${rows.length})\n\n| Vehicle | Brand | New in GTA VI |\n|---|---|---|\n${rows.join('\n')}`;
+  });
+  return `${total} entries in ${VEHICLES.length} classes.\n\n${parts.join('\n\n')}`;
+};
+const standoutList = () => VEHICLES.standout.map(n => `- ${n}`).join('\n');
+
 module.exports = function buildGtaVi(lang, s) {
   const { t } = s;
   const G = VI[lang];
@@ -41,7 +66,10 @@ ${t.gtav.intro}
 `);
   PAGES.forEach((slug, i) => {
     let body = read(slug).split('\n').slice(1).join('\n').trim();
-    if (slug === 'vehicles') body = body.replace('<!--BRANDS-->', brandTable).replace('<!--OTHERS-->', otherTable);
+    if (slug === 'vehicles') {
+      body = body.replace('<!--VEHICLES-->', vehicleTable).replace('<!--STANDOUT-->', standoutList)
+        .replace('<!--BRANDS-->', brandTable).replace('<!--OTHERS-->', otherTable);
+    }
     page(lang, `gta-vi/${slug}.md`, { title: G.pages[i][0], parent: TITLE, nav_order: i + 1 }, `
 # ${G.pages[i][0]}
 
