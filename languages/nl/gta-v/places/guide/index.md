@@ -6,6 +6,7 @@ nav_order: 4
 has_children: true
 has_toc: false
 permalink: "/nl/gta-v/places/guide/"
+icon: "book"
 lang: "nl"
 generated: true
 ---

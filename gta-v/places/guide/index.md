@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 4
 has_children: true
 has_toc: false
+icon: "book"
 lang: "en"
 generated: true
 ---

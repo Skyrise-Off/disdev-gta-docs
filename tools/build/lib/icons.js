@@ -14,6 +14,7 @@ const ICONS = {
 };
 CLASS_SLUG.forEach((c, i) => { ICONS[`gta-v/vehicles/catalogue/${c}.md`] = CLASS_ICON[i]; });
 ICONS['gta-v/places/ipls/index.md'] = 'list-details';
+ICONS['gta-v/places/guide/index.md'] = 'book';
 Object.assign(ICONS, { 'fivem/index.md': 'code', 'fivem/basics/index.md': 'list-details', 'fivem/frameworks/index.md': 'layout-grid', 'fivem/libraries.md': 'puzzle', 'fivem/resources.md': 'package', 'fivem/tools.md': 'tool', 'fivem/tutorials/index.md': 'rocket' });
 for (const p of ['story-mode', 'side-missions', 'strangers-and-freaks']) ICONS['gta-v/missions/' + p + '.md'] = 'flag';
 ICONS['gta-v/missions/gta-online.md'] = 'world';

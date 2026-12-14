@@ -1,7 +1,7 @@
 // Places: section page, map zones, IPLs and interiors (game data dumps). IPLs = map files loaded with RequestIpl; interiors = rooms already in the map, only those that no IPL holds.
 // IPLs: one page for the IPLs with a known purpose (by kind), then one page per update that adds IPLs.
 const { zones, interiors, ipls, dlcPacks, esc, DATE_2, GTAV_LOGO } = require('../lib/data.js');
-const { dlcArt, placeFor, placePic, whereMap, PIN } = require('../lib/place-media.js');
+const { PP, wikiImg, dlcArt, placeFor, placePic, whereMap, PIN } = require('../lib/place-media.js');
 const PLACE_UI = require('../i18n/place-ui.js');
 const BROWSE = require('../i18n/place-browse.js');
 const { KINDS, kindOf } = require('../lib/place-kinds.js');
@@ -28,9 +28,9 @@ module.exports = function buildPlaces(lang, s) {
   const groupTitle = g => g === 'base-game' ? I.baseGame : g === 'title-updates' ? I.titleUpdates : g === 'other-updates' ? I.otherUpdates : dlcPacks[g];
   const pageTitle = g => `${X.ipls}: ${groupTitle(g)}`;
   page(lang, 'gta-v/places/index.md', { title: X.places, parent: T.gtav, nav_order: 2, has_children: true, has_toc: false, cards: [
-    { title: X.zones, url: link(lang, '/gta-v/places/zones.html'), image: '/assets/images/cards/places.webp', text: P.zonesText(zones.length) },
-    { title: X.ipls, url: link(lang, '/gta-v/places/ipls/'), image: '/assets/images/cards/places.webp', text: I.cardText(ALL.length) },
-    { title: X.interiors, url: link(lang, '/gta-v/places/interiors.html'), image: '/assets/images/cards/places.webp', text: P.interiorsText(FREE_INTERIORS.length) },
+    { title: X.zones, url: link(lang, '/gta-v/places/zones.html'), image: wikiImg(PP.map.file, 480), text: P.zonesText(zones.length) },
+    { title: X.ipls, url: link(lang, '/gta-v/places/ipls/'), image: placePic(PP.places['North Yankton']), text: I.cardText(ALL.length) },
+    { title: X.interiors, url: link(lang, '/gta-v/places/interiors.html'), image: placePic(PP.places['Online Bunkers']), text: P.interiorsText(FREE_INTERIORS.length) },
     buildGuide.card(lang, link(lang, '/gta-v/places/guide/')),
   ] }, `
 # ${X.places}

@@ -14,7 +14,7 @@ const read = f => fs.readFileSync(path.join(DIR, `${f}.en.md`), 'utf8');
 const links = md => md.replace(/\]\(guide:([a-z-]+)/g, "]($1.md");
 
 const guideTitle = lang => GUIDE[lang][0];
-const guideCard = (lang, url) => ({ title: GUIDE[lang][0], url, image: '/assets/images/cards/places.webp', text: GUIDE[lang][1], badge: String(PAGES.length) });
+const guideCard = (lang, url) => ({ title: GUIDE[lang][0], url, image: '/assets/images/cards/places.webp', text: GUIDE[lang][1] });
 
 module.exports = function buildGuide(lang, s) {
   const { S, T } = s;
