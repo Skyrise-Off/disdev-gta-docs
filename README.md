@@ -2,30 +2,14 @@
 
 <img src="assets/images/cards/gta-v.webp" alt="DisDev GTA Docs: documentation for FiveM and GTA developers" width="100%">
 
-<br>
-
 # DisDev GTA Docs
 
-[![Website](https://img.shields.io/badge/website-online-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-gta-docs/)
-[![Languages](https://img.shields.io/badge/languages-14-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-gta-docs/fr/)
-[![Vehicles](https://img.shields.io/badge/vehicles-921-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-gta-docs/gta-v/vehicles/catalogue/)
-[![Weapons](https://img.shields.io/badge/weapons-113-7C3AED?style=for-the-badge)](https://skyrise-off.github.io/disdev-gta-docs/gta-v/weapons/)
-[![License: CC0-1.0](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-DisDev-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
-[![Patreon](https://img.shields.io/badge/Patreon-disdevoff-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
+**Documentation for FiveM developers: GTA V game data and FiveM essentials, every source cited, free to reuse (CC0).**
 
-[![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/releases)
-[![Stars](https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
-[![Forks](https://img.shields.io/github/forks/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/forks)
-[![Watchers](https://img.shields.io/github/watchers/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
-[![Last commit](https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/commits/main)
-[![Commit activity](https://img.shields.io/github/commit-activity/m/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs)
-[![Open issues](https://img.shields.io/github/issues/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/issues)
-[![Contributors](https://img.shields.io/github/contributors/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36)](https://github.com/Skyrise-Off/disdev-gta-docs/graphs/contributors)
-[![Visitors](https://hits.sh/github.com/Skyrise-Off/disdev-gta-docs.svg?style=flat-square&label=visitors&color=7C3AED&labelColor=2a2d36)](https://hits.sh/github.com/Skyrise-Off/disdev-gta-docs/)
-
-**DisDev GTA Docs — documentation for FiveM developers.** Game data of GTA V (vehicles, weapons, places, peds, IPLs, missions, companies) and the FiveM essentials (frameworks, libraries, resources, tools, fxmanifest, state bags, OneSync, game builds). Facts and links, every source cited, free to reuse (CC0).
+[![Release](https://img.shields.io/github/v/release/Skyrise-Off/disdev-gta-docs?style=for-the-badge&color=7C3AED&label=release)](https://github.com/Skyrise-Off/disdev-gta-docs/releases/latest)
+[![License](https://img.shields.io/badge/license-CC0%201.0-7C3AED?style=for-the-badge)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
+[![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
 [Website](https://skyrise-off.github.io/disdev-gta-docs/) · [What's inside](#whats-inside) · [Use the data](#use-the-data) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
 
@@ -43,6 +27,7 @@
 - [Add a page](#add-a-page)
 - [Credits and sources](#credits-and-sources)
 - [Help and support](#help-and-support)
+- [More from DisDev](#more-from-disdev)
 - [Compliance](#compliance)
 - [Security](#security)
 - [License](#license)
