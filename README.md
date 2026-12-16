@@ -172,6 +172,15 @@ Each page cites its sources and the date they were consulted.
 
 If DisDev GTA Docs saves you time, a star helps other developers find it. You can also support our free work on [Patreon](https://www.patreon.com/disdevoff): it is optional, and the documentation stays free and open for everyone.
 
+## More from DisDev
+
+Free and open source projects from the same team:
+
+- [DisDev IPL](https://github.com/Skyrise-Off/disdev-ipl): every GTA V and GTA Online interior and map state in one free FiveM resource (MIT).
+- [DisDev Item Images](https://github.com/Skyrise-Off/disdev-item-images): free item icons for FiveM inventories (CC0).
+- [DisDev GTA5 Minigames](https://github.com/Skyrise-Off/disdev-gta5-minigames): the GTA V minigames (hacking, drilling, safe cracking) for FiveM developers (MIT).
+- [DisDev ox_target](https://github.com/Skyrise-Off/disdev-ox-target): proximity prompts for ox_target: walk up and press E (MIT).
+
 ## Compliance
 
 - **Fan-made and non-commercial.** DisDev GTA Docs is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and related names, logos and images are trademarks and/or © Take-Two Interactive / Rockstar Games. The site has no ads and sells nothing.
