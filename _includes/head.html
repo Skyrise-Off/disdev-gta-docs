@@ -22,7 +22,42 @@
 
   {% include_cached favicon.html %}
 
-  {% seo %}
+  {%- comment -%}
+    Link previews (Discord, social networks). jekyll-seo-tag gives the title of the page, which is "Home" on the home pages and
+    has no image: on a home page the title becomes the name of the site, and every page gets the social image (site.social_image).
+  {%- endcomment -%}
+  {%- capture dd_seo %}{% seo %}{% endcapture -%}
+  {%- assign dd_parts = page.path | split: '/' -%}
+  {%- assign dd_home = false -%}
+  {%- if dd_parts.last == 'index.md' -%}
+    {%- if dd_parts.size == 1 -%}
+      {%- assign dd_home = true -%}
+    {%- elsif dd_parts.size == 3 and dd_parts[0] == 'languages' -%}
+      {%- assign dd_home = true -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- if dd_home -%}
+    {%- assign dd_old = page.title | append: ' | ' | append: site.title -%}
+    {%- assign dd_seo = dd_seo | replace: dd_old, site.title -%}
+    {%- assign dd_old = 'content="' | append: page.title | append: '"' -%}
+    {%- assign dd_new = 'content="' | append: site.title | append: '"' -%}
+    {%- assign dd_seo = dd_seo | replace: dd_old, dd_new -%}
+    {%- assign dd_old = '"headline":"' | append: page.title | append: '"' -%}
+    {%- assign dd_new = '"headline":"' | append: site.title | append: '"' -%}
+    {%- assign dd_seo = dd_seo | replace: dd_old, dd_new -%}
+  {%- endif -%}
+  {%- if site.social_image -%}
+    {%- assign dd_seo = dd_seo | replace: '<meta name="twitter:card" content="summary" />', '<meta name="twitter:card" content="summary_large_image" />' -%}
+  {%- endif -%}
+  {{ dd_seo }}
+  {%- if site.social_image %}
+  <meta property="og:image" content="{{ site.social_image | absolute_url }}" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="{{ site.title }}: {{ site.description | strip | escape }}" />
+  <meta name="twitter:image" content="{{ site.social_image | absolute_url }}" />
+  {%- endif %}
 
   {% include head_custom.html %}
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/images/cards/gta-v.webp" alt="DisDev GTA Docs : la documentation des développeurs FiveM et GTA" width="100%">
+<img src=".github/assets/cover.webp" alt="DisDev GTA Docs : la documentation des développeurs FiveM et GTA" width="100%">
 
 # DisDev GTA Docs
 
