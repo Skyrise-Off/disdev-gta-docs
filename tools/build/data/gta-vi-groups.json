@@ -1,0 +1,71 @@
+{
+  "source": "Rockstar Games official site for GTA VI (rockstargames.com/VI): character and region pages, screenshot descriptions and the pre-order editions page. Read on 2026-12-16. Nothing else is used: no leak, no rumour, no wiki.",
+  "note": "Each entry is one fact Rockstar states or shows, written in our own words. A screenshot description is marked as such. There is no official list of gangs, police departments or jobs yet, so the lists are short on purpose.",
+  "sections": [
+    { "id": "groups", "items": [
+      { "id": "ambrosia-bikers", "name": "The biker gang of Ambrosia", "kind": "screenshot and region text",
+        "text": "Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provides the jobs and the local biker gang provides almost everything else. A screenshot shows a motorcycle gang riding together in matching leather vests on an Ambrosia road. The gang has no official name yet.",
+        "source": { "label": "Rockstar: Ambrosia", "url": "https://www.rockstargames.com/VI/only-in-leonida/ambrosia" } },
+      { "id": "ptt-youngins", "name": "PTT Youngin$", "kind": "edition bonus",
+        "text": "An item of the pre-order editions, the PTT Youngin$ Illegal Goods Store, lets the player raid the compound of what Rockstar calls one of the loudest and most socially active gangs of Southside Vice City. The store is named after the gang.",
+        "source": { "label": "Rockstar: editions", "url": "https://www.rockstargames.com/VI/editions" } },
+      { "id": "keys-drug-runners", "name": "The drug runners of the Keys", "kind": "character biographies",
+        "text": "Jason worked for local drug runners in the Keys after his time in the Army. Brian Heder is described as a classic drug runner from the golden age of smuggling in the Keys, still moving product through his boat yard.",
+        "source": { "label": "Rockstar: Jason", "url": "https://www.rockstargames.com/VI/only-in-leonida/jason" }, "source2": { "label": "Rockstar: Brian", "url": "https://www.rockstargames.com/VI/only-in-leonida/brian" } },
+      { "id": "bank-robbers", "name": "Bank robbers", "kind": "character biography",
+        "text": "Raul Bautista is presented as a seasoned bank robber who is always looking for talent ready to take big risks.",
+        "source": { "label": "Rockstar: Raul", "url": "https://www.rockstargames.com/VI/only-in-leonida/raul" } },
+      { "id": "kalaga-radicals", "name": "Backwoods of Mount Kalaga", "kind": "region text",
+        "text": "The woods around Mount Kalaga, a national landmark on the northern border of the state, are home to what Rockstar calls hillbilly mystics and paranoid radicals who live far from the government.",
+        "source": { "label": "Rockstar: Mount Kalaga", "url": "https://www.rockstargames.com/VI/only-in-leonida/kalaga" } }
+    ] },
+    { "id": "services", "items": [
+      { "id": "police-vice-city", "name": "Police in Vice City", "kind": "screenshot",
+        "text": "A screenshot of Vice City shows a police officer handcuffing two women next to a police car, with a second officer pointing at the ground.",
+        "source": { "label": "Rockstar: Vice City", "url": "https://www.rockstargames.com/VI/only-in-leonida/vice-city" } },
+      { "id": "police-grassrivers", "name": "Police chase in the Grassrivers", "kind": "screenshot",
+        "text": "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the background.",
+        "source": { "label": "Rockstar: Grassrivers", "url": "https://www.rockstargames.com/VI/only-in-leonida/grassrivers" } },
+      { "id": "police-boat", "name": "Police boat and helicopter", "kind": "screenshot",
+        "text": "A top-down screenshot of the Shitzu Squalo boat shows a police boat close by and a police helicopter overhead.",
+        "source": { "label": "Rockstar: editions", "url": "https://www.rockstargames.com/VI/editions" } },
+      { "id": "jail", "name": "Jail and Leonida Penitentiary", "kind": "biography and screenshot",
+        "text": "Lucia was jailed in the Leonida Penitentiary. A screenshot shows two women in orange jumpsuits in handcuffs in a jail, with an officer standing nearby.",
+        "source": { "label": "Rockstar: Lucia", "url": "https://www.rockstargames.com/VI/only-in-leonida/lucia" } },
+      { "id": "coast-guard", "name": "Coast Guard", "kind": "character biography",
+        "text": "Cal Hampton spends his time at home listening to Coast Guard communications, which tells us the Coast Guard exists in the game world. Rockstar shows no Coast Guard vehicle or station yet.",
+        "source": { "label": "Rockstar: Cal", "url": "https://www.rockstargames.com/VI/only-in-leonida/cal" } },
+      { "id": "army", "name": "Army", "kind": "character biography",
+        "text": "Jason served in the Army before returning to the Keys. This is part of his past and no army unit is shown.",
+        "source": { "label": "Rockstar: Jason", "url": "https://www.rockstargames.com/VI/only-in-leonida/jason" } },
+      { "id": "news-helicopter", "name": "News helicopter", "kind": "screenshot",
+        "text": "A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park.",
+        "source": { "label": "Rockstar: Mount Kalaga", "url": "https://www.rockstargames.com/VI/only-in-leonida/kalaga" } }
+    ] },
+    { "id": "jobs", "items": [
+      { "id": "music-label", "name": "Music business", "kind": "character biographies",
+        "text": "Dre'Quan Priest and Boobie Ike run the record label Only Raw Records. The rap duo Real Dimez is signed to it, and Dre'Quan books acts into Boobie's strip club.",
+        "source": { "label": "Rockstar: Dre'Quan", "url": "https://www.rockstargames.com/VI/only-in-leonida/drequan" }, "source2": { "label": "Rockstar: Boobie", "url": "https://www.rockstargames.com/VI/only-in-leonida/boobie" } },
+      { "id": "club-dancers", "name": "Strip club and dancers", "kind": "biography and screenshots",
+        "text": "Boobie Ike turned his street earnings into a business empire of real estate, a strip club and a recording studio. Screenshots show a Vice City club with dancers at the poles.",
+        "source": { "label": "Rockstar: Boobie", "url": "https://www.rockstargames.com/VI/only-in-leonida/boobie" } },
+      { "id": "mod-shop", "name": "Mechanic at Rideout Customs", "kind": "edition bonus and screenshot",
+        "text": "The Rideout Customs Mod Shop is an item of the pre-order editions. A screenshot shows a mechanic working under a car inside it while another man stands next to the vehicle.",
+        "source": { "label": "Rockstar: editions", "url": "https://www.rockstargames.com/VI/editions" } },
+      { "id": "stolen-goods", "name": "Stolen goods and fencing", "kind": "edition bonus",
+        "text": "The Paradise Garage in Watson Bay, an item of the pre-order editions, has a weapon locker and a secure place to deposit stolen goods to be fenced.",
+        "source": { "label": "Rockstar: editions", "url": "https://www.rockstargames.com/VI/editions" } },
+      { "id": "shakedowns", "name": "Shakedowns", "kind": "character biographies",
+        "text": "Brian lets Jason live rent-free as long as he helps with local shakedowns. The rap duo Real Dimez turned its time shaking down local dealers into money through rap tracks.",
+        "source": { "label": "Rockstar: Brian", "url": "https://www.rockstargames.com/VI/only-in-leonida/brian" }, "source2": { "label": "Rockstar: Real Dimez", "url": "https://www.rockstargames.com/VI/only-in-leonida/dimez" } },
+      { "id": "hunting-fishing", "name": "Hunting and fishing", "kind": "region text and screenshot",
+        "text": "Mount Kalaga is described as offering prime hunting, fishing and off-road trails. A screenshot shows Jason with a fishing rod and Cal with binoculars on a boat.",
+        "source": { "label": "Rockstar: Mount Kalaga", "url": "https://www.rockstargames.com/VI/only-in-leonida/kalaga" } }
+    ] }
+  ],
+  "left_out": [
+    "The Kingfishers, a gang named by the GTA Wiki: not found on Rockstar's pages.",
+    "Police departments, sheriff offices and their names: Rockstar shows police officers and vehicles but names no department.",
+    "Any job list, faction list or ped model: none is public."
+  ]
+}

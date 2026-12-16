@@ -1,7 +1,7 @@
 ---
 title: "Oynanış"
 parent: "GTA VI"
-nav_order: 5
+nav_order: 6
 permalink: "/tr/gta-vi/gameplay.html"
 icon: "device-gamepad-2"
 lang: "tr"

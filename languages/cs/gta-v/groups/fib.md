@@ -1,0 +1,65 @@
+---
+title: "Federal Investigation Bureau"
+parent: "Frakce"
+grand_parent: "Gangy, frakce a povolání"
+nav_order: 20
+nav_exclude: true
+permalink: "/cs/gta-v/groups/fib.html"
+lang: "cs"
+generated: true
+nav_url: "/cs/gta-v/groups/factions.html"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Federal Investigation Bureau
+
+A federal law enforcement agency. Michael, Trevor and Franklin are listed as former affiliates. Its headquarters is in Downtown Los Santos.
+
+<dl class="dd-facts">
+<div><dt>Typ</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>Hry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Oblasti</dt><dd><span class="vval"><a href="../places/zones.html#downt">Downtown</a></span></dd></div>
+<div><dt>Skupina vztahů</dt><dd><span class="vval"><code>COP</code></span></dd></div>
+</dl>
+
+Skupina vztahů je název, který data hry dávají pedům této skupiny: určuje, jak se chovají k ostatním pedům.
+
+## Pedy
+
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/peds/s_m_m_fiboffice_01.webp" alt="FIB" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../characters/scenario.html#s_m_m_fiboffice_01" title="FIB">FIB</a><span class="vsub vsub--none">s_m_m_fiboffice_01</span><dl class="vfields"><div><dt>Model</dt><dd title="s_m_m_fiboffice_01"><code>s_m_m_fiboffice_01</code><button type="button" class="vcopy" data-copy="s_m_m_fiboffice_01" data-done="Zkopírováno" aria-label="Kopírovat s_m_m_fiboffice_01" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="3988550982"><code>3988550982</code><button type="button" class="vcopy" data-copy="3988550982" data-done="Zkopírováno" aria-label="Kopírovat 3988550982" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Typ</dt><dd title="civmale"><span class="vval"><code>civmale</code></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/peds/s_m_m_fibsec_01.webp" alt="s_m_m_fibsec_01" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../characters/scenario.html#s_m_m_fibsec_01" title="s_m_m_fibsec_01">s_m_m_fibsec_01</a><dl class="vfields"><div><dt>Model</dt><dd title="s_m_m_fibsec_01"><code>s_m_m_fibsec_01</code><button type="button" class="vcopy" data-copy="s_m_m_fibsec_01" data-done="Zkopírováno" aria-label="Kopírovat s_m_m_fibsec_01" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2072724299"><code>2072724299</code><button type="button" class="vcopy" data-copy="2072724299" data-done="Zkopírováno" aria-label="Kopírovat 2072724299" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Typ</dt><dd title="COP"><span class="vval"><code>COP</code></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/peds/mp_m_fibsec_01.webp" alt="mp_m_fibsec_01" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../characters/multiplayer.html#mp_m_fibsec_01" title="mp_m_fibsec_01">mp_m_fibsec_01</a><dl class="vfields"><div><dt>Model</dt><dd title="mp_m_fibsec_01"><code>mp_m_fibsec_01</code><button type="button" class="vcopy" data-copy="mp_m_fibsec_01" data-done="Zkopírováno" aria-label="Kopírovat mp_m_fibsec_01" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="1558115333"><code>1558115333</code><button type="button" class="vcopy" data-copy="1558115333" data-done="Zkopírováno" aria-label="Kopírovat 1558115333" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Typ</dt><dd title="COP"><span class="vval"><code>COP</code></span></dd></div></dl></div></div>
+</div>
+
+## Vozidla
+
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/fbi.webp" alt="FIB" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#fbi" title="FIB">FIB</a><span class="vsub vsub--none">Bez značky</span><dl class="vfields"><div><dt>Model</dt><dd title="fbi"><code>fbi</code><button type="button" class="vcopy" data-copy="fbi" data-done="Zkopírováno" aria-label="Kopírovat fbi" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="1127131465"><code>1127131465</code><button type="button" class="vcopy" data-copy="1127131465" data-done="Zkopírováno" aria-label="Kopírovat 1127131465" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Třída</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>Kufr</dt><dd title="Vzadu (Zdroj: měření ve hře (build 3889))"><span class="vval">Vzadu</span></dd></div><div><dt>Používá</dt><dd title="FIB"><span class="vval"><a href="fib.html">FIB</a></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/fbi2.webp" alt="FIB" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#fbi2" title="FIB">FIB</a><span class="vsub vsub--none">Bez značky</span><dl class="vfields"><div><dt>Model</dt><dd title="fbi2"><code>fbi2</code><button type="button" class="vcopy" data-copy="fbi2" data-done="Zkopírováno" aria-label="Kopírovat fbi2" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2647026068"><code>2647026068</code><button type="button" class="vcopy" data-copy="2647026068" data-done="Zkopírováno" aria-label="Kopírovat 2647026068" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Třída</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>Kufr</dt><dd title="Vzadu (Zdroj: měření ve hře (build 3889))"><span class="vval">Vzadu</span></dd></div><div><dt>Používá</dt><dd title="FIB, NOOSE"><span class="vval"><a href="fib.html">FIB</a>, <a href="noose.html">NOOSE</a></span></dd></div></dl></div></div>
+</div>
+
+## Stanice a základny
+
+| Název | Místo |
+|---|---|
+| FIB Headquarters | Downtown, Los Santos |
+
+## Interiéry v našich datech
+
+| Model | Pozice |
+|---|---|
+| <code>v_fib01</code> | <code>108.25, -753.54, 233.15</code> |
+| <code>v_fib02</code> | <code>135.33, -746.37, 245.15</code> |
+| <code>v_fib03</code> | <code>135.33, -746.37, 253.15</code> |
+| <code>v_fib04</code> | <code>128.42, -733.21, 233.15</code> |
+
+## Zdroje
+
+- <a href="https://gta.fandom.com/wiki/Federal_Investigation_Bureau" target="_blank" rel="noopener">GTA Wiki: Federal Investigation Bureau</a>
+- <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
+
+Navštíveno 2026-12-16.
+
+<small>Technické popisy jsou v angličtině.</small>

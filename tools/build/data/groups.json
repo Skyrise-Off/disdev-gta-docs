@@ -1,0 +1,1715 @@
+{
+ "source": "GTA Wiki (MediaWiki API: one page per group, infobox and vehicle tables), game data (peds.json of gta-v-data-dumps, RelationshipGroup), site data (peds, vehicles, zones, interiors)",
+ "consulted": "2026-12-16",
+ "note": "Summaries are written by DisDev. Vehicles = spawn names of vehicles.json; peds = model names of peds.json; areas.zone = zone name of zones.json (null when the place is not a zone). Popgroups of the game are not in our sources and are left out.",
+ "groups": [
+  {
+   "slug": "the-families",
+   "kind": "gang",
+   "name": "The Families",
+   "short": null,
+   "type": "African-American street gang",
+   "color": "Green",
+   "games": "GTA V, GTA Online",
+   "summary": "The green gang of south Los Santos. Its sets hold Chamberlain Hills, Strawberry, Forum Drive and Carson Avenue, and part of Davis. Franklin and Lamar belong to it. Its main rivals are the Ballas, the Vagos and the Aztecas.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Chamberlain Hills",
+     "zone": "ChamH"
+    },
+    {
+     "label": "Strawberry",
+     "zone": "STRAW"
+    },
+    {
+     "label": "Davis",
+     "zone": "Davis"
+    }
+   ],
+   "areasNote": "Forum Drive and Carson Avenue are streets, not zones of the game.",
+   "peds": [
+    "g_m_y_famca_01",
+    "g_m_y_famdnf_01",
+    "g_m_y_famfor_01",
+    "g_f_y_families_01",
+    "mp_m_famdd_01",
+    "ig_lamardavis"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_family"
+   ],
+   "vehicles": [
+    "emperor",
+    "manana",
+    "tornado",
+    "peyote",
+    "cavalcade",
+    "baller",
+    "baller3",
+    "bmx",
+    "nemesis",
+    "manana2",
+    "voodoo",
+    "primo2"
+   ],
+   "enemies": [
+    "Ballas",
+    "Los Santos Vagos",
+    "Varrios Los Aztecas",
+    "The Lost MC",
+    "The Professionals"
+   ],
+   "allies": [
+    "GTA Online protagonist",
+    "Franklin Clinton",
+    "Trevor Philips",
+    "Michael De Santa",
+    "Kkangpae",
+    "Trevor Philips Enterprises",
+    "Ballas"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: The Families",
+     "url": "https://gta.fandom.com/wiki/The_Families"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "ballas",
+   "kind": "gang",
+   "name": "Ballas",
+   "short": null,
+   "type": "African-American street gang",
+   "color": "Purple",
+   "games": "GTA V, GTA Online",
+   "summary": "The purple gang of Davis and Rancho. In GTA Online it is the secondary antagonist of the Lowriders missions and a main group of The Contract.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Davis",
+     "zone": "Davis"
+    },
+    {
+     "label": "Rancho",
+     "zone": "RANCHO"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "g_f_y_ballas_01",
+    "g_m_y_ballaeast_01",
+    "g_m_y_ballaorig_01",
+    "g_m_y_ballasout_01"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_ballas"
+   ],
+   "vehicles": [
+    "bmx",
+    "buffalo",
+    "buccaneer",
+    "buccaneer2",
+    "emperor",
+    "felon",
+    "manana",
+    "peyote",
+    "jackal",
+    "tornado",
+    "tornado5",
+    "baller"
+   ],
+   "enemies": [
+    "The Families",
+    "Los Santos Vagos",
+    "Trevor Philips Enterprises",
+    "GTA Online protagonist"
+   ],
+   "allies": [
+    "Adric Howard",
+    "Stretch",
+    "Little Laita's Cousin",
+    "The Professionals",
+    "Rednecks",
+    "Los Santos Vagos",
+    "Armenian Mob",
+    "Street Punks",
+    "The Families",
+    "GTA Online protagonist"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Ballas (HD Universe)",
+     "url": "https://gta.fandom.com/wiki/Ballas_(HD_Universe)"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "los-santos-vagos",
+   "kind": "gang",
+   "name": "Los Santos Vagos",
+   "short": null,
+   "type": "Mexican street gang",
+   "color": "Yellow",
+   "games": "GTA V, GTA Online",
+   "summary": "The yellow gang of Rancho and Cypress Flats, described in the game as the largest Hispanic street gang of Los Santos. It is at war with the Families and the Aztecas.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Rancho",
+     "zone": "RANCHO"
+    },
+    {
+     "label": "Cypress Flats",
+     "zone": "Cypre"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "g_f_y_vagos_01",
+    "g_m_y_mexgoon_03",
+    "g_m_m_mexboss_02",
+    "mp_m_g_vagfun_01",
+    "ig_vagspeak",
+    "csb_vagspeak"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_mexican"
+   ],
+   "vehicles": [
+    "bagger",
+    "bison",
+    "penumbra",
+    "baller",
+    "barrage",
+    "bmx",
+    "buccaneer",
+    "buccaneer2",
+    "cavalcade",
+    "emperor",
+    "halftrack",
+    "manana"
+   ],
+   "enemies": [
+    "The Families",
+    "Franklin Clinton",
+    "Lamar Davis",
+    "Ballas",
+    "Varrios Los Aztecas",
+    "Marabunta Grande",
+    "The Lost MC",
+    "GTA Online protagonist",
+    "Street Punks",
+    "Martin Madrazo"
+   ],
+   "allies": [
+    "The Professionals",
+    "The Lost MC",
+    "Bahama Mamas",
+    "Ballas",
+    "Street Punks",
+    "Madrazo Cartel"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Los Santos Vagos (HD Universe)",
+     "url": "https://gta.fandom.com/wiki/Los_Santos_Vagos_(HD_Universe)"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "marabunta-grande",
+   "kind": "gang",
+   "name": "Marabunta Grande",
+   "short": null,
+   "type": "Salvadoran street gang",
+   "color": "Blue and white",
+   "games": "GTA V, GTA Online",
+   "summary": "A Salvadoran gang in blue and white, around El Burro Heights and, at night, Vespucci Beach. In the game data its peds use the group named ambient_gang_salva.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "El Burro Heights",
+     "zone": "EBuro"
+    },
+    {
+     "label": "Vespucci Beach",
+     "zone": "Beach"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "g_m_y_salvaboss_01",
+    "g_m_y_salvagoon_01",
+    "g_m_y_salvagoon_02",
+    "g_m_y_salvagoon_03"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_salva"
+   ],
+   "vehicles": [
+    "phantom",
+    "marquis",
+    "tornado",
+    "peyote",
+    "manana",
+    "rebel2",
+    "emperor",
+    "virgo2",
+    "moonbeam2",
+    "sabregt2",
+    "faction3",
+    "buzzard"
+   ],
+   "enemies": [
+    "Varrios Los Aztecas",
+    "Los Santos Vagos",
+    "Ballas",
+    "Rednecks",
+    "Trevor Philips Enterprises",
+    "O'Neil Brothers",
+    "GTA Online protagonist",
+    "Gerald",
+    "Duggan Crime Family",
+    "Martin Madrazo"
+   ],
+   "allies": [
+    "The Lost MC",
+    "Madrazo Cartel",
+    "El Rubio's Private Security",
+    "Final Chapter MC"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Marabunta Grande",
+     "url": "https://gta.fandom.com/wiki/Marabunta_Grande"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "varrios-los-aztecas",
+   "kind": "gang",
+   "name": "Varrios Los Aztecas",
+   "short": null,
+   "type": "Mexican street gang",
+   "color": "Turquoise",
+   "games": "GTA V, GTA Online",
+   "summary": "A smaller Mexican gang in turquoise, in northern Rancho and in Blaine County. Trevor is listed as a former associate.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Rancho",
+     "zone": "RANCHO"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "g_m_y_azteca_01",
+    "g_m_m_mexboss_01"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_marabunte",
+    "ambient_gang_mexican"
+   ],
+   "vehicles": [
+    "mesa",
+    "ingot",
+    "sultan",
+    "rancherxl",
+    "emperor",
+    "phoenix",
+    "picador",
+    "rebel2",
+    "sadler",
+    "dubsta",
+    "buzzard",
+    "cuban800"
+   ],
+   "enemies": [
+    "The Families",
+    "Trevor Philips Enterprises",
+    "The Lost MC",
+    "Marabunta Grande",
+    "Los Santos Vagos",
+    "GTA Online protagonist"
+   ],
+   "allies": [
+    "Trevor Philips",
+    "The Lost MC"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Varrios Los Aztecas (HD Universe)",
+     "url": "https://gta.fandom.com/wiki/Varrios_Los_Aztecas_(HD_Universe)"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "the-lost-mc",
+   "kind": "gang",
+   "name": "The Lost MC",
+   "short": null,
+   "type": "Motorcycle club",
+   "color": "Black",
+   "games": "GTA V, GTA Online",
+   "summary": "An outlaw motorcycle club from Liberty City with a chapter in Blaine County (Stab City, Grand Senora Desert, Grapeseed) and a clubhouse in East Vinewood. Its colour is black.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Grapeseed",
+     "zone": "GrapeS"
+    },
+    {
+     "label": "Grand Senora Desert",
+     "zone": "Desrt"
+    },
+    {
+     "label": "East Vinewood",
+     "zone": "East_V"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "g_f_y_lost_01",
+    "g_m_y_lost_01",
+    "g_m_y_lost_02",
+    "g_m_y_lost_03"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_lost"
+   ],
+   "vehicles": [
+    "hexer",
+    "diablous",
+    "innovation",
+    "daemon",
+    "bagger",
+    "slamvan2",
+    "dloader",
+    "gburrito",
+    "maverick",
+    "frogger",
+    "lectro",
+    "sovereign"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: The Lost MC",
+     "url": "https://gta.fandom.com/wiki/The_Lost_MC"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "los-santos-triads",
+   "kind": "gang",
+   "name": "Los Santos Triads",
+   "short": null,
+   "type": "Chinese crime syndicate",
+   "color": "Red",
+   "games": "GTA V, GTA Online",
+   "summary": "A Chinese crime syndicate based in Little Seoul, formerly called the Wei Cheng Triad. In the game data its peds use the group named ambient_gang_weicheng, shared with the Kkangpae.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Little Seoul",
+     "zone": "Koreat"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "g_m_m_chiboss_01",
+    "g_m_m_chigoon_01",
+    "g_m_m_chigoon_02",
+    "g_m_m_chicold_01"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_weicheng"
+   ],
+   "vehicles": [
+    "fugitive",
+    "dubsta",
+    "bison",
+    "oracle2",
+    "cavalcade",
+    "granger",
+    "washington",
+    "hakuchou",
+    "frogger",
+    "cargobob",
+    "seashark",
+    "dinghy"
+   ],
+   "enemies": [
+    "Trevor Philips Enterprises",
+    "Michael De Santa",
+    "Duggan Family",
+    "Gerald",
+    "GTA Online protagonist"
+   ],
+   "allies": [
+    "Trevor Philips Enterprises",
+    "O'Neil Brothers",
+    "Kkangpae",
+    "Madrazo Cartel",
+    "Bahama Mamas",
+    "GTA Online protagonist",
+    "The Professionals",
+    "Street Punks"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Los Santos Triads",
+     "url": "https://gta.fandom.com/wiki/Los_Santos_Triads"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "kkangpae",
+   "kind": "gang",
+   "name": "Kkangpae",
+   "short": null,
+   "type": "South Korean criminal organization",
+   "color": "Blue",
+   "games": "GTA V, GTA Online",
+   "summary": "The Korean Mob of Los Santos, around Ginger Street in Little Seoul. It works alongside the Triads and the Madrazo Cartel.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Little Seoul",
+     "zone": "Koreat"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "g_m_m_korboss_01",
+    "g_m_y_korean_01",
+    "g_m_y_korean_02",
+    "g_m_y_korlieut_01"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_weicheng"
+   ],
+   "vehicles": [
+    "dubsta",
+    "fugitive",
+    "granger",
+    "comet2",
+    "cavalcade",
+    "feltzer2",
+    "baller",
+    "barrage",
+    "dominator",
+    "insurgent",
+    "halftrack",
+    "kuruma"
+   ],
+   "enemies": [
+    "Michael De Santa",
+    "Trevor Philips",
+    "Franklin Clinton",
+    "GTA Online protagonist",
+    "Brendan Darcy"
+   ],
+   "allies": [
+    "Los Santos Triads",
+    "Madrazo Cartel",
+    "The Families",
+    "Vernon",
+    "The Professionals"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Kkangpae",
+     "url": "https://gta.fandom.com/wiki/Kkangpae"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "madrazo-cartel",
+   "kind": "gang",
+   "name": "Madrazo Cartel",
+   "short": null,
+   "type": "Mexican-American drug cartel",
+   "color": "Various",
+   "games": "GTA V, GTA Online",
+   "summary": "The cartel of Martin Madrazo, based at La Fuente Blanca. In GTA Online Martin Madrazo is one of the contacts who send job invitations.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "La Fuente Blanca",
+     "zone": null
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "cs_martinmadrazo",
+    "cs_martinmadrazo_02",
+    "ig_martinmadrazo_02",
+    "csb_miguelmadrazo",
+    "ig_miguelmadrazo",
+    "g_m_m_cartelgoons_01",
+    "g_m_m_cartelguards_01",
+    "g_m_m_cartelguards_02"
+   ],
+   "relationshipGroups": [],
+   "vehicles": [
+    "baller",
+    "cavalcade",
+    "buccaneer2",
+    "caracara",
+    "caracara2",
+    "huntley",
+    "maverick",
+    "buzzard2",
+    "frogger",
+    "rogue",
+    "yosemite3",
+    "hellion"
+   ],
+   "enemies": [
+    "Ballas",
+    "The Lost MC",
+    "Michael De Santa",
+    "Trevor Philips",
+    "Los Santos Vagos",
+    "Davis Neighborhood Families",
+    "Kkangpae",
+    "Rednecks",
+    "Marabunta Grande",
+    "Armenian Mob"
+   ],
+   "allies": [
+    "Juan Strickler",
+    "Mr. Faber",
+    "Oscar Guzman",
+    "GTA Online protagonist",
+    "Kkangpae",
+    "Los Santos Triads",
+    "Los Santos Vagos"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Madrazo Cartel",
+     "url": "https://gta.fandom.com/wiki/Madrazo_Cartel"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "armenian-mob",
+   "kind": "gang",
+   "name": "Armenian Mob",
+   "short": null,
+   "type": "Armenian crime syndicate",
+   "color": "Red",
+   "games": "GTA V, GTA Online",
+   "summary": "An Armenian crime syndicate around La Puerta. Franklin first works for Simeon Yetarian, who is linked to it, and the Mob is the enemy of the Madrazo Cartel. In the game data its peds share the group named ambient_gang_marabunte.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "La Puerta",
+     "zone": "DelSol"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "g_m_m_armboss_01",
+    "g_m_m_armgoon_01",
+    "g_m_m_armlieut_01",
+    "g_m_y_armgoon_02"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_marabunte"
+   ],
+   "vehicles": [
+    "tornado",
+    "peyote",
+    "buccaneer",
+    "schafter3",
+    "suntrap",
+    "buzzard2",
+    "frogger",
+    "maverick",
+    "driftfuto2",
+    "rumpo",
+    "dominator",
+    "rogue"
+   ],
+   "enemies": [
+    "Madrazo Cartel",
+    "Raf De Angelis",
+    "GTA Online protagonist"
+   ],
+   "allies": [
+    "Simeon Yetarian",
+    "Unnamed client",
+    "Ballas"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Armenian Mob",
+     "url": "https://gta.fandom.com/wiki/Armenian_Mob"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "oneil-brothers",
+   "kind": "gang",
+   "name": "O'Neil Brothers",
+   "short": null,
+   "type": "Redneck gang",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "A family of rednecks around Grapeseed in Blaine County, minor enemies of the story. The ordinary Grapeseed and Alamo rednecks of the game data use the group named ambient_gang_hillbilly.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Grapeseed",
+     "zone": "GrapeS"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "ig_oneil",
+    "a_m_m_hillbilly_01",
+    "a_m_m_hillbilly_02"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_hillbilly"
+   ],
+   "vehicles": [
+    "dubsta",
+    "bfinjection",
+    "dune",
+    "bodhi2",
+    "sanchez",
+    "blazer",
+    "frogger"
+   ],
+   "enemies": [
+    "Trevor Philips Enterprises",
+    "Varrios Los Aztecas",
+    "Marabunta Grande",
+    "The Lost MC",
+    "GTA Online protagonist"
+   ],
+   "allies": [
+    "Los Santos Triads",
+    "Rednecks"
+   ],
+   "status": "defunct",
+   "sources": [
+    {
+     "label": "GTA Wiki: O'Neil Brothers",
+     "url": "https://gta.fandom.com/wiki/O'Neil_Brothers"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "altruists",
+   "kind": "gang",
+   "name": "Altruist Cult",
+   "short": null,
+   "type": "Religious cult",
+   "color": "Rainbow",
+   "games": "GTA V, GTA Online",
+   "summary": "A religious cult with a camp in the Chiliad Mountain State Wilderness. Trevor is listed as a former affiliate. In the game data its peds use the group named ambient_gang_cult.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Chiliad Mountain State Wilderness",
+     "zone": "CMSW"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "a_m_m_acult_01",
+    "a_m_o_acult_01",
+    "a_m_o_acult_02",
+    "a_m_y_acult_01",
+    "a_m_y_acult_02"
+   ],
+   "relationshipGroups": [
+    "ambient_gang_cult"
+   ],
+   "vehicles": [
+    "ratloader",
+    "dloader",
+    "rebel",
+    "technical3",
+    "maverick",
+    "valkyrie2"
+   ],
+   "enemies": [
+    "GTA Online protagonist"
+   ],
+   "allies": [
+    "Trevor Philips",
+    "Hippies",
+    "Rednecks"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Altruist Cult",
+     "url": "https://gta.fandom.com/wiki/Altruist_Cult"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "the-professionals",
+   "kind": "gang",
+   "name": "The Professionals",
+   "short": null,
+   "type": "Crime syndicate",
+   "color": "Black",
+   "games": "GTA Online",
+   "summary": "A crime syndicate of GTA Online only, enemy of the Families and the Madrazo Cartel and allied with the FIB. The sources we use name no ped model for it.",
+   "stations": [],
+   "interiors": [],
+   "areas": [],
+   "areasNote": "The wiki gives San Andreas as a whole.",
+   "peds": [],
+   "relationshipGroups": [],
+   "vehicles": [
+    "fugitive",
+    "granger",
+    "contender",
+    "cavalcade",
+    "speedo",
+    "technical3",
+    "maverick",
+    "buzzard2",
+    "buzzard",
+    "bombushka",
+    "barrage",
+    "dune3"
+   ],
+   "enemies": [
+    "GTA Online protagonist",
+    "The Families",
+    "Madrazo Cartel",
+    "Trevor Philips Enterprises",
+    "Lester Crest",
+    "Paige Harris",
+    "Agatha Baker",
+    "The Importer",
+    "Raf De Angelis"
+   ],
+   "allies": [
+    "FIB",
+    "Los Santos Vagos",
+    "Ballas",
+    "The Lost MC",
+    "Los Santos Triads",
+    "Kkangpae",
+    "Duggan Crime Family",
+    "Avery Duggan",
+    "Brock Thompson"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: The Professionals",
+     "url": "https://gta.fandom.com/wiki/The_Professionals"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "merryweather",
+   "kind": "private",
+   "name": "Merryweather Security",
+   "short": null,
+   "type": "Private military company",
+   "color": "Black and green",
+   "games": "GTA V, GTA Online",
+   "summary": "The private army of San Andreas. It has a base at the Los Santos Naval Port on Elysian Island and is listed as an enemy of Michael, Franklin and Trevor. Its soldiers are the black-ops peds.",
+   "stations": [],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Elysian Island",
+     "zone": "Elysian"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "s_m_y_blackops_01",
+    "s_m_y_blackops_02",
+    "s_m_y_blackops_03",
+    "s_m_m_chemsec_01"
+   ],
+   "relationshipGroups": [
+    "private_security",
+    "security_guard"
+   ],
+   "vehicles": [
+    "enduro",
+    "dilettante",
+    "packer",
+    "mesa",
+    "patriot",
+    "contender",
+    "landstalker",
+    "insurgent2",
+    "insurgent",
+    "rallytruck",
+    "brickade",
+    "chernobog"
+   ],
+   "enemies": [
+    "Trevor Philips",
+    "Michael De Santa",
+    "Franklin Clinton",
+    "GTA Online protagonist",
+    "International Affairs Agency",
+    "Los Santos Angels"
+   ],
+   "allies": [
+    "Devin Weston",
+    "Molly Schultz",
+    "U.S. Government",
+    "Humane Labs and Research",
+    "Coil Arms Division",
+    "GTA Online protagonist",
+    "Avon Hertz",
+    "Cliffford",
+    "Cliffford Mercenaries",
+    "Bogdan"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Merryweather Security",
+     "url": "https://gta.fandom.com/wiki/Merryweather_Security"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "gruppe-sechs",
+   "kind": "private",
+   "name": "Gruppe Sechs",
+   "short": null,
+   "type": "Private security company",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "A private security company that also offers riot control. The game has two Gruppe Sechs peds, an officer and a driver.",
+   "stations": [],
+   "interiors": [],
+   "areas": [],
+   "areasNote": null,
+   "peds": [
+    "s_m_m_armoured_01",
+    "s_m_m_armoured_02"
+   ],
+   "relationshipGroups": [
+    "security_guard"
+   ],
+   "vehicles": [
+    "landstalker",
+    "sandking",
+    "cavalcade",
+    "riot2",
+    "buzzard2"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Gruppe Sechs (HD Universe)",
+     "url": "https://gta.fandom.com/wiki/Gruppe_Sechs_(HD_Universe)"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "securoserv",
+   "kind": "private",
+   "name": "SecuroServ",
+   "short": null,
+   "type": "Private security organization",
+   "color": "Black and red",
+   "games": "GTA Online",
+   "summary": "The network behind GTA Online organizations: the player starts an organization as a CEO or VIP through SecuroServ and gets security vehicles and agents. It also plans the Special Vehicle Work missions.",
+   "stations": [],
+   "interiors": [],
+   "areas": [],
+   "areasNote": null,
+   "peds": [
+    "mp_m_securoguard_01"
+   ],
+   "relationshipGroups": [
+    "security_guard"
+   ],
+   "vehicles": [
+    "limo2",
+    "baller4",
+    "xls",
+    "bjxl",
+    "buzzard",
+    "cognoscenti",
+    "rumpo3",
+    "brickade",
+    "dinghy",
+    "volatus",
+    "schafter4",
+    "washington"
+   ],
+   "enemies": [
+    "GTA Online protagonist"
+   ],
+   "allies": [
+    "GTA Online protagonist",
+    "Assistant"
+   ],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: SecuroServ",
+     "url": "https://gta.fandom.com/wiki/SecuroServ"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "lspd",
+   "kind": "faction",
+   "name": "Los Santos Police Department",
+   "short": "LSPD",
+   "type": "City police",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "The police of the city of Los Santos. Its black and white cruisers answer the wanted levels in the city. The department shares some stations with the Sheriff and NOOSE.",
+   "stations": [
+    {
+     "name": "Mission Row Police Station",
+     "where": "Sinner Street & Vespucci Boulevard"
+    },
+    {
+     "name": "La Mesa Police Station",
+     "where": "Popular Street & Capital Boulevard"
+    },
+    {
+     "name": "Vinewood Police Station",
+     "where": "Elgin Avenue & Vinewood Boulevard"
+    },
+    {
+     "name": "Vespucci Police Station",
+     "where": "San Andreas Avenue & South Rockford Drive"
+    },
+    {
+     "name": "Vespucci Beach Police Station",
+     "where": "Vespucci Beach"
+    },
+    {
+     "name": "Del Perro Police Station (shared)",
+     "where": "Red Desert Avenue at Del Perro Pier"
+    },
+    {
+     "name": "Davis Sheriff's Station (shared)",
+     "where": "Innocence Boulevard & Roy Lowenstein Boulevard"
+    },
+    {
+     "name": "Rockford Hills Police Headquarters (shared)",
+     "where": "Eastbourne Way & Abe Milton Parkway"
+    }
+   ],
+   "interiors": [
+    "v_policehub"
+   ],
+   "areas": [
+    {
+     "label": "Mission Row",
+     "zone": "SKID"
+    },
+    {
+     "label": "La Mesa",
+     "zone": "LMesa"
+    },
+    {
+     "label": "Vinewood",
+     "zone": "Vine"
+    },
+    {
+     "label": "Vespucci Beach",
+     "zone": "Beach"
+    },
+    {
+     "label": "Del Perro",
+     "zone": "DelPe"
+    },
+    {
+     "label": "Rockford Hills",
+     "zone": "Rockf"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "s_m_y_cop_01",
+    "s_f_y_cop_01"
+   ],
+   "relationshipGroups": [
+    "COP"
+   ],
+   "vehicles": [
+    "police",
+    "police2",
+    "police3",
+    "police4",
+    "policet",
+    "riot",
+    "predator"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Los Santos Police Department (HD Universe)",
+     "url": "https://gta.fandom.com/wiki/Los_Santos_Police_Department_(HD_Universe)"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "lssd",
+   "kind": "faction",
+   "name": "Los Santos County Sheriff's Department",
+   "short": "LSSD",
+   "type": "County sheriff",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "The county law enforcement of Los Santos County. The wiki says it also works in Blaine County, and the game has a ped named Blaine County Sheriff.",
+   "stations": [
+    {
+     "name": "Sandy Shores Sheriff's Station",
+     "where": "Alhambra Drive & Mountain View Drive"
+    },
+    {
+     "name": "Paleto Bay Sheriff's Office",
+     "where": "Paleto Boulevard & Great Ocean Highway"
+    },
+    {
+     "name": "Davis Sheriff's Station",
+     "where": "Innocence Boulevard & Roy Lowenstein Boulevard"
+    }
+   ],
+   "interiors": [
+    "v_sheriff",
+    "v_sheriff2"
+   ],
+   "areas": [
+    {
+     "label": "Sandy Shores",
+     "zone": "Sandy"
+    },
+    {
+     "label": "Paleto Bay",
+     "zone": "Paleto"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "s_m_y_sheriff_01",
+    "s_f_y_sheriff_01"
+   ],
+   "relationshipGroups": [
+    "COP"
+   ],
+   "vehicles": [
+    "sheriff",
+    "sheriff2"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Los Santos County Sheriff",
+     "url": "https://gta.fandom.com/wiki/Los_Santos_County_Sheriff"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "sahp",
+   "kind": "faction",
+   "name": "San Andreas Highway Patrol",
+   "short": "SAHP",
+   "type": "State highway patrol",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "The state patrol of the highways, on motorcycles and cruisers. Its officers are seen at fixed spots on the freeways, for example on the Senora Freeway.",
+   "stations": [],
+   "interiors": [],
+   "areas": [],
+   "areasNote": null,
+   "peds": [
+    "s_m_y_hwaycop_01"
+   ],
+   "relationshipGroups": [
+    "COP"
+   ],
+   "vehicles": [
+    "policeb"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: San Andreas Highway Patrol",
+     "url": "https://gta.fandom.com/wiki/San_Andreas_Highway_Patrol"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "fib",
+   "kind": "faction",
+   "name": "Federal Investigation Bureau",
+   "short": "FIB",
+   "type": "Federal agency",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "A federal law enforcement agency. Michael, Trevor and Franklin are listed as former affiliates. Its headquarters is in Downtown Los Santos.",
+   "stations": [
+    {
+     "name": "FIB Headquarters",
+     "where": "Downtown, Los Santos"
+    }
+   ],
+   "interiors": [
+    "v_fib01",
+    "v_fib02",
+    "v_fib03",
+    "v_fib04"
+   ],
+   "areas": [
+    {
+     "label": "Downtown",
+     "zone": "Downt"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "s_m_m_fiboffice_01",
+    "s_m_m_fibsec_01",
+    "mp_m_fibsec_01"
+   ],
+   "relationshipGroups": [
+    "COP"
+   ],
+   "vehicles": [
+    "fbi",
+    "fbi2"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Federal Investigation Bureau",
+     "url": "https://gta.fandom.com/wiki/Federal_Investigation_Bureau"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "iaa",
+   "kind": "faction",
+   "name": "International Affairs Agency",
+   "short": "IAA",
+   "type": "Intelligence agency",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "An intelligence agency. Its headquarters is in Pillbox Hill, Downtown Los Santos, and it keeps a satellite relay station in the Grand Senora Desert. Lester Crest is listed among its affiliates, and its security ped is named IAA in the game.",
+   "stations": [
+    {
+     "name": "IAA Headquarters",
+     "where": "Pillbox Hill, Downtown Los Santos"
+    },
+    {
+     "name": "Satellite Relay Station",
+     "where": "Grand Senora Desert, Blaine County"
+    }
+   ],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Pillbox Hill",
+     "zone": "PBOX"
+    },
+    {
+     "label": "Grand Senora Desert",
+     "zone": "Desrt"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "s_m_m_ciasec_01"
+   ],
+   "relationshipGroups": [],
+   "vehicles": [],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: International Affairs Agency",
+     "url": "https://gta.fandom.com/wiki/International_Affairs_Agency"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "noose",
+   "kind": "faction",
+   "name": "National Office of Security Enforcement",
+   "short": "NOOSE",
+   "type": "Federal tactical force",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "A federal department with a Tactical Response Unit. Its headquarters is in Palomino Highlands and it has a branch at Los Santos International Airport. The SWAT ped of the game is named NOOSE.",
+   "stations": [
+    {
+     "name": "Los Santos Government Facility (headquarters)",
+     "where": "Sustancia Road, west of the Palomino Freeway, Palomino Highlands"
+    },
+    {
+     "name": "LSIA Branch",
+     "where": "New Empire Way at Los Santos International Airport"
+    }
+   ],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Palomino Highlands",
+     "zone": "PalHigh"
+    },
+    {
+     "label": "Los Santos International Airport",
+     "zone": "AirP"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "s_m_y_swat_01"
+   ],
+   "relationshipGroups": [
+    "COP"
+   ],
+   "vehicles": [
+    "sheriff2",
+    "fbi2",
+    "riot"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: National Office of Security Enforcement",
+     "url": "https://gta.fandom.com/wiki/National_Office_of_Security_Enforcement"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "park-rangers",
+   "kind": "faction",
+   "name": "San Andreas State Park Rangers",
+   "short": "SASPR",
+   "type": "Park police",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle.",
+   "stations": [],
+   "interiors": [],
+   "areas": [],
+   "areasNote": null,
+   "peds": [
+    "s_m_y_ranger_01",
+    "s_f_y_ranger_01"
+   ],
+   "relationshipGroups": [
+    "COP"
+   ],
+   "vehicles": [
+    "pranger"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: San Andreas State Park Rangers",
+     "url": "https://gta.fandom.com/wiki/San_Andreas_State_Park_Rangers"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "saspa",
+   "kind": "faction",
+   "name": "San Andreas State Prison Authority",
+   "short": "SASPA",
+   "type": "Prison authority",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "The authority that runs Bolingbroke Penitentiary. The game has a prison guard ped and two prisoner peds.",
+   "stations": [
+    {
+     "name": "Bolingbroke Penitentiary",
+     "where": "Blaine County"
+    }
+   ],
+   "interiors": [],
+   "areas": [],
+   "areasNote": null,
+   "peds": [
+    "s_m_m_prisguard_01",
+    "s_m_y_prisoner_01",
+    "s_m_y_prismuscl_01"
+   ],
+   "relationshipGroups": [
+    "security_guard",
+    "PRISONER"
+   ],
+   "vehicles": [
+    "pbus"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: San Andreas State Prison Authority",
+     "url": "https://gta.fandom.com/wiki/San_Andreas_State_Prison_Authority"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "coast-guard",
+   "kind": "faction",
+   "name": "National Coast Guard",
+   "short": "USCG",
+   "type": "Coast guard",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "The coast guard, with patrol boats such as the Police Predator and a ped named Coastguard. The LSPD operates the Police Predator at two stars and more.",
+   "stations": [],
+   "interiors": [],
+   "areas": [],
+   "areasNote": null,
+   "peds": [
+    "s_m_y_uscg_01"
+   ],
+   "relationshipGroups": [],
+   "vehicles": [
+    "tula",
+    "predator",
+    "swift"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: National Coast Guard",
+     "url": "https://gta.fandom.com/wiki/National_Coast_Guard"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "lsfd",
+   "kind": "faction",
+   "name": "Los Santos Fire Department",
+   "short": "LSFD",
+   "type": "Fire department",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "The fire department of Los Santos and its surroundings, with seven stations from the airport to Paleto Bay. The same page of the wiki lists the ambulance and lifeguard vehicles it uses.",
+   "stations": [
+    {
+     "name": "Los Santos International Airport Fire Station",
+     "where": "Los Santos International Airport"
+    },
+    {
+     "name": "Davis Fire Station",
+     "where": "Davis, Los Santos"
+    },
+    {
+     "name": "Rockford Hills Fire Station Headquarters",
+     "where": "Rockford Hills, Los Santos"
+    },
+    {
+     "name": "El Burro Heights Fire Station",
+     "where": "El Burro Heights, Los Santos County"
+    },
+    {
+     "name": "Paleto Bay Fire Station",
+     "where": "Paleto Bay, Blaine County"
+    },
+    {
+     "name": "Sandy Shores Fire Station",
+     "where": "Sandy Shores, Blaine County"
+    },
+    {
+     "name": "Fort Zancudo Fire Station",
+     "where": "Fort Zancudo, Blaine County"
+    }
+   ],
+   "interiors": [
+    "v_firedept"
+   ],
+   "areas": [],
+   "areasNote": null,
+   "peds": [
+    "s_m_y_fireman_01"
+   ],
+   "relationshipGroups": [
+    "FIREMAN"
+   ],
+   "vehicles": [
+    "firetruk",
+    "ambulance",
+    "lguard",
+    "blazer2"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Los Santos Fire Department",
+     "url": "https://gta.fandom.com/wiki/Los_Santos_Fire_Department"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "ems",
+   "kind": "faction",
+   "name": "Paramedics (EMS)",
+   "short": "EMS",
+   "type": "Emergency medical service",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own relationship group, MEDIC.",
+   "stations": [],
+   "interiors": [
+    "v_hospital"
+   ],
+   "areas": [],
+   "areasNote": null,
+   "peds": [
+    "s_m_m_paramedic_01",
+    "s_m_m_doctor_01"
+   ],
+   "relationshipGroups": [
+    "MEDIC"
+   ],
+   "vehicles": [
+    "ambulance"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": null,
+   "sources": [
+    {
+     "label": "GTA Wiki: Paramedics",
+     "url": "https://gta.fandom.com/wiki/Paramedics"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  },
+  {
+   "slug": "military",
+   "kind": "faction",
+   "name": "Military (Army)",
+   "short": "Army",
+   "type": "Armed forces",
+   "color": null,
+   "games": "GTA V, GTA Online",
+   "summary": "The United States armed forces of the game, based at Fort Zancudo near Mount Josiah in Blaine County. The peds are named Army, Army Officer, Army Grunt and so on.",
+   "stations": [
+    {
+     "name": "Fort Zancudo",
+     "where": "Near Mount Josiah, Blaine County"
+    }
+   ],
+   "interiors": [],
+   "areas": [
+    {
+     "label": "Fort Zancudo",
+     "zone": "ArmyB"
+    }
+   ],
+   "areasNote": null,
+   "peds": [
+    "s_m_m_marine_01",
+    "s_m_m_marine_02",
+    "s_m_y_marine_01",
+    "s_m_y_marine_02",
+    "s_m_y_marine_03",
+    "s_m_y_armymech_01",
+    "s_m_m_pilot_02"
+   ],
+   "relationshipGroups": [
+    "army"
+   ],
+   "vehicles": [
+    "crusader",
+    "barracks2",
+    "armytanker",
+    "barracks",
+    "apc",
+    "halftrack",
+    "trailersmall2",
+    "barrage",
+    "khanjali",
+    "squaddie",
+    "hauler2",
+    "trailerlarge",
+    "thruster",
+    "cargobob"
+   ],
+   "enemies": [],
+   "allies": [],
+   "status": "active",
+   "sources": [
+    {
+     "label": "GTA Wiki: Military (HD Universe)",
+     "url": "https://gta.fandom.com/wiki/Military_(HD_Universe)"
+    },
+    {
+     "label": "gta-v-data-dumps: peds.json (RelationshipGroup, display names)",
+     "url": "https://github.com/DurtyFree/gta-v-data-dumps"
+    }
+   ]
+  }
+ ]
+}

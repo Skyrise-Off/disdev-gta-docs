@@ -16,6 +16,7 @@ const buildWeapons = require('./sections/weapons.js');
 const buildUiTexts = require('./sections/uitexts.js');
 const buildPlaces = require('./sections/places.js');
 const buildCharacters = require('./sections/characters.js');
+const buildGroups = require('./sections/groups.js');
 const buildMissions = require('./sections/missions.js');
 const buildCompanies = require('./sections/companies.js');
 const buildFivem = require('./sections/fivem.js');
@@ -43,6 +44,7 @@ for (const lang of LANGS) {
   buildHeists(lang, s);
   buildPlaces(lang, s);
   buildCharacters(lang, s);
+  buildGroups(lang, s);
   buildMissions(lang, s);
   buildCompanies(lang, s);
   buildFivem(lang, s);

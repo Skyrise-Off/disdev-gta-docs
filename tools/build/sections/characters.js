@@ -2,6 +2,7 @@
 const { peds, FIVEM_PED, esc } = require('../lib/data.js');
 const { row, codeRow, vcard, vgrid, picture, cardName, subtitle, wikiPictures } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
+const { groupByModel, shortName } = require('../lib/groups.js');
 
 // Groups follow the prefix of the model name (a_c_ animals, a_f_/a_m_ ambient, g_ gang, s_ scenario, ig_ story, cs_/csb_ cutscene, mp_ multiplayer, u_ unique).
 const GROUPS = [
@@ -46,7 +47,7 @@ ${C.sources}
 `);
   GROUPS.forEach(([g], i) => {
     const cards = list(g).map(p => vcard({ id: p.model, media: picture(p.image ? FIVEM_PED(p.model) : p.imageUrl, p.model, t.words.noImage, '', 'person'),
-      body: `${cardName(p.name || p.model)}${p.name ? subtitle(p.model) : ''}<dl class="vfields">${codeRow('Model', p.model, L)}${codeRow('Hash', String(p.hash), L)}${row(C.type, `<code>${esc(p.type)}</code>`, p.type)}${row(C.dlc, `<code>${esc(p.dlc)}</code>`, p.dlc)}</dl>` }));
+      body: `${cardName(p.name || p.model)}${p.name ? subtitle(p.model) : ''}<dl class="vfields">${codeRow('Model', p.model, L)}${codeRow('Hash', String(p.hash), L)}${row(C.type, `<code>${esc(p.type)}</code>`, p.type)}${row(C.dlc, `<code>${esc(p.dlc)}</code>`, p.dlc)}${groupByModel[p.model] ? row(L.belongsTo, `<a href="../groups/${groupByModel[p.model].slug}.html">${esc(shortName(groupByModel[p.model]))}</a>`) : ''}</dl>` }));
     page(lang, `gta-v/characters/${g}.md`, { title: C.groups[g], parent: X.characters, grand_parent: T.gtav, nav_order: i + 1, nav_exclude: true }, `
 # ${C.groups[g]}
 
@@ -58,3 +59,4 @@ ${C.sources}${wikiPictures(list(g), t)}
 `);
   });
 };
+module.exports.groupOf = groupOf;

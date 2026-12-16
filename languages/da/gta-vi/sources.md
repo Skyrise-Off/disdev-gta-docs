@@ -1,7 +1,7 @@
 ---
 title: "Kilder"
 parent: "GTA VI"
-nav_order: 6
+nav_order: 7
 permalink: "/da/gta-vi/sources.html"
 icon: "book"
 lang: "da"
@@ -12,13 +12,14 @@ generated: true
 
 # Kilder
 
-Every fact of the GTA VI section comes from one of these sources, all consulted on 14 December 2026 (brands: 12 December 2026). Rockstar sources first, then the GTA Wiki, then press. A press source is used only for something Rockstar does not state itself, and is named in the text.
+Every fact of the GTA VI section comes from one of these sources, all consulted on 14 December 2026 (brands: 12 December 2026; Groups, services and jobs: 16 December 2026). Rockstar sources first, then the GTA Wiki, then press. A press source is used only for something Rockstar does not state itself, and is named in the text.
 
 ## Rockstar Games (official)
 
 - [Grand Theft Auto VI, official site](https://www.rockstargames.com/VI): release status, platforms, setting, editions.
 - [Official character pages](https://www.rockstargames.com/VI/lucia): biographies of the characters.
-- [Official Vice City page](https://www.rockstargames.com/VI/vice-city): regions and places.
+- [Official Vice City page](https://www.rockstargames.com/VI/vice-city): regions and places. The region pages ([Ambrosia](https://www.rockstargames.com/VI/ambrosia), [Mount Kalaga](https://www.rockstargames.com/VI/kalaga), [Grassrivers](https://www.rockstargames.com/VI/grassrivers)) and their screenshot descriptions are the source of the [Groups, services and jobs](groups.md) page.
+- [Official editions page](https://www.rockstargames.com/VI/editions): the pre-order edition items named on the [Groups, services and jobs](groups.md) page (Rideout Customs Mod Shop, PTT Youngin$ Illegal Goods Store, Paradise Garage, Shitzu Squalo).
 - [Newswire: now set to launch November 19, 2026](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026) and [now coming May 26, 2026](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026).
 - Rockstar on X: [May 2025](https://x.com/RockstarGames/status/1918265468076605706) and [November 2025](https://x.com/RockstarGames/status/1986540361011880167).
 

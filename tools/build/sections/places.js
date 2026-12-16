@@ -46,7 +46,7 @@ ${P.zonesIntro(zones.length)}
 
 | ${P.zonesCols.join(' | ')} |
 |---|---|---|---|
-${[...zones].sort(byName).map(z => `| \`${z.name.toUpperCase()}\` | ${esc(z.label)} | \`${z.center.join(', ')}\` | ${z.boxes} |`).join('\n')}
+${[...zones].sort(byName).map(z => `| <code id="${z.name.toLowerCase()}">${z.name.toUpperCase()}</code> | ${esc(z.label)} | \`${z.center.join(', ')}\` | ${z.boxes} |`).join('\n')}
 
 ${P.sources}
 `);

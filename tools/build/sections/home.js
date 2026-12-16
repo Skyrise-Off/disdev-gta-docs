@@ -2,6 +2,8 @@
 const { vehicles, weapons, brands, GTAV_LOGO, ART } = require('../lib/data.js');
 const { logoWidth } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
+const ORGS = require('../i18n/orgs.js');
+const { groups, jobs } = require('../lib/groups.js');
 const FX = require('../i18n/fivem.js');
 const VI = require('./gta-vi.js');
 const { homeLine: aboutLine } = require('./about.js');
@@ -33,6 +35,7 @@ ${aboutLine(lang)}
     { title: S.titles.places, url: link(lang, '/gta-v/places/'), image: ART('places'), text: S.cards.places },
     { title: T.weapons, url: link(lang, '/gta-v/weapons/'), image: ART('weapons'), text: C.weapons, badge: n('weapon', weapons.length) },
     { title: S.titles.characters, url: link(lang, '/gta-v/characters/'), image: ART('characters'), text: S.cards.characters },
+    { title: ORGS[lang].titles.groups, url: link(lang, '/gta-v/groups/'), image: ART('v-gangs'), text: ORGS[lang].cards.groups, badge: String(groups.length) },
     { title: S.titles.companies, url: link(lang, '/gta-v/companies/'), image: ART('companies'), text: S.cards.companies },
     { title: S.titles.brands, url: link(lang, '/gta-v/brands/'), image: brands.find(b => b.slug === 'pegassi').logo, fit: 'logo', logo_w: logoWidth(brands.find(b => b.slug === 'pegassi').logoRatio), text: S.cards.brands },
     { title: HX.title, url: link(lang, '/gta-v/heists/'), image: ART('heists'), text: HX.cardText },

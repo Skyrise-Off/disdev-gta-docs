@@ -5,6 +5,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.8.0] - 2026-12-17
+
+### Added
+- GTA V, new category "Gangs, factions and jobs": 13 gangs, 12 public services and 3 private security companies, one sheet each (type, colour, areas linked to the map zones, ped models, vehicles, stations, enemies and allies, relationship group of the game data, sources), plus a Jobs page (what the game shows as a job, the default jobs and gangs of ESX Legacy, QBCore and Qbox read in their public code with the commit, roleplay ideas kept apart and labelled as ideas).
+- Vehicle cards say which group uses them, ped cards say which group they belong to, and each map zone of the zones table has an anchor.
+- GTA VI, new page "Groups, services and jobs": only what Rockstar's official pages state or show, each entry with its source and its kind (biography, region text, screenshot, edition item), and a list of what is left out on purpose.
+- Data files `groups.json`, `jobs.json` and `gta-vi-groups.json` (CC0), listed in the README.
+- Translation check covers the new texts; the sheets keep the group names and carry the English note in the other 13 languages.
+
+### Changed
+- The four new cards use temporary pictures (copies of existing cards) until the artwork `v-gangs`, `v-factions`, `v-jobs` and `vi-gangs` is added.
+
 ## [2.7.1] - 2026-12-14
 
 ### Added

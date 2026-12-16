@@ -14,12 +14,16 @@ const { wikiImg } = require('../lib/place-media.js');
 const { logoWidth, logoImg, row, vcard, vgrid, factsList, glyphPicture, cardName, subtitle } = require('../lib/html.js');
 const { page, link, redirectPage } = require('../lib/writer.js');
 const FX = require('../i18n/fivem.js');
+const ORGS = require('../i18n/orgs.js');
+const { viGroupsBody } = require('./groups.js');
+const { ART } = require('../lib/data.js');
 
 const DIR = path.join(__dirname, '..', 'data');
 const VEHICLES = require('../data/gta-vi-vehicles.js');
 const PICS = JSON.parse(fs.readFileSync(path.join(DIR, 'gta-vi-pictures.json'), 'utf8'));
 const MEDIA = require('../data/gta-vi-media.js');
-const PAGES = ['overview', 'locations', 'characters', 'vehicles', 'gameplay', 'sources']; // order of VI[lang].pages
+const OLD_PAGES = ['overview', 'locations', 'characters', 'vehicles', 'gameplay', 'sources']; // order of VI[lang].pages
+const PAGES = ['overview', 'locations', 'characters', 'groups', 'vehicles', 'gameplay', 'sources']; // order of the menu (groups: titles in i18n/orgs.js)
 const TITLE = 'GTA VI'; // the name of the game is not translated
 const read = f => fs.readFileSync(path.join(DIR, 'gta-vi', `${f}.en.md`), 'utf8').split('\n').slice(1).join('\n').trim();
 const inGtaVi = games => typeof games === 'string' && /\bGTA VI\b/.test(games);
@@ -85,14 +89,16 @@ module.exports = function buildGtaVi(lang, s) {
   const U = { ...G.ui, className: cls => CLASS_NAMES[lang][CLASSES.indexOf(cls)] }; // the class names are translated, their addresses stay in English
   const note = lang === 'en' ? '' : `\n\n<small>${esc((FX[lang] || FX.en).englishNote)}</small>`;
   const P = PICS.pages;
-  const title = i => G.pages[i][0];
+  const info = slug => slug === 'groups' ? [ORGS[lang].vi.title, ORGS[lang].vi.card] : G.pages[OLD_PAGES.indexOf(slug)]; // [title, card text] of a page
+  const title = i => info(PAGES[i])[0];
 
   // Home of the section: one illustrated card per page.
   const art = { overview: { image: pic(P.overview) }, locations: { image: pic(P.locations) }, characters: { image: pic(P.characters) },
     vehicles: { image: pic(P.vehicles), fit: 'contain', badge: n('vehicle', CARS.length) }, gameplay: { image: pic(P.gameplay) },
-    sources: { image: wikiImg(P.logo[1], 480), fit: 'logo', tone: 'dark', logo_w: logoWidth(807 / 540) } };
+    sources: { image: wikiImg(P.logo[1], 480), fit: 'logo', tone: 'dark', logo_w: logoWidth(807 / 540) },
+    groups: { image: ART('vi-gangs') } };
   page(lang, 'gta-vi/index.md', { title: TITLE, nav_order: 4, has_children: true, has_toc: false,
-    cards: PAGES.map((slug, i) => ({ title: title(i), url: link(lang, slug === 'vehicles' ? '/gta-vi/vehicles/' : `/gta-vi/${slug}.html`), text: G.pages[i][1], ...art[slug] })) }, `
+    cards: PAGES.map((slug, i) => ({ title: title(i), url: link(lang, slug === 'vehicles' ? '/gta-vi/vehicles/' : `/gta-vi/${slug}.html`), text: info(slug)[1], ...art[slug] })) }, `
 # ${TITLE}
 
 <img class="dd-banner" src="${wikiImg(P.banner[1], 960)}" alt="" width="960" height="540">
@@ -107,7 +113,7 @@ ${U.intro}
   // Overview, locations, characters, gameplay, sources.
   PAGES.forEach((slug, i) => {
     if (slug === 'vehicles') return;
-    const body = read(slug).replace('<!--REGIONS-->', () => mediaGrid(MEDIA.regions))
+    const body = (slug === 'groups' ? viGroupsBody() : read(slug)).replace('<!--REGIONS-->', () => mediaGrid(MEDIA.regions))
       .replace('<!--PROTAGONISTS-->', () => mediaGrid(MEDIA.protagonists, 'portrait')).replace('<!--SUPPORTING-->', () => mediaGrid(MEDIA.supporting, 'portrait'));
     page(lang, `gta-vi/${slug}.md`, { title: title(i), parent: TITLE, nav_order: i + 1 }, `
 # ${title(i)}
@@ -117,9 +123,9 @@ ${body}${note}
   });
 
   // Vehicles: index with three cards.
-  const V = title(3);
+  const V = info('vehicles')[0];
   const pegassi = BRANDS.find(b => b.slug === 'pegassi');
-  page(lang, 'gta-vi/vehicles/index.md', { title: V, parent: TITLE, nav_order: 4, has_children: true, has_toc: false, cards: [
+  page(lang, 'gta-vi/vehicles/index.md', { title: V, parent: TITLE, nav_order: PAGES.indexOf('vehicles') + 1, has_children: true, has_toc: false, cards: [
     { title: U.catalogue, url: link(lang, '/gta-vi/vehicles/catalogue/'), image: pic(P.vehicles), fit: 'contain', text: U.catalogueCard(CARS.length, CLASSES.length) },
     { title: U.brands, url: link(lang, '/gta-vi/vehicles/brands/'), ...(pegassi && pegassi.logo ? { image: pegassi.logo, fit: 'logo', logo_w: logoWidth(pegassi.logoRatio) } : { placeholder: 'brand' }), text: U.brandsCard(BRANDS.length) },
     { title: U.classes, url: link(lang, '/gta-vi/vehicles/classes.html'), image: pic(classPic(CLASSES.find(c => c.name === 'Emergency'))), fit: 'contain', text: U.classesCard(CLASSES.length) },

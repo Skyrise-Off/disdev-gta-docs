@@ -1,0 +1,47 @@
+---
+title: "San Andreas Highway Patrol"
+parent: "Fraktioner"
+grand_parent: "Gäng, fraktioner och yrken"
+nav_order: 19
+nav_exclude: true
+permalink: "/sv/gta-v/groups/sahp.html"
+lang: "sv"
+generated: true
+nav_url: "/sv/gta-v/groups/factions.html"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# San Andreas Highway Patrol
+
+The state patrol of the highways, on motorcycles and cruisers. Its officers are seen at fixed spots on the freeways, for example on the Senora Freeway.
+
+<dl class="dd-facts">
+<div><dt>Typ</dt><dd><span class="vval">State highway patrol</span></dd></div>
+<div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
+<div><dt>Områden</dt><dd><span class="vval">—</span></dd></div>
+<div><dt>Relationsgrupp</dt><dd><span class="vval"><code>COP</code></span></dd></div>
+</dl>
+
+Relationsgruppen är namnet som speldatan ger den här gruppens peds: den avgör hur de behandlar andra peds.
+
+## Peds
+
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/peds/s_m_y_hwaycop_01.webp" alt="Highway Patrol" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../characters/scenario.html#s_m_y_hwaycop_01" title="Highway Patrol">Highway Patrol</a><span class="vsub vsub--none">s_m_y_hwaycop_01</span><dl class="vfields"><div><dt>Model</dt><dd title="s_m_y_hwaycop_01"><code>s_m_y_hwaycop_01</code><button type="button" class="vcopy" data-copy="s_m_y_hwaycop_01" data-done="Kopierat" aria-label="Kopiera s_m_y_hwaycop_01" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="1939545845"><code>1939545845</code><button type="button" class="vcopy" data-copy="1939545845" data-done="Kopierat" aria-label="Kopiera 1939545845" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Typ</dt><dd title="COP"><span class="vval"><code>COP</code></span></dd></div></dl></div></div>
+</div>
+
+## Fordon
+
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/policeb.webp" alt="Police Bike" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#policeb" title="Police Bike">Police Bike</a><span class="vsub vsub--none">Inget märke</span><dl class="vfields"><div><dt>Model</dt><dd title="policeb"><code>policeb</code><button type="button" class="vcopy" data-copy="policeb" data-done="Kopierat" aria-label="Kopiera policeb" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="4260343491"><code>4260343491</code><button type="button" class="vcopy" data-copy="4260343491" data-done="Kopierat" aria-label="Kopiera 4260343491" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Klass</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>Bagageutrymme</dt><dd title="Inget (Källa: fordonstyp, mätning i spelet (build 3889))"><span class="vval">Inget</span></dd></div><div><dt>Används av</dt><dd title="SAHP"><span class="vval"><a href="sahp.html">SAHP</a></span></dd></div></dl></div></div>
+</div>
+
+## Källor
+
+- <a href="https://gta.fandom.com/wiki/San_Andreas_Highway_Patrol" target="_blank" rel="noopener">GTA Wiki: San Andreas Highway Patrol</a>
+- <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
+
+Hämtad 2026-12-16.
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -16,6 +16,7 @@ CLASS_SLUG.forEach((c, i) => { ICONS[`gta-v/vehicles/catalogue/${c}.md`] = CLASS
 Object.assign(ICONS, { 'gta-vi/index.md': 'beach', 'gta-vi/overview.md': 'rocket', 'gta-vi/locations.md': 'map-pin', 'gta-vi/characters.md': 'users', 'gta-vi/gameplay.md': 'device-gamepad-2', 'gta-vi/sources.md': 'book' });
 Object.assign(ICONS, { 'gta-vi/vehicles/index.md': 'car', 'gta-vi/vehicles/catalogue/index.md': 'layout-grid', 'gta-vi/vehicles/brands/index.md': 'tag', 'gta-vi/vehicles/classes.md': 'list-details' });
 ICONS['gta-v/places/ipls/index.md'] = 'list-details';
+Object.assign(ICONS, { 'gta-v/groups/index.md': 'users', 'gta-v/groups/gangs.md': 'users', 'gta-v/groups/factions.md': 'flag', 'gta-v/groups/jobs.md': 'tool', 'gta-vi/groups.md': 'users' });
 ICONS['gta-v/places/guide/index.md'] = 'book';
 ICONS['about.md'] = 'users';
 Object.assign(ICONS, { 'fivem/index.md': 'code', 'fivem/basics/index.md': 'list-details', 'fivem/frameworks/index.md': 'layout-grid', 'fivem/libraries.md': 'puzzle', 'fivem/resources.md': 'package', 'fivem/tools.md': 'tool', 'fivem/tutorials/index.md': 'rocket' });

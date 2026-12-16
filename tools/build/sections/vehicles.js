@@ -52,7 +52,7 @@ ${t.catalogue.sources} ${sourcesLine(t)}
 `);
   CLASSES.forEach((c, i) => {
     const list = vehicles.filter(v => v.class === i).sort(byName);
-    const cards = list.map(v => vehicleCard(v, t, L, { brands: '../brands/', catalogue: '' }, { withId: true }));
+    const cards = list.map(v => vehicleCard(v, t, L, { brands: '../brands/', catalogue: '', groups: '../../groups/' }, { withId: true }));
     page(lang, `gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.md`, { title: c, parent: T.catalogue, grand_parent: T.vehicles, nav_order: i + 1, nav_exclude: true }, `
 # ${c}
 
@@ -129,7 +129,7 @@ ${brands.map(b => `| ${b.logo ? logoImg(b.logo, b.name, b.logoRatio, 'sm') : ''}
     if (b.slug === 'coil') notes.push(Br.coil);
     if (b.slug === 'pedcycles') notes.push(Br.pedcycles);
     notes.push(`${t.words.sources}: GTA Wiki ([${b.wiki}](${wikiUrl(b.wiki).replace(/\(/g, '%28').replace(/\)/g, '%29')})). ${sourcesLine(t)}`);
-    const grid = vs => vgrid(vs.map(v => vehicleCard(v, t, L, { brands: '', catalogue: '../catalogue/' }, { nameHref: `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}` })));
+    const grid = vs => vgrid(vs.map(v => vehicleCard(v, t, L, { brands: '', catalogue: '../catalogue/', groups: '../../groups/' }, { nameHref: `../catalogue/${CLASS_SLUG[v.class]}.html#${v.spawn}` })));
     const models = [
       list.length ? `## ${Br.modelsHead}\n\n${Br.modelsIntro(list.length)}\n\n${Br.imagesLine}${wikiPictures([...list, ...related], t)}\n\n${grid(list)}` : '',
       related.length ? `## ${Br.relatedHead}\n\n${Br.relatedIntro}${list.length ? '' : '\n\n' + Br.imagesLine + wikiPictures(related, t)}\n\n${grid(related)}` : '',

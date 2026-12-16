@@ -1,7 +1,7 @@
 ---
 title: "Jugabilidad"
 parent: "GTA VI"
-nav_order: 5
+nav_order: 6
 permalink: "/es/gta-vi/gameplay.html"
 icon: "device-gamepad-2"
 lang: "es"

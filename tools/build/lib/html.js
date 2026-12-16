@@ -1,5 +1,6 @@
 // HTML pieces of the pages: logos, catalogue cards (vehicles and weapons share one component), weapon components and tints.
 const { COMPONENTS, weapons, CLASSES, CLASS_SLUG, FIVEM_VEHICLE, esc, dlcLabel, brandByMake } = require('./data.js');
+const { groupsBySpawn, shortName } = require('./groups.js');
 
 // Logo width (in % of a 16:9 frame) so that wide text logos and square badges look the same size:
 // every logo gets the same visual area, within the frame's limits.
@@ -58,13 +59,16 @@ const trunkRows = (k, T) => {
   return row(T.label, esc(place), tip(place));
 };
 // dirs: { brands: path to the brands folder, catalogue: path to the catalogue folder } from the current page.
+// "Used by": the gangs and factions whose sheet lists this vehicle (dirs.groups = path to gta-v/groups/ from the page).
+const usedBy = (v, L, dirs) => groupsBySpawn[v.spawn] && dirs.groups !== undefined
+  ? row(L.usedBy, groupsBySpawn[v.spawn].map(g => `<a href="${dirs.groups}${g.slug}.html">${esc(shortName(g))}</a>`).join(', '), groupsBySpawn[v.spawn].map(g => shortName(g)).join(', ')) : '';
 const vehicleCard = (v, t, L, dirs, opts = {}) => {
   const b = brandByMake[v.make];
   const sub = b ? subtitle(b.name, `${dirs.brands}${b.slug}.html`, b.logo) : subtitle(t.words.noBrand);
   const cls = `<a href="${dirs.catalogue}${CLASS_SLUG[v.class]}.html">${CLASSES[v.class]}</a>`;
   const edition = v.edition === 'enhanced' ? row(L.trunk.edition, esc(L.trunk.enhanced), L.trunk.enhancedLong) : '';
   return vcard({ id: opts.withId ? v.spawn : '', media: picture(v.image ? FIVEM_VEHICLE(v.spawn) : v.imageUrl, v.name, t.words.noImage),
-    body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row(L.labelClass, cls)}${edition}${trunkRows(v.trunk, L.trunk)}</dl>` });
+    body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row(L.labelClass, cls)}${edition}${trunkRows(v.trunk, L.trunk)}${usedBy(v, L, dirs)}</dl>` });
 };
 
 // ---------- weapon components and tints (FiveM documentation) ----------

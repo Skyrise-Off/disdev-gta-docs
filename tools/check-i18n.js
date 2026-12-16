@@ -14,7 +14,7 @@ const load = f => require(path.join(I18N, f));
 const tables = {};
 for (const lang of LANGS) tables[`${lang}.js`] = { [lang]: load(`${lang}.js`) };
 const merged = (name, obj) => { tables[name] = obj; };
-for (const f of ['cards', 'sections', 'pages', 'gta-vi', 'fivem', 'fivem-tutorials', 'place-ui', 'place-browse', 'guide-ipl', 'about', 'gta-vi-classes']) merged(`${f}.js`, load(`${f}.js`));
+for (const f of ['cards', 'sections', 'pages', 'gta-vi', 'fivem', 'fivem-tutorials', 'place-ui', 'place-browse', 'guide-ipl', 'about', 'gta-vi-classes', 'orgs']) merged(`${f}.js`, load(`${f}.js`));
 const groups = load('groups.js');
 merged('groups.js (companies)', groups.companies); merged('groups.js (brands)', groups.brands);
 merged('heists/*.json', Object.fromEntries(LANGS.map(l => [l, JSON.parse(fs.readFileSync(path.join(I18N, 'heists', `${l}.json`), 'utf8'))])));
@@ -45,12 +45,13 @@ const INTERNATIONAL = ['Internet', 'Multiplayer', 'Gameplay', 'Frameworks', 'Sta
   'Position (x, y, z)', 'Centre (x, y)', 'Source', 'Sources', 'Notes', 'Events', 'Concepts', 'Zone', 'Zones', 'Home', 'Missions', 'Mission', 'Resources', 'Services', 'Image', 'Name', 'Index', 'Tip', 'Type', 'Types',
   'Job', 'Rank', 'Arguments', 'Aliases', 'Fast food', 'Cafés', 'Restaurants', 'Finance', 'Alcohol', 'Hotels', 'Culture', 'Pharmacies', 'Agriculture', 'Ports', 'Construction', 'Press', 'Classes', 'Shotguns', 'Side',
   '1 model', 'Military', 'Game', 'model', 'trains',
-  'Trains', 'Muscle cars', 'Off-road', 'Pickups', 'SUVs', 'Supercars', 'Sedans', 'Vans', 'Transport'];
+  'Trains', 'Muscle cars', 'Off-road', 'Pickups', 'SUVs', 'Supercars', 'Sedans', 'Vans', 'Transport',
+  'Gangs', 'Factions', 'Idea', 'Turquoise', 'Label', 'Grades'];
 const ALLOWED_SAME = new Set([...CODE_NAMES, ...PROPER_NAMES, ...INTERNATIONAL]);
 // Code-like values: weapon hashes, resource names, file names.
 const CODE_LIKE = /^(-- [\s\S]*|WEAPON_[A-Z0-9_]+|[a-z0-9_.-]+\.(lua|cfg|json)|[a-z]+_[A-Za-z0-9_]+)$/;
 // Pages whose titles and headings are names from the game (brands, heists, missions, companies, vehicle classes, update names): never translated.
-const NAME_PAGES = /^(gta-v\/(vehicles\/(brands|catalogue)|brands|heists|missions|companies|weapons\/(manufacturers|details)|places\/(ipls|interiors)|characters)(\/|\.md)|gta-vi\/vehicles\/brands\/|gta-v\/weapons\/index\.md)/;
+const NAME_PAGES = /^(gta-v\/(vehicles\/(brands|catalogue)|brands|heists|missions|companies|weapons\/(manufacturers|details)|places\/(ipls|interiors)|characters|groups\/(?!(?:index|gangs|factions|jobs)\.md)[a-z0-9-]+)(\/|\.md)|gta-vi\/vehicles\/brands\/|gta-v\/weapons\/index\.md)/;
 const hasWords = s => /[A-Za-zÀ-ÿ]{3,}/.test(s.replace(/<[^>]+>|`[^`]*`|\[[^\]]*\]\([^)]*\)|https?:\/\/\S+/g, ''));
 
 const errors = [];
