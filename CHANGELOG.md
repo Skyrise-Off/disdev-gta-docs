@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+- After an update of the site, a page could show with the previous styles for up to ten minutes (game logo under the picture instead of over it): the style sheets now carry the build date in their address.
+
 ## [2.8.0] - 2026-12-17
 
 ### Added
