@@ -73,8 +73,7 @@
           "s": "emperor"
         },
         {
-          "s": "manana",
-          "note": "In Grand Theft Auto V, there are unique modified topless Mananas belonging to the Los Santos Vagos, Families, and..."
+          "s": "manana"
         },
         {
           "s": "tornado"
@@ -83,12 +82,10 @@
           "s": "buccaneer"
         },
         {
-          "s": "peyote",
-          "note": "In , there are unique modified topless Peyotes belonging to the Los Santos Vagos, Families, and Ballas gangs."
+          "s": "peyote"
         },
         {
-          "s": "cavalcade",
-          "note": "The Families may be seen driving one."
+          "s": "cavalcade"
         },
         {
           "s": "baller"
@@ -114,8 +111,7 @@
           "s": "coquette",
           "note": "Chasers only"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "ballas",
@@ -192,27 +188,22 @@
           "s": "emperor"
         },
         {
-          "s": "felon",
-          "note": "It is sometimes driven by the Ballas members around their territory."
+          "s": "felon"
         },
         {
-          "s": "manana",
-          "note": "In Grand Theft Auto V, there are unique modified topless Mananas belonging to the Los Santos Vagos, Families, and..."
+          "s": "manana"
         },
         {
-          "s": "peyote",
-          "note": "In , there are unique modified topless Peyotes belonging to the Los Santos Vagos, Families, and Ballas gangs."
+          "s": "peyote"
         },
         {
           "s": "jackal"
         },
         {
-          "s": "tornado",
-          "note": "Modified purple variants can sometimes be seen driven on the Grove Street cul-de-sac by a Ballas gang member."
+          "s": "tornado"
         },
         {
-          "s": "baller",
-          "note": "Ballas to the Wall  Used by Ballas to chase the player."
+          "s": "baller"
         },
         {
           "s": "oracle2"
@@ -233,8 +224,7 @@
           "s": "thrust"
         },
         {
-          "s": "speedo",
-          "note": "The Ballas, as seen in The Long Stretch."
+          "s": "speedo"
         },
         {
           "s": "sultan"
@@ -243,12 +233,10 @@
           "s": "voodoo"
         },
         {
-          "s": "sabregt2",
-          "note": "Scrapyard Survival  Used by attacking Ballas gangsters."
+          "s": "sabregt2"
         },
         {
-          "s": "chino",
-          "note": "Used by the attacking Ballas during Scrapyard Survival."
+          "s": "chino"
         },
         {
           "s": "moonbeam2"
@@ -257,8 +245,7 @@
           "s": "faction2"
         },
         {
-          "s": "virgo2",
-          "note": "Scrapyard Survival  Used by attacking Ballas members."
+          "s": "virgo2"
         },
         {
           "s": "frogger"
@@ -281,8 +268,7 @@
           "s": "technical",
           "note": "Series A - Weed"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "los-santos-vagos",
@@ -366,52 +352,21 @@
           "s": "emperor"
         },
         {
-          "s": "manana",
-          "note": "In Grand Theft Auto V, there are unique modified topless Mananas belonging to the Los Santos Vagos, Families, and..."
+          "s": "manana"
         },
         {
-          "s": "peyote",
-          "note": "In , there are unique modified topless Peyotes belonging to the Los Santos Vagos, Families, and Ballas gangs."
+          "s": "peyote"
         },
         {
-          "s": "vigero",
-          "note": "It spawns on Los Santos Vagos territories in Rancho."
-        }
-      ],
-      "vehiclesSeen": [
-        {
-          "s": "bison",
-          "note": "Repossession only"
+          "s": "vigero"
         },
-        {
-          "s": "penumbra",
-          "note": "Repossession only"
-        },
-        {
-          "s": "buccaneer2",
-          "note": "Finale"
-        },
-        {
-          "s": "chino2",
-          "note": "Finale"
-        },
-        {
-          "s": "peyote3",
-          "note": "Short Trip - Fire It Up"
-        },
-        {
-          "s": "tornado5",
-          "note": "Short Trip - Fire It Up"
-        }
-      ],
-      "vehiclesOnline": [
         {
           "s": "barrage",
           "note": "GTA Online"
         },
         {
           "s": "buccaneer",
-          "note": "Custom (GTA Online)"
+          "note": "GTA Online"
         },
         {
           "s": "halftrack",
@@ -419,7 +374,7 @@
         },
         {
           "s": "tornado",
-          "note": "Custom (GTA Online)"
+          "note": "GTA Online"
         },
         {
           "s": "sabregt2",
@@ -490,10 +445,6 @@
           "note": "GTA Online"
         },
         {
-          "s": "dinghy",
-          "note": "Nervous Ron & GTA Online"
-        },
-        {
           "s": "tropic",
           "note": "GTA Online"
         },
@@ -504,6 +455,36 @@
         {
           "s": "primo2",
           "note": "GTA Online"
+        }
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "bison",
+          "note": "Repossession only"
+        },
+        {
+          "s": "penumbra",
+          "note": "Repossession only"
+        },
+        {
+          "s": "buccaneer2",
+          "note": "Finale"
+        },
+        {
+          "s": "chino2",
+          "note": "Finale"
+        },
+        {
+          "s": "peyote3",
+          "note": "Short Trip - Fire It Up"
+        },
+        {
+          "s": "tornado5",
+          "note": "Short Trip - Fire It Up"
+        },
+        {
+          "s": "dinghy",
+          "note": "Nervous Ron & GTA Online"
         }
       ]
     },
@@ -573,26 +554,22 @@
           "s": "peyote"
         },
         {
-          "s": "manana",
-          "note": "In GTA Online, a variant used by the Marabunta Grande appears during Last Play - Bad Companies."
+          "s": "manana"
         },
         {
-          "s": "rebel2",
-          "note": "Used by rival members of the Varrios Los Aztecas or Marabunta Grande during Trevor's Arms Trafficking Ground missions."
+          "s": "rebel2"
         },
         {
           "s": "emperor"
         },
         {
-          "s": "virgo2",
-          "note": "Glass Heroes Survival  Used by attacking Marabunta Grande gangsters."
+          "s": "virgo2"
         },
         {
           "s": "moonbeam2"
         },
         {
-          "s": "sabregt2",
-          "note": "Glass Heroes Survival  Used by attacking Marabunta Grande members."
+          "s": "sabregt2"
         },
         {
           "s": "faction3"
@@ -629,12 +606,10 @@
         {
           "s": "technical3",
           "note": "Last Play - Bad Companies"
-        }
-      ],
-      "vehiclesOnline": [
+        },
         {
           "s": "tornado",
-          "note": "cabrio (GTA Online, Business Supplies Steal Mission: Raid Nasty People only)"
+          "note": "GTA Online, Business Supplies Steal Mission: Raid Nasty People only"
         }
       ]
     },
@@ -711,8 +686,7 @@
           "s": "picador"
         },
         {
-          "s": "rebel2",
-          "note": "Used by rival members of the Varrios Los Aztecas or Marabunta Grande during Trevor's Arms Trafficking Ground missions."
+          "s": "rebel2"
         },
         {
           "s": "sadler"
@@ -725,15 +699,7 @@
         },
         {
           "s": "cuban800"
-        }
-      ],
-      "vehiclesSeen": [
-        {
-          "s": "innovation",
-          "note": "Business Supplies Steal Mission: Raid Nasty People only; don't drive"
-        }
-      ],
-      "vehiclesOnline": [
+        },
         {
           "s": "kuruma",
           "note": "GTA Online only"
@@ -769,6 +735,12 @@
         {
           "s": "streamer216",
           "note": "GTA Online only"
+        }
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "innovation",
+          "note": "Business Supplies Steal Mission: Raid Nasty People only; don't drive"
         }
       ]
     },
@@ -823,12 +795,10 @@
       "category": "clubs",
       "vehiclesOfficial": [
         {
-          "s": "hexer",
-          "note": "Parked at The Lost MC hideout at Stab City, Blaine County."
+          "s": "hexer"
         },
         {
-          "s": "diablous",
-          "note": "Can be found parked on the west side of the Lost MC Clubhouse, in the alleyway."
+          "s": "diablous"
         },
         {
           "s": "innovation"
@@ -840,8 +810,7 @@
           "s": "dloader"
         },
         {
-          "s": "gburrito",
-          "note": "The Gang Burrito is now used by The Lost MC, instead of the Angels of Death."
+          "s": "gburrito"
         },
         {
           "s": "maverick"
@@ -850,31 +819,14 @@
           "s": "lectro"
         },
         {
-          "s": "sovereign",
-          "note": "Can occasionally be seen driven by pedestrians (often The Lost MC) on the Senora Freeway."
+          "s": "sovereign"
         },
         {
           "s": "ratloader2"
-        }
-      ],
-      "vehiclesSeen": [
-        {
-          "s": "bagger",
-          "note": "only in The Underbelly Of Paradise"
         },
-        {
-          "s": "journey",
-          "note": "Business Supplies Steal Mission: Disrupt Operations only; parked only"
-        },
-        {
-          "s": "gburrito2",
-          "note": "Stab City Survival"
-        }
-      ],
-      "vehiclesOnline": [
         {
           "s": "slamvan",
-          "note": "TLAD & GTA Online"
+          "note": "GTA Online"
         },
         {
           "s": "frogger",
@@ -891,6 +843,20 @@
         {
           "s": "regina",
           "note": "GTA Online"
+        }
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "bagger",
+          "note": "only in The Underbelly Of Paradise"
+        },
+        {
+          "s": "journey",
+          "note": "Business Supplies Steal Mission: Disrupt Operations only; parked only"
+        },
+        {
+          "s": "gburrito2",
+          "note": "Stab City Survival"
         }
       ]
     },
@@ -952,8 +918,7 @@
       "category": "cartels",
       "vehiclesOfficial": [
         {
-          "s": "fugitive",
-          "note": "The car is often used by gangs such as The Professionals, Los Santos Triads and less commonly Kkangpae."
+          "s": "fugitive"
         },
         {
           "s": "dubsta"
@@ -977,28 +942,14 @@
           "s": "washington"
         },
         {
-          "s": "cavalcade3",
-          "note": "Compound Interest  Used by the Los Santos Triads."
+          "s": "cavalcade3"
         },
         {
-          "s": "tailgater2",
-          "note": "Compound Interest  Used by the Los Santos Triads."
+          "s": "tailgater2"
         },
         {
           "s": "vamos"
-        }
-      ],
-      "vehiclesSeen": [
-        {
-          "s": "pony",
-          "note": "Truck Hustle"
         },
-        {
-          "s": "pony2",
-          "note": "Truck Hustle"
-        }
-      ],
-      "vehiclesOnline": [
         {
           "s": "hakuchou",
           "note": "GTA Online"
@@ -1018,10 +969,20 @@
         {
           "s": "dinghy",
           "note": "GTA Online"
+        }
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "pony",
+          "note": "Truck Hustle"
+        },
+        {
+          "s": "pony2",
+          "note": "Truck Hustle"
         },
         {
           "s": "bati",
-          "note": "GTA Online; Business Raid: Fake Cash in Trouble only"
+          "note": "GTA Online, Business Raid: Fake Cash in Trouble only"
         }
       ]
     },
@@ -1083,35 +1044,20 @@
           "s": "dubsta"
         },
         {
-          "s": "fugitive",
-          "note": "The car is often used by gangs such as The Professionals, Los Santos Triads and less commonly Kkangpae."
+          "s": "fugitive"
         },
         {
           "s": "granger"
         },
         {
-          "s": "comet2",
-          "note": "Casino Work: When the Chips are Down  If the enemies are Kkangpae, their blue modified Comet will be parked outside..."
+          "s": "comet2"
         },
         {
           "s": "cavalcade"
         },
         {
-          "s": "feltzer2",
-          "note": "Property Management  Two black Feltzers will spawn during a Kkangpae gang attack on a player owned property."
-        }
-      ],
-      "vehiclesSeen": [
-        {
-          "s": "mule",
-          "note": "Nightclub Management: Recover supplies only; not driven"
+          "s": "feltzer2"
         },
-        {
-          "s": "flashgt",
-          "note": "Vespucci Canals Survival"
-        }
-      ],
-      "vehiclesOnline": [
         {
           "s": "baller",
           "note": "GTA Online"
@@ -1196,6 +1142,16 @@
           "s": "frogger",
           "note": "GTA Online"
         }
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "mule",
+          "note": "Nightclub Management: Recover supplies only; not driven"
+        },
+        {
+          "s": "flashgt",
+          "note": "Vespucci Canals Survival"
+        }
       ]
     },
     {
@@ -1266,10 +1222,7 @@
         },
         {
           "s": "cavalcade"
-        }
-      ],
-      "vehiclesSeen": [],
-      "vehiclesOnline": [
+        },
         {
           "s": "buccaneer2",
           "note": "GTA Online"
@@ -1318,7 +1271,8 @@
           "s": "technical3",
           "note": "GTA Online"
         }
-      ]
+      ],
+      "vehiclesSeen": []
     },
     {
       "slug": "armenian-mob",
@@ -1380,8 +1334,7 @@
           "s": "buccaneer"
         },
         {
-          "s": "schafter3",
-          "note": "Heist Prep: Cutting Torch  Used by the Armenian Mob."
+          "s": "schafter3"
         },
         {
           "s": "suntrap"
@@ -1422,8 +1375,7 @@
           "s": "bati",
           "note": "Business Raid: Stolen Crystals only"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "oneil-brothers",
@@ -1497,8 +1449,7 @@
           "s": "frogger"
         }
       ],
-      "vehiclesSeen": [],
-      "vehiclesOnline": []
+      "vehiclesSeen": []
     },
     {
       "slug": "altruists",
@@ -1559,8 +1510,7 @@
           "s": "rebel"
         },
         {
-          "s": "technical3",
-          "note": "Security Contract: Rescue Operation (Trendy Millionaire scenario) – Used by the Altruists."
+          "s": "technical3"
         },
         {
           "s": "maverick"
@@ -1569,8 +1519,7 @@
           "s": "valkyrie2"
         }
       ],
-      "vehiclesSeen": [],
-      "vehiclesOnline": []
+      "vehiclesSeen": []
     },
     {
       "slug": "the-professionals",
@@ -1623,8 +1572,7 @@
       "category": "cartels",
       "vehiclesOfficial": [
         {
-          "s": "fugitive",
-          "note": "The car is often used by gangs such as The Professionals, Los Santos Triads and less commonly Kkangpae."
+          "s": "fugitive"
         },
         {
           "s": "granger"
@@ -1642,8 +1590,7 @@
           "s": "speedo"
         },
         {
-          "s": "technical3",
-          "note": "Heist Prep: Longfin  Seen near the location of the Phantom Wedge with its gun manned by a member of The Professionals."
+          "s": "technical3"
         },
         {
           "s": "maverick"
@@ -1664,8 +1611,7 @@
           "s": "dune3"
         },
         {
-          "s": "phantom2",
-          "note": "Heist Prep: Longfin  One is provided during this mission, being parked at a random location which is guarded by The..."
+          "s": "phantom2"
         },
         {
           "s": "conada2"
@@ -1683,8 +1629,7 @@
           "s": "sugoi"
         },
         {
-          "s": "asterope2",
-          "note": "Current Liabilities  Used by The Professionals."
+          "s": "asterope2"
         },
         {
           "s": "landstalker2"
@@ -1695,8 +1640,7 @@
           "s": "kamacho",
           "note": "Casino Story Missions"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "merryweather",
@@ -2035,8 +1979,7 @@
           "s": "boxville3",
           "note": "Humane Labs and Research Boxville, listed on the group page"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "securoserv",
@@ -2347,8 +2290,7 @@
           "s": "polmav",
           "note": "Police Maverick: used in some missions, NOOSE TRU in normal gameplay"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "lssd",
@@ -2424,8 +2366,7 @@
           "s": "polmav",
           "note": "Parked at Davis station and used in The Paleto Score"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "sahp",
@@ -2475,8 +2416,7 @@
           "s": "policet",
           "note": "Random Event: Police Rescue"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "fib",
@@ -2543,8 +2483,7 @@
           "s": "buzzard",
           "note": "Listed in the wiki category of vehicles used by the FIB"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "iaa",
@@ -2685,8 +2624,7 @@
           "s": "pbus",
           "note": "Police Prison Bus, NOOSE livery"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "park-rangers",
@@ -2728,8 +2666,7 @@
           "note": "Park Ranger"
         }
       ],
-      "vehiclesSeen": [],
-      "vehiclesOnline": []
+      "vehiclesSeen": []
     },
     {
       "slug": "saspa",
@@ -2778,8 +2715,7 @@
           "note": "Police Prison Bus, the prison service main vehicle"
         }
       ],
-      "vehiclesSeen": [],
-      "vehiclesOnline": []
+      "vehiclesSeen": []
     },
     {
       "slug": "coast-guard",
@@ -2823,8 +2759,7 @@
           "s": "tula",
           "note": "Livery only (wiki group page)"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "lsfd",
@@ -2925,8 +2860,7 @@
           "s": "frogger",
           "note": "Frogger in Dew Yellow with lifeguard markings over Vespucci Beach"
         }
-      ],
-      "vehiclesOnline": []
+      ]
     },
     {
       "slug": "ems",
@@ -3228,8 +3162,7 @@
           "note": "Bobcat Security Stockade (GTA Online, Safeguard Deliveries)"
         }
       ],
-      "vehiclesSeen": [],
-      "vehiclesOnline": []
+      "vehiclesSeen": []
     }
   ],
   "lawEnforcementOther": [
