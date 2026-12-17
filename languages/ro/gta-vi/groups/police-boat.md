@@ -1,7 +1,7 @@
 ---
 title: "Police boat and helicopter"
 parent: "Facțiuni"
-grand_parent: "Grupuri, servicii și meserii"
+grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/police-boat.html"
 lang: "ro"

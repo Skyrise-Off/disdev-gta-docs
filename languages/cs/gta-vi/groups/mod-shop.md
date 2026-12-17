@@ -1,7 +1,7 @@
 ---
 title: "Mechanic at Rideout Customs"
 parent: "Povolání"
-grand_parent: "Skupiny, služby a povolání"
+grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/mod-shop.html"
 lang: "cs"

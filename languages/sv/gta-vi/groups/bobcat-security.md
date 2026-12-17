@@ -1,0 +1,30 @@
+---
+title: "Bobcat Security"
+parent: "Fraktioner"
+grand_parent: "Gäng, fraktioner och yrken"
+nav_exclude: true
+permalink: "/sv/gta-vi/groups/bobcat-security.html"
+lang: "sv"
+generated: true
+nav_url: "/sv/gta-vi/groups/factions.html"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Bobcat Security
+
+Security-camera brand logo seen across the state; no vehicles or role documented.
+
+<dl class="dd-facts">
+<div><dt>Typ av källa</dt><dd><span class="vval">Private security</span></dd></div>
+<div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">statewide</span></dd></div>
+</dl>
+
+## Källor
+
+- <a href="https://gta.wiki/w/Bobcat_Security" target="_blank" rel="noopener">GTA Wiki: Bobcat Security</a>
+
+Hämtad 2026-12-16.
+
+<small>Tekniska beskrivningar är på engelska.</small>

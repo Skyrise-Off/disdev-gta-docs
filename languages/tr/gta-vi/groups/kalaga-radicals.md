@@ -1,7 +1,7 @@
 ---
 title: "Backwoods of Mount Kalaga"
 parent: "Çeteler"
-grand_parent: "Gruplar, hizmetler ve meslekler"
+grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/kalaga-radicals.html"
 lang: "tr"

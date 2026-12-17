@@ -1,7 +1,7 @@
 ---
 title: "News helicopter"
 parent: "Fraktionen"
-grand_parent: "Gruppen, Dienste und Berufe"
+grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/news-helicopter.html"
 lang: "de"

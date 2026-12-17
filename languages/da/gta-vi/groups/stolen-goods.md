@@ -1,7 +1,7 @@
 ---
 title: "Stolen goods and fencing"
 parent: "Erhverv"
-grand_parent: "Grupper, tjenester og erhverv"
+grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/stolen-goods.html"
 lang: "da"

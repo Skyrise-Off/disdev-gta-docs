@@ -7,7 +7,7 @@ has_toc: false
 permalink: "/pt-br/gta-v/groups/factions/police-and-sheriff.html"
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-v/groups/factions.html"
+nav_url: "/pt-br/gta-vi/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

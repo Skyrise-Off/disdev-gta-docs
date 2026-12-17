@@ -7,7 +7,7 @@ nav_exclude: true
 permalink: "/it/gta-v/groups/saspa.html"
 lang: "it"
 generated: true
-nav_url: "/it/gta-v/groups/factions.html"
+nav_url: "/it/gta-vi/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

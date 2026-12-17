@@ -1,7 +1,7 @@
 ---
 title: "The drug runners of the Keys"
 parent: "Gäng"
-grand_parent: "Grupper, tjänster och yrken"
+grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/keys-drug-runners.html"
 lang: "sv"

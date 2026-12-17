@@ -1,7 +1,7 @@
 ---
 title: "Shakedowns"
 parent: "Meslekler"
-grand_parent: "Gruplar, hizmetler ve meslekler"
+grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/shakedowns.html"
 lang: "tr"

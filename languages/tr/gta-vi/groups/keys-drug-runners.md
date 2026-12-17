@@ -1,7 +1,7 @@
 ---
 title: "The drug runners of the Keys"
 parent: "Çeteler"
-grand_parent: "Gruplar, hizmetler ve meslekler"
+grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/keys-drug-runners.html"
 lang: "tr"

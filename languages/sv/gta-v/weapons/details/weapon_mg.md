@@ -7,7 +7,7 @@ search_exclude: true
 permalink: "/sv/gta-v/weapons/details/weapon_mg.html"
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-v/weapons/machine-guns.html"
+nav_url: "/sv/gta-vi/weapons/machine-guns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -1,7 +1,7 @@
 ---
 title: "Bank robbers"
 parent: "Gangs"
-grand_parent: "Gruppen, Dienste und Berufe"
+grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/bank-robbers.html"
 lang: "de"

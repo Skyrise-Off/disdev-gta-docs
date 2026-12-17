@@ -7,7 +7,7 @@ has_toc: false
 permalink: "/nl/gta-v/groups/factions/armed-forces.html"
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-v/groups/factions.html"
+nav_url: "/nl/gta-vi/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

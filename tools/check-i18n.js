@@ -14,7 +14,7 @@ const load = f => require(path.join(I18N, f));
 const tables = {};
 for (const lang of LANGS) tables[`${lang}.js`] = { [lang]: load(`${lang}.js`) };
 const merged = (name, obj) => { tables[name] = obj; };
-for (const f of ['cards', 'sections', 'pages', 'gta-vi', 'fivem', 'fivem-tutorials', 'place-ui', 'place-browse', 'guide-ipl', 'about', 'gta-vi-classes', 'orgs', 'orgs-sub']) merged(`${f}.js`, load(`${f}.js`));
+for (const f of ['cards', 'sections', 'pages', 'gta-vi', 'fivem', 'fivem-tutorials', 'place-ui', 'place-browse', 'guide-ipl', 'about', 'gta-vi-classes', 'orgs', 'orgs-sub', 'gta-vi-story']) merged(`${f}.js`, load(`${f}.js`));
 const groups = load('groups.js');
 merged('groups.js (companies)', groups.companies); merged('groups.js (brands)', groups.brands);
 merged('heists/*.json', Object.fromEntries(LANGS.map(l => [l, JSON.parse(fs.readFileSync(path.join(I18N, 'heists', `${l}.json`), 'utf8'))])));

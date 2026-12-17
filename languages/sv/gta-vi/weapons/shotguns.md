@@ -1,0 +1,37 @@
+---
+title: "Hagelgevär"
+parent: "Vapen"
+grand_parent: "GTA VI"
+nav_order: 4
+has_toc: false
+permalink: "/sv/gta-vi/weapons/shotguns.html"
+lang: "sv"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Hagelgevär
+
+| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
+|---|---|---|---|
+| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | En källa |
+| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | En källa |
+| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | En källa |
+| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | En källa |
+| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | En källa |
+| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, efter upplåsning | En källa |
+| **Girardi AZ1200** | Girardi | Ammu-Nation, efter upplåsning | En källa |
+| **Girardi Verro** | Girardi | Ammu-Nation, efter upplåsning | En källa |
+| **Girardi Super400** | Girardi | Ammu-Nation | En källa |
+| **Kozlov KVGA-12** | Kozlov | Endast utökad Ammu-Nation | En källa |
+| **Goodwin Comshot 12** | Goodwin | Endast utökad Ammu-Nation | En källa |
+
+## Källor
+
+- <a href="https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/" target="_blank" rel="noopener">KeenGamer, GTA 6 all weapons list and how to get them (published 27 Nov 2026)</a>
+- <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
+
+Hämtad 2026-12-17.
+
+<small>Tekniska beskrivningar är på engelska.</small>

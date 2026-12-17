@@ -1,7 +1,7 @@
 ---
 title: "News helicopter"
 parent: "Fraktioner"
-grand_parent: "Grupper, tjänster och yrken"
+grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/news-helicopter.html"
 lang: "sv"

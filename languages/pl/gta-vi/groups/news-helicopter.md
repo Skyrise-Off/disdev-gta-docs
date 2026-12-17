@@ -1,7 +1,7 @@
 ---
 title: "News helicopter"
 parent: "Frakcje"
-grand_parent: "Grupy, służby i zawody"
+grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/news-helicopter.html"
 lang: "pl"

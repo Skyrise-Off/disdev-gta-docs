@@ -1,7 +1,7 @@
 ---
 title: "Shakedowns"
 parent: "Meserii"
-grand_parent: "Grupuri, servicii și meserii"
+grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/shakedowns.html"
 lang: "ro"

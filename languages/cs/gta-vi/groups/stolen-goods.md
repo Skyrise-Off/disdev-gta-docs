@@ -1,7 +1,7 @@
 ---
 title: "Stolen goods and fencing"
 parent: "Povolání"
-grand_parent: "Skupiny, služby a povolání"
+grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/stolen-goods.html"
 lang: "cs"

@@ -7,7 +7,7 @@ has_toc: false
 permalink: "/hu/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-v/groups/jobs.html"
+nav_url: "/hu/gta-vi/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

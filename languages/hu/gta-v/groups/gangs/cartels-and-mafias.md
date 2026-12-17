@@ -7,7 +7,7 @@ has_toc: false
 permalink: "/hu/gta-v/groups/gangs/cartels-and-mafias.html"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-v/groups/gangs.html"
+nav_url: "/hu/gta-vi/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

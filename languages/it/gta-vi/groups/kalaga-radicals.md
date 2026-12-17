@@ -1,7 +1,7 @@
 ---
 title: "Backwoods of Mount Kalaga"
 parent: "Gang"
-grand_parent: "Gruppi, servizi e mestieri"
+grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/kalaga-radicals.html"
 lang: "it"

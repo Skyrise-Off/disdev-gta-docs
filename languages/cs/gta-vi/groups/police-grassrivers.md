@@ -1,7 +1,7 @@
 ---
 title: "Police chase in the Grassrivers"
 parent: "Frakce"
-grand_parent: "Skupiny, služby a povolání"
+grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/police-grassrivers.html"
 lang: "cs"

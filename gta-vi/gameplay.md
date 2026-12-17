@@ -1,7 +1,7 @@
 ---
 title: "Gameplay"
 parent: "GTA VI"
-nav_order: 6
+nav_order: 8
 icon: "device-gamepad-2"
 lang: "en"
 generated: true

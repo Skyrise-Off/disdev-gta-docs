@@ -7,7 +7,7 @@ search_exclude: true
 permalink: "/pt-br/gta-v/weapons/details/weapon_advancedrifle.html"
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-v/weapons/assault-rifles.html"
+nav_url: "/pt-br/gta-vi/weapons/assault-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

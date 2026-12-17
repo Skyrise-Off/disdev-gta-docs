@@ -7,7 +7,7 @@ nav_exclude: true
 permalink: "/ro/gta-v/groups/merryweather.html"
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-v/groups/factions.html"
+nav_url: "/ro/gta-vi/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

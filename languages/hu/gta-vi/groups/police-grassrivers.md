@@ -1,7 +1,7 @@
 ---
 title: "Police chase in the Grassrivers"
 parent: "Frakciók"
-grand_parent: "Csoportok, szolgálatok és foglalkozások"
+grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/police-grassrivers.html"
 lang: "hu"

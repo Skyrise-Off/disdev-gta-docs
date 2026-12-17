@@ -1,7 +1,7 @@
 ---
 title: "The biker gang of Ambrosia"
 parent: "Bendes"
-grand_parent: "Groepen, diensten en beroepen"
+grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/ambrosia-bikers.html"
 lang: "nl"

@@ -1,7 +1,7 @@
 ---
 title: "Stolen goods and fencing"
 parent: "Foglalkozások"
-grand_parent: "Csoportok, szolgálatok és foglalkozások"
+grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/stolen-goods.html"
 lang: "hu"

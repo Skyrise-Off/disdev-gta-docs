@@ -1,7 +1,7 @@
 ---
 title: "Strip club and dancers"
 parent: "Foglalkozások"
-grand_parent: "Csoportok, szolgálatok és foglalkozások"
+grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/club-dancers.html"
 lang: "hu"

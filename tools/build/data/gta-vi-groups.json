@@ -20,20 +20,6 @@
           "confidence": "official"
         },
         {
-          "id": "ptt-youngins",
-          "name": "PTT Youngin$",
-          "kind": "edition bonus",
-          "text": "An item of the pre-order editions, the PTT Youngin$ Illegal Goods Store, lets the player raid the compound of what Rockstar calls one of the loudest and most socially active gangs of Southside Vice City. The store is named after the gang.",
-          "place": "Southside Vice City",
-          "sources": [
-            {
-              "label": "Rockstar: editions",
-              "url": "https://www.rockstargames.com/VI/editions"
-            }
-          ],
-          "confidence": "official"
-        },
-        {
           "id": "keys-drug-runners",
           "name": "The drug runners of the Keys",
           "kind": "character biographies",
@@ -84,6 +70,341 @@
             }
           ],
           "confidence": "official"
+        },
+        {
+          "id": "kingfishers",
+          "name": "Kingfishers",
+          "kind": "Gang",
+          "text": "Gang of the Grassrivers swamp that moves drugs and contraband from the coast and runs a black market in exotic animals. Rivals of Brian Heder's crew. Rivals: Brian Heder, Jason Duval, Donnie Carter. Allies: Arnold. Seen in: Gone Fishing, Gear Up, Clean Up After Donnie, Swamped.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Kingfishers",
+              "url": "https://gta.wiki/w/Kingfishers"
+            },
+            {
+              "label": "allthings.how: GTA 6 gangs list (3 operations, Grassrivers)",
+              "url": "https://allthings.how/?p=373856"
+            }
+          ],
+          "confidence": "confirmed",
+          "place": "Grassrivers, Mariana County",
+          "spoiler": true
+        },
+        {
+          "id": "kolt-and-associates",
+          "name": "Kolt & Associates",
+          "kind": "Gang",
+          "text": "Family-run crime group based in Port Gellhorn that deals in painkillers cut with other substances. Five raidable hideouts. Rivals: Dunk Porter, Vicki. Seen in: Girls' Trip, Slam Dunk, random event One for the Road.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Kolt & Associates",
+              "url": "https://gta.wiki/w/Kolt_%26_Associates"
+            },
+            {
+              "label": "allthings.how: GTA 6 gangs list (5 operations, same five sites)",
+              "url": "https://allthings.how/?p=373856"
+            }
+          ],
+          "confidence": "confirmed",
+          "place": "Port Gellhorn, Kelly County",
+          "spoiler": true,
+          "characters": [
+            "Booker",
+            "Declan"
+          ]
+        },
+        {
+          "id": "marabunta-grande-m7",
+          "name": "Marabunta Grande (M7)",
+          "kind": "Gang",
+          "text": "Salvadoran street gang in Hamlet, led by Terro, known for violence, extortion and meth. It sells crystal meth for Final Chapter MC. Its colour is blue. Rivals: Mia Caminos, Lucia Caminos, Viper (internal coup). Allies: Final Chapter MC (above them in the chain). Seen in: Mami Knows Best, South Leonida Real Estate, Protective Custody (appearance).",
+          "sources": [
+            {
+              "label": "GTA Wiki: Marabunta Grande (GTA VI section)",
+              "url": "https://gta.wiki/w/Marabunta_Grande"
+            },
+            {
+              "label": "allthings.how: GTA 6 gangs list (M7, Hamlet, 2 operations)",
+              "url": "https://allthings.how/?p=373856"
+            }
+          ],
+          "confidence": "confirmed",
+          "place": "Hamlet, Vice-Dale County, Cicada Avenue, Bush Court",
+          "spoiler": true,
+          "characters": [
+            "Bones"
+          ]
+        },
+        {
+          "id": "final-chapter-mc",
+          "name": "Final Chapter MC",
+          "kind": "Motorcycle club",
+          "text": "Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the local police. Rivals: Donnie Carter, Billy's Thrillbillies. Allies: Ambrosia Police Department. Seen in: Clear Skies, Hometown Heroes, Strangers & Freaks.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Final Chapter MC",
+              "url": "https://gta.wiki/w/Final_Chapter_MC"
+            },
+            {
+              "label": "allthings.how: GTA 6 gangs list (Ambrosia, 4 operations)",
+              "url": "https://allthings.how/?p=373856"
+            }
+          ],
+          "confidence": "confirmed",
+          "place": "Ambrosia, Kelly County, Lummox County"
+        },
+        {
+          "id": "ptt-youngin",
+          "name": "PTT Youngin$",
+          "kind": "Gang",
+          "text": "Young Southside Vice City crew known for viral videos and reckless violence. Its compound can be raided through the Illegal Goods Store bonus.",
+          "sources": [
+            {
+              "label": "Rockstar: editions (as cited on the existing site page; not re-read)",
+              "url": "https://www.rockstargames.com/VI/editions"
+            },
+            {
+              "label": "GTA Wiki: PTT Youngin$",
+              "url": "https://gta.wiki/w/PTT_Youngin$"
+            },
+            {
+              "label": "allthings.how: GTA 6 gangs list (Southside, 2 operations)",
+              "url": "https://allthings.how/?p=373856"
+            }
+          ],
+          "confidence": "official",
+          "place": "Southside, Vice City"
+        },
+        {
+          "id": "criminals-independents",
+          "name": "Independent criminals (catch-all)",
+          "kind": "Gang group",
+          "text": "Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang.",
+          "sources": [
+            {
+              "label": "allthings.how: GTA 6 gangs list",
+              "url": "https://allthings.how/?p=373856"
+            }
+          ],
+          "confidence": "single",
+          "place": "Leonida (statewide)"
+        },
+        {
+          "id": "cash-city",
+          "name": "Cash City",
+          "kind": "Gang",
+          "text": "Gang of Vice-Dale County hired as protection by the rapper DWNPLY. Rivals: Real Dimez, Dre'Quan Priest, Jason Duval, Lucia Caminos. Allies: DWNPLY. Seen in: Tits, Ass, Drug Money, Vice City, Baby.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Cash City",
+              "url": "https://gta.wiki/w/Cash_City"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice-Dale County",
+          "spoiler": true,
+          "characters": [
+            "Bush",
+            "Trigger"
+          ]
+        },
+        {
+          "id": "albanian-mob",
+          "name": "Albanian Mob",
+          "kind": "Crime syndicate",
+          "text": "Balkan crime syndicate (Albanian, Serbian, Greek, Turkish) that ships Leonida cocaine to Europe. Niko Bellic works for it in this game. Rivals: Olaf Jensen. Allies: Giorgio Gallo, Rocco (dog). Seen in: Taking Liberties, Operation Savage Glory, Paradise Lost.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Albanian Mob (GTA VI)",
+              "url": "https://gta.wiki/w/Albanian_Mob_(GTA_VI)"
+            }
+          ],
+          "confidence": "single",
+          "place": "Europe, Leonida (cocaine source)",
+          "spoiler": true,
+          "characters": [
+            "Niko Bellic",
+            "Dardan",
+            "Burim",
+            "Alexis"
+          ]
+        },
+        {
+          "id": "leonida-russian-mafia",
+          "name": "Leonida Russian Mafia",
+          "kind": "Gang",
+          "text": "Counterfeit ring selling fake watches around Vice Beach. Rivals: Dre'Quan Priest. Seen in: Watch It.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Leonida Russian Mafia",
+              "url": "https://gta.wiki/w/Leonida_Russian_Mafia"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice Beach, Ocean Beach",
+          "spoiler": true,
+          "characters": [
+            "Crowex Dealer"
+          ]
+        },
+        {
+          "id": "gonzales-criminal-ring",
+          "name": "Gonzales Criminal Ring",
+          "kind": "Crime syndicate",
+          "text": "Defunct ring known only through the Vice Squad's old operations (Circuit Box, Blizzard); it worked from a hotel in Ocean Beach. Rivals: VCPD Vice Squad. Seen in: backstory only, not playable.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Gonzales Criminal Ring",
+              "url": "https://gta.wiki/w/Gonzales_Criminal_Ring"
+            }
+          ],
+          "confidence": "single",
+          "place": "Ocean Beach (formerly)",
+          "spoiler": true
+        },
+        {
+          "id": "cellerica",
+          "name": "Cellerica",
+          "kind": "Cult mlm",
+          "text": "Female-centred multi-level marketing group that looks like a wellness brand and sells Manifesticks vapes laced with crack. Pastel green identity; a $5,000 entry fee paid through BuckMe. Rivals: Lucia Caminos. Seen in: Climbing the Cellerichain, Pay the Cellerica Fee, Peach!, Read the Label, Puff Puff Pass.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Cellerica",
+              "url": "https://gta.wiki/w/Cellerica"
+            }
+          ],
+          "confidence": "single",
+          "place": "Belville, Leonard County (Cellerica Campus)",
+          "spoiler": true,
+          "characters": [
+            "Andy Lee-Scott",
+            "Felix the Ten"
+          ]
+        },
+        {
+          "id": "chelonia",
+          "name": "Chelonia",
+          "kind": "Cult",
+          "text": "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Chelonia",
+              "url": "https://gta.wiki/w/Chelonia"
+            }
+          ],
+          "confidence": "single"
+        },
+        {
+          "id": "raul-bautistas-crew",
+          "name": "Raul Bautista's heist crew",
+          "kind": "Crew",
+          "text": "Bank-robbery crew run from the Stockyard area: a hacker, a communications and disguise specialist, a pilot contact and a recruited security expert. Rivals: Kordell Grant's crew, Guardia Brothers, La Polilla Negra, Aldo Mendez. Allies: Brian Heder, Abraham Gonzalez. Seen in: Credit Check, Sinfrontera National Bank, Security Expert, The Missing Link, The Cartel Heist, VCIA Takedown.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Raul Bautista",
+              "url": "https://gta.wiki/w/Raul_Bautista"
+            },
+            {
+              "label": "GTA Wiki: Andrea",
+              "url": "https://gta.wiki/w/Andrea"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice City (Stockyard), Leonard County (houseboat)",
+          "spoiler": true,
+          "characters": [
+            "Raul Bautista",
+            "Andrea",
+            "Karim",
+            "Felipe",
+            "Nicole Park"
+          ]
+        },
+        {
+          "id": "kordell-grants-crew",
+          "name": "Kordell Grant's crew",
+          "kind": "Crew",
+          "text": "Bodybuilder robbery crew based at Ajax Gym in Vice Beach; former partners of Raul Bautista. Rivals: Raul Bautista, Jason Duval, Lucia Caminos. Seen in: Heavy Lifting, Making Gainz, Blood Sweat and Gear, Power Play, Team Building, VCIA Takedown.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Kordell Grant",
+              "url": "https://gta.wiki/w/Kordell_Grant"
+            },
+            {
+              "label": "GTA Wiki: Francisco Delgado",
+              "url": "https://gta.wiki/w/Francisco_Delgado"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice Beach (Ajax Gym)",
+          "spoiler": true,
+          "characters": [
+            "Kordell Grant",
+            "Nate Bozer",
+            "Francisco Delgado",
+            "Raina Koleva",
+            "Omar Dawoud"
+          ]
+        },
+        {
+          "id": "brians-smuggling-crew",
+          "name": "Brian Heder's smuggling crew",
+          "kind": "Crew",
+          "text": "Old-school drug-running crew of the Keys that works out of Brian's Boat Works & Marina and flies and boats product with the help of Pilot Pete. Rivals: Kingfishers, IAA, Bureau of Liquor, Tobacco, and Firearms. Allies: Raul Bautista. Seen in: Gone Fishing, Hey Arnold!, Swamped, Don Gone, Meet the Heders, Company Property.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Brian Heder",
+              "url": "https://gta.wiki/w/Brian_Heder"
+            },
+            {
+              "label": "GTA Wiki: Brian's Boat Works & Marina",
+              "url": "https://gta.wiki/w/Brian's_Boat_Works_%26_Marina"
+            }
+          ],
+          "confidence": "confirmed",
+          "place": "Key Lento",
+          "spoiler": true,
+          "characters": [
+            "Brian Heder",
+            "Lori Heder",
+            "Cal Hampton",
+            "Donnie Carter",
+            "Jason Duval"
+          ]
+        },
+        {
+          "id": "giorgios-orca-team",
+          "name": "Giorgio Gallo's ORCA team",
+          "kind": "Crew",
+          "text": "Former Navy ORCA operators hired by Giorgio Gallo for a coastal drug operation. Rivals: National Coast Guard, NOOSE agents. Allies: Giorgio Gallo. Seen in: Doggie Bag, Operation Savage Glory.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Vinny Capsik",
+              "url": "https://gta.wiki/w/Vinny_Capsik"
+            }
+          ],
+          "confidence": "single",
+          "place": "Port Vice City, Mile Zero Air Station",
+          "spoiler": true,
+          "characters": [
+            "Vinny Capsik",
+            "Kevin Kueh",
+            "Liz Jackson"
+          ]
+        },
+        {
+          "id": "dodos-rising",
+          "name": "Dodos Rising",
+          "kind": "Activist group",
+          "text": "Animal-rights activist group (a parody) south of Vice City International Airport with its own mission chain. Seen in: Sisters of the Sea, Bring Out the Chimp, Twin Flames, Dodo, Rise!.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Dodos Rising",
+              "url": "https://gta.wiki/w/Dodos_Rising"
+            }
+          ],
+          "confidence": "single",
+          "place": "south of Vice City International Airport"
         }
       ]
     },
@@ -137,7 +458,7 @@
           "id": "jail",
           "name": "Jail and Leonida Penitentiary",
           "kind": "biography and screenshot",
-          "text": "Lucia was jailed in the Leonida Penitentiary. A screenshot shows two women in orange jumpsuits in handcuffs in a jail, with an officer standing nearby.",
+          "text": "Lucia was jailed in Leonida Penitentiary, according to her official biography. A screenshot shows two women in orange jumpsuits in handcuffs in a jail, with an officer standing nearby. The GTA Wiki (gta.wiki) places her in Hamlet Correctional Facility instead, run by the Leonida Department of Corrections, with Leonida State Prison in Gellhorn. The two sources differ and we have not reconciled them.",
           "place": "Leonida Penitentiary",
           "characters": [
             "Lucia"
@@ -146,22 +467,10 @@
             {
               "label": "Rockstar: Lucia",
               "url": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
-            }
-          ],
-          "confidence": "official"
-        },
-        {
-          "id": "coast-guard",
-          "name": "Coast Guard",
-          "kind": "character biography",
-          "text": "Cal Hampton spends his time at home listening to Coast Guard communications, which tells us the Coast Guard exists in the game world. Rockstar shows no Coast Guard vehicle or station yet.",
-          "characters": [
-            "Cal Hampton"
-          ],
-          "sources": [
+            },
             {
-              "label": "Rockstar: Cal",
-              "url": "https://www.rockstargames.com/VI/only-in-leonida/cal"
+              "label": "GTA Wiki: Leonida Department of Corrections",
+              "url": "https://gta.wiki/w/Leonida_Department_of_Corrections"
             }
           ],
           "confidence": "official"
@@ -195,6 +504,356 @@
             }
           ],
           "confidence": "official"
+        },
+        {
+          "id": "serious-crime-task-force",
+          "name": "Serious Crime Task Force (STF)",
+          "kind": "Police task force",
+          "text": "Division of the VCPD made of corrupt officers known for brutal raids in poor districts. Not the NOOSE Special Task Force. Livery: unmarked cars in random colours. Rivals: Jason Duval, Lucia Caminos, San4San. Allies: Camila Fuentes (Mendez's employer). Seen in: Just Like Paradise, Discharge Time, Bricked Up.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Serious Crime Task Force",
+              "url": "https://gta.wiki/w/Serious_Crime_Task_Force"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice City, Rockridge (Venture Apartments raid)",
+          "spoiler": true,
+          "characters": [
+            "Miguel Castro",
+            "Dillard"
+          ]
+        },
+        {
+          "id": "vice-dale-police-department",
+          "name": "Vice-Dale Police Department (VDPD)",
+          "kind": "County police",
+          "text": "County police of Vice-Dale County with a Tactical Response Unit (three stars), a Special Response Team for SWAT, and airport police. Livery: white and green; black ghost livery on the Landstalker XL. Seen in: The Cartel Heist (Forced Breakout).",
+          "sources": [
+            {
+              "label": "GTA Wiki: Vice-Dale Police Department",
+              "url": "https://gta.wiki/w/Vice-Dale_Police_Department"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice-Dale County, Vice City International Airport",
+          "spoiler": true
+        },
+        {
+          "id": "vice-beach-police-department",
+          "name": "Vice Beach Police Department (VBPD)",
+          "kind": "City police",
+          "text": "Police of Vice Beach with a station and parking garage in Ocean Beach. Chases the protagonists in the trailer and is on Dante Fresh's payroll. Livery: black and white. Rivals: Jason Duval, Dre'Quan Priest. Allies: Dante Fresh. Seen in: Fresh Evidence.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Vice Beach Police Department",
+              "url": "https://gta.wiki/w/Vice_Beach_Police_Department"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice Beach, Ocean Beach",
+          "spoiler": true
+        },
+        {
+          "id": "ambrosia-police-department",
+          "name": "Ambrosia Police Department (APD)",
+          "kind": "City police",
+          "text": "Police of Ambrosia described as corrupt: it ignores the Final Chapter MC's crimes. Shown behind Jason at a gas station in official art. Livery: white, black and yellow. Rivals: Billy's Thrillbillies. Allies: Final Chapter MC.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Ambrosia Police Department",
+              "url": "https://gta.wiki/w/Ambrosia_Police_Department"
+            },
+            {
+              "label": "GTA Wiki: Ambrosia County Sheriff",
+              "url": "https://gta.wiki/w/Ambrosia_County_Sheriff"
+            }
+          ],
+          "confidence": "single",
+          "place": "Ambrosia"
+        },
+        {
+          "id": "belville-police-department",
+          "name": "Belville Police Department (BPD)",
+          "kind": "City police",
+          "text": "Police of Belville, with cars provided by Cellerica. Mottos Manifesting Order & Peace and Protect Order Serve. Livery: green and white. Allies: Cellerica (sponsor).",
+          "sources": [
+            {
+              "label": "GTA Wiki: Belville Police Department",
+              "url": "https://gta.wiki/w/Belville_Police_Department"
+            }
+          ],
+          "confidence": "single",
+          "place": "Belville, Leonard County"
+        },
+        {
+          "id": "watson-bay-police-department",
+          "name": "Watson Bay Police Department (WBPD)",
+          "kind": "City police",
+          "text": "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Watson Bay Police Department",
+              "url": "https://gta.wiki/w/Watson_Bay_Police_Department"
+            }
+          ],
+          "confidence": "single",
+          "place": "Watson Bay, Mariana County"
+        },
+        {
+          "id": "leonard-county-sheriffs-office",
+          "name": "Leonard County Sheriff's Office (LCSO)",
+          "kind": "County sheriff",
+          "text": "Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes and Police Riots at four stars. Livery: green and white; SWAT Montagne dark blue and gold. Allies: VCPD (in one chase). Seen in: Discharge Time.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Leonard County Sheriff's Office",
+              "url": "https://gta.wiki/w/Leonard_County_Sheriff's_Office"
+            }
+          ],
+          "confidence": "single",
+          "place": "Leonard County",
+          "spoiler": true
+        },
+        {
+          "id": "lummox-county-sheriffs-office",
+          "name": "Lummox County Sheriff's Office (LSO)",
+          "kind": "County sheriff",
+          "text": "Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and gold, SHERIFF lettering; tactical units black and grey.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Lummox County Sheriff's Office",
+              "url": "https://gta.wiki/w/Lummox_County_Sheriff's_Office"
+            }
+          ],
+          "confidence": "single",
+          "place": "Lummox County",
+          "characters": [
+            "Daniel Corman",
+            "Chris Deponte"
+          ]
+        },
+        {
+          "id": "leonida-highway-patrol",
+          "name": "Leonida Highway Patrol (LHP)",
+          "kind": "State police",
+          "text": "Statewide highway police; station on US Route 628 in Lummox County. Livery: black and tan, black and gold plates. Allies: VCPD, VDPD. Seen in: The Cartel Heist (Forced Breakout).",
+          "sources": [
+            {
+              "label": "GTA Wiki: Leonida Highway Patrol",
+              "url": "https://gta.wiki/w/Leonida_Highway_Patrol"
+            }
+          ],
+          "confidence": "single",
+          "place": "statewide highways, Lummox County (station)",
+          "spoiler": true
+        },
+        {
+          "id": "national-coast-guard",
+          "name": "National Coast Guard (NCG)",
+          "kind": "Federal maritime",
+          "text": "Division of the National Office of Security Enforcement. Chases on the water at high wanted levels; stations at Vice Beach and the Leonida Keys; tactical teams at Mile Zero Air Station. Livery: white (Rhode with blue and orange stripe; Garda orange). Rivals: Giorgio Gallo's ORCA team. Seen in: Operation Savage Glory.",
+          "sources": [
+            {
+              "label": "GTA Wiki: National Coast Guard",
+              "url": "https://gta.wiki/w/National_Coast_Guard"
+            }
+          ],
+          "confidence": "single",
+          "place": "Mile Zero Air Station, Vice Beach Coast Guard Station, Leonida Keys Coast Guard Station",
+          "spoiler": true
+        },
+        {
+          "id": "tactical-response-unit-special-task-force",
+          "name": "Tactical Response Unit / Special Task Force",
+          "kind": "Federal tactical",
+          "text": "Federal armed-response unit under NOOSE. In this game it is called Special Task Force and responds from five stars in blue digital camouflage; six stars add APCs, Rhinos and Valkyries.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Tactical Response Unit",
+              "url": "https://gta.wiki/w/Tactical_Response_Unit"
+            }
+          ],
+          "confidence": "single",
+          "place": "Leonida"
+        },
+        {
+          "id": "bureau-of-liquor-tobacco-and-firearms",
+          "name": "Bureau of Liquor, Tobacco, and Firearms (BLTF / LTF)",
+          "kind": "Federal agency",
+          "text": "Federal agency for firearms, explosives and alcohol and tobacco trafficking, tied to the IAA. Black Police Montagnes. Livery: black. Rivals: Pilot Pete, Brian Heder's crew. Allies: International Affairs Agency. Seen in: Company Property.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Bureau of Liquor, Tobacco, and Firearms",
+              "url": "https://gta.wiki/w/Bureau_of_Liquor,_Tobacco,_and_Firearms"
+            }
+          ],
+          "confidence": "single",
+          "place": "federal",
+          "spoiler": true
+        },
+        {
+          "id": "federal-investigation-bureau",
+          "name": "Federal Investigation Bureau (FIB)",
+          "kind": "Federal agency",
+          "text": "Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing (mentioned).",
+          "sources": [
+            {
+              "label": "GTA Wiki: Federal Investigation Bureau",
+              "url": "https://gta.wiki/w/Federal_Investigation_Bureau"
+            }
+          ],
+          "confidence": "single",
+          "place": "federal (series-wide: Liberty City, Los Santos)"
+        },
+        {
+          "id": "international-affairs-agency",
+          "name": "International Affairs Agency (IAA)",
+          "kind": "Federal intelligence",
+          "text": "Covert intelligence agency, still active in 2026; Cal Hampton asks Jason about IAA links and Pilot Pete believes it is hunting him. Rivals: Pilot Pete. Allies: Bureau of Liquor, Tobacco, and Firearms. Seen in: Company Property.",
+          "sources": [
+            {
+              "label": "GTA Wiki: International Affairs Agency",
+              "url": "https://gta.wiki/w/International_Affairs_Agency"
+            }
+          ],
+          "confidence": "single",
+          "place": "federal",
+          "spoiler": true
+        },
+        {
+          "id": "drug-observation-agency",
+          "name": "Drug Observation Agency (DOA)",
+          "kind": "Federal agency",
+          "text": "Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Drug Observation Agency",
+              "url": "https://gta.wiki/w/Drug_Observation_Agency"
+            }
+          ],
+          "confidence": "single",
+          "place": "federal"
+        },
+        {
+          "id": "military",
+          "name": "Military (Mile Zero Air Station)",
+          "kind": "Armed forces",
+          "text": "Armed forces shown at Mile Zero Air Station (Goose Key); personnel wear Woodland MARPAT and olive clothing.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Military (HD Universe)",
+              "url": "https://gta.wiki/w/Military_(HD_Universe)"
+            }
+          ],
+          "confidence": "single",
+          "place": "Mile Zero Air Station, Goose Key, Mariana County"
+        },
+        {
+          "id": "leonida-department-of-corrections",
+          "name": "Leonida Department of Corrections (LDC)",
+          "kind": "Prison authority",
+          "text": "State prison authority, founded 1887. Runs Hamlet Correctional Facility and Leonida State Prison; employs social workers. Livery: all-white vans and minibus.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Leonida Department of Corrections",
+              "url": "https://gta.wiki/w/Leonida_Department_of_Corrections"
+            }
+          ],
+          "confidence": "confirmed",
+          "place": "Hamlet Correctional Facility (Vice-Dale County), Leonida State Prison (Gellhorn, Kelly County)",
+          "spoiler": true,
+          "characters": [
+            "CO Wilson"
+          ]
+        },
+        {
+          "id": "national-park-rangers",
+          "name": "National Park Rangers and Preservation Service",
+          "kind": "Park service",
+          "text": "Rangers keep the peace inside parks but do not chase wanted players and attacking them adds no stars. Stations at Moreau Pass State Park and Belpoint. Livery: green and white.",
+          "sources": [
+            {
+              "label": "GTA Wiki: National Park Rangers",
+              "url": "https://gta.wiki/w/National_Park_Rangers"
+            },
+            {
+              "label": "GTA Wiki: National Park Preservation Service",
+              "url": "https://gta.wiki/w/National_Park_Preservation_Service"
+            }
+          ],
+          "confidence": "single",
+          "place": "Moreau Pass State Park, Belpoint Ranger Station"
+        },
+        {
+          "id": "vice-dale-ocean-rescue",
+          "name": "Vice-Dale Ocean Rescue",
+          "kind": "Lifeguard",
+          "text": "Lifeguards of the beaches around Ocean Beach. Livery: red.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Vice-Dale Ocean Rescue",
+              "url": "https://gta.wiki/w/Vice-Dale_Ocean_Rescue"
+            }
+          ],
+          "confidence": "single",
+          "place": "Ocean Beach"
+        },
+        {
+          "id": "gruppe-sechs",
+          "name": "Gruppe Sechs",
+          "kind": "Private security armored cars",
+          "text": "Armoured-car company. The wiki lists only one vehicle for this game, the Stockade, shown being robbed in the trailer. No locations, uniforms or missions are documented, which confirms the gap the studio saw.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Gruppe Sechs (HD Universe)",
+              "url": "https://gta.wiki/w/Gruppe_Sechs_(HD_Universe)"
+            }
+          ],
+          "confidence": "single"
+        },
+        {
+          "id": "bravo-security",
+          "name": "Bravo Security",
+          "kind": "Private security",
+          "text": "Guards bank branches and moves cash across the state in white and blue armoured vans. Livery: white and blue.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Bravo Security",
+              "url": "https://gta.wiki/w/Bravo_Security"
+            }
+          ],
+          "confidence": "single",
+          "place": "statewide"
+        },
+        {
+          "id": "bobcat-security",
+          "name": "Bobcat Security",
+          "kind": "Private security",
+          "text": "Security-camera brand logo seen across the state; no vehicles or role documented.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Bobcat Security",
+              "url": "https://gta.wiki/w/Bobcat_Security"
+            }
+          ],
+          "confidence": "single",
+          "place": "statewide"
+        },
+        {
+          "id": "pussy-palace-private-security",
+          "name": "Dante Fresh's private security",
+          "kind": "Private security",
+          "text": "Large guard force that protects Dante Fresh's Starfish Island mansion while he is under house arrest. Rivals: Jason Duval, Dre'Quan Priest. Allies: Vice Beach Police Department. Seen in: Fresh Evidence.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Pussy Palace Private Security",
+              "url": "https://gta.wiki/w/Pussy_Palace_Private_Security"
+            }
+          ],
+          "confidence": "single",
+          "place": "Starfish Island, Vice Beach",
+          "spoiler": true
         }
       ]
     },
@@ -290,35 +949,281 @@
           "confidence": "official"
         },
         {
-          "id": "hunting-fishing",
-          "name": "Hunting and fishing",
-          "kind": "region text and screenshot",
-          "text": "Mount Kalaga is described as offering prime hunting, fishing and off-road trails. A screenshot shows Jason with a fishing rod and Cal with binoculars on a boat.",
-          "place": "Mount Kalaga",
-          "characters": [
-            "Jason",
-            "Cal Hampton"
-          ],
+          "id": "gang-operations",
+          "name": "Gang operations (raiding hideouts)",
+          "kind": "Activity crime",
+          "text": "Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the safe, key collectibles and drugs are taken; the safe code is found on site or on a guard; sites refill after a cooldown. Seen in: Kingpin Bowling unlocks through an optional Chapter 2 mission.",
           "sources": [
             {
-              "label": "Rockstar: Mount Kalaga",
-              "url": "https://www.rockstargames.com/VI/only-in-leonida/kalaga"
+              "label": "GTA Wiki: Gang Operations",
+              "url": "https://gta.wiki/w/Gang_Operations"
+            },
+            {
+              "label": "allthings.how: GTA 6 gangs list",
+              "url": "https://allthings.how/?p=373856"
             }
           ],
-          "confidence": "official"
+          "confidence": "confirmed",
+          "place": "Port Gellhorn, Vice City, Ambrosia"
+        },
+        {
+          "id": "bank-jobs",
+          "name": "Bank jobs",
+          "kind": "Activity crime",
+          "text": "22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery gives a four-star wanted level. Allies: Yasmani Cabrera (sells van-route tips). Seen in: Credit Check unlocks small banks, That's Where the Money Is unlocks vaults.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Bank Jobs",
+              "url": "https://gta.wiki/w/Bank_Jobs"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice City, Vice Beach, Ambrosia"
+        },
+        {
+          "id": "payday-loans",
+          "name": "Payday loan robberies",
+          "kind": "Activity crime",
+          "text": "Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lose the police. Allies: Yasmani Cabrera. Seen in: unlocked by Credit Check.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Payday Loans",
+              "url": "https://gta.wiki/w/Payday_Loans"
+            }
+          ],
+          "confidence": "single",
+          "place": "Hamlet (2), Vice City (4), Port Gellhorn (1)"
+        },
+        {
+          "id": "smash-n-grabs",
+          "name": "Smash 'n' Grabs (pawn shops and jewellers)",
+          "kind": "Activity crime",
+          "text": "35 pawn shops and jewellery stores: smash the display, loot the back-room safe, sell the goods to fences. Allies: Yasmani Cabrera. Seen in: pawn shops after Coffee Break, jewellers after Yasmani's Jewelry Jobs.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Smash 'n' Grabs",
+              "url": "https://gta.wiki/w/Smash_'n'_Grabs"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice City, Vice Beach, Hamlet"
+        },
+        {
+          "id": "stick-ups",
+          "name": "Stick-ups (shop hold-ups)",
+          "kind": "Activity crime",
+          "text": "91 convenience, liquor and fast-food stores. Aim at the clerk or knock them out; police are called; high-security stores have armed guards. Available from the start.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Stick Ups",
+              "url": "https://gta.wiki/w/Stick_Ups"
+            }
+          ],
+          "confidence": "single",
+          "place": "statewide"
+        },
+        {
+          "id": "fencing",
+          "name": "Fences (selling stolen goods and cars)",
+          "kind": "Job crime",
+          "text": "Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery, marked bills), Moses Watkins (Watkins Auto Parts: cars without trackers), Randy Kozlov (Leonida Auto World: cars), Tyrone Russo and Dunk Porter. Seen in: Boobie Time, Moses, Car Service, Randy's Wish List.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Tropik Haze",
+              "url": "https://gta.wiki/w/Tropik_Haze"
+            },
+            {
+              "label": "GTA Wiki: Watkins Auto Parts",
+              "url": "https://gta.wiki/w/Watkins_Auto_Parts"
+            },
+            {
+              "label": "GTA Wiki: Leonida Auto World",
+              "url": "https://gta.wiki/w/Leonida_Auto_World"
+            }
+          ],
+          "confidence": "single",
+          "place": "Little Cuba, Port Gellhorn, Balsero",
+          "characters": [
+            "Yasmani Cabrera",
+            "Moses Watkins",
+            "Randy Kozlov",
+            "Tyrone Russo",
+            "Dunk Porter"
+          ]
+        },
+        {
+          "id": "kitty-litter-lab-raids",
+          "name": "Take Out Kitty Litter",
+          "kind": "Activity crime",
+          "text": "Side activity: destroy 20 drug labs hidden in trailers, condos and lockups (often marked by laundry vans), then face the manufacturer at the main lab in Lummox County. Rivals: Rocky Chavez. Seen in: Here, Kitty Kitty, Spin On This.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Take Out Kitty Litter",
+              "url": "https://gta.wiki/w/Take_Out_Kitty_Litter"
+            }
+          ],
+          "confidence": "single",
+          "place": "Vice City (mostly), Lummox County",
+          "spoiler": true,
+          "characters": [
+            "Tyrone Russo",
+            "Dook",
+            "Rocky Chavez"
+          ]
+        },
+        {
+          "id": "unique-races",
+          "name": "Unique races",
+          "kind": "Activity sport",
+          "text": "40 races at six venues with entry and vehicle rental fees; first place pays more than both. Winning one opens the next. Seen in: Dealer's Choice opens Hit 'N Run VC races, Billy's questline opens Thrillbilly Mud Club races.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Unique Races",
+              "url": "https://gta.wiki/w/Unique_Races"
+            }
+          ],
+          "confidence": "single",
+          "place": "Hit 'N Run VC, Animal Crackers, Gellhorn International Raceway",
+          "characters": [
+            "Yago Jimenez",
+            "Billy"
+          ]
+        },
+        {
+          "id": "stunts",
+          "name": "Stunts",
+          "kind": "Activity sport",
+          "text": "397 stunts in four kinds: 130 stunt jumps, 202 under-the-bridge flights, 40 knife flights (Vice-Dale County only) and 25 base jumps. Seen in: AudaCity Stunts.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Stunts in GTA VI",
+              "url": "https://gta.wiki/w/Stunts_in_GTA_VI"
+            }
+          ],
+          "confidence": "single",
+          "place": "statewide, Vice-Dale County (knife flights)"
+        },
+        {
+          "id": "shooting-ranges",
+          "name": "Shooting ranges",
+          "kind": "Activity sport",
+          "text": "42 shooting challenges at the Rodgers Ranch ranges in Port Gellhorn and the Griffin ranges, mostly in Vice City.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Shooting Ranges in GTA VI",
+              "url": "https://gta.wiki/w/Shooting_Ranges_in_GTA_VI"
+            }
+          ],
+          "confidence": "single",
+          "place": "Port Gellhorn, Vice City"
+        },
+        {
+          "id": "hunting",
+          "name": "Hunting (Killtelligence Provisions)",
+          "kind": "Activity job",
+          "text": "After the Veteran Hunted mission Jason hunts and sells carcasses to Bret Vogel's shop; payment depends on how cleanly the animal was killed. Seen in: Veteran Hunted, Bret's Hunting Decks.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Killtelligence Provisions",
+              "url": "https://gta.wiki/w/Killtelligence_Provisions"
+            }
+          ],
+          "confidence": "confirmed",
+          "place": "Mount Kalaga Piedmont, Lummox County",
+          "characters": [
+            "Bret Vogel"
+          ]
+        },
+        {
+          "id": "treasure-diving",
+          "name": "Treasure diving (Island Dreams)",
+          "kind": "Activity job",
+          "text": "Kenton Rees sends the player to dive sites for finds that he fences; also boat charters and a bachelor-party mission. Rivals: Sir Todd Bancroft. Seen in: Island Dreams, Search the Dive Sites, Check in with Kenton, Maritime Disputes.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Kenton Rees",
+              "url": "https://gta.wiki/w/Kenton_Rees"
+            },
+            {
+              "label": "GTA Wiki: Island Dreams",
+              "url": "https://gta.wiki/w/Island_Dreams"
+            }
+          ],
+          "confidence": "single",
+          "place": "Key Lento",
+          "spoiler": true,
+          "characters": [
+            "Kenton Rees"
+          ]
+        },
+        {
+          "id": "smuggling-flights",
+          "name": "Smuggling flights and boat runs",
+          "kind": "Job crime",
+          "text": "Drug and weapon runs for Brian Heder's crew and Pilot Pete, including the five-part chain The Last Mile. Rivals: IAA, LTF agents. Seen in: Clear Skies, Company Property, Passing the Torch, Backseat Pilot, Hostile Takeover, Stormy Weather, Over and Out.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Pete Wozniak",
+              "url": "https://gta.wiki/w/Pete_Wozniak"
+            },
+            {
+              "label": "GTA Wiki: Missions in GTA VI",
+              "url": "https://gta.wiki/w/Missions_in_GTA_VI"
+            }
+          ],
+          "confidence": "single",
+          "place": "Key Lento, Capri",
+          "spoiler": true,
+          "characters": [
+            "Brian Heder",
+            "Donnie Carter"
+          ]
+        },
+        {
+          "id": "ride-hailing-and-taxis",
+          "name": "Ride-hailing and taxis (player as passenger)",
+          "kind": "Service",
+          "text": "RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lucia drove for RydeMe before the story and her suspended account starts the prologue robbery.",
+          "sources": [
+            {
+              "label": "GTA Wiki: RydeMe",
+              "url": "https://gta.wiki/w/RydeMe"
+            },
+            {
+              "label": "GTA Wiki: Paradise Taxi",
+              "url": "https://gta.wiki/w/Paradise_Taxi"
+            }
+          ],
+          "confidence": "single",
+          "place": "statewide",
+          "spoiler": true
+        },
+        {
+          "id": "challenges",
+          "name": "Challenges",
+          "kind": "Activity meta",
+          "text": "80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle.",
+          "sources": [
+            {
+              "label": "GTA Wiki: Challenges in GTA VI",
+              "url": "https://gta.wiki/w/Challenges_in_GTA_VI"
+            }
+          ],
+          "confidence": "single",
+          "place": "statewide"
         }
       ]
     }
   ],
   "left_out": [
-    "The Kingfishers, a gang named by the GTA Wiki: not found on Rockstar's pages.",
-    "Police departments, sheriff offices and their names: Rockstar shows police officers and vehicles but names no department.",
-    "Any job list, faction list or ped model: none is public."
+    "Entries whose wiki page is flagged as partly built from pre-release leaks: not published, not mentioned.",
+    "Vehicle lists of gangs and companies: they rest on one source, so they are not published.",
+    "Any official job list: none is public. The jobs below are activities and side hustles described by the wiki, not a job system."
   ],
-  "intro": "Facts about the gangs, services and jobs of GTA VI, each with its source and its kind. The entries below come from Rockstar's own pages (character biographies, region texts, screenshot descriptions, the editions page), read on 16 December 2026. More entries from wikis and guides are added once reviewed: an entry shows its confidence and its sources, and a field with no source is not shown.",
+  "intro": "Facts about the gangs, services and jobs of GTA VI, each with its source and a confidence level. Rockstar's own pages come first. The wiki gta.wiki and guides (read on 17 December 2026) add more, always with a link and a confidence level; entries that mention story outcomes are folded behind a spoiler warning.",
   "heads": {
     "groups": "Gangs, crews and criminal groups.",
-    "services": "Police and other services seen in the official material.",
-    "jobs": "Jobs, businesses and activities shown."
+    "services": "Police, agencies, prisons and private security.",
+    "jobs": "Activities, side hustles and ways of earning money."
   }
 }

@@ -1,7 +1,7 @@
 ---
 title: "Surse"
 parent: "GTA VI"
-nav_order: 7
+nav_order: 9
 permalink: "/ro/gta-vi/sources.html"
 icon: "book"
 lang: "ro"

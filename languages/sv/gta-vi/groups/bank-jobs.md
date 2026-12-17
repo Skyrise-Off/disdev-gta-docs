@@ -1,0 +1,30 @@
+---
+title: "Bank jobs"
+parent: "Yrken"
+grand_parent: "Gäng, fraktioner och yrken"
+nav_exclude: true
+permalink: "/sv/gta-vi/groups/bank-jobs.html"
+lang: "sv"
+generated: true
+nav_url: "/sv/gta-vi/groups/jobs.html"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Bank jobs
+
+22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery gives a four-star wanted level. Allies: Yasmani Cabrera (sells van-route tips). Seen in: Credit Check unlocks small banks, That's Where the Money Is unlocks vaults.
+
+<dl class="dd-facts">
+<div><dt>Typ av källa</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Vice City, Vice Beach, Ambrosia</span></dd></div>
+</dl>
+
+## Källor
+
+- <a href="https://gta.wiki/w/Bank_Jobs" target="_blank" rel="noopener">GTA Wiki: Bank Jobs</a>
+
+Hämtad 2026-12-16.
+
+<small>Tekniska beskrivningar är på engelska.</small>

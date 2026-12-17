@@ -1,7 +1,7 @@
 ---
 title: "The drug runners of the Keys"
 parent: "Gangy"
-grand_parent: "Skupiny, služby a povolání"
+grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/keys-drug-runners.html"
 lang: "cs"

@@ -1,7 +1,7 @@
 ---
 title: "Mechanic at Rideout Customs"
 parent: "Foglalkozások"
-grand_parent: "Csoportok, szolgálatok és foglalkozások"
+grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/mod-shop.html"
 lang: "hu"

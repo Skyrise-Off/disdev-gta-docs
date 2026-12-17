@@ -1,7 +1,7 @@
 ---
 title: "The biker gang of Ambrosia"
 parent: "Gangy"
-grand_parent: "Skupiny, služby a povolání"
+grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/ambrosia-bikers.html"
 lang: "cs"

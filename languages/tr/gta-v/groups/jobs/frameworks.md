@@ -7,7 +7,7 @@ has_toc: false
 permalink: "/tr/gta-v/groups/jobs/frameworks.html"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-v/groups/jobs.html"
+nav_url: "/tr/gta-vi/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -1,7 +1,7 @@
 ---
 title: "Strip club and dancers"
 parent: "Mestieri"
-grand_parent: "Gruppi, servizi e mestieri"
+grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/club-dancers.html"
 lang: "it"

@@ -1,0 +1,31 @@
+---
+title: "Revólveres"
+parent: "Armas"
+grand_parent: "GTA VI"
+nav_order: 2
+has_toc: false
+permalink: "/pt-br/gta-vi/weapons/revolvers.html"
+lang: "pt-br"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Revólveres
+
+| Arma | Fabricante | Onde obter | Confiabilidade |
+|---|---|---|---|
+| **Wortham WCR1** | Wortham | Ammu-Nation, após um desbloqueio | Uma só fonte |
+| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | Uma só fonte |
+| **Duke Mustang .357** | Duke | Ammu-Nation | Uma só fonte |
+| **Scorpio Akulus** | Scorpio | Só Ammu-Nation ampliada <small>or HUNT</small> | Uma só fonte |
+| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Item da edição Ultimate | Uma só fonte |
+
+## Fontes
+
+- <a href="https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/" target="_blank" rel="noopener">KeenGamer, GTA 6 all weapons list and how to get them (published 27 Nov 2026)</a>
+- <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
+
+Consultado em 2026-12-17.
+
+<small>As descrições técnicas estão em inglês.</small>

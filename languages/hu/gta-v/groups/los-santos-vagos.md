@@ -7,7 +7,7 @@ nav_exclude: true
 permalink: "/hu/gta-v/groups/los-santos-vagos.html"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-v/groups/gangs.html"
+nav_url: "/hu/gta-vi/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

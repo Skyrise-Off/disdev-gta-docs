@@ -1,7 +1,7 @@
 ---
 title: "The drug runners of the Keys"
 parent: "Bandák"
-grand_parent: "Csoportok, szolgálatok és foglalkozások"
+grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/keys-drug-runners.html"
 lang: "hu"

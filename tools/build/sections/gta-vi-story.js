@@ -1,0 +1,91 @@
+// GTA VI: Missions (by chapter) and Weapons (by category). Facts: data/gta-vi-story.json, written from the research notes
+// (docs/recherche/gta6: KeenGamer, Dork, GameLeap, shipmindlabs/gta6-companion). Texts of the facts are English; titles and labels are translated.
+const { ART, esc } = require('../lib/data.js');
+const { row, vcard, vgrid, glyphPicture, cardName } = require('../lib/html.js');
+const { page, link, sourcesLine } = require('../lib/writer.js');
+const FX = require('../i18n/fivem.js');
+const SUB = require('../i18n/orgs-sub.js');
+const ST = require('../i18n/gta-vi-story.js');
+const DATA = require('../data/gta-vi-story.json');
+
+const CAT_KEY = { pistol: 'c_pistol', revolver: 'c_revolver', 'submachine gun': 'c_smg', shotgun: 'c_shotgun', 'assault rifle': 'c_ar', 'tactical rifle': 'c_tactical', 'small game rifle': 'c_small', 'sniper rifle': 'c_sniper', 'machine gun': 'c_mg', launcher: 'c_launcher', melee: 'c_melee', explosive: 'c_explosive' };
+const CAT_SLUG = { pistol: 'pistols', revolver: 'revolvers', 'submachine gun': 'submachine-guns', shotgun: 'shotguns', 'assault rifle': 'assault-rifles', 'tactical rifle': 'tactical-rifles', 'small game rifle': 'small-game-rifles', 'sniper rifle': 'sniper-rifles', 'machine gun': 'machine-guns', launcher: 'launchers', melee: 'melee', explosive: 'explosives' };
+const CONF = { two_sources: 'confConfirmed', one_source: 'confSingle', official: 'confOfficial' };
+
+// "AN (also a hunting store)" -> code AN + rest. The rest is kept as the source wrote it (English note).
+function obtainText(o, Y) {
+  const m = o.match(/^(EAN|AN-unlock|AN|HUNT|ACT|WORLD|ULT|NA)\b\s*(.*)$/);
+  if (!m) return esc(o);
+  const label = { AN: 'Ammu-Nation', EAN: Y.eammu, 'AN-unlock': Y.unlock, HUNT: Y.hunt, ACT: Y.act, WORLD: Y.world, ULT: Y.ult, NA: Y.na }[m[1]];
+  return esc(label) + (m[2] ? ` <small>${esc(m[2])}</small>` : '');
+}
+
+module.exports.buildViStory = function buildViStory(lang, s, TITLE) {
+  const { t } = s;
+  const Y = ST[lang] || ST.en, X = SUB[lang] || SUB.en;
+  const note = lang === 'en' ? '' : `\n\n<small>${esc((FX[lang] || FX.en).englishNote)}</small>`;
+  const consulted = sourcesLine(t, '2026-12-17');
+  const ext = (url, label) => `<a href="${url}" target="_blank" rel="noopener">${esc(label)}</a>`;
+  const srcList = ids => ids.map(id => `- ${ext(DATA.sources[id].url, DATA.sources[id].label)}`).join('\n');
+  const conf = c => esc(X.l[CONF[c]] || '');
+
+  // ----- Missions: category page of chapters, one page per chapter (a table, summaries folded)
+  const chPages = DATA.chapters.map(c => ({ ...c, slug: `chapter-${c.n}` }));
+  page(lang, 'gta-vi/missions.md', { title: Y.missions, parent: TITLE, nav_order: 5, has_children: true, has_toc: false,
+    cards: chPages.map(c => ({ title: `${Y.chapter} ${c.n}: ${c.name}`, url: link(lang, `/gta-vi/missions/${c.slug}.html`), image: ART('vi-gameplay'), badge: String(c.missions.length) })) }, `
+# ${Y.missions}
+
+${DATA.missionsIntro}${note}
+
+{% include cards.html items=page.cards %}
+
+${consulted}
+`);
+  chPages.forEach(c => {
+    const rows = c.missions.map(m => `| ${m.order} | **${esc(m.name)}** | ${esc(m.character || '')} | ${esc(m.giver || '')} | ${esc(m.location || '')} | ${conf(m.confidence)} |\n| | <details class="dd-spoiler"><summary>${esc(Y.summary)}</summary>${esc(m.summary)}</details> | | | | |`).join('\n');
+    page(lang, `gta-vi/missions/${c.slug}.md`, { title: `${Y.chapter} ${c.n}: ${c.name}`, parent: Y.missions, grand_parent: TITLE, nav_order: c.n, has_toc: false }, `
+# ${Y.chapter} ${c.n}: ${esc(c.name)}
+
+${esc(c.region)}.${note}
+
+| # | ${Y.mission} | ${Y.character} | ${Y.giver} | ${Y.place} | ${X.l.confidence} |
+|---|---|---|---|---|---|
+${rows}
+
+## ${t.words.sources || 'Sources'}
+
+${srcList(DATA.missionSources)}
+
+${consulted}
+`);
+  });
+
+  // ----- Weapons: category page, one page per category (a table)
+  const cats = DATA.weaponCategories.map(c => ({ ...c, slug: CAT_SLUG[c.key], title: Y[CAT_KEY[c.key]] }));
+  page(lang, 'gta-vi/weapons.md', { title: Y.weapons, parent: TITLE, nav_order: 6, has_children: true, has_toc: false,
+    cards: cats.map(c => ({ title: c.title, url: link(lang, `/gta-vi/weapons/${c.slug}.html`), image: ART('vi-gameplay'), badge: String(c.weapons.length) })) }, `
+# ${Y.weapons}
+
+${DATA.weaponsIntro}${note}
+
+${Y.unique}
+
+{% include cards.html items=page.cards %}
+
+${consulted}
+`);
+  cats.forEach((c, i) => page(lang, `gta-vi/weapons/${c.slug}.md`, { title: c.title, parent: Y.weapons, grand_parent: TITLE, nav_order: i + 1, has_toc: false }, `
+# ${c.title}
+
+| ${Y.weapon} | ${Y.maker} | ${Y.obtain} | ${X.l.confidence} |
+|---|---|---|---|
+${c.weapons.map(w => `| **${esc(w.name)}** | ${esc(w.manufacturer || '')} | ${obtainText(w.obtain, Y)} | ${conf(w.confidence)} |`).join('\n')}
+
+## ${t.words.sources || 'Sources'}
+
+${srcList(DATA.weaponSources)}
+
+${consulted}${note}
+`));
+};
+module.exports.STORY_TITLES = lang => { const Y = ST[lang] || ST.en; return { missions: [Y.missions, Y.missionsCard], weapons: [Y.weapons, Y.weaponsCard] }; };

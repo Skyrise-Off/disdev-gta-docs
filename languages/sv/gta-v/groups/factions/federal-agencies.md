@@ -7,7 +7,7 @@ has_toc: false
 permalink: "/sv/gta-v/groups/factions/federal-agencies.html"
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-v/groups/factions.html"
+nav_url: "/sv/gta-vi/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

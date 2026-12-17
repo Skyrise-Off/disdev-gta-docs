@@ -1,7 +1,7 @@
 ---
 title: "News helicopter"
 parent: "Frakciók"
-grand_parent: "Csoportok, szolgálatok és foglalkozások"
+grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/news-helicopter.html"
 lang: "hu"

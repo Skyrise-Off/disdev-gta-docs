@@ -1,7 +1,7 @@
 ---
 title: "Police in Vice City"
 parent: "Facties"
-grand_parent: "Groepen, diensten en beroepen"
+grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/police-vice-city.html"
 lang: "nl"

@@ -1,7 +1,7 @@
 ---
 title: "Strip club and dancers"
 parent: "Berufe"
-grand_parent: "Gruppen, Dienste und Berufe"
+grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/club-dancers.html"
 lang: "de"

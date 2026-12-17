@@ -1,7 +1,7 @@
 ---
 title: "Bank robbers"
 parent: "Găști"
-grand_parent: "Grupuri, servicii și meserii"
+grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/bank-robbers.html"
 lang: "ro"

@@ -1,7 +1,7 @@
 ---
 title: "Police chase in the Grassrivers"
 parent: "Factions"
-grand_parent: "Groupes, services et métiers"
+grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/police-grassrivers.html"
 lang: "fr"

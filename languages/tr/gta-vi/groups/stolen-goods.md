@@ -1,7 +1,7 @@
 ---
 title: "Stolen goods and fencing"
 parent: "Meslekler"
-grand_parent: "Gruplar, hizmetler ve meslekler"
+grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/stolen-goods.html"
 lang: "tr"

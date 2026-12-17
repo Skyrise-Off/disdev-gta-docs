@@ -1,7 +1,7 @@
 ---
 title: "News helicopter"
 parent: "Facties"
-grand_parent: "Groepen, diensten en beroepen"
+grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/news-helicopter.html"
 lang: "nl"

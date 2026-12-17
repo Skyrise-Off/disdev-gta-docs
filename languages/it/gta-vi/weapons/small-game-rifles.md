@@ -1,0 +1,27 @@
+---
+title: "Carabine da piccola caccia"
+parent: "Armi"
+grand_parent: "GTA VI"
+nav_order: 7
+has_toc: false
+permalink: "/it/gta-vi/weapons/small-game-rifles.html"
+lang: "it"
+generated: true
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Carabine da piccola caccia
+
+| Arma | Produttore | Dove ottenerla | Affidabilità |
+|---|---|---|---|
+| **Wortham W-22** | Wortham | Ricompensa di un’attività o di una serie di missioni <small>(hunting questline as Jason) or HUNT</small> | Una sola fonte |
+
+## Fonti
+
+- <a href="https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/" target="_blank" rel="noopener">KeenGamer, GTA 6 all weapons list and how to get them (published 27 Nov 2026)</a>
+- <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
+
+Consultato il 2026-12-17.
+
+<small>Le descrizioni tecniche sono in inglese.</small>

@@ -1,7 +1,7 @@
 ---
 title: "Strip club and dancers"
 parent: "Povolání"
-grand_parent: "Skupiny, služby a povolání"
+grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/club-dancers.html"
 lang: "cs"

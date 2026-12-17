@@ -1,7 +1,7 @@
 ---
 title: "Army"
 parent: "Frakce"
-grand_parent: "Skupiny, služby a povolání"
+grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/army.html"
 lang: "cs"

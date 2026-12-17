@@ -1,7 +1,7 @@
 ---
 title: "The drug runners of the Keys"
 parent: "Gang"
-grand_parent: "Gruppi, servizi e mestieri"
+grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/keys-drug-runners.html"
 lang: "it"

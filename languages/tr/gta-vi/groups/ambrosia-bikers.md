@@ -1,7 +1,7 @@
 ---
 title: "The biker gang of Ambrosia"
 parent: "Çeteler"
-grand_parent: "Gruplar, hizmetler ve meslekler"
+grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/ambrosia-bikers.html"
 lang: "tr"

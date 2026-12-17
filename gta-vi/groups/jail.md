@@ -1,7 +1,7 @@
 ---
 title: "Jail and Leonida Penitentiary"
 parent: "Factions"
-grand_parent: "Groups, services and jobs"
+grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
 lang: "en"
 generated: true
@@ -12,7 +12,7 @@ nav_url: "/gta-vi/groups/factions.html"
 
 # Jail and Leonida Penitentiary
 
-Lucia was jailed in the Leonida Penitentiary. A screenshot shows two women in orange jumpsuits in handcuffs in a jail, with an officer standing nearby.
+Lucia was jailed in Leonida Penitentiary, according to her official biography. A screenshot shows two women in orange jumpsuits in handcuffs in a jail, with an officer standing nearby. The GTA Wiki (gta.wiki) places her in Hamlet Correctional Facility instead, run by the Leonida Department of Corrections, with Leonida State Prison in Gellhorn. The two sources differ and we have not reconciled them.
 
 <dl class="dd-facts">
 <div><dt>Kind of source</dt><dd><span class="vval">biography and screenshot</span></dd></div>
@@ -24,5 +24,6 @@ Lucia was jailed in the Leonida Penitentiary. A screenshot shows two women in or
 ## Sources
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/lucia" target="_blank" rel="noopener">Rockstar: Lucia</a>
+- <a href="https://gta.wiki/w/Leonida_Department_of_Corrections" target="_blank" rel="noopener">GTA Wiki: Leonida Department of Corrections</a>
 
 Consulted on 2026-12-16.

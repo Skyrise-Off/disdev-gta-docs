@@ -1,7 +1,7 @@
 ---
 title: "Music business"
 parent: "Profissões"
-grand_parent: "Grupos, serviços e profissões"
+grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/groups/music-label.html"
 lang: "pt-br"

@@ -1,7 +1,7 @@
 ---
 title: "Music business"
 parent: "Oficios"
-grand_parent: "Grupos, servicios y oficios"
+grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/music-label.html"
 lang: "es"

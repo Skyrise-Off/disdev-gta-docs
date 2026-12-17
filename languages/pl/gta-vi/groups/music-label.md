@@ -1,7 +1,7 @@
 ---
 title: "Music business"
 parent: "Zawody"
-grand_parent: "Grupy, służby i zawody"
+grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/music-label.html"
 lang: "pl"

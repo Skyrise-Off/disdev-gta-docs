@@ -1,7 +1,7 @@
 ---
 title: "Police chase in the Grassrivers"
 parent: "Fraktioner"
-grand_parent: "Grupper, tjenester og erhverv"
+grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/police-grassrivers.html"
 lang: "da"

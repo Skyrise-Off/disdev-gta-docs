@@ -38,7 +38,7 @@ cards:
 permalink: "/it/gta-v/groups/jobs/roleplay.html"
 lang: "it"
 generated: true
-nav_url: "/it/gta-v/groups/jobs.html"
+nav_url: "/it/gta-vi/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

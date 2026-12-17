@@ -7,7 +7,7 @@ search_exclude: true
 permalink: "/it/gta-v/weapons/details/weapon_heavypistol.html"
 lang: "it"
 generated: true
-nav_url: "/it/gta-v/weapons/pistols.html"
+nav_url: "/it/gta-vi/weapons/pistols.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

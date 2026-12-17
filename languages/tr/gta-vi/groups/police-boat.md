@@ -1,7 +1,7 @@
 ---
 title: "Police boat and helicopter"
 parent: "Gruplar"
-grand_parent: "Gruplar, hizmetler ve meslekler"
+grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/police-boat.html"
 lang: "tr"

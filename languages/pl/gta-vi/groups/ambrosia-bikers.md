@@ -1,7 +1,7 @@
 ---
 title: "The biker gang of Ambrosia"
 parent: "Gangi"
-grand_parent: "Grupy, służby i zawody"
+grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/ambrosia-bikers.html"
 lang: "pl"

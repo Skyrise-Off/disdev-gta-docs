@@ -16,6 +16,7 @@ const { page, link, redirectPage } = require('../lib/writer.js');
 const FX = require('../i18n/fivem.js');
 const ORGS = require('../i18n/orgs.js');
 const { buildViGroups } = require('./groups.js');
+const { buildViStory, STORY_TITLES } = require('./gta-vi-story.js');
 const { ART, hero } = require('../lib/data.js');
 
 const DIR = path.join(__dirname, '..', 'data');
@@ -23,7 +24,7 @@ const VEHICLES = require('../data/gta-vi-vehicles.js');
 const PICS = JSON.parse(fs.readFileSync(path.join(DIR, 'gta-vi-pictures.json'), 'utf8'));
 const MEDIA = require('../data/gta-vi-media.js');
 const OLD_PAGES = ['overview', 'locations', 'characters', 'vehicles', 'gameplay', 'sources']; // order of VI[lang].pages
-const PAGES = ['overview', 'locations', 'characters', 'groups', 'vehicles', 'gameplay', 'sources']; // order of the menu (groups: titles in i18n/orgs.js)
+const PAGES = ['overview', 'locations', 'characters', 'groups', 'missions', 'weapons', 'vehicles', 'gameplay', 'sources']; // order of the menu (groups: titles in i18n/orgs.js)
 const TITLE = 'GTA VI'; // the name of the game is not translated
 const read = f => fs.readFileSync(path.join(DIR, 'gta-vi', `${f}.en.md`), 'utf8').split('\n').slice(1).join('\n').trim();
 const inGtaVi = games => typeof games === 'string' && /\bGTA VI\b/.test(games);
@@ -92,14 +93,14 @@ module.exports = function buildGtaVi(lang, s) {
   const U = { ...G.ui, className: cls => CLASS_NAMES[lang][CLASSES.indexOf(cls)] }; // the class names are translated, their addresses stay in English
   const note = lang === 'en' ? '' : `\n\n<small>${esc((FX[lang] || FX.en).englishNote)}</small>`;
   const P = PICS.pages;
-  const info = slug => slug === 'groups' ? [ORGS[lang].vi.title, ORGS[lang].vi.card] : G.pages[OLD_PAGES.indexOf(slug)]; // [title, card text] of a page
+  const info = slug => slug === 'groups' ? [ORGS[lang].titles.groups, ORGS[lang].vi.card] : STORY_TITLES(lang)[slug] || G.pages[OLD_PAGES.indexOf(slug)]; // [title, card text] of a page
   const title = i => info(PAGES[i])[0];
 
   // Home of the section: one illustrated card per page.
   const art = { overview: { image: LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(807 / 540) }, locations: { image: ART('vi-locations') }, characters: { image: ART('vi-characters') },
     vehicles: { image: ART('vi-vehicles'), badge: n('vehicle', CARS.length) }, gameplay: { image: ART('vi-gameplay') },
     sources: { image: ART('vi-sources') },
-    groups: { image: ART('vi-gangs') } };
+    groups: { image: ART('vi-gangs') }, missions: { image: ART('vi-gameplay') }, weapons: { image: ART('vi-gameplay') } };
   page(lang, 'gta-vi/index.md', { title: TITLE, nav_order: 4, has_children: true, has_toc: false,
     cards: PAGES.map((slug, i) => ({ title: title(i), url: link(lang, slug === 'vehicles' ? '/gta-vi/vehicles/' : `/gta-vi/${slug}.html`), text: info(slug)[1], ...art[slug] })) }, `
 # ${TITLE}
@@ -119,6 +120,8 @@ ${t.home.images}
   PAGES.forEach((slug, i) => {
     if (slug === 'vehicles') return;
     if (slug === 'groups') return buildViGroups(lang, s, TITLE);
+    if (slug === 'missions') return buildViStory(lang, s, TITLE);
+    if (slug === 'weapons') return;
     const body = read(slug).replace('<!--REGIONS-->', () => mediaGrid(MEDIA.regions))
       .replace('<!--PROTAGONISTS-->', () => mediaGrid(MEDIA.protagonists, 'portrait')).replace('<!--SUPPORTING-->', () => mediaGrid(MEDIA.supporting, 'portrait'));
     page(lang, `gta-vi/${slug}.md`, { title: title(i), parent: TITLE, nav_order: i + 1 }, `

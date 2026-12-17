@@ -7,7 +7,7 @@ has_toc: false
 permalink: "/es/gta-v/groups/gangs/cults-and-other-groups.html"
 lang: "es"
 generated: true
-nav_url: "/es/gta-v/groups/gangs.html"
+nav_url: "/es/gta-vi/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

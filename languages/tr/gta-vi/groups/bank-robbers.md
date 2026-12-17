@@ -1,7 +1,7 @@
 ---
 title: "Bank robbers"
 parent: "Çeteler"
-grand_parent: "Gruplar, hizmetler ve meslekler"
+grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/bank-robbers.html"
 lang: "tr"

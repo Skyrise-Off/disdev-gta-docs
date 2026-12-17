@@ -279,7 +279,7 @@ module.exports.buildViGroups = function buildViGroups(lang, s, TITLE) {
   const O = ORGS[lang] || ORGS.en, X = SUB[lang] || SUB.en;
   const note = lang === 'en' ? '' : `\n\n<small>${esc((FX[lang] || FX.en).englishNote)}</small>`;
   const consulted = sourcesLine(t, '2026-12-16');
-  const L2 = O.vi.title;
+  const L2 = O.titles.groups;
   const link2 = (url, label) => `<a href="${url}" target="_blank" rel="noopener">${esc(label)}</a>`;
   const entryCard = (it, glyph) => vcard({ id: it.id, media: glyphPicture(glyph, t.words.noImage), body: `${cardName(it.name, `${it.id}.html`)}<p class="vdesc">${esc(it.text.split('. ')[0])}.</p><dl class="vfields">${[
     (it.kind ? row(X.l.kind, esc(it.kind), it.kind) : ''), it.place ? row(O.f.place, esc(it.place), it.place) : ''].join('')}</dl>` });

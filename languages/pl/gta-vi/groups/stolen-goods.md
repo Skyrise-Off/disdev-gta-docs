@@ -1,7 +1,7 @@
 ---
 title: "Stolen goods and fencing"
 parent: "Zawody"
-grand_parent: "Grupy, służby i zawody"
+grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/stolen-goods.html"
 lang: "pl"

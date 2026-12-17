@@ -1,7 +1,7 @@
 ---
 title: "Police boat and helicopter"
 parent: "Factions"
-grand_parent: "Groupes, services et métiers"
+grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/police-boat.html"
 lang: "fr"

@@ -1,7 +1,7 @@
 ---
 title: "Police in Vice City"
 parent: "Factions"
-grand_parent: "Groupes, services et métiers"
+grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/police-vice-city.html"
 lang: "fr"

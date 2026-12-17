@@ -1,7 +1,7 @@
 ---
 title: "Shakedowns"
 parent: "Berufe"
-grand_parent: "Gruppen, Dienste und Berufe"
+grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/shakedowns.html"
 lang: "de"

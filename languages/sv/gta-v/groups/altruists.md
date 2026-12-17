@@ -7,7 +7,7 @@ nav_exclude: true
 permalink: "/sv/gta-v/groups/altruists.html"
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-v/groups/gangs.html"
+nav_url: "/sv/gta-vi/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

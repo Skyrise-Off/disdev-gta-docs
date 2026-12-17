@@ -1,7 +1,7 @@
 ---
 title: "Police in Vice City"
 parent: "Gruplar"
-grand_parent: "Gruplar, hizmetler ve meslekler"
+grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/police-vice-city.html"
 lang: "tr"

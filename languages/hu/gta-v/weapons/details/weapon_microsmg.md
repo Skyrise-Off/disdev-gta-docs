@@ -7,7 +7,7 @@ search_exclude: true
 permalink: "/hu/gta-v/weapons/details/weapon_microsmg.html"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-v/weapons/smgs.html"
+nav_url: "/hu/gta-vi/weapons/submachine-guns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

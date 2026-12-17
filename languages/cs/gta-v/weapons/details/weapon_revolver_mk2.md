@@ -7,7 +7,7 @@ search_exclude: true
 permalink: "/cs/gta-v/weapons/details/weapon_revolver_mk2.html"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-v/weapons/pistols.html"
+nav_url: "/cs/gta-vi/weapons/pistols.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

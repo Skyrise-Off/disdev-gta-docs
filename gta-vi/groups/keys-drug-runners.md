@@ -1,7 +1,7 @@
 ---
 title: "The drug runners of the Keys"
 parent: "Gangs"
-grand_parent: "Groups, services and jobs"
+grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
 lang: "en"
 generated: true

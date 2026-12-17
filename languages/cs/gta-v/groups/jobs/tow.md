@@ -7,7 +7,7 @@ nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/tow.html"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-v/groups/jobs.html"
+nav_url: "/cs/gta-vi/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

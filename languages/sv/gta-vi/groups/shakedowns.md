@@ -1,7 +1,7 @@
 ---
 title: "Shakedowns"
 parent: "Yrken"
-grand_parent: "Grupper, tjänster och yrken"
+grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/shakedowns.html"
 lang: "sv"

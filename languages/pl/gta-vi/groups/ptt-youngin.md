@@ -1,0 +1,32 @@
+---
+title: "PTT Youngin$"
+parent: "Gangi"
+grand_parent: "Gangi, frakcje i zawody"
+nav_exclude: true
+permalink: "/pl/gta-vi/groups/ptt-youngin.html"
+lang: "pl"
+generated: true
+nav_url: "/pl/gta-vi/groups/gangs.html"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# PTT Youngin$
+
+Young Southside Vice City crew known for viral videos and reckless violence. Its compound can be raided through the Illegal Goods Store bonus.
+
+<dl class="dd-facts">
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Gang</span></dd></div>
+<div><dt>Wiarygodność</dt><dd><span class="vval">Oficjalne (Rockstar)</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">Southside, Vice City</span></dd></div>
+</dl>
+
+## Źródła
+
+- <a href="https://www.rockstargames.com/VI/editions" target="_blank" rel="noopener">Rockstar: editions (as cited on the existing site page; not re-read)</a>
+- <a href="https://gta.wiki/w/PTT_Youngin$" target="_blank" rel="noopener">GTA Wiki: PTT Youngin$</a>
+- <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (Southside, 2 operations)</a>
+
+Sprawdzono 2026-12-16.
+
+<small>Opisy techniczne są po angielsku.</small>

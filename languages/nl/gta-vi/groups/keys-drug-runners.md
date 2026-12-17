@@ -1,7 +1,7 @@
 ---
 title: "The drug runners of the Keys"
 parent: "Bendes"
-grand_parent: "Groepen, diensten en beroepen"
+grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/keys-drug-runners.html"
 lang: "nl"

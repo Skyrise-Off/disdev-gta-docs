@@ -1,7 +1,7 @@
 ---
 title: "Spelupplägg"
 parent: "GTA VI"
-nav_order: 6
+nav_order: 8
 permalink: "/sv/gta-vi/gameplay.html"
 icon: "device-gamepad-2"
 lang: "sv"
