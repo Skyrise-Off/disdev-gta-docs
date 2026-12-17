@@ -1,0 +1,23 @@
+---
+title: "Ochrona prywatna"
+parent: "Frakcje"
+grand_parent: "Gangi, frakcje i zawody"
+nav_exclude: true
+has_toc: false
+permalink: "/pl/gta-v/groups/factions/private-security.html"
+lang: "pl"
+generated: true
+nav_url: "/pl/gta-v/groups/factions.html"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Ochrona prywatna
+
+<div class="vgrid">
+<div class="vcard" id="merryweather"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_y_blackops_01.webp" alt="Merryweather Security" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../merryweather.html" title="Merryweather Security">Merryweather Security</a><span class="vsub vsub--none">Private military company</span><dl class="vfields"><div><dt>Kolor</dt><dd title="Black and green"><span class="vval"><span class="tint-swatch" style="background: #1f1f22" aria-hidden="true"></span><span class="tint-swatch" style="background: #3f7f3b" aria-hidden="true"></span>Czarny i Zielony</span></dd></div><div><dt>Obszary</dt><dd title="Elysian Island"><span class="vval">Elysian Island</span></dd></div><div><dt>Pedy</dt><dd><span class="vval">4</span></dd></div><div><dt>Pojazdy oficjalne</dt><dd><span class="vval">16</span></dd></div><div><dt>Widziane także z tą grupą</dt><dd><span class="vval">12</span></dd></div></dl></div></div>
+<div class="vcard" id="gruppe-sechs"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_m_armoured_01.webp" alt="Gruppe Sechs" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../gruppe-sechs.html" title="Gruppe Sechs">Gruppe Sechs</a><span class="vsub vsub--none">Private security company</span><dl class="vfields"><div><dt>Pedy</dt><dd><span class="vval">2</span></dd></div><div><dt>Pojazdy oficjalne</dt><dd><span class="vval">2</span></dd></div><div><dt>Widziane także z tą grupą</dt><dd><span class="vval">2</span></dd></div></dl></div></div>
+<div class="vcard" id="securoserv"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/mp_m_securoguard_01.webp" alt="SecuroServ" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../securoserv.html" title="SecuroServ">SecuroServ</a><span class="vsub vsub--none">Private security organization</span><dl class="vfields"><div><dt>Kolor</dt><dd title="Black and red"><span class="vval"><span class="tint-swatch" style="background: #1f1f22" aria-hidden="true"></span><span class="tint-swatch" style="background: #c0392b" aria-hidden="true"></span>Czarny i Czerwony</span></dd></div><div><dt>Pedy</dt><dd><span class="vval">1</span></dd></div><div><dt>Pojazdy oficjalne</dt><dd><span class="vval">27</span></dd></div><div><dt>Widziane także z tą grupą</dt><dd><span class="vval">0</span></dd></div></dl></div></div>
+</div>
+
+Źródła: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Sprawdzono 2026-12-17.

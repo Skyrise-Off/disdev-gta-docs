@@ -1,0 +1,27 @@
+---
+title: "Transport und Lieferung"
+parent: "Roleplay-Jobs"
+grand_parent: "Berufe"
+nav_exclude: true
+has_toc: false
+permalink: "/de/gta-v/groups/jobs/roleplay/transport.html"
+lang: "de"
+generated: true
+nav_url: "/de/gta-v/groups/jobs.html"
+---
+
+<div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
+
+# Transport und Lieferung
+
+<div class="vgrid">
+<div class="vcard" id="taxi"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/vehicles/taxi.webp" alt="Taxi driver" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../taxi.html" title="Taxi driver">Taxi driver</a><p class="vdesc">Drivers who carry players across the city for a fare.</p><dl class="vfields"><div><dt>Fahrzeuge</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
+<div class="vcard" id="tow"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/vehicles/towtruck.webp" alt="Tow truck driver" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../tow.html" title="Tow truck driver">Tow truck driver</a><p class="vdesc">Tow truck drivers who move broken or abandoned vehicles.</p><dl class="vfields"><div><dt>Fahrzeuge</dt><dd><span class="vval">5</span></dd></div></dl></div></div>
+<div class="vcard" id="bus"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/vehicles/bus.webp" alt="Bus driver" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../bus.html" title="Bus driver">Bus driver</a><p class="vdesc">Bus drivers on fixed routes.</p><dl class="vfields"><div><dt>Fahrzeuge</dt><dd><span class="vval">5</span></dd></div><div><dt>Peds</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
+<div class="vcard" id="trucker"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/vehicles/phantom.webp" alt="Trucker" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../trucker.html" title="Trucker">Trucker</a><p class="vdesc">Long-distance delivery with trucks and trailers.</p><dl class="vfields"><div><dt>Fahrzeuge</dt><dd><span class="vval">10</span></dd></div><div><dt>Peds</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
+<div class="vcard" id="garbage"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/vehicles/trash.webp" alt="Garbage collector" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../garbage.html" title="Garbage collector">Garbage collector</a><p class="vdesc">Collecting the bins of the city with a garbage truck.</p><dl class="vfields"><div><dt>Fahrzeuge</dt><dd><span class="vval">2</span></dd></div><div><dt>Peds</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
+</div>
+
+Abgerufen am 2026-12-17.
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

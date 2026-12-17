@@ -21,7 +21,7 @@ cards:
     url: "/da/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Erhverv vist af spillet og erhvervene i ESX, QBCore og Qbox"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/da/gta-v/groups/"
 icon: "users"

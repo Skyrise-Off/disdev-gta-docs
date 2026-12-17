@@ -21,7 +21,7 @@ cards:
     url: "/es/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Oficios que muestra el juego y los de ESX, QBCore y Qbox"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/es/gta-v/groups/"
 icon: "users"

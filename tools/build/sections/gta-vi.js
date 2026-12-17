@@ -15,7 +15,7 @@ const { logoWidth, logoImg, row, vcard, vgrid, factsList, glyphPicture, cardName
 const { page, link, redirectPage } = require('../lib/writer.js');
 const FX = require('../i18n/fivem.js');
 const ORGS = require('../i18n/orgs.js');
-const { viGroupsBody } = require('./groups.js');
+const { buildViGroups } = require('./groups.js');
 const { ART, hero } = require('../lib/data.js');
 
 const DIR = path.join(__dirname, '..', 'data');
@@ -118,7 +118,8 @@ ${t.home.images}
   // Overview, locations, characters, gameplay, sources.
   PAGES.forEach((slug, i) => {
     if (slug === 'vehicles') return;
-    const body = (slug === 'groups' ? viGroupsBody() : read(slug)).replace('<!--REGIONS-->', () => mediaGrid(MEDIA.regions))
+    if (slug === 'groups') return buildViGroups(lang, s, TITLE);
+    const body = read(slug).replace('<!--REGIONS-->', () => mediaGrid(MEDIA.regions))
       .replace('<!--PROTAGONISTS-->', () => mediaGrid(MEDIA.protagonists, 'portrait')).replace('<!--SUPPORTING-->', () => mediaGrid(MEDIA.supporting, 'portrait'));
     page(lang, `gta-vi/${slug}.md`, { title: title(i), parent: TITLE, nav_order: i + 1 }, `
 # ${title(i)}

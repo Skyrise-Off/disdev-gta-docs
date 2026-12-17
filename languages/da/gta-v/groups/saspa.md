@@ -1,7 +1,7 @@
 ---
 title: "San Andreas State Prison Authority"
-parent: "Fraktioner"
-grand_parent: "Bander, fraktioner og erhverv"
+parent: "Politi og sherif"
+grand_parent: "Fraktioner"
 nav_order: 24
 nav_exclude: true
 permalink: "/da/gta-v/groups/saspa.html"
@@ -35,9 +35,12 @@ Relationsgruppen er det navn, spildataene giver denne gruppes peds: den bestemme
 
 ## Køretøjer
 
+### Officielle køretøjer
+
 <div class="vgrid">
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pbus.webp" alt="Police Prison Bus" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#pbus" title="Police Prison Bus">Police Prison Bus</a><span class="vsub vsub--none">Intet mærke</span><dl class="vfields"><div><dt>Model</dt><dd title="pbus"><code>pbus</code><button type="button" class="vcopy" data-copy="pbus" data-done="Kopieret" aria-label="Kopiér pbus" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2287941233"><code>2287941233</code><button type="button" class="vcopy" data-copy="2287941233" data-done="Kopieret" aria-label="Kopiér 2287941233" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Klasse</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>Bagagerum</dt><dd title="Bagi (Kilde: måling i spillet (build 3889))"><span class="vval">Bagi</span></dd></div><div><dt>Bruges af</dt><dd title="SASPA"><span class="vval"><a href="saspa.html">SASPA</a></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pbus.webp" alt="Police Prison Bus" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#pbus" title="Police Prison Bus">Police Prison Bus</a><span class="vsub vsub--none">Intet mærke</span><dl class="vfields"><div><dt>Model</dt><dd title="pbus"><code>pbus</code><button type="button" class="vcopy" data-copy="pbus" data-done="Kopieret" aria-label="Kopiér pbus" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2287941233"><code>2287941233</code><button type="button" class="vcopy" data-copy="2287941233" data-done="Kopieret" aria-label="Kopiér 2287941233" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Klasse</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>Bagagerum</dt><dd title="Bagi (Kilde: måling i spillet (build 3889))"><span class="vval">Bagi</span></dd></div><div><dt>Bruges af</dt><dd title="NOOSE, SASPA"><span class="vval"><a href="noose.html">NOOSE</a>, <a href="saspa.html">SASPA</a></span></dd></div></dl></div></div>
 </div>
+
 
 ## Stationer og baser
 
@@ -49,7 +52,8 @@ Relationsgruppen er det navn, spildataene giver denne gruppes peds: den bestemme
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_State_Prison_Authority" target="_blank" rel="noopener">GTA Wiki: San Andreas State Prison Authority</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
+- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
 
-Set den 2026-12-16.
+Set den 2026-12-17.
 
 <small>Tekniske beskrivelser er på engelsk.</small>

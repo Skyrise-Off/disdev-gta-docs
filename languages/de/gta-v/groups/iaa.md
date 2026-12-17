@@ -1,7 +1,7 @@
 ---
 title: "International Affairs Agency"
-parent: "Fraktionen"
-grand_parent: "Gangs, Fraktionen und Berufe"
+parent: "Bundesbehörden"
+grand_parent: "Fraktionen"
 nav_order: 21
 nav_exclude: true
 permalink: "/de/gta-v/groups/iaa.html"
@@ -33,7 +33,17 @@ Die Beziehungsgruppe ist der Name, den die Spieldaten den Peds dieser Gruppe geb
 
 ## Fahrzeuge
 
-In unseren Quellen ist kein Fahrzeug aufgeführt.
+### Offizielle Fahrzeuge
+
+Es ist kein Fahrzeug mit der Lackierung oder Kennzeichnung dieser Gruppe bekannt.
+
+*The wiki names no IAA vehicle with a livery; only one unmarked vehicle seen in a mission.*
+
+### Auch mit dieser Gruppe gesehen
+
+<div class="vgrid">
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/youga3.webp" alt="Youga Classic 4x4" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/vans.html#youga3" title="Youga Classic 4x4">Youga Classic 4x4</a><a class="vsub" href="../vehicles/brands/bravado.html"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/ee/Bravado-GTAO-TextLogo.png/revision/latest?cb=20210827091327" alt="" loading="lazy" decoding="async"><span>Bravado</span></a><dl class="vfields"><div><dt>Model</dt><dd title="youga3"><code>youga3</code><button type="button" class="vcopy" data-copy="youga3" data-done="Kopiert" aria-label="Kopieren youga3" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="1802742206"><code>1802742206</code><button type="button" class="vcopy" data-copy="1802742206" data-done="Kopiert" aria-label="Kopieren 1802742206" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Los Santos Summer Special (build 2060)"><span class="vval">Los Santos Summer Special (build 2060)</span></dd></div><div><dt>Klasse</dt><dd><span class="vval"><a href="../vehicles/catalogue/vans.html">Vans</a></span></dd></div><div><dt>Kofferraum</dt><dd title="Hinten (Quelle: Messung im Spiel (Build 3889))"><span class="vval">Hinten</span></dd></div><div><dt>Genutzt von</dt><dd title="IAA"><span class="vval"><a href="iaa.html">IAA</a></span></dd></div><div><dt>Hinweis</dt><dd title="Unmarked IAA vehicle in the mission ULP - Counterintelligence"><span class="vval">Unmarked IAA vehicle in the mission ULP - Counterintelligence</span></dd></div></dl></div></div>
+</div>
 
 ## Wachen und Stützpunkte
 
@@ -46,7 +56,8 @@ In unseren Quellen ist kein Fahrzeug aufgeführt.
 
 - <a href="https://gta.fandom.com/wiki/International_Affairs_Agency" target="_blank" rel="noopener">GTA Wiki: International Affairs Agency</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
+- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
 
-Abgerufen am 2026-12-16.
+Abgerufen am 2026-12-17.
 
 <small>Technische Beschreibungen sind auf Englisch.</small>

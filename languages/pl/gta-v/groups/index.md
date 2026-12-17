@@ -21,7 +21,7 @@ cards:
     url: "/pl/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Zawody pokazane w grze oraz zawody ESX, QBCore i Qbox"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/pl/gta-v/groups/"
 icon: "users"

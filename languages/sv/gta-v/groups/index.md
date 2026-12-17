@@ -21,7 +21,7 @@ cards:
     url: "/sv/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Yrken som spelet visar och yrkena i ESX, QBCore och Qbox"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/sv/gta-v/groups/"
 icon: "users"

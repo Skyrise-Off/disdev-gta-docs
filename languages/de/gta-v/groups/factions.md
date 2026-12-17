@@ -4,6 +4,32 @@ parent: "Gangs, Fraktionen und Berufe"
 grand_parent: "GTA V"
 nav_order: 2
 has_toc: false
+cards:
+  - title: "Polizei und Sheriff"
+    url: "/de/gta-v/groups/factions/police-and-sheriff.html"
+    image: "https://docs.fivem.net/vehicles/police.webp"
+    fit: "contain"
+    badge: "5"
+  - title: "Bundesbehörden"
+    url: "/de/gta-v/groups/factions/federal-agencies.html"
+    image: "https://docs.fivem.net/vehicles/fbi.webp"
+    fit: "contain"
+    badge: "3"
+  - title: "Rettungsdienste"
+    url: "/de/gta-v/groups/factions/rescue-services.html"
+    image: "https://docs.fivem.net/vehicles/firetruk.webp"
+    fit: "contain"
+    badge: "3"
+  - title: "Streitkräfte"
+    url: "/de/gta-v/groups/factions/armed-forces.html"
+    image: "https://docs.fivem.net/vehicles/crusader.webp"
+    fit: "contain"
+    badge: "1"
+  - title: "Privater Sicherheitsdienst"
+    url: "/de/gta-v/groups/factions/private-security.html"
+    image: "https://docs.fivem.net/vehicles/stockade.webp"
+    fit: "contain"
+    badge: "3"
 permalink: "/de/gta-v/groups/factions.html"
 icon: "flag"
 lang: "de"
@@ -18,27 +44,4 @@ Polizei, Bundesbehörden, Feuerwehr und Rettungsdienst, Armee und private Sicher
 
 <small>Technische Beschreibungen sind auf Englisch.</small>
 
-<div class="vgrid">
-<div class="vcard" id="lspd"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_y_cop_01.webp" alt="Los Santos Police Department" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="lspd.html" title="Los Santos Police Department">Los Santos Police Department</a><span class="vsub vsub--none">LSPD · City police</span><dl class="vfields"><div><dt>Gebiete</dt><dd title="Mission Row, La Mesa, Vinewood, Vespucci Beach, Del Perro, Rockford Hills"><span class="vval">Mission Row, La Mesa, Vinewood</span></dd></div><div><dt>Peds</dt><dd><span class="vval">2</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">7</span></dd></div></dl></div></div>
-<div class="vcard" id="lssd"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_y_sheriff_01.webp" alt="Los Santos County Sheriff's Department" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="lssd.html" title="Los Santos County Sheriff's Department">Los Santos County Sheriff's Department</a><span class="vsub vsub--none">LSSD · County sheriff</span><dl class="vfields"><div><dt>Gebiete</dt><dd title="Sandy Shores, Paleto Bay"><span class="vval">Sandy Shores, Paleto Bay</span></dd></div><div><dt>Peds</dt><dd><span class="vval">2</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">2</span></dd></div></dl></div></div>
-<div class="vcard" id="sahp"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_y_hwaycop_01.webp" alt="San Andreas Highway Patrol" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="sahp.html" title="San Andreas Highway Patrol">San Andreas Highway Patrol</a><span class="vsub vsub--none">SAHP · State highway patrol</span><dl class="vfields"><div><dt>Peds</dt><dd><span class="vval">1</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
-<div class="vcard" id="fib"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_m_fiboffice_01.webp" alt="Federal Investigation Bureau" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="fib.html" title="Federal Investigation Bureau">Federal Investigation Bureau</a><span class="vsub vsub--none">FIB · Federal agency</span><dl class="vfields"><div><dt>Gebiete</dt><dd title="Downtown"><span class="vval">Downtown</span></dd></div><div><dt>Peds</dt><dd><span class="vval">3</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">2</span></dd></div></dl></div></div>
-<div class="vcard" id="iaa"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_m_ciasec_01.webp" alt="International Affairs Agency" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="iaa.html" title="International Affairs Agency">International Affairs Agency</a><span class="vsub vsub--none">IAA · Intelligence agency</span><dl class="vfields"><div><dt>Gebiete</dt><dd title="Pillbox Hill, Grand Senora Desert"><span class="vval">Pillbox Hill, Grand Senora Desert</span></dd></div><div><dt>Peds</dt><dd><span class="vval">1</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">0</span></dd></div></dl></div></div>
-<div class="vcard" id="noose"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_y_swat_01.webp" alt="National Office of Security Enforcement" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="noose.html" title="National Office of Security Enforcement">National Office of Security Enforcement</a><span class="vsub vsub--none">NOOSE · Federal tactical force</span><dl class="vfields"><div><dt>Gebiete</dt><dd title="Palomino Highlands, Los Santos International Airport"><span class="vval">Palomino Highlands, Los Santos International Airport</span></dd></div><div><dt>Peds</dt><dd><span class="vval">1</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">3</span></dd></div></dl></div></div>
-<div class="vcard" id="park-rangers"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_y_ranger_01.webp" alt="San Andreas State Park Rangers" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="park-rangers.html" title="San Andreas State Park Rangers">San Andreas State Park Rangers</a><span class="vsub vsub--none">SASPR · Park police</span><dl class="vfields"><div><dt>Peds</dt><dd><span class="vval">2</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
-<div class="vcard" id="saspa"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_m_prisguard_01.webp" alt="San Andreas State Prison Authority" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="saspa.html" title="San Andreas State Prison Authority">San Andreas State Prison Authority</a><span class="vsub vsub--none">SASPA · Prison authority</span><dl class="vfields"><div><dt>Peds</dt><dd><span class="vval">3</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
-<div class="vcard" id="coast-guard"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_y_uscg_01.webp" alt="National Coast Guard" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="coast-guard.html" title="National Coast Guard">National Coast Guard</a><span class="vsub vsub--none">USCG · Coast guard</span><dl class="vfields"><div><dt>Peds</dt><dd><span class="vval">1</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">3</span></dd></div></dl></div></div>
-<div class="vcard" id="lsfd"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_y_fireman_01.webp" alt="Los Santos Fire Department" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="lsfd.html" title="Los Santos Fire Department">Los Santos Fire Department</a><span class="vsub vsub--none">LSFD · Fire department</span><dl class="vfields"><div><dt>Peds</dt><dd><span class="vval">1</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">4</span></dd></div></dl></div></div>
-<div class="vcard" id="ems"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_m_paramedic_01.webp" alt="Paramedics (EMS)" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="ems.html" title="Paramedics (EMS)">Paramedics (EMS)</a><span class="vsub vsub--none">EMS · Emergency medical service</span><dl class="vfields"><div><dt>Peds</dt><dd><span class="vval">2</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
-<div class="vcard" id="military"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_m_marine_01.webp" alt="Military (Army)" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="military.html" title="Military (Army)">Military (Army)</a><span class="vsub vsub--none">Army · Armed forces</span><dl class="vfields"><div><dt>Gebiete</dt><dd title="Fort Zancudo"><span class="vval">Fort Zancudo</span></dd></div><div><dt>Peds</dt><dd><span class="vval">7</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">14</span></dd></div></dl></div></div>
-</div>
-
-## Private Sicherheit
-
-<div class="vgrid">
-<div class="vcard" id="merryweather"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_y_blackops_01.webp" alt="Merryweather Security" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="merryweather.html" title="Merryweather Security">Merryweather Security</a><span class="vsub vsub--none">Private military company</span><dl class="vfields"><div><dt>Farbe</dt><dd title="Black and green"><span class="vval"><span class="tint-swatch" style="background: #1f1f22" aria-hidden="true"></span><span class="tint-swatch" style="background: #3f7f3b" aria-hidden="true"></span>Schwarz und Grün</span></dd></div><div><dt>Gebiete</dt><dd title="Elysian Island"><span class="vval">Elysian Island</span></dd></div><div><dt>Peds</dt><dd><span class="vval">4</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">12</span></dd></div></dl></div></div>
-<div class="vcard" id="gruppe-sechs"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/s_m_m_armoured_01.webp" alt="Gruppe Sechs" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="gruppe-sechs.html" title="Gruppe Sechs">Gruppe Sechs</a><span class="vsub vsub--none">Private security company</span><dl class="vfields"><div><dt>Peds</dt><dd><span class="vval">2</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">5</span></dd></div></dl></div></div>
-<div class="vcard" id="securoserv"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/peds/mp_m_securoguard_01.webp" alt="SecuroServ" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="securoserv.html" title="SecuroServ">SecuroServ</a><span class="vsub vsub--none">Private security organization</span><dl class="vfields"><div><dt>Farbe</dt><dd title="Black and red"><span class="vval"><span class="tint-swatch" style="background: #1f1f22" aria-hidden="true"></span><span class="tint-swatch" style="background: #c0392b" aria-hidden="true"></span>Schwarz und Rot</span></dd></div><div><dt>Peds</dt><dd><span class="vval">1</span></dd></div><div><dt>Fahrzeuge</dt><dd><span class="vval">12</span></dd></div></dl></div></div>
-</div>
-
-Quellen: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Abgerufen am 2026-12-16.
+{% include cards.html items=page.cards %}

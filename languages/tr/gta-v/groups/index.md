@@ -21,7 +21,7 @@ cards:
     url: "/tr/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Oyunun gösterdiği meslekler ve ESX, QBCore, Qbox meslekleri"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/tr/gta-v/groups/"
 icon: "users"

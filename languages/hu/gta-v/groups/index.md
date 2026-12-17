@@ -21,7 +21,7 @@ cards:
     url: "/hu/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "A játék foglalkozásai, valamint az ESX, QBCore és Qbox foglalkozásai"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/hu/gta-v/groups/"
 icon: "users"

@@ -1,995 +1,1240 @@
 {
- "source": "GTA Wiki pages (MediaWiki API, 2026-12-16), public code of ESX Legacy, QBCore and Qbox (2026-12-16), site data (vehicles, peds, zones)",
- "note": "game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.",
- "game": [
-  {
-   "slug": "taxi-jobs",
-   "mode": "story",
-   "name": "Taxi jobs",
-   "title": "Taxi driver",
-   "summary": "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.",
-   "place": "Downtown Cab Co.",
-   "vehicles": [
-    "taxi"
-   ],
-   "peds": [],
-   "source": {
-    "label": "GTA Wiki: Taxi Jobs in GTA V",
-    "url": "https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V"
-   }
-  },
-  {
-   "slug": "hunting",
-   "mode": "story",
-   "name": "Hunting",
-   "title": "Hunter",
-   "summary": "Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between 5:00 and 19:00, once he has met Cletus. Each kill is photographed and sent to Cletus, who pays according to the animal and the shot. A Blazer waits outside the trailer.",
-   "place": "Chiliad Mountain State Wilderness",
-   "zone": "Chiliad Mountain State Wilderness",
-   "vehicles": [
-    "blazer"
-   ],
-   "peds": [
-    "ig_cletus"
-   ],
-   "source": {
-    "label": "GTA Wiki: Hunting",
-    "url": "https://gta.fandom.com/wiki/Hunting"
-   }
-  },
-  {
-   "slug": "mechanic",
-   "mode": "both",
-   "name": "Los Santos Customs mechanic",
-   "title": "Mechanic",
-   "summary": "A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two mechanic peds, one of them named LS Customs.",
-   "place": "Los Santos Customs",
-   "vehicles": [],
-   "peds": [
-    "s_m_y_xmech_01",
-    "s_m_y_xmech_02",
-    "csb_hao"
-   ],
-   "source": {
-    "label": "GTA Wiki: Los Santos Customs Mechanic",
-    "url": "https://gta.fandom.com/wiki/Los_Santos_Customs_Mechanic"
-   }
-  },
-  {
-   "slug": "taxi-work",
-   "mode": "online",
-   "name": "Taxi Work",
-   "title": "Taxi driver",
-   "summary": "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi. It cannot be started by a member of an Organization or a Motorcycle Club.",
-   "place": "Downtown Cab Co., East Vinewood",
-   "vehicles": [
-    "taxi"
-   ],
-   "peds": [],
-   "source": {
-    "label": "GTA Wiki: Taxi Work",
-    "url": "https://gta.fandom.com/wiki/Taxi_Work"
-   }
-  },
-  {
-   "slug": "tow-truck-service",
-   "mode": "online",
-   "name": "Tow Truck Service",
-   "title": "Tow truck driver",
-   "summary": "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.",
-   "place": "Salvage Yard",
-   "vehicles": [
-    "towtruck"
-   ],
-   "peds": [],
-   "source": {
-    "label": "GTA Wiki: Tow Truck Service",
-    "url": "https://gta.fandom.com/wiki/Tow_Truck_Service"
-   }
-  },
-  {
-   "slug": "bail-enforcement",
-   "mode": "online",
-   "name": "Bail Office and bounties",
-   "title": "Bounty hunter",
-   "summary": "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.",
-   "place": "Bail Office",
-   "vehicles": [
-    "policet3"
-   ],
-   "peds": [],
-   "source": {
-    "label": "GTA Wiki: Bail Offices",
-    "url": "https://gta.fandom.com/wiki/Bail_Offices"
-   }
-  },
-  {
-   "slug": "organizations",
-   "mode": "online",
-   "name": "Organizations (CEO and VIP)",
-   "title": "Boss of an organization",
-   "summary": "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.",
-   "place": "Office",
-   "vehicles": [],
-   "peds": [
-    "mp_m_securoguard_01"
-   ],
-   "source": {
-    "label": "GTA Wiki: Organizations",
-    "url": "https://gta.fandom.com/wiki/Organizations"
-   }
-  },
-  {
-   "slug": "motorcycle-clubs",
-   "mode": "online",
-   "name": "Motorcycle Clubs",
-   "title": "Club president",
-   "summary": "Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as prospects. The president buys warehouses through The Open Road to earn money for the club.",
-   "place": "Clubhouse",
-   "vehicles": [],
-   "peds": [],
-   "source": {
-    "label": "GTA Wiki: Motorcycle Clubs",
-    "url": "https://gta.fandom.com/wiki/Motorcycle_Clubs"
-   }
-  },
-  {
-   "slug": "security-contracts",
-   "mode": "online",
-   "name": "Security Contracts",
-   "title": "Agency owner",
-   "summary": "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are offered at the Agency computer, with a short wait between two contracts.",
-   "place": "Agency",
-   "vehicles": [],
-   "peds": [
-    "player_one"
-   ],
-   "source": {
-    "label": "GTA Wiki: Security Contracts",
-    "url": "https://gta.fandom.com/wiki/Security_Contracts"
-   }
-  },
-  {
-   "slug": "client-jobs",
-   "mode": "online",
-   "name": "Client Jobs",
-   "title": "Hacker for hire",
-   "summary": "Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving data drives. Four can be played alone, two need two players.",
-   "place": "Terrorbyte",
-   "vehicles": [
-    "terbyte"
-   ],
-   "peds": [],
-   "source": {
-    "label": "GTA Wiki: Client Jobs",
-    "url": "https://gta.fandom.com/wiki/Client_Jobs"
-   }
-  },
-  {
-   "slug": "special-vehicle-work",
-   "mode": "online",
-   "name": "Special Vehicle Work",
-   "title": "Driver and gunner",
-   "summary": "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused, and its vehicle then costs less at Warstock Cache and Carry.",
-   "place": "Office",
-   "vehicles": [],
-   "peds": [],
-   "source": {
-    "label": "GTA Wiki: Special Vehicle Work",
-    "url": "https://gta.fandom.com/wiki/Special_Vehicle_Work"
-   }
-  }
- ],
- "frameworks": {
-  "esx": {
-   "name": "ESX Legacy",
-   "repo": "esx-framework/esx_core",
-   "file": "[core]/es_extended/es_extended.sql",
-   "commit": "03c3fc7",
-   "date": "2026-10-18",
-   "jobs": [
+  "source": "GTA Wiki pages (MediaWiki API, 2026-12-16), public code of ESX Legacy, QBCore and Qbox (2026-12-16), site data (vehicles, peds, zones)",
+  "note": "game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.",
+  "game": [
     {
-     "name": "unemployed",
-     "label": "Unemployed",
-     "type": null,
-     "grades": [
-      "unemployed (grade 0, salary 200)"
-     ]
+      "slug": "taxi-jobs",
+      "mode": "story",
+      "name": "Taxi jobs",
+      "title": "Taxi driver",
+      "summary": "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.",
+      "place": "Downtown Cab Co.",
+      "vehicles": [
+        "taxi"
+      ],
+      "peds": [],
+      "source": {
+        "label": "GTA Wiki: Taxi Jobs in GTA V",
+        "url": "https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V"
+      },
+      "category": "story",
+      "idea": "taxi"
+    },
+    {
+      "slug": "hunting",
+      "mode": "story",
+      "name": "Hunting",
+      "title": "Hunter",
+      "summary": "Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between 5:00 and 19:00, once he has met Cletus. Each kill is photographed and sent to Cletus, who pays according to the animal and the shot. A Blazer waits outside the trailer.",
+      "place": "Chiliad Mountain State Wilderness",
+      "zone": "Chiliad Mountain State Wilderness",
+      "vehicles": [
+        "blazer"
+      ],
+      "peds": [
+        "ig_cletus"
+      ],
+      "source": {
+        "label": "GTA Wiki: Hunting",
+        "url": "https://gta.fandom.com/wiki/Hunting"
+      },
+      "category": "story",
+      "idea": null
+    },
+    {
+      "slug": "ls-customs-mechanic",
+      "mode": "both",
+      "name": "Los Santos Customs mechanic",
+      "title": "Mechanic",
+      "summary": "A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two mechanic peds, one of them named LS Customs.",
+      "place": "Los Santos Customs",
+      "vehicles": [],
+      "peds": [
+        "s_m_y_xmech_01",
+        "s_m_y_xmech_02",
+        "csb_hao"
+      ],
+      "source": {
+        "label": "GTA Wiki: Los Santos Customs Mechanic",
+        "url": "https://gta.fandom.com/wiki/Los_Santos_Customs_Mechanic"
+      },
+      "category": "story",
+      "idea": "mechanic"
+    },
+    {
+      "slug": "taxi-work",
+      "mode": "online",
+      "name": "Taxi Work",
+      "title": "Taxi driver",
+      "summary": "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi. It cannot be started by a member of an Organization or a Motorcycle Club.",
+      "place": "Downtown Cab Co., East Vinewood",
+      "vehicles": [
+        "taxi"
+      ],
+      "peds": [],
+      "source": {
+        "label": "GTA Wiki: Taxi Work",
+        "url": "https://gta.fandom.com/wiki/Taxi_Work"
+      },
+      "category": "online",
+      "idea": "taxi"
+    },
+    {
+      "slug": "tow-truck-service",
+      "mode": "online",
+      "name": "Tow Truck Service",
+      "title": "Tow truck driver",
+      "summary": "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.",
+      "place": "Salvage Yard",
+      "vehicles": [
+        "towtruck"
+      ],
+      "peds": [],
+      "source": {
+        "label": "GTA Wiki: Tow Truck Service",
+        "url": "https://gta.fandom.com/wiki/Tow_Truck_Service"
+      },
+      "category": "online",
+      "idea": "tow"
+    },
+    {
+      "slug": "bail-enforcement",
+      "mode": "online",
+      "name": "Bail Office and bounties",
+      "title": "Bounty hunter",
+      "summary": "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.",
+      "place": "Bail Office",
+      "vehicles": [
+        "policet3"
+      ],
+      "peds": [],
+      "source": {
+        "label": "GTA Wiki: Bail Offices",
+        "url": "https://gta.fandom.com/wiki/Bail_Offices"
+      },
+      "category": "online",
+      "idea": "bounty-hunter"
+    },
+    {
+      "slug": "organizations",
+      "mode": "online",
+      "name": "Organizations (CEO and VIP)",
+      "title": "Boss of an organization",
+      "summary": "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.",
+      "place": "Office",
+      "vehicles": [],
+      "peds": [
+        "mp_m_securoguard_01"
+      ],
+      "source": {
+        "label": "GTA Wiki: Organizations",
+        "url": "https://gta.fandom.com/wiki/Organizations"
+      },
+      "category": "online",
+      "idea": "security"
+    },
+    {
+      "slug": "motorcycle-clubs",
+      "mode": "online",
+      "name": "Motorcycle Clubs",
+      "title": "Club president",
+      "summary": "Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as prospects. The president buys warehouses through The Open Road to earn money for the club.",
+      "place": "Clubhouse",
+      "vehicles": [],
+      "peds": [],
+      "source": {
+        "label": "GTA Wiki: Motorcycle Clubs",
+        "url": "https://gta.fandom.com/wiki/Motorcycle_Clubs"
+      },
+      "category": "online",
+      "idea": null
+    },
+    {
+      "slug": "security-contracts",
+      "mode": "online",
+      "name": "Security Contracts",
+      "title": "Agency owner",
+      "summary": "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are offered at the Agency computer, with a short wait between two contracts.",
+      "place": "Agency",
+      "vehicles": [],
+      "peds": [
+        "player_one"
+      ],
+      "source": {
+        "label": "GTA Wiki: Security Contracts",
+        "url": "https://gta.fandom.com/wiki/Security_Contracts"
+      },
+      "category": "online",
+      "idea": "security"
+    },
+    {
+      "slug": "client-jobs",
+      "mode": "online",
+      "name": "Client Jobs",
+      "title": "Hacker for hire",
+      "summary": "Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving data drives. Four can be played alone, two need two players.",
+      "place": "Terrorbyte",
+      "vehicles": [
+        "terbyte"
+      ],
+      "peds": [],
+      "source": {
+        "label": "GTA Wiki: Client Jobs",
+        "url": "https://gta.fandom.com/wiki/Client_Jobs"
+      },
+      "category": "online",
+      "idea": null
+    },
+    {
+      "slug": "special-vehicle-work",
+      "mode": "online",
+      "name": "Special Vehicle Work",
+      "title": "Driver and gunner",
+      "summary": "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused, and its vehicle then costs less at Warstock Cache and Carry.",
+      "place": "Office",
+      "vehicles": [],
+      "peds": [],
+      "source": {
+        "label": "GTA Wiki: Special Vehicle Work",
+        "url": "https://gta.fandom.com/wiki/Special_Vehicle_Work"
+      },
+      "category": "online",
+      "idea": null
     }
-   ],
-   "gangs": [],
-   "note": "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
-  },
-  "qbcore": {
-   "name": "QBCore",
-   "repo": "qbcore-fivem/qb-core",
-   "file": "shared/jobs.lua and shared/gangs.lua",
-   "commit": "9b3cddc",
-   "date": "2026-08-24",
-   "jobs": [
-    {
-     "name": "unemployed",
-     "label": "Civilian",
-     "type": null,
-     "grades": [
-      "Freelancer"
-     ]
+  ],
+  "frameworks": {
+    "esx": {
+      "name": "ESX Legacy",
+      "repo": "esx-framework/esx_core",
+      "file": "[core]/es_extended/es_extended.sql",
+      "commit": "03c3fc7",
+      "date": "2026-10-18",
+      "jobs": [
+        {
+          "name": "unemployed",
+          "label": "Unemployed",
+          "type": null,
+          "grades": [
+            "unemployed (grade 0, salary 200)"
+          ]
+        }
+      ],
+      "gangs": [],
+      "note": "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
     },
-    {
-     "name": "bus",
-     "label": "Bus",
-     "type": null,
-     "grades": [
-      "Driver"
-     ]
+    "qbcore": {
+      "name": "QBCore",
+      "repo": "qbcore-fivem/qb-core",
+      "file": "shared/jobs.lua and shared/gangs.lua",
+      "commit": "9b3cddc",
+      "date": "2026-08-24",
+      "jobs": [
+        {
+          "name": "unemployed",
+          "label": "Civilian",
+          "type": null,
+          "grades": [
+            "Freelancer"
+          ]
+        },
+        {
+          "name": "bus",
+          "label": "Bus",
+          "type": null,
+          "grades": [
+            "Driver"
+          ]
+        },
+        {
+          "name": "judge",
+          "label": "Honorary",
+          "type": null,
+          "grades": [
+            "Judge"
+          ]
+        },
+        {
+          "name": "lawyer",
+          "label": "Law Firm",
+          "type": null,
+          "grades": [
+            "Associate"
+          ]
+        },
+        {
+          "name": "reporter",
+          "label": "Reporter",
+          "type": null,
+          "grades": [
+            "Journalist"
+          ]
+        },
+        {
+          "name": "trucker",
+          "label": "Trucker",
+          "type": null,
+          "grades": [
+            "Driver"
+          ]
+        },
+        {
+          "name": "tow",
+          "label": "Towing",
+          "type": null,
+          "grades": [
+            "Driver"
+          ]
+        },
+        {
+          "name": "garbage",
+          "label": "Garbage",
+          "type": null,
+          "grades": [
+            "Collector"
+          ]
+        },
+        {
+          "name": "vineyard",
+          "label": "Vineyard",
+          "type": null,
+          "grades": [
+            "Picker"
+          ]
+        },
+        {
+          "name": "hotdog",
+          "label": "Hotdog",
+          "type": null,
+          "grades": [
+            "Sales"
+          ]
+        },
+        {
+          "name": "police",
+          "label": "Law Enforcement",
+          "type": "leo",
+          "grades": [
+            "Recruit",
+            "Officer",
+            "Sergeant",
+            "Lieutenant",
+            "Chief"
+          ]
+        },
+        {
+          "name": "ambulance",
+          "label": "EMS",
+          "type": "ems",
+          "grades": [
+            "Recruit",
+            "Paramedic",
+            "Doctor",
+            "Surgeon",
+            "Chief"
+          ]
+        },
+        {
+          "name": "realestate",
+          "label": "Real Estate",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "House Sales",
+            "Business Sales",
+            "Broker",
+            "Manager"
+          ]
+        },
+        {
+          "name": "taxi",
+          "label": "Taxi",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Driver",
+            "Event Driver",
+            "Sales",
+            "Manager"
+          ]
+        },
+        {
+          "name": "cardealer",
+          "label": "Vehicle Dealer",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Showroom Sales",
+            "Business Sales",
+            "Finance",
+            "Manager"
+          ]
+        },
+        {
+          "name": "mechanic",
+          "label": "LS Customs",
+          "type": "mechanic",
+          "grades": [
+            "Recruit",
+            "Novice",
+            "Experienced",
+            "Advanced",
+            "Manager"
+          ]
+        },
+        {
+          "name": "mechanic2",
+          "label": "LS Customs",
+          "type": "mechanic",
+          "grades": [
+            "Recruit",
+            "Novice",
+            "Experienced",
+            "Advanced",
+            "Manager"
+          ]
+        },
+        {
+          "name": "mechanic3",
+          "label": "LS Customs",
+          "type": "mechanic",
+          "grades": [
+            "Recruit",
+            "Novice",
+            "Experienced",
+            "Advanced",
+            "Manager"
+          ]
+        },
+        {
+          "name": "beeker",
+          "label": "Beeker's Garage",
+          "type": "mechanic",
+          "grades": [
+            "Recruit",
+            "Novice",
+            "Experienced",
+            "Advanced",
+            "Manager"
+          ]
+        },
+        {
+          "name": "bennys",
+          "label": "Benny's Original Motor Works",
+          "type": "mechanic",
+          "grades": [
+            "Recruit",
+            "Novice",
+            "Experienced",
+            "Advanced",
+            "Manager"
+          ]
+        }
+      ],
+      "gangs": [
+        {
+          "name": "lostmc",
+          "label": "The Lost MC",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "ballas",
+          "label": "Ballas",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "vagos",
+          "label": "Vagos",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "cartel",
+          "label": "Cartel",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "families",
+          "label": "Families",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "triads",
+          "label": "Triads",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        }
+      ]
     },
-    {
-     "name": "judge",
-     "label": "Honorary",
-     "type": null,
-     "grades": [
-      "Judge"
-     ]
-    },
-    {
-     "name": "lawyer",
-     "label": "Law Firm",
-     "type": null,
-     "grades": [
-      "Associate"
-     ]
-    },
-    {
-     "name": "reporter",
-     "label": "Reporter",
-     "type": null,
-     "grades": [
-      "Journalist"
-     ]
-    },
-    {
-     "name": "trucker",
-     "label": "Trucker",
-     "type": null,
-     "grades": [
-      "Driver"
-     ]
-    },
-    {
-     "name": "tow",
-     "label": "Towing",
-     "type": null,
-     "grades": [
-      "Driver"
-     ]
-    },
-    {
-     "name": "garbage",
-     "label": "Garbage",
-     "type": null,
-     "grades": [
-      "Collector"
-     ]
-    },
-    {
-     "name": "vineyard",
-     "label": "Vineyard",
-     "type": null,
-     "grades": [
-      "Picker"
-     ]
-    },
-    {
-     "name": "hotdog",
-     "label": "Hotdog",
-     "type": null,
-     "grades": [
-      "Sales"
-     ]
-    },
-    {
-     "name": "police",
-     "label": "Law Enforcement",
-     "type": "leo",
-     "grades": [
-      "Recruit",
-      "Officer",
-      "Sergeant",
-      "Lieutenant",
-      "Chief"
-     ]
-    },
-    {
-     "name": "ambulance",
-     "label": "EMS",
-     "type": "ems",
-     "grades": [
-      "Recruit",
-      "Paramedic",
-      "Doctor",
-      "Surgeon",
-      "Chief"
-     ]
-    },
-    {
-     "name": "realestate",
-     "label": "Real Estate",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "House Sales",
-      "Business Sales",
-      "Broker",
-      "Manager"
-     ]
-    },
-    {
-     "name": "taxi",
-     "label": "Taxi",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Driver",
-      "Event Driver",
-      "Sales",
-      "Manager"
-     ]
-    },
-    {
-     "name": "cardealer",
-     "label": "Vehicle Dealer",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Showroom Sales",
-      "Business Sales",
-      "Finance",
-      "Manager"
-     ]
-    },
-    {
-     "name": "mechanic",
-     "label": "LS Customs",
-     "type": "mechanic",
-     "grades": [
-      "Recruit",
-      "Novice",
-      "Experienced",
-      "Advanced",
-      "Manager"
-     ]
-    },
-    {
-     "name": "mechanic2",
-     "label": "LS Customs",
-     "type": "mechanic",
-     "grades": [
-      "Recruit",
-      "Novice",
-      "Experienced",
-      "Advanced",
-      "Manager"
-     ]
-    },
-    {
-     "name": "mechanic3",
-     "label": "LS Customs",
-     "type": "mechanic",
-     "grades": [
-      "Recruit",
-      "Novice",
-      "Experienced",
-      "Advanced",
-      "Manager"
-     ]
-    },
-    {
-     "name": "beeker",
-     "label": "Beeker's Garage",
-     "type": "mechanic",
-     "grades": [
-      "Recruit",
-      "Novice",
-      "Experienced",
-      "Advanced",
-      "Manager"
-     ]
-    },
-    {
-     "name": "bennys",
-     "label": "Benny's Original Motor Works",
-     "type": "mechanic",
-     "grades": [
-      "Recruit",
-      "Novice",
-      "Experienced",
-      "Advanced",
-      "Manager"
-     ]
+    "qbox": {
+      "name": "Qbox",
+      "repo": "Qbox-project/qbx_core",
+      "file": "shared/jobs.lua and shared/gangs.lua",
+      "commit": "5e43f63",
+      "date": "2026-10-30",
+      "jobs": [
+        {
+          "name": "unemployed",
+          "label": "Civilian",
+          "type": null,
+          "grades": [
+            "Freelancer"
+          ]
+        },
+        {
+          "name": "police",
+          "label": "LSPD",
+          "type": "leo",
+          "grades": [
+            "Recruit",
+            "Officer",
+            "Sergeant",
+            "Lieutenant",
+            "Chief"
+          ]
+        },
+        {
+          "name": "bcso",
+          "label": "BCSO",
+          "type": "leo",
+          "grades": [
+            "Recruit",
+            "Officer",
+            "Sergeant",
+            "Lieutenant",
+            "Chief"
+          ]
+        },
+        {
+          "name": "sasp",
+          "label": "SASP",
+          "type": "leo",
+          "grades": [
+            "Recruit",
+            "Officer",
+            "Sergeant",
+            "Lieutenant",
+            "Chief"
+          ]
+        },
+        {
+          "name": "ambulance",
+          "label": "EMS",
+          "type": "ems",
+          "grades": [
+            "Recruit",
+            "Paramedic",
+            "Doctor",
+            "Surgeon",
+            "Chief"
+          ]
+        },
+        {
+          "name": "realestate",
+          "label": "Real Estate",
+          "type": "realestate",
+          "grades": [
+            "Recruit",
+            "House Sales",
+            "Business Sales",
+            "Broker",
+            "Manager"
+          ]
+        },
+        {
+          "name": "taxi",
+          "label": "Taxi",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Driver",
+            "Event Driver",
+            "Sales",
+            "Manager"
+          ]
+        },
+        {
+          "name": "bus",
+          "label": "Bus",
+          "type": null,
+          "grades": [
+            "Driver"
+          ]
+        },
+        {
+          "name": "cardealer",
+          "label": "Vehicle Dealer",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Showroom Sales",
+            "Business Sales",
+            "Finance",
+            "Manager"
+          ]
+        },
+        {
+          "name": "mechanic",
+          "label": "Mechanic",
+          "type": "mechanic",
+          "grades": [
+            "Recruit",
+            "Novice",
+            "Experienced",
+            "Advanced",
+            "Manager"
+          ]
+        },
+        {
+          "name": "judge",
+          "label": "Honorary",
+          "type": null,
+          "grades": [
+            "Judge"
+          ]
+        },
+        {
+          "name": "lawyer",
+          "label": "Law Firm",
+          "type": null,
+          "grades": [
+            "Associate"
+          ]
+        },
+        {
+          "name": "reporter",
+          "label": "Reporter",
+          "type": null,
+          "grades": [
+            "Journalist"
+          ]
+        },
+        {
+          "name": "trucker",
+          "label": "Trucker",
+          "type": null,
+          "grades": [
+            "Driver"
+          ]
+        },
+        {
+          "name": "tow",
+          "label": "Towing",
+          "type": null,
+          "grades": [
+            "Driver"
+          ]
+        },
+        {
+          "name": "garbage",
+          "label": "Garbage",
+          "type": null,
+          "grades": [
+            "Collector"
+          ]
+        },
+        {
+          "name": "vineyard",
+          "label": "Vineyard",
+          "type": null,
+          "grades": [
+            "Picker"
+          ]
+        },
+        {
+          "name": "hotdog",
+          "label": "Hotdog",
+          "type": null,
+          "grades": [
+            "Sales"
+          ]
+        }
+      ],
+      "gangs": [
+        {
+          "name": "lostmc",
+          "label": "The Lost MC",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "ballas",
+          "label": "Ballas",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "vagos",
+          "label": "Vagos",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "cartel",
+          "label": "Cartel",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "families",
+          "label": "Families",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        },
+        {
+          "name": "triads",
+          "label": "Triads",
+          "type": null,
+          "grades": [
+            "Recruit",
+            "Enforcer",
+            "Shot Caller",
+            "Boss"
+          ]
+        }
+      ]
     }
-   ],
-   "gangs": [
+  },
+  "ideas": [
     {
-     "name": "lostmc",
-     "label": "The Lost MC",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
+      "id": "police",
+      "name": "Police officer",
+      "qbcore": "police",
+      "qbox": "police",
+      "esx": null,
+      "vehicles": [
+        "police",
+        "police2",
+        "police3",
+        "police4",
+        "policeb",
+        "policeb2",
+        "policet",
+        "riot",
+        "predator",
+        "polmav"
+      ],
+      "peds": [
+        "s_m_y_cop_01",
+        "s_f_y_cop_01"
+      ],
+      "group": "lspd",
+      "domain": "public-services",
+      "summary": "The city police of a roleplay server: patrol, traffic stops, investigations and arrests.",
+      "activities": [
+        "Patrol shifts with a partner",
+        "Traffic stops and fines",
+        "Crime scenes and evidence"
+      ],
+      "games": []
     },
     {
-     "name": "ballas",
-     "label": "Ballas",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
+      "id": "sheriff",
+      "name": "Sheriff deputy",
+      "qbcore": null,
+      "qbox": "bcso",
+      "esx": null,
+      "vehicles": [
+        "sheriff",
+        "sheriff2"
+      ],
+      "peds": [
+        "s_m_y_sheriff_01",
+        "s_f_y_sheriff_01"
+      ],
+      "group": "lssd",
+      "domain": "public-services",
+      "summary": "The county sheriff, for the rural areas and the roads outside the city.",
+      "activities": [
+        "Rural patrols",
+        "Court and jail duty",
+        "Search missions in the countryside"
+      ],
+      "games": []
     },
     {
-     "name": "vagos",
-     "label": "Vagos",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
+      "id": "highway-patrol",
+      "name": "Highway patrol",
+      "qbcore": null,
+      "qbox": "sasp",
+      "esx": null,
+      "vehicles": [
+        "policeb",
+        "policeb2"
+      ],
+      "peds": [
+        "s_m_y_hwaycop_01"
+      ],
+      "group": "sahp",
+      "domain": "public-services",
+      "summary": "The state highway patrol, for the freeways and long roads.",
+      "activities": [
+        "Speed checks and pursuits",
+        "Accident response",
+        "Escorting large vehicles"
+      ],
+      "games": []
     },
     {
-     "name": "cartel",
-     "label": "Cartel",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
+      "id": "ems",
+      "name": "Paramedic and doctor",
+      "qbcore": "ambulance",
+      "qbox": "ambulance",
+      "esx": null,
+      "vehicles": [
+        "ambulance"
+      ],
+      "peds": [
+        "s_m_m_paramedic_01",
+        "s_m_m_doctor_01"
+      ],
+      "group": "ems",
+      "domain": "public-services",
+      "summary": "Paramedics and doctors who answer emergency calls and treat injured players.",
+      "activities": [
+        "Emergency calls by ambulance",
+        "Hospital shifts",
+        "Helicopter rescue"
+      ],
+      "games": []
     },
     {
-     "name": "families",
-     "label": "Families",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
+      "id": "fire",
+      "name": "Firefighter",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "firetruk"
+      ],
+      "peds": [
+        "s_m_y_fireman_01",
+        "s_m_y_baywatch_01"
+      ],
+      "group": "lsfd",
+      "domain": "public-services",
+      "summary": "The fire department. The base QBCore and Qbox job lists have no fire job: servers add it themselves.",
+      "activities": [
+        "Fire calls",
+        "Vehicle rescue",
+        "Fire safety checks in businesses"
+      ],
+      "games": []
     },
     {
-     "name": "triads",
-     "label": "Triads",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
+      "id": "mechanic",
+      "name": "Mechanic",
+      "qbcore": "mechanic, mechanic2, mechanic3, beeker, bennys",
+      "qbox": "mechanic",
+      "esx": null,
+      "vehicles": [
+        "towtruck",
+        "towtruck2",
+        "flatbed",
+        "utillitruck"
+      ],
+      "peds": [
+        "s_m_y_xmech_01",
+        "s_m_y_xmech_02"
+      ],
+      "domain": "vehicles",
+      "summary": "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one.",
+      "activities": [
+        "Repairs and tuning",
+        "Painting and custom parts",
+        "Roadside repairs"
+      ],
+      "games": [
+        "ls-customs-mechanic"
+      ]
+    },
+    {
+      "id": "taxi",
+      "name": "Taxi driver",
+      "qbcore": "taxi",
+      "qbox": "taxi",
+      "esx": null,
+      "vehicles": [
+        "taxi"
+      ],
+      "peds": [],
+      "domain": "transport",
+      "summary": "Drivers who carry players across the city for a fare.",
+      "activities": [
+        "Fares from the street or the radio",
+        "Airport runs",
+        "Night shifts"
+      ],
+      "games": [
+        "taxi-jobs",
+        "taxi-work"
+      ]
+    },
+    {
+      "id": "tow",
+      "name": "Tow truck driver",
+      "qbcore": "tow",
+      "qbox": "tow",
+      "esx": null,
+      "vehicles": [
+        "towtruck",
+        "towtruck2",
+        "towtruck3",
+        "towtruck4",
+        "flatbed"
+      ],
+      "peds": [],
+      "domain": "transport",
+      "summary": "Tow truck drivers who move broken or abandoned vehicles.",
+      "activities": [
+        "Calls from players",
+        "Impound runs",
+        "Roadside help"
+      ],
+      "games": [
+        "tow-truck-service"
+      ]
+    },
+    {
+      "id": "bus",
+      "name": "Bus driver",
+      "qbcore": "bus",
+      "qbox": "bus",
+      "esx": null,
+      "vehicles": [
+        "bus",
+        "coach",
+        "tourbus",
+        "rentalbus",
+        "airbus"
+      ],
+      "peds": [
+        "s_m_m_lsmetro_01"
+      ],
+      "domain": "transport",
+      "summary": "Bus drivers on fixed routes.",
+      "activities": [
+        "Scheduled routes",
+        "Tourist tours",
+        "Event shuttles"
+      ],
+      "games": []
+    },
+    {
+      "id": "trucker",
+      "name": "Trucker",
+      "qbcore": "trucker",
+      "qbox": "trucker",
+      "esx": null,
+      "vehicles": [
+        "phantom",
+        "phantom3",
+        "hauler",
+        "packer",
+        "pounder",
+        "benson",
+        "mule",
+        "tanker",
+        "trailers",
+        "trailerlogs"
+      ],
+      "peds": [
+        "s_m_m_trucker_01"
+      ],
+      "domain": "transport",
+      "summary": "Long-distance delivery with trucks and trailers.",
+      "activities": [
+        "Deliveries between companies",
+        "Cargo with a trailer",
+        "Night runs"
+      ],
+      "games": []
+    },
+    {
+      "id": "garbage",
+      "name": "Garbage collector",
+      "qbcore": "garbage",
+      "qbox": "garbage",
+      "esx": null,
+      "vehicles": [
+        "trash",
+        "trash2"
+      ],
+      "peds": [
+        "s_m_y_garbage"
+      ],
+      "domain": "transport",
+      "summary": "Collecting the bins of the city with a garbage truck.",
+      "activities": [
+        "Collection rounds",
+        "Recycling points",
+        "Teamwork with a partner"
+      ],
+      "games": []
+    },
+    {
+      "id": "reporter",
+      "name": "Reporter",
+      "qbcore": "reporter",
+      "qbox": "reporter",
+      "esx": null,
+      "vehicles": [
+        "rumpo",
+        "rumpo2",
+        "conada"
+      ],
+      "peds": [],
+      "domain": "commerce-media",
+      "summary": "Journalists who report what happens in the city.",
+      "activities": [
+        "News articles and live reports",
+        "Interviews",
+        "Event coverage"
+      ],
+      "games": []
+    },
+    {
+      "id": "real-estate",
+      "name": "Real estate agent",
+      "qbcore": "realestate",
+      "qbox": "realestate",
+      "esx": null,
+      "vehicles": [],
+      "peds": [],
+      "domain": "commerce-media",
+      "summary": "Agents who sell and rent properties.",
+      "activities": [
+        "Property visits",
+        "Sales and rents",
+        "Advertising listings"
+      ],
+      "games": []
+    },
+    {
+      "id": "car-dealer",
+      "name": "Car dealer",
+      "qbcore": "cardealer",
+      "qbox": "cardealer",
+      "esx": null,
+      "vehicles": [],
+      "peds": [],
+      "domain": "vehicles",
+      "summary": "Selling vehicles to other players from a showroom.",
+      "activities": [
+        "Test drives",
+        "Sales and financing",
+        "Showroom events"
+      ],
+      "games": []
+    },
+    {
+      "id": "vineyard",
+      "name": "Farm and vineyard worker",
+      "qbcore": "vineyard",
+      "qbox": "vineyard",
+      "esx": null,
+      "vehicles": [],
+      "peds": [],
+      "domain": "everyday",
+      "summary": "Picking grapes on a farm and turning them into wine.",
+      "activities": [
+        "Harvest rounds",
+        "Processing",
+        "Selling the wine"
+      ],
+      "games": []
+    },
+    {
+      "id": "street-vendor",
+      "name": "Street vendor",
+      "qbcore": "hotdog",
+      "qbox": "hotdog",
+      "esx": null,
+      "vehicles": [
+        "taco"
+      ],
+      "peds": [],
+      "domain": "commerce-media",
+      "summary": "A small street stall. QBCore and Qbox call the job hotdog.",
+      "activities": [
+        "Selling food on the street",
+        "Festival stands",
+        "Supplying a stall"
+      ],
+      "games": []
+    },
+    {
+      "id": "security",
+      "name": "Security guard and convoy driver",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "stockade",
+        "stockade3",
+        "boxville5"
+      ],
+      "peds": [
+        "s_m_m_armoured_01",
+        "s_m_m_armoured_02"
+      ],
+      "group": "gruppe-sechs",
+      "domain": "security",
+      "summary": "Private guards for buildings, convoys and events.",
+      "activities": [
+        "Guarding a site",
+        "Escorting cash or people",
+        "Event security"
+      ],
+      "games": [
+        "organizations",
+        "security-contracts"
+      ]
+    },
+    {
+      "id": "lawyer-judge",
+      "name": "Lawyer and judge",
+      "qbcore": "lawyer, judge",
+      "qbox": "lawyer, judge",
+      "esx": null,
+      "vehicles": [],
+      "peds": [],
+      "domain": "public-services",
+      "summary": "The legal side of a server: lawyers defend players, judges run hearings.",
+      "activities": [
+        "Hearings and sentences",
+        "Legal advice in an office",
+        "Contracts and permits"
+      ],
+      "games": []
+    },
+    {
+      "id": "bounty-hunter",
+      "name": "Bounty hunter",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "policet3"
+      ],
+      "peds": [],
+      "domain": "security",
+      "summary": "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.",
+      "activities": [
+        "Tracking a target",
+        "Bringing a person to a bail office",
+        "Teaming up with police"
+      ],
+      "games": [
+        "bail-enforcement"
+      ]
+    },
+    {
+      "id": "park-ranger",
+      "name": "Park ranger",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "pranger"
+      ],
+      "peds": [
+        "s_m_y_ranger_01",
+        "s_f_y_ranger_01"
+      ],
+      "group": "park-rangers",
+      "domain": "public-services",
+      "summary": "Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks.",
+      "activities": [
+        "Patrols of the hills and trails",
+        "Wildlife and hunting checks",
+        "Search and rescue of lost hikers"
+      ],
+      "games": []
+    },
+    {
+      "id": "unemployed",
+      "name": "Unemployed (starting job)",
+      "qbcore": "unemployed",
+      "qbox": "unemployed",
+      "esx": "unemployed",
+      "vehicles": [],
+      "peds": [],
+      "group": null,
+      "domain": "everyday",
+      "summary": "The starting job of every player in ESX Legacy, QBCore and Qbox.",
+      "activities": [
+        "Starting point before a first job",
+        "Looking for work",
+        "Odd jobs"
+      ],
+      "games": []
     }
-   ]
-  },
-  "qbox": {
-   "name": "Qbox",
-   "repo": "Qbox-project/qbx_core",
-   "file": "shared/jobs.lua and shared/gangs.lua",
-   "commit": "5e43f63",
-   "date": "2026-10-30",
-   "jobs": [
-    {
-     "name": "unemployed",
-     "label": "Civilian",
-     "type": null,
-     "grades": [
-      "Freelancer"
-     ]
-    },
-    {
-     "name": "police",
-     "label": "LSPD",
-     "type": "leo",
-     "grades": [
-      "Recruit",
-      "Officer",
-      "Sergeant",
-      "Lieutenant",
-      "Chief"
-     ]
-    },
-    {
-     "name": "bcso",
-     "label": "BCSO",
-     "type": "leo",
-     "grades": [
-      "Recruit",
-      "Officer",
-      "Sergeant",
-      "Lieutenant",
-      "Chief"
-     ]
-    },
-    {
-     "name": "sasp",
-     "label": "SASP",
-     "type": "leo",
-     "grades": [
-      "Recruit",
-      "Officer",
-      "Sergeant",
-      "Lieutenant",
-      "Chief"
-     ]
-    },
-    {
-     "name": "ambulance",
-     "label": "EMS",
-     "type": "ems",
-     "grades": [
-      "Recruit",
-      "Paramedic",
-      "Doctor",
-      "Surgeon",
-      "Chief"
-     ]
-    },
-    {
-     "name": "realestate",
-     "label": "Real Estate",
-     "type": "realestate",
-     "grades": [
-      "Recruit",
-      "House Sales",
-      "Business Sales",
-      "Broker",
-      "Manager"
-     ]
-    },
-    {
-     "name": "taxi",
-     "label": "Taxi",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Driver",
-      "Event Driver",
-      "Sales",
-      "Manager"
-     ]
-    },
-    {
-     "name": "bus",
-     "label": "Bus",
-     "type": null,
-     "grades": [
-      "Driver"
-     ]
-    },
-    {
-     "name": "cardealer",
-     "label": "Vehicle Dealer",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Showroom Sales",
-      "Business Sales",
-      "Finance",
-      "Manager"
-     ]
-    },
-    {
-     "name": "mechanic",
-     "label": "Mechanic",
-     "type": "mechanic",
-     "grades": [
-      "Recruit",
-      "Novice",
-      "Experienced",
-      "Advanced",
-      "Manager"
-     ]
-    },
-    {
-     "name": "judge",
-     "label": "Honorary",
-     "type": null,
-     "grades": [
-      "Judge"
-     ]
-    },
-    {
-     "name": "lawyer",
-     "label": "Law Firm",
-     "type": null,
-     "grades": [
-      "Associate"
-     ]
-    },
-    {
-     "name": "reporter",
-     "label": "Reporter",
-     "type": null,
-     "grades": [
-      "Journalist"
-     ]
-    },
-    {
-     "name": "trucker",
-     "label": "Trucker",
-     "type": null,
-     "grades": [
-      "Driver"
-     ]
-    },
-    {
-     "name": "tow",
-     "label": "Towing",
-     "type": null,
-     "grades": [
-      "Driver"
-     ]
-    },
-    {
-     "name": "garbage",
-     "label": "Garbage",
-     "type": null,
-     "grades": [
-      "Collector"
-     ]
-    },
-    {
-     "name": "vineyard",
-     "label": "Vineyard",
-     "type": null,
-     "grades": [
-      "Picker"
-     ]
-    },
-    {
-     "name": "hotdog",
-     "label": "Hotdog",
-     "type": null,
-     "grades": [
-      "Sales"
-     ]
-    }
-   ],
-   "gangs": [
-    {
-     "name": "lostmc",
-     "label": "The Lost MC",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
-    },
-    {
-     "name": "ballas",
-     "label": "Ballas",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
-    },
-    {
-     "name": "vagos",
-     "label": "Vagos",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
-    },
-    {
-     "name": "cartel",
-     "label": "Cartel",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
-    },
-    {
-     "name": "families",
-     "label": "Families",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
-    },
-    {
-     "name": "triads",
-     "label": "Triads",
-     "type": null,
-     "grades": [
-      "Recruit",
-      "Enforcer",
-      "Shot Caller",
-      "Boss"
-     ]
-    }
-   ]
-  }
- },
- "ideas": [
-  {
-   "id": "police",
-   "name": "Police officer",
-   "qbcore": "police",
-   "qbox": "police",
-   "esx": null,
-   "vehicles": [
-    "police",
-    "police2",
-    "police3",
-    "police4",
-    "policeb"
-   ],
-   "peds": [
-    "s_m_y_cop_01",
-    "s_f_y_cop_01"
-   ],
-   "group": "lspd"
-  },
-  {
-   "id": "sheriff",
-   "name": "Sheriff deputy",
-   "qbcore": null,
-   "qbox": "bcso",
-   "esx": null,
-   "vehicles": [
-    "sheriff",
-    "sheriff2"
-   ],
-   "peds": [
-    "s_m_y_sheriff_01",
-    "s_f_y_sheriff_01"
-   ],
-   "group": "lssd"
-  },
-  {
-   "id": "highway-patrol",
-   "name": "Highway patrol",
-   "qbcore": null,
-   "qbox": "sasp",
-   "esx": null,
-   "vehicles": [
-    "policeb"
-   ],
-   "peds": [
-    "s_m_y_hwaycop_01"
-   ],
-   "group": "sahp"
-  },
-  {
-   "id": "ems",
-   "name": "Paramedic and doctor",
-   "qbcore": "ambulance",
-   "qbox": "ambulance",
-   "esx": null,
-   "vehicles": [
-    "ambulance"
-   ],
-   "peds": [
-    "s_m_m_paramedic_01",
-    "s_m_m_doctor_01"
-   ],
-   "group": "ems"
-  },
-  {
-   "id": "fire",
-   "name": "Firefighter",
-   "qbcore": null,
-   "qbox": null,
-   "esx": null,
-   "vehicles": [
-    "firetruk",
-    "lguard"
-   ],
-   "peds": [
-    "s_m_y_fireman_01",
-    "s_m_y_baywatch_01"
-   ],
-   "group": "lsfd"
-  },
-  {
-   "id": "mechanic",
-   "name": "Mechanic",
-   "qbcore": "mechanic",
-   "qbox": "mechanic",
-   "esx": null,
-   "vehicles": [
-    "towtruck"
-   ],
-   "peds": [
-    "s_m_y_xmech_01",
-    "s_m_y_xmech_02"
-   ]
-  },
-  {
-   "id": "taxi",
-   "name": "Taxi driver",
-   "qbcore": "taxi",
-   "qbox": "taxi",
-   "esx": null,
-   "vehicles": [
-    "taxi"
-   ],
-   "peds": []
-  },
-  {
-   "id": "tow",
-   "name": "Tow truck driver",
-   "qbcore": "tow",
-   "qbox": "tow",
-   "esx": null,
-   "vehicles": [
-    "towtruck",
-    "flatbed"
-   ],
-   "peds": []
-  },
-  {
-   "id": "bus",
-   "name": "Bus driver",
-   "qbcore": "bus",
-   "qbox": "bus",
-   "esx": null,
-   "vehicles": [
-    "bus",
-    "coach"
-   ],
-   "peds": [
-    "s_m_m_lsmetro_01"
-   ]
-  },
-  {
-   "id": "trucker",
-   "name": "Trucker",
-   "qbcore": "trucker",
-   "qbox": "trucker",
-   "esx": null,
-   "vehicles": [
-    "phantom",
-    "packer",
-    "hauler"
-   ],
-   "peds": [
-    "s_m_m_trucker_01"
-   ]
-  },
-  {
-   "id": "garbage",
-   "name": "Garbage collector",
-   "qbcore": "garbage",
-   "qbox": "garbage",
-   "esx": null,
-   "vehicles": [
-    "trash",
-    "trash2"
-   ],
-   "peds": [
-    "s_m_y_garbage"
-   ]
-  },
-  {
-   "id": "reporter",
-   "name": "Reporter",
-   "qbcore": "reporter",
-   "qbox": "reporter",
-   "esx": null,
-   "vehicles": [
-    "rumpo"
-   ],
-   "peds": []
-  },
-  {
-   "id": "real-estate",
-   "name": "Real estate agent",
-   "qbcore": "realestate",
-   "qbox": "realestate",
-   "esx": null,
-   "vehicles": [],
-   "peds": []
-  },
-  {
-   "id": "car-dealer",
-   "name": "Car dealer",
-   "qbcore": "cardealer",
-   "qbox": "cardealer",
-   "esx": null,
-   "vehicles": [],
-   "peds": []
-  },
-  {
-   "id": "vineyard",
-   "name": "Farm and vineyard worker",
-   "qbcore": "vineyard",
-   "qbox": "vineyard",
-   "esx": null,
-   "vehicles": [
-    "tractor2"
-   ],
-   "peds": []
-  },
-  {
-   "id": "street-vendor",
-   "name": "Street vendor",
-   "qbcore": "hotdog",
-   "qbox": "hotdog",
-   "esx": null,
-   "vehicles": [],
-   "peds": []
-  },
-  {
-   "id": "security",
-   "name": "Security guard and convoy driver",
-   "qbcore": null,
-   "qbox": null,
-   "esx": null,
-   "vehicles": [
-    "stockade"
-   ],
-   "peds": [
-    "s_m_m_armoured_01",
-    "s_m_m_armoured_02"
-   ],
-   "group": "gruppe-sechs"
-  },
-  {
-   "id": "lawyer-judge",
-   "name": "Lawyer and judge",
-   "qbcore": "lawyer, judge",
-   "qbox": "lawyer, judge",
-   "esx": null,
-   "vehicles": [],
-   "peds": []
-  },
-  {
-   "id": "bounty-hunter",
-   "name": "Bounty hunter",
-   "qbcore": null,
-   "qbox": null,
-   "esx": null,
-   "vehicles": [
-    "policet3"
-   ],
-   "peds": []
-  },
-  {
-   "id": "park-ranger",
-   "name": "Park ranger",
-   "qbcore": null,
-   "qbox": null,
-   "esx": null,
-   "vehicles": [
-    "pranger"
-   ],
-   "peds": [
-    "s_m_y_ranger_01",
-    "s_f_y_ranger_01"
-   ],
-   "group": "park-rangers"
-  }
- ]
+  ],
+  "domains": [
+    "public-services",
+    "transport",
+    "vehicles",
+    "commerce-media",
+    "security",
+    "everyday"
+  ]
 }

@@ -21,7 +21,7 @@ cards:
     url: "/cs/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Povolání ze hry a povolání ESX, QBCore a Qbox"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/cs/gta-v/groups/"
 icon: "users"

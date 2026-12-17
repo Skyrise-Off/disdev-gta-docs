@@ -21,7 +21,7 @@ cards:
     url: "/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Jobs shown by the game and the jobs of ESX, QBCore and Qbox"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 icon: "users"
 lang: "en"

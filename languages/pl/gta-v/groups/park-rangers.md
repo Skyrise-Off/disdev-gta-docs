@@ -1,7 +1,7 @@
 ---
 title: "San Andreas State Park Rangers"
-parent: "Frakcje"
-grand_parent: "Gangi, frakcje i zawody"
+parent: "Policja i szeryf"
+grand_parent: "Frakcje"
 nav_order: 23
 nav_exclude: true
 permalink: "/pl/gta-v/groups/park-rangers.html"
@@ -21,6 +21,7 @@ A division of the San Andreas Parks Commission that polices Los Santos County an
 <div><dt>Gry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Obszary</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grupa relacji</dt><dd><span class="vval"><code>COP</code></span></dd></div>
+<div><dt>Zawód</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Park ranger</a></span></dd></div>
 </dl>
 
 Grupa relacji to nazwa, jaką dane gry nadają pedom tej grupy: określa, jak traktują inne pedy.
@@ -34,15 +35,19 @@ Grupa relacji to nazwa, jaką dane gry nadają pedom tej grupy: określa, jak tr
 
 ## Pojazdy
 
+### Pojazdy oficjalne
+
 <div class="vgrid">
 <div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pranger.webp" alt="Park Ranger" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#pranger" title="Park Ranger">Park Ranger</a><a class="vsub" href="../vehicles/brands/declasse.html"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/ec/Declasse-Logo-GTAO.png/revision/latest?cb=20181211202722" alt="" loading="lazy" decoding="async"><span>Declasse</span></a><dl class="vfields"><div><dt>Model</dt><dd title="pranger"><code>pranger</code><button type="button" class="vcopy" data-copy="pranger" data-done="Skopiowano" aria-label="Kopiuj pranger" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="741586030"><code>741586030</code><button type="button" class="vcopy" data-copy="741586030" data-done="Skopiowano" aria-label="Kopiuj 741586030" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Klasa</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>Bagażnik</dt><dd title="Z tyłu (Źródło: pomiar w grze (build 3889))"><span class="vval">Z tyłu</span></dd></div><div><dt>Używany przez</dt><dd title="SASPR"><span class="vval"><a href="park-rangers.html">SASPR</a></span></dd></div></dl></div></div>
 </div>
+
 
 ## Źródła
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_State_Park_Rangers" target="_blank" rel="noopener">GTA Wiki: San Andreas State Park Rangers</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
+- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
 
-Sprawdzono 2026-12-16.
+Sprawdzono 2026-12-17.
 
 <small>Opisy techniczne są po angielsku.</small>

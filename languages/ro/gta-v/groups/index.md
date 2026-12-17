@@ -21,7 +21,7 @@ cards:
     url: "/ro/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Meseriile arătate de joc și cele din ESX, QBCore și Qbox"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/ro/gta-v/groups/"
 icon: "users"

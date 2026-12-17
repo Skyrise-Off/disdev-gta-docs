@@ -21,7 +21,7 @@ cards:
     url: "/fr/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Métiers montrés par le jeu et métiers d’ESX, QBCore et Qbox"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/fr/gta-v/groups/"
 icon: "users"

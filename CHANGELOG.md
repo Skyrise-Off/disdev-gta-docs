@@ -8,6 +8,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Fixed
 - After an update of the site, a page could show with the previous styles for up to ten minutes (game logo under the picture instead of over it): the style sheets now carry the build date in their address.
 
+## [2.9.0] - 2026-12-17
+
+### Added
+- Gangs, factions and jobs now follow the same path everywhere: category, sub-category (cards), card, own page. Gangs: street gangs, cartels and mafias, motorcycle clubs, cults and other groups. Factions: police and sheriff, federal agencies, rescue services, armed forces, private security. Jobs: story mode, GTA Online, roleplay jobs by domain (public services, transport, cars and workshops, trade and media, security, farming and daily life) and a reference table of the default jobs of ESX Legacy, QBCore and Qbox.
+- One page per job (21 roleplay jobs, 11 jobs shown by the game): what it is, vehicles and peds as cards, job names and grades in ESX, QBCore and Qbox read in their public code, linked group, activity ideas clearly labelled as ideas, sources. Every default job of the three frameworks has its page.
+- Vehicle lists of the groups reviewed against the texts of the GTA Wiki vehicle pages and its categories: "Official vehicles" (livery, marking or vehicle of the group) apart from "Also seen with this group" (with the mission or update when the source gives it); the cap of 12 vehicles is gone. Build check: every Emergency vehicle belongs to a group or is listed with its reason, no unknown model, no official group without vehicle or written reason.
+- GTA VI: same layout (Gangs, Factions, Jobs, one page per entry), with a confidence level, sources and a spoiler fold ready for the reviewed data.
+
+### Changed
+- Address of the job cards: from `gta-v/groups/jobs.html#<job>` to `gta-v/groups/jobs/<job>.html`; the GTA VI page keeps its old anchors.
+
 ## [2.8.0] - 2026-12-17
 
 ### Added

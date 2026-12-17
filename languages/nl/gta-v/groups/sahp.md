@@ -1,7 +1,7 @@
 ---
 title: "San Andreas Highway Patrol"
-parent: "Facties"
-grand_parent: "Bendes, facties en beroepen"
+parent: "Politie en sheriff"
+grand_parent: "Facties"
 nav_order: 19
 nav_exclude: true
 permalink: "/nl/gta-v/groups/sahp.html"
@@ -21,6 +21,7 @@ The state patrol of the highways, on motorcycles and cruisers. Its officers are 
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Gebieden</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Relatiegroep</dt><dd><span class="vval"><code>COP</code></span></dd></div>
+<div><dt>Beroep</dt><dd><span class="vval"><a href="jobs/highway-patrol.html">Highway patrol</a></span></dd></div>
 </dl>
 
 De relatiegroep is de naam die de spelgegevens aan de peds van deze groep geven: ze bepaalt hoe ze andere peds behandelen.
@@ -33,15 +34,20 @@ De relatiegroep is de naam die de spelgegevens aan de peds van deze groep geven:
 
 ## Voertuigen
 
+### Officiële voertuigen
+
 <div class="vgrid">
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/policeb.webp" alt="Police Bike" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#policeb" title="Police Bike">Police Bike</a><span class="vsub vsub--none">Geen merk</span><dl class="vfields"><div><dt>Model</dt><dd title="policeb"><code>policeb</code><button type="button" class="vcopy" data-copy="policeb" data-done="Gekopieerd" aria-label="Kopiëren policeb" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="4260343491"><code>4260343491</code><button type="button" class="vcopy" data-copy="4260343491" data-done="Gekopieerd" aria-label="Kopiëren 4260343491" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Klasse</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>Kofferbak</dt><dd title="Geen (Bron: voertuigtype, meting in het spel (build 3889))"><span class="vval">Geen</span></dd></div><div><dt>Gebruikt door</dt><dd title="SAHP"><span class="vval"><a href="sahp.html">SAHP</a></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/policeb.webp" alt="Police Bike" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#policeb" title="Police Bike">Police Bike</a><span class="vsub vsub--none">Geen merk</span><dl class="vfields"><div><dt>Model</dt><dd title="policeb"><code>policeb</code><button type="button" class="vcopy" data-copy="policeb" data-done="Gekopieerd" aria-label="Kopiëren policeb" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="4260343491"><code>4260343491</code><button type="button" class="vcopy" data-copy="4260343491" data-done="Gekopieerd" aria-label="Kopiëren 4260343491" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Base game"><span class="vval">Base game</span></dd></div><div><dt>Klasse</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>Kofferbak</dt><dd title="Geen (Bron: voertuigtype, meting in het spel (build 3889))"><span class="vval">Geen</span></dd></div><div><dt>Gebruikt door</dt><dd title="LSPD, SAHP"><span class="vval"><a href="lspd.html">LSPD</a>, <a href="sahp.html">SAHP</a></span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/policeb2.webp" alt="Police Bike" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#policeb2" title="Police Bike">Police Bike</a><a class="vsub" href="../vehicles/brands/western.html"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/68/WMC-GTAO-Logo.png/revision/latest?cb=20200205080924" alt="" loading="lazy" decoding="async"><span>Western Motorcycle Company</span></a><dl class="vfields"><div><dt>Model</dt><dd title="policeb2"><code>policeb2</code><button type="button" class="vcopy" data-copy="policeb2" data-done="Gekopieerd" aria-label="Kopiëren policeb2" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2373455159"><code>2373455159</code><button type="button" class="vcopy" data-copy="2373455159" data-done="Gekopieerd" aria-label="Kopiëren 2373455159" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Money Fronts (build 3570)"><span class="vval">Money Fronts (build 3570)</span></dd></div><div><dt>Klasse</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div><dt>Kofferbak</dt><dd title="Geen (Bron: voertuigtype, meting in het spel (build 3889))"><span class="vval">Geen</span></dd></div><div><dt>Gebruikt door</dt><dd title="LSPD, SAHP"><span class="vval"><a href="lspd.html">LSPD</a>, <a href="sahp.html">SAHP</a></span></dd></div></dl></div></div>
 </div>
+
 
 ## Bronnen
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_Highway_Patrol" target="_blank" rel="noopener">GTA Wiki: San Andreas Highway Patrol</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
+- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
 
-Geraadpleegd op 2026-12-16.
+Geraadpleegd op 2026-12-17.
 
 <small>Technische beschrijvingen zijn in het Engels.</small>

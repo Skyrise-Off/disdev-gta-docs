@@ -21,7 +21,7 @@ cards:
     url: "/nl/gta-v/groups/jobs.html"
     image: "/assets/images/cards/v-jobs.webp"
     text: "Beroepen uit het spel en die van ESX, QBCore en Qbox"
-    badge: "31"
+    badge: "32"
     icon: "tool"
 permalink: "/nl/gta-v/groups/"
 icon: "users"
