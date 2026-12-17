@@ -30,7 +30,7 @@ cards:
     url: "/nl/gta-v/groups/"
     image: "/assets/images/cards/v-gangs.webp"
     text: "Bendes, politie en diensten, particuliere beveiliging en beroepen van San Andreas"
-    badge: "28"
+    badge: "29"
     icon: "users"
   - title: "Bedrijven"
     url: "/nl/gta-v/companies/"

@@ -14,7 +14,7 @@ cards:
     url: "/cs/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Auta a dílny"
     url: "/cs/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/cs/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 permalink: "/cs/gta-v/groups/jobs/roleplay.html"
 lang: "cs"
 generated: true
@@ -45,7 +45,7 @@ nav_url: "/cs/gta-v/groups/jobs.html"
 
 # Roleplayová povolání
 
-Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného kódu frameworků pocházejí jen názvy a hodnosti.
+Tato povolání jsou roleplayové nápady, ne něco, co hra ukazuje: z veřejného kódu frameworků pocházejí jen názvy a hodnosti.
 
 <small>Technické popisy jsou v angličtině.</small>
 

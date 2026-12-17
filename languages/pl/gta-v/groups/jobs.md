@@ -18,7 +18,7 @@ cards:
   - title: "Zawody roleplay"
     url: "/pl/gta-v/groups/jobs/roleplay.html"
     image: "/assets/images/cards/v-jobs.webp"
-    badge: "21"
+    badge: "27"
   - title: "Domyślne prace frameworków"
     url: "/pl/gta-v/groups/jobs/frameworks.html"
     image: "/assets/images/cards/v-jobs.webp"

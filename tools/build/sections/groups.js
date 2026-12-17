@@ -70,7 +70,7 @@ ${O.cards.groups}.
     return vcard({ id: g.slug, media, body: `${cardName(g.name, `../${g.slug}.html`)}${subtitle(g.short ? `${g.short} · ${g.type}` : g.type)}<dl class="vfields">${[
       g.color ? row(O.f.colour, colourText(g.color), g.color) : '',
       g.areas.length ? row(O.f.areas, esc(g.areas.slice(0, 3).map(a => a.label).join(', ')), g.areas.map(a => a.label).join(', ')) : '',
-      row(O.f.ped, String(g.peds.length)), row(X.l.vehOfficial, String(g.vehiclesOfficial.length)), row(X.l.vehSeen, String(nveh - g.vehiclesOfficial.length)),
+      row(O.f.ped, String(g.peds.length)), row(g.kind === 'gang' ? X.l.vehGang : X.l.vehOfficial, String(g.vehiclesOfficial.length)), row(X.l.vehSeen, String(nveh - g.vehiclesOfficial.length)),
     ].join('')}</dl>` });
   };
   const srcLine = `${O.head.src}: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). ${consulted}`;
@@ -104,18 +104,19 @@ ${srcLine}
   }
 
   // ---------- one sheet per group ----------
+  const pedTitle = (m, p) => { if (!p.name) return m; const twin = Object.values(pedByModel).some(o => o !== p && o.name === p.name); return twin ? `${p.name} (${/_f_/.test(m) ? X.l.female : /_m_/.test(m) ? X.l.male : m})` : p.name; };
   const pedCard = m => {
     const p = pedByModel[m];
     return vcard({ media: picture(pedImg(m), p.name || m, t.words.noImage, '', 'person'),
-      body: `${cardName(p.name || m, `${base}characters/${groupOf(m)}.html#${m}`)}${p.name ? subtitle(m) : ''}<dl class="vfields">${codeRow('Model', m, L)}${codeRow('Hash', String(p.hash), L)}${row(C.type, `<code>${esc(p.type)}</code>`, p.type)}</dl>` });
+      body: `${cardName(pedTitle(m, p), `${base}characters/${groupOf(m)}.html#${m}`)}${p.name ? subtitle(m) : ''}<dl class="vfields">${codeRow('Model', m, L)}${codeRow('Hash', String(p.hash), L)}${row(C.type, `<code>${esc(p.type)}</code>`, p.type)}</dl>` });
   };
   const listOf = (names, empty) => names.length ? names.map(n => { const g = ALIAS[n.toLowerCase()]; return g ? sheetLink(g, base) : esc(n); }).join(', ') : empty;
   const hasJob = g => jobs.ideas.filter(i => i.group === g.slug);
   groups.forEach((g, i) => {
     const catDefs = g.kind === 'gang' ? GANG_CATS : FACTION_CATS, def = catDefs.find(d => d[2] === g.category);
     const top = g.kind === 'gang' ? GT.gangs : GT.factions;
-    const areas = g.areas.length ? g.areas.map(a => zoneLink(a, base)).join(', ') : '—';
-    const facts = [[O.f.type, esc(g.type)], g.color ? [O.f.colour, colourText(g.color)] : null, [O.f.games, esc(g.games)], [O.f.areas, areas],
+    const areas = g.areas.length ? g.areas.map(a => zoneLink(a, base)).join(', ') : '';
+    const facts = [[O.f.type, esc(g.type)], g.color ? [O.f.colour, colourText(g.color)] : null, [O.f.games, esc(g.games)], areas ? [O.f.areas, areas] : null,
       [O.f.rel, g.relationshipGroups.length ? g.relationshipGroups.map(r => `<code>${esc(r)}</code>`).join(', ') : '—'],
       hasJob(g).length ? [O.c.job, hasJob(g).map(j => `<a href="jobs/${j.id}.html">${esc(j.name)}</a>`).join(', ')] : null].filter(Boolean);
     const st = g.stations.length ? `\n## ${O.head.st}\n\n| ${O.c.name} | ${O.c.where} |\n|---|---|\n${g.stations.map(x => `| ${esc(x.name)} | ${esc(x.where)} |`).join('\n')}\n` : '';
@@ -124,7 +125,7 @@ ${srcLine}
     const rel = g.kind === 'gang' ? `\n## ${O.head.en}\n\n${listOf(g.enemies, O.w.none)}\n\n## ${O.head.al}\n\n${listOf(g.allies, O.w.none)}\n` : '';
     const reason = (groupsFile.vehicleReasons || {})[g.slug];
     const officialBlock = g.vehiclesOfficial.length ? vehGrid(g.vehiclesOfficial, base, '') : `${X.l.noOfficial}${reason ? `\n\n*${esc(reason)}*` : ''}`;
-    const seenBlock = g.vehiclesSeen.length ? `\n### ${X.l.vehSeen}\n\n${vehGrid(g.vehiclesSeen, base, '')}` : '';
+    const seenBlock = g.vehiclesSeen.length ? `\n### ${g.kind === 'gang' ? X.l.vehMission : X.l.vehSeen}\n\n${vehGrid(g.vehiclesSeen, base, '')}` : '';
     page(lang, `gta-v/groups/${g.slug}.md`, { title: g.name, parent: ST[def[1]], grand_parent: top, nav_order: i + 1, nav_exclude: true }, `
 # ${g.name}
 
@@ -142,7 +143,7 @@ ${g.peds.length ? vgrid(g.peds.map(pedCard)) : O.w.noPed}
 
 ## ${O.head.veh}
 
-### ${X.l.vehOfficial}
+### ${g.kind === 'gang' ? X.l.vehGang : X.l.vehOfficial}
 
 ${officialBlock}
 ${seenBlock}
@@ -235,7 +236,7 @@ ${consulted}${note}
     cards: DOMAINS.map(([slug, key, id]) => ({ title: ST[key], url: link(lang, `/gta-v/groups/jobs/roleplay/${slug}.html`), ...repImage(slug), badge: String(jobs.ideas.filter(i => i.domain === id).length) })) }, `
 # ${ST.roleplay}
 
-${X.l.ideaNote}${note}
+${X.l.ideaList}${note}
 
 {% include cards.html items=page.cards %}
 

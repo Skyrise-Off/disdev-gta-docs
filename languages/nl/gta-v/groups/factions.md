@@ -29,7 +29,7 @@ cards:
     url: "/nl/gta-v/groups/factions/private-security.html"
     image: "https://docs.fivem.net/vehicles/stockade.webp"
     fit: "contain"
-    badge: "3"
+    badge: "4"
 permalink: "/nl/gta-v/groups/factions.html"
 icon: "flag"
 lang: "nl"

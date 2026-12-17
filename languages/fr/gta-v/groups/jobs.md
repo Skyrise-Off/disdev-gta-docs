@@ -18,7 +18,7 @@ cards:
   - title: "Métiers roleplay"
     url: "/fr/gta-v/groups/jobs/roleplay.html"
     image: "/assets/images/cards/v-jobs.webp"
-    badge: "21"
+    badge: "27"
   - title: "Métiers par défaut des frameworks"
     url: "/fr/gta-v/groups/jobs/frameworks.html"
     image: "/assets/images/cards/v-jobs.webp"

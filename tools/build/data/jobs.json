@@ -69,7 +69,9 @@
       "summary": "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi. It cannot be started by a member of an Organization or a Motorcycle Club.",
       "place": "Downtown Cab Co., East Vinewood",
       "vehicles": [
-        "taxi"
+        "taxi",
+        "broadway",
+        "eudora"
       ],
       "peds": [],
       "source": {
@@ -87,7 +89,11 @@
       "summary": "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.",
       "place": "Salvage Yard",
       "vehicles": [
-        "towtruck"
+        "towtruck",
+        "towtruck2",
+        "towtruck3",
+        "towtruck4",
+        "flatbed"
       ],
       "peds": [],
       "source": {
@@ -122,7 +128,21 @@
       "title": "Boss of an organization",
       "summary": "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.",
       "place": "Office",
-      "vehicles": [],
+      "vehicles": [
+        "trailerlarge",
+        "terbyte",
+        "kosatka",
+        "boxville5",
+        "voltic2",
+        "ruiner2",
+        "wastelander",
+        "phantom2",
+        "blazer5",
+        "technical2",
+        "dune4",
+        "sanchez2",
+        "supervolito"
+      ],
       "peds": [
         "mp_m_securoguard_01"
       ],
@@ -140,7 +160,20 @@
       "title": "Club president",
       "summary": "Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as prospects. The president buys warehouses through The Open Road to earn money for the club.",
       "place": "Clubhouse",
-      "vehicles": [],
+      "vehicles": [
+        "slamvan",
+        "moonbeam",
+        "dubsta",
+        "buzzard2",
+        "sanchez2",
+        "dloader",
+        "bodhi2",
+        "havok",
+        "ratbike",
+        "trailerlarge",
+        "terbyte",
+        "kosatka"
+      ],
       "peds": [],
       "source": {
         "label": "GTA Wiki: Motorcycle Clubs",
@@ -156,7 +189,12 @@
       "title": "Agency owner",
       "summary": "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are offered at the Agency computer, with a short wait between two contracts.",
       "place": "Agency",
-      "vehicles": [],
+      "vehicles": [
+        "granger2",
+        "deity",
+        "patriot3",
+        "jubilee"
+      ],
       "peds": [
         "player_one"
       ],
@@ -192,7 +230,17 @@
       "title": "Driver and gunner",
       "summary": "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused, and its vehicle then costs less at Warstock Cache and Carry.",
       "place": "Office",
-      "vehicles": [],
+      "vehicles": [
+        "dune4",
+        "rumpo3",
+        "wastelander",
+        "blazer5",
+        "phantom2",
+        "voltic2",
+        "technical2",
+        "boxville5",
+        "ruiner2"
+      ],
       "peds": [],
       "source": {
         "label": "GTA Wiki: Special Vehicle Work",
@@ -765,12 +813,13 @@
         "police2",
         "police3",
         "police4",
-        "policeb",
-        "policeb2",
+        "police5",
         "policet",
         "riot",
         "predator",
-        "polmav"
+        "polmav",
+        "policeb",
+        "polgauntlet"
       ],
       "peds": [
         "s_m_y_cop_01",
@@ -793,8 +842,7 @@
       "qbox": "bcso",
       "esx": null,
       "vehicles": [
-        "sheriff",
-        "sheriff2"
+        "sheriff"
       ],
       "peds": [
         "s_m_y_sheriff_01",
@@ -817,8 +865,7 @@
       "qbox": "sasp",
       "esx": null,
       "vehicles": [
-        "policeb",
-        "policeb2"
+        "policeb"
       ],
       "peds": [
         "s_m_y_hwaycop_01"
@@ -863,7 +910,10 @@
       "qbox": null,
       "esx": null,
       "vehicles": [
-        "firetruk"
+        "firetruk",
+        "ambulance",
+        "lguard",
+        "blazer2"
       ],
       "peds": [
         "s_m_y_fireman_01",
@@ -889,7 +939,9 @@
         "towtruck",
         "towtruck2",
         "flatbed",
-        "utillitruck"
+        "utillitruck",
+        "utillitruck2",
+        "utillitruck3"
       ],
       "peds": [
         "s_m_y_xmech_01",
@@ -913,7 +965,9 @@
       "qbox": "taxi",
       "esx": null,
       "vehicles": [
-        "taxi"
+        "taxi",
+        "broadway",
+        "eudora"
       ],
       "peds": [],
       "domain": "transport",
@@ -988,11 +1042,18 @@
         "phantom",
         "phantom3",
         "hauler",
+        "hauler2",
         "packer",
         "pounder",
+        "pounder2",
         "benson",
+        "benson2",
+        "biff",
         "mule",
+        "mule2",
+        "mule3",
         "tanker",
+        "tanker2",
         "trailers",
         "trailerlogs"
       ],
@@ -1091,8 +1152,15 @@
       "qbcore": "vineyard",
       "qbox": "vineyard",
       "esx": null,
-      "vehicles": [],
-      "peds": [],
+      "vehicles": [
+        "tractor",
+        "tractor2",
+        "tractor3"
+      ],
+      "peds": [
+        "a_m_m_farmer_01",
+        "s_m_m_fieldworker_01"
+      ],
       "domain": "everyday",
       "summary": "Picking grapes on a farm and turning them into wine.",
       "activities": [
@@ -1130,6 +1198,7 @@
       "vehicles": [
         "stockade",
         "stockade3",
+        "stockade4",
         "boxville5"
       ],
       "peds": [
@@ -1225,6 +1294,172 @@
         "Starting point before a first job",
         "Looking for work",
         "Odd jobs"
+      ],
+      "games": []
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery driver",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "boxville",
+        "boxville2",
+        "boxville3",
+        "boxville4",
+        "speedo",
+        "speedo2",
+        "mule",
+        "pony",
+        "rumpo"
+      ],
+      "peds": [
+        "s_m_m_postal_02",
+        "s_m_m_ups_02"
+      ],
+      "domain": "transport",
+      "summary": "Delivering parcels and goods in vans and small trucks.",
+      "activities": [
+        "Parcel rounds",
+        "Store deliveries",
+        "Express runs"
+      ],
+      "games": []
+    },
+    {
+      "id": "construction",
+      "name": "Construction worker",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "mixer",
+        "mixer2",
+        "dump",
+        "bulldozer",
+        "cutter",
+        "rubble",
+        "tiptruck",
+        "tiptruck2",
+        "flatbed"
+      ],
+      "peds": [
+        "s_m_y_construct_01",
+        "s_m_y_construct_02"
+      ],
+      "domain": "everyday",
+      "summary": "Building sites and road works with heavy machines.",
+      "activities": [
+        "Moving earth",
+        "Pouring concrete",
+        "Road works"
+      ],
+      "games": []
+    },
+    {
+      "id": "docker",
+      "name": "Dock worker",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "handler",
+        "forklift",
+        "docktug",
+        "docktrailer"
+      ],
+      "peds": [
+        "s_m_m_dockwork_01",
+        "s_m_y_dockwork_01"
+      ],
+      "domain": "transport",
+      "summary": "Loading and moving containers in the harbour.",
+      "activities": [
+        "Container handling",
+        "Forklift work",
+        "Towing trailers"
+      ],
+      "games": []
+    },
+    {
+      "id": "farmer",
+      "name": "Farmer",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "tractor",
+        "tractor2",
+        "tractor3",
+        "graintrailer",
+        "duster"
+      ],
+      "peds": [
+        "a_m_m_farmer_01",
+        "s_m_m_fieldworker_01"
+      ],
+      "domain": "everyday",
+      "summary": "Working fields with tractors and trailers.",
+      "activities": [
+        "Ploughing and harvest",
+        "Hauling grain",
+        "Selling produce"
+      ],
+      "games": []
+    },
+    {
+      "id": "pilot",
+      "name": "Pilot",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "airtug",
+        "ripley",
+        "luxor",
+        "shamal",
+        "velum",
+        "mammatus",
+        "dodo",
+        "cuban800",
+        "titan"
+      ],
+      "peds": [
+        "s_m_m_pilot_01",
+        "s_m_y_airworker"
+      ],
+      "domain": "transport",
+      "summary": "Flying passengers and cargo from the airports.",
+      "activities": [
+        "Passenger flights",
+        "Cargo flights",
+        "Airport ground crew"
+      ],
+      "games": []
+    },
+    {
+      "id": "golf",
+      "name": "Golf club staff",
+      "qbcore": null,
+      "qbox": null,
+      "esx": null,
+      "vehicles": [
+        "caddy",
+        "caddy2",
+        "caddy3",
+        "mower"
+      ],
+      "peds": [
+        "a_f_y_golfer_01",
+        "a_m_m_golfer_01"
+      ],
+      "domain": "everyday",
+      "summary": "Running a golf club: carts, mowing and service.",
+      "activities": [
+        "Caddy service",
+        "Mowing the course",
+        "Club bar"
       ],
       "games": []
     }

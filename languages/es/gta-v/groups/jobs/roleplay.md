@@ -14,7 +14,7 @@ cards:
     url: "/es/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Coches y talleres"
     url: "/es/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/es/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 permalink: "/es/gta-v/groups/jobs/roleplay.html"
 lang: "es"
 generated: true
@@ -45,7 +45,7 @@ nav_url: "/es/gta-v/groups/jobs.html"
 
 # Trabajos de rol
 
-Esta página es una idea de rol, no algo que muestre el juego: solo los nombres y rangos del trabajo salen del código público de los frameworks.
+Estos trabajos son ideas de rol, no algo que muestre el juego: solo los nombres y rangos salen del código público de los frameworks.
 
 <small>Las descripciones técnicas están en inglés.</small>
 

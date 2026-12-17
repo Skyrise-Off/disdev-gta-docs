@@ -30,7 +30,7 @@ cards:
     url: "/tr/gta-v/groups/"
     image: "/assets/images/cards/v-gangs.webp"
     text: "San Andreas’ın çeteleri, polis ve hizmetleri, özel güvenlik ve meslekleri"
-    badge: "28"
+    badge: "29"
     icon: "users"
   - title: "Şirketler"
     url: "/tr/gta-v/companies/"

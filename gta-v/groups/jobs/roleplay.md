@@ -14,7 +14,7 @@ cards:
     url: "/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Cars and workshops"
     url: "/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 lang: "en"
 generated: true
 nav_url: "/gta-v/groups/jobs.html"
@@ -44,7 +44,7 @@ nav_url: "/gta-v/groups/jobs.html"
 
 # Roleplay jobs
 
-This page is a roleplay idea, not something the game shows: only the job names and grades come from the public code of the frameworks.
+These jobs are roleplay ideas, not something the game shows: only the job names and grades come from the public code of the frameworks.
 
 {% include cards.html items=page.cards %}
 

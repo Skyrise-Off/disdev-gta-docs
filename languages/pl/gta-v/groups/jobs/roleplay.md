@@ -14,7 +14,7 @@ cards:
     url: "/pl/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Samochody i warsztaty"
     url: "/pl/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/pl/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 permalink: "/pl/gta-v/groups/jobs/roleplay.html"
 lang: "pl"
 generated: true
@@ -45,7 +45,7 @@ nav_url: "/pl/gta-v/groups/jobs.html"
 
 # Zawody roleplay
 
-Ta strona to pomysł na roleplay, a nie coś, co pokazuje gra: z publicznego kodu frameworków pochodzą tylko nazwy i stopnie.
+Te zawody to pomysły na roleplay, a nie coś, co pokazuje gra: z publicznego kodu frameworków pochodzą tylko nazwy i stopnie.
 
 <small>Opisy techniczne są po angielsku.</small>
 

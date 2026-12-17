@@ -14,7 +14,7 @@ cards:
     url: "/da/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Biler og værksteder"
     url: "/da/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/da/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 permalink: "/da/gta-v/groups/jobs/roleplay.html"
 lang: "da"
 generated: true
@@ -45,7 +45,7 @@ nav_url: "/da/gta-v/groups/jobs.html"
 
 # Roleplay-job
 
-Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og grader kommer fra frameworks’ offentlige kode.
+Disse jobs er roleplay-idéer og ikke noget, spillet viser: kun navne og grader kommer fra frameworks’ offentlige kode.
 
 <small>Tekniske beskrivelser er på engelsk.</small>
 

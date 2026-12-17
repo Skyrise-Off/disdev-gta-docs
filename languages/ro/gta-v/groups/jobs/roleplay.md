@@ -14,7 +14,7 @@ cards:
     url: "/ro/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Mașini și ateliere"
     url: "/ro/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/ro/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 permalink: "/ro/gta-v/groups/jobs/roleplay.html"
 lang: "ro"
 generated: true
@@ -45,7 +45,7 @@ nav_url: "/ro/gta-v/groups/jobs.html"
 
 # Meserii roleplay
 
-Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele și gradele jobului provin din codul public al framework-urilor.
+Aceste joburi sunt idei de roleplay, nu ceva ce arată jocul: doar numele și gradele provin din codul public al framework-urilor.
 
 <small>Descrierile tehnice sunt în engleză.</small>
 

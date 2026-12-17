@@ -14,7 +14,7 @@ cards:
     url: "/fr/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Voitures et garages"
     url: "/fr/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/fr/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 permalink: "/fr/gta-v/groups/jobs/roleplay.html"
 lang: "fr"
 generated: true
@@ -45,7 +45,7 @@ nav_url: "/fr/gta-v/groups/jobs.html"
 
 # Métiers roleplay
 
-Cette page est une idée de roleplay, pas quelque chose que le jeu montre : seuls les noms et grades du métier viennent du code public des frameworks.
+Ces métiers sont des idées de roleplay, pas quelque chose que le jeu montre : seuls les noms et grades viennent du code public des frameworks.
 
 <small>Les descriptions techniques sont en anglais.</small>
 

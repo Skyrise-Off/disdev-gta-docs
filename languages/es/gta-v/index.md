@@ -30,7 +30,7 @@ cards:
     url: "/es/gta-v/groups/"
     image: "/assets/images/cards/v-gangs.webp"
     text: "Bandas, policía y servicios, seguridad privada y oficios de San Andreas"
-    badge: "28"
+    badge: "29"
     icon: "users"
   - title: "Empresas"
     url: "/es/gta-v/companies/"

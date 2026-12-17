@@ -18,7 +18,7 @@ cards:
   - title: "Roleplay jobs"
     url: "/gta-v/groups/jobs/roleplay.html"
     image: "/assets/images/cards/v-jobs.webp"
-    badge: "21"
+    badge: "27"
   - title: "Default jobs of the frameworks"
     url: "/gta-v/groups/jobs/frameworks.html"
     image: "/assets/images/cards/v-jobs.webp"

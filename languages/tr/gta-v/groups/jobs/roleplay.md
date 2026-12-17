@@ -14,7 +14,7 @@ cards:
     url: "/tr/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Araçlar ve atölyeler"
     url: "/tr/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/tr/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 permalink: "/tr/gta-v/groups/jobs/roleplay.html"
 lang: "tr"
 generated: true
@@ -45,7 +45,7 @@ nav_url: "/tr/gta-v/groups/jobs.html"
 
 # Roleplay meslekleri
 
-Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızca iş adları ve dereceler framework’lerin herkese açık kodundan gelir.
+Bu işler roleplay fikirleridir, oyunun gösterdiği bir şey değildir: yalnızca adlar ve dereceler framework’lerin herkese açık kodundan gelir.
 
 <small>Teknik açıklamalar İngilizcedir.</small>
 

@@ -14,7 +14,7 @@ cards:
     url: "/nl/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Auto’s en garages"
     url: "/nl/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/nl/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 permalink: "/nl/gta-v/groups/jobs/roleplay.html"
 lang: "nl"
 generated: true
@@ -45,7 +45,7 @@ nav_url: "/nl/gta-v/groups/jobs.html"
 
 # Roleplay-banen
 
-Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banennamen en rangen komen uit de openbare code van de frameworks.
+Deze banen zijn roleplay-ideeën en geen weergave van het spel: alleen de namen en rangen komen uit de openbare code van de frameworks.
 
 <small>Technische beschrijvingen zijn in het Engels.</small>
 

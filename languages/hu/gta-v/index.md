@@ -30,7 +30,7 @@ cards:
     url: "/hu/gta-v/groups/"
     image: "/assets/images/cards/v-gangs.webp"
     text: "San Andreas bandái, rendőrsége és szolgálatai, magánbiztonsága és foglalkozásai"
-    badge: "28"
+    badge: "29"
     icon: "users"
   - title: "Cégek"
     url: "/hu/gta-v/companies/"

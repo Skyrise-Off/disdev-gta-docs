@@ -18,7 +18,7 @@ cards:
   - title: "Roleplay-yrken"
     url: "/sv/gta-v/groups/jobs/roleplay.html"
     image: "/assets/images/cards/v-jobs.webp"
-    badge: "21"
+    badge: "27"
   - title: "Frameworkens standardjobb"
     url: "/sv/gta-v/groups/jobs/frameworks.html"
     image: "/assets/images/cards/v-jobs.webp"

@@ -68,45 +68,54 @@
         }
       ],
       "category": "street",
-      "vehiclesOfficial": [],
+      "vehiclesOfficial": [
+        {
+          "s": "emperor"
+        },
+        {
+          "s": "manana",
+          "note": "In Grand Theft Auto V, there are unique modified topless Mananas belonging to the Los Santos Vagos, Families, and..."
+        },
+        {
+          "s": "tornado"
+        },
+        {
+          "s": "buccaneer"
+        },
+        {
+          "s": "peyote",
+          "note": "In , there are unique modified topless Peyotes belonging to the Los Santos Vagos, Families, and Ballas gangs."
+        },
+        {
+          "s": "cavalcade",
+          "note": "The Families may be seen driving one."
+        },
+        {
+          "s": "baller"
+        },
+        {
+          "s": "bmx"
+        },
+        {
+          "s": "nemesis"
+        },
+        {
+          "s": "manana2"
+        },
+        {
+          "s": "voodoo"
+        },
+        {
+          "s": "primo2"
+        }
+      ],
       "vehiclesSeen": [
         {
-          "s": "cavalcade"
-        },
-        {
-          "s": "cavalcade2"
-        },
-        {
-          "s": "coquette"
-        },
-        {
-          "s": "dubsta"
-        },
-        {
-          "s": "dubsta2"
-        },
-        {
-          "s": "hustler"
-        },
-        {
-          "s": "peyote"
-        },
-        {
-          "s": "radi"
-        },
-        {
-          "s": "sentinel2"
-        },
-        {
-          "s": "sentinel3"
-        },
-        {
-          "s": "speedo"
-        },
-        {
-          "s": "zion"
+          "s": "coquette",
+          "note": "Chasers only"
         }
-      ]
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "ballas",
@@ -171,14 +180,91 @@
       "category": "street",
       "vehiclesOfficial": [
         {
-          "s": "manana"
+          "s": "bmx"
+        },
+        {
+          "s": "buffalo"
+        },
+        {
+          "s": "buccaneer"
+        },
+        {
+          "s": "emperor"
+        },
+        {
+          "s": "felon",
+          "note": "It is sometimes driven by the Ballas members around their territory."
+        },
+        {
+          "s": "manana",
+          "note": "In Grand Theft Auto V, there are unique modified topless Mananas belonging to the Los Santos Vagos, Families, and..."
+        },
+        {
+          "s": "peyote",
+          "note": "In , there are unique modified topless Peyotes belonging to the Los Santos Vagos, Families, and Ballas gangs."
+        },
+        {
+          "s": "jackal"
+        },
+        {
+          "s": "tornado",
+          "note": "Modified purple variants can sometimes be seen driven on the Grove Street cul-de-sac by a Ballas gang member."
+        },
+        {
+          "s": "baller",
+          "note": "Ballas to the Wall  Used by Ballas to chase the player."
+        },
+        {
+          "s": "oracle2"
+        },
+        {
+          "s": "primo"
+        },
+        {
+          "s": "ruffian"
+        },
+        {
+          "s": "oracle"
+        },
+        {
+          "s": "bati"
+        },
+        {
+          "s": "thrust"
+        },
+        {
+          "s": "speedo",
+          "note": "The Ballas, as seen in The Long Stretch."
+        },
+        {
+          "s": "sultan"
+        },
+        {
+          "s": "voodoo"
+        },
+        {
+          "s": "sabregt2",
+          "note": "Scrapyard Survival  Used by attacking Ballas gangsters."
+        },
+        {
+          "s": "chino",
+          "note": "Used by the attacking Ballas during Scrapyard Survival."
+        },
+        {
+          "s": "moonbeam2"
+        },
+        {
+          "s": "faction2"
+        },
+        {
+          "s": "virgo2",
+          "note": "Scrapyard Survival  Used by attacking Ballas members."
+        },
+        {
+          "s": "frogger"
         }
       ],
       "vehiclesSeen": [
-        {
-          "s": "baller",
-          "note": "Holed Up - Burton"
-        },
         {
           "s": "baller2",
           "note": "Holed Up - Burton"
@@ -188,62 +274,15 @@
           "note": "Grove Street Survival"
         },
         {
-          "s": "chino"
-        },
-        {
-          "s": "chino2"
-        },
-        {
-          "s": "dubsta"
-        },
-        {
-          "s": "dubsta2"
-        },
-        {
-          "s": "felon"
-        },
-        {
           "s": "landstalker",
-          "note": "The Long Stretch"
-        },
-        {
-          "s": "radi"
-        },
-        {
-          "s": "sabregt2",
-          "note": "Scrapyard Survival"
-        },
-        {
-          "s": "sentinel2"
-        },
-        {
-          "s": "sentinel3"
-        },
-        {
-          "s": "speedo",
           "note": "The Long Stretch"
         },
         {
           "s": "technical",
           "note": "Series A - Weed"
-        },
-        {
-          "s": "tornado"
-        },
-        {
-          "s": "tornado2"
-        },
-        {
-          "s": "tornado3"
-        },
-        {
-          "s": "tornado4"
-        },
-        {
-          "s": "virgo2",
-          "note": "Scrapyard Survival"
         }
-      ]
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "los-santos-vagos",
@@ -310,95 +349,161 @@
         }
       ],
       "category": "street",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
           "s": "bagger"
         },
         {
-          "s": "baller7"
+          "s": "baller"
         },
         {
-          "s": "bati"
+          "s": "bmx"
         },
         {
-          "s": "bison"
+          "s": "cavalcade"
         },
         {
-          "s": "bison2"
+          "s": "emperor"
         },
         {
-          "s": "bison3"
+          "s": "manana",
+          "note": "In Grand Theft Auto V, there are unique modified topless Mananas belonging to the Los Santos Vagos, Families, and..."
+        },
+        {
+          "s": "peyote",
+          "note": "In , there are unique modified topless Peyotes belonging to the Los Santos Vagos, Families, and Ballas gangs."
+        },
+        {
+          "s": "vigero",
+          "note": "It spawns on Los Santos Vagos territories in Rancho."
+        }
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "bison",
+          "note": "Repossession only"
+        },
+        {
+          "s": "penumbra",
+          "note": "Repossession only"
         },
         {
           "s": "buccaneer2",
           "note": "Finale"
         },
         {
-          "s": "cavalcade"
-        },
-        {
-          "s": "cavalcade2"
-        },
-        {
           "s": "chino2",
           "note": "Finale"
-        },
-        {
-          "s": "manana2"
-        },
-        {
-          "s": "moonbeam2"
         },
         {
           "s": "peyote3",
           "note": "Short Trip - Fire It Up"
         },
         {
-          "s": "primo2",
-          "note": "Short Trip - OG Kush"
+          "s": "tornado5",
+          "note": "Short Trip - Fire It Up"
+        }
+      ],
+      "vehiclesOnline": [
+        {
+          "s": "barrage",
+          "note": "GTA Online"
+        },
+        {
+          "s": "buccaneer",
+          "note": "Custom (GTA Online)"
+        },
+        {
+          "s": "halftrack",
+          "note": "GTA Online"
+        },
+        {
+          "s": "tornado",
+          "note": "Custom (GTA Online)"
         },
         {
           "s": "sabregt2",
-          "note": "Underpass Survival"
-        },
-        {
-          "s": "sanchez2"
-        },
-        {
-          "s": "technical3"
-        },
-        {
-          "s": "tornado"
-        },
-        {
-          "s": "tornado2"
-        },
-        {
-          "s": "tornado3"
-        },
-        {
-          "s": "tornado4"
-        },
-        {
-          "s": "tornado5",
-          "note": "Short Trip - Fire It Up"
-        },
-        {
-          "s": "velum2"
+          "note": "GTA Online"
         },
         {
           "s": "virgo2",
-          "note": "Underpass Survival"
+          "note": "GTA Online"
         },
         {
-          "s": "voodoo"
+          "s": "landstalker2",
+          "note": "GTA Online"
         },
         {
-          "s": "youga4"
+          "s": "faction2",
+          "note": "GTA Online"
         },
         {
-          "s": "youga5"
+          "s": "phoenix",
+          "note": "GTA Online"
+        },
+        {
+          "s": "contender",
+          "note": "GTA Online"
+        },
+        {
+          "s": "granger",
+          "note": "GTA Online"
+        },
+        {
+          "s": "voodoo",
+          "note": "GTA Online"
+        },
+        {
+          "s": "huntley",
+          "note": "GTA Online"
+        },
+        {
+          "s": "tampa3",
+          "note": "GTA Online"
+        },
+        {
+          "s": "pcj",
+          "note": "GTA Online"
+        },
+        {
+          "s": "youga2",
+          "note": "GTA Online"
+        },
+        {
+          "s": "baller7",
+          "note": "GTA Online"
+        },
+        {
+          "s": "frogger",
+          "note": "GTA Online"
+        },
+        {
+          "s": "cargobob",
+          "note": "GTA Online"
+        },
+        {
+          "s": "supervolito",
+          "note": "GTA Online"
+        },
+        {
+          "s": "buzzard",
+          "note": "GTA Online"
+        },
+        {
+          "s": "dinghy",
+          "note": "Nervous Ron & GTA Online"
+        },
+        {
+          "s": "tropic",
+          "note": "GTA Online"
+        },
+        {
+          "s": "velum2",
+          "note": "GTA Online"
+        },
+        {
+          "s": "primo2",
+          "note": "GTA Online"
         }
       ]
     },
@@ -463,49 +568,73 @@
         }
       ],
       "category": "street",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
-          "s": "manana"
+          "s": "peyote"
         },
         {
-          "s": "phantom"
+          "s": "manana",
+          "note": "In GTA Online, a variant used by the Marabunta Grande appears during Last Play - Bad Companies."
         },
         {
-          "s": "phantom4"
+          "s": "rebel2",
+          "note": "Used by rival members of the Varrios Los Aztecas or Marabunta Grande during Trevor's Arms Trafficking Ground missions."
         },
         {
-          "s": "rapidgt"
+          "s": "emperor"
         },
         {
-          "s": "rapidgt2"
+          "s": "virgo2",
+          "note": "Glass Heroes Survival  Used by attacking Marabunta Grande gangsters."
         },
         {
-          "s": "rebel2"
+          "s": "moonbeam2"
         },
         {
           "s": "sabregt2",
-          "note": "Glass Heroes Survival"
+          "note": "Glass Heroes Survival  Used by attacking Marabunta Grande members."
+        },
+        {
+          "s": "faction3"
+        },
+        {
+          "s": "buzzard2"
+        },
+        {
+          "s": "cuban800"
+        },
+        {
+          "s": "technical"
+        },
+        {
+          "s": "tulip"
+        },
+        {
+          "s": "impaler6"
+        }
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "phantom",
+          "note": "Father/Son only"
+        },
+        {
+          "s": "marquis",
+          "note": "stolen from Michael; don't steer"
+        },
+        {
+          "s": "raketrailer",
+          "note": "Father/Son only; used for transporting Michael's yacht"
         },
         {
           "s": "technical3",
           "note": "Last Play - Bad Companies"
-        },
+        }
+      ],
+      "vehiclesOnline": [
         {
-          "s": "tornado"
-        },
-        {
-          "s": "tornado2"
-        },
-        {
-          "s": "tornado3"
-        },
-        {
-          "s": "tornado4"
-        },
-        {
-          "s": "virgo2",
-          "note": "Glass Heroes Survival"
+          "s": "tornado",
+          "note": "cabrio (GTA Online, Business Supplies Steal Mission: Raid Nasty People only)"
         }
       ]
     },
@@ -559,16 +688,87 @@
         }
       ],
       "category": "street",
-      "vehiclesOfficial": [],
+      "vehiclesOfficial": [
+        {
+          "s": "mesa"
+        },
+        {
+          "s": "ingot"
+        },
+        {
+          "s": "sultan"
+        },
+        {
+          "s": "rancherxl"
+        },
+        {
+          "s": "emperor"
+        },
+        {
+          "s": "phoenix"
+        },
+        {
+          "s": "picador"
+        },
+        {
+          "s": "rebel2",
+          "note": "Used by rival members of the Varrios Los Aztecas or Marabunta Grande during Trevor's Arms Trafficking Ground missions."
+        },
+        {
+          "s": "sadler"
+        },
+        {
+          "s": "dubsta"
+        },
+        {
+          "s": "buzzard2"
+        },
+        {
+          "s": "cuban800"
+        }
+      ],
       "vehiclesSeen": [
         {
-          "s": "broadway"
+          "s": "innovation",
+          "note": "Business Supplies Steal Mission: Raid Nasty People only; don't drive"
+        }
+      ],
+      "vehiclesOnline": [
+        {
+          "s": "kuruma",
+          "note": "GTA Online only"
         },
         {
-          "s": "rebel2"
+          "s": "dominator",
+          "note": "GTA Online only"
         },
         {
-          "s": "warrener2"
+          "s": "futo",
+          "note": "GTA Online only"
+        },
+        {
+          "s": "enduro",
+          "note": "GTA Online only"
+        },
+        {
+          "s": "cavalcade",
+          "note": "GTA Online only"
+        },
+        {
+          "s": "huntley",
+          "note": "GTA Online only"
+        },
+        {
+          "s": "frogger",
+          "note": "GTA Online only"
+        },
+        {
+          "s": "warrener2",
+          "note": "GTA Online only"
+        },
+        {
+          "s": "streamer216",
+          "note": "GTA Online only"
         }
       ]
     },
@@ -623,68 +823,74 @@
       "category": "clubs",
       "vehiclesOfficial": [
         {
-          "s": "daemon2"
+          "s": "hexer",
+          "note": "Parked at The Lost MC hideout at Stab City, Blaine County."
         },
         {
-          "s": "slamvan2"
+          "s": "diablous",
+          "note": "Can be found parked on the west side of the Lost MC Clubhouse, in the alleyway."
+        },
+        {
+          "s": "innovation"
+        },
+        {
+          "s": "daemon"
+        },
+        {
+          "s": "dloader"
+        },
+        {
+          "s": "gburrito",
+          "note": "The Gang Burrito is now used by The Lost MC, instead of the Angels of Death."
+        },
+        {
+          "s": "maverick"
+        },
+        {
+          "s": "lectro"
+        },
+        {
+          "s": "sovereign",
+          "note": "Can occasionally be seen driven by pedestrians (often The Lost MC) on the Senora Freeway."
+        },
+        {
+          "s": "ratloader2"
         }
       ],
       "vehiclesSeen": [
         {
-          "s": "bagger"
+          "s": "bagger",
+          "note": "only in The Underbelly Of Paradise"
         },
         {
-          "s": "bison"
-        },
-        {
-          "s": "bison2"
-        },
-        {
-          "s": "bison3"
-        },
-        {
-          "s": "diablous"
-        },
-        {
-          "s": "dune"
-        },
-        {
-          "s": "feltzer2"
-        },
-        {
-          "s": "gburrito",
-          "note": "Stab City Survival"
+          "s": "journey",
+          "note": "Business Supplies Steal Mission: Disrupt Operations only; parked only"
         },
         {
           "s": "gburrito2",
           "note": "Stab City Survival"
+        }
+      ],
+      "vehiclesOnline": [
+        {
+          "s": "slamvan",
+          "note": "TLAD & GTA Online"
         },
         {
-          "s": "hakuchou"
+          "s": "frogger",
+          "note": "GTA Online"
         },
         {
-          "s": "hexer"
+          "s": "benson",
+          "note": "GTA Online"
         },
         {
-          "s": "journey"
+          "s": "dinghy",
+          "note": "GTA Online"
         },
         {
-          "s": "slamvan3"
-        },
-        {
-          "s": "sovereign"
-        },
-        {
-          "s": "tampa"
-        },
-        {
-          "s": "technical3"
-        },
-        {
-          "s": "wolfsbane"
-        },
-        {
-          "s": "zombieb"
+          "s": "regina",
+          "note": "GTA Online"
         }
       ]
     },
@@ -744,21 +950,45 @@
         }
       ],
       "category": "cartels",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
-          "s": "cavalcade3",
-          "note": "Compound Interest"
+          "s": "fugitive",
+          "note": "The car is often used by gangs such as The Professionals, Los Santos Triads and less commonly Kkangpae."
         },
         {
           "s": "dubsta"
         },
         {
-          "s": "dubsta2"
+          "s": "burrito"
         },
         {
-          "s": "fugitive"
+          "s": "bison"
         },
+        {
+          "s": "oracle2"
+        },
+        {
+          "s": "cavalcade"
+        },
+        {
+          "s": "granger"
+        },
+        {
+          "s": "washington"
+        },
+        {
+          "s": "cavalcade3",
+          "note": "Compound Interest  Used by the Los Santos Triads."
+        },
+        {
+          "s": "tailgater2",
+          "note": "Compound Interest  Used by the Los Santos Triads."
+        },
+        {
+          "s": "vamos"
+        }
+      ],
+      "vehiclesSeen": [
         {
           "s": "pony",
           "note": "Truck Hustle"
@@ -766,16 +996,32 @@
         {
           "s": "pony2",
           "note": "Truck Hustle"
+        }
+      ],
+      "vehiclesOnline": [
+        {
+          "s": "hakuchou",
+          "note": "GTA Online"
         },
         {
-          "s": "rumpo"
+          "s": "frogger",
+          "note": "GTA Online"
         },
         {
-          "s": "rumpo2"
+          "s": "cargobob",
+          "note": "GTA Online"
         },
         {
-          "s": "tailgater2",
-          "note": "Compound Interest"
+          "s": "seashark",
+          "note": "GTA Online"
+        },
+        {
+          "s": "dinghy",
+          "note": "GTA Online"
+        },
+        {
+          "s": "bati",
+          "note": "GTA Online; Business Raid: Fake Cash in Trouble only"
         }
       ]
     },
@@ -832,23 +1078,123 @@
         }
       ],
       "category": "cartels",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
-          "s": "comet5"
+          "s": "dubsta"
         },
         {
-          "s": "feltzer2"
+          "s": "fugitive",
+          "note": "The car is often used by gangs such as The Professionals, Los Santos Triads and less commonly Kkangpae."
+        },
+        {
+          "s": "granger"
+        },
+        {
+          "s": "comet2",
+          "note": "Casino Work: When the Chips are Down  If the enemies are Kkangpae, their blue modified Comet will be parked outside..."
+        },
+        {
+          "s": "cavalcade"
+        },
+        {
+          "s": "feltzer2",
+          "note": "Property Management  Two black Feltzers will spawn during a Kkangpae gang attack on a player owned property."
+        }
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "mule",
+          "note": "Nightclub Management: Recover supplies only; not driven"
         },
         {
           "s": "flashgt",
           "note": "Vespucci Canals Survival"
+        }
+      ],
+      "vehiclesOnline": [
+        {
+          "s": "baller",
+          "note": "GTA Online"
         },
         {
-          "s": "fugitive"
+          "s": "barrage",
+          "note": "GTA Online"
         },
         {
-          "s": "insurgent"
+          "s": "dominator",
+          "note": "GTA Online"
+        },
+        {
+          "s": "insurgent",
+          "note": "GTA Online"
+        },
+        {
+          "s": "halftrack",
+          "note": "GTA Online"
+        },
+        {
+          "s": "kuruma",
+          "note": "GTA Online"
+        },
+        {
+          "s": "driftfuto2",
+          "note": "GTA Online"
+        },
+        {
+          "s": "gburrito",
+          "note": "GTA Online"
+        },
+        {
+          "s": "pariah",
+          "note": "GTA Online"
+        },
+        {
+          "s": "bati",
+          "note": "GTA Online"
+        },
+        {
+          "s": "double",
+          "note": "GTA Online"
+        },
+        {
+          "s": "limo2",
+          "note": "GTA Online"
+        },
+        {
+          "s": "technical3",
+          "note": "GTA Online"
+        },
+        {
+          "s": "dune4",
+          "note": "GTA Online"
+        },
+        {
+          "s": "seashark",
+          "note": "GTA Online"
+        },
+        {
+          "s": "dinghy",
+          "note": "GTA Online"
+        },
+        {
+          "s": "jetmax",
+          "note": "GTA Online"
+        },
+        {
+          "s": "buzzard2",
+          "note": "GTA Online"
+        },
+        {
+          "s": "valkyrie2",
+          "note": "GTA Online"
+        },
+        {
+          "s": "supervolito",
+          "note": "GTA Online"
+        },
+        {
+          "s": "frogger",
+          "note": "GTA Online"
         }
       ]
     },
@@ -914,19 +1260,63 @@
         }
       ],
       "category": "cartels",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
-          "s": "caracara"
+          "s": "baller"
         },
         {
-          "s": "caracara2"
+          "s": "cavalcade"
+        }
+      ],
+      "vehiclesSeen": [],
+      "vehiclesOnline": [
+        {
+          "s": "buccaneer2",
+          "note": "GTA Online"
         },
         {
-          "s": "huntley"
+          "s": "caracara",
+          "note": "GTA Online"
         },
         {
-          "s": "jackal"
+          "s": "caracara2",
+          "note": "GTA Online"
+        },
+        {
+          "s": "huntley",
+          "note": "GTA Online"
+        },
+        {
+          "s": "maverick",
+          "note": "GTA Online"
+        },
+        {
+          "s": "buzzard2",
+          "note": "GTA Online"
+        },
+        {
+          "s": "frogger",
+          "note": "GTA Online"
+        },
+        {
+          "s": "rogue",
+          "note": "GTA Online"
+        },
+        {
+          "s": "yosemite3",
+          "note": "GTA Online"
+        },
+        {
+          "s": "hellion",
+          "note": "GTA Online"
+        },
+        {
+          "s": "manchez2",
+          "note": "GTA Online"
+        },
+        {
+          "s": "technical3",
+          "note": "GTA Online"
         }
       ]
     },
@@ -979,16 +1369,61 @@
         }
       ],
       "category": "cartels",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
-          "s": "previon"
+          "s": "tornado"
+        },
+        {
+          "s": "peyote"
+        },
+        {
+          "s": "buccaneer"
         },
         {
           "s": "schafter3",
-          "note": "Heist Prep: Cutting Torch"
+          "note": "Heist Prep: Cutting Torch  Used by the Armenian Mob."
+        },
+        {
+          "s": "suntrap"
+        },
+        {
+          "s": "buzzard2"
+        },
+        {
+          "s": "frogger"
+        },
+        {
+          "s": "maverick"
+        },
+        {
+          "s": "driftfuto2"
+        },
+        {
+          "s": "rumpo"
+        },
+        {
+          "s": "dominator"
+        },
+        {
+          "s": "rogue"
+        },
+        {
+          "s": "caracara"
+        },
+        {
+          "s": "caracara2"
+        },
+        {
+          "s": "driftgauntlet4"
         }
-      ]
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "bati",
+          "note": "Business Raid: Stolen Crystals only"
+        }
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "oneil-brothers",
@@ -1039,18 +1474,31 @@
         }
       ],
       "category": "other",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
-          "s": "cavalcade"
+          "s": "dubsta2"
         },
         {
-          "s": "cavalcade2"
+          "s": "bfinjection"
         },
         {
-          "s": "premier"
+          "s": "dune"
+        },
+        {
+          "s": "bodhi2"
+        },
+        {
+          "s": "sanchez2"
+        },
+        {
+          "s": "blazer"
+        },
+        {
+          "s": "frogger"
         }
-      ]
+      ],
+      "vehiclesSeen": [],
+      "vehiclesOnline": []
     },
     {
       "slug": "altruists",
@@ -1100,15 +1548,29 @@
         }
       ],
       "category": "other",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
-          "s": "kamacho"
+          "s": "ratloader"
         },
         {
-          "s": "technical3"
+          "s": "dloader"
+        },
+        {
+          "s": "rebel"
+        },
+        {
+          "s": "technical3",
+          "note": "Security Contract: Rescue Operation (Trendy Millionaire scenario) – Used by the Altruists."
+        },
+        {
+          "s": "maverick"
+        },
+        {
+          "s": "valkyrie2"
         }
-      ]
+      ],
+      "vehiclesSeen": [],
+      "vehiclesOnline": []
     },
     {
       "slug": "the-professionals",
@@ -1159,27 +1621,82 @@
         }
       ],
       "category": "cartels",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
-          "s": "asterope2",
-          "note": "Current Liabilities"
+          "s": "fugitive",
+          "note": "The car is often used by gangs such as The Professionals, Los Santos Triads and less commonly Kkangpae."
         },
         {
-          "s": "fugitive"
+          "s": "granger"
         },
         {
-          "s": "kamacho",
-          "note": "Casino Story Missions"
+          "s": "bati"
         },
         {
-          "s": "mule4"
+          "s": "contender"
+        },
+        {
+          "s": "cavalcade"
+        },
+        {
+          "s": "speedo"
         },
         {
           "s": "technical3",
-          "note": "Heist Prep: Longfin"
+          "note": "Heist Prep: Longfin  Seen near the location of the Phantom Wedge with its gun manned by a member of The Professionals."
+        },
+        {
+          "s": "maverick"
+        },
+        {
+          "s": "buzzard2"
+        },
+        {
+          "s": "buzzard"
+        },
+        {
+          "s": "bombushka"
+        },
+        {
+          "s": "barrage"
+        },
+        {
+          "s": "dune3"
+        },
+        {
+          "s": "phantom2",
+          "note": "Heist Prep: Longfin  One is provided during this mission, being parked at a random location which is guarded by The..."
+        },
+        {
+          "s": "conada2"
+        },
+        {
+          "s": "valkyrie2"
+        },
+        {
+          "s": "raiden"
+        },
+        {
+          "s": "jugular"
+        },
+        {
+          "s": "sugoi"
+        },
+        {
+          "s": "asterope2",
+          "note": "Current Liabilities  Used by The Professionals."
+        },
+        {
+          "s": "landstalker2"
         }
-      ]
+      ],
+      "vehiclesSeen": [
+        {
+          "s": "kamacho",
+          "note": "Casino Story Missions"
+        }
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "merryweather",
@@ -1243,96 +1760,215 @@
       "category": "private",
       "vehiclesOfficial": [
         {
-          "s": "buzzard"
-        },
-        {
-          "s": "cargoplane"
-        },
-        {
-          "s": "cargoplane2"
-        },
-        {
-          "s": "cuban800"
-        },
-        {
-          "s": "dune3"
-        },
-        {
-          "s": "insurgent"
-        },
-        {
-          "s": "insurgent2"
-        },
-        {
-          "s": "lazer"
-        },
-        {
-          "s": "patriot"
-        },
-        {
-          "s": "savage"
-        },
-        {
-          "s": "valkyrie"
-        },
-        {
-          "s": "kosatka"
-        },
-        {
-          "s": "chernobog"
-        },
-        {
-          "s": "tampa3"
-        },
-        {
-          "s": "halftrack"
-        },
-        {
           "s": "dilettante2",
-          "note": "Merryweather patrol livery"
-        }
-      ],
-      "vehiclesSeen": [
-        {
-          "s": "freight",
-          "note": "Listed in the wiki category Vehicles used by Merryweather"
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "freight2"
+          "s": "packer",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "freightcar"
+          "s": "mesa3",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "freightcar2"
+          "s": "mesa",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "freightcar3"
+          "s": "patriot",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "freightcont1"
+          "s": "contender",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "freightcont2"
+          "s": "landstalker",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "freightgrain"
+          "s": "insurgent",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "metrotrain"
+          "s": "insurgent2",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "tankercar"
+          "s": "dune",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
-          "s": "rallytruck",
-          "note": "Special Vehicle Work: End of Transmission"
+          "s": "dune3",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "brickade",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "barracks",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "chernobog",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "apc",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "rhino",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "buzzard",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "buzzard2",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "maverick",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "frogger",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "valkyrie",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "annihilator",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "savage",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "cargobob",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "cuban800",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "lazer",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "titan",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "mule",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "cargoplane",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "tug",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "avenger",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "dinghy",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "kosatka",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "skylift",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "flatbed",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "wastelander",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "tampa3",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "halftrack",
+          "note": "Listed on the Merryweather wiki page"
         },
         {
           "s": "nightshark",
-          "note": "LSA Operation - Surgical Strike"
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "squaddie",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "vetir",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "menacer",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "patriot3",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "terminus",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "winky",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "tula",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "barrage",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "zhaba",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "alkonost",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "trailerlarge",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "hauler2",
+          "note": "Listed on the Merryweather wiki page"
+        },
+        {
+          "s": "rumpo3",
+          "note": "Listed on the Merryweather wiki page"
         }
-      ]
+      ],
+      "vehiclesSeen": []
     },
     {
       "slug": "gruppe-sechs",
@@ -1371,23 +2007,36 @@
       "vehiclesOfficial": [
         {
           "s": "stockade",
-          "note": "Gruppe Sechs livery"
+          "note": "Gruppe Sechs armoured truck"
         },
         {
-          "s": "stockade3",
-          "note": "Gruppe Sechs livery"
+          "s": "riot2",
+          "note": "RCV, riot vehicle listed on the group page"
         }
       ],
       "vehiclesSeen": [
         {
-          "s": "stockade4",
-          "note": "Online variant of the Stockade; the standard Gruppe Sechs livery is still present"
+          "s": "pbus",
+          "note": "Listed on the group page (Police Prison Bus)"
         },
         {
-          "s": "riot2",
-          "note": "Used by Gruppe Sechs personnel in the preparation Riot Control"
+          "s": "sandking",
+          "note": "Listed on the group page (Sandking XL)"
+        },
+        {
+          "s": "cavalcade",
+          "note": "Listed on the group page"
+        },
+        {
+          "s": "buzzard",
+          "note": "Listed on the group page"
+        },
+        {
+          "s": "boxville3",
+          "note": "Humane Labs and Research Boxville, listed on the group page"
         }
-      ]
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "securoserv",
@@ -1610,46 +2259,96 @@
       "vehiclesOfficial": [
         {
           "s": "police",
-          "note": "Police Cruiser, three models"
+          "note": "Police Cruiser"
         },
         {
-          "s": "police2"
+          "s": "police2",
+          "note": "Police Cruiser (Buffalo)"
         },
         {
-          "s": "police3"
+          "s": "police3",
+          "note": "Police Cruiser (interceptor)"
         },
         {
           "s": "police4",
           "note": "Unmarked Cruiser"
         },
         {
-          "s": "policeb"
-        },
-        {
-          "s": "policeb2"
-        },
-        {
           "s": "policet",
-          "note": "Police Transporter, always with an LSPD officer nearby"
+          "note": "Police Transporter"
         },
         {
           "s": "riot",
-          "note": "Used for roadblocks at high wanted levels"
+          "note": "Police Riot, NOOSE livery but LSPD in normal gameplay"
         },
         {
-          "s": "predator",
-          "note": "LSPD emblem on the boat"
+          "s": "police5",
+          "note": "Stanier LE Cruiser (GTA Online, Chop Shop, LSPD livery option)"
         },
         {
-          "s": "polmav"
+          "s": "polgauntlet",
+          "note": "Gauntlet Interceptor (GTA Online, Chop Shop, LSPD livery option)"
+        },
+        {
+          "s": "polbuffalo",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "polbuffalo6",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "polcaracara",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "poldominator10",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "poldorado",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "polgreenwood",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "polimpaler5",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "polimpaler6",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "polterminus",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "polcoquette4",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
+        },
+        {
+          "s": "polfaction2",
+          "note": "GTA Online, LSPD livery (read on the vehicle page)"
         }
       ],
       "vehiclesSeen": [
         {
-          "s": "buzzard2",
-          "note": "Intended for use by the Los Santos Police Department"
+          "s": "predator",
+          "note": "Police Predator: LSPD at 2 to 5 wanted stars, Coast Guard otherwise"
+        },
+        {
+          "s": "policeb",
+          "note": "Police Bike: used in some missions, SAHP markings in normal gameplay"
+        },
+        {
+          "s": "polmav",
+          "note": "Police Maverick: used in some missions, NOOSE TRU in normal gameplay"
         }
-      ]
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "lssd",
@@ -1712,13 +2411,21 @@
       "category": "police",
       "vehiclesOfficial": [
         {
-          "s": "sheriff"
-        },
-        {
-          "s": "sheriff2"
+          "s": "sheriff",
+          "note": "Sheriff Cruiser, main patrol car"
         }
       ],
-      "vehiclesSeen": []
+      "vehiclesSeen": [
+        {
+          "s": "policet",
+          "note": "Heist Prep: Unmarked Weapons, and parked at Davis Sheriff's Station"
+        },
+        {
+          "s": "polmav",
+          "note": "Parked at Davis station and used in The Paleto Score"
+        }
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "sahp",
@@ -1755,13 +2462,21 @@
       "category": "police",
       "vehiclesOfficial": [
         {
-          "s": "policeb"
-        },
-        {
-          "s": "policeb2"
+          "s": "policeb",
+          "note": "Police Bike, main patrol bike (LSPD markings)"
         }
       ],
-      "vehiclesSeen": []
+      "vehiclesSeen": [
+        {
+          "s": "sheriff",
+          "note": "Raton Canyon easter egg"
+        },
+        {
+          "s": "policet",
+          "note": "Random Event: Police Rescue"
+        }
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "fib",
@@ -1815,16 +2530,21 @@
       "category": "federal",
       "vehiclesOfficial": [
         {
-          "s": "fbi"
+          "s": "fbi",
+          "note": "FIB Buffalo: parked at Satellite Relay Station and used in several GTA Online missions"
         },
         {
-          "s": "fbi2"
-        },
-        {
-          "s": "buzzard"
+          "s": "fbi2",
+          "note": "FIB Granger: parked at Satellite Relay Station and used in several GTA Online missions"
         }
       ],
-      "vehiclesSeen": []
+      "vehiclesSeen": [
+        {
+          "s": "buzzard",
+          "note": "Listed in the wiki category of vehicles used by the FIB"
+        }
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "iaa",
@@ -1875,13 +2595,17 @@
         }
       ],
       "category": "federal",
-      "vehiclesOfficial": [],
-      "vehiclesSeen": [
+      "vehiclesOfficial": [
         {
-          "s": "youga3",
-          "note": "Unmarked IAA vehicle in the mission ULP - Counterintelligence"
+          "s": "conada",
+          "note": "Listed on the IAA wiki page (GTA Online)"
+        },
+        {
+          "s": "greenwood",
+          "note": "Listed on the IAA wiki page (GTA Online)"
         }
-      ]
+      ],
+      "vehiclesSeen": []
     },
     {
       "slug": "noose",
@@ -1936,27 +2660,33 @@
       "category": "federal",
       "vehiclesOfficial": [
         {
-          "s": "annihilator"
+          "s": "riot",
+          "note": "Police Riot, NOOSE livery"
         },
         {
-          "s": "apc"
+          "s": "annihilator",
+          "note": "Annihilator"
         },
         {
-          "s": "riot"
-        },
-        {
-          "s": "pbus"
-        },
-        {
-          "s": "polmav"
+          "s": "apc",
+          "note": "APC (GTA Online)"
         }
       ],
       "vehiclesSeen": [
         {
-          "s": "swift",
-          "note": "Seen at the NOOSE headquarters"
+          "s": "sheriff2",
+          "note": "Sheriff SUV, operated by NOOSE TRU in normal gameplay"
+        },
+        {
+          "s": "polmav",
+          "note": "Police Maverick, NOOSE TRU in normal gameplay"
+        },
+        {
+          "s": "pbus",
+          "note": "Police Prison Bus, NOOSE livery"
         }
-      ]
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "park-rangers",
@@ -1994,10 +2724,12 @@
       "category": "police",
       "vehiclesOfficial": [
         {
-          "s": "pranger"
+          "s": "pranger",
+          "note": "Park Ranger"
         }
       ],
-      "vehiclesSeen": []
+      "vehiclesSeen": [],
+      "vehiclesOnline": []
     },
     {
       "slug": "saspa",
@@ -2042,10 +2774,12 @@
       "category": "police",
       "vehiclesOfficial": [
         {
-          "s": "pbus"
+          "s": "pbus",
+          "note": "Police Prison Bus, the prison service main vehicle"
         }
       ],
-      "vehiclesSeen": []
+      "vehiclesSeen": [],
+      "vehiclesOnline": []
     },
     {
       "slug": "coast-guard",
@@ -2081,10 +2815,16 @@
       "vehiclesOfficial": [
         {
           "s": "predator",
-          "note": "National Coast Guard variant"
+          "note": "Police Predator, National Coast Guard in normal gameplay"
         }
       ],
-      "vehiclesSeen": []
+      "vehiclesSeen": [
+        {
+          "s": "tula",
+          "note": "Livery only (wiki group page)"
+        }
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "lsfd",
@@ -2152,16 +2892,41 @@
       "category": "rescue",
       "vehiclesOfficial": [
         {
-          "s": "firetruk"
+          "s": "firetruk",
+          "note": "Fire Truck"
         },
         {
-          "s": "lguard"
+          "s": "ambulance",
+          "note": "Ambulance, driven by LSFD paramedics"
         },
         {
-          "s": "blazer2"
+          "s": "lguard",
+          "note": "Lifeguard"
+        },
+        {
+          "s": "blazer2",
+          "note": "Blazer Lifeguard"
+        },
+        {
+          "s": "seashark2",
+          "note": "Seashark (lifeguard)"
+        },
+        {
+          "s": "seashark3",
+          "note": "Seashark (lifeguard)"
         }
       ],
-      "vehiclesSeen": []
+      "vehiclesSeen": [
+        {
+          "s": "polmav",
+          "note": "Air Ambulance variant at Central Los Santos Medical Center"
+        },
+        {
+          "s": "frogger",
+          "note": "Frogger in Dew Yellow with lifeguard markings over Vespucci Beach"
+        }
+      ],
+      "vehiclesOnline": []
     },
     {
       "slug": "ems",
@@ -2257,94 +3022,217 @@
       "category": "military",
       "vehiclesOfficial": [
         {
-          "s": "rhino"
+          "s": "rhino",
+          "note": "Army vehicle of the story game"
         },
         {
-          "s": "lazer"
+          "s": "crusader",
+          "note": "Army vehicle of the story game"
         },
         {
-          "s": "titan"
+          "s": "barracks",
+          "note": "Army vehicle of the story game"
         },
         {
-          "s": "crusader"
+          "s": "barracks3",
+          "note": "Army vehicle of the story game"
         },
         {
-          "s": "squaddie"
+          "s": "armytanker",
+          "note": "Army vehicle of the story game"
         },
         {
-          "s": "minitank"
+          "s": "armytrailer",
+          "note": "Army vehicle of the story game"
         },
         {
-          "s": "tula"
+          "s": "cargobob",
+          "note": "Army vehicle of the story game"
         },
         {
-          "s": "annihilator2"
+          "s": "lazer",
+          "note": "Army vehicle of the story game"
         },
         {
-          "s": "valkyrie"
+          "s": "titan",
+          "note": "Army vehicle of the story game"
+        },
+        {
+          "s": "miljet",
+          "note": "Army vehicle of the story game"
+        },
+        {
+          "s": "besra",
+          "note": "Army vehicle of the story game"
+        },
+        {
+          "s": "buzzard",
+          "note": "Parked at Fort Zancudo"
         }
       ],
       "vehiclesSeen": [
         {
+          "s": "barracks2",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "apc",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "halftrack",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "armytrailer2",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "barrage",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "khanjali",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "thruster",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "chernobog",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "trailersmall2",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "squaddie",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "hauler2",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "trailerlarge",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "annihilator",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "savage",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "valkyrie",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "valkyrie2",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
           "s": "hunter",
-          "note": "Desert camo livery similar to the Fort Zancudo vehicles"
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "strikeforce",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "hydra",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "nokota",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "rogue",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "starling",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "pyro",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "mogul",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "bombushka",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "avenger",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "volatol",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "minitank",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "vetir",
+          "note": "GTA Online military vehicle (army livery or logo)"
+        },
+        {
+          "s": "tula",
+          "note": "GTA Online military vehicle (army livery or logo)"
         }
       ]
+    },
+    {
+      "slug": "bobcat-security",
+      "kind": "private",
+      "name": "Bobcat Security",
+      "short": null,
+      "type": "Private security company",
+      "color": null,
+      "games": "GTA V, GTA Online",
+      "summary": "A secured-transport and home-security company. Its armoured trucks are the ones robbed in the prologue (North Yankton) and delivered in Safeguard Deliveries (GTA Online).",
+      "stations": [],
+      "interiors": [],
+      "areas": [],
+      "areasNote": null,
+      "peds": [],
+      "relationshipGroups": [],
+      "enemies": [],
+      "allies": [],
+      "status": "active",
+      "sources": [
+        {
+          "label": "GTA Wiki: Bobcat Security",
+          "url": "https://gta.fandom.com/wiki/Bobcat_Security"
+        }
+      ],
+      "category": "private",
+      "vehiclesOfficial": [
+        {
+          "s": "stockade3",
+          "note": "Snow Stockade seen in the prologue (North Yankton)"
+        },
+        {
+          "s": "stockade4",
+          "note": "Bobcat Security Stockade (GTA Online, Safeguard Deliveries)"
+        }
+      ],
+      "vehiclesSeen": [],
+      "vehiclesOnline": []
     }
   ],
   "lawEnforcementOther": [
-    {
-      "s": "polbuffalo",
-      "reason": "A Safehouse in the Hills update"
-    },
-    {
-      "s": "polbuffalo6",
-      "reason": "A Safehouse in the Hills update"
-    },
-    {
-      "s": "polcaracara",
-      "reason": "Agents of Sabotage update"
-    },
-    {
-      "s": "polcoquette4",
-      "reason": "Agents of Sabotage update"
-    },
-    {
-      "s": "poldominator10",
-      "reason": "Bottom Dollar Bounties update"
-    },
-    {
-      "s": "poldorado",
-      "reason": "Bottom Dollar Bounties update"
-    },
-    {
-      "s": "polfaction2",
-      "reason": "Agents of Sabotage update"
-    },
-    {
-      "s": "polgauntlet",
-      "reason": "The Chop Shop update"
-    },
-    {
-      "s": "polgreenwood",
-      "reason": "Bottom Dollar Bounties update"
-    },
-    {
-      "s": "polimpaler5",
-      "reason": "Bottom Dollar Bounties update"
-    },
-    {
-      "s": "polimpaler6",
-      "reason": "Bottom Dollar Bounties update"
-    },
-    {
-      "s": "polterminus",
-      "reason": "Agents of Sabotage update"
-    },
-    {
-      "s": "police5",
-      "reason": "The Chop Shop update"
-    },
     {
       "s": "policeold1",
       "reason": "North Yankton State Patrol, snow"
@@ -2356,6 +3244,10 @@
     {
       "s": "policet3",
       "reason": "Bail Enforcement, see Jobs"
+    },
+    {
+      "s": "policeb2",
+      "reason": "Custom Police Bike variant (Liberty City style, The Ballad of Gay Tony); no San Andreas agency is shown using it"
     }
   ],
   "vehiclesNote": "Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.",

@@ -14,7 +14,7 @@ cards:
     url: "/hu/gta-v/groups/jobs/roleplay/transport.html"
     image: "https://docs.fivem.net/vehicles/bus.webp"
     fit: "contain"
-    badge: "5"
+    badge: "8"
   - title: "Autók és műhelyek"
     url: "/hu/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
     image: "https://docs.fivem.net/vehicles/towtruck.webp"
@@ -34,7 +34,7 @@ cards:
     url: "/hu/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
-    badge: "2"
+    badge: "5"
 permalink: "/hu/gta-v/groups/jobs/roleplay.html"
 lang: "hu"
 generated: true
@@ -45,7 +45,7 @@ nav_url: "/hu/gta-v/groups/jobs.html"
 
 # Roleplay foglalkozások
 
-Ez az oldal roleplay-ötlet, nem a játék mutatja: csak a munkák nevei és rangjai származnak a keretrendszerek nyilvános kódjából.
+Ezek a munkák roleplay-ötletek, nem a játék mutatja őket: csak a nevek és rangok származnak a keretrendszerek nyilvános kódjából.
 
 <small>A műszaki leírások angol nyelvűek.</small>
 
