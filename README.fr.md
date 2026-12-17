@@ -60,6 +60,7 @@ Des projets gratuits et open source, de la même équipe :
 - [DisDev Item Images](https://github.com/Skyrise-Off/disdev-item-images) : icônes d’objets gratuites pour les inventaires FiveM (CC0).
 - [DisDev GTA5 Minigames](https://github.com/Skyrise-Off/disdev-gta5-minigames) : les minijeux de GTA V (piratage, perçage, coffre-fort) pour les développeurs FiveM (MIT).
 - [DisDev ox_target](https://github.com/Skyrise-Off/disdev-ox-target) : invites de proximité pour ox_target : approchez-vous et appuyez sur E (MIT).
+- [DisDev Vehicles](https://github.com/Skyrise-Off/disdev-vehicles) : clés, verrouillage, portes, sièges, coffres, vol et carburant pour les véhicules FiveM (MIT).
 
 ## Crédits, sources et conformité
 
