@@ -37,7 +37,7 @@
 Browse it on the website: every level is a grid of cards, down to the vehicle or weapon you are looking for.
 
 - **FiveM.** The frameworks (ESX Legacy, QBCore, Qbox, ox_core, with ND and vRP in short) side by side with their API, accounts, events and tables; the libraries scripts call (ox_lib, oxmysql, PolyZone…) and the ready-to-use resources (ox_inventory, ox_target, ox_doorlock, pma-voice…), each with a DisDev group for our free public ones; developer tools; the basics (resource structure, `fxmanifest.lua`, state bags, OneSync, NUI, `server.cfg`, game builds, a full `sv_enforceGameBuild` page with every build and what it adds, Asset Escrow); 12 step-by-step tutorials (install a server on Windows or Linux, the database, a framework, resources, vehicles, maps and MLOs, clothing, streaming limits, asset tools, updates, basic security).
-- **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC, brand and trunk facts (front, rear or no trunk, measured in game on build 3889; `trunk` field of `vehicles.json` for scripts). Every vehicle has its own anchor (`super.html#adder`).
+- **Vehicle catalogue.** All 921 vehicles of GTA V and GTA Online, one page per class, each with its picture, display name, model name, hash, DLC, brand, energy (electric from the game flag `FLAG_IS_ELECTRIC`, no engine for bicycles, trailers and train cars, petrol for the others; `fuel` field) and trunk facts (front, rear or no trunk, measured in game on build 3889; `trunk` field of `vehicles.json` for scripts). Every vehicle has its own anchor (`super.html#adder`).
 - **Vehicle brands.** 65 brands with logo, real-world inspiration, games and model list, plus the brands of the other GTA games.
 - **Weapons.** 113 weapons by category with hash, model, DLC and game group, and the weapon manufacturers (Hawk & Little, Shrewsbury, Vom Feuer, Coil).
 - **Weapon components and tints.** Every weapon has its own page: components by type (component name, hash, other weapons that accept it) and tints with their index.
@@ -68,7 +68,7 @@ Every fact of the site comes from plain JSON files in [`tools/build/data/`](tool
 
 | File | Content | Main fields |
 |---|---|---|
-| `vehicles.json` | 921 vehicles | `spawn` (model name), `name`, `make`, `class` (0-22), `hash`, `dlc`, `trunk`, `image` (true when the FiveM documentation has a picture), else `imageUrl` and `imageFile` (GTA Wiki) |
+| `vehicles.json` | 921 vehicles | `spawn` (model name), `name`, `make`, `class` (0-22), `hash`, `dlc`, `fuel` (`electric`, `petrol` or `none`), `trunk`, `image` (true when the FiveM documentation has a picture), else `imageUrl` and `imageFile` (GTA Wiki) |
 | `brands.json` | 65 vehicle brands | `slug`, `name`, `make`, `games`, `inspiration`, `logo`, `related` |
 | `weapons.json` | 113 weapons | `hash` (`WEAPON_…`), `name`, `group`, `model`, `dlc`, `img` (picture URL; `imgFile` when it comes from the GTA Wiki) |
 | `weapon-components.json` | components and tints, keyed by weapon hash | `components`, `tints` (index = position in the list) |
@@ -91,6 +91,8 @@ The `trunk` field of a vehicle:
 ```
 
 `location` is `front`, `rear`, `both`, `none`, `n/a` (aircraft, boats, trains, trailers) or `unknown`; `null` always means unknown, never guessed. `src` says where the answer comes from: `observed` (in-game observation), `measured` (bone positions measured in game, build 3889), `flags` (vehicles.meta), `type` (vehicle type).
+
+The `fuel` field of a vehicle is `electric` when the game data flags the model `FLAG_IS_ELECTRIC` (26 vehicles), `none` for vehicles without an engine (bicycles and trailers by vehicle type, plus the train cars and the cable car; 45) and `petrol` for every other vehicle (850).
 
 ## How it is organised
 

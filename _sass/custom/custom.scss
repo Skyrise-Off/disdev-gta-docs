@@ -92,6 +92,11 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 .vfields .vval { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .dd-facts .vval { white-space: normal; }
 .vfields .vnote .vval { white-space: normal; overflow: visible; text-overflow: clip; }
+// Energy row of a vehicle card: small icon before the value; electric in the link colour, no engine muted.
+.vfuel { display: inline-flex; align-items: center; gap: 4px; }
+.vfuel .icon { width: 13px; height: 13px; }
+.vfuel--electric { color: $link-color; }
+.vfuel--none { color: $dd-muted; }
 .dd-mission { margin: 0 0 1.4rem; }
 .dd-mission p { margin: 0 0 .3rem; }
 .vfields code, .comp-table code { min-width: 0; overflow: hidden; text-overflow: ellipsis; padding: 0; border: 0; background: none; font-size: 0.72rem; color: $body-heading-color; }

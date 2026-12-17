@@ -5,6 +5,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+- Energy of every vehicle on its card (catalogue, brand and group pages) and in `vehicles.json` (field `fuel`): `electric` for the 26 models the game data flags `FLAG_IS_ELECTRIC`, `none` for the 45 vehicles without an engine (bicycles, trailers, train cars and the cable car), `petrol` for the other 850. The tooltip gives the rule; the catalogue page lists the electric vehicles.
+
 ### Fixed
 - After an update of the site, a page could show with the previous styles for up to ten minutes (game logo under the picture instead of over it): the style sheets now carry the build date in their address.
 

@@ -62,13 +62,22 @@ const trunkRows = (k, T) => {
 // "Used by": the gangs and factions whose sheet lists this vehicle (dirs.groups = path to gta-v/groups/ from the page).
 const usedBy = (v, L, dirs) => groupsBySpawn[v.spawn] && dirs.groups !== undefined
   ? row(L.usedBy, groupsBySpawn[v.spawn].map(g => `<a href="${dirs.groups}${g.slug}.html">${esc(shortName(g))}</a>`).join(', '), groupsBySpawn[v.spawn].map(g => shortName(g)).join(', ')) : '';
+// Energy (vehicles.json, field fuel): electric (FLAG_IS_ELECTRIC of the game data), none (bicycles, trailers, train cars) or petrol (every other vehicle).
+// The tooltip gives the rule; an unknown value stops the build.
+const FUEL_ICON = { electric: 'bolt', petrol: 'gas-station', none: '' };
+const FUELS = Object.keys(FUEL_ICON);
+const fuelRow = (v, L) => {
+  if (!FUELS.includes(v.fuel)) throw new Error(`vehicle ${v.spawn}: unknown fuel "${v.fuel}"`);
+  const F = L.fuel, label = F[v.fuel], icon = FUEL_ICON[v.fuel];
+  return row(F.label, `<span class="vfuel vfuel--${v.fuel}">${icon ? `{% include icon.html name="${icon}" %}` : ''}${esc(label)}</span>`, `${label}. ${F.tip}`);
+};
 const vehicleCard = (v, t, L, dirs, opts = {}) => {
   const b = brandByMake[v.make];
   const sub = b ? subtitle(b.name, `${dirs.brands}${b.slug}.html`, b.logo) : subtitle(t.words.noBrand);
   const cls = `<a href="${dirs.catalogue}${CLASS_SLUG[v.class]}.html">${CLASSES[v.class]}</a>`;
   const edition = v.edition === 'enhanced' ? row(L.trunk.edition, esc(L.trunk.enhanced), L.trunk.enhancedLong) : '';
   return vcard({ id: opts.withId ? v.spawn : '', media: picture(v.image ? FIVEM_VEHICLE(v.spawn) : v.imageUrl, v.name, t.words.noImage),
-    body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row(L.labelClass, cls)}${edition}${trunkRows(v.trunk, L.trunk)}${usedBy(v, L, dirs)}</dl>` });
+    body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row(L.labelClass, cls)}${fuelRow(v, L)}${edition}${trunkRows(v.trunk, L.trunk)}${usedBy(v, L, dirs)}</dl>` });
 };
 
 // ---------- weapon components and tints (FiveM documentation) ----------
@@ -92,4 +101,4 @@ const swatch = name => {
   return `<span class="tint-swatch" style="background: ${bg}" aria-hidden="true"></span>`;
 };
 
-module.exports = { vgrid, vcard, factsList, glyphPicture, PLACEHOLDERS, placeholderUrl, wikiPictures, trunkPlace, logoWidth, logoImg, joaat, COPY_ICON, copyBtn, row, codeRow, picture, cardName, subtitle, vehicleCard, COMP_TYPES, compType, compAnchor, compIndex, TINT_COLORS, swatch };
+module.exports = { FUELS, vgrid, vcard, factsList, glyphPicture, PLACEHOLDERS, placeholderUrl, wikiPictures, trunkPlace, logoWidth, logoImg, joaat, COPY_ICON, copyBtn, row, codeRow, picture, cardName, subtitle, vehicleCard, COMP_TYPES, compType, compAnchor, compIndex, TINT_COLORS, swatch };
