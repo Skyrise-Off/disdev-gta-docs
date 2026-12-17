@@ -1,7 +1,7 @@
 ---
 title: "Quellen"
 parent: "GTA VI"
-nav_order: 9
+nav_order: 10
 permalink: "/de/gta-vi/sources.html"
 icon: "book"
 lang: "de"

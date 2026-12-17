@@ -7,6 +7,7 @@ const FX = require('../i18n/fivem.js');
 const SUB = require('../i18n/orgs-sub.js');
 const ST = require('../i18n/gta-vi-story.js');
 const DATA = require('../data/gta-vi-story.json');
+const DEV = require('../data/gta-vi-dev.json');
 
 const CAT_KEY = { pistol: 'c_pistol', revolver: 'c_revolver', 'submachine gun': 'c_smg', shotgun: 'c_shotgun', 'assault rifle': 'c_ar', 'tactical rifle': 'c_tactical', 'small game rifle': 'c_small', 'sniper rifle': 'c_sniper', 'machine gun': 'c_mg', launcher: 'c_launcher', melee: 'c_melee', explosive: 'c_explosive' };
 const CAT_SLUG = { pistol: 'pistols', revolver: 'revolvers', 'submachine gun': 'submachine-guns', shotgun: 'shotguns', 'assault rifle': 'assault-rifles', 'tactical rifle': 'tactical-rifles', 'small game rifle': 'small-game-rifles', 'sniper rifle': 'sniper-rifles', 'machine gun': 'machine-guns', launcher: 'launchers', melee: 'melee', explosive: 'explosives' };
@@ -88,4 +89,18 @@ ${srcList(DATA.weaponSources)}
 ${consulted}${note}
 `));
 };
-module.exports.STORY_TITLES = lang => { const Y = ST[lang] || ST.en; return { missions: [Y.missions, Y.missionsCard], weapons: [Y.weapons, Y.weaponsCard] }; };
+module.exports.buildViDev = function buildViDev(lang, s, TITLE) {
+  const { t } = s;
+  const Y = ST[lang] || ST.en, X = SUB[lang] || SUB.en;
+  const note = lang === 'en' ? '' : `\n\n<small>${esc((FX[lang] || FX.en).englishNote)}</small>`;
+  const ext = (url, label) => `<a href="${url}" target="_blank" rel="noopener">${esc(label)}</a>`;
+  page(lang, 'gta-vi/developers.md', { title: Y.dev, parent: TITLE, nav_order: 7 }, `
+# ${Y.dev}
+
+${DEV.intro}${note}
+
+${DEV.items.map(i => `## ${i.name}\n\n${i.text}\n\n**${X.l.confidence}:** ${esc(X.l[{ official: 'confOfficial', confirmed: 'confConfirmed', single: 'confSingle' }[i.confidence]])}\n\n${i.sources.map(id => `- ${ext(DEV.sources[id].url, DEV.sources[id].label)}`).join('\n')}\n`).join('\n')}
+${sourcesLine(t, '2026-12-17')}
+`);
+};
+module.exports.STORY_TITLES = lang => { const Y = ST[lang] || ST.en; return { missions: [Y.missions, Y.missionsCard], weapons: [Y.weapons, Y.weaponsCard], developers: [Y.dev, Y.devCard] }; };

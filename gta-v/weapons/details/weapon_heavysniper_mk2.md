@@ -6,7 +6,7 @@ nav_exclude: true
 search_exclude: true
 lang: "en"
 generated: true
-nav_url: "/gta-v/weapons/sniper-rifles.html"
+nav_url: "/gta-vi/weapons/sniper-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

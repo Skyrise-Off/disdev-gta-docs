@@ -1,7 +1,7 @@
 ---
 title: "Fontes"
 parent: "GTA VI"
-nav_order: 9
+nav_order: 10
 permalink: "/pt-br/gta-vi/sources.html"
 icon: "book"
 lang: "pt-br"

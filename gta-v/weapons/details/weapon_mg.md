@@ -6,7 +6,7 @@ nav_exclude: true
 search_exclude: true
 lang: "en"
 generated: true
-nav_url: "/gta-v/weapons/machine-guns.html"
+nav_url: "/gta-vi/weapons/machine-guns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

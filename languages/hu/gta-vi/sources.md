@@ -1,7 +1,7 @@
 ---
 title: "Források"
 parent: "GTA VI"
-nav_order: 9
+nav_order: 10
 permalink: "/hu/gta-vi/sources.html"
 icon: "book"
 lang: "hu"

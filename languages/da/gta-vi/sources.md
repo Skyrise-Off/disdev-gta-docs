@@ -1,7 +1,7 @@
 ---
 title: "Kilder"
 parent: "GTA VI"
-nav_order: 9
+nav_order: 10
 permalink: "/da/gta-vi/sources.html"
 icon: "book"
 lang: "da"

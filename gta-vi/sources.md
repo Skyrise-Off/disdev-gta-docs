@@ -1,7 +1,7 @@
 ---
 title: "Sources"
 parent: "GTA VI"
-nav_order: 9
+nav_order: 10
 icon: "book"
 lang: "en"
 generated: true

@@ -1,0 +1,113 @@
+{
+ "intro": "Where GTA VI stands for people who make scripts and servers, as of 17 December 2026. The short answer: the game is on consoles only, and nothing is announced for PC or FiveM. We do not publish rumours about a PC date.",
+ "sources": {
+  "rs-vi": {
+   "label": "Rockstar Games, official GTA VI page: purchase area lists PlayStation 5 and Xbox Series X|S; PC not mentioned",
+   "url": "https://www.rockstargames.com/VI"
+  },
+  "rs-news": {
+   "label": "Rockstar Newswire: 'Grand Theft Auto VI is Now Set to Launch November 19, 2026'",
+   "url": "https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026"
+  },
+  "bw": {
+   "label": "Business Wire release 'Rockstar Games Announces Grand Theft Auto VI Now Available' (19 Nov 2026), syndicated on Finviz: platforms PS5 and Xbox Series X|S; PC, online mode and GTA+ not mentioned",
+   "url": "https://finviz.com/news/425095/rockstar-games-announces-grand-theft-auto-vi-now-available"
+  },
+  "wcc": {
+   "label": "Wccftech, 15 Jan 2026: Cfx Marketplace, Rockstar's official store for FiveM and RedM mods",
+   "url": "https://wccftech.com/rockstar-launches-cfx-marketplace-official-modding-store-fivem-redm/amp/"
+  },
+  "gs": {
+   "label": "GameSpot, Rockstar acquires the Cfx.re team (Aug 2023)",
+   "url": "https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/"
+  },
+  "ibt": {
+   "label": "IBTimes UK, 20 Nov 2026: Rockstar confirmed nothing about PC; GamesBeat Q1 2027 report is unconfirmed",
+   "url": "https://www.ibtimes.co.uk/gta-vi-pc-release-early-2027-report-1833680"
+  },
+  "mg": {
+   "label": "Rockstar Games, Mod Guidelines (official page; text not readable by our tool, content taken from the press report below)",
+   "url": "https://www.rockstargames.com/community-resources/mod-guidelines"
+  },
+  "gd": {
+   "label": "Game Developer, 22 Sep 2026: Rockstar outlines modding rules (shared 10 Sep 2026); covers GTA VI, GTA V and RDR2",
+   "url": "https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down"
+  },
+  "cfx-sus": {
+   "label": "TweakTown and Talkesport (search summaries): Cfx.re reminder that servers may not import maps or assets from other games, two-week suspension then termination; original Cfx.re post not found",
+   "url": "https://www.tweaktown.com/news/113666/gta-6s-leaked-map-has-reportedly-been-ported-into-fivem-letting-gamers-play-an-early-leonida/index.html"
+  }
+ },
+ "items": [
+  {
+   "id": "release-date-platforms",
+   "name": "Release and platforms",
+   "text": "Released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.",
+   "confidence": "official",
+   "sources": [
+    "rs-vi",
+    "rs-news",
+    "bw"
+   ]
+  },
+  {
+   "id": "pc-version",
+   "name": "PC version",
+   "text": "Not announced by Rockstar: no version, date, storefront or system requirements, as of 17 December 2026.",
+   "confidence": "official",
+   "sources": [
+    "rs-vi",
+    "bw"
+   ]
+  },
+  {
+   "id": "fivem-gta6",
+   "name": "FiveM for GTA VI",
+   "text": "Nothing announced by Rockstar or Cfx.re. FiveM and RedM remain platforms for GTA V and Red Dead Redemption 2, and with no PC version there is nothing to run FiveM on.",
+   "confidence": "confirmed",
+   "sources": [
+    "wcc",
+    "gs",
+    "ibt"
+   ]
+  },
+  {
+   "id": "cfx-marketplace",
+   "name": "Cfx Marketplace",
+   "text": "Launched in January 2026 by Rockstar as the official store for FiveM and RedM mods. It covers GTA V and Red Dead Redemption 2.",
+   "confidence": "single",
+   "sources": [
+    "wcc"
+   ]
+  },
+  {
+   "id": "rockstar-mod-guidelines",
+   "name": "Rockstar mod guidelines",
+   "text": "Published on 10 September 2026 for GTA VI, GTA V and Red Dead Redemption 2. They forbid mixing maps, characters or assets from one Rockstar game into another, and allow monetisation only through approved channels.",
+   "confidence": "official",
+   "sources": [
+    "mg",
+    "gd"
+   ]
+  },
+  {
+   "id": "cfx-cross-game-assets",
+   "name": "Assets from other games",
+   "text": "Servers may not import maps or assets from other games, even Rockstar ones. Press reports a two-week suspension for confirmed offenders and termination for repeats. The original Cfx.re post was not found.",
+   "confidence": "confirmed",
+   "sources": [
+    "cfx-sus"
+   ]
+  },
+  {
+   "id": "scripting-data",
+   "name": "Scripting data",
+   "text": "Nothing official is published: no natives, model names, spawn names or script API. Names on this site are display names seen in the game, not spawn names.",
+   "confidence": "official",
+   "sources": [
+    "rs-vi",
+    "mg"
+   ]
+  }
+ ]
+}

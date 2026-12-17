@@ -1,7 +1,7 @@
 ---
 title: "Bronnen"
 parent: "GTA VI"
-nav_order: 9
+nav_order: 10
 permalink: "/nl/gta-vi/sources.html"
 icon: "book"
 lang: "nl"
