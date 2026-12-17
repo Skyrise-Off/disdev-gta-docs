@@ -13,17 +13,17 @@ generated: true
 
 # Zbraně na blízko
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Baseball Bat** |  | K nalezení ve světě <small>(beachfront deck, Key Lento)</small> | Jeden zdroj |
-| **Brass Knuckles** |  | Ammu-Nation | Jeden zdroj |
-| **Hammer** |  | K nalezení ve světě <small>(tool storage areas)</small> | Jeden zdroj |
-| **Golf Club** |  | K nalezení ve světě <small>(under a porch, Key Lento)</small> | Jeden zdroj |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Jeden zdroj |
-| **Heavy-Duty Blade** |  | Zdroj to neuvádí | Jeden zdroj |
-| **Wrench** |  | K nalezení ve světě <small>(Key Lento)</small> | Jeden zdroj |
-| **Pool Cue** |  | Zdroj to neuvádí | Jeden zdroj |
-| **Switchblade** |  | Ammu-Nation | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Baseball Bat** | K nalezení ve světě <small>(beachfront deck, Key Lento)</small> | Jeden zdroj |
+| **Brass Knuckles** | Ammu-Nation | Jeden zdroj |
+| **Hammer** | K nalezení ve světě <small>(tool storage areas)</small> | Jeden zdroj |
+| **Golf Club** | K nalezení ve světě <small>(under a porch, Key Lento)</small> | Jeden zdroj |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Jeden zdroj |
+| **Heavy-Duty Blade** | Zdroj to neuvádí | Jeden zdroj |
+| **Wrench** | K nalezení ve světě <small>(Key Lento)</small> | Jeden zdroj |
+| **Pool Cue** | Zdroj to neuvádí | Jeden zdroj |
+| **Switchblade** | Ammu-Nation | Jeden zdroj |
 
 ## Zdroje
 

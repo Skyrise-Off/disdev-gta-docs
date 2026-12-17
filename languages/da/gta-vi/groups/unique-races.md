@@ -26,6 +26,6 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Unique_Races" target="_blank" rel="noopener">GTA Wiki: Unique Races</a>
 
-Set den 2026-12-16.
+Set den 2026-12-17.
 
 <small>Tekniske beskrivelser er på engelsk.</small>

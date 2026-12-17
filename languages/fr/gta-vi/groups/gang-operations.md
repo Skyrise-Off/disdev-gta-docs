@@ -26,6 +26,6 @@ Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the s
 - <a href="https://gta.wiki/w/Gang_Operations" target="_blank" rel="noopener">GTA Wiki: Gang Operations</a>
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list</a>
 
-Consulté le 2026-12-16.
+Consulté le 2026-12-17.
 
 <small>Les descriptions techniques sont en anglais.</small>

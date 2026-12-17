@@ -25,6 +25,6 @@ Armed forces shown at Mile Zero Air Station (Goose Key); personnel wear Woodland
 
 - <a href="https://gta.wiki/w/Military_(HD_Universe)" target="_blank" rel="noopener">GTA Wiki: Military (HD Universe)</a>
 
-Erişim tarihi: 2026-12-16.
+Erişim tarihi: 2026-12-17.
 
 <small>Teknik açıklamalar İngilizcedir.</small>

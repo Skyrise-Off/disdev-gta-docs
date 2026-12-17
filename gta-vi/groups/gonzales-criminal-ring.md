@@ -28,4 +28,4 @@ Defunct ring known only through the Vice Squad's old operations (Circuit Box, Bl
 
 - <a href="https://gta.wiki/w/Gonzales_Criminal_Ring" target="_blank" rel="noopener">GTA Wiki: Gonzales Criminal Ring</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

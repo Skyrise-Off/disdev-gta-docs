@@ -30,6 +30,6 @@ Side activity: destroy 20 drug labs hidden in trailers, condos and lockups (ofte
 
 - <a href="https://gta.wiki/w/Take_Out_Kitty_Litter" target="_blank" rel="noopener">GTA Wiki: Take Out Kitty Litter</a>
 
-Consultado em 2026-12-16.
+Consultado em 2026-12-17.
 
 <small>As descrições técnicas estão em inglês.</small>

@@ -25,6 +25,6 @@ The woods around Mount Kalaga, a national landmark on the northern border of the
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/kalaga" target="_blank" rel="noopener">Rockstar: Mount Kalaga</a>
 
-Erişim tarihi: 2026-12-16.
+Erişim tarihi: 2026-12-17.
 
 <small>Teknik açıklamalar İngilizcedir.</small>

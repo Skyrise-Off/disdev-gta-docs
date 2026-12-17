@@ -13,13 +13,13 @@ generated: true
 
 # Revolvery
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | Jeden zdroj |
-| **Duke Mustang .357** | Duke | Ammu-Nation | Jeden zdroj |
-| **Scorpio Akulus** | Scorpio | Jen rozšířená Ammu-Nation <small>or HUNT</small> | Jeden zdroj |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Položka edice Ultimate | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Wortham WCR1**<br><small>Výrobce: Wortham</small> | Ammu-Nation, po odemčení | Jeden zdroj |
+| **Hawk &amp; Little .38**<br><small>Výrobce: Hawk &amp; Little</small> | Ammu-Nation | Jeden zdroj |
+| **Duke Mustang .357**<br><small>Výrobce: Duke</small> | Ammu-Nation | Jeden zdroj |
+| **Scorpio Akulus**<br><small>Výrobce: Scorpio</small> | Jen rozšířená Ammu-Nation <small>or HUNT</small> | Jeden zdroj |
+| **Hawk &amp; Little Morgan**<br><small>Výrobce: Hawk &amp; Little</small> | Položka edice Ultimate | Jeden zdroj |
 
 ## Zdroje
 

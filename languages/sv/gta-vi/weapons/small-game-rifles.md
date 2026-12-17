@@ -13,9 +13,9 @@ generated: true
 
 # Smaviltsgevär
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Belöning för en aktivitet eller uppdragskedja <small>(hunting questline as Jason) or HUNT</small> | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Wortham W-22**<br><small>Tillverkare: Wortham</small> | Belöning för en aktivitet eller uppdragskedja <small>(hunting questline as Jason) or HUNT</small> | En källa |
 
 ## Källor
 

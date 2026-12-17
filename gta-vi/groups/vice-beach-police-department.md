@@ -28,4 +28,4 @@ Police of Vice Beach with a station and parking garage in Ocean Beach. Chases th
 
 - <a href="https://gta.wiki/w/Vice_Beach_Police_Department" target="_blank" rel="noopener">GTA Wiki: Vice Beach Police Department</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

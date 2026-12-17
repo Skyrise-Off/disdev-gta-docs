@@ -13,12 +13,12 @@ generated: true
 
 # Sprengstoffe
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eine Quelle |
-| **Frag Grenade** |  | Ammu-Nation | Eine Quelle |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eine Quelle |
-| **Sticky Bomb** |  | Ammu-Nation | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eine Quelle |
+| **Frag Grenade** | Ammu-Nation | Eine Quelle |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eine Quelle |
+| **Sticky Bomb** | Ammu-Nation | Eine Quelle |
 
 ## Quellen
 

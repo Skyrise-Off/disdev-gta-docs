@@ -13,16 +13,16 @@ generated: true
 
 # Maschinenpistolen
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Eine Quelle |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Eine Quelle |
-| **BZI Vatra** | BZI | Ammu-Nation | Eine Quelle |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Eine Quelle |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Eine Quelle |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Eine Quelle |
-| **Vom Feuer VF5C** | Vom Feuer | Nur erweiterte Ammu-Nation | Eine Quelle |
-| **ADB PD-90** | ADB | Nur erweiterte Ammu-Nation | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **Wortham W-10**<br><small>Hersteller: Wortham</small> | Ammu-Nation | Eine Quelle |
+| **Zhang Wu Type 9**<br><small>Hersteller: Zhang Wu</small> | Ammu-Nation | Eine Quelle |
+| **BZI Vatra**<br><small>Hersteller: BZI</small> | Ammu-Nation | Eine Quelle |
+| **Deever Tech DSG**<br><small>Hersteller: Deever Tech</small> | Ammu-Nation | Eine Quelle |
+| **Schlamm DW-9**<br><small>Hersteller: Schlamm</small> | Ammu-Nation | Eine Quelle |
+| **Vom Feuer VF5**<br><small>Hersteller: Vom Feuer</small> | Ammu-Nation | Eine Quelle |
+| **Vom Feuer VF5C**<br><small>Hersteller: Vom Feuer</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
+| **ADB PD-90**<br><small>Hersteller: ADB</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
 
 ## Quellen
 

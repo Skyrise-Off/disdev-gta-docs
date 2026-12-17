@@ -13,16 +13,16 @@ generated: true
 
 # Hafif makineli tüfekler
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Tek kaynak |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Tek kaynak |
-| **BZI Vatra** | BZI | Ammu-Nation | Tek kaynak |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Tek kaynak |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Tek kaynak |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Tek kaynak |
-| **Vom Feuer VF5C** | Vom Feuer | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **ADB PD-90** | ADB | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Wortham W-10**<br><small>Üretici: Wortham</small> | Ammu-Nation | Tek kaynak |
+| **Zhang Wu Type 9**<br><small>Üretici: Zhang Wu</small> | Ammu-Nation | Tek kaynak |
+| **BZI Vatra**<br><small>Üretici: BZI</small> | Ammu-Nation | Tek kaynak |
+| **Deever Tech DSG**<br><small>Üretici: Deever Tech</small> | Ammu-Nation | Tek kaynak |
+| **Schlamm DW-9**<br><small>Üretici: Schlamm</small> | Ammu-Nation | Tek kaynak |
+| **Vom Feuer VF5**<br><small>Üretici: Vom Feuer</small> | Ammu-Nation | Tek kaynak |
+| **Vom Feuer VF5C**<br><small>Üretici: Vom Feuer</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| **ADB PD-90**<br><small>Üretici: ADB</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
 
 ## Kaynaklar
 

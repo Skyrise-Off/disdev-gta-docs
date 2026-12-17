@@ -13,14 +13,14 @@ generated: true
 
 # Karabiny szturmowe
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, po odblokowaniu | Jedno źródło |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | Jedno źródło |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | Jedno źródło |
-| **Hillinger Heathen** | Hillinger | Tylko rozszerzony Ammu-Nation | Jedno źródło |
-| **ADB FRA** | ADB | Ammu-Nation, po odblokowaniu | Jedno źródło |
-| **Vom Feuer VF-G1** | Vom Feuer | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Producent: Kozlov</small> | Ammu-Nation, po odblokowaniu | Jedno źródło |
+| **Duke 556**<br><small>Producent: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Jedno źródło |
+| **Kozlov Hind**<br><small>Producent: Kozlov</small> | Ammu-Nation | Jedno źródło |
+| **Hillinger Heathen**<br><small>Producent: Hillinger</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| **ADB FRA**<br><small>Producent: ADB</small> | Ammu-Nation, po odblokowaniu | Jedno źródło |
+| **Vom Feuer VF-G1**<br><small>Producent: Vom Feuer</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
 
 ## Źródła
 

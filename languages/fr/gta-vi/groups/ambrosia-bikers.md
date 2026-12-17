@@ -25,6 +25,6 @@ Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provid
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/ambrosia" target="_blank" rel="noopener">Rockstar: Ambrosia</a>
 
-Consulté le 2026-12-16.
+Consulté le 2026-12-17.
 
 <small>Les descriptions techniques sont en anglais.</small>

@@ -13,12 +13,12 @@ generated: true
 
 # Explosieven
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eén bron |
-| **Frag Grenade** |  | Ammu-Nation | Eén bron |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eén bron |
-| **Sticky Bomb** |  | Ammu-Nation | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eén bron |
+| **Frag Grenade** | Ammu-Nation | Eén bron |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eén bron |
+| **Sticky Bomb** | Ammu-Nation | Eén bron |
 
 ## Bronnen
 

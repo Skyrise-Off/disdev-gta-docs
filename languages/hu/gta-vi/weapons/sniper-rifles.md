@@ -13,13 +13,13 @@ generated: true
 
 # Mesterlövészpuskák
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | Egy forrás |
-| **Shrewsbury SM-69** | Shrewsbury | Csak a bővített Ammu-Nation <small>or HUNT (after unlock)</small> | Egy forrás |
-| **Shrewsbury SMS-01** | Shrewsbury | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(ninth hunting quest)</small> | Egy forrás |
-| **Fairview FF-SR** | Fairview | Csak a bővített Ammu-Nation | Egy forrás |
-| **Fairview FF-50** | Fairview | Csak a bővített Ammu-Nation | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Gyártó: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Egy forrás |
+| **Shrewsbury SM-69**<br><small>Gyártó: Shrewsbury</small> | Csak a bővített Ammu-Nation <small>or HUNT (after unlock)</small> | Egy forrás |
+| **Shrewsbury SMS-01**<br><small>Gyártó: Shrewsbury</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(ninth hunting quest)</small> | Egy forrás |
+| **Fairview FF-SR**<br><small>Gyártó: Fairview</small> | Csak a bővített Ammu-Nation | Egy forrás |
+| **Fairview FF-50**<br><small>Gyártó: Fairview</small> | Csak a bővített Ammu-Nation | Egy forrás |
 
 ## Források
 

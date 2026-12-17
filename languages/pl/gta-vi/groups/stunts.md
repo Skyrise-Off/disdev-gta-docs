@@ -25,6 +25,6 @@ nav_url: "/pl/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Stunts_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki: Stunts in GTA VI</a>
 
-Sprawdzono 2026-12-16.
+Sprawdzono 2026-12-17.
 
 <small>Opisy techniczne są po angielsku.</small>

@@ -13,17 +13,17 @@ generated: true
 
 # Armes de mêlée
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **Baseball Bat** |  | Trouvée dans le monde <small>(beachfront deck, Key Lento)</small> | Une seule source |
-| **Brass Knuckles** |  | Ammu-Nation | Une seule source |
-| **Hammer** |  | Trouvée dans le monde <small>(tool storage areas)</small> | Une seule source |
-| **Golf Club** |  | Trouvée dans le monde <small>(under a porch, Key Lento)</small> | Une seule source |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Une seule source |
-| **Heavy-Duty Blade** |  | Non précisé par la source | Une seule source |
-| **Wrench** |  | Trouvée dans le monde <small>(Key Lento)</small> | Une seule source |
-| **Pool Cue** |  | Non précisé par la source | Une seule source |
-| **Switchblade** |  | Ammu-Nation | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **Baseball Bat** | Trouvée dans le monde <small>(beachfront deck, Key Lento)</small> | Une seule source |
+| **Brass Knuckles** | Ammu-Nation | Une seule source |
+| **Hammer** | Trouvée dans le monde <small>(tool storage areas)</small> | Une seule source |
+| **Golf Club** | Trouvée dans le monde <small>(under a porch, Key Lento)</small> | Une seule source |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Une seule source |
+| **Heavy-Duty Blade** | Non précisé par la source | Une seule source |
+| **Wrench** | Trouvée dans le monde <small>(Key Lento)</small> | Une seule source |
+| **Pool Cue** | Non précisé par la source | Une seule source |
+| **Switchblade** | Ammu-Nation | Une seule source |
 
 ## Sources
 

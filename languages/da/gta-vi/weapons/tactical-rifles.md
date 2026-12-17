@@ -13,12 +13,12 @@ generated: true
 
 # Taktiske rifler
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | Én kilde |
-| **Wortham W-14** | Wortham | Ammu-Nation | Én kilde |
-| **Hillinger M306** | Hillinger | Kun udvidet Ammu-Nation <small>or HUNT (after unlock)</small> | Én kilde |
-| **Hillinger M306 TMR** | Hillinger | Belønning for en aktivitet eller en opgaveserie <small>(gold medals at the shooting range)</small> | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Producent: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Én kilde |
+| **Wortham W-14**<br><small>Producent: Wortham</small> | Ammu-Nation | Én kilde |
+| **Hillinger M306**<br><small>Producent: Hillinger</small> | Kun udvidet Ammu-Nation <small>or HUNT (after unlock)</small> | Én kilde |
+| **Hillinger M306 TMR**<br><small>Producent: Hillinger</small> | Belønning for en aktivitet eller en opgaveserie <small>(gold medals at the shooting range)</small> | Én kilde |
 
 ## Kilder
 

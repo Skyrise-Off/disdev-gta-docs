@@ -13,16 +13,16 @@ generated: true
 
 # Pistoler
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | Én kilde |
-| **Girardi ES9** | Girardi | Ammu-Nation | Én kilde |
-| **Klose K17** | Klose | Ammu-Nation | Én kilde |
-| **Duke 1922** | Duke | Ammu-Nation | Én kilde |
-| **Girardi ES18** | Girardi | Kun udvidet Ammu-Nation | Én kilde |
-| **Klose K17 MCD** | Klose | Kun udvidet Ammu-Nation | Én kilde |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | Én kilde |
-| **Fairview Kalinga .50** | Fairview | Kun udvidet Ammu-Nation | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Producent: Scorpio</small> | Ammu-Nation | Én kilde |
+| **Girardi ES9**<br><small>Producent: Girardi</small> | Ammu-Nation | Én kilde |
+| **Klose K17**<br><small>Producent: Klose</small> | Ammu-Nation | Én kilde |
+| **Duke 1922**<br><small>Producent: Duke</small> | Ammu-Nation | Én kilde |
+| **Girardi ES18**<br><small>Producent: Girardi</small> | Kun udvidet Ammu-Nation | Én kilde |
+| **Klose K17 MCD**<br><small>Producent: Klose</small> | Kun udvidet Ammu-Nation | Én kilde |
+| **Schlamm DRX**<br><small>Producent: Schlamm</small> | Ammu-Nation | Én kilde |
+| **Fairview Kalinga .50**<br><small>Producent: Fairview</small> | Kun udvidet Ammu-Nation | Én kilde |
 
 ## Kilder
 

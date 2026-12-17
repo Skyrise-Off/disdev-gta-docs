@@ -25,6 +25,6 @@ nav_url: "/it/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Challenges_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki: Challenges in GTA VI</a>
 
-Consultato il 2026-12-16.
+Consultato il 2026-12-17.
 
 <small>Le descrizioni tecniche sono in inglese.</small>

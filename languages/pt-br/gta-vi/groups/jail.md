@@ -27,6 +27,6 @@ Lucia was jailed in Leonida Penitentiary, according to her official biography. A
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/lucia" target="_blank" rel="noopener">Rockstar: Lucia</a>
 - <a href="https://gta.wiki/w/Leonida_Department_of_Corrections" target="_blank" rel="noopener">GTA Wiki: Leonida Department of Corrections</a>
 
-Consultado em 2026-12-16.
+Consultado em 2026-12-17.
 
 <small>As descrições técnicas estão em inglês.</small>

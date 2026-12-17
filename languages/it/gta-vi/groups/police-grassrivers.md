@@ -25,6 +25,6 @@ A screenshot of the Grassrivers shows a helicopter and two police cars chasing a
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/grassrivers" target="_blank" rel="noopener">Rockstar: Grassrivers</a>
 
-Consultato il 2026-12-16.
+Consultato il 2026-12-17.
 
 <small>Le descrizioni tecniche sono in inglese.</small>

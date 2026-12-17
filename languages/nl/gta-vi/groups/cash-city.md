@@ -30,6 +30,6 @@ Gang of Vice-Dale County hired as protection by the rapper DWNPLY. Rivals: Real 
 
 - <a href="https://gta.wiki/w/Cash_City" target="_blank" rel="noopener">GTA Wiki: Cash City</a>
 
-Geraadpleegd op 2026-12-16.
+Geraadpleegd op 2026-12-17.
 
 <small>Technische beschrijvingen zijn in het Engels.</small>

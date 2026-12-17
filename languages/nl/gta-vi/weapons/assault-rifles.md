@@ -13,14 +13,14 @@ generated: true
 
 # Aanvalsgeweren
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, na een ontgrendeling | Eén bron |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | Eén bron |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | Eén bron |
-| **Hillinger Heathen** | Hillinger | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **ADB FRA** | ADB | Ammu-Nation, na een ontgrendeling | Eén bron |
-| **Vom Feuer VF-G1** | Vom Feuer | Alleen uitgebreide Ammu-Nation | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Fabrikant: Kozlov</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
+| **Duke 556**<br><small>Fabrikant: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Eén bron |
+| **Kozlov Hind**<br><small>Fabrikant: Kozlov</small> | Ammu-Nation | Eén bron |
+| **Hillinger Heathen**<br><small>Fabrikant: Hillinger</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
+| **ADB FRA**<br><small>Fabrikant: ADB</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
+| **Vom Feuer VF-G1**<br><small>Fabrikant: Vom Feuer</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
 
 ## Bronnen
 

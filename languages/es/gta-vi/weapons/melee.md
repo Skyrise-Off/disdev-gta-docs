@@ -13,17 +13,17 @@ generated: true
 
 # Armas cuerpo a cuerpo
 
-| Arma | Fabricante | Dónde conseguirla | Fiabilidad |
-|---|---|---|---|
-| **Baseball Bat** |  | Se encuentra en el mundo <small>(beachfront deck, Key Lento)</small> | Una sola fuente |
-| **Brass Knuckles** |  | Ammu-Nation | Una sola fuente |
-| **Hammer** |  | Se encuentra en el mundo <small>(tool storage areas)</small> | Una sola fuente |
-| **Golf Club** |  | Se encuentra en el mundo <small>(under a porch, Key Lento)</small> | Una sola fuente |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Una sola fuente |
-| **Heavy-Duty Blade** |  | No lo indica la fuente | Una sola fuente |
-| **Wrench** |  | Se encuentra en el mundo <small>(Key Lento)</small> | Una sola fuente |
-| **Pool Cue** |  | No lo indica la fuente | Una sola fuente |
-| **Switchblade** |  | Ammu-Nation | Una sola fuente |
+| Arma | Dónde conseguirla | Fiabilidad |
+|---|---|---|
+| **Baseball Bat** | Se encuentra en el mundo <small>(beachfront deck, Key Lento)</small> | Una sola fuente |
+| **Brass Knuckles** | Ammu-Nation | Una sola fuente |
+| **Hammer** | Se encuentra en el mundo <small>(tool storage areas)</small> | Una sola fuente |
+| **Golf Club** | Se encuentra en el mundo <small>(under a porch, Key Lento)</small> | Una sola fuente |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Una sola fuente |
+| **Heavy-Duty Blade** | No lo indica la fuente | Una sola fuente |
+| **Wrench** | Se encuentra en el mundo <small>(Key Lento)</small> | Una sola fuente |
+| **Pool Cue** | No lo indica la fuente | Una sola fuente |
+| **Switchblade** | Ammu-Nation | Una sola fuente |
 
 ## Fuentes
 

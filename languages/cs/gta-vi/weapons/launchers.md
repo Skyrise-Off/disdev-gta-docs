@@ -13,11 +13,11 @@ generated: true
 
 # Odpalovače
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Deever Tech GLR40** | Deever Tech | Jen rozšířená Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Jeden zdroj |
-| **Hauners H-AT** | Hauners | Jen rozšířená Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Výrobce: Hillinger</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| **Deever Tech GLR40**<br><small>Výrobce: Deever Tech</small> | Jen rozšířená Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Jeden zdroj |
+| **Hauners H-AT**<br><small>Výrobce: Hauners</small> | Jen rozšířená Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Jeden zdroj |
 
 ## Zdroje
 

@@ -13,16 +13,16 @@ generated: true
 
 # Pistolen
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | Eén bron |
-| **Girardi ES9** | Girardi | Ammu-Nation | Eén bron |
-| **Klose K17** | Klose | Ammu-Nation | Eén bron |
-| **Duke 1922** | Duke | Ammu-Nation | Eén bron |
-| **Girardi ES18** | Girardi | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **Klose K17 MCD** | Klose | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | Eén bron |
-| **Fairview Kalinga .50** | Fairview | Alleen uitgebreide Ammu-Nation | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Fabrikant: Scorpio</small> | Ammu-Nation | Eén bron |
+| **Girardi ES9**<br><small>Fabrikant: Girardi</small> | Ammu-Nation | Eén bron |
+| **Klose K17**<br><small>Fabrikant: Klose</small> | Ammu-Nation | Eén bron |
+| **Duke 1922**<br><small>Fabrikant: Duke</small> | Ammu-Nation | Eén bron |
+| **Girardi ES18**<br><small>Fabrikant: Girardi</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
+| **Klose K17 MCD**<br><small>Fabrikant: Klose</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
+| **Schlamm DRX**<br><small>Fabrikant: Schlamm</small> | Ammu-Nation | Eén bron |
+| **Fairview Kalinga .50**<br><small>Fabrikant: Fairview</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
 
 ## Bronnen
 

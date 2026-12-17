@@ -26,6 +26,6 @@ Brian lets Jason live rent-free as long as he helps with local shakedowns. The r
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/brian" target="_blank" rel="noopener">Rockstar: Brian</a>
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/dimez" target="_blank" rel="noopener">Rockstar: Real Dimez</a>
 
-Sprawdzono 2026-12-16.
+Sprawdzono 2026-12-17.
 
 <small>Opisy techniczne są po angielsku.</small>

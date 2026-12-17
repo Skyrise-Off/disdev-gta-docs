@@ -17,56 +17,53 @@ Leonida Keys (Key Lento, Hamlet, Grassrivers).
 
 <small>Las descripciones técnicas están en inglés.</small>
 
-| # | Misión | Personaje | Dada por | Lugar | Fiabilidad |
-|---|---|---|---|---|---|
-| 1 | **Prologue** | Lucia | prison counsellor | Hamlet Correctional, then a flashback | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Lucia talks about early release, then a flashback shows the robbery that put her in prison.</details> | | | | |
-| 2 | **Gone Fishing** | Jason | Cal Hampton | Pelican Valley, Brian's Marina | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Follow a drop plane, find Donnie and fly back.</details> | | | | |
-| 3 | **Gear Up** | Jason |  | Ammu-Nation, Key Lento | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Buy a long gun; the Kingfishers attack outside the shop.</details> | | | | |
-| 4 | **Just a Scratch** | Jason |  | Coastal Auto Care, Key Lento | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Get Jason's car repaired and resprayed.</details> | | | | |
-| 5 | **Lab Fees** | Jason | Brian Heder | Moonstone Boutique, Key Lento | Una sola fuente |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>A collection job for Brian (sources disagree on what is collected).</details> | | | | |
-| 6 | **Unwanted Attention** | Jason | Cal Hampton | Police impound, Hamlet | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Take a specific car out of an impound lot and deliver it to Brian.</details> | | | | |
-| 7 | **Pipework** | Jason | Brian Heder, Mandy | Mandy's house, Key Lento | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Collect rent from Mandy, then fix her sink.</details> | | | | |
-| 8 | **Hey Arnold!** | Jason | Brian Heder | Crastenburg Hotel, radar station, docks | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Track down a broker named Arnold; the player chooses what to do with him.</details> | | | | |
-| 9 | **Island Dreams** | Jason | Kenton Rees | Wreck dive off Key Lento | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Introductory diving job: guide a party on a wreck dive.</details> | | | | |
-| 10 | **Feng Shui** | Jason | Cal Hampton (text) | Jason's house | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Prepare the house for Lucia's return by arranging furniture.</details> | | | | |
-| 11 | **Coming Home** | Jason | Lucia | Hamlet Correctional, Rusty Anchor | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Pick Lucia up from prison and celebrate at a bar.</details> | | | | |
-| 12 | **Buck Me** | both | Lucia | Fleeca bank, Key Lento | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Open a BuckMe account so money can be stored safely.</details> | | | | |
-| 13 | **Clean Up After Donnie** | Jason | Donnie | Fishing spot near Hamlet | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Find a lost drug package and bring it back.</details> | | | | |
-| 14 | **Down to Earth** | both | Brian Heder | Brian's Marina, Bobcat Bay | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Clean a boat, then fly a smuggling delivery and defend the drop.</details> | | | | |
-| 15 | **Clear Skies** | Jason | Brian, then Donnie | Southwind airstrips | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Escort a plane and get Donnie out of trouble with a biker gang.</details> | | | | |
-| 16 | **Day Release** | both | Mattia | Rusty Anchor, yacht, Vice City | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>A day out with Mattia (yacht, jet ski) and a night in Vice City.</details> | | | | |
-| 17 | **Swamped** | Jason | Brian Heder | Kingfisher camp, Grassrivers | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Rescue Brian's wife from the Kingfishers and defend her.</details> | | | | |
-| 18 | **Don Gone** | Jason | Brian Heder | Donnie's trailer, Key Lento | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Clear out Donnie's trailer and get rid of his car.</details> | | | | |
-| 19 | **Recalibration** | Jason | Lucia | Liquor store, Cal's house, fishing spot | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Take Cal fishing; the guide calls it a point of no return.</details> | | | | |
-| 20 | **Tourist Trap** | both | Lucia and Mattia | Grassrivers Visitor Center | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>A locker pickup turns into a police ambush and a shootout, then a boat escape.</details> | | | | |
-| 21 | **Home Sweet Home** | Lucia |  | Jason's house, Key Lento | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Lucia retrieves Jason's stash during a manhunt.</details> | | | | |
-| 22 | **Discharge Time** | Lucia (short Jason part) |  | Vice City Hospital | Confirmado por varias fuentes |
-| | <details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Get Jason out of hospital while under attack; closes chapter 1.</details> | | | | |
+<section class="dd-mission"><p><strong>1. Prologue</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">prison counsellor</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Hamlet Correctional, then a flashback</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Lucia talks about early release, then a flashback shows the robbery that put her in prison.</details></section>
+
+<section class="dd-mission"><p><strong>2. Gone Fishing</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Cal Hampton</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Pelican Valley, Brian's Marina</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Follow a drop plane, find Donnie and fly back.</details></section>
+
+<section class="dd-mission"><p><strong>3. Gear Up</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Ammu-Nation, Key Lento</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Buy a long gun; the Kingfishers attack outside the shop.</details></section>
+
+<section class="dd-mission"><p><strong>4. Just a Scratch</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Coastal Auto Care, Key Lento</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Get Jason's car repaired and resprayed.</details></section>
+
+<section class="dd-mission"><p><strong>5. Lab Fees</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Brian Heder</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Moonstone Boutique, Key Lento</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>A collection job for Brian (sources disagree on what is collected).</details></section>
+
+<section class="dd-mission"><p><strong>6. Unwanted Attention</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Cal Hampton</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Police impound, Hamlet</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Take a specific car out of an impound lot and deliver it to Brian.</details></section>
+
+<section class="dd-mission"><p><strong>7. Pipework</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Brian Heder, Mandy</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Mandy's house, Key Lento</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Collect rent from Mandy, then fix her sink.</details></section>
+
+<section class="dd-mission"><p><strong>8. Hey Arnold!</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Brian Heder</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Crastenburg Hotel, radar station, docks</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Track down a broker named Arnold; the player chooses what to do with him.</details></section>
+
+<section class="dd-mission"><p><strong>9. Island Dreams</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Kenton Rees</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Wreck dive off Key Lento</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Introductory diving job: guide a party on a wreck dive.</details></section>
+
+<section class="dd-mission"><p><strong>10. Feng Shui</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Cal Hampton (text)</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Jason's house</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Prepare the house for Lucia's return by arranging furniture.</details></section>
+
+<section class="dd-mission"><p><strong>11. Coming Home</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Hamlet Correctional, Rusty Anchor</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Pick Lucia up from prison and celebrate at a bar.</details></section>
+
+<section class="dd-mission"><p><strong>12. Buck Me</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason y Lucia</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Fleeca bank, Key Lento</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Open a BuckMe account so money can be stored safely.</details></section>
+
+<section class="dd-mission"><p><strong>13. Clean Up After Donnie</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Donnie</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Fishing spot near Hamlet</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Find a lost drug package and bring it back.</details></section>
+
+<section class="dd-mission"><p><strong>14. Down to Earth</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason y Lucia</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Brian Heder</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Brian's Marina, Bobcat Bay</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Clean a boat, then fly a smuggling delivery and defend the drop.</details></section>
+
+<section class="dd-mission"><p><strong>15. Clear Skies</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Brian, then Donnie</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Southwind airstrips</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Escort a plane and get Donnie out of trouble with a biker gang.</details></section>
+
+<section class="dd-mission"><p><strong>16. Day Release</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason y Lucia</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Mattia</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Rusty Anchor, yacht, Vice City</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>A day out with Mattia (yacht, jet ski) and a night in Vice City.</details></section>
+
+<section class="dd-mission"><p><strong>17. Swamped</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Brian Heder</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Kingfisher camp, Grassrivers</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Rescue Brian's wife from the Kingfishers and defend her.</details></section>
+
+<section class="dd-mission"><p><strong>18. Don Gone</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Brian Heder</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Donnie's trailer, Key Lento</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Clear out Donnie's trailer and get rid of his car.</details></section>
+
+<section class="dd-mission"><p><strong>19. Recalibration</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Liquor store, Cal's house, fishing spot</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Take Cal fishing; the guide calls it a point of no return.</details></section>
+
+<section class="dd-mission"><p><strong>20. Tourist Trap</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason y Lucia</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Lucia and Mattia</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Grassrivers Visitor Center</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>A locker pickup turns into a police ambush and a shootout, then a boat escape.</details></section>
+
+<section class="dd-mission"><p><strong>21. Home Sweet Home</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Jason's house, Key Lento</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Lucia retrieves Jason's stash during a manhunt.</details></section>
+
+<section class="dd-mission"><p><strong>22. Discharge Time</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Lucia (short Jason part)</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Vice City Hospital</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Get Jason out of hospital while under attack; closes chapter 1.</details></section>
 
 ## Fuentes
 
-- <a href="https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/" target="_blank" rel="noopener">KeenGamer, GTA 6 all weapons list and how to get them (published 27 Nov 2026)</a>
+- <a href="https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/" target="_blank" rel="noopener">KeenGamer, GTA 6 walkthrough: all chapters and story missions in order (by-line date 19 Nov 2026)</a>
 - <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (page undated; file metadata points to Nov 2026; flags disputed placements itself)</a>
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 

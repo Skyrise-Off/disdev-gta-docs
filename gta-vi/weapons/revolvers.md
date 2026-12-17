@@ -12,13 +12,13 @@ generated: true
 
 # Revolvers
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, after an unlock | One source |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | One source |
-| **Duke Mustang .357** | Duke | Ammu-Nation | One source |
-| **Scorpio Akulus** | Scorpio | Expanded Ammu-Nation only <small>or HUNT</small> | One source |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Ultimate Edition item | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Wortham WCR1**<br><small>Maker: Wortham</small> | Ammu-Nation, after an unlock | One source |
+| **Hawk &amp; Little .38**<br><small>Maker: Hawk &amp; Little</small> | Ammu-Nation | One source |
+| **Duke Mustang .357**<br><small>Maker: Duke</small> | Ammu-Nation | One source |
+| **Scorpio Akulus**<br><small>Maker: Scorpio</small> | Expanded Ammu-Nation only <small>or HUNT</small> | One source |
+| **Hawk &amp; Little Morgan**<br><small>Maker: Hawk &amp; Little</small> | Ultimate Edition item | One source |
 
 ## Sources
 

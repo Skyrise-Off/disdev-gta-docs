@@ -13,13 +13,13 @@ generated: true
 
 # Karabiny snajperskie
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | Jedno źródło |
-| **Shrewsbury SM-69** | Shrewsbury | Tylko rozszerzony Ammu-Nation <small>or HUNT (after unlock)</small> | Jedno źródło |
-| **Shrewsbury SMS-01** | Shrewsbury | Nagroda za aktywność lub zadanie <small>(ninth hunting quest)</small> | Jedno źródło |
-| **Fairview FF-SR** | Fairview | Tylko rozszerzony Ammu-Nation | Jedno źródło |
-| **Fairview FF-50** | Fairview | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Jedno źródło |
+| **Shrewsbury SM-69**<br><small>Producent: Shrewsbury</small> | Tylko rozszerzony Ammu-Nation <small>or HUNT (after unlock)</small> | Jedno źródło |
+| **Shrewsbury SMS-01**<br><small>Producent: Shrewsbury</small> | Nagroda za aktywność lub zadanie <small>(ninth hunting quest)</small> | Jedno źródło |
+| **Fairview FF-SR**<br><small>Producent: Fairview</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| **Fairview FF-50**<br><small>Producent: Fairview</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
 
 ## Źródła
 

@@ -2355,6 +2355,10 @@
         {
           "s": "sheriff",
           "note": "Sheriff Cruiser, main patrol car"
+        },
+        {
+          "s": "sheriff2",
+          "note": "Sheriff SUV: Los Santos County Sheriff livery; NOOSE TRU agents ride it at 4 wanted stars"
         }
       ],
       "vehiclesSeen": [

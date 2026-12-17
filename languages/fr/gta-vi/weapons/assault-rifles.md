@@ -13,14 +13,14 @@ generated: true
 
 # Fusils d’assaut
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, après un déblocage | Une seule source |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | Une seule source |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | Une seule source |
-| **Hillinger Heathen** | Hillinger | Ammu-Nation « étendu » seulement | Une seule source |
-| **ADB FRA** | ADB | Ammu-Nation, après un déblocage | Une seule source |
-| **Vom Feuer VF-G1** | Vom Feuer | Ammu-Nation « étendu » seulement | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Fabricant: Kozlov</small> | Ammu-Nation, après un déblocage | Une seule source |
+| **Duke 556**<br><small>Fabricant: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Une seule source |
+| **Kozlov Hind**<br><small>Fabricant: Kozlov</small> | Ammu-Nation | Une seule source |
+| **Hillinger Heathen**<br><small>Fabricant: Hillinger</small> | Ammu-Nation « étendu » seulement | Une seule source |
+| **ADB FRA**<br><small>Fabricant: ADB</small> | Ammu-Nation, après un déblocage | Une seule source |
+| **Vom Feuer VF-G1**<br><small>Fabricant: Vom Feuer</small> | Ammu-Nation « étendu » seulement | Une seule source |
 
 ## Sources
 

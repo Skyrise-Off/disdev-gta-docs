@@ -13,17 +13,17 @@ generated: true
 
 # Arme de luptă corp la corp
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **Baseball Bat** |  | Se găsește în lume <small>(beachfront deck, Key Lento)</small> | O singură sursă |
-| **Brass Knuckles** |  | Ammu-Nation | O singură sursă |
-| **Hammer** |  | Se găsește în lume <small>(tool storage areas)</small> | O singură sursă |
-| **Golf Club** |  | Se găsește în lume <small>(under a porch, Key Lento)</small> | O singură sursă |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | O singură sursă |
-| **Heavy-Duty Blade** |  | Nu este precizat de sursă | O singură sursă |
-| **Wrench** |  | Se găsește în lume <small>(Key Lento)</small> | O singură sursă |
-| **Pool Cue** |  | Nu este precizat de sursă | O singură sursă |
-| **Switchblade** |  | Ammu-Nation | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **Baseball Bat** | Se găsește în lume <small>(beachfront deck, Key Lento)</small> | O singură sursă |
+| **Brass Knuckles** | Ammu-Nation | O singură sursă |
+| **Hammer** | Se găsește în lume <small>(tool storage areas)</small> | O singură sursă |
+| **Golf Club** | Se găsește în lume <small>(under a porch, Key Lento)</small> | O singură sursă |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | O singură sursă |
+| **Heavy-Duty Blade** | Nu este precizat de sursă | O singură sursă |
+| **Wrench** | Se găsește în lume <small>(Key Lento)</small> | O singură sursă |
+| **Pool Cue** | Nu este precizat de sursă | O singură sursă |
+| **Switchblade** | Ammu-Nation | O singură sursă |
 
 ## Surse
 

@@ -13,14 +13,14 @@ generated: true
 
 # Gépkarabélyok
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, feloldás után | Egy forrás |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | Egy forrás |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | Egy forrás |
-| **Hillinger Heathen** | Hillinger | Csak a bővített Ammu-Nation | Egy forrás |
-| **ADB FRA** | ADB | Ammu-Nation, feloldás után | Egy forrás |
-| **Vom Feuer VF-G1** | Vom Feuer | Csak a bővített Ammu-Nation | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Gyártó: Kozlov</small> | Ammu-Nation, feloldás után | Egy forrás |
+| **Duke 556**<br><small>Gyártó: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Egy forrás |
+| **Kozlov Hind**<br><small>Gyártó: Kozlov</small> | Ammu-Nation | Egy forrás |
+| **Hillinger Heathen**<br><small>Gyártó: Hillinger</small> | Csak a bővített Ammu-Nation | Egy forrás |
+| **ADB FRA**<br><small>Gyártó: ADB</small> | Ammu-Nation, feloldás után | Egy forrás |
+| **Vom Feuer VF-G1**<br><small>Gyártó: Vom Feuer</small> | Csak a bővített Ammu-Nation | Egy forrás |
 
 ## Források
 

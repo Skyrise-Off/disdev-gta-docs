@@ -13,12 +13,12 @@ generated: true
 
 # Patlayıcılar
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Tek kaynak |
-| **Frag Grenade** |  | Ammu-Nation | Tek kaynak |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Tek kaynak |
-| **Sticky Bomb** |  | Ammu-Nation | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Tek kaynak |
+| **Frag Grenade** | Ammu-Nation | Tek kaynak |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Tek kaynak |
+| **Sticky Bomb** | Ammu-Nation | Tek kaynak |
 
 ## Kaynaklar
 

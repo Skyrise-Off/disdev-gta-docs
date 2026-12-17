@@ -13,9 +13,9 @@ generated: true
 
 # Småvildsrifler
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Belønning for en aktivitet eller en opgaveserie <small>(hunting questline as Jason) or HUNT</small> | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Wortham W-22**<br><small>Producent: Wortham</small> | Belønning for en aktivitet eller en opgaveserie <small>(hunting questline as Jason) or HUNT</small> | Én kilde |
 
 ## Kilder
 

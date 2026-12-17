@@ -25,6 +25,6 @@ A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga 
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/kalaga" target="_blank" rel="noopener">Rockstar: Mount Kalaga</a>
 
-Set den 2026-12-16.
+Set den 2026-12-17.
 
 <small>Tekniske beskrivelser er på engelsk.</small>

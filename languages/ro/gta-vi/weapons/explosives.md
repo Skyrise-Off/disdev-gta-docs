@@ -13,12 +13,12 @@ generated: true
 
 # Explozibili
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | O singură sursă |
-| **Frag Grenade** |  | Ammu-Nation | O singură sursă |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | O singură sursă |
-| **Sticky Bomb** |  | Ammu-Nation | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | O singură sursă |
+| **Frag Grenade** | Ammu-Nation | O singură sursă |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | O singură sursă |
+| **Sticky Bomb** | Ammu-Nation | O singură sursă |
 
 ## Surse
 

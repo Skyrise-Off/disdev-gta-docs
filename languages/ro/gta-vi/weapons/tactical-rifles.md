@@ -13,12 +13,12 @@ generated: true
 
 # Puști tactice
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | O singură sursă |
-| **Wortham W-14** | Wortham | Ammu-Nation | O singură sursă |
-| **Hillinger M306** | Hillinger | Doar Ammu-Nation extins <small>or HUNT (after unlock)</small> | O singură sursă |
-| **Hillinger M306 TMR** | Hillinger | Recompensă dintr-o activitate sau un lanț de misiuni <small>(gold medals at the shooting range)</small> | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Producător: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | O singură sursă |
+| **Wortham W-14**<br><small>Producător: Wortham</small> | Ammu-Nation | O singură sursă |
+| **Hillinger M306**<br><small>Producător: Hillinger</small> | Doar Ammu-Nation extins <small>or HUNT (after unlock)</small> | O singură sursă |
+| **Hillinger M306 TMR**<br><small>Producător: Hillinger</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(gold medals at the shooting range)</small> | O singură sursă |
 
 ## Surse
 

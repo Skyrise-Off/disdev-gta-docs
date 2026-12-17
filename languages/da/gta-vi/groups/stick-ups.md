@@ -25,6 +25,6 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Stick_Ups" target="_blank" rel="noopener">GTA Wiki: Stick Ups</a>
 
-Set den 2026-12-16.
+Set den 2026-12-17.
 
 <small>Tekniske beskrivelser er på engelsk.</small>

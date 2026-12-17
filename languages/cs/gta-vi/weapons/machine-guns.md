@@ -13,10 +13,10 @@ generated: true
 
 # Kulomety
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **ADB M350** | ADB | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Goodwin LMG 6** | Goodwin | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **ADB M350**<br><small>Výrobce: ADB</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| **Goodwin LMG 6**<br><small>Výrobce: Goodwin</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
 
 ## Zdroje
 

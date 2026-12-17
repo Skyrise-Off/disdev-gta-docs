@@ -13,16 +13,16 @@ generated: true
 
 # Maskinpistoler
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Én kilde |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Én kilde |
-| **BZI Vatra** | BZI | Ammu-Nation | Én kilde |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Én kilde |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Én kilde |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Én kilde |
-| **Vom Feuer VF5C** | Vom Feuer | Kun udvidet Ammu-Nation | Én kilde |
-| **ADB PD-90** | ADB | Kun udvidet Ammu-Nation | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Wortham W-10**<br><small>Producent: Wortham</small> | Ammu-Nation | Én kilde |
+| **Zhang Wu Type 9**<br><small>Producent: Zhang Wu</small> | Ammu-Nation | Én kilde |
+| **BZI Vatra**<br><small>Producent: BZI</small> | Ammu-Nation | Én kilde |
+| **Deever Tech DSG**<br><small>Producent: Deever Tech</small> | Ammu-Nation | Én kilde |
+| **Schlamm DW-9**<br><small>Producent: Schlamm</small> | Ammu-Nation | Én kilde |
+| **Vom Feuer VF5**<br><small>Producent: Vom Feuer</small> | Ammu-Nation | Én kilde |
+| **Vom Feuer VF5C**<br><small>Producent: Vom Feuer</small> | Kun udvidet Ammu-Nation | Én kilde |
+| **ADB PD-90**<br><small>Producent: ADB</small> | Kun udvidet Ammu-Nation | Én kilde |
 
 ## Kilder
 

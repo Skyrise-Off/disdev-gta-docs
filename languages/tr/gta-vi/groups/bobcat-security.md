@@ -25,6 +25,6 @@ Security-camera brand logo seen across the state; no vehicles or role documented
 
 - <a href="https://gta.wiki/w/Bobcat_Security" target="_blank" rel="noopener">GTA Wiki: Bobcat Security</a>
 
-Erişim tarihi: 2026-12-16.
+Erişim tarihi: 2026-12-17.
 
 <small>Teknik açıklamalar İngilizcedir.</small>

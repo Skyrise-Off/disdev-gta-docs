@@ -13,13 +13,13 @@ generated: true
 
 # Snigskytteriffler
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | Én kilde |
-| **Shrewsbury SM-69** | Shrewsbury | Kun udvidet Ammu-Nation <small>or HUNT (after unlock)</small> | Én kilde |
-| **Shrewsbury SMS-01** | Shrewsbury | Belønning for en aktivitet eller en opgaveserie <small>(ninth hunting quest)</small> | Én kilde |
-| **Fairview FF-SR** | Fairview | Kun udvidet Ammu-Nation | Én kilde |
-| **Fairview FF-50** | Fairview | Kun udvidet Ammu-Nation | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Én kilde |
+| **Shrewsbury SM-69**<br><small>Producent: Shrewsbury</small> | Kun udvidet Ammu-Nation <small>or HUNT (after unlock)</small> | Én kilde |
+| **Shrewsbury SMS-01**<br><small>Producent: Shrewsbury</small> | Belønning for en aktivitet eller en opgaveserie <small>(ninth hunting quest)</small> | Én kilde |
+| **Fairview FF-SR**<br><small>Producent: Fairview</small> | Kun udvidet Ammu-Nation | Én kilde |
+| **Fairview FF-50**<br><small>Producent: Fairview</small> | Kun udvidet Ammu-Nation | Én kilde |
 
 ## Kilder
 

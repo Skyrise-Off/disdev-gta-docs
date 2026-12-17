@@ -13,13 +13,13 @@ generated: true
 
 # Trommelrevolvers
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, na een ontgrendeling | Eén bron |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | Eén bron |
-| **Duke Mustang .357** | Duke | Ammu-Nation | Eén bron |
-| **Scorpio Akulus** | Scorpio | Alleen uitgebreide Ammu-Nation <small>or HUNT</small> | Eén bron |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Item van de Ultimate Edition | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Wortham WCR1**<br><small>Fabrikant: Wortham</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
+| **Hawk &amp; Little .38**<br><small>Fabrikant: Hawk &amp; Little</small> | Ammu-Nation | Eén bron |
+| **Duke Mustang .357**<br><small>Fabrikant: Duke</small> | Ammu-Nation | Eén bron |
+| **Scorpio Akulus**<br><small>Fabrikant: Scorpio</small> | Alleen uitgebreide Ammu-Nation <small>or HUNT</small> | Eén bron |
+| **Hawk &amp; Little Morgan**<br><small>Fabrikant: Hawk &amp; Little</small> | Item van de Ultimate Edition | Eén bron |
 
 ## Bronnen
 

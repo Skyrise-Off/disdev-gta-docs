@@ -30,6 +30,6 @@ RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lu
 - <a href="https://gta.wiki/w/RydeMe" target="_blank" rel="noopener">GTA Wiki: RydeMe</a>
 - <a href="https://gta.wiki/w/Paradise_Taxi" target="_blank" rel="noopener">GTA Wiki: Paradise Taxi</a>
 
-Abgerufen am 2026-12-16.
+Abgerufen am 2026-12-17.
 
 <small>Technische Beschreibungen sind auf Englisch.</small>

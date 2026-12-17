@@ -29,6 +29,6 @@ Statewide highway police; station on US Route 628 in Lummox County. Livery: blac
 
 - <a href="https://gta.wiki/w/Leonida_Highway_Patrol" target="_blank" rel="noopener">GTA Wiki: Leonida Highway Patrol</a>
 
-Abgerufen am 2026-12-16.
+Abgerufen am 2026-12-17.
 
 <small>Technische Beschreibungen sind auf Englisch.</small>

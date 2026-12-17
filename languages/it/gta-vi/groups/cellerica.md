@@ -30,6 +30,6 @@ Female-centred multi-level marketing group that looks like a wellness brand and 
 
 - <a href="https://gta.wiki/w/Cellerica" target="_blank" rel="noopener">GTA Wiki: Cellerica</a>
 
-Consultato il 2026-12-16.
+Consultato il 2026-12-17.
 
 <small>Le descrizioni tecniche sono in inglese.</small>

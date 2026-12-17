@@ -13,9 +13,9 @@ generated: true
 
 # Puști pentru vânat mic
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Recompensă dintr-o activitate sau un lanț de misiuni <small>(hunting questline as Jason) or HUNT</small> | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **Wortham W-22**<br><small>Producător: Wortham</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(hunting questline as Jason) or HUNT</small> | O singură sursă |
 
 ## Surse
 

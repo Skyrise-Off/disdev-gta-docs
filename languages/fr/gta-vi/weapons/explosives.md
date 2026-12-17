@@ -13,12 +13,12 @@ generated: true
 
 # Explosifs
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Une seule source |
-| **Frag Grenade** |  | Ammu-Nation | Une seule source |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Une seule source |
-| **Sticky Bomb** |  | Ammu-Nation | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Une seule source |
+| **Frag Grenade** | Ammu-Nation | Une seule source |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Une seule source |
+| **Sticky Bomb** | Ammu-Nation | Une seule source |
 
 ## Sources
 

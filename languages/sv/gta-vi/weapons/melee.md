@@ -13,17 +13,17 @@ generated: true
 
 # Närstridsvapen
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Baseball Bat** |  | Finns i världen <small>(beachfront deck, Key Lento)</small> | En källa |
-| **Brass Knuckles** |  | Ammu-Nation | En källa |
-| **Hammer** |  | Finns i världen <small>(tool storage areas)</small> | En källa |
-| **Golf Club** |  | Finns i världen <small>(under a porch, Key Lento)</small> | En källa |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | En källa |
-| **Heavy-Duty Blade** |  | Anges inte av källan | En källa |
-| **Wrench** |  | Finns i världen <small>(Key Lento)</small> | En källa |
-| **Pool Cue** |  | Anges inte av källan | En källa |
-| **Switchblade** |  | Ammu-Nation | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Baseball Bat** | Finns i världen <small>(beachfront deck, Key Lento)</small> | En källa |
+| **Brass Knuckles** | Ammu-Nation | En källa |
+| **Hammer** | Finns i världen <small>(tool storage areas)</small> | En källa |
+| **Golf Club** | Finns i världen <small>(under a porch, Key Lento)</small> | En källa |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | En källa |
+| **Heavy-Duty Blade** | Anges inte av källan | En källa |
+| **Wrench** | Finns i världen <small>(Key Lento)</small> | En källa |
+| **Pool Cue** | Anges inte av källan | En källa |
+| **Switchblade** | Ammu-Nation | En källa |
 
 ## Källor
 

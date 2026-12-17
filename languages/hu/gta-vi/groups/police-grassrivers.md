@@ -25,6 +25,6 @@ A screenshot of the Grassrivers shows a helicopter and two police cars chasing a
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/grassrivers" target="_blank" rel="noopener">Rockstar: Grassrivers</a>
 
-Megtekintve: 2026-12-16.
+Megtekintve: 2026-12-17.
 
 <small>A műszaki leírások angol nyelvűek.</small>

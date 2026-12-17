@@ -24,6 +24,6 @@ Religious cult only mentioned through enamel pins in oat-brand packaging. No pla
 
 - <a href="https://gta.wiki/w/Chelonia" target="_blank" rel="noopener">GTA Wiki: Chelonia</a>
 
-Consultado em 2026-12-16.
+Consultado em 2026-12-17.
 
 <small>As descrições técnicas estão em inglês.</small>

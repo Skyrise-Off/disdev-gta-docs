@@ -13,16 +13,16 @@ generated: true
 
 # Pistolets
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | Une seule source |
-| **Girardi ES9** | Girardi | Ammu-Nation | Une seule source |
-| **Klose K17** | Klose | Ammu-Nation | Une seule source |
-| **Duke 1922** | Duke | Ammu-Nation | Une seule source |
-| **Girardi ES18** | Girardi | Ammu-Nation « étendu » seulement | Une seule source |
-| **Klose K17 MCD** | Klose | Ammu-Nation « étendu » seulement | Une seule source |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | Une seule source |
-| **Fairview Kalinga .50** | Fairview | Ammu-Nation « étendu » seulement | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Fabricant: Scorpio</small> | Ammu-Nation | Une seule source |
+| **Girardi ES9**<br><small>Fabricant: Girardi</small> | Ammu-Nation | Une seule source |
+| **Klose K17**<br><small>Fabricant: Klose</small> | Ammu-Nation | Une seule source |
+| **Duke 1922**<br><small>Fabricant: Duke</small> | Ammu-Nation | Une seule source |
+| **Girardi ES18**<br><small>Fabricant: Girardi</small> | Ammu-Nation « étendu » seulement | Une seule source |
+| **Klose K17 MCD**<br><small>Fabricant: Klose</small> | Ammu-Nation « étendu » seulement | Une seule source |
+| **Schlamm DRX**<br><small>Fabricant: Schlamm</small> | Ammu-Nation | Une seule source |
+| **Fairview Kalinga .50**<br><small>Fabricant: Fairview</small> | Ammu-Nation « étendu » seulement | Une seule source |
 
 ## Sources
 

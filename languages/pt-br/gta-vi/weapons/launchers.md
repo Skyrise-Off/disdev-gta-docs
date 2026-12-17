@@ -13,11 +13,11 @@ generated: true
 
 # Lançadores
 
-| Arma | Fabricante | Onde obter | Confiabilidade |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Só Ammu-Nation ampliada | Uma só fonte |
-| **Deever Tech GLR40** | Deever Tech | Só Ammu-Nation ampliada <small>, or free at a motel garage in Tequesta</small> | Uma só fonte |
-| **Hauners H-AT** | Hauners | Só Ammu-Nation ampliada <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Uma só fonte |
+| Arma | Onde obter | Confiabilidade |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Fabricante: Hillinger</small> | Só Ammu-Nation ampliada | Uma só fonte |
+| **Deever Tech GLR40**<br><small>Fabricante: Deever Tech</small> | Só Ammu-Nation ampliada <small>, or free at a motel garage in Tequesta</small> | Uma só fonte |
+| **Hauners H-AT**<br><small>Fabricante: Hauners</small> | Só Ammu-Nation ampliada <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Uma só fonte |
 
 ## Fontes
 

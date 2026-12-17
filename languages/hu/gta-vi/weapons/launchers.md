@@ -13,11 +13,11 @@ generated: true
 
 # Kilövők
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Csak a bővített Ammu-Nation | Egy forrás |
-| **Deever Tech GLR40** | Deever Tech | Csak a bővített Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Egy forrás |
-| **Hauners H-AT** | Hauners | Csak a bővített Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Gyártó: Hillinger</small> | Csak a bővített Ammu-Nation | Egy forrás |
+| **Deever Tech GLR40**<br><small>Gyártó: Deever Tech</small> | Csak a bővített Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Egy forrás |
+| **Hauners H-AT**<br><small>Gyártó: Hauners</small> | Csak a bővített Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Egy forrás |
 
 ## Források
 

@@ -31,6 +31,6 @@ Bodybuilder robbery crew based at Ajax Gym in Vice Beach; former partners of Rau
 - <a href="https://gta.wiki/w/Kordell_Grant" target="_blank" rel="noopener">GTA Wiki: Kordell Grant</a>
 - <a href="https://gta.wiki/w/Francisco_Delgado" target="_blank" rel="noopener">GTA Wiki: Francisco Delgado</a>
 
-Consulté le 2026-12-16.
+Consulté le 2026-12-17.
 
 <small>Les descriptions techniques sont en anglais.</small>

@@ -25,6 +25,6 @@ Jason served in the Army before returning to the Keys. This is part of his past 
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/jason" target="_blank" rel="noopener">Rockstar: Jason</a>
 
-Consultado el 2026-12-16.
+Consultado el 2026-12-17.
 
 <small>Las descripciones técnicas están en inglés.</small>

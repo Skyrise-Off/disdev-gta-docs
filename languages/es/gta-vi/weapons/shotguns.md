@@ -13,19 +13,19 @@ generated: true
 
 # Escopetas
 
-| Arma | Fabricante | Dónde conseguirla | Fiabilidad |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | Una sola fuente |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | Una sola fuente |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | Una sola fuente |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | Una sola fuente |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | Una sola fuente |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, tras un desbloqueo | Una sola fuente |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, tras un desbloqueo | Una sola fuente |
-| **Girardi Verro** | Girardi | Ammu-Nation, tras un desbloqueo | Una sola fuente |
-| **Girardi Super400** | Girardi | Ammu-Nation | Una sola fuente |
-| **Kozlov KVGA-12** | Kozlov | Solo Ammu-Nation ampliada | Una sola fuente |
-| **Goodwin Comshot 12** | Goodwin | Solo Ammu-Nation ampliada | Una sola fuente |
+| Arma | Dónde conseguirla | Fiabilidad |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Fabricante: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Una sola fuente |
+| **Fortune &amp; Son Gorse 425**<br><small>Fabricante: Fortune &amp; Son</small> | Ammu-Nation | Una sola fuente |
+| **Shrewsbury Drifter**<br><small>Fabricante: Shrewsbury</small> | Ammu-Nation | Una sola fuente |
+| **Shrewsbury Hobo**<br><small>Fabricante: Shrewsbury</small> | Ammu-Nation | Una sola fuente |
+| **Mason &amp; Keen Longshot**<br><small>Fabricante: Mason &amp; Keen</small> | Ammu-Nation | Una sola fuente |
+| **Mason &amp; Keen Shortstraw**<br><small>Fabricante: Mason &amp; Keen</small> | Ammu-Nation, tras un desbloqueo | Una sola fuente |
+| **Girardi AZ1200**<br><small>Fabricante: Girardi</small> | Ammu-Nation, tras un desbloqueo | Una sola fuente |
+| **Girardi Verro**<br><small>Fabricante: Girardi</small> | Ammu-Nation, tras un desbloqueo | Una sola fuente |
+| **Girardi Super400**<br><small>Fabricante: Girardi</small> | Ammu-Nation | Una sola fuente |
+| **Kozlov KVGA-12**<br><small>Fabricante: Kozlov</small> | Solo Ammu-Nation ampliada | Una sola fuente |
+| **Goodwin Comshot 12**<br><small>Fabricante: Goodwin</small> | Solo Ammu-Nation ampliada | Una sola fuente |
 
 ## Fuentes
 

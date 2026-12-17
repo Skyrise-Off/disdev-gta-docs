@@ -13,12 +13,12 @@ generated: true
 
 # Výbušniny
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jeden zdroj |
-| **Frag Grenade** |  | Ammu-Nation | Jeden zdroj |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jeden zdroj |
-| **Sticky Bomb** |  | Ammu-Nation | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jeden zdroj |
+| **Frag Grenade** | Ammu-Nation | Jeden zdroj |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jeden zdroj |
+| **Sticky Bomb** | Ammu-Nation | Jeden zdroj |
 
 ## Zdroje
 

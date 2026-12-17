@@ -13,14 +13,14 @@ generated: true
 
 # Sturmgewehre
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | Eine Quelle |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | Eine Quelle |
-| **Hillinger Heathen** | Hillinger | Nur erweiterte Ammu-Nation | Eine Quelle |
-| **ADB FRA** | ADB | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
-| **Vom Feuer VF-G1** | Vom Feuer | Nur erweiterte Ammu-Nation | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Hersteller: Kozlov</small> | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
+| **Duke 556**<br><small>Hersteller: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Eine Quelle |
+| **Kozlov Hind**<br><small>Hersteller: Kozlov</small> | Ammu-Nation | Eine Quelle |
+| **Hillinger Heathen**<br><small>Hersteller: Hillinger</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
+| **ADB FRA**<br><small>Hersteller: ADB</small> | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
+| **Vom Feuer VF-G1**<br><small>Hersteller: Vom Feuer</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
 
 ## Quellen
 

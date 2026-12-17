@@ -13,17 +13,17 @@ generated: true
 
 # Broń biała
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **Baseball Bat** |  | Do znalezienia w świecie gry <small>(beachfront deck, Key Lento)</small> | Jedno źródło |
-| **Brass Knuckles** |  | Ammu-Nation | Jedno źródło |
-| **Hammer** |  | Do znalezienia w świecie gry <small>(tool storage areas)</small> | Jedno źródło |
-| **Golf Club** |  | Do znalezienia w świecie gry <small>(under a porch, Key Lento)</small> | Jedno źródło |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Jedno źródło |
-| **Heavy-Duty Blade** |  | Źródło tego nie podaje | Jedno źródło |
-| **Wrench** |  | Do znalezienia w świecie gry <small>(Key Lento)</small> | Jedno źródło |
-| **Pool Cue** |  | Źródło tego nie podaje | Jedno źródło |
-| **Switchblade** |  | Ammu-Nation | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **Baseball Bat** | Do znalezienia w świecie gry <small>(beachfront deck, Key Lento)</small> | Jedno źródło |
+| **Brass Knuckles** | Ammu-Nation | Jedno źródło |
+| **Hammer** | Do znalezienia w świecie gry <small>(tool storage areas)</small> | Jedno źródło |
+| **Golf Club** | Do znalezienia w świecie gry <small>(under a porch, Key Lento)</small> | Jedno źródło |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Jedno źródło |
+| **Heavy-Duty Blade** | Źródło tego nie podaje | Jedno źródło |
+| **Wrench** | Do znalezienia w świecie gry <small>(Key Lento)</small> | Jedno źródło |
+| **Pool Cue** | Źródło tego nie podaje | Jedno źródło |
+| **Switchblade** | Ammu-Nation | Jedno źródło |
 
 ## Źródła
 

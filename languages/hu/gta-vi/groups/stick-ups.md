@@ -25,6 +25,6 @@ nav_url: "/hu/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Stick_Ups" target="_blank" rel="noopener">GTA Wiki: Stick Ups</a>
 
-Megtekintve: 2026-12-16.
+Megtekintve: 2026-12-17.
 
 <small>A műszaki leírások angol nyelvűek.</small>

@@ -24,6 +24,6 @@ The Rideout Customs Mod Shop is an item of the pre-order editions. A screenshot 
 
 - <a href="https://www.rockstargames.com/VI/editions" target="_blank" rel="noopener">Rockstar: editions</a>
 
-Consultato il 2026-12-16.
+Consultato il 2026-12-17.
 
 <small>Le descrizioni tecniche sono in inglese.</small>

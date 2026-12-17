@@ -13,11 +13,11 @@ generated: true
 
 # Werfer
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Nur erweiterte Ammu-Nation | Eine Quelle |
-| **Deever Tech GLR40** | Deever Tech | Nur erweiterte Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Eine Quelle |
-| **Hauners H-AT** | Hauners | Nur erweiterte Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Hersteller: Hillinger</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
+| **Deever Tech GLR40**<br><small>Hersteller: Deever Tech</small> | Nur erweiterte Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Eine Quelle |
+| **Hauners H-AT**<br><small>Hersteller: Hauners</small> | Nur erweiterte Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Eine Quelle |
 
 ## Quellen
 

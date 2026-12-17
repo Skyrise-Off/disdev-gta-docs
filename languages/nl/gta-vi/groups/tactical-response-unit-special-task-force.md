@@ -25,6 +25,6 @@ Federal armed-response unit under NOOSE. In this game it is called Special Task 
 
 - <a href="https://gta.wiki/w/Tactical_Response_Unit" target="_blank" rel="noopener">GTA Wiki: Tactical Response Unit</a>
 
-Geraadpleegd op 2026-12-16.
+Geraadpleegd op 2026-12-17.
 
 <small>Technische beschrijvingen zijn in het Engels.</small>

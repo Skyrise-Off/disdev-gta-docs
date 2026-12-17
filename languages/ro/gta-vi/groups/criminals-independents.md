@@ -25,6 +25,6 @@ Label used by the game's gang-operations list for 13 smaller hideouts spread ove
 
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list</a>
 
-Consultat la 2026-12-16.
+Consultat la 2026-12-17.
 
 <small>Descrierile tehnice sunt în engleză.</small>

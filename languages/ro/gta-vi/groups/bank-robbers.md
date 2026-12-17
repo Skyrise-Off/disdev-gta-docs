@@ -25,6 +25,6 @@ Raul Bautista is presented as a seasoned bank robber who is always looking for t
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/raul" target="_blank" rel="noopener">Rockstar: Raul</a>
 
-Consultat la 2026-12-16.
+Consultat la 2026-12-17.
 
 <small>Descrierile tehnice sunt în engleză.</small>

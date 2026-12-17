@@ -30,6 +30,6 @@ State prison authority, founded 1887. Runs Hamlet Correctional Facility and Leon
 
 - <a href="https://gta.wiki/w/Leonida_Department_of_Corrections" target="_blank" rel="noopener">GTA Wiki: Leonida Department of Corrections</a>
 
-Consultato il 2026-12-16.
+Consultato il 2026-12-17.
 
 <small>Le descrizioni tecniche sono in inglese.</small>

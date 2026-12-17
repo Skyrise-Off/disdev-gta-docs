@@ -13,16 +13,16 @@ generated: true
 
 # Pistole
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | Jeden zdroj |
-| **Girardi ES9** | Girardi | Ammu-Nation | Jeden zdroj |
-| **Klose K17** | Klose | Ammu-Nation | Jeden zdroj |
-| **Duke 1922** | Duke | Ammu-Nation | Jeden zdroj |
-| **Girardi ES18** | Girardi | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Klose K17 MCD** | Klose | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | Jeden zdroj |
-| **Fairview Kalinga .50** | Fairview | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Výrobce: Scorpio</small> | Ammu-Nation | Jeden zdroj |
+| **Girardi ES9**<br><small>Výrobce: Girardi</small> | Ammu-Nation | Jeden zdroj |
+| **Klose K17**<br><small>Výrobce: Klose</small> | Ammu-Nation | Jeden zdroj |
+| **Duke 1922**<br><small>Výrobce: Duke</small> | Ammu-Nation | Jeden zdroj |
+| **Girardi ES18**<br><small>Výrobce: Girardi</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| **Klose K17 MCD**<br><small>Výrobce: Klose</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| **Schlamm DRX**<br><small>Výrobce: Schlamm</small> | Ammu-Nation | Jeden zdroj |
+| **Fairview Kalinga .50**<br><small>Výrobce: Fairview</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
 
 ## Zdroje
 

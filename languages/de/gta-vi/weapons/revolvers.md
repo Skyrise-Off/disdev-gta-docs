@@ -13,13 +13,13 @@ generated: true
 
 # Revolver
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | Eine Quelle |
-| **Duke Mustang .357** | Duke | Ammu-Nation | Eine Quelle |
-| **Scorpio Akulus** | Scorpio | Nur erweiterte Ammu-Nation <small>or HUNT</small> | Eine Quelle |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Gegenstand der Ultimate Edition | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **Wortham WCR1**<br><small>Hersteller: Wortham</small> | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
+| **Hawk &amp; Little .38**<br><small>Hersteller: Hawk &amp; Little</small> | Ammu-Nation | Eine Quelle |
+| **Duke Mustang .357**<br><small>Hersteller: Duke</small> | Ammu-Nation | Eine Quelle |
+| **Scorpio Akulus**<br><small>Hersteller: Scorpio</small> | Nur erweiterte Ammu-Nation <small>or HUNT</small> | Eine Quelle |
+| **Hawk &amp; Little Morgan**<br><small>Hersteller: Hawk &amp; Little</small> | Gegenstand der Ultimate Edition | Eine Quelle |
 
 ## Quellen
 

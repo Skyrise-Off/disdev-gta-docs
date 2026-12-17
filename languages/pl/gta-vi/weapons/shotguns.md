@@ -13,19 +13,19 @@ generated: true
 
 # Strzelby
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | Jedno źródło |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | Jedno źródło |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | Jedno źródło |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | Jedno źródło |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | Jedno źródło |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, po odblokowaniu | Jedno źródło |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, po odblokowaniu | Jedno źródło |
-| **Girardi Verro** | Girardi | Ammu-Nation, po odblokowaniu | Jedno źródło |
-| **Girardi Super400** | Girardi | Ammu-Nation | Jedno źródło |
-| **Kozlov KVGA-12** | Kozlov | Tylko rozszerzony Ammu-Nation | Jedno źródło |
-| **Goodwin Comshot 12** | Goodwin | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Jedno źródło |
+| **Fortune &amp; Son Gorse 425**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation | Jedno źródło |
+| **Shrewsbury Drifter**<br><small>Producent: Shrewsbury</small> | Ammu-Nation | Jedno źródło |
+| **Shrewsbury Hobo**<br><small>Producent: Shrewsbury</small> | Ammu-Nation | Jedno źródło |
+| **Mason &amp; Keen Longshot**<br><small>Producent: Mason &amp; Keen</small> | Ammu-Nation | Jedno źródło |
+| **Mason &amp; Keen Shortstraw**<br><small>Producent: Mason &amp; Keen</small> | Ammu-Nation, po odblokowaniu | Jedno źródło |
+| **Girardi AZ1200**<br><small>Producent: Girardi</small> | Ammu-Nation, po odblokowaniu | Jedno źródło |
+| **Girardi Verro**<br><small>Producent: Girardi</small> | Ammu-Nation, po odblokowaniu | Jedno źródło |
+| **Girardi Super400**<br><small>Producent: Girardi</small> | Ammu-Nation | Jedno źródło |
+| **Kozlov KVGA-12**<br><small>Producent: Kozlov</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| **Goodwin Comshot 12**<br><small>Producent: Goodwin</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
 
 ## Źródła
 

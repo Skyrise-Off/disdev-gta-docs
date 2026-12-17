@@ -29,6 +29,6 @@ Division of the National Office of Security Enforcement. Chases on the water at 
 
 - <a href="https://gta.wiki/w/National_Coast_Guard" target="_blank" rel="noopener">GTA Wiki: National Coast Guard</a>
 
-Megtekintve: 2026-12-16.
+Megtekintve: 2026-12-17.
 
 <small>A műszaki leírások angol nyelvűek.</small>

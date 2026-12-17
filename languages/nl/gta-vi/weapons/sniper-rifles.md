@@ -13,13 +13,13 @@ generated: true
 
 # Scherpschuttersgeweren
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | Eén bron |
-| **Shrewsbury SM-69** | Shrewsbury | Alleen uitgebreide Ammu-Nation <small>or HUNT (after unlock)</small> | Eén bron |
-| **Shrewsbury SMS-01** | Shrewsbury | Beloning van een activiteit of questreeks <small>(ninth hunting quest)</small> | Eén bron |
-| **Fairview FF-SR** | Fairview | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **Fairview FF-50** | Fairview | Alleen uitgebreide Ammu-Nation | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Fabrikant: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Eén bron |
+| **Shrewsbury SM-69**<br><small>Fabrikant: Shrewsbury</small> | Alleen uitgebreide Ammu-Nation <small>or HUNT (after unlock)</small> | Eén bron |
+| **Shrewsbury SMS-01**<br><small>Fabrikant: Shrewsbury</small> | Beloning van een activiteit of questreeks <small>(ninth hunting quest)</small> | Eén bron |
+| **Fairview FF-SR**<br><small>Fabrikant: Fairview</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
+| **Fairview FF-50**<br><small>Fabrikant: Fairview</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
 
 ## Bronnen
 

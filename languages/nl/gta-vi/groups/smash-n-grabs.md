@@ -25,6 +25,6 @@ nav_url: "/nl/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Smash_'n'_Grabs" target="_blank" rel="noopener">GTA Wiki: Smash 'n' Grabs</a>
 
-Geraadpleegd op 2026-12-16.
+Geraadpleegd op 2026-12-17.
 
 <small>Technische beschrijvingen zijn in het Engels.</small>

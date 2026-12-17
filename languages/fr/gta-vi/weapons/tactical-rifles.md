@@ -13,12 +13,12 @@ generated: true
 
 # Fusils tactiques
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | Une seule source |
-| **Wortham W-14** | Wortham | Ammu-Nation | Une seule source |
-| **Hillinger M306** | Hillinger | Ammu-Nation « étendu » seulement <small>or HUNT (after unlock)</small> | Une seule source |
-| **Hillinger M306 TMR** | Hillinger | Récompense d’une activité ou d’une quête <small>(gold medals at the shooting range)</small> | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Fabricant: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Une seule source |
+| **Wortham W-14**<br><small>Fabricant: Wortham</small> | Ammu-Nation | Une seule source |
+| **Hillinger M306**<br><small>Fabricant: Hillinger</small> | Ammu-Nation « étendu » seulement <small>or HUNT (after unlock)</small> | Une seule source |
+| **Hillinger M306 TMR**<br><small>Fabricant: Hillinger</small> | Récompense d’une activité ou d’une quête <small>(gold medals at the shooting range)</small> | Une seule source |
 
 ## Sources
 

@@ -24,4 +24,4 @@ Federal anti-drug agency seen only through a tourist warning about fake DOA agen
 
 - <a href="https://gta.wiki/w/Drug_Observation_Agency" target="_blank" rel="noopener">GTA Wiki: Drug Observation Agency</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

@@ -13,17 +13,17 @@ generated: true
 
 # Nærkampsvåben
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Baseball Bat** |  | Findes i verdenen <small>(beachfront deck, Key Lento)</small> | Én kilde |
-| **Brass Knuckles** |  | Ammu-Nation | Én kilde |
-| **Hammer** |  | Findes i verdenen <small>(tool storage areas)</small> | Én kilde |
-| **Golf Club** |  | Findes i verdenen <small>(under a porch, Key Lento)</small> | Én kilde |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Én kilde |
-| **Heavy-Duty Blade** |  | Angives ikke af kilden | Én kilde |
-| **Wrench** |  | Findes i verdenen <small>(Key Lento)</small> | Én kilde |
-| **Pool Cue** |  | Angives ikke af kilden | Én kilde |
-| **Switchblade** |  | Ammu-Nation | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Baseball Bat** | Findes i verdenen <small>(beachfront deck, Key Lento)</small> | Én kilde |
+| **Brass Knuckles** | Ammu-Nation | Én kilde |
+| **Hammer** | Findes i verdenen <small>(tool storage areas)</small> | Én kilde |
+| **Golf Club** | Findes i verdenen <small>(under a porch, Key Lento)</small> | Én kilde |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Én kilde |
+| **Heavy-Duty Blade** | Angives ikke af kilden | Én kilde |
+| **Wrench** | Findes i verdenen <small>(Key Lento)</small> | Én kilde |
+| **Pool Cue** | Angives ikke af kilden | Én kilde |
+| **Switchblade** | Ammu-Nation | Én kilde |
 
 ## Kilder
 

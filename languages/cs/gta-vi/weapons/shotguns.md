@@ -13,19 +13,19 @@ generated: true
 
 # Brokovnice
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | Jeden zdroj |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | Jeden zdroj |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | Jeden zdroj |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | Jeden zdroj |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | Jeden zdroj |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Girardi Verro** | Girardi | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Girardi Super400** | Girardi | Ammu-Nation | Jeden zdroj |
-| **Kozlov KVGA-12** | Kozlov | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Goodwin Comshot 12** | Goodwin | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Jeden zdroj |
+| **Fortune &amp; Son Gorse 425**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation | Jeden zdroj |
+| **Shrewsbury Drifter**<br><small>Výrobce: Shrewsbury</small> | Ammu-Nation | Jeden zdroj |
+| **Shrewsbury Hobo**<br><small>Výrobce: Shrewsbury</small> | Ammu-Nation | Jeden zdroj |
+| **Mason &amp; Keen Longshot**<br><small>Výrobce: Mason &amp; Keen</small> | Ammu-Nation | Jeden zdroj |
+| **Mason &amp; Keen Shortstraw**<br><small>Výrobce: Mason &amp; Keen</small> | Ammu-Nation, po odemčení | Jeden zdroj |
+| **Girardi AZ1200**<br><small>Výrobce: Girardi</small> | Ammu-Nation, po odemčení | Jeden zdroj |
+| **Girardi Verro**<br><small>Výrobce: Girardi</small> | Ammu-Nation, po odemčení | Jeden zdroj |
+| **Girardi Super400**<br><small>Výrobce: Girardi</small> | Ammu-Nation | Jeden zdroj |
+| **Kozlov KVGA-12**<br><small>Výrobce: Kozlov</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| **Goodwin Comshot 12**<br><small>Výrobce: Goodwin</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
 
 ## Zdroje
 

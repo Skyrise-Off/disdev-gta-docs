@@ -69,5 +69,67 @@ Gameplay systems reported for GTA VI. Everything on this page comes from the com
 ## Not listed here
 
 Plot details, endings, prices, performance targets, numeric estimates (animation, dialogue and interior counts) and everything that comes from rumours or leaks.
+## Activities and systems
+
+Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one source (most heists and strangers, the heat icons, the criminal profile) are left out for now.
+
+### Heists and robberies
+
+- **The Cartel Heist**: Bank robbery with a crew, prepared by scouting (Sinfrontera National Bank), a security expert, tower explosives (Hidden Charges) and two Fleeca bank jobs (Credit Check).
+- **Hit Kingpin Bowling**: Rob the compound and escape; a unique shotgun is among its valuables.
+
+### Strangers and freaks
+
+- **Cal (fishing bet)**: Fishing challenges; the final catch opens a free garage (places.json).
+- **Kyle (McKittrick Farm)**: Choose whether to side with Kyle or the police; finishing the line gives an aircraft (vehicles-delta.json).
+- **Billy (dirt bike crew)**: Dirt bike crew jobs and a robbery line.
+- **Bret Vogel (hunting business)**: Jason-only hunting questline (a guide calls it Veteran Hunted, starting in Lummox County); rewards unique rifles.
+- **Yasmani (robbery jobs)**: Jewellery and vault jobs.
+- **Randy (wish list)**: Steal listed cars with a key cloner; completing it gives a supercar and a garage.
+- **Eddie Acosta (crypto)**: Party invitation and a crypto pitch; one guide advises to refuse the offer.
+
+### Side activities
+
+- **Shooting ranges**: Medals unlock weapons (a rifle) and cheats (ammo cheats need bronze/silver/gold medals).
+- **Pool**: In bars.
+- **Basketball**: Courts and a hoop at Jason's house.
+- **Video games**: Playable in the safehouse (the parody console also appears in a mission).
+- **Fishing**: Confirmed by Rockstar before launch; 35 fish entries in the Progress menu.
+- **Hunting**: Confirmed on Rockstar's website (Mount Kalaga National Park); 61 huntable animals, each with a location and a recommended weapon.
+- **Scuba diving**: Introduced in chapter 1 (Island Dreams); wrecks and sunken items hold unique weapons.
+- **Gyms and workouts**: 100 workouts unlock a cheat; Ajax Gym appears in a story mission.
+
+### Illegal operations
+
+- **Illegal Operations (gang hideouts)**: Gang sites to raid; each holds a unique weapon or a standout vehicle. A trophy needs one operation per group.
+- **Kolt &amp; Associates sites**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, a stash house (all Port Gellhorn).
+- **Final Chapter sites**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
+- **San4San sites**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments, others.
+- **Guardia Brothers sites**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
+
+### Game systems
+
+- **Wanted level (stars)**: One to six stars (one more than GTA V). Police react to a witness report, an alarm or a tracker; unreported crimes show only hollow stars.
+- **Switching between Jason and Lucia**: Not free at the start: unlocked in chapter 2 (the mission Coffee Break); afterwards a partner menu lets the player take over the other character, and some missions fix or swap the character automatically.
+- **Garages and properties**: Only garages can be bought. 8 garages are bought in the 'Vice City Real Estate' phone app (unlocked after the chapter 2 mission Daily Driver), 4 more come free with the story, plus secret, reward and edition garages. Houses, apartments and businesses cannot be bought.
+- **Vehicle registration and delivery**: Vehicles are stolen, then registered (taught in chapter 2 by Moses, then at any Pay 'n' Spray) and stored in a garage; registered vehicles are delivered with the Scooter Bros phone app.
+- **Cheats**: 61 cheats (10 player, 11 combat, 21 vehicle spawns, 3 environment, 16 screen filters). Entered as a D-pad sequence on the phone (Up to open the phone, hold L1/LB, press R1/RB, then the sequence); no phone numbers exist. They unlock only after finishing the story, most also need a challenge; using one disables saving, trophies and achievements.
+
+- <a href="https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/" target="_blank" rel="noopener">KeenGamer, GTA 6 walkthrough (story missions)</a>
+- <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (mission types, optional jobs)</a>
+- <a href="https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/" target="_blank" rel="noopener">KeenGamer, GTA 6 all weapons list (names the illegal-operation sites that hold unique weapons)</a>
+- <a href="https://www.gameleap.com/articles/gta-6-side-activities-businesses" target="_blank" rel="noopener">GameLeap, GTA 6 side activities, strangers and businesses (20 Nov 2026)</a>
+- <a href="https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/" target="_blank" rel="noopener">KeenGamer, GTA 6 garages (names the Cal fishing and Randy theft lines)</a>
+- <a href="https://www.redbull.com/int-en/gta-6-side-activities" target="_blank" rel="noopener">Red Bull, GTA 6 side activities (updated 21 Sep 2026, PRE-RELEASE: only items marked there as confirmed by Rockstar are used)</a>
+- <a href="https://gta.guide/gta-6/guides/all-gang-hideouts" target="_blank" rel="noopener">Search summary of several illegal-operation guides (39 hideouts, groups); originals not opened, concordant with kgw site names</a>
+- <a href="https://egamers.io/gta-6-wanted-level-guide-six-stars-red-heat-icons-and-how-to-shake-the-police/" target="_blank" rel="noopener">Egamers, GTA 6 wanted level guide (20 Nov 2026; body says sources as of 18 Nov; not hands-on)</a>
+- <a href="https://www.dexerto.com/wikis/gta-6/wanted-levels-explained/" target="_blank" rel="noopener">Search summary of several wanted-level guides (Dexerto, Beebom, Overgear, GadgetReview...): two layers, stars 1 to 6 plus heat icons; originals not opened</a>
+- <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (character switching unlock, registration)</a>
+- <a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-switch-between-lucia-and-jason-whenever-you-want-because-it-would-be-unnatural-for-story-progression/" target="_blank" rel="noopener">Search summary of character-switching guides (Mobalytics, SVG, GamesRadar, TweakTown...); originals not opened</a>
+- <a href="https://www.gameleap.com/articles/gta-6-side-activities-businesses" target="_blank" rel="noopener">GameLeap, side activities and garages (20 Nov 2026)</a>
+- <a href="https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/" target="_blank" rel="noopener">KeenGamer, GTA 6 all garage locations and prices</a>
+- <a href="https://www.redbull.com/us-en/gta-6-cheat-codes" target="_blank" rel="noopener">Red Bull, GTA 6 cheat codes (published 21 Nov 2026)</a>
+- <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion (MIT): 61 cheats, 91 missions</a>
+
 
 <small>Tekniske beskrivelser er på engelsk.</small>

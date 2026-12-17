@@ -24,4 +24,4 @@ Police of Belville, with cars provided by Cellerica. Mottos Manifesting Order & 
 
 - <a href="https://gta.wiki/w/Belville_Police_Department" target="_blank" rel="noopener">GTA Wiki: Belville Police Department</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

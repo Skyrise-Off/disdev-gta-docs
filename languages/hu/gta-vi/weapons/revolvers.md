@@ -13,13 +13,13 @@ generated: true
 
 # Revolverek
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, feloldás után | Egy forrás |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | Egy forrás |
-| **Duke Mustang .357** | Duke | Ammu-Nation | Egy forrás |
-| **Scorpio Akulus** | Scorpio | Csak a bővített Ammu-Nation <small>or HUNT</small> | Egy forrás |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Az Ultimate Edition tartalma | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Wortham WCR1**<br><small>Gyártó: Wortham</small> | Ammu-Nation, feloldás után | Egy forrás |
+| **Hawk &amp; Little .38**<br><small>Gyártó: Hawk &amp; Little</small> | Ammu-Nation | Egy forrás |
+| **Duke Mustang .357**<br><small>Gyártó: Duke</small> | Ammu-Nation | Egy forrás |
+| **Scorpio Akulus**<br><small>Gyártó: Scorpio</small> | Csak a bővített Ammu-Nation <small>or HUNT</small> | Egy forrás |
+| **Hawk &amp; Little Morgan**<br><small>Gyártó: Hawk &amp; Little</small> | Az Ultimate Edition tartalma | Egy forrás |
 
 ## Források
 

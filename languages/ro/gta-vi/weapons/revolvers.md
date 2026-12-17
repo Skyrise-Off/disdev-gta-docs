@@ -13,13 +13,13 @@ generated: true
 
 # Revolvere
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, după deblocare | O singură sursă |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | O singură sursă |
-| **Duke Mustang .357** | Duke | Ammu-Nation | O singură sursă |
-| **Scorpio Akulus** | Scorpio | Doar Ammu-Nation extins <small>or HUNT</small> | O singură sursă |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Obiect din ediția Ultimate | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **Wortham WCR1**<br><small>Producător: Wortham</small> | Ammu-Nation, după deblocare | O singură sursă |
+| **Hawk &amp; Little .38**<br><small>Producător: Hawk &amp; Little</small> | Ammu-Nation | O singură sursă |
+| **Duke Mustang .357**<br><small>Producător: Duke</small> | Ammu-Nation | O singură sursă |
+| **Scorpio Akulus**<br><small>Producător: Scorpio</small> | Doar Ammu-Nation extins <small>or HUNT</small> | O singură sursă |
+| **Hawk &amp; Little Morgan**<br><small>Producător: Hawk &amp; Little</small> | Obiect din ediția Ultimate | O singură sursă |
 
 ## Surse
 

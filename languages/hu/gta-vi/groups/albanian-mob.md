@@ -30,6 +30,6 @@ Balkan crime syndicate (Albanian, Serbian, Greek, Turkish) that ships Leonida co
 
 - <a href="https://gta.wiki/w/Albanian_Mob_(GTA_VI)" target="_blank" rel="noopener">GTA Wiki: Albanian Mob (GTA VI)</a>
 
-Megtekintve: 2026-12-16.
+Megtekintve: 2026-12-17.
 
 <small>A műszaki leírások angol nyelvűek.</small>

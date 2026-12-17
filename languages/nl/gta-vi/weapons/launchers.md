@@ -13,11 +13,11 @@ generated: true
 
 # Lanceerinrichtingen
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **Deever Tech GLR40** | Deever Tech | Alleen uitgebreide Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Eén bron |
-| **Hauners H-AT** | Hauners | Alleen uitgebreide Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Fabrikant: Hillinger</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
+| **Deever Tech GLR40**<br><small>Fabrikant: Deever Tech</small> | Alleen uitgebreide Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Eén bron |
+| **Hauners H-AT**<br><small>Fabrikant: Hauners</small> | Alleen uitgebreide Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Eén bron |
 
 ## Bronnen
 

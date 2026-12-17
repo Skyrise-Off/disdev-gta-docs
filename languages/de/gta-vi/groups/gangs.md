@@ -41,4 +41,4 @@ Gangs, crews and criminal groups.
 <div class="vcard" id="dodos-rising"><span class="vpic vnopic vnopic--glyph" role="img" aria-label="Kein Bild" title="Kein Bild">{% include icon.html name="users" %}</span><div class="vbody"><a class="vname" href="dodos-rising.html" title="Dodos Rising">Dodos Rising</a><p class="vdesc">Animal-rights activist group (a parody) south of Vice City International Airport with its own mission chain.</p><dl class="vfields"><div><dt>Art der Quelle</dt><dd title="Activist group"><span class="vval">Activist group</span></dd></div><div><dt>Ort</dt><dd title="south of Vice City International Airport"><span class="vval">south of Vice City International Airport</span></dd></div></dl></div></div>
 </div>
 
-Abgerufen am 2026-12-16.
+Abgerufen am 2026-12-17.

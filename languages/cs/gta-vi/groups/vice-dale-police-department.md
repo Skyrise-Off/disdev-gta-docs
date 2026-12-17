@@ -29,6 +29,6 @@ County police of Vice-Dale County with a Tactical Response Unit (three stars), a
 
 - <a href="https://gta.wiki/w/Vice-Dale_Police_Department" target="_blank" rel="noopener">GTA Wiki: Vice-Dale Police Department</a>
 
-Navštíveno 2026-12-16.
+Navštíveno 2026-12-17.
 
 <small>Technické popisy jsou v angličtině.</small>

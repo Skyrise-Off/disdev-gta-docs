@@ -25,6 +25,6 @@ nav_url: "/es/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Bank_Jobs" target="_blank" rel="noopener">GTA Wiki: Bank Jobs</a>
 
-Consultado el 2026-12-16.
+Consultado el 2026-12-17.
 
 <small>Las descripciones técnicas están en inglés.</small>

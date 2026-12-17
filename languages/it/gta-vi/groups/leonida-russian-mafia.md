@@ -30,6 +30,6 @@ Counterfeit ring selling fake watches around Vice Beach. Rivals: Dre'Quan Priest
 
 - <a href="https://gta.wiki/w/Leonida_Russian_Mafia" target="_blank" rel="noopener">GTA Wiki: Leonida Russian Mafia</a>
 
-Consultato il 2026-12-16.
+Consultato il 2026-12-17.
 
 <small>Le descrizioni tecniche sono in inglese.</small>

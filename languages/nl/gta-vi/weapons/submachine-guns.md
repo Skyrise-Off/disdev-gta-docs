@@ -13,16 +13,16 @@ generated: true
 
 # Machinepistolen
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Eén bron |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Eén bron |
-| **BZI Vatra** | BZI | Ammu-Nation | Eén bron |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Eén bron |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Eén bron |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Eén bron |
-| **Vom Feuer VF5C** | Vom Feuer | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **ADB PD-90** | ADB | Alleen uitgebreide Ammu-Nation | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Wortham W-10**<br><small>Fabrikant: Wortham</small> | Ammu-Nation | Eén bron |
+| **Zhang Wu Type 9**<br><small>Fabrikant: Zhang Wu</small> | Ammu-Nation | Eén bron |
+| **BZI Vatra**<br><small>Fabrikant: BZI</small> | Ammu-Nation | Eén bron |
+| **Deever Tech DSG**<br><small>Fabrikant: Deever Tech</small> | Ammu-Nation | Eén bron |
+| **Schlamm DW-9**<br><small>Fabrikant: Schlamm</small> | Ammu-Nation | Eén bron |
+| **Vom Feuer VF5**<br><small>Fabrikant: Vom Feuer</small> | Ammu-Nation | Eén bron |
+| **Vom Feuer VF5C**<br><small>Fabrikant: Vom Feuer</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
+| **ADB PD-90**<br><small>Fabrikant: ADB</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
 
 ## Bronnen
 

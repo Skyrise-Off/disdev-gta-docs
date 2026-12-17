@@ -30,6 +30,6 @@ Former Navy ORCA operators hired by Giorgio Gallo for a coastal drug operation. 
 
 - <a href="https://gta.wiki/w/Vinny_Capsik" target="_blank" rel="noopener">GTA Wiki: Vinny Capsik</a>
 
-Consultado em 2026-12-16.
+Consultado em 2026-12-17.
 
 <small>As descrições técnicas estão em inglês.</small>

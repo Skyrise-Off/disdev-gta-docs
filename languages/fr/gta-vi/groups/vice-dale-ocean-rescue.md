@@ -25,6 +25,6 @@ Lifeguards of the beaches around Ocean Beach. Livery: red.
 
 - <a href="https://gta.wiki/w/Vice-Dale_Ocean_Rescue" target="_blank" rel="noopener">GTA Wiki: Vice-Dale Ocean Rescue</a>
 
-Consulté le 2026-12-16.
+Consulté le 2026-12-17.
 
 <small>Les descriptions techniques sont en anglais.</small>

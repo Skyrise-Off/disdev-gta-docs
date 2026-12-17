@@ -26,6 +26,6 @@ Boobie Ike turned his street earnings into a business empire of real estate, a s
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/boobie" target="_blank" rel="noopener">Rockstar: Boobie</a>
 
-Megtekintve: 2026-12-16.
+Megtekintve: 2026-12-17.
 
 <small>A műszaki leírások angol nyelvűek.</small>

@@ -13,16 +13,16 @@ generated: true
 
 # Kulsprutepistoler
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | En källa |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | En källa |
-| **BZI Vatra** | BZI | Ammu-Nation | En källa |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | En källa |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | En källa |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | En källa |
-| **Vom Feuer VF5C** | Vom Feuer | Endast utökad Ammu-Nation | En källa |
-| **ADB PD-90** | ADB | Endast utökad Ammu-Nation | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Wortham W-10**<br><small>Tillverkare: Wortham</small> | Ammu-Nation | En källa |
+| **Zhang Wu Type 9**<br><small>Tillverkare: Zhang Wu</small> | Ammu-Nation | En källa |
+| **BZI Vatra**<br><small>Tillverkare: BZI</small> | Ammu-Nation | En källa |
+| **Deever Tech DSG**<br><small>Tillverkare: Deever Tech</small> | Ammu-Nation | En källa |
+| **Schlamm DW-9**<br><small>Tillverkare: Schlamm</small> | Ammu-Nation | En källa |
+| **Vom Feuer VF5**<br><small>Tillverkare: Vom Feuer</small> | Ammu-Nation | En källa |
+| **Vom Feuer VF5C**<br><small>Tillverkare: Vom Feuer</small> | Endast utökad Ammu-Nation | En källa |
+| **ADB PD-90**<br><small>Tillverkare: ADB</small> | Endast utökad Ammu-Nation | En källa |
 
 ## Källor
 

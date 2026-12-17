@@ -30,6 +30,6 @@ Division of the VCPD made of corrupt officers known for brutal raids in poor dis
 
 - <a href="https://gta.wiki/w/Serious_Crime_Task_Force" target="_blank" rel="noopener">GTA Wiki: Serious Crime Task Force</a>
 
-Navštíveno 2026-12-16.
+Navštíveno 2026-12-17.
 
 <small>Technické popisy jsou v angličtině.</small>

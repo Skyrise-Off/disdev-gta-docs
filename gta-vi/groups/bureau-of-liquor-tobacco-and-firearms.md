@@ -28,4 +28,4 @@ Federal agency for firearms, explosives and alcohol and tobacco trafficking, tie
 
 - <a href="https://gta.wiki/w/Bureau_of_Liquor,_Tobacco,_and_Firearms" target="_blank" rel="noopener">GTA Wiki: Bureau of Liquor, Tobacco, and Firearms</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

@@ -26,6 +26,6 @@ Sheriff of Lummox County with a SWAT Special Response Unit; no station of its ow
 
 - <a href="https://gta.wiki/w/Lummox_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Lummox County Sheriff's Office</a>
 
-Megtekintve: 2026-12-16.
+Megtekintve: 2026-12-17.
 
 <small>A műszaki leírások angol nyelvűek.</small>

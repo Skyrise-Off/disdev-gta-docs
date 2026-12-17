@@ -25,6 +25,6 @@ Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lo
 
 - <a href="https://gta.wiki/w/Payday_Loans" target="_blank" rel="noopener">GTA Wiki: Payday Loans</a>
 
-Abgerufen am 2026-12-16.
+Abgerufen am 2026-12-17.
 
 <small>Technische Beschreibungen sind auf Englisch.</small>

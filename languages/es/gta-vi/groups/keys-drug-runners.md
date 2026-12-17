@@ -27,6 +27,6 @@ Jason worked for local drug runners in the Keys after his time in the Army. Bria
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/jason" target="_blank" rel="noopener">Rockstar: Jason</a>
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/brian" target="_blank" rel="noopener">Rockstar: Brian</a>
 
-Consultado el 2026-12-16.
+Consultado el 2026-12-17.
 
 <small>Las descripciones técnicas están en inglés.</small>

@@ -26,6 +26,6 @@ Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and
 - <a href="https://gta.wiki/w/Final_Chapter_MC" target="_blank" rel="noopener">GTA Wiki: Final Chapter MC</a>
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (Ambrosia, 4 operations)</a>
 
-Geraadpleegd op 2026-12-16.
+Geraadpleegd op 2026-12-17.
 
 <small>Technische beschrijvingen zijn in het Engels.</small>

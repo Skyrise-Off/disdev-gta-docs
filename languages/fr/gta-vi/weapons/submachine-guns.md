@@ -13,16 +13,16 @@ generated: true
 
 # Pistolets-mitrailleurs
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Une seule source |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Une seule source |
-| **BZI Vatra** | BZI | Ammu-Nation | Une seule source |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Une seule source |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Une seule source |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Une seule source |
-| **Vom Feuer VF5C** | Vom Feuer | Ammu-Nation « étendu » seulement | Une seule source |
-| **ADB PD-90** | ADB | Ammu-Nation « étendu » seulement | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **Wortham W-10**<br><small>Fabricant: Wortham</small> | Ammu-Nation | Une seule source |
+| **Zhang Wu Type 9**<br><small>Fabricant: Zhang Wu</small> | Ammu-Nation | Une seule source |
+| **BZI Vatra**<br><small>Fabricant: BZI</small> | Ammu-Nation | Une seule source |
+| **Deever Tech DSG**<br><small>Fabricant: Deever Tech</small> | Ammu-Nation | Une seule source |
+| **Schlamm DW-9**<br><small>Fabricant: Schlamm</small> | Ammu-Nation | Une seule source |
+| **Vom Feuer VF5**<br><small>Fabricant: Vom Feuer</small> | Ammu-Nation | Une seule source |
+| **Vom Feuer VF5C**<br><small>Fabricant: Vom Feuer</small> | Ammu-Nation « étendu » seulement | Une seule source |
+| **ADB PD-90**<br><small>Fabricant: ADB</small> | Ammu-Nation « étendu » seulement | Une seule source |
 
 ## Sources
 

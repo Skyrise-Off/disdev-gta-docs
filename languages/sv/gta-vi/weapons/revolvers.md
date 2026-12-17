@@ -13,13 +13,13 @@ generated: true
 
 # Revolvrar
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, efter upplåsning | En källa |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | En källa |
-| **Duke Mustang .357** | Duke | Ammu-Nation | En källa |
-| **Scorpio Akulus** | Scorpio | Endast utökad Ammu-Nation <small>or HUNT</small> | En källa |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Föremål i Ultimate Edition | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Wortham WCR1**<br><small>Tillverkare: Wortham</small> | Ammu-Nation, efter upplåsning | En källa |
+| **Hawk &amp; Little .38**<br><small>Tillverkare: Hawk &amp; Little</small> | Ammu-Nation | En källa |
+| **Duke Mustang .357**<br><small>Tillverkare: Duke</small> | Ammu-Nation | En källa |
+| **Scorpio Akulus**<br><small>Tillverkare: Scorpio</small> | Endast utökad Ammu-Nation <small>or HUNT</small> | En källa |
+| **Hawk &amp; Little Morgan**<br><small>Tillverkare: Hawk &amp; Little</small> | Föremål i Ultimate Edition | En källa |
 
 ## Källor
 

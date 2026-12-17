@@ -42,4 +42,4 @@ Facts about the gangs, services and jobs of GTA VI, each with its source and a c
 
 <small>Technische Beschreibungen sind auf Englisch.</small>
 
-Abgerufen am 2026-12-16.
+Abgerufen am 2026-12-17.

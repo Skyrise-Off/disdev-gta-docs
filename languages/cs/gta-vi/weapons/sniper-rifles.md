@@ -13,13 +13,13 @@ generated: true
 
 # Odstřelovačské pušky
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | Jeden zdroj |
-| **Shrewsbury SM-69** | Shrewsbury | Jen rozšířená Ammu-Nation <small>or HUNT (after unlock)</small> | Jeden zdroj |
-| **Shrewsbury SMS-01** | Shrewsbury | Odměna za aktivitu nebo úkol <small>(ninth hunting quest)</small> | Jeden zdroj |
-| **Fairview FF-SR** | Fairview | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Fairview FF-50** | Fairview | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Jeden zdroj |
+| **Shrewsbury SM-69**<br><small>Výrobce: Shrewsbury</small> | Jen rozšířená Ammu-Nation <small>or HUNT (after unlock)</small> | Jeden zdroj |
+| **Shrewsbury SMS-01**<br><small>Výrobce: Shrewsbury</small> | Odměna za aktivitu nebo úkol <small>(ninth hunting quest)</small> | Jeden zdroj |
+| **Fairview FF-SR**<br><small>Výrobce: Fairview</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| **Fairview FF-50**<br><small>Výrobce: Fairview</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
 
 ## Zdroje
 

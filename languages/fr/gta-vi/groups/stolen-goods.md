@@ -25,6 +25,6 @@ The Paradise Garage in Watson Bay, an item of the pre-order editions, has a weap
 
 - <a href="https://www.rockstargames.com/VI/editions" target="_blank" rel="noopener">Rockstar: editions</a>
 
-Consulté le 2026-12-16.
+Consulté le 2026-12-17.
 
 <small>Les descriptions techniques sont en anglais.</small>

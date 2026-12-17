@@ -13,12 +13,12 @@ generated: true
 
 # Taktische Gewehre
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | Eine Quelle |
-| **Wortham W-14** | Wortham | Ammu-Nation | Eine Quelle |
-| **Hillinger M306** | Hillinger | Nur erweiterte Ammu-Nation <small>or HUNT (after unlock)</small> | Eine Quelle |
-| **Hillinger M306 TMR** | Hillinger | Belohnung einer Aktivität oder Questreihe <small>(gold medals at the shooting range)</small> | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Hersteller: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Eine Quelle |
+| **Wortham W-14**<br><small>Hersteller: Wortham</small> | Ammu-Nation | Eine Quelle |
+| **Hillinger M306**<br><small>Hersteller: Hillinger</small> | Nur erweiterte Ammu-Nation <small>or HUNT (after unlock)</small> | Eine Quelle |
+| **Hillinger M306 TMR**<br><small>Hersteller: Hillinger</small> | Belohnung einer Aktivität oder Questreihe <small>(gold medals at the shooting range)</small> | Eine Quelle |
 
 ## Quellen
 

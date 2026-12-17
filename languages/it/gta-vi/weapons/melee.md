@@ -13,17 +13,17 @@ generated: true
 
 # Armi da mischia
 
-| Arma | Produttore | Dove ottenerla | Affidabilità |
-|---|---|---|---|
-| **Baseball Bat** |  | Si trova nel mondo <small>(beachfront deck, Key Lento)</small> | Una sola fonte |
-| **Brass Knuckles** |  | Ammu-Nation | Una sola fonte |
-| **Hammer** |  | Si trova nel mondo <small>(tool storage areas)</small> | Una sola fonte |
-| **Golf Club** |  | Si trova nel mondo <small>(under a porch, Key Lento)</small> | Una sola fonte |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Una sola fonte |
-| **Heavy-Duty Blade** |  | Non indicato dalla fonte | Una sola fonte |
-| **Wrench** |  | Si trova nel mondo <small>(Key Lento)</small> | Una sola fonte |
-| **Pool Cue** |  | Non indicato dalla fonte | Una sola fonte |
-| **Switchblade** |  | Ammu-Nation | Una sola fonte |
+| Arma | Dove ottenerla | Affidabilità |
+|---|---|---|
+| **Baseball Bat** | Si trova nel mondo <small>(beachfront deck, Key Lento)</small> | Una sola fonte |
+| **Brass Knuckles** | Ammu-Nation | Una sola fonte |
+| **Hammer** | Si trova nel mondo <small>(tool storage areas)</small> | Una sola fonte |
+| **Golf Club** | Si trova nel mondo <small>(under a porch, Key Lento)</small> | Una sola fonte |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Una sola fonte |
+| **Heavy-Duty Blade** | Non indicato dalla fonte | Una sola fonte |
+| **Wrench** | Si trova nel mondo <small>(Key Lento)</small> | Una sola fonte |
+| **Pool Cue** | Non indicato dalla fonte | Una sola fonte |
+| **Switchblade** | Ammu-Nation | Una sola fonte |
 
 ## Fonti
 

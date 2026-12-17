@@ -26,6 +26,6 @@ Police of Ambrosia described as corrupt: it ignores the Final Chapter MC's crime
 - <a href="https://gta.wiki/w/Ambrosia_Police_Department" target="_blank" rel="noopener">GTA Wiki: Ambrosia Police Department</a>
 - <a href="https://gta.wiki/w/Ambrosia_County_Sheriff" target="_blank" rel="noopener">GTA Wiki: Ambrosia County Sheriff</a>
 
-Hämtad 2026-12-16.
+Hämtad 2026-12-17.
 
 <small>Tekniska beskrivningar är på engelska.</small>

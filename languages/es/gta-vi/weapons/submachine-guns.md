@@ -13,16 +13,16 @@ generated: true
 
 # Subfusiles
 
-| Arma | Fabricante | Dónde conseguirla | Fiabilidad |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Una sola fuente |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Una sola fuente |
-| **BZI Vatra** | BZI | Ammu-Nation | Una sola fuente |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Una sola fuente |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Una sola fuente |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Una sola fuente |
-| **Vom Feuer VF5C** | Vom Feuer | Solo Ammu-Nation ampliada | Una sola fuente |
-| **ADB PD-90** | ADB | Solo Ammu-Nation ampliada | Una sola fuente |
+| Arma | Dónde conseguirla | Fiabilidad |
+|---|---|---|
+| **Wortham W-10**<br><small>Fabricante: Wortham</small> | Ammu-Nation | Una sola fuente |
+| **Zhang Wu Type 9**<br><small>Fabricante: Zhang Wu</small> | Ammu-Nation | Una sola fuente |
+| **BZI Vatra**<br><small>Fabricante: BZI</small> | Ammu-Nation | Una sola fuente |
+| **Deever Tech DSG**<br><small>Fabricante: Deever Tech</small> | Ammu-Nation | Una sola fuente |
+| **Schlamm DW-9**<br><small>Fabricante: Schlamm</small> | Ammu-Nation | Una sola fuente |
+| **Vom Feuer VF5**<br><small>Fabricante: Vom Feuer</small> | Ammu-Nation | Una sola fuente |
+| **Vom Feuer VF5C**<br><small>Fabricante: Vom Feuer</small> | Solo Ammu-Nation ampliada | Una sola fuente |
+| **ADB PD-90**<br><small>Fabricante: ADB</small> | Solo Ammu-Nation ampliada | Una sola fuente |
 
 ## Fuentes
 

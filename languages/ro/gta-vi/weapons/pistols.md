@@ -13,16 +13,16 @@ generated: true
 
 # Pistoale
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | O singură sursă |
-| **Girardi ES9** | Girardi | Ammu-Nation | O singură sursă |
-| **Klose K17** | Klose | Ammu-Nation | O singură sursă |
-| **Duke 1922** | Duke | Ammu-Nation | O singură sursă |
-| **Girardi ES18** | Girardi | Doar Ammu-Nation extins | O singură sursă |
-| **Klose K17 MCD** | Klose | Doar Ammu-Nation extins | O singură sursă |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | O singură sursă |
-| **Fairview Kalinga .50** | Fairview | Doar Ammu-Nation extins | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Producător: Scorpio</small> | Ammu-Nation | O singură sursă |
+| **Girardi ES9**<br><small>Producător: Girardi</small> | Ammu-Nation | O singură sursă |
+| **Klose K17**<br><small>Producător: Klose</small> | Ammu-Nation | O singură sursă |
+| **Duke 1922**<br><small>Producător: Duke</small> | Ammu-Nation | O singură sursă |
+| **Girardi ES18**<br><small>Producător: Girardi</small> | Doar Ammu-Nation extins | O singură sursă |
+| **Klose K17 MCD**<br><small>Producător: Klose</small> | Doar Ammu-Nation extins | O singură sursă |
+| **Schlamm DRX**<br><small>Producător: Schlamm</small> | Ammu-Nation | O singură sursă |
+| **Fairview Kalinga .50**<br><small>Producător: Fairview</small> | Doar Ammu-Nation extins | O singură sursă |
 
 ## Surse
 

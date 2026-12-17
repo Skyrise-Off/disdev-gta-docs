@@ -26,6 +26,6 @@ nav_url: "/hu/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Unique_Races" target="_blank" rel="noopener">GTA Wiki: Unique Races</a>
 
-Megtekintve: 2026-12-16.
+Megtekintve: 2026-12-17.
 
 <small>A műszaki leírások angol nyelvűek.</small>

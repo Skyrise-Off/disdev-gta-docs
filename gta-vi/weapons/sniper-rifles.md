@@ -12,13 +12,13 @@ generated: true
 
 # Sniper rifles
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | One source |
-| **Shrewsbury SM-69** | Shrewsbury | Expanded Ammu-Nation only <small>or HUNT (after unlock)</small> | One source |
-| **Shrewsbury SMS-01** | Shrewsbury | Reward from an activity or a questline <small>(ninth hunting quest)</small> | One source |
-| **Fairview FF-SR** | Fairview | Expanded Ammu-Nation only | One source |
-| **Fairview FF-50** | Fairview | Expanded Ammu-Nation only | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Maker: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | One source |
+| **Shrewsbury SM-69**<br><small>Maker: Shrewsbury</small> | Expanded Ammu-Nation only <small>or HUNT (after unlock)</small> | One source |
+| **Shrewsbury SMS-01**<br><small>Maker: Shrewsbury</small> | Reward from an activity or a questline <small>(ninth hunting quest)</small> | One source |
+| **Fairview FF-SR**<br><small>Maker: Fairview</small> | Expanded Ammu-Nation only | One source |
+| **Fairview FF-50**<br><small>Maker: Fairview</small> | Expanded Ammu-Nation only | One source |
 
 ## Sources
 

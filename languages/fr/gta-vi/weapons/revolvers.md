@@ -13,13 +13,13 @@ generated: true
 
 # Revolvers à barillet
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, après un déblocage | Une seule source |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | Une seule source |
-| **Duke Mustang .357** | Duke | Ammu-Nation | Une seule source |
-| **Scorpio Akulus** | Scorpio | Ammu-Nation « étendu » seulement <small>or HUNT</small> | Une seule source |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Objet de l’édition Ultimate | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **Wortham WCR1**<br><small>Fabricant: Wortham</small> | Ammu-Nation, après un déblocage | Une seule source |
+| **Hawk &amp; Little .38**<br><small>Fabricant: Hawk &amp; Little</small> | Ammu-Nation | Une seule source |
+| **Duke Mustang .357**<br><small>Fabricant: Duke</small> | Ammu-Nation | Une seule source |
+| **Scorpio Akulus**<br><small>Fabricant: Scorpio</small> | Ammu-Nation « étendu » seulement <small>or HUNT</small> | Une seule source |
+| **Hawk &amp; Little Morgan**<br><small>Fabricant: Hawk &amp; Little</small> | Objet de l’édition Ultimate | Une seule source |
 
 ## Sources
 

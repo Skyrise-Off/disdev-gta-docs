@@ -13,10 +13,10 @@ generated: true
 
 # Mitraliere
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **ADB M350** | ADB | Doar Ammu-Nation extins | O singură sursă |
-| **Goodwin LMG 6** | Goodwin | Doar Ammu-Nation extins | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **ADB M350**<br><small>Producător: ADB</small> | Doar Ammu-Nation extins | O singură sursă |
+| **Goodwin LMG 6**<br><small>Producător: Goodwin</small> | Doar Ammu-Nation extins | O singură sursă |
 
 ## Surse
 

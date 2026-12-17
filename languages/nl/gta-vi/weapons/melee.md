@@ -13,17 +13,17 @@ generated: true
 
 # Melee-wapens
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Baseball Bat** |  | In de wereld te vinden <small>(beachfront deck, Key Lento)</small> | Eén bron |
-| **Brass Knuckles** |  | Ammu-Nation | Eén bron |
-| **Hammer** |  | In de wereld te vinden <small>(tool storage areas)</small> | Eén bron |
-| **Golf Club** |  | In de wereld te vinden <small>(under a porch, Key Lento)</small> | Eén bron |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Eén bron |
-| **Heavy-Duty Blade** |  | Niet vermeld door de bron | Eén bron |
-| **Wrench** |  | In de wereld te vinden <small>(Key Lento)</small> | Eén bron |
-| **Pool Cue** |  | Niet vermeld door de bron | Eén bron |
-| **Switchblade** |  | Ammu-Nation | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Baseball Bat** | In de wereld te vinden <small>(beachfront deck, Key Lento)</small> | Eén bron |
+| **Brass Knuckles** | Ammu-Nation | Eén bron |
+| **Hammer** | In de wereld te vinden <small>(tool storage areas)</small> | Eén bron |
+| **Golf Club** | In de wereld te vinden <small>(under a porch, Key Lento)</small> | Eén bron |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Eén bron |
+| **Heavy-Duty Blade** | Niet vermeld door de bron | Eén bron |
+| **Wrench** | In de wereld te vinden <small>(Key Lento)</small> | Eén bron |
+| **Pool Cue** | Niet vermeld door de bron | Eén bron |
+| **Switchblade** | Ammu-Nation | Eén bron |
 
 ## Bronnen
 

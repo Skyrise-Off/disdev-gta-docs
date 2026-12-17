@@ -13,10 +13,10 @@ generated: true
 
 # Mitrailleuses
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **ADB M350** | ADB | Ammu-Nation « étendu » seulement | Une seule source |
-| **Goodwin LMG 6** | Goodwin | Ammu-Nation « étendu » seulement | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **ADB M350**<br><small>Fabricant: ADB</small> | Ammu-Nation « étendu » seulement | Une seule source |
+| **Goodwin LMG 6**<br><small>Fabricant: Goodwin</small> | Ammu-Nation « étendu » seulement | Une seule source |
 
 ## Sources
 

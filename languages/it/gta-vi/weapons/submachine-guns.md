@@ -13,16 +13,16 @@ generated: true
 
 # Mitragliette
 
-| Arma | Produttore | Dove ottenerla | Affidabilità |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Una sola fonte |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Una sola fonte |
-| **BZI Vatra** | BZI | Ammu-Nation | Una sola fonte |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Una sola fonte |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Una sola fonte |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Una sola fonte |
-| **Vom Feuer VF5C** | Vom Feuer | Solo Ammu-Nation ampliato | Una sola fonte |
-| **ADB PD-90** | ADB | Solo Ammu-Nation ampliato | Una sola fonte |
+| Arma | Dove ottenerla | Affidabilità |
+|---|---|---|
+| **Wortham W-10**<br><small>Produttore: Wortham</small> | Ammu-Nation | Una sola fonte |
+| **Zhang Wu Type 9**<br><small>Produttore: Zhang Wu</small> | Ammu-Nation | Una sola fonte |
+| **BZI Vatra**<br><small>Produttore: BZI</small> | Ammu-Nation | Una sola fonte |
+| **Deever Tech DSG**<br><small>Produttore: Deever Tech</small> | Ammu-Nation | Una sola fonte |
+| **Schlamm DW-9**<br><small>Produttore: Schlamm</small> | Ammu-Nation | Una sola fonte |
+| **Vom Feuer VF5**<br><small>Produttore: Vom Feuer</small> | Ammu-Nation | Una sola fonte |
+| **Vom Feuer VF5C**<br><small>Produttore: Vom Feuer</small> | Solo Ammu-Nation ampliato | Una sola fonte |
+| **ADB PD-90**<br><small>Produttore: ADB</small> | Solo Ammu-Nation ampliato | Una sola fonte |
 
 ## Fonti
 

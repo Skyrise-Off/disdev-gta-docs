@@ -13,14 +13,14 @@ generated: true
 
 # Hücum tüfekleri
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | Tek kaynak |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | Tek kaynak |
-| **Hillinger Heathen** | Hillinger | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **ADB FRA** | ADB | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
-| **Vom Feuer VF-G1** | Vom Feuer | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Üretici: Kozlov</small> | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
+| **Duke 556**<br><small>Üretici: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Tek kaynak |
+| **Kozlov Hind**<br><small>Üretici: Kozlov</small> | Ammu-Nation | Tek kaynak |
+| **Hillinger Heathen**<br><small>Üretici: Hillinger</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| **ADB FRA**<br><small>Üretici: ADB</small> | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
+| **Vom Feuer VF-G1**<br><small>Üretici: Vom Feuer</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
 
 ## Kaynaklar
 

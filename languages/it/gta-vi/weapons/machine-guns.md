@@ -13,10 +13,10 @@ generated: true
 
 # Mitragliatrici
 
-| Arma | Produttore | Dove ottenerla | Affidabilità |
-|---|---|---|---|
-| **ADB M350** | ADB | Solo Ammu-Nation ampliato | Una sola fonte |
-| **Goodwin LMG 6** | Goodwin | Solo Ammu-Nation ampliato | Una sola fonte |
+| Arma | Dove ottenerla | Affidabilità |
+|---|---|---|
+| **ADB M350**<br><small>Produttore: ADB</small> | Solo Ammu-Nation ampliato | Una sola fonte |
+| **Goodwin LMG 6**<br><small>Produttore: Goodwin</small> | Solo Ammu-Nation ampliato | Una sola fonte |
 
 ## Fonti
 

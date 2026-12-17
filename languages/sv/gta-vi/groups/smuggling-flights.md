@@ -31,6 +31,6 @@ Drug and weapon runs for Brian Heder's crew and Pilot Pete, including the five-p
 - <a href="https://gta.wiki/w/Pete_Wozniak" target="_blank" rel="noopener">GTA Wiki: Pete Wozniak</a>
 - <a href="https://gta.wiki/w/Missions_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki: Missions in GTA VI</a>
 
-Hämtad 2026-12-16.
+Hämtad 2026-12-17.
 
 <small>Tekniska beskrivningar är på engelska.</small>

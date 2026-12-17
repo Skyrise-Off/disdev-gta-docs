@@ -13,16 +13,16 @@ generated: true
 
 # Samopaly
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Jeden zdroj |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Jeden zdroj |
-| **BZI Vatra** | BZI | Ammu-Nation | Jeden zdroj |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Jeden zdroj |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Jeden zdroj |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Jeden zdroj |
-| **Vom Feuer VF5C** | Vom Feuer | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **ADB PD-90** | ADB | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Wortham W-10**<br><small>Výrobce: Wortham</small> | Ammu-Nation | Jeden zdroj |
+| **Zhang Wu Type 9**<br><small>Výrobce: Zhang Wu</small> | Ammu-Nation | Jeden zdroj |
+| **BZI Vatra**<br><small>Výrobce: BZI</small> | Ammu-Nation | Jeden zdroj |
+| **Deever Tech DSG**<br><small>Výrobce: Deever Tech</small> | Ammu-Nation | Jeden zdroj |
+| **Schlamm DW-9**<br><small>Výrobce: Schlamm</small> | Ammu-Nation | Jeden zdroj |
+| **Vom Feuer VF5**<br><small>Výrobce: Vom Feuer</small> | Ammu-Nation | Jeden zdroj |
+| **Vom Feuer VF5C**<br><small>Výrobce: Vom Feuer</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| **ADB PD-90**<br><small>Výrobce: ADB</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
 
 ## Zdroje
 

@@ -13,19 +13,19 @@ generated: true
 
 # Fucili a pompa
 
-| Arma | Produttore | Dove ottenerla | Affidabilità |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | Una sola fonte |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | Una sola fonte |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | Una sola fonte |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | Una sola fonte |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | Una sola fonte |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, dopo uno sblocco | Una sola fonte |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, dopo uno sblocco | Una sola fonte |
-| **Girardi Verro** | Girardi | Ammu-Nation, dopo uno sblocco | Una sola fonte |
-| **Girardi Super400** | Girardi | Ammu-Nation | Una sola fonte |
-| **Kozlov KVGA-12** | Kozlov | Solo Ammu-Nation ampliato | Una sola fonte |
-| **Goodwin Comshot 12** | Goodwin | Solo Ammu-Nation ampliato | Una sola fonte |
+| Arma | Dove ottenerla | Affidabilità |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Produttore: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Una sola fonte |
+| **Fortune &amp; Son Gorse 425**<br><small>Produttore: Fortune &amp; Son</small> | Ammu-Nation | Una sola fonte |
+| **Shrewsbury Drifter**<br><small>Produttore: Shrewsbury</small> | Ammu-Nation | Una sola fonte |
+| **Shrewsbury Hobo**<br><small>Produttore: Shrewsbury</small> | Ammu-Nation | Una sola fonte |
+| **Mason &amp; Keen Longshot**<br><small>Produttore: Mason &amp; Keen</small> | Ammu-Nation | Una sola fonte |
+| **Mason &amp; Keen Shortstraw**<br><small>Produttore: Mason &amp; Keen</small> | Ammu-Nation, dopo uno sblocco | Una sola fonte |
+| **Girardi AZ1200**<br><small>Produttore: Girardi</small> | Ammu-Nation, dopo uno sblocco | Una sola fonte |
+| **Girardi Verro**<br><small>Produttore: Girardi</small> | Ammu-Nation, dopo uno sblocco | Una sola fonte |
+| **Girardi Super400**<br><small>Produttore: Girardi</small> | Ammu-Nation | Una sola fonte |
+| **Kozlov KVGA-12**<br><small>Produttore: Kozlov</small> | Solo Ammu-Nation ampliato | Una sola fonte |
+| **Goodwin Comshot 12**<br><small>Produttore: Goodwin</small> | Solo Ammu-Nation ampliato | Una sola fonte |
 
 ## Fonti
 

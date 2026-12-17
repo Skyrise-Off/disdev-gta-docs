@@ -13,11 +13,11 @@ generated: true
 
 # Fırlatıcılar
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Deever Tech GLR40** | Deever Tech | Yalnızca genişletilmiş Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Tek kaynak |
-| **Hauners H-AT** | Hauners | Yalnızca genişletilmiş Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Üretici: Hillinger</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| **Deever Tech GLR40**<br><small>Üretici: Deever Tech</small> | Yalnızca genişletilmiş Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Tek kaynak |
+| **Hauners H-AT**<br><small>Üretici: Hauners</small> | Yalnızca genişletilmiş Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Tek kaynak |
 
 ## Kaynaklar
 

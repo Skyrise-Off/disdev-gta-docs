@@ -13,10 +13,10 @@ generated: true
 
 # Kulsprutor
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **ADB M350** | ADB | Endast utökad Ammu-Nation | En källa |
-| **Goodwin LMG 6** | Goodwin | Endast utökad Ammu-Nation | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **ADB M350**<br><small>Tillverkare: ADB</small> | Endast utökad Ammu-Nation | En källa |
+| **Goodwin LMG 6**<br><small>Tillverkare: Goodwin</small> | Endast utökad Ammu-Nation | En källa |
 
 ## Källor
 

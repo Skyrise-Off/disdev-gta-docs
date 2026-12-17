@@ -13,12 +13,12 @@ generated: true
 
 # Taktik tüfekler
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | Tek kaynak |
-| **Wortham W-14** | Wortham | Ammu-Nation | Tek kaynak |
-| **Hillinger M306** | Hillinger | Yalnızca genişletilmiş Ammu-Nation <small>or HUNT (after unlock)</small> | Tek kaynak |
-| **Hillinger M306 TMR** | Hillinger | Bir etkinlik veya görev zincirinin ödülü <small>(gold medals at the shooting range)</small> | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Üretici: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Tek kaynak |
+| **Wortham W-14**<br><small>Üretici: Wortham</small> | Ammu-Nation | Tek kaynak |
+| **Hillinger M306**<br><small>Üretici: Hillinger</small> | Yalnızca genişletilmiş Ammu-Nation <small>or HUNT (after unlock)</small> | Tek kaynak |
+| **Hillinger M306 TMR**<br><small>Üretici: Hillinger</small> | Bir etkinlik veya görev zincirinin ödülü <small>(gold medals at the shooting range)</small> | Tek kaynak |
 
 ## Kaynaklar
 

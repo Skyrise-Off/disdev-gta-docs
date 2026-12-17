@@ -30,6 +30,6 @@ Gang of the Grassrivers swamp that moves drugs and contraband from the coast and
 - <a href="https://gta.wiki/w/Kingfishers" target="_blank" rel="noopener">GTA Wiki: Kingfishers</a>
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (3 operations, Grassrivers)</a>
 
-Consultat la 2026-12-16.
+Consultat la 2026-12-17.
 
 <small>Descrierile tehnice sunt în engleză.</small>

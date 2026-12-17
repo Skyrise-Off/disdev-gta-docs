@@ -12,11 +12,11 @@ generated: true
 
 # Launchers
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Expanded Ammu-Nation only | One source |
-| **Deever Tech GLR40** | Deever Tech | Expanded Ammu-Nation only <small>, or free at a motel garage in Tequesta</small> | One source |
-| **Hauners H-AT** | Hauners | Expanded Ammu-Nation only <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Maker: Hillinger</small> | Expanded Ammu-Nation only | One source |
+| **Deever Tech GLR40**<br><small>Maker: Deever Tech</small> | Expanded Ammu-Nation only <small>, or free at a motel garage in Tequesta</small> | One source |
+| **Hauners H-AT**<br><small>Maker: Hauners</small> | Expanded Ammu-Nation only <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | One source |
 
 ## Sources
 

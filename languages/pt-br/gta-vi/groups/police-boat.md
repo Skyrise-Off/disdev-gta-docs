@@ -26,6 +26,6 @@ A top-down screenshot of the Shitzu Squalo boat shows a police boat close by and
 
 - <a href="https://www.rockstargames.com/VI/editions" target="_blank" rel="noopener">Rockstar: editions</a>
 
-Consultado em 2026-12-16.
+Consultado em 2026-12-17.
 
 <small>As descrições técnicas estão em inglês.</small>

@@ -42,4 +42,4 @@ Facts about the gangs, services and jobs of GTA VI, each with its source and a c
 
 <small>Teknik açıklamalar İngilizcedir.</small>
 
-Erişim tarihi: 2026-12-16.
+Erişim tarihi: 2026-12-17.

@@ -1,0 +1,723 @@
+{
+ "sources": {
+  "p-gi": {
+   "label": "Game Informer, six regions of Leonida (6 May 2025)",
+   "url": "https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi"
+  },
+  "p-rs": {
+   "label": "Rockstar Games, official Vice City / regions page",
+   "url": "https://www.rockstargames.com/VI/vice-city"
+  },
+  "p-wk": {
+   "label": "Wikily, GTA 6 map areas (published 16 Nov 2026, modified 30 Nov 2026)",
+   "url": "https://wikily.gg/gta-6/map?tab=areas"
+  },
+  "p-kgg": {
+   "label": "KeenGamer, GTA 6 all garage locations and prices (safehouse part was cut off)",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/"
+  },
+  "p-gl": {
+   "label": "GameLeap, side activities and garages (20 Nov 2026)",
+   "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+  },
+  "p-rd": {
+   "label": "Dork, GTA 6 walkthrough (mission locations)",
+   "url": "https://readdork.com/gaming/gta-6-walkthrough"
+  },
+  "p-pcg": {
+   "label": "PC Gamer, Charting the GTA 6 map (only the county menu was readable)",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+  },
+  "p-kgw": {
+   "label": "KeenGamer, GTA 6 all weapons list (shop and site names)",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+  },
+  "a-rd": {
+   "label": "Dork, GTA 6 walkthrough (mission types, optional jobs)",
+   "url": "https://readdork.com/gaming/gta-6-walkthrough"
+  },
+  "a-kg": {
+   "label": "KeenGamer, GTA 6 walkthrough (story missions)",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+  },
+  "a-gl": {
+   "label": "GameLeap, GTA 6 side activities, strangers and businesses (20 Nov 2026)",
+   "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+  },
+  "a-kgw": {
+   "label": "KeenGamer, GTA 6 all weapons list (names the illegal-operation sites that hold unique weapons)",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+  },
+  "a-io": {
+   "label": "Search summary of several illegal-operation guides (39 hideouts, groups); originals not opened, concordant with kgw site names",
+   "url": "https://gta.guide/gta-6/guides/all-gang-hideouts"
+  },
+  "a-rbs": {
+   "label": "Red Bull, GTA 6 side activities (updated 21 Sep 2026, PRE-RELEASE: only items marked there as confirmed by Rockstar are used)",
+   "url": "https://www.redbull.com/int-en/gta-6-side-activities"
+  },
+  "a-ts": {
+   "label": "Timesaver, GTA 6 heists (relayed by a search summary; original not opened)",
+   "url": "https://timesaver.gg/blog/gta-6-heists"
+  },
+  "a-eg": {
+   "label": "Egamers, GTA 6 heists explained (relayed by a search summary; original not opened)",
+   "url": "https://egamers.io/gta-6-heists-explained-how-the-robbery-system-works-and-which-jobs-appear-in-the-story/"
+  },
+  "a-kgg": {
+   "label": "KeenGamer, GTA 6 garages (names the Cal fishing and Randy theft lines)",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/"
+  },
+  "s-eg": {
+   "label": "Egamers, GTA 6 wanted level guide (20 Nov 2026; body says sources as of 18 Nov; not hands-on)",
+   "url": "https://egamers.io/gta-6-wanted-level-guide-six-stars-red-heat-icons-and-how-to-shake-the-police/"
+  },
+  "s-sw": {
+   "label": "Search summary of several wanted-level guides (Dexerto, Beebom, Overgear, GadgetReview...): two layers, stars 1 to 6 plus heat icons; originals not opened",
+   "url": "https://www.dexerto.com/wikis/gta-6/wanted-levels-explained/"
+  },
+  "s-rbc": {
+   "label": "Red Bull, GTA 6 cheat codes (published 21 Nov 2026)",
+   "url": "https://www.redbull.com/us-en/gta-6-cheat-codes"
+  },
+  "s-comp": {
+   "label": "shipmindlabs/gta6-companion (MIT): 61 cheats, 91 missions",
+   "url": "https://github.com/shipmindlabs/gta6-companion"
+  },
+  "s-kgr": {
+   "label": "KeenGamer, GTA 6 all radio stations and full soundtrack list (19 Nov 2026)",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-radio-stations-and-full-soundtrack-list/"
+  },
+  "s-rbw": {
+   "label": "Red Bull, GTA 6 wildlife guide (updated 4 Dec 2026; third-party, draws on the in-game Progress menu)",
+   "url": "https://www.redbull.com/int-en/gta-6-wildlife"
+  },
+  "s-kgg": {
+   "label": "KeenGamer, GTA 6 all garage locations and prices",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/"
+  },
+  "s-gl": {
+   "label": "GameLeap, side activities and garages (20 Nov 2026)",
+   "url": "https://www.gameleap.com/articles/gta-6-side-activities-businesses"
+  },
+  "s-rd": {
+   "label": "Dork, GTA 6 walkthrough (character switching unlock, registration)",
+   "url": "https://readdork.com/gaming/gta-6-walkthrough"
+  },
+  "s-sc": {
+   "label": "Search summary of character-switching guides (Mobalytics, SVG, GamesRadar, TweakTown...); originals not opened",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-switch-between-lucia-and-jason-whenever-you-want-because-it-would-be-unnatural-for-story-progression/"
+  }
+ },
+ "places": {
+  "counties": [
+   {
+    "name": "Mariana County",
+    "text": "Contains Key Lento, Capri and the Keys; North Mariana County is a named sub-area.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-pcg",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "Vice-Dale County",
+    "text": "Vice City stands here; West and South Vice-Dale are named sub-areas.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-pcg"
+    ]
+   },
+   {
+    "name": "Leonard County",
+    "text": "Includes Belville (garage listed there).",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-pcg",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "Kelly County",
+    "text": "Port Gellhorn and northern Ambrosia.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-pcg",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "Lummox County",
+    "text": "Start area of a hunting questline.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-pcg",
+     "p-kgw"
+    ]
+   }
+  ],
+  "towns": [
+   {
+    "name": "Key Lento",
+    "text": "Jason's home area; Ammu-Nation, bank, bars.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Hamlet",
+    "text": "Correctional facility, impound, speedway (Boone Speedway).",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Rockridge",
+    "text": "Apartments and shops.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Salton",
+    "text": "Chop shop and a garage.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "Balsero",
+    "text": "Armory, shooting range, a standout vehicle garage.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "Stockyard",
+    "text": "Raul's planning room, a garage.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "Capri",
+    "text": "Antique store; a garage.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "Millport",
+    "text": "Named in two guides.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Watson Bay",
+    "text": "Safehouse and a warehouse; an edition garage is near it.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "La Perle",
+    "text": "Vice City district; trap house, garage.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "Waning Sands",
+    "text": "Mission location (Security Expert).",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Pelican Valley",
+    "text": "Research outpost, hunting cabin.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd",
+     "p-kgw"
+    ]
+   },
+   {
+    "name": "Southwind",
+    "text": "Airstrips, boatworks, seaplanes.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   }
+  ],
+  "districts": [
+   {
+    "name": "Ocean Beach",
+    "text": "Seaside district; hotel row.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rs",
+     "p-kgg"
+    ]
+   },
+   {
+    "name": "Little Cuba",
+    "text": "Latin neighbourhood; Guardia Brothers sites.",
+    "official": true,
+    "sources": [
+     "p-rs",
+     "p-wk",
+     "p-kgw"
+    ]
+   },
+   {
+    "name": "Tisha-Wocka flea market",
+    "text": "Official highlight.",
+    "official": true,
+    "sources": [
+     "p-rs",
+     "p-wk"
+    ]
+   },
+   {
+    "name": "VC Port",
+    "text": "Container port and cargo yards.",
+    "official": true,
+    "sources": [
+     "p-rs",
+     "p-wk"
+    ]
+   },
+   {
+    "name": "Crosstown",
+    "text": "Named in two guides.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Downtown",
+    "text": "Banks, towers, the Cartel Heist.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Tequesta",
+    "text": "Retreat area with a rooftop and a free garage.",
+    "official": false,
+    "sources": [
+     "p-rd",
+     "p-kgg"
+    ]
+   }
+  ],
+  "buildings": [
+   {
+    "name": "Y Hotel",
+    "text": "The couple's suite in chapter 4 (room 701).",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "VYB",
+    "text": "Club used in chapter 4 missions.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Jack of Hearts",
+    "text": "First Vice City club (chapter 3).",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Vice City International Airport",
+    "text": "Site of the VCIA Takedown heist.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Sinfrontera National Bank",
+    "text": "Target of the Cartel Heist.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Starlet Motel",
+    "text": "Chapter 2 base in Port Gellhorn.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Delights",
+    "text": "Port Gellhorn club robbed in Afternoon Delight.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "The Rusty Anchor",
+    "text": "Key Lento bar.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Ajax Gym",
+    "text": "Gym in Vice City.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Vice City Hospital",
+    "text": "End of chapter 1.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Megamundo HQ",
+    "text": "Corporate site of a chapter 4 mission.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd"
+    ]
+   },
+   {
+    "name": "Ammu-Nation (Key Lento) and Chuck's Tackle & Shot",
+    "text": "First gun stores of chapter 1.",
+    "official": false,
+    "sources": [
+     "p-wk",
+     "p-rd",
+     "p-kgw"
+    ]
+   }
+  ]
+ },
+ "play": {
+  "heists": [
+   {
+    "name": "The Cartel Heist",
+    "text": "Bank robbery with a crew, prepared by scouting (Sinfrontera National Bank), a security expert, tower explosives (Hidden Charges) and two Fleeca bank jobs (Credit Check).",
+    "official": false,
+    "sources": [
+     "a-kg",
+     "a-rd"
+    ]
+   },
+   {
+    "name": "Hit Kingpin Bowling",
+    "text": "Rob the compound and escape; a unique shotgun is among its valuables.",
+    "official": false,
+    "sources": [
+     "a-rd",
+     "a-kgw"
+    ]
+   }
+  ],
+  "strangers": [
+   {
+    "name": "Cal (fishing bet)",
+    "text": "Fishing challenges; the final catch opens a free garage (places.json).",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-kgg"
+    ]
+   },
+   {
+    "name": "Kyle (McKittrick Farm)",
+    "text": "Choose whether to side with Kyle or the police; finishing the line gives an aircraft (vehicles-delta.json).",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-rd"
+    ]
+   },
+   {
+    "name": "Billy (dirt bike crew)",
+    "text": "Dirt bike crew jobs and a robbery line.",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-rd"
+    ]
+   },
+   {
+    "name": "Bret Vogel (hunting business)",
+    "text": "Jason-only hunting questline (a guide calls it Veteran Hunted, starting in Lummox County); rewards unique rifles.",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-kgw"
+    ]
+   },
+   {
+    "name": "Yasmani (robbery jobs)",
+    "text": "Jewellery and vault jobs.",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-rd"
+    ]
+   },
+   {
+    "name": "Randy (wish list)",
+    "text": "Steal listed cars with a key cloner; completing it gives a supercar and a garage.",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-kgg"
+    ]
+   },
+   {
+    "name": "Eddie Acosta (crypto)",
+    "text": "Party invitation and a crypto pitch; one guide advises to refuse the offer.",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-rd"
+    ]
+   }
+  ],
+  "side": [
+   {
+    "name": "Shooting ranges",
+    "text": "Medals unlock weapons (a rifle) and cheats (ammo cheats need bronze/silver/gold medals).",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-kgw"
+    ]
+   },
+   {
+    "name": "Pool",
+    "text": "In bars.",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-rbs"
+    ]
+   },
+   {
+    "name": "Basketball",
+    "text": "Courts and a hoop at Jason's house.",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-rbs"
+    ]
+   },
+   {
+    "name": "Video games",
+    "text": "Playable in the safehouse (the parody console also appears in a mission).",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-rd"
+    ]
+   },
+   {
+    "name": "Fishing",
+    "text": "Confirmed by Rockstar before launch; 35 fish entries in the Progress menu.",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-rbs"
+    ]
+   },
+   {
+    "name": "Hunting",
+    "text": "Confirmed on Rockstar's website (Mount Kalaga National Park); 61 huntable animals, each with a location and a recommended weapon.",
+    "official": false,
+    "sources": [
+     "a-gl",
+     "a-rbs"
+    ]
+   },
+   {
+    "name": "Scuba diving",
+    "text": "Introduced in chapter 1 (Island Dreams); wrecks and sunken items hold unique weapons.",
+    "official": false,
+    "sources": [
+     "a-rd",
+     "a-kgw"
+    ]
+   },
+   {
+    "name": "Gyms and workouts",
+    "text": "100 workouts unlock a cheat; Ajax Gym appears in a story mission.",
+    "official": false,
+    "sources": [
+     "a-rd"
+    ]
+   }
+  ],
+  "illegal": [
+   {
+    "name": "Illegal Operations (gang hideouts)",
+    "text": "Gang sites to raid; each holds a unique weapon or a standout vehicle. A trophy needs one operation per group.",
+    "official": false,
+    "sources": [
+     "a-io",
+     "a-kgw"
+    ]
+   },
+   {
+    "name": "Kolt & Associates sites",
+    "text": "Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, a stash house (all Port Gellhorn).",
+    "official": false,
+    "sources": [
+     "a-io",
+     "a-kgw"
+    ]
+   },
+   {
+    "name": "Final Chapter sites",
+    "text": "Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).",
+    "official": false,
+    "sources": [
+     "a-io",
+     "a-kgw"
+    ]
+   },
+   {
+    "name": "San4San sites",
+    "text": "Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments, others.",
+    "official": false,
+    "sources": [
+     "a-io",
+     "a-kgw"
+    ]
+   },
+   {
+    "name": "Guardia Brothers sites",
+    "text": "Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).",
+    "official": false,
+    "sources": [
+     "a-io",
+     "a-kgw"
+    ]
+   }
+  ],
+  "systems": [
+   {
+    "name": "Wanted level (stars)",
+    "text": "One to six stars (one more than GTA V). Police react to a witness report, an alarm or a tracker; unreported crimes show only hollow stars.",
+    "official": false,
+    "sources": [
+     "s-eg",
+     "s-sw"
+    ]
+   },
+   {
+    "name": "Switching between Jason and Lucia",
+    "text": "Not free at the start: unlocked in chapter 2 (the mission Coffee Break); afterwards a partner menu lets the player take over the other character, and some missions fix or swap the character automatically.",
+    "official": false,
+    "sources": [
+     "s-rd",
+     "s-sc"
+    ]
+   },
+   {
+    "name": "Garages and properties",
+    "text": "Only garages can be bought. 8 garages are bought in the 'Vice City Real Estate' phone app (unlocked after the chapter 2 mission Daily Driver), 4 more come free with the story, plus secret, reward and edition garages. Houses, apartments and businesses cannot be bought.",
+    "official": false,
+    "sources": [
+     "s-gl",
+     "s-kgg"
+    ]
+   },
+   {
+    "name": "Vehicle registration and delivery",
+    "text": "Vehicles are stolen, then registered (taught in chapter 2 by Moses, then at any Pay 'n' Spray) and stored in a garage; registered vehicles are delivered with the Scooter Bros phone app.",
+    "official": false,
+    "sources": [
+     "s-rd",
+     "s-gl"
+    ]
+   },
+   {
+    "name": "Cheats",
+    "text": "61 cheats (10 player, 11 combat, 21 vehicle spawns, 3 environment, 16 screen filters). Entered as a D-pad sequence on the phone (Up to open the phone, hold L1/LB, press R1/RB, then the sequence); no phone numbers exist. They unlock only after finishing the story, most also need a challenge; using one disables saving, trophies and achievements.",
+    "official": false,
+    "sources": [
+     "s-rbc",
+     "s-comp"
+    ]
+   }
+  ]
+ }
+}

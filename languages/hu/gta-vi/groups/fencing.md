@@ -28,6 +28,6 @@ Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery
 - <a href="https://gta.wiki/w/Watkins_Auto_Parts" target="_blank" rel="noopener">GTA Wiki: Watkins Auto Parts</a>
 - <a href="https://gta.wiki/w/Leonida_Auto_World" target="_blank" rel="noopener">GTA Wiki: Leonida Auto World</a>
 
-Megtekintve: 2026-12-16.
+Megtekintve: 2026-12-17.
 
 <small>A műszaki leírások angol nyelvűek.</small>

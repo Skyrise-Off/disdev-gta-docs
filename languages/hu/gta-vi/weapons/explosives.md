@@ -13,12 +13,12 @@ generated: true
 
 # Robbanószerek
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Egy forrás |
-| **Frag Grenade** |  | Ammu-Nation | Egy forrás |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Egy forrás |
-| **Sticky Bomb** |  | Ammu-Nation | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Egy forrás |
+| **Frag Grenade** | Ammu-Nation | Egy forrás |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Egy forrás |
+| **Sticky Bomb** | Ammu-Nation | Egy forrás |
 
 ## Források
 

@@ -13,16 +13,16 @@ generated: true
 
 # Pisztolyok
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | Egy forrás |
-| **Girardi ES9** | Girardi | Ammu-Nation | Egy forrás |
-| **Klose K17** | Klose | Ammu-Nation | Egy forrás |
-| **Duke 1922** | Duke | Ammu-Nation | Egy forrás |
-| **Girardi ES18** | Girardi | Csak a bővített Ammu-Nation | Egy forrás |
-| **Klose K17 MCD** | Klose | Csak a bővített Ammu-Nation | Egy forrás |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | Egy forrás |
-| **Fairview Kalinga .50** | Fairview | Csak a bővített Ammu-Nation | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Gyártó: Scorpio</small> | Ammu-Nation | Egy forrás |
+| **Girardi ES9**<br><small>Gyártó: Girardi</small> | Ammu-Nation | Egy forrás |
+| **Klose K17**<br><small>Gyártó: Klose</small> | Ammu-Nation | Egy forrás |
+| **Duke 1922**<br><small>Gyártó: Duke</small> | Ammu-Nation | Egy forrás |
+| **Girardi ES18**<br><small>Gyártó: Girardi</small> | Csak a bővített Ammu-Nation | Egy forrás |
+| **Klose K17 MCD**<br><small>Gyártó: Klose</small> | Csak a bővített Ammu-Nation | Egy forrás |
+| **Schlamm DRX**<br><small>Gyártó: Schlamm</small> | Ammu-Nation | Egy forrás |
+| **Fairview Kalinga .50**<br><small>Gyártó: Fairview</small> | Csak a bővített Ammu-Nation | Egy forrás |
 
 ## Források
 

@@ -13,10 +13,10 @@ generated: true
 
 # Maskingeværer
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **ADB M350** | ADB | Kun udvidet Ammu-Nation | Én kilde |
-| **Goodwin LMG 6** | Goodwin | Kun udvidet Ammu-Nation | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **ADB M350**<br><small>Producent: ADB</small> | Kun udvidet Ammu-Nation | Én kilde |
+| **Goodwin LMG 6**<br><small>Producent: Goodwin</small> | Kun udvidet Ammu-Nation | Én kilde |
 
 ## Kilder
 

@@ -13,12 +13,12 @@ generated: true
 
 # Tactische geweren
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | Eén bron |
-| **Wortham W-14** | Wortham | Ammu-Nation | Eén bron |
-| **Hillinger M306** | Hillinger | Alleen uitgebreide Ammu-Nation <small>or HUNT (after unlock)</small> | Eén bron |
-| **Hillinger M306 TMR** | Hillinger | Beloning van een activiteit of questreeks <small>(gold medals at the shooting range)</small> | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Fabrikant: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Eén bron |
+| **Wortham W-14**<br><small>Fabrikant: Wortham</small> | Ammu-Nation | Eén bron |
+| **Hillinger M306**<br><small>Fabrikant: Hillinger</small> | Alleen uitgebreide Ammu-Nation <small>or HUNT (after unlock)</small> | Eén bron |
+| **Hillinger M306 TMR**<br><small>Fabrikant: Hillinger</small> | Beloning van een activiteit of questreeks <small>(gold medals at the shooting range)</small> | Eén bron |
 
 ## Bronnen
 

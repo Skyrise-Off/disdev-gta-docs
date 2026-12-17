@@ -13,17 +13,17 @@ generated: true
 
 # Közelharci fegyverek
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Baseball Bat** |  | A világban található <small>(beachfront deck, Key Lento)</small> | Egy forrás |
-| **Brass Knuckles** |  | Ammu-Nation | Egy forrás |
-| **Hammer** |  | A világban található <small>(tool storage areas)</small> | Egy forrás |
-| **Golf Club** |  | A világban található <small>(under a porch, Key Lento)</small> | Egy forrás |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Egy forrás |
-| **Heavy-Duty Blade** |  | A forrás nem közli | Egy forrás |
-| **Wrench** |  | A világban található <small>(Key Lento)</small> | Egy forrás |
-| **Pool Cue** |  | A forrás nem közli | Egy forrás |
-| **Switchblade** |  | Ammu-Nation | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Baseball Bat** | A világban található <small>(beachfront deck, Key Lento)</small> | Egy forrás |
+| **Brass Knuckles** | Ammu-Nation | Egy forrás |
+| **Hammer** | A világban található <small>(tool storage areas)</small> | Egy forrás |
+| **Golf Club** | A világban található <small>(under a porch, Key Lento)</small> | Egy forrás |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Egy forrás |
+| **Heavy-Duty Blade** | A forrás nem közli | Egy forrás |
+| **Wrench** | A világban található <small>(Key Lento)</small> | Egy forrás |
+| **Pool Cue** | A forrás nem közli | Egy forrás |
+| **Switchblade** | Ammu-Nation | Egy forrás |
 
 ## Források
 

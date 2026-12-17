@@ -13,19 +13,19 @@ generated: true
 
 # Sörétes puskák
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | Egy forrás |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | Egy forrás |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | Egy forrás |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | Egy forrás |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | Egy forrás |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, feloldás után | Egy forrás |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, feloldás után | Egy forrás |
-| **Girardi Verro** | Girardi | Ammu-Nation, feloldás után | Egy forrás |
-| **Girardi Super400** | Girardi | Ammu-Nation | Egy forrás |
-| **Kozlov KVGA-12** | Kozlov | Csak a bővített Ammu-Nation | Egy forrás |
-| **Goodwin Comshot 12** | Goodwin | Csak a bővített Ammu-Nation | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Gyártó: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Egy forrás |
+| **Fortune &amp; Son Gorse 425**<br><small>Gyártó: Fortune &amp; Son</small> | Ammu-Nation | Egy forrás |
+| **Shrewsbury Drifter**<br><small>Gyártó: Shrewsbury</small> | Ammu-Nation | Egy forrás |
+| **Shrewsbury Hobo**<br><small>Gyártó: Shrewsbury</small> | Ammu-Nation | Egy forrás |
+| **Mason &amp; Keen Longshot**<br><small>Gyártó: Mason &amp; Keen</small> | Ammu-Nation | Egy forrás |
+| **Mason &amp; Keen Shortstraw**<br><small>Gyártó: Mason &amp; Keen</small> | Ammu-Nation, feloldás után | Egy forrás |
+| **Girardi AZ1200**<br><small>Gyártó: Girardi</small> | Ammu-Nation, feloldás után | Egy forrás |
+| **Girardi Verro**<br><small>Gyártó: Girardi</small> | Ammu-Nation, feloldás után | Egy forrás |
+| **Girardi Super400**<br><small>Gyártó: Girardi</small> | Ammu-Nation | Egy forrás |
+| **Kozlov KVGA-12**<br><small>Gyártó: Kozlov</small> | Csak a bővített Ammu-Nation | Egy forrás |
+| **Goodwin Comshot 12**<br><small>Gyártó: Goodwin</small> | Csak a bővített Ammu-Nation | Egy forrás |
 
 ## Források
 

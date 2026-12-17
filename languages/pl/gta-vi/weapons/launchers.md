@@ -13,11 +13,11 @@ generated: true
 
 # Wyrzutnie
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Tylko rozszerzony Ammu-Nation | Jedno źródło |
-| **Deever Tech GLR40** | Deever Tech | Tylko rozszerzony Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Jedno źródło |
-| **Hauners H-AT** | Hauners | Tylko rozszerzony Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Producent: Hillinger</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| **Deever Tech GLR40**<br><small>Producent: Deever Tech</small> | Tylko rozszerzony Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Jedno źródło |
+| **Hauners H-AT**<br><small>Producent: Hauners</small> | Tylko rozszerzony Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Jedno źródło |
 
 ## Źródła
 

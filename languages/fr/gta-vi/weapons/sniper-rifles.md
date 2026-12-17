@@ -13,13 +13,13 @@ generated: true
 
 # Fusils de précision
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | Une seule source |
-| **Shrewsbury SM-69** | Shrewsbury | Ammu-Nation « étendu » seulement <small>or HUNT (after unlock)</small> | Une seule source |
-| **Shrewsbury SMS-01** | Shrewsbury | Récompense d’une activité ou d’une quête <small>(ninth hunting quest)</small> | Une seule source |
-| **Fairview FF-SR** | Fairview | Ammu-Nation « étendu » seulement | Une seule source |
-| **Fairview FF-50** | Fairview | Ammu-Nation « étendu » seulement | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Fabricant: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Une seule source |
+| **Shrewsbury SM-69**<br><small>Fabricant: Shrewsbury</small> | Ammu-Nation « étendu » seulement <small>or HUNT (after unlock)</small> | Une seule source |
+| **Shrewsbury SMS-01**<br><small>Fabricant: Shrewsbury</small> | Récompense d’une activité ou d’une quête <small>(ninth hunting quest)</small> | Une seule source |
+| **Fairview FF-SR**<br><small>Fabricant: Fairview</small> | Ammu-Nation « étendu » seulement | Une seule source |
+| **Fairview FF-50**<br><small>Fabricant: Fairview</small> | Ammu-Nation « étendu » seulement | Une seule source |
 
 ## Sources
 

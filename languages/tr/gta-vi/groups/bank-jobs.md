@@ -25,6 +25,6 @@ nav_url: "/tr/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Bank_Jobs" target="_blank" rel="noopener">GTA Wiki: Bank Jobs</a>
 
-Erişim tarihi: 2026-12-16.
+Erişim tarihi: 2026-12-17.
 
 <small>Teknik açıklamalar İngilizcedir.</small>

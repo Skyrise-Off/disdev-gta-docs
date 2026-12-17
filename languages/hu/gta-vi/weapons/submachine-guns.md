@@ -13,16 +13,16 @@ generated: true
 
 # Géppisztolyok
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Egy forrás |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Egy forrás |
-| **BZI Vatra** | BZI | Ammu-Nation | Egy forrás |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Egy forrás |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Egy forrás |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Egy forrás |
-| **Vom Feuer VF5C** | Vom Feuer | Csak a bővített Ammu-Nation | Egy forrás |
-| **ADB PD-90** | ADB | Csak a bővített Ammu-Nation | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Wortham W-10**<br><small>Gyártó: Wortham</small> | Ammu-Nation | Egy forrás |
+| **Zhang Wu Type 9**<br><small>Gyártó: Zhang Wu</small> | Ammu-Nation | Egy forrás |
+| **BZI Vatra**<br><small>Gyártó: BZI</small> | Ammu-Nation | Egy forrás |
+| **Deever Tech DSG**<br><small>Gyártó: Deever Tech</small> | Ammu-Nation | Egy forrás |
+| **Schlamm DW-9**<br><small>Gyártó: Schlamm</small> | Ammu-Nation | Egy forrás |
+| **Vom Feuer VF5**<br><small>Gyártó: Vom Feuer</small> | Ammu-Nation | Egy forrás |
+| **Vom Feuer VF5C**<br><small>Gyártó: Vom Feuer</small> | Csak a bővített Ammu-Nation | Egy forrás |
+| **ADB PD-90**<br><small>Gyártó: ADB</small> | Csak a bővített Ammu-Nation | Egy forrás |
 
 ## Források
 

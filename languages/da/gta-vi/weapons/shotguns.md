@@ -13,19 +13,19 @@ generated: true
 
 # Haglgeværer
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | Én kilde |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | Én kilde |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | Én kilde |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | Én kilde |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | Én kilde |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, efter oplåsning | Én kilde |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, efter oplåsning | Én kilde |
-| **Girardi Verro** | Girardi | Ammu-Nation, efter oplåsning | Én kilde |
-| **Girardi Super400** | Girardi | Ammu-Nation | Én kilde |
-| **Kozlov KVGA-12** | Kozlov | Kun udvidet Ammu-Nation | Én kilde |
-| **Goodwin Comshot 12** | Goodwin | Kun udvidet Ammu-Nation | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Én kilde |
+| **Fortune &amp; Son Gorse 425**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation | Én kilde |
+| **Shrewsbury Drifter**<br><small>Producent: Shrewsbury</small> | Ammu-Nation | Én kilde |
+| **Shrewsbury Hobo**<br><small>Producent: Shrewsbury</small> | Ammu-Nation | Én kilde |
+| **Mason &amp; Keen Longshot**<br><small>Producent: Mason &amp; Keen</small> | Ammu-Nation | Én kilde |
+| **Mason &amp; Keen Shortstraw**<br><small>Producent: Mason &amp; Keen</small> | Ammu-Nation, efter oplåsning | Én kilde |
+| **Girardi AZ1200**<br><small>Producent: Girardi</small> | Ammu-Nation, efter oplåsning | Én kilde |
+| **Girardi Verro**<br><small>Producent: Girardi</small> | Ammu-Nation, efter oplåsning | Én kilde |
+| **Girardi Super400**<br><small>Producent: Girardi</small> | Ammu-Nation | Én kilde |
+| **Kozlov KVGA-12**<br><small>Producent: Kozlov</small> | Kun udvidet Ammu-Nation | Én kilde |
+| **Goodwin Comshot 12**<br><small>Producent: Goodwin</small> | Kun udvidet Ammu-Nation | Én kilde |
 
 ## Kilder
 

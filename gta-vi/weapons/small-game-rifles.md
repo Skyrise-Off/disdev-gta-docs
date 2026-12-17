@@ -12,9 +12,9 @@ generated: true
 
 # Small game rifles
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Reward from an activity or a questline <small>(hunting questline as Jason) or HUNT</small> | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Wortham W-22**<br><small>Maker: Wortham</small> | Reward from an activity or a questline <small>(hunting questline as Jason) or HUNT</small> | One source |
 
 ## Sources
 

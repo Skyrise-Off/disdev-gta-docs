@@ -42,4 +42,4 @@ Facts about the gangs, services and jobs of GTA VI, each with its source and a c
 
 <small>Tekniska beskrivningar är på engelska.</small>
 
-Hämtad 2026-12-16.
+Hämtad 2026-12-17.

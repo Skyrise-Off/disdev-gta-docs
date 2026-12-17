@@ -13,13 +13,13 @@ generated: true
 
 # Prickskyttegevär
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | En källa |
-| **Shrewsbury SM-69** | Shrewsbury | Endast utökad Ammu-Nation <small>or HUNT (after unlock)</small> | En källa |
-| **Shrewsbury SMS-01** | Shrewsbury | Belöning för en aktivitet eller uppdragskedja <small>(ninth hunting quest)</small> | En källa |
-| **Fairview FF-SR** | Fairview | Endast utökad Ammu-Nation | En källa |
-| **Fairview FF-50** | Fairview | Endast utökad Ammu-Nation | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Tillverkare: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | En källa |
+| **Shrewsbury SM-69**<br><small>Tillverkare: Shrewsbury</small> | Endast utökad Ammu-Nation <small>or HUNT (after unlock)</small> | En källa |
+| **Shrewsbury SMS-01**<br><small>Tillverkare: Shrewsbury</small> | Belöning för en aktivitet eller uppdragskedja <small>(ninth hunting quest)</small> | En källa |
+| **Fairview FF-SR**<br><small>Tillverkare: Fairview</small> | Endast utökad Ammu-Nation | En källa |
+| **Fairview FF-50**<br><small>Tillverkare: Fairview</small> | Endast utökad Ammu-Nation | En källa |
 
 ## Källor
 

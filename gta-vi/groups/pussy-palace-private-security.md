@@ -28,4 +28,4 @@ Large guard force that protects Dante Fresh's Starfish Island mansion while he i
 
 - <a href="https://gta.wiki/w/Pussy_Palace_Private_Security" target="_blank" rel="noopener">GTA Wiki: Pussy Palace Private Security</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

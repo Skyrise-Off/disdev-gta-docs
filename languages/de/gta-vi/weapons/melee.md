@@ -13,17 +13,17 @@ generated: true
 
 # Nahkampfwaffen
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **Baseball Bat** |  | In der Spielwelt zu finden <small>(beachfront deck, Key Lento)</small> | Eine Quelle |
-| **Brass Knuckles** |  | Ammu-Nation | Eine Quelle |
-| **Hammer** |  | In der Spielwelt zu finden <small>(tool storage areas)</small> | Eine Quelle |
-| **Golf Club** |  | In der Spielwelt zu finden <small>(under a porch, Key Lento)</small> | Eine Quelle |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Eine Quelle |
-| **Heavy-Duty Blade** |  | Von der Quelle nicht genannt | Eine Quelle |
-| **Wrench** |  | In der Spielwelt zu finden <small>(Key Lento)</small> | Eine Quelle |
-| **Pool Cue** |  | Von der Quelle nicht genannt | Eine Quelle |
-| **Switchblade** |  | Ammu-Nation | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **Baseball Bat** | In der Spielwelt zu finden <small>(beachfront deck, Key Lento)</small> | Eine Quelle |
+| **Brass Knuckles** | Ammu-Nation | Eine Quelle |
+| **Hammer** | In der Spielwelt zu finden <small>(tool storage areas)</small> | Eine Quelle |
+| **Golf Club** | In der Spielwelt zu finden <small>(under a porch, Key Lento)</small> | Eine Quelle |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Eine Quelle |
+| **Heavy-Duty Blade** | Von der Quelle nicht genannt | Eine Quelle |
+| **Wrench** | In der Spielwelt zu finden <small>(Key Lento)</small> | Eine Quelle |
+| **Pool Cue** | Von der Quelle nicht genannt | Eine Quelle |
+| **Switchblade** | Ammu-Nation | Eine Quelle |
 
 ## Quellen
 

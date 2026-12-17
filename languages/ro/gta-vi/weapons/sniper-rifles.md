@@ -13,13 +13,13 @@ generated: true
 
 # Puști de lunetist
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | O singură sursă |
-| **Shrewsbury SM-69** | Shrewsbury | Doar Ammu-Nation extins <small>or HUNT (after unlock)</small> | O singură sursă |
-| **Shrewsbury SMS-01** | Shrewsbury | Recompensă dintr-o activitate sau un lanț de misiuni <small>(ninth hunting quest)</small> | O singură sursă |
-| **Fairview FF-SR** | Fairview | Doar Ammu-Nation extins | O singură sursă |
-| **Fairview FF-50** | Fairview | Doar Ammu-Nation extins | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Producător: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | O singură sursă |
+| **Shrewsbury SM-69**<br><small>Producător: Shrewsbury</small> | Doar Ammu-Nation extins <small>or HUNT (after unlock)</small> | O singură sursă |
+| **Shrewsbury SMS-01**<br><small>Producător: Shrewsbury</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(ninth hunting quest)</small> | O singură sursă |
+| **Fairview FF-SR**<br><small>Producător: Fairview</small> | Doar Ammu-Nation extins | O singură sursă |
+| **Fairview FF-50**<br><small>Producător: Fairview</small> | Doar Ammu-Nation extins | O singură sursă |
 
 ## Surse
 

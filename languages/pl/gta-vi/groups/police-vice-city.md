@@ -25,6 +25,6 @@ A screenshot of Vice City shows a police officer handcuffing two women next to a
 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/vice-city" target="_blank" rel="noopener">Rockstar: Vice City</a>
 
-Sprawdzono 2026-12-16.
+Sprawdzono 2026-12-17.
 
 <small>Opisy techniczne są po angielsku.</small>

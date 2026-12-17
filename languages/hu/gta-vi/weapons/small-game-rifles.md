@@ -13,9 +13,9 @@ generated: true
 
 # Apróvad-puskák
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(hunting questline as Jason) or HUNT</small> | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Wortham W-22**<br><small>Gyártó: Wortham</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(hunting questline as Jason) or HUNT</small> | Egy forrás |
 
 ## Források
 

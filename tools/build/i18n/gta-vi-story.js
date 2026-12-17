@@ -11,6 +11,7 @@ const ROWS = {
   giver: ['Given by', 'Donné par', 'Vergeben von', 'Dada por', 'Dada por', 'Gegeven door', 'Zleca', 'Veren', 'Assegnata da', 'Zadává', 'Ges av', 'Gives af', 'Dată de', 'Adja'],
   place: ['Place', 'Lieu', 'Ort', 'Lugar', 'Local', 'Plaats', 'Miejsce', 'Yer', 'Luogo', 'Místo', 'Plats', 'Sted', 'Loc', 'Hely'],
   summary: ['Summary (spoiler)', 'Résumé (divulgâcheur)', 'Zusammenfassung (Spoiler)', 'Resumen (spoiler)', 'Resumo (spoiler)', 'Samenvatting (spoiler)', 'Streszczenie (spoiler)', 'Özet (spoiler)', 'Riassunto (spoiler)', 'Shrnutí (spoiler)', 'Sammanfattning (spoiler)', 'Resumé (spoiler)', 'Rezumat (spoiler)', 'Összefoglaló (spoiler)'],
+  both: ['Jason and Lucia', 'Jason et Lucia', 'Jason und Lucia', 'Jason y Lucia', 'Jason e Lucia', 'Jason en Lucia', 'Jason i Lucia', 'Jason ve Lucia', 'Jason e Lucia', 'Jason a Lucia', 'Jason och Lucia', 'Jason og Lucia', 'Jason și Lucia', 'Jason és Lucia'],
   show: ['Show', 'Afficher', 'Anzeigen', 'Mostrar', 'Mostrar', 'Tonen', 'Pokaż', 'Göster', 'Mostra', 'Zobrazit', 'Visa', 'Vis', 'Arată', 'Megjelenítés'],
   weapon: ['Weapon', 'Arme', 'Waffe', 'Arma', 'Arma', 'Wapen', 'Broń', 'Silah', 'Arma', 'Zbraň', 'Vapen', 'Våben', 'Armă', 'Fegyver'],
   maker: ['Maker', 'Fabricant', 'Hersteller', 'Fabricante', 'Fabricante', 'Fabrikant', 'Producent', 'Üretici', 'Produttore', 'Výrobce', 'Tillverkare', 'Producent', 'Producător', 'Gyártó'],

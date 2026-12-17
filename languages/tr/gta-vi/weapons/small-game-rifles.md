@@ -13,9 +13,9 @@ generated: true
 
 # Küçük av tüfekleri
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Bir etkinlik veya görev zincirinin ödülü <small>(hunting questline as Jason) or HUNT</small> | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Wortham W-22**<br><small>Üretici: Wortham</small> | Bir etkinlik veya görev zincirinin ödülü <small>(hunting questline as Jason) or HUNT</small> | Tek kaynak |
 
 ## Kaynaklar
 

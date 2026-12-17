@@ -12,12 +12,12 @@ generated: true
 
 # Explosives
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | One source |
-| **Frag Grenade** |  | Ammu-Nation | One source |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | One source |
-| **Sticky Bomb** |  | Ammu-Nation | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | One source |
+| **Frag Grenade** | Ammu-Nation | One source |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | One source |
+| **Sticky Bomb** | Ammu-Nation | One source |
 
 ## Sources
 

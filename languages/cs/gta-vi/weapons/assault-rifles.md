@@ -13,14 +13,14 @@ generated: true
 
 # Útočné pušky
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | Jeden zdroj |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | Jeden zdroj |
-| **Hillinger Heathen** | Hillinger | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **ADB FRA** | ADB | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Vom Feuer VF-G1** | Vom Feuer | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Výrobce: Kozlov</small> | Ammu-Nation, po odemčení | Jeden zdroj |
+| **Duke 556**<br><small>Výrobce: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Jeden zdroj |
+| **Kozlov Hind**<br><small>Výrobce: Kozlov</small> | Ammu-Nation | Jeden zdroj |
+| **Hillinger Heathen**<br><small>Výrobce: Hillinger</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+| **ADB FRA**<br><small>Výrobce: ADB</small> | Ammu-Nation, po odemčení | Jeden zdroj |
+| **Vom Feuer VF-G1**<br><small>Výrobce: Vom Feuer</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
 
 ## Zdroje
 

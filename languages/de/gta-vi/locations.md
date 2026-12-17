@@ -44,5 +44,65 @@ The [GTA Wiki article](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) (read 14
 No coordinates, zone names, interior ids or IPL names for GTA VI are public in our sources. This page will list them when game data is available.
 
 Pictures: official Rockstar postcards hosted by the [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI), linked and never copied.
+## More places
+
+Counties, towns, districts and buildings from the wiki gta.wiki and guides. Only entries confirmed by two sources or shown by Rockstar are kept; district names marked "unofficial name" come from the community, not from Rockstar.
+
+### Counties
+
+- **Mariana County**: Contains Key Lento, Capri and the Keys; North Mariana County is a named sub-area.
+- **Vice-Dale County**: Vice City stands here; West and South Vice-Dale are named sub-areas.
+- **Leonard County**: Includes Belville (garage listed there).
+- **Kelly County**: Port Gellhorn and northern Ambrosia.
+- **Lummox County**: Start area of a hunting questline.
+
+### Towns and areas
+
+- **Key Lento**: Jason's home area; Ammu-Nation, bank, bars.
+- **Hamlet**: Correctional facility, impound, speedway (Boone Speedway).
+- **Rockridge**: Apartments and shops.
+- **Salton**: Chop shop and a garage.
+- **Balsero**: Armory, shooting range, a standout vehicle garage.
+- **Stockyard**: Raul's planning room, a garage.
+- **Capri**: Antique store; a garage.
+- **Millport**: Named in two guides.
+- **Watson Bay**: Safehouse and a warehouse; an edition garage is near it.
+- **La Perle**: Vice City district; trap house, garage.
+- **Waning Sands**: Mission location (Security Expert).
+- **Pelican Valley**: Research outpost, hunting cabin.
+- **Southwind**: Airstrips, boatworks, seaplanes.
+
+### Vice City districts
+
+- **Ocean Beach**: Seaside district; hotel row. (unofficial name)
+- **Little Cuba**: Latin neighbourhood; Guardia Brothers sites.
+- **Tisha-Wocka flea market**: Official highlight.
+- **VC Port**: Container port and cargo yards.
+- **Crosstown**: Named in two guides. (unofficial name)
+- **Downtown**: Banks, towers, the Cartel Heist. (unofficial name)
+- **Tequesta**: Retreat area with a rooftop and a free garage. (unofficial name)
+
+### Notable places
+
+- **Y Hotel**: The couple's suite in chapter 4 (room 701).
+- **VYB**: Club used in chapter 4 missions.
+- **Jack of Hearts**: First Vice City club (chapter 3).
+- **Vice City International Airport**: Site of the VCIA Takedown heist.
+- **Sinfrontera National Bank**: Target of the Cartel Heist.
+- **Starlet Motel**: Chapter 2 base in Port Gellhorn.
+- **Delights**: Port Gellhorn club robbed in Afternoon Delight.
+- **The Rusty Anchor**: Key Lento bar.
+- **Ajax Gym**: Gym in Vice City.
+- **Vice City Hospital**: End of chapter 1.
+- **Megamundo HQ**: Corporate site of a chapter 4 mission.
+- **Ammu-Nation (Key Lento) and Chuck's Tackle &amp; Shot**: First gun stores of chapter 1.
+
+- <a href="https://wikily.gg/gta-6/map?tab=areas" target="_blank" rel="noopener">Wikily, GTA 6 map areas (published 16 Nov 2026, modified 30 Nov 2026)</a>
+- <a href="https://www.pcgamer.com/games/grand-theft-auto/gta6-map" target="_blank" rel="noopener">PC Gamer, Charting the GTA 6 map (only the county menu was readable)</a>
+- <a href="https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/" target="_blank" rel="noopener">KeenGamer, GTA 6 all garage locations and prices (safehouse part was cut off)</a>
+- <a href="https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/" target="_blank" rel="noopener">KeenGamer, GTA 6 all weapons list (shop and site names)</a>
+- <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (mission locations)</a>
+- <a href="https://www.rockstargames.com/VI/vice-city" target="_blank" rel="noopener">Rockstar Games, official Vice City / regions page</a>
+
 
 <small>Technische Beschreibungen sind auf Englisch.</small>

@@ -13,14 +13,14 @@ generated: true
 
 # Fucili d’assalto
 
-| Arma | Produttore | Dove ottenerla | Affidabilità |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, dopo uno sblocco | Una sola fonte |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | Una sola fonte |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | Una sola fonte |
-| **Hillinger Heathen** | Hillinger | Solo Ammu-Nation ampliato | Una sola fonte |
-| **ADB FRA** | ADB | Ammu-Nation, dopo uno sblocco | Una sola fonte |
-| **Vom Feuer VF-G1** | Vom Feuer | Solo Ammu-Nation ampliato | Una sola fonte |
+| Arma | Dove ottenerla | Affidabilità |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Produttore: Kozlov</small> | Ammu-Nation, dopo uno sblocco | Una sola fonte |
+| **Duke 556**<br><small>Produttore: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Una sola fonte |
+| **Kozlov Hind**<br><small>Produttore: Kozlov</small> | Ammu-Nation | Una sola fonte |
+| **Hillinger Heathen**<br><small>Produttore: Hillinger</small> | Solo Ammu-Nation ampliato | Una sola fonte |
+| **ADB FRA**<br><small>Produttore: ADB</small> | Ammu-Nation, dopo uno sblocco | Una sola fonte |
+| **Vom Feuer VF-G1**<br><small>Produttore: Vom Feuer</small> | Solo Ammu-Nation ampliato | Una sola fonte |
 
 ## Fonti
 

@@ -25,6 +25,6 @@ nav_url: "/ro/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Stick_Ups" target="_blank" rel="noopener">GTA Wiki: Stick Ups</a>
 
-Consultat la 2026-12-16.
+Consultat la 2026-12-17.
 
 <small>Descrierile tehnice sunt în engleză.</small>

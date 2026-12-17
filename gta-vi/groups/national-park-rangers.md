@@ -25,4 +25,4 @@ Rangers keep the peace inside parks but do not chase wanted players and attackin
 - <a href="https://gta.wiki/w/National_Park_Rangers" target="_blank" rel="noopener">GTA Wiki: National Park Rangers</a>
 - <a href="https://gta.wiki/w/National_Park_Preservation_Service" target="_blank" rel="noopener">GTA Wiki: National Park Preservation Service</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

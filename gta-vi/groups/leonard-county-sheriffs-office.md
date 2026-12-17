@@ -28,4 +28,4 @@ Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes a
 
 - <a href="https://gta.wiki/w/Leonard_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Leonard County Sheriff's Office</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

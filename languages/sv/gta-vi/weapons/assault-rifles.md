@@ -13,14 +13,14 @@ generated: true
 
 # Automatkarbiner
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, efter upplåsning | En källa |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | En källa |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | En källa |
-| **Hillinger Heathen** | Hillinger | Endast utökad Ammu-Nation | En källa |
-| **ADB FRA** | ADB | Ammu-Nation, efter upplåsning | En källa |
-| **Vom Feuer VF-G1** | Vom Feuer | Endast utökad Ammu-Nation | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Tillverkare: Kozlov</small> | Ammu-Nation, efter upplåsning | En källa |
+| **Duke 556**<br><small>Tillverkare: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | En källa |
+| **Kozlov Hind**<br><small>Tillverkare: Kozlov</small> | Ammu-Nation | En källa |
+| **Hillinger Heathen**<br><small>Tillverkare: Hillinger</small> | Endast utökad Ammu-Nation | En källa |
+| **ADB FRA**<br><small>Tillverkare: ADB</small> | Ammu-Nation, efter upplåsning | En källa |
+| **Vom Feuer VF-G1**<br><small>Tillverkare: Vom Feuer</small> | Endast utökad Ammu-Nation | En källa |
 
 ## Källor
 

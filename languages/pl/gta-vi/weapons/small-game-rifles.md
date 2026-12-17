@@ -13,9 +13,9 @@ generated: true
 
 # Karabiny na drobną zwierzynę
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Nagroda za aktywność lub zadanie <small>(hunting questline as Jason) or HUNT</small> | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **Wortham W-22**<br><small>Producent: Wortham</small> | Nagroda za aktywność lub zadanie <small>(hunting questline as Jason) or HUNT</small> | Jedno źródło |
 
 ## Źródła
 

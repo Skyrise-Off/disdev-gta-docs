@@ -13,10 +13,10 @@ generated: true
 
 # Maschinengewehre
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **ADB M350** | ADB | Nur erweiterte Ammu-Nation | Eine Quelle |
-| **Goodwin LMG 6** | Goodwin | Nur erweiterte Ammu-Nation | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **ADB M350**<br><small>Hersteller: ADB</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
+| **Goodwin LMG 6**<br><small>Hersteller: Goodwin</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
 
 ## Quellen
 

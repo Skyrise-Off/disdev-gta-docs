@@ -13,19 +13,19 @@ generated: true
 
 # Hagelgevär
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | En källa |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | En källa |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | En källa |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | En källa |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | En källa |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, efter upplåsning | En källa |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, efter upplåsning | En källa |
-| **Girardi Verro** | Girardi | Ammu-Nation, efter upplåsning | En källa |
-| **Girardi Super400** | Girardi | Ammu-Nation | En källa |
-| **Kozlov KVGA-12** | Kozlov | Endast utökad Ammu-Nation | En källa |
-| **Goodwin Comshot 12** | Goodwin | Endast utökad Ammu-Nation | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Tillverkare: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | En källa |
+| **Fortune &amp; Son Gorse 425**<br><small>Tillverkare: Fortune &amp; Son</small> | Ammu-Nation | En källa |
+| **Shrewsbury Drifter**<br><small>Tillverkare: Shrewsbury</small> | Ammu-Nation | En källa |
+| **Shrewsbury Hobo**<br><small>Tillverkare: Shrewsbury</small> | Ammu-Nation | En källa |
+| **Mason &amp; Keen Longshot**<br><small>Tillverkare: Mason &amp; Keen</small> | Ammu-Nation | En källa |
+| **Mason &amp; Keen Shortstraw**<br><small>Tillverkare: Mason &amp; Keen</small> | Ammu-Nation, efter upplåsning | En källa |
+| **Girardi AZ1200**<br><small>Tillverkare: Girardi</small> | Ammu-Nation, efter upplåsning | En källa |
+| **Girardi Verro**<br><small>Tillverkare: Girardi</small> | Ammu-Nation, efter upplåsning | En källa |
+| **Girardi Super400**<br><small>Tillverkare: Girardi</small> | Ammu-Nation | En källa |
+| **Kozlov KVGA-12**<br><small>Tillverkare: Kozlov</small> | Endast utökad Ammu-Nation | En källa |
+| **Goodwin Comshot 12**<br><small>Tillverkare: Goodwin</small> | Endast utökad Ammu-Nation | En källa |
 
 ## Källor
 

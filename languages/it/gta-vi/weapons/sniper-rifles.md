@@ -13,13 +13,13 @@ generated: true
 
 # Fucili di precisione
 
-| Arma | Produttore | Dove ottenerla | Affidabilità |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | Una sola fonte |
-| **Shrewsbury SM-69** | Shrewsbury | Solo Ammu-Nation ampliato <small>or HUNT (after unlock)</small> | Una sola fonte |
-| **Shrewsbury SMS-01** | Shrewsbury | Ricompensa di un’attività o di una serie di missioni <small>(ninth hunting quest)</small> | Una sola fonte |
-| **Fairview FF-SR** | Fairview | Solo Ammu-Nation ampliato | Una sola fonte |
-| **Fairview FF-50** | Fairview | Solo Ammu-Nation ampliato | Una sola fonte |
+| Arma | Dove ottenerla | Affidabilità |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Produttore: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Una sola fonte |
+| **Shrewsbury SM-69**<br><small>Produttore: Shrewsbury</small> | Solo Ammu-Nation ampliato <small>or HUNT (after unlock)</small> | Una sola fonte |
+| **Shrewsbury SMS-01**<br><small>Produttore: Shrewsbury</small> | Ricompensa di un’attività o di una serie di missioni <small>(ninth hunting quest)</small> | Una sola fonte |
+| **Fairview FF-SR**<br><small>Produttore: Fairview</small> | Solo Ammu-Nation ampliato | Una sola fonte |
+| **Fairview FF-50**<br><small>Produttore: Fairview</small> | Solo Ammu-Nation ampliato | Una sola fonte |
 
 ## Fonti
 

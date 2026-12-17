@@ -13,10 +13,10 @@ generated: true
 
 # Géppuskák
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **ADB M350** | ADB | Csak a bővített Ammu-Nation | Egy forrás |
-| **Goodwin LMG 6** | Goodwin | Csak a bővített Ammu-Nation | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **ADB M350**<br><small>Gyártó: ADB</small> | Csak a bővített Ammu-Nation | Egy forrás |
+| **Goodwin LMG 6**<br><small>Gyártó: Goodwin</small> | Csak a bővített Ammu-Nation | Egy forrás |
 
 ## Források
 

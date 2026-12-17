@@ -13,10 +13,10 @@ generated: true
 
 # Karabiny maszynowe
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **ADB M350** | ADB | Tylko rozszerzony Ammu-Nation | Jedno źródło |
-| **Goodwin LMG 6** | Goodwin | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **ADB M350**<br><small>Producent: ADB</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| **Goodwin LMG 6**<br><small>Producent: Goodwin</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
 
 ## Źródła
 

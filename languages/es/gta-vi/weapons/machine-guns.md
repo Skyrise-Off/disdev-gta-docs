@@ -13,10 +13,10 @@ generated: true
 
 # Ametralladoras
 
-| Arma | Fabricante | Dónde conseguirla | Fiabilidad |
-|---|---|---|---|
-| **ADB M350** | ADB | Solo Ammu-Nation ampliada | Una sola fuente |
-| **Goodwin LMG 6** | Goodwin | Solo Ammu-Nation ampliada | Una sola fuente |
+| Arma | Dónde conseguirla | Fiabilidad |
+|---|---|---|
+| **ADB M350**<br><small>Fabricante: ADB</small> | Solo Ammu-Nation ampliada | Una sola fuente |
+| **Goodwin LMG 6**<br><small>Fabricante: Goodwin</small> | Solo Ammu-Nation ampliada | Una sola fuente |
 
 ## Fuentes
 

@@ -13,16 +13,16 @@ generated: true
 
 # Pistoale mitralieră
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | O singură sursă |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | O singură sursă |
-| **BZI Vatra** | BZI | Ammu-Nation | O singură sursă |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | O singură sursă |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | O singură sursă |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | O singură sursă |
-| **Vom Feuer VF5C** | Vom Feuer | Doar Ammu-Nation extins | O singură sursă |
-| **ADB PD-90** | ADB | Doar Ammu-Nation extins | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **Wortham W-10**<br><small>Producător: Wortham</small> | Ammu-Nation | O singură sursă |
+| **Zhang Wu Type 9**<br><small>Producător: Zhang Wu</small> | Ammu-Nation | O singură sursă |
+| **BZI Vatra**<br><small>Producător: BZI</small> | Ammu-Nation | O singură sursă |
+| **Deever Tech DSG**<br><small>Producător: Deever Tech</small> | Ammu-Nation | O singură sursă |
+| **Schlamm DW-9**<br><small>Producător: Schlamm</small> | Ammu-Nation | O singură sursă |
+| **Vom Feuer VF5**<br><small>Producător: Vom Feuer</small> | Ammu-Nation | O singură sursă |
+| **Vom Feuer VF5C**<br><small>Producător: Vom Feuer</small> | Doar Ammu-Nation extins | O singură sursă |
+| **ADB PD-90**<br><small>Producător: ADB</small> | Doar Ammu-Nation extins | O singură sursă |
 
 ## Surse
 

@@ -13,16 +13,16 @@ generated: true
 
 # Pistolen
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | Eine Quelle |
-| **Girardi ES9** | Girardi | Ammu-Nation | Eine Quelle |
-| **Klose K17** | Klose | Ammu-Nation | Eine Quelle |
-| **Duke 1922** | Duke | Ammu-Nation | Eine Quelle |
-| **Girardi ES18** | Girardi | Nur erweiterte Ammu-Nation | Eine Quelle |
-| **Klose K17 MCD** | Klose | Nur erweiterte Ammu-Nation | Eine Quelle |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | Eine Quelle |
-| **Fairview Kalinga .50** | Fairview | Nur erweiterte Ammu-Nation | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Hersteller: Scorpio</small> | Ammu-Nation | Eine Quelle |
+| **Girardi ES9**<br><small>Hersteller: Girardi</small> | Ammu-Nation | Eine Quelle |
+| **Klose K17**<br><small>Hersteller: Klose</small> | Ammu-Nation | Eine Quelle |
+| **Duke 1922**<br><small>Hersteller: Duke</small> | Ammu-Nation | Eine Quelle |
+| **Girardi ES18**<br><small>Hersteller: Girardi</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
+| **Klose K17 MCD**<br><small>Hersteller: Klose</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
+| **Schlamm DRX**<br><small>Hersteller: Schlamm</small> | Ammu-Nation | Eine Quelle |
+| **Fairview Kalinga .50**<br><small>Hersteller: Fairview</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
 
 ## Quellen
 

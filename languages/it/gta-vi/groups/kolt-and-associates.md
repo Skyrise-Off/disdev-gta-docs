@@ -31,6 +31,6 @@ Family-run crime group based in Port Gellhorn that deals in painkillers cut with
 - <a href="https://gta.wiki/w/Kolt_%26_Associates" target="_blank" rel="noopener">GTA Wiki: Kolt &amp; Associates</a>
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (5 operations, same five sites)</a>
 
-Consultato il 2026-12-16.
+Consultato il 2026-12-17.
 
 <small>Le descrizioni tecniche sono in inglese.</small>

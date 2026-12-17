@@ -12,10 +12,10 @@ generated: true
 
 # Machine guns
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **ADB M350** | ADB | Expanded Ammu-Nation only | One source |
-| **Goodwin LMG 6** | Goodwin | Expanded Ammu-Nation only | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **ADB M350**<br><small>Maker: ADB</small> | Expanded Ammu-Nation only | One source |
+| **Goodwin LMG 6**<br><small>Maker: Goodwin</small> | Expanded Ammu-Nation only | One source |
 
 ## Sources
 

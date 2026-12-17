@@ -25,6 +25,6 @@ nav_url: "/pt-br/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Shooting_Ranges_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki: Shooting Ranges in GTA VI</a>
 
-Consultado em 2026-12-16.
+Consultado em 2026-12-17.
 
 <small>As descrições técnicas estão em inglês.</small>

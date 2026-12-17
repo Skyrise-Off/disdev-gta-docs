@@ -46,7 +46,7 @@ module.exports = function buildGroups(lang, s) {
   const GT = O.titles, ST = X.titles;
   const vehGrid = (list, b, dirs) => vgrid(list.map(v => {
     const html = vehicleCard(bySpawn[v.s], t, L, { brands: `${b}vehicles/brands/`, catalogue: `${b}vehicles/catalogue/`, groups: dirs }, { nameHref: `${b}vehicles/catalogue/${CLASS_SLUG[bySpawn[v.s].class]}.html#${v.s}` });
-    return v.note ? html.replace(/<\/dl>/, `${row(X.l.note, esc(v.note), v.note)}</dl>`) : html;
+    return v.note ? html.replace(/<\/dl>/, `<div class="vnote"><dt>${X.l.note}</dt><dd><span class="vval">${esc(v.note)}</span></dd></div></dl>`) : html;
   }));
 
   // ---------- section page and the three categories ----------
@@ -278,7 +278,7 @@ module.exports.buildViGroups = function buildViGroups(lang, s, TITLE) {
   const { t } = s;
   const O = ORGS[lang] || ORGS.en, X = SUB[lang] || SUB.en;
   const note = lang === 'en' ? '' : `\n\n<small>${esc((FX[lang] || FX.en).englishNote)}</small>`;
-  const consulted = sourcesLine(t, '2026-12-16');
+  const consulted = sourcesLine(t, '2026-12-17');
   const L2 = O.titles.groups;
   const link2 = (url, label) => `<a href="${url}" target="_blank" rel="noopener">${esc(label)}</a>`;
   const entryCard = (it, glyph) => vcard({ id: it.id, media: glyphPicture(glyph, t.words.noImage), body: `${cardName(it.name, `${it.id}.html`)}<p class="vdesc">${esc(it.text.split('. ')[0])}.</p><dl class="vfields">${[

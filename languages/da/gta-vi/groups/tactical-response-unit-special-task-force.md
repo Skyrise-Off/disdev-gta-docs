@@ -25,6 +25,6 @@ Federal armed-response unit under NOOSE. In this game it is called Special Task 
 
 - <a href="https://gta.wiki/w/Tactical_Response_Unit" target="_blank" rel="noopener">GTA Wiki: Tactical Response Unit</a>
 
-Set den 2026-12-16.
+Set den 2026-12-17.
 
 <small>Tekniske beskrivelser er på engelsk.</small>

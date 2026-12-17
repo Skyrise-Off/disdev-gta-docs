@@ -13,9 +13,9 @@ generated: true
 
 # Kleinwildgewehre
 
-| Waffe | Hersteller | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Belohnung einer Aktivität oder Questreihe <small>(hunting questline as Jason) or HUNT</small> | Eine Quelle |
+| Waffe | Bezugsquelle | Zuverlässigkeit |
+|---|---|---|
+| **Wortham W-22**<br><small>Hersteller: Wortham</small> | Belohnung einer Aktivität oder Questreihe <small>(hunting questline as Jason) or HUNT</small> | Eine Quelle |
 
 ## Quellen
 

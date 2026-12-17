@@ -13,9 +13,9 @@ generated: true
 
 # Kleinwildgeweren
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Beloning van een activiteit of questreeks <small>(hunting questline as Jason) or HUNT</small> | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Wortham W-22**<br><small>Fabrikant: Wortham</small> | Beloning van een activiteit of questreeks <small>(hunting questline as Jason) or HUNT</small> | Eén bron |
 
 ## Bronnen
 

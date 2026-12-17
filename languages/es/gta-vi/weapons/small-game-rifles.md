@@ -13,9 +13,9 @@ generated: true
 
 # Rifles de caza menor
 
-| Arma | Fabricante | Dónde conseguirla | Fiabilidad |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Recompensa de una actividad o una misión <small>(hunting questline as Jason) or HUNT</small> | Una sola fuente |
+| Arma | Dónde conseguirla | Fiabilidad |
+|---|---|---|
+| **Wortham W-22**<br><small>Fabricante: Wortham</small> | Recompensa de una actividad o una misión <small>(hunting questline as Jason) or HUNT</small> | Una sola fuente |
 
 ## Fuentes
 

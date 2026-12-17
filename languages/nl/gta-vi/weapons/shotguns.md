@@ -13,19 +13,19 @@ generated: true
 
 # Jachtgeweren
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | Eén bron |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | Eén bron |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | Eén bron |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | Eén bron |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | Eén bron |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, na een ontgrendeling | Eén bron |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, na een ontgrendeling | Eén bron |
-| **Girardi Verro** | Girardi | Ammu-Nation, na een ontgrendeling | Eén bron |
-| **Girardi Super400** | Girardi | Ammu-Nation | Eén bron |
-| **Kozlov KVGA-12** | Kozlov | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **Goodwin Comshot 12** | Goodwin | Alleen uitgebreide Ammu-Nation | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Fabrikant: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Eén bron |
+| **Fortune &amp; Son Gorse 425**<br><small>Fabrikant: Fortune &amp; Son</small> | Ammu-Nation | Eén bron |
+| **Shrewsbury Drifter**<br><small>Fabrikant: Shrewsbury</small> | Ammu-Nation | Eén bron |
+| **Shrewsbury Hobo**<br><small>Fabrikant: Shrewsbury</small> | Ammu-Nation | Eén bron |
+| **Mason &amp; Keen Longshot**<br><small>Fabrikant: Mason &amp; Keen</small> | Ammu-Nation | Eén bron |
+| **Mason &amp; Keen Shortstraw**<br><small>Fabrikant: Mason &amp; Keen</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
+| **Girardi AZ1200**<br><small>Fabrikant: Girardi</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
+| **Girardi Verro**<br><small>Fabrikant: Girardi</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
+| **Girardi Super400**<br><small>Fabrikant: Girardi</small> | Ammu-Nation | Eén bron |
+| **Kozlov KVGA-12**<br><small>Fabrikant: Kozlov</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
+| **Goodwin Comshot 12**<br><small>Fabrikant: Goodwin</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
 
 ## Bronnen
 

@@ -13,12 +13,12 @@ generated: true
 
 # Fuzis táticos
 
-| Arma | Fabricante | Onde obter | Confiabilidade |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | Uma só fonte |
-| **Wortham W-14** | Wortham | Ammu-Nation | Uma só fonte |
-| **Hillinger M306** | Hillinger | Só Ammu-Nation ampliada <small>or HUNT (after unlock)</small> | Uma só fonte |
-| **Hillinger M306 TMR** | Hillinger | Recompensa de uma atividade ou missão <small>(gold medals at the shooting range)</small> | Uma só fonte |
+| Arma | Onde obter | Confiabilidade |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Fabricante: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Uma só fonte |
+| **Wortham W-14**<br><small>Fabricante: Wortham</small> | Ammu-Nation | Uma só fonte |
+| **Hillinger M306**<br><small>Fabricante: Hillinger</small> | Só Ammu-Nation ampliada <small>or HUNT (after unlock)</small> | Uma só fonte |
+| **Hillinger M306 TMR**<br><small>Fabricante: Hillinger</small> | Recompensa de uma atividade ou missão <small>(gold medals at the shooting range)</small> | Uma só fonte |
 
 ## Fontes
 

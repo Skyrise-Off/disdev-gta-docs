@@ -13,10 +13,10 @@ generated: true
 
 # Makineli tüfekler
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **ADB M350** | ADB | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Goodwin LMG 6** | Goodwin | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **ADB M350**<br><small>Üretici: ADB</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| **Goodwin LMG 6**<br><small>Üretici: Goodwin</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
 
 ## Kaynaklar
 

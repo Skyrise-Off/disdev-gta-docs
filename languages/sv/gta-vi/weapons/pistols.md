@@ -13,16 +13,16 @@ generated: true
 
 # Pistoler
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | En källa |
-| **Girardi ES9** | Girardi | Ammu-Nation | En källa |
-| **Klose K17** | Klose | Ammu-Nation | En källa |
-| **Duke 1922** | Duke | Ammu-Nation | En källa |
-| **Girardi ES18** | Girardi | Endast utökad Ammu-Nation | En källa |
-| **Klose K17 MCD** | Klose | Endast utökad Ammu-Nation | En källa |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | En källa |
-| **Fairview Kalinga .50** | Fairview | Endast utökad Ammu-Nation | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Tillverkare: Scorpio</small> | Ammu-Nation | En källa |
+| **Girardi ES9**<br><small>Tillverkare: Girardi</small> | Ammu-Nation | En källa |
+| **Klose K17**<br><small>Tillverkare: Klose</small> | Ammu-Nation | En källa |
+| **Duke 1922**<br><small>Tillverkare: Duke</small> | Ammu-Nation | En källa |
+| **Girardi ES18**<br><small>Tillverkare: Girardi</small> | Endast utökad Ammu-Nation | En källa |
+| **Klose K17 MCD**<br><small>Tillverkare: Klose</small> | Endast utökad Ammu-Nation | En källa |
+| **Schlamm DRX**<br><small>Tillverkare: Schlamm</small> | Ammu-Nation | En källa |
+| **Fairview Kalinga .50**<br><small>Tillverkare: Fairview</small> | Endast utökad Ammu-Nation | En källa |
 
 ## Källor
 

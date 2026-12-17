@@ -13,13 +13,13 @@ generated: true
 
 # Rifles de francotirador
 
-| Arma | Fabricante | Dónde conseguirla | Fiabilidad |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | Una sola fuente |
-| **Shrewsbury SM-69** | Shrewsbury | Solo Ammu-Nation ampliada <small>or HUNT (after unlock)</small> | Una sola fuente |
-| **Shrewsbury SMS-01** | Shrewsbury | Recompensa de una actividad o una misión <small>(ninth hunting quest)</small> | Una sola fuente |
-| **Fairview FF-SR** | Fairview | Solo Ammu-Nation ampliada | Una sola fuente |
-| **Fairview FF-50** | Fairview | Solo Ammu-Nation ampliada | Una sola fuente |
+| Arma | Dónde conseguirla | Fiabilidad |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Fabricante: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Una sola fuente |
+| **Shrewsbury SM-69**<br><small>Fabricante: Shrewsbury</small> | Solo Ammu-Nation ampliada <small>or HUNT (after unlock)</small> | Una sola fuente |
+| **Shrewsbury SMS-01**<br><small>Fabricante: Shrewsbury</small> | Recompensa de una actividad o una misión <small>(ninth hunting quest)</small> | Una sola fuente |
+| **Fairview FF-SR**<br><small>Fabricante: Fairview</small> | Solo Ammu-Nation ampliada | Una sola fuente |
+| **Fairview FF-50**<br><small>Fabricante: Fairview</small> | Solo Ammu-Nation ampliada | Una sola fuente |
 
 ## Fuentes
 

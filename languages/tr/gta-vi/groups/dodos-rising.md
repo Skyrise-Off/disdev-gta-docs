@@ -25,6 +25,6 @@ Animal-rights activist group (a parody) south of Vice City International Airport
 
 - <a href="https://gta.wiki/w/Dodos_Rising" target="_blank" rel="noopener">GTA Wiki: Dodos Rising</a>
 
-Erişim tarihi: 2026-12-16.
+Erişim tarihi: 2026-12-17.
 
 <small>Teknik açıklamalar İngilizcedir.</small>

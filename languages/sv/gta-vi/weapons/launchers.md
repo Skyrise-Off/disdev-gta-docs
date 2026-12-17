@@ -13,11 +13,11 @@ generated: true
 
 # Raketgevär
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Endast utökad Ammu-Nation | En källa |
-| **Deever Tech GLR40** | Deever Tech | Endast utökad Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | En källa |
-| **Hauners H-AT** | Hauners | Endast utökad Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Tillverkare: Hillinger</small> | Endast utökad Ammu-Nation | En källa |
+| **Deever Tech GLR40**<br><small>Tillverkare: Deever Tech</small> | Endast utökad Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | En källa |
+| **Hauners H-AT**<br><small>Tillverkare: Hauners</small> | Endast utökad Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | En källa |
 
 ## Källor
 

@@ -13,19 +13,19 @@ generated: true
 
 # Pompalı tüfekler
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | Tek kaynak |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | Tek kaynak |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | Tek kaynak |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | Tek kaynak |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | Tek kaynak |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
-| **Girardi Verro** | Girardi | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
-| **Girardi Super400** | Girardi | Ammu-Nation | Tek kaynak |
-| **Kozlov KVGA-12** | Kozlov | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Goodwin Comshot 12** | Goodwin | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Üretici: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Tek kaynak |
+| **Fortune &amp; Son Gorse 425**<br><small>Üretici: Fortune &amp; Son</small> | Ammu-Nation | Tek kaynak |
+| **Shrewsbury Drifter**<br><small>Üretici: Shrewsbury</small> | Ammu-Nation | Tek kaynak |
+| **Shrewsbury Hobo**<br><small>Üretici: Shrewsbury</small> | Ammu-Nation | Tek kaynak |
+| **Mason &amp; Keen Longshot**<br><small>Üretici: Mason &amp; Keen</small> | Ammu-Nation | Tek kaynak |
+| **Mason &amp; Keen Shortstraw**<br><small>Üretici: Mason &amp; Keen</small> | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
+| **Girardi AZ1200**<br><small>Üretici: Girardi</small> | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
+| **Girardi Verro**<br><small>Üretici: Girardi</small> | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
+| **Girardi Super400**<br><small>Üretici: Girardi</small> | Ammu-Nation | Tek kaynak |
+| **Kozlov KVGA-12**<br><small>Üretici: Kozlov</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| **Goodwin Comshot 12**<br><small>Üretici: Goodwin</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
 
 ## Kaynaklar
 

@@ -26,6 +26,6 @@ After the Veteran Hunted mission Jason hunts and sells carcasses to Bret Vogel's
 
 - <a href="https://gta.wiki/w/Killtelligence_Provisions" target="_blank" rel="noopener">GTA Wiki: Killtelligence Provisions</a>
 
-Abgerufen am 2026-12-16.
+Abgerufen am 2026-12-17.
 
 <small>Technische Beschreibungen sind auf Englisch.</small>

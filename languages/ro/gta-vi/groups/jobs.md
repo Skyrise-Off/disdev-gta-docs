@@ -40,4 +40,4 @@ Activities, side hustles and ways of earning money.
 <div class="vcard" id="challenges"><span class="vpic vnopic vnopic--glyph" role="img" aria-label="Fără imagine" title="Fără imagine">{% include icon.html name="tool" %}</span><div class="vbody"><a class="vname" href="challenges.html" title="Challenges">Challenges</a><p class="vdesc">80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle..</p><dl class="vfields"><div><dt>Tipul sursei</dt><dd title="Activity meta"><span class="vval">Activity meta</span></dd></div><div><dt>Loc</dt><dd title="statewide"><span class="vval">statewide</span></dd></div></dl></div></div>
 </div>
 
-Consultat la 2026-12-16.
+Consultat la 2026-12-17.

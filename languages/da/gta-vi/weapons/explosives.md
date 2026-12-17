@@ -13,12 +13,12 @@ generated: true
 
 # Sprængstoffer
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Én kilde |
-| **Frag Grenade** |  | Ammu-Nation | Én kilde |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Én kilde |
-| **Sticky Bomb** |  | Ammu-Nation | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Én kilde |
+| **Frag Grenade** | Ammu-Nation | Én kilde |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Én kilde |
+| **Sticky Bomb** | Ammu-Nation | Én kilde |
 
 ## Kilder
 

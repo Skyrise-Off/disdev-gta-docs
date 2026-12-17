@@ -13,14 +13,14 @@ generated: true
 
 # Automatrifler
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, efter oplåsning | Én kilde |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | Én kilde |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | Én kilde |
-| **Hillinger Heathen** | Hillinger | Kun udvidet Ammu-Nation | Én kilde |
-| **ADB FRA** | ADB | Ammu-Nation, efter oplåsning | Én kilde |
-| **Vom Feuer VF-G1** | Vom Feuer | Kun udvidet Ammu-Nation | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Producent: Kozlov</small> | Ammu-Nation, efter oplåsning | Én kilde |
+| **Duke 556**<br><small>Producent: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Én kilde |
+| **Kozlov Hind**<br><small>Producent: Kozlov</small> | Ammu-Nation | Én kilde |
+| **Hillinger Heathen**<br><small>Producent: Hillinger</small> | Kun udvidet Ammu-Nation | Én kilde |
+| **ADB FRA**<br><small>Producent: ADB</small> | Ammu-Nation, efter oplåsning | Én kilde |
+| **Vom Feuer VF-G1**<br><small>Producent: Vom Feuer</small> | Kun udvidet Ammu-Nation | Én kilde |
 
 ## Kilder
 

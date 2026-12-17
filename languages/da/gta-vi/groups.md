@@ -42,4 +42,4 @@ Facts about the gangs, services and jobs of GTA VI, each with its source and a c
 
 <small>Tekniske beskrivelser er på engelsk.</small>
 
-Set den 2026-12-16.
+Set den 2026-12-17.

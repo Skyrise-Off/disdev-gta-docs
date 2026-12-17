@@ -12,16 +12,16 @@ generated: true
 
 # Submachine guns
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | One source |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | One source |
-| **BZI Vatra** | BZI | Ammu-Nation | One source |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | One source |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | One source |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | One source |
-| **Vom Feuer VF5C** | Vom Feuer | Expanded Ammu-Nation only | One source |
-| **ADB PD-90** | ADB | Expanded Ammu-Nation only | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Wortham W-10**<br><small>Maker: Wortham</small> | Ammu-Nation | One source |
+| **Zhang Wu Type 9**<br><small>Maker: Zhang Wu</small> | Ammu-Nation | One source |
+| **BZI Vatra**<br><small>Maker: BZI</small> | Ammu-Nation | One source |
+| **Deever Tech DSG**<br><small>Maker: Deever Tech</small> | Ammu-Nation | One source |
+| **Schlamm DW-9**<br><small>Maker: Schlamm</small> | Ammu-Nation | One source |
+| **Vom Feuer VF5**<br><small>Maker: Vom Feuer</small> | Ammu-Nation | One source |
+| **Vom Feuer VF5C**<br><small>Maker: Vom Feuer</small> | Expanded Ammu-Nation only | One source |
+| **ADB PD-90**<br><small>Maker: ADB</small> | Expanded Ammu-Nation only | One source |
 
 ## Sources
 

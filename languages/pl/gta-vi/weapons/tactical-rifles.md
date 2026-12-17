@@ -13,12 +13,12 @@ generated: true
 
 # Karabiny taktyczne
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | Jedno źródło |
-| **Wortham W-14** | Wortham | Ammu-Nation | Jedno źródło |
-| **Hillinger M306** | Hillinger | Tylko rozszerzony Ammu-Nation <small>or HUNT (after unlock)</small> | Jedno źródło |
-| **Hillinger M306 TMR** | Hillinger | Nagroda za aktywność lub zadanie <small>(gold medals at the shooting range)</small> | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Producent: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Jedno źródło |
+| **Wortham W-14**<br><small>Producent: Wortham</small> | Ammu-Nation | Jedno źródło |
+| **Hillinger M306**<br><small>Producent: Hillinger</small> | Tylko rozszerzony Ammu-Nation <small>or HUNT (after unlock)</small> | Jedno źródło |
+| **Hillinger M306 TMR**<br><small>Producent: Hillinger</small> | Nagroda za aktywność lub zadanie <small>(gold medals at the shooting range)</small> | Jedno źródło |
 
 ## Źródła
 

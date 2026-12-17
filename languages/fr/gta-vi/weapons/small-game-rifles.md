@@ -13,9 +13,9 @@ generated: true
 
 # Carabines de petit gibier
 
-| Arme | Fabricant | Où l’obtenir | Fiabilité |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Récompense d’une activité ou d’une quête <small>(hunting questline as Jason) or HUNT</small> | Une seule source |
+| Arme | Où l’obtenir | Fiabilité |
+|---|---|---|
+| **Wortham W-22**<br><small>Fabricant: Wortham</small> | Récompense d’une activité ou d’une quête <small>(hunting questline as Jason) or HUNT</small> | Une seule source |
 
 ## Sources
 

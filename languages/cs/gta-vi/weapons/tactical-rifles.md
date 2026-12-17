@@ -13,12 +13,12 @@ generated: true
 
 # Taktické pušky
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | Jeden zdroj |
-| **Wortham W-14** | Wortham | Ammu-Nation | Jeden zdroj |
-| **Hillinger M306** | Hillinger | Jen rozšířená Ammu-Nation <small>or HUNT (after unlock)</small> | Jeden zdroj |
-| **Hillinger M306 TMR** | Hillinger | Odměna za aktivitu nebo úkol <small>(gold medals at the shooting range)</small> | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Výrobce: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Jeden zdroj |
+| **Wortham W-14**<br><small>Výrobce: Wortham</small> | Ammu-Nation | Jeden zdroj |
+| **Hillinger M306**<br><small>Výrobce: Hillinger</small> | Jen rozšířená Ammu-Nation <small>or HUNT (after unlock)</small> | Jeden zdroj |
+| **Hillinger M306 TMR**<br><small>Výrobce: Hillinger</small> | Odměna za aktivitu nebo úkol <small>(gold medals at the shooting range)</small> | Jeden zdroj |
 
 ## Zdroje
 

@@ -27,6 +27,6 @@ Young Southside Vice City crew known for viral videos and reckless violence. Its
 - <a href="https://gta.wiki/w/PTT_Youngin$" target="_blank" rel="noopener">GTA Wiki: PTT Youngin$</a>
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (Southside, 2 operations)</a>
 
-Megtekintve: 2026-12-16.
+Megtekintve: 2026-12-17.
 
 <small>A műszaki leírások angol nyelvűek.</small>

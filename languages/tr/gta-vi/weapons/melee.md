@@ -13,17 +13,17 @@ generated: true
 
 # Yakın dövüş silahları
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Baseball Bat** |  | Dünyada bulunur <small>(beachfront deck, Key Lento)</small> | Tek kaynak |
-| **Brass Knuckles** |  | Ammu-Nation | Tek kaynak |
-| **Hammer** |  | Dünyada bulunur <small>(tool storage areas)</small> | Tek kaynak |
-| **Golf Club** |  | Dünyada bulunur <small>(under a porch, Key Lento)</small> | Tek kaynak |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | Tek kaynak |
-| **Heavy-Duty Blade** |  | Kaynak belirtmiyor | Tek kaynak |
-| **Wrench** |  | Dünyada bulunur <small>(Key Lento)</small> | Tek kaynak |
-| **Pool Cue** |  | Kaynak belirtmiyor | Tek kaynak |
-| **Switchblade** |  | Ammu-Nation | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Baseball Bat** | Dünyada bulunur <small>(beachfront deck, Key Lento)</small> | Tek kaynak |
+| **Brass Knuckles** | Ammu-Nation | Tek kaynak |
+| **Hammer** | Dünyada bulunur <small>(tool storage areas)</small> | Tek kaynak |
+| **Golf Club** | Dünyada bulunur <small>(under a porch, Key Lento)</small> | Tek kaynak |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Tek kaynak |
+| **Heavy-Duty Blade** | Kaynak belirtmiyor | Tek kaynak |
+| **Wrench** | Dünyada bulunur <small>(Key Lento)</small> | Tek kaynak |
+| **Pool Cue** | Kaynak belirtmiyor | Tek kaynak |
+| **Switchblade** | Ammu-Nation | Tek kaynak |
 
 ## Kaynaklar
 

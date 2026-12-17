@@ -12,17 +12,17 @@ generated: true
 
 # Melee weapons
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Baseball Bat** |  | Found in the world <small>(beachfront deck, Key Lento)</small> | One source |
-| **Brass Knuckles** |  | Ammu-Nation | One source |
-| **Hammer** |  | Found in the world <small>(tool storage areas)</small> | One source |
-| **Golf Club** |  | Found in the world <small>(under a porch, Key Lento)</small> | One source |
-| **Knife** |  | Ammu-Nation <small>(types vary) or exploration</small> | One source |
-| **Heavy-Duty Blade** |  | Not stated by the source | One source |
-| **Wrench** |  | Found in the world <small>(Key Lento)</small> | One source |
-| **Pool Cue** |  | Not stated by the source | One source |
-| **Switchblade** |  | Ammu-Nation | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Baseball Bat** | Found in the world <small>(beachfront deck, Key Lento)</small> | One source |
+| **Brass Knuckles** | Ammu-Nation | One source |
+| **Hammer** | Found in the world <small>(tool storage areas)</small> | One source |
+| **Golf Club** | Found in the world <small>(under a porch, Key Lento)</small> | One source |
+| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | One source |
+| **Heavy-Duty Blade** | Not stated by the source | One source |
+| **Wrench** | Found in the world <small>(Key Lento)</small> | One source |
+| **Pool Cue** | Not stated by the source | One source |
+| **Switchblade** | Ammu-Nation | One source |
 
 ## Sources
 

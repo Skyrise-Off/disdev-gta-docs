@@ -12,14 +12,14 @@ generated: true
 
 # Assault rifles
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, after an unlock | One source |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | One source |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | One source |
-| **Hillinger Heathen** | Hillinger | Expanded Ammu-Nation only | One source |
-| **ADB FRA** | ADB | Ammu-Nation, after an unlock | One source |
-| **Vom Feuer VF-G1** | Vom Feuer | Expanded Ammu-Nation only | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Maker: Kozlov</small> | Ammu-Nation, after an unlock | One source |
+| **Duke 556**<br><small>Maker: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | One source |
+| **Kozlov Hind**<br><small>Maker: Kozlov</small> | Ammu-Nation | One source |
+| **Hillinger Heathen**<br><small>Maker: Hillinger</small> | Expanded Ammu-Nation only | One source |
+| **ADB FRA**<br><small>Maker: ADB</small> | Ammu-Nation, after an unlock | One source |
+| **Vom Feuer VF-G1**<br><small>Maker: Vom Feuer</small> | Expanded Ammu-Nation only | One source |
 
 ## Sources
 

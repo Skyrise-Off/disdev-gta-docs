@@ -1,34 +1,39 @@
 {
  "sources": {
-  "kg": {
-   "label": "KeenGamer, GTA 6 all weapons list and how to get them (published 27 Nov 2026)",
-   "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
-   "date": "2026-11-27"
+  "m-kg": {
+   "label": "KeenGamer, GTA 6 walkthrough: all chapters and story missions in order (by-line date 19 Nov 2026)",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "date": "2026-11-19"
   },
-  "rd": {
+  "m-rd": {
    "label": "Dork, GTA 6 walkthrough (page undated; file metadata points to Nov 2026; flags disputed placements itself)",
    "url": "https://readdork.com/gaming/gta-6-walkthrough",
    "date": "2026-11"
   },
-  "companion": {
+  "m-companion": {
    "label": "shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7",
    "url": "https://github.com/shipmindlabs/gta6-companion",
    "date": "2026-11-22"
   },
-  "gl": {
+  "w-kg": {
+   "label": "KeenGamer, GTA 6 all weapons list and how to get them (published 27 Nov 2026)",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+   "date": "2026-11-27"
+  },
+  "w-gl": {
    "label": "GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)",
    "url": "https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks",
    "date": "2026-11-21"
   }
  },
  "missionSources": [
-  "kg",
-  "rd",
-  "companion"
+  "m-kg",
+  "m-rd",
+  "m-companion"
  ],
  "weaponSources": [
-  "kg",
-  "gl"
+  "w-kg",
+  "w-gl"
  ],
  "missionsIntro": "The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come mostly from one detailed guide, so their confidence is lower. Summaries are our own words and are folded because they reveal the story.",
  "weaponsIntro": "The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our sources, so none are listed. Prices are not copied.",

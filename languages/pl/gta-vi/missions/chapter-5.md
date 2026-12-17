@@ -17,26 +17,23 @@ Vice City.
 
 <small>Opisy techniczne są po angielsku.</small>
 
-| # | Misja | Postać | Zleca | Miejsce | Wiarygodność |
-|---|---|---|---|---|---|
-| 1 | **Bird in the Hand** | both | Giorgio Gallo | Penthouse, coast guard HQ, Mile Zero | Potwierdzone przez kilka źródeł |
-| | <details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Steal a helicopter for the next operation.</details> | | | | |
-| 2 | **Taking Liberties** | both | Giorgio Gallo | Gallo's spa | Potwierdzone przez kilka źródeł |
-| | <details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Preparation for the next plan.</details> | | | | |
-| 3 | **VC Baby** | unknown | Mattia | Gallo's penthouse | Potwierdzone przez kilka źródeł |
-| | <details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>A request for help from friends.</details> | | | | |
-| 4 | **Doggie Bag** | Lucia | Vinny | Cruise ship, coast guard | Potwierdzone przez kilka źródeł |
-| | <details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Steal a drug-sniffing dog and locate contraband.</details> | | | | |
-| 5 | **Operation Savage Glory** | both |  | Rival shipment, coast guard HQ | Potwierdzone przez kilka źródeł |
-| | <details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Recover a seized shipment.</details> | | | | |
-| 6 | **Protective Custody** | both | Abe |  | Potwierdzone przez kilka źródeł |
-| | <details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Final run of assignments before the ending.</details> | | | | |
-| 7 | **The End of the Road** | both |  | Gallo's penthouse | Potwierdzone przez kilka źródeł |
-| | <details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Final story mission; the ending depends on the relationship between the two protagonists (single-source claim).</details> | | | | |
+<section class="dd-mission"><p><strong>1. Bird in the Hand</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Penthouse, coast guard HQ, Mile Zero</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Steal a helicopter for the next operation.</details></section>
+
+<section class="dd-mission"><p><strong>2. Taking Liberties</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Gallo's spa</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Preparation for the next plan.</details></section>
+
+<section class="dd-mission"><p><strong>3. VC Baby</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">unknown</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Mattia</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Gallo's penthouse</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>A request for help from friends.</details></section>
+
+<section class="dd-mission"><p><strong>4. Doggie Bag</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Vinny</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Cruise ship, coast guard</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Steal a drug-sniffing dog and locate contraband.</details></section>
+
+<section class="dd-mission"><p><strong>5. Operation Savage Glory</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Rival shipment, coast guard HQ</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Recover a seized shipment.</details></section>
+
+<section class="dd-mission"><p><strong>6. Protective Custody</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Abe</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Final run of assignments before the ending.</details></section>
+
+<section class="dd-mission"><p><strong>7. The End of the Road</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Gallo's penthouse</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Final story mission; the ending depends on the relationship between the two protagonists (single-source claim).</details></section>
 
 ## Źródła
 
-- <a href="https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/" target="_blank" rel="noopener">KeenGamer, GTA 6 all weapons list and how to get them (published 27 Nov 2026)</a>
+- <a href="https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/" target="_blank" rel="noopener">KeenGamer, GTA 6 walkthrough: all chapters and story missions in order (by-line date 19 Nov 2026)</a>
 - <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (page undated; file metadata points to Nov 2026; flags disputed placements itself)</a>
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 

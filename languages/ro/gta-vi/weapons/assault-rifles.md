@@ -13,14 +13,14 @@ generated: true
 
 # Puști de asalt
 
-| Armă | Producător | Unde se obține | Încredere |
-|---|---|---|---|
-| **Kozlov KZ-59** | Kozlov | Ammu-Nation, după deblocare | O singură sursă |
-| **Duke 556** | Duke | Ammu-Nation <small>(also a hunting store)</small> | O singură sursă |
-| **Kozlov Hind** | Kozlov | Ammu-Nation | O singură sursă |
-| **Hillinger Heathen** | Hillinger | Doar Ammu-Nation extins | O singură sursă |
-| **ADB FRA** | ADB | Ammu-Nation, după deblocare | O singură sursă |
-| **Vom Feuer VF-G1** | Vom Feuer | Doar Ammu-Nation extins | O singură sursă |
+| Armă | Unde se obține | Încredere |
+|---|---|---|
+| **Kozlov KZ-59**<br><small>Producător: Kozlov</small> | Ammu-Nation, după deblocare | O singură sursă |
+| **Duke 556**<br><small>Producător: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | O singură sursă |
+| **Kozlov Hind**<br><small>Producător: Kozlov</small> | Ammu-Nation | O singură sursă |
+| **Hillinger Heathen**<br><small>Producător: Hillinger</small> | Doar Ammu-Nation extins | O singură sursă |
+| **ADB FRA**<br><small>Producător: ADB</small> | Ammu-Nation, după deblocare | O singură sursă |
+| **Vom Feuer VF-G1**<br><small>Producător: Vom Feuer</small> | Doar Ammu-Nation extins | O singură sursă |
 
 ## Surse
 

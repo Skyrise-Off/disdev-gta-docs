@@ -25,6 +25,6 @@ Guards bank branches and moves cash across the state in white and blue armoured 
 
 - <a href="https://gta.wiki/w/Bravo_Security" target="_blank" rel="noopener">GTA Wiki: Bravo Security</a>
 
-Abgerufen am 2026-12-16.
+Abgerufen am 2026-12-17.
 
 <small>Technische Beschreibungen sind auf Englisch.</small>

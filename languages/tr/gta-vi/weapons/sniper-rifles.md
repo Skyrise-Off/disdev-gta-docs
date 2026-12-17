@@ -13,13 +13,13 @@ generated: true
 
 # Keskin nişancı tüfekleri
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Fortune &amp; Son Laird 350** | Fortune &amp; Son | Ammu-Nation <small>(also hunting stores)</small> | Tek kaynak |
-| **Shrewsbury SM-69** | Shrewsbury | Yalnızca genişletilmiş Ammu-Nation <small>or HUNT (after unlock)</small> | Tek kaynak |
-| **Shrewsbury SMS-01** | Shrewsbury | Bir etkinlik veya görev zincirinin ödülü <small>(ninth hunting quest)</small> | Tek kaynak |
-| **Fairview FF-SR** | Fairview | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Fairview FF-50** | Fairview | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Fortune &amp; Son Laird 350**<br><small>Üretici: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Tek kaynak |
+| **Shrewsbury SM-69**<br><small>Üretici: Shrewsbury</small> | Yalnızca genişletilmiş Ammu-Nation <small>or HUNT (after unlock)</small> | Tek kaynak |
+| **Shrewsbury SMS-01**<br><small>Üretici: Shrewsbury</small> | Bir etkinlik veya görev zincirinin ödülü <small>(ninth hunting quest)</small> | Tek kaynak |
+| **Fairview FF-SR**<br><small>Üretici: Fairview</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| **Fairview FF-50**<br><small>Üretici: Fairview</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
 
 ## Kaynaklar
 

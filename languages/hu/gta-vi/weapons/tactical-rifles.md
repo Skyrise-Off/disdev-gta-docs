@@ -13,12 +13,12 @@ generated: true
 
 # Taktikai puskák
 
-| Fegyver | Gyártó | Hol szerezhető be | Megbízhatóság |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | Egy forrás |
-| **Wortham W-14** | Wortham | Ammu-Nation | Egy forrás |
-| **Hillinger M306** | Hillinger | Csak a bővített Ammu-Nation <small>or HUNT (after unlock)</small> | Egy forrás |
-| **Hillinger M306 TMR** | Hillinger | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(gold medals at the shooting range)</small> | Egy forrás |
+| Fegyver | Hol szerezhető be | Megbízhatóság |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Gyártó: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Egy forrás |
+| **Wortham W-14**<br><small>Gyártó: Wortham</small> | Ammu-Nation | Egy forrás |
+| **Hillinger M306**<br><small>Gyártó: Hillinger</small> | Csak a bővített Ammu-Nation <small>or HUNT (after unlock)</small> | Egy forrás |
+| **Hillinger M306 TMR**<br><small>Gyártó: Hillinger</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(gold medals at the shooting range)</small> | Egy forrás |
 
 ## Források
 

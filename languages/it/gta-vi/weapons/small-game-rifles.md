@@ -13,9 +13,9 @@ generated: true
 
 # Carabine da piccola caccia
 
-| Arma | Produttore | Dove ottenerla | Affidabilità |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Ricompensa di un’attività o di una serie di missioni <small>(hunting questline as Jason) or HUNT</small> | Una sola fonte |
+| Arma | Dove ottenerla | Affidabilità |
+|---|---|---|
+| **Wortham W-22**<br><small>Produttore: Wortham</small> | Ricompensa di un’attività o di una serie di missioni <small>(hunting questline as Jason) or HUNT</small> | Una sola fonte |
 
 ## Fonti
 

@@ -31,6 +31,6 @@ Kenton Rees sends the player to dive sites for finds that he fences; also boat c
 - <a href="https://gta.wiki/w/Kenton_Rees" target="_blank" rel="noopener">GTA Wiki: Kenton Rees</a>
 - <a href="https://gta.wiki/w/Island_Dreams" target="_blank" rel="noopener">GTA Wiki: Island Dreams</a>
 
-Sprawdzono 2026-12-16.
+Sprawdzono 2026-12-17.
 
 <small>Opisy techniczne są po angielsku.</small>

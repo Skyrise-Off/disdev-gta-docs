@@ -30,4 +30,4 @@ Salvadoran street gang in Hamlet, led by Terro, known for violence, extortion an
 - <a href="https://gta.wiki/w/Marabunta_Grande" target="_blank" rel="noopener">GTA Wiki: Marabunta Grande (GTA VI section)</a>
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (M7, Hamlet, 2 operations)</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

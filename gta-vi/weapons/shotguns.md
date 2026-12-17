@@ -12,19 +12,19 @@ generated: true
 
 # Shotguns
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Fortune &amp; Son Moreland 850** | Fortune &amp; Son | Ammu-Nation <small>(discount in Gear Up)</small> | One source |
-| **Fortune &amp; Son Gorse 425** | Fortune &amp; Son | Ammu-Nation | One source |
-| **Shrewsbury Drifter** | Shrewsbury | Ammu-Nation | One source |
-| **Shrewsbury Hobo** | Shrewsbury | Ammu-Nation | One source |
-| **Mason &amp; Keen Longshot** | Mason &amp; Keen | Ammu-Nation | One source |
-| **Mason &amp; Keen Shortstraw** | Mason &amp; Keen | Ammu-Nation, after an unlock | One source |
-| **Girardi AZ1200** | Girardi | Ammu-Nation, after an unlock | One source |
-| **Girardi Verro** | Girardi | Ammu-Nation, after an unlock | One source |
-| **Girardi Super400** | Girardi | Ammu-Nation | One source |
-| **Kozlov KVGA-12** | Kozlov | Expanded Ammu-Nation only | One source |
-| **Goodwin Comshot 12** | Goodwin | Expanded Ammu-Nation only | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Fortune &amp; Son Moreland 850**<br><small>Maker: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | One source |
+| **Fortune &amp; Son Gorse 425**<br><small>Maker: Fortune &amp; Son</small> | Ammu-Nation | One source |
+| **Shrewsbury Drifter**<br><small>Maker: Shrewsbury</small> | Ammu-Nation | One source |
+| **Shrewsbury Hobo**<br><small>Maker: Shrewsbury</small> | Ammu-Nation | One source |
+| **Mason &amp; Keen Longshot**<br><small>Maker: Mason &amp; Keen</small> | Ammu-Nation | One source |
+| **Mason &amp; Keen Shortstraw**<br><small>Maker: Mason &amp; Keen</small> | Ammu-Nation, after an unlock | One source |
+| **Girardi AZ1200**<br><small>Maker: Girardi</small> | Ammu-Nation, after an unlock | One source |
+| **Girardi Verro**<br><small>Maker: Girardi</small> | Ammu-Nation, after an unlock | One source |
+| **Girardi Super400**<br><small>Maker: Girardi</small> | Ammu-Nation | One source |
+| **Kozlov KVGA-12**<br><small>Maker: Kozlov</small> | Expanded Ammu-Nation only | One source |
+| **Goodwin Comshot 12**<br><small>Maker: Goodwin</small> | Expanded Ammu-Nation only | One source |
 
 ## Sources
 

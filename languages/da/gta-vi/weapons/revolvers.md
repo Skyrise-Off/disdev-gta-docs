@@ -13,13 +13,13 @@ generated: true
 
 # Revolvere
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, efter oplåsning | Én kilde |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | Én kilde |
-| **Duke Mustang .357** | Duke | Ammu-Nation | Én kilde |
-| **Scorpio Akulus** | Scorpio | Kun udvidet Ammu-Nation <small>or HUNT</small> | Én kilde |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Genstand i Ultimate Edition | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Wortham WCR1**<br><small>Producent: Wortham</small> | Ammu-Nation, efter oplåsning | Én kilde |
+| **Hawk &amp; Little .38**<br><small>Producent: Hawk &amp; Little</small> | Ammu-Nation | Én kilde |
+| **Duke Mustang .357**<br><small>Producent: Duke</small> | Ammu-Nation | Én kilde |
+| **Scorpio Akulus**<br><small>Producent: Scorpio</small> | Kun udvidet Ammu-Nation <small>or HUNT</small> | Én kilde |
+| **Hawk &amp; Little Morgan**<br><small>Producent: Hawk &amp; Little</small> | Genstand i Ultimate Edition | Én kilde |
 
 ## Kilder
 

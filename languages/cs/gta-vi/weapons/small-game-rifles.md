@@ -13,9 +13,9 @@ generated: true
 
 # Pušky na drobnou zvěř
 
-| Zbraň | Výrobce | Kde ji získat | Spolehlivost |
-|---|---|---|---|
-| **Wortham W-22** | Wortham | Odměna za aktivitu nebo úkol <small>(hunting questline as Jason) or HUNT</small> | Jeden zdroj |
+| Zbraň | Kde ji získat | Spolehlivost |
+|---|---|---|
+| **Wortham W-22**<br><small>Výrobce: Wortham</small> | Odměna za aktivitu nebo úkol <small>(hunting questline as Jason) or HUNT</small> | Jeden zdroj |
 
 ## Zdroje
 

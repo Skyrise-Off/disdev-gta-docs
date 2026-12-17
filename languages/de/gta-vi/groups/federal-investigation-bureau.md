@@ -25,6 +25,6 @@ Federal agency; in this game poorly funded, it seizes illegal websites with the 
 
 - <a href="https://gta.wiki/w/Federal_Investigation_Bureau" target="_blank" rel="noopener">GTA Wiki: Federal Investigation Bureau</a>
 
-Abgerufen am 2026-12-16.
+Abgerufen am 2026-12-17.
 
 <small>Technische Beschreibungen sind auf Englisch.</small>

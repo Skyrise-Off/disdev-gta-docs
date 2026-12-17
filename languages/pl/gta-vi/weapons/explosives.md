@@ -13,12 +13,12 @@ generated: true
 
 # Materiały wybuchowe
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jedno źródło |
-| **Frag Grenade** |  | Ammu-Nation | Jedno źródło |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jedno źródło |
-| **Sticky Bomb** |  | Ammu-Nation | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jedno źródło |
+| **Frag Grenade** | Ammu-Nation | Jedno źródło |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jedno źródło |
+| **Sticky Bomb** | Ammu-Nation | Jedno źródło |
 
 ## Źródła
 

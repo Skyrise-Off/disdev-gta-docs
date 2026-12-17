@@ -25,6 +25,6 @@ nav_url: "/tr/gta-vi/groups/jobs.html"
 
 - <a href="https://gta.wiki/w/Smash_'n'_Grabs" target="_blank" rel="noopener">GTA Wiki: Smash 'n' Grabs</a>
 
-Erişim tarihi: 2026-12-16.
+Erişim tarihi: 2026-12-17.
 
 <small>Teknik açıklamalar İngilizcedir.</small>

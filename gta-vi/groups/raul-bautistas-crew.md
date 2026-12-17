@@ -30,4 +30,4 @@ Bank-robbery crew run from the Stockyard area: a hacker, a communications and di
 - <a href="https://gta.wiki/w/Raul_Bautista" target="_blank" rel="noopener">GTA Wiki: Raul Bautista</a>
 - <a href="https://gta.wiki/w/Andrea" target="_blank" rel="noopener">GTA Wiki: Andrea</a>
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

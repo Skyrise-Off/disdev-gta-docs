@@ -13,10 +13,10 @@ generated: true
 
 # Metralhadoras
 
-| Arma | Fabricante | Onde obter | Confiabilidade |
-|---|---|---|---|
-| **ADB M350** | ADB | Só Ammu-Nation ampliada | Uma só fonte |
-| **Goodwin LMG 6** | Goodwin | Só Ammu-Nation ampliada | Uma só fonte |
+| Arma | Onde obter | Confiabilidade |
+|---|---|---|
+| **ADB M350**<br><small>Fabricante: ADB</small> | Só Ammu-Nation ampliada | Uma só fonte |
+| **Goodwin LMG 6**<br><small>Fabricante: Goodwin</small> | Só Ammu-Nation ampliada | Uma só fonte |
 
 ## Fontes
 

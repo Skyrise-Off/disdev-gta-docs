@@ -13,13 +13,13 @@ generated: true
 
 # Revolverler
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Wortham WCR1** | Wortham | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
-| **Hawk &amp; Little .38** | Hawk &amp; Little | Ammu-Nation | Tek kaynak |
-| **Duke Mustang .357** | Duke | Ammu-Nation | Tek kaynak |
-| **Scorpio Akulus** | Scorpio | Yalnızca genişletilmiş Ammu-Nation <small>or HUNT</small> | Tek kaynak |
-| **Hawk &amp; Little Morgan** | Hawk &amp; Little | Ultimate Edition öğesi | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Wortham WCR1**<br><small>Üretici: Wortham</small> | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
+| **Hawk &amp; Little .38**<br><small>Üretici: Hawk &amp; Little</small> | Ammu-Nation | Tek kaynak |
+| **Duke Mustang .357**<br><small>Üretici: Duke</small> | Ammu-Nation | Tek kaynak |
+| **Scorpio Akulus**<br><small>Üretici: Scorpio</small> | Yalnızca genişletilmiş Ammu-Nation <small>or HUNT</small> | Tek kaynak |
+| **Hawk &amp; Little Morgan**<br><small>Üretici: Hawk &amp; Little</small> | Ultimate Edition öğesi | Tek kaynak |
 
 ## Kaynaklar
 

@@ -12,16 +12,16 @@ generated: true
 
 # Pistols
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | One source |
-| **Girardi ES9** | Girardi | Ammu-Nation | One source |
-| **Klose K17** | Klose | Ammu-Nation | One source |
-| **Duke 1922** | Duke | Ammu-Nation | One source |
-| **Girardi ES18** | Girardi | Expanded Ammu-Nation only | One source |
-| **Klose K17 MCD** | Klose | Expanded Ammu-Nation only | One source |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | One source |
-| **Fairview Kalinga .50** | Fairview | Expanded Ammu-Nation only | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Maker: Scorpio</small> | Ammu-Nation | One source |
+| **Girardi ES9**<br><small>Maker: Girardi</small> | Ammu-Nation | One source |
+| **Klose K17**<br><small>Maker: Klose</small> | Ammu-Nation | One source |
+| **Duke 1922**<br><small>Maker: Duke</small> | Ammu-Nation | One source |
+| **Girardi ES18**<br><small>Maker: Girardi</small> | Expanded Ammu-Nation only | One source |
+| **Klose K17 MCD**<br><small>Maker: Klose</small> | Expanded Ammu-Nation only | One source |
+| **Schlamm DRX**<br><small>Maker: Schlamm</small> | Ammu-Nation | One source |
+| **Fairview Kalinga .50**<br><small>Maker: Fairview</small> | Expanded Ammu-Nation only | One source |
 
 ## Sources
 

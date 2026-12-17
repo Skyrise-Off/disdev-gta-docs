@@ -13,16 +13,16 @@ generated: true
 
 # Tabancalar
 
-| Silah | Üretici | Nereden alınır | Güvenilirlik |
-|---|---|---|---|
-| **Scorpio Nipper .38** | Scorpio | Ammu-Nation | Tek kaynak |
-| **Girardi ES9** | Girardi | Ammu-Nation | Tek kaynak |
-| **Klose K17** | Klose | Ammu-Nation | Tek kaynak |
-| **Duke 1922** | Duke | Ammu-Nation | Tek kaynak |
-| **Girardi ES18** | Girardi | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Klose K17 MCD** | Klose | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Schlamm DRX** | Schlamm | Ammu-Nation | Tek kaynak |
-| **Fairview Kalinga .50** | Fairview | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| Silah | Nereden alınır | Güvenilirlik |
+|---|---|---|
+| **Scorpio Nipper .38**<br><small>Üretici: Scorpio</small> | Ammu-Nation | Tek kaynak |
+| **Girardi ES9**<br><small>Üretici: Girardi</small> | Ammu-Nation | Tek kaynak |
+| **Klose K17**<br><small>Üretici: Klose</small> | Ammu-Nation | Tek kaynak |
+| **Duke 1922**<br><small>Üretici: Duke</small> | Ammu-Nation | Tek kaynak |
+| **Girardi ES18**<br><small>Üretici: Girardi</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| **Klose K17 MCD**<br><small>Üretici: Klose</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+| **Schlamm DRX**<br><small>Üretici: Schlamm</small> | Ammu-Nation | Tek kaynak |
+| **Fairview Kalinga .50**<br><small>Üretici: Fairview</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
 
 ## Kaynaklar
 

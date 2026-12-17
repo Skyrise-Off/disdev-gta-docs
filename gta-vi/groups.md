@@ -37,4 +37,4 @@ Facts about the gangs, services and jobs of GTA VI, each with its source and a c
 - Vehicle lists of gangs and companies: they rest on one source, so they are not published.
 - Any official job list: none is public. The jobs below are activities and side hustles described by the wiki, not a job system.
 
-Consulted on 2026-12-16.
+Consulted on 2026-12-17.

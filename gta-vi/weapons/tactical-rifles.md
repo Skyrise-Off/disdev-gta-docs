@@ -12,12 +12,12 @@ generated: true
 
 # Tactical rifles
 
-| Weapon | Maker | Where to get it | Confidence |
-|---|---|---|---|
-| **Hawk &amp; Little Mediator** | Hawk &amp; Little | Ammu-Nation <small>(discount in Gear Up)</small> | One source |
-| **Wortham W-14** | Wortham | Ammu-Nation | One source |
-| **Hillinger M306** | Hillinger | Expanded Ammu-Nation only <small>or HUNT (after unlock)</small> | One source |
-| **Hillinger M306 TMR** | Hillinger | Reward from an activity or a questline <small>(gold medals at the shooting range)</small> | One source |
+| Weapon | Where to get it | Confidence |
+|---|---|---|
+| **Hawk &amp; Little Mediator**<br><small>Maker: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | One source |
+| **Wortham W-14**<br><small>Maker: Wortham</small> | Ammu-Nation | One source |
+| **Hillinger M306**<br><small>Maker: Hillinger</small> | Expanded Ammu-Nation only <small>or HUNT (after unlock)</small> | One source |
+| **Hillinger M306 TMR**<br><small>Maker: Hillinger</small> | Reward from an activity or a questline <small>(gold medals at the shooting range)</small> | One source |
 
 ## Sources
 

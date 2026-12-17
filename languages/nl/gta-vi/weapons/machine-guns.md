@@ -13,10 +13,10 @@ generated: true
 
 # Machinegeweren
 
-| Wapen | Fabrikant | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|---|
-| **ADB M350** | ADB | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **Goodwin LMG 6** | Goodwin | Alleen uitgebreide Ammu-Nation | Eén bron |
+| Wapen | Waar te krijgen | Betrouwbaarheid |
+|---|---|---|
+| **ADB M350**<br><small>Fabrikant: ADB</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
+| **Goodwin LMG 6**<br><small>Fabrikant: Goodwin</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
 
 ## Bronnen
 

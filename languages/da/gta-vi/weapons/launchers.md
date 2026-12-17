@@ -13,11 +13,11 @@ generated: true
 
 # Raketkastere
 
-| Våben | Producent | Hvor man får det | Pålidelighed |
-|---|---|---|---|
-| **Hillinger Boomer** | Hillinger | Kun udvidet Ammu-Nation | Én kilde |
-| **Deever Tech GLR40** | Deever Tech | Kun udvidet Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Én kilde |
-| **Hauners H-AT** | Hauners | Kun udvidet Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Én kilde |
+| Våben | Hvor man får det | Pålidelighed |
+|---|---|---|
+| **Hillinger Boomer**<br><small>Producent: Hillinger</small> | Kun udvidet Ammu-Nation | Én kilde |
+| **Deever Tech GLR40**<br><small>Producent: Deever Tech</small> | Kun udvidet Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Én kilde |
+| **Hauners H-AT**<br><small>Producent: Hauners</small> | Kun udvidet Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Én kilde |
 
 ## Kilder
 

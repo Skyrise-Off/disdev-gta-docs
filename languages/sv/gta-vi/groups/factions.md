@@ -49,4 +49,4 @@ Police, agencies, prisons and private security.
 <div class="vcard" id="pussy-palace-private-security"><span class="vpic vnopic vnopic--glyph" role="img" aria-label="Ingen bild" title="Ingen bild">{% include icon.html name="flag" %}</span><div class="vbody"><a class="vname" href="pussy-palace-private-security.html" title="Dante Fresh's private security">Dante Fresh's private security</a><p class="vdesc">Large guard force that protects Dante Fresh's Starfish Island mansion while he is under house arrest.</p><dl class="vfields"><div><dt>Typ av källa</dt><dd title="Private security"><span class="vval">Private security</span></dd></div><div><dt>Plats</dt><dd title="Starfish Island, Vice Beach"><span class="vval">Starfish Island, Vice Beach</span></dd></div></dl></div></div>
 </div>
 
-Hämtad 2026-12-16.
+Hämtad 2026-12-17.

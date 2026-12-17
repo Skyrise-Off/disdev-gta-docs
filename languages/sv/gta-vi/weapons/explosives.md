@@ -13,12 +13,12 @@ generated: true
 
 # Sprängämnen
 
-| Vapen | Tillverkare | Var man får det | Tillförlitlighet |
-|---|---|---|---|
-| **Flash Grenade** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | En källa |
-| **Frag Grenade** |  | Ammu-Nation | En källa |
-| **Molotov** |  | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | En källa |
-| **Sticky Bomb** |  | Ammu-Nation | En källa |
+| Vapen | Var man får det | Tillförlitlighet |
+|---|---|---|
+| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | En källa |
+| **Frag Grenade** | Ammu-Nation | En källa |
+| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | En källa |
+| **Sticky Bomb** | Ammu-Nation | En källa |
 
 ## Källor
 

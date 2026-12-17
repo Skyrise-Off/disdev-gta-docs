@@ -842,7 +842,8 @@
       "qbox": "bcso",
       "esx": null,
       "vehicles": [
-        "sheriff"
+        "sheriff",
+        "sheriff2"
       ],
       "peds": [
         "s_m_y_sheriff_01",

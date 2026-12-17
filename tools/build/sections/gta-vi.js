@@ -16,7 +16,7 @@ const { page, link, redirectPage } = require('../lib/writer.js');
 const FX = require('../i18n/fivem.js');
 const ORGS = require('../i18n/orgs.js');
 const { buildViGroups } = require('./groups.js');
-const { buildViStory, buildViDev, STORY_TITLES } = require('./gta-vi-story.js');
+const { buildViStory, buildViDev, STORY_TITLES, placesBlock, playBlock } = require('./gta-vi-story.js');
 const { ART, hero } = require('../lib/data.js');
 
 const DIR = path.join(__dirname, '..', 'data');
@@ -125,10 +125,11 @@ ${t.home.images}
     if (slug === 'weapons') return;
     const body = read(slug).replace('<!--REGIONS-->', () => mediaGrid(MEDIA.regions))
       .replace('<!--PROTAGONISTS-->', () => mediaGrid(MEDIA.protagonists, 'portrait')).replace('<!--SUPPORTING-->', () => mediaGrid(MEDIA.supporting, 'portrait'));
+    const extra = slug === 'locations' ? placesBlock() : slug === 'gameplay' ? playBlock() : '';
     page(lang, `gta-vi/${slug}.md`, { title: title(i), parent: TITLE, nav_order: i + 1 }, `
 # ${title(i)}
 
-${body}${note}
+${body}${extra}${note}
 `);
   });
 

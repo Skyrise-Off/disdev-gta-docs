@@ -13,16 +13,16 @@ generated: true
 
 # Pistolety maszynowe
 
-| Broń | Producent | Gdzie zdobyć | Wiarygodność |
-|---|---|---|---|
-| **Wortham W-10** | Wortham | Ammu-Nation | Jedno źródło |
-| **Zhang Wu Type 9** | Zhang Wu | Ammu-Nation | Jedno źródło |
-| **BZI Vatra** | BZI | Ammu-Nation | Jedno źródło |
-| **Deever Tech DSG** | Deever Tech | Ammu-Nation | Jedno źródło |
-| **Schlamm DW-9** | Schlamm | Ammu-Nation | Jedno źródło |
-| **Vom Feuer VF5** | Vom Feuer | Ammu-Nation | Jedno źródło |
-| **Vom Feuer VF5C** | Vom Feuer | Tylko rozszerzony Ammu-Nation | Jedno źródło |
-| **ADB PD-90** | ADB | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| Broń | Gdzie zdobyć | Wiarygodność |
+|---|---|---|
+| **Wortham W-10**<br><small>Producent: Wortham</small> | Ammu-Nation | Jedno źródło |
+| **Zhang Wu Type 9**<br><small>Producent: Zhang Wu</small> | Ammu-Nation | Jedno źródło |
+| **BZI Vatra**<br><small>Producent: BZI</small> | Ammu-Nation | Jedno źródło |
+| **Deever Tech DSG**<br><small>Producent: Deever Tech</small> | Ammu-Nation | Jedno źródło |
+| **Schlamm DW-9**<br><small>Producent: Schlamm</small> | Ammu-Nation | Jedno źródło |
+| **Vom Feuer VF5**<br><small>Producent: Vom Feuer</small> | Ammu-Nation | Jedno źródło |
+| **Vom Feuer VF5C**<br><small>Producent: Vom Feuer</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+| **ADB PD-90**<br><small>Producent: ADB</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
 
 ## Źródła
 

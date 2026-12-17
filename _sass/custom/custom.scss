@@ -91,6 +91,9 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 .vfields dd { display: flex; align-items: center; gap: 4px; min-width: 0; margin: 0; padding: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .vfields .vval { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .dd-facts .vval { white-space: normal; }
+.vfields .vnote .vval { white-space: normal; overflow: visible; text-overflow: clip; }
+.dd-mission { margin: 0 0 1.4rem; }
+.dd-mission p { margin: 0 0 .3rem; }
 .vfields code, .comp-table code { min-width: 0; overflow: hidden; text-overflow: ellipsis; padding: 0; border: 0; background: none; font-size: 0.72rem; color: $body-heading-color; }
 .dd-facts dd { margin: 0; padding: 0; min-width: 0; overflow-wrap: anywhere; }
 // Code value with its copy button inside a facts list or a table cell (mission scripts, IPL names and positions).
