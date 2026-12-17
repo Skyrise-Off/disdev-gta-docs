@@ -5,12 +5,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
-### Added
-- Energy of every vehicle on its card (catalogue, brand and group pages) and in `vehicles.json` (field `fuel`): `electric` for the 26 models the game data flags `FLAG_IS_ELECTRIC`, `none` for the 45 vehicles without an engine (bicycles, trailers, train cars and the cable car), `petrol` for the other 850. The tooltip gives the rule; the catalogue page lists the electric vehicles.
-
-### Fixed
-- After an update of the site, a page could show with the previous styles for up to ten minutes (game logo under the picture instead of over it): the style sheets now carry the build date in their address.
-
 ## [2.9.0] - 2026-12-17
 
 ### Added
@@ -20,9 +14,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Roleplay jobs: delivery driver, construction worker, dock worker, farmer, pilot and golf club staff, each only where the game has the peds and vehicles, labelled as roleplay ideas. Vehicle lists completed for the Online jobs and the existing ideas.
 - GTA VI: same layout under the same title as GTA V (Gangs, factions and jobs): 21 gangs and crews, 29 services, 20 activities and jobs from gta.wiki and guides, each with a confidence level and sources, spoilers folded; entries whose wiki page is flagged as partly built from leaks are not published. The prison of Lucia is given with both sources.
 - GTA VI: Missions (91, by chapter, summaries folded), Weapons (66, by category; unique variants noted only as existing) and For developers (platforms, PC, FiveM, modding rules; no PC date rumour).
+- Energy of every vehicle on its card (catalogue, brand and group pages) and in `vehicles.json` (field `fuel`): `electric` for the 26 models the game data flags `FLAG_IS_ELECTRIC`, `none` for the 45 vehicles without an engine (bicycles, trailers, train cars and the cable car), `petrol` for the other 850. The tooltip gives the rule; the catalogue page lists the electric vehicles.
 
 ### Changed
 - Address of the job cards: from `gta-v/groups/jobs.html#<job>` to `gta-v/groups/jobs/<job>.html`; the GTA VI page keeps its old anchors.
+
+### Fixed
+- After an update of the site, a page could show with the previous styles for up to ten minutes (game logo under the picture instead of over it): the style sheets now carry the build date in their address.
 
 ## [2.8.0] - 2026-12-17
 
@@ -233,7 +231,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.1...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.0...HEAD
+[2.9.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.1...v2.9.0
+[2.8.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.1...v2.9.0
 [2.7.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.0...v2.7.1
 [2.7.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.5.1...v2.6.0
