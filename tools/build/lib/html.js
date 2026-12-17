@@ -63,20 +63,30 @@ const trunkRows = (k, T) => {
 const usedBy = (v, L, dirs) => groupsBySpawn[v.spawn] && dirs.groups !== undefined
   ? row(L.usedBy, groupsBySpawn[v.spawn].map(g => `<a href="${dirs.groups}${g.slug}.html">${esc(shortName(g))}</a>`).join(', '), groupsBySpawn[v.spawn].map(g => shortName(g)).join(', ')) : '';
 // Energy (vehicles.json, field fuel): electric (FLAG_IS_ELECTRIC of the game data), none (bicycles, trailers, train cars) or petrol (every other vehicle).
-// The tooltip gives the rule; an unknown value stops the build.
+// On the card: a small icon at the top right of the picture (none: no badge), its label and the rule in the tooltip.
+// The energy row stays in the fields, hidden on the card and shown in the enlarged view (lightbox). An unknown value stops the build.
 const FUEL_ICON = { electric: 'bolt', petrol: 'gas-station', none: '' };
 const FUELS = Object.keys(FUEL_ICON);
+const checkFuel = v => { if (!FUELS.includes(v.fuel)) throw new Error(`vehicle ${v.spawn}: unknown fuel "${v.fuel}"`); };
 const fuelRow = (v, L) => {
-  if (!FUELS.includes(v.fuel)) throw new Error(`vehicle ${v.spawn}: unknown fuel "${v.fuel}"`);
   const F = L.fuel, label = F[v.fuel], icon = FUEL_ICON[v.fuel];
-  return row(F.label, `<span class="vfuel vfuel--${v.fuel}">${icon ? `{% include icon.html name="${icon}" %}` : ''}${esc(label)}</span>`, `${label}. ${F.tip}`);
+  return row(F.label, `<span class="vfuel vfuel--${v.fuel}">${icon ? `{% include icon.html name="${icon}" %}` : ''}${esc(label)}</span>`, `${label}. ${F.tip}`).replace('<div>', '<div class="vfuel-row">');
 };
+const fuelBadge = (v, L) => {
+  const icon = FUEL_ICON[v.fuel];
+  if (!icon) return '';
+  const label = L.fuel[v.fuel];
+  return `<span class="vbadge vbadge--${v.fuel}" role="img" aria-label="${esc(label)}" title="${esc(`${label}. ${L.fuel.tip}`)}">{% include icon.html name="${icon}" %}</span>`;
+};
+// Puts a badge inside the picture frame (the frame is the last closing span of picture()).
+const withBadge = (pic, badge) => badge ? pic.replace(/<\/span>$/, `${badge}</span>`) : pic;
 const vehicleCard = (v, t, L, dirs, opts = {}) => {
   const b = brandByMake[v.make];
   const sub = b ? subtitle(b.name, `${dirs.brands}${b.slug}.html`, b.logo) : subtitle(t.words.noBrand);
   const cls = `<a href="${dirs.catalogue}${CLASS_SLUG[v.class]}.html">${CLASSES[v.class]}</a>`;
+  checkFuel(v);
   const edition = v.edition === 'enhanced' ? row(L.trunk.edition, esc(L.trunk.enhanced), L.trunk.enhancedLong) : '';
-  return vcard({ id: opts.withId ? v.spawn : '', media: picture(v.image ? FIVEM_VEHICLE(v.spawn) : v.imageUrl, v.name, t.words.noImage),
+  return vcard({ id: opts.withId ? v.spawn : '', media: withBadge(picture(v.image ? FIVEM_VEHICLE(v.spawn) : v.imageUrl, v.name, t.words.noImage), fuelBadge(v, L)),
     body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row(L.labelClass, cls)}${fuelRow(v, L)}${edition}${trunkRows(v.trunk, L.trunk)}${usedBy(v, L, dirs)}</dl>` });
 };
 

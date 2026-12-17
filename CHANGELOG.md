@@ -5,6 +5,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.9.1] - 2026-12-18
+
+### Changed
+- Vehicle energy is shown as a small round icon at the top right of the picture (lightning: electric, fuel pump: petrol) instead of an extra line on the card; vehicles without an engine have no icon. The tooltip and the accessible label give the energy and the rule; the enlarged view still lists it with the other fields.
+
 ## [2.9.0] - 2026-12-17
 
 ### Added
@@ -231,7 +236,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.1...HEAD
+[2.9.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.0...v2.9.1
 [2.9.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.1...v2.9.0
 [2.8.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.1...v2.9.0
 [2.7.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.0...v2.7.1

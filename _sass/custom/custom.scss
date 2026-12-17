@@ -92,7 +92,13 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 .vfields .vval { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .dd-facts .vval { white-space: normal; }
 .vfields .vnote .vval { white-space: normal; overflow: visible; text-overflow: clip; }
-// Energy row of a vehicle card: small icon before the value; electric in the link colour, no engine muted.
+// Energy of a vehicle: round badge at the top right of the picture (dark glass, readable on light and dark pictures);
+// the energy row stays in the fields for the enlarged view only.
+.vbadge { position: absolute; top: 6px; right: 6px; z-index: 1; display: flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: rgba(20, 22, 30, 0.62); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 1px 3px rgba(0, 0, 0, 0.3); color: #ffffff; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); pointer-events: auto; }
+.vbadge .icon { width: 13px; height: 13px; }
+.vbadge--electric { color: #ffd54a; }
+.vcard .vfuel-row { display: none; }
+// Energy row of the enlarged view: small icon before the value; electric in the link colour, no engine muted.
 .vfuel { display: inline-flex; align-items: center; gap: 4px; }
 .vfuel .icon { width: 13px; height: 13px; }
 .vfuel--electric { color: $link-color; }
