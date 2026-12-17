@@ -35,7 +35,6 @@ module.exports = {
     noBrand: n => `I ${n} veicoli senza marca si trovano nella loro classe con la dicitura «Senza marca». Link diretto a un veicolo: \`<class>.md#<model name>\`.`,
     sources: 'Fonti: lista dei veicoli del gioco; nomi visualizzati, hash, DLC e immagini dalla [documentazione FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).',
     classIntro: (n, i) => `Classe di gioco #${i}: ${n} veicolo/i, in ordine alfabetico.`,
-    backLinks: 'Torna al [catalogo](index.md) · [tutte le marche](../brands/index.md).',
   },
   brands: {
     intro: "Tutte le marche di veicoli dell'universo GTA presenti nella [categoria «Vehicle manufacturers» della GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), nella sua [pagina elenco](https://gta.fandom.com/wiki/Vehicle_Manufacturers) e nei dati del gioco.",

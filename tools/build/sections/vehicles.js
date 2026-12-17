@@ -62,7 +62,7 @@ ${t.catalogue.sources} ${sourcesLine(t)}
     page(lang, `gta-v/vehicles/catalogue/${CLASS_SLUG[i]}.md`, { title: c, parent: T.catalogue, grand_parent: T.vehicles, nav_order: i + 1, nav_exclude: true }, `
 # ${c}
 
-${t.catalogue.classIntro(list.length, i)} ${t.catalogue.backLinks}
+${t.catalogue.classIntro(list.length, i)}
 
 ${vgrid(cards)}
 

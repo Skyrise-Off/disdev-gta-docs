@@ -38,7 +38,6 @@ module.exports = {
     noBrand: n => `Cele ${n} ${de(n)}vehicule fără marcă se află în clasa lor cu eticheta „Fără marcă”. Link direct către un vehicul: \`<class>.md#<model name>\`.`,
     sources: 'Surse: lista de vehicule a jocului; nume afișate, hash-uri, DLC și imagini din [documentația FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).',
     classIntro: (n, i) => `Clasa de joc nr. ${i}: ${n} ${n === 1 ? 'vehicul' : de(n) + 'vehicule'}, în ordine alfabetică.`,
-    backLinks: 'Înapoi la [catalog](index.md) · [toate mărcile](../brands/index.md).',
   },
   brands: {
     intro: 'Toate mărcile de vehicule din universul GTA găsite în [categoria „Vehicle manufacturers” de pe GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), în [pagina sa de listă](https://gta.fandom.com/wiki/Vehicle_Manufacturers) și în datele jocului.',

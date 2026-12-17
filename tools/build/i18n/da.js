@@ -35,7 +35,6 @@ module.exports = {
     noBrand: n => `De ${n} køretøjer uden mærke står i deres klasse med etiketten »Intet mærke«. Direkte link til et køretøj: \`<class>.md#<model name>\`.`,
     sources: 'Kilder: spillets køretøjsliste; visningsnavne, hashes, DLC og billeder fra [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).',
     classIntro: (n, i) => `Spilklasse #${i}: ${n} ${n === 1 ? 'køretøj' : 'køretøjer'}, i alfabetisk rækkefølge.`,
-    backLinks: 'Tilbage til [kataloget](index.md) · [alle mærker](../brands/index.md).',
   },
   brands: {
     intro: 'Alle køretøjsmærker i GTA-universet fundet i [kategorien »Vehicle manufacturers« på GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), dens [listeside](https://gta.fandom.com/wiki/Vehicle_Manufacturers) og spildataene.',

@@ -36,7 +36,6 @@ module.exports = {
     noBrand: n => `A márka nélküli járművek (${n}) a saját osztályukban szerepelnek „Nincs márka” címkével. Közvetlen link egy járműhöz: \`<class>.md#<model name>\`.`,
     sources: 'Források: a játék járműlistája; megjelenített nevek, hashek, DLC-k és képek a [FiveM-dokumentációból](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).',
     classIntro: (n, i) => `#${i} játékosztály: ${n} jármű, ábécérendben.`,
-    backLinks: 'Vissza a [katalógushoz](index.md) · [összes márka](../brands/index.md).',
   },
   brands: {
     intro: 'A GTA univerzum összes járműmárkája, amely a [GTA Wiki „Vehicle manufacturers” kategóriájában](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), annak [listaoldalán](https://gta.fandom.com/wiki/Vehicle_Manufacturers) és a játék adataiban szerepel.',

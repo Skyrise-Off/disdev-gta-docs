@@ -5,6 +5,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.9.2] - 2026-12-18
+
+### Changed
+- Vehicle cards no longer show the "Used by" line (gangs, factions and jobs). The enlarged view of the vehicle still lists them, and the vehicle lists of the group and job pages are unchanged.
+- Vehicle class pages no longer repeat the "Back to the catalogue · All brands" line under the title: the side menu and the breadcrumb already lead there.
+
 ## [2.9.1] - 2026-12-18
 
 ### Changed
@@ -236,7 +242,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.1...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.2...HEAD
+[2.9.2]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.1...v2.9.2
 [2.9.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.0...v2.9.1
 [2.9.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.1...v2.9.0
 [2.8.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.1...v2.9.0

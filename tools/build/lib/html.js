@@ -60,8 +60,9 @@ const trunkRows = (k, T) => {
 };
 // dirs: { brands: path to the brands folder, catalogue: path to the catalogue folder } from the current page.
 // "Used by": the gangs and factions whose sheet lists this vehicle (dirs.groups = path to gta-v/groups/ from the page).
+// The row is hidden on the card and shown in the enlarged view (lightbox), like the energy row.
 const usedBy = (v, L, dirs) => groupsBySpawn[v.spawn] && dirs.groups !== undefined
-  ? row(L.usedBy, groupsBySpawn[v.spawn].map(g => `<a href="${dirs.groups}${g.slug}.html">${esc(shortName(g))}</a>`).join(', '), groupsBySpawn[v.spawn].map(g => shortName(g)).join(', ')) : '';
+  ? row(L.usedBy, groupsBySpawn[v.spawn].map(g => `<a href="${dirs.groups}${g.slug}.html">${esc(shortName(g))}</a>`).join(', '), groupsBySpawn[v.spawn].map(g => shortName(g)).join(', ')).replace('<div>', '<div class="vused-row">') : '';
 // Energy (vehicles.json, field fuel): electric (FLAG_IS_ELECTRIC of the game data), none (bicycles, trailers, train cars) or petrol (every other vehicle).
 // On the card: a small icon at the top right of the picture (none: no badge), its label and the rule in the tooltip.
 // The energy row stays in the fields, hidden on the card and shown in the enlarged view (lightbox). An unknown value stops the build.

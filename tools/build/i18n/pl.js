@@ -46,7 +46,6 @@ module.exports = {
     noBrand: n => `Pojazdy bez marki (${n}) znajdują się w swojej klasie z oznaczeniem „Bez marki”. Bezpośredni link do pojazdu: \`<class>.md#<model name>\`.`,
     sources: 'Źródła: lista pojazdów gry; wyświetlane nazwy, hashe, DLC i obrazy z [dokumentacji FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).',
     classIntro: (n, i) => `Klasa gry nr ${i}: liczba pojazdów: ${n}, w kolejności alfabetycznej.`,
-    backLinks: 'Powrót do [katalogu](index.md) · [wszystkie marki](../brands/index.md).',
   },
   brands: {
     intro: 'Wszystkie marki pojazdów z uniwersum GTA znalezione w [kategorii „Vehicle manufacturers” na GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), na jej [stronie z listą](https://gta.fandom.com/wiki/Vehicle_Manufacturers) i w danych gry.',

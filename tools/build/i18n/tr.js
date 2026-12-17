@@ -36,7 +36,6 @@ module.exports = {
     noBrand: n => `Markası olmayan ${n} araç, kendi sınıflarında “Markasız” etiketiyle yer alır. Bir araca doğrudan bağlantı: \`<class>.md#<model name>\`.`,
     sources: 'Kaynaklar: oyunun araç listesi; görünen adlar, hash’ler, DLC’ler ve resimler [FiveM belgelerinden](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).',
     classIntro: (n, i) => `Oyun sınıfı #${i}: ${n} araç, alfabetik sırayla.`,
-    backLinks: '[Kataloğa](index.md) · [tüm markalara](../brands/index.md) geri dön.',
   },
   brands: {
     intro: 'GTA evreninin, [GTA Wiki’nin “Vehicle manufacturers” kategorisinde](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), [liste sayfasında](https://gta.fandom.com/wiki/Vehicle_Manufacturers) ve oyun verilerinde bulunan tüm araç markaları.',

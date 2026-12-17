@@ -44,7 +44,6 @@ module.exports = {
     noBrand: n => `Vozidla bez značky (${n}) jsou ve své třídě se štítkem „Bez značky“. Přímý odkaz na vozidlo: \`<class>.md#<model name>\`.`,
     sources: 'Zdroje: seznam vozidel hry; zobrazované názvy, hashe, DLC a obrázky z [dokumentace FiveM](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).',
     classIntro: (n, i) => `Herní třída č. ${i}: ${n} ${pl(n, 'vozidlo', 'vozidla', 'vozidel')}, v abecedním pořadí.`,
-    backLinks: 'Zpět na [katalog](index.md) · [všechny značky](../brands/index.md).',
   },
   brands: {
     intro: 'Všechny značky vozidel ze světa GTA nalezené v [kategorii „Vehicle manufacturers“ na GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), na její [stránce se seznamem](https://gta.fandom.com/wiki/Vehicle_Manufacturers) a v herních datech.',

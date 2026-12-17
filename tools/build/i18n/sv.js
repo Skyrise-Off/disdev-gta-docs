@@ -35,7 +35,6 @@ module.exports = {
     noBrand: n => `De ${n} fordonen utan märke ligger i sin klass med etiketten ”Inget märke”. Direktlänk till ett fordon: \`<class>.md#<model name>\`.`,
     sources: 'Källor: spelets fordonslista; visningsnamn, hashar, DLC och bilder från [FiveM-dokumentationen](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/) (Rockstar Games).',
     classIntro: (n, i) => `Spelklass nr ${i}: ${n} fordon, i alfabetisk ordning.`,
-    backLinks: 'Tillbaka till [katalogen](index.md) · [alla märken](../brands/index.md).',
   },
   brands: {
     intro: 'Alla fordonsmärken i GTA-universumet som finns i [kategorin ”Vehicle manufacturers” på GTA Wiki](https://gta.fandom.com/wiki/Category:Vehicle_manufacturers), dess [listsida](https://gta.fandom.com/wiki/Vehicle_Manufacturers) och speldatan.',
