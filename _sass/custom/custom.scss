@@ -66,6 +66,11 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 // Banner image at the top of a section page
 .dd-banner { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0.5rem 0 1.25rem; border-radius: 16px; object-fit: cover; box-shadow: $dd-shadow; }
 
+// Official game logo, linked from its source, shown over an illustration (first cards and section banners).
+.dd-hero { position: relative; margin: 0.5rem 0 1.25rem; }
+.dd-hero .dd-banner { margin: 0; }
+.dd-overlay, .dd-card-media img.dd-overlay { position: absolute; inset: 0; width: 46%; height: 68%; margin: auto; object-fit: contain; object-position: center; filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.45)); }
+
 // ---------- Logo frame: one class for every logo (cards, brand pages, tables) ----------
 // Every logo sits centred in the same 16:9 frame. Its width (--logo-w) is computed by the build from
 // the logo's own ratio so that wide text logos and square badges cover the same visual area.

@@ -7,17 +7,20 @@ cards:
   - title: "Panoramica e uscita"
     url: "/it/gta-vi/overview.html"
     text: "Uscita, piattaforme, rinvii e ciò che è noto ufficialmente."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/2/25/GTAVI-CoverArt.jpg/revision/latest/scale-to-width-down/480"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480"
+    fit: "logo"
+    tone: "dark"
+    logo_w: 48
     icon: "rocket"
   - title: "Luoghi"
     url: "/it/gta-vi/locations.html"
     text: "Leonida, Vice City e le regioni mostrate da Rockstar."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/f/fa/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS8.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/cards/vi-locations.webp"
     icon: "map-pin"
   - title: "Personaggi"
     url: "/it/gta-vi/characters.html"
     text: "I protagonisti e i personaggi principali presentati da Rockstar."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/9/99/Artwork-JasonandLuciaTrailer2-GTAVI.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/cards/vi-characters.webp"
     icon: "users"
   - title: "Gruppi, servizi e mestieri"
     url: "/it/gta-vi/groups.html"
@@ -27,22 +30,18 @@ cards:
   - title: "Veicoli e marchi"
     url: "/it/gta-vi/vehicles/"
     text: "Tutti i veicoli che la wiki di GTA elenca per GTA VI, e i marchi."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/0/00/Declasse_Akane.png/revision/latest/scale-to-width-down/480"
-    fit: "contain"
+    image: "/assets/images/cards/vi-vehicles.webp"
     badge: "306 veicoli"
     icon: "car"
   - title: "Gameplay"
     url: "/it/gta-vi/gameplay.html"
     text: "Sistemi riportati dalla community: ricercato, sicurezza dei veicoli, garage, vita quotidiana."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/c/c9/OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS5.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/cards/vi-gameplay.webp"
     icon: "device-gamepad-2"
   - title: "Fonti"
     url: "/it/gta-vi/sources.html"
     text: "Da dove viene ogni dato, con le date di consultazione."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480"
-    fit: "logo"
-    tone: "dark"
-    logo_w: 48
+    image: "/assets/images/cards/vi-sources.webp"
     icon: "book"
 permalink: "/it/gta-vi/"
 icon: "beach"
@@ -54,10 +53,12 @@ generated: true
 
 # GTA VI
 
-<img class="dd-banner" src="https://static.wikia.nocookie.net/gtawiki/images/0/05/Artwork-Trailer1-original-GTAVI.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540">
+<div class="dd-hero"><img class="dd-banner" src="{{ '/assets/images/cards/gta-vi.webp' | relative_url }}" alt="" width="960" height="540"><img class="dd-overlay" src="https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480" alt=""></div>
 
 Ciò che è pubblico su GTA VI: uscita, luoghi, personaggi, veicoli e gameplay. Ogni dato ha la sua fonte.
 
 {% include cards.html items=page.cards %}
+
+**Immagini.** Le immagini di veicoli e armi e i loghi delle marche sono mostrati dai loro siti di origine (documentazione FiveM, GTA Wiki); appartengono a Rockstar Games e non sono conservati qui. Le illustrazioni delle schede di categoria sono state generate con l'IA (ChatGPT): non sono opere di Rockstar.
 
 <small>Nomi e immagini: wiki di GTA (gta.fandom.com), consultata il 14 dicembre 2026, non verificati con Rockstar. Immagini collegate, mai copiate (Rockstar Games).</small>

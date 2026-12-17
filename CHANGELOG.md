@@ -15,7 +15,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Translation check covers the new texts; the sheets keep the group names and carry the English note in the other 13 languages.
 
 ### Changed
-- The four new cards use temporary pictures (copies of existing cards) until the artwork `v-gangs`, `v-factions`, `v-jobs` and `vi-gangs` is added.
+- New illustrations for every section card: one subject per picture, a painted hazy Los Santos look for GTA V, a flat pastel look for GTA VI. The first card and the banner of each game show its official logo, linked from the GTA Wiki, over our illustration.
+- The section cards of GTA VI use our illustrations instead of linked official pictures (the pages keep the official pictures).
 
 ## [2.7.1] - 2026-12-14
 

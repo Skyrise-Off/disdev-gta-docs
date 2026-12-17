@@ -16,7 +16,7 @@ const { page, link, redirectPage } = require('../lib/writer.js');
 const FX = require('../i18n/fivem.js');
 const ORGS = require('../i18n/orgs.js');
 const { viGroupsBody } = require('./groups.js');
-const { ART } = require('../lib/data.js');
+const { ART, hero } = require('../lib/data.js');
 
 const DIR = path.join(__dirname, '..', 'data');
 const VEHICLES = require('../data/gta-vi-vehicles.js');
@@ -83,6 +83,9 @@ const mediaCard = ([name, desc, wiki, file], fit) => vcard({ media: photo(wikiIm
   body: `${cardName(name)}${subtitle('GTA Wiki', wikiUrl(wiki.replace(/ /g, '_')))}<p class="vdesc">${esc(desc)}</p>` });
 const mediaGrid = (list, fit) => vgrid(list.map(x => mediaCard(x, fit)));
 
+// Official GTA VI logo, linked from the GTA Wiki, never copied.
+const LOGO = wikiImg(PICS.pages.logo[1], 480);
+
 module.exports = function buildGtaVi(lang, s) {
   const { t, n } = s;
   const G = VI[lang];
@@ -93,19 +96,21 @@ module.exports = function buildGtaVi(lang, s) {
   const title = i => info(PAGES[i])[0];
 
   // Home of the section: one illustrated card per page.
-  const art = { overview: { image: pic(P.overview) }, locations: { image: pic(P.locations) }, characters: { image: pic(P.characters) },
-    vehicles: { image: pic(P.vehicles), fit: 'contain', badge: n('vehicle', CARS.length) }, gameplay: { image: pic(P.gameplay) },
-    sources: { image: wikiImg(P.logo[1], 480), fit: 'logo', tone: 'dark', logo_w: logoWidth(807 / 540) },
+  const art = { overview: { image: LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(807 / 540) }, locations: { image: ART('vi-locations') }, characters: { image: ART('vi-characters') },
+    vehicles: { image: ART('vi-vehicles'), badge: n('vehicle', CARS.length) }, gameplay: { image: ART('vi-gameplay') },
+    sources: { image: ART('vi-sources') },
     groups: { image: ART('vi-gangs') } };
   page(lang, 'gta-vi/index.md', { title: TITLE, nav_order: 4, has_children: true, has_toc: false,
     cards: PAGES.map((slug, i) => ({ title: title(i), url: link(lang, slug === 'vehicles' ? '/gta-vi/vehicles/' : `/gta-vi/${slug}.html`), text: info(slug)[1], ...art[slug] })) }, `
 # ${TITLE}
 
-<img class="dd-banner" src="${wikiImg(P.banner[1], 960)}" alt="" width="960" height="540">
+${hero('gta-vi', LOGO)}
 
 ${U.intro}
 
 {% include cards.html items=page.cards %}
+
+${t.home.images}
 
 <small>${esc(U.credit)}</small>
 `);
@@ -218,5 +223,5 @@ ${grid(list, U, t, { catalogue: '../catalogue/', brands: '' })}
 };
 module.exports.homeText = lang => VI[lang].home;
 module.exports.TITLE = TITLE;
-module.exports.homeImage = pic(PICS.pages.overview);
+module.exports.logo = LOGO;
 module.exports.CARS = CARS;

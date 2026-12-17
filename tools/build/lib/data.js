@@ -49,6 +49,8 @@ const FIVEM_PED = s => `https://docs.fivem.net/peds/${s}.webp`;
 // Official GTA V logo, linked from the GTA Wiki (file page: https://gta.fandom.com/wiki/File:GTAV-Logo.png), never copied.
 const GTAV_LOGO = 'https://static.wikia.nocookie.net/gtawiki/images/1/11/GTAV-Logo.png/revision/latest?cb=20130425164709';
 const ART = name => `/assets/images/cards/${name}.webp`;
+// Banner of a section: our illustration with the official logo (linked) over it.
+const hero = (name, logo) => `<div class="dd-hero"><img class="dd-banner" src="{{ '${ART(name)}' | relative_url }}" alt="" width="960" height="540"><img class="dd-overlay" src="${logo}" alt=""></div>`;
 const wikiUrl = t => 'https://gta.fandom.com/wiki/' + encodeURI(t.replace(/ /g, '_'));
 const fileUrl = f => wikiUrl('File:' + f);
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -63,4 +65,4 @@ for (const m of makers) for (const t of m.wikiWeapons) makerOf[t.replace(/ \(HD 
 const weaponCat = w => WEAPON_CATS.find(c => c[1].includes(w.group));
 for (const w of weapons) if (!weaponCat(w)) throw new Error('no category for weapon group ' + w.group);
 
-module.exports = { ROOT, DATA, DATE, DATE_2, LANGS, vehicles, CARDS, COMPONENTS, brands, others, weapons, makers, zones, interiors, peds, missions, companies, productBrands, ipls, dlcPacks, LINKS, FIVEM_PED, CLASSES, CLASS_SLUG, CLASS_PIC, KIND, KIND_ORDER, WEAPON_CATS, FIVEM_VEHICLE, GTAV_LOGO, ART, wikiUrl, fileUrl, esc, dlcLabel, brandByMake, bySpawn, byName, makerOf, weaponCat };
+module.exports = { ROOT, DATA, DATE, DATE_2, LANGS, vehicles, CARDS, COMPONENTS, brands, others, weapons, makers, zones, interiors, peds, missions, companies, productBrands, ipls, dlcPacks, LINKS, FIVEM_PED, CLASSES, CLASS_SLUG, CLASS_PIC, KIND, KIND_ORDER, WEAPON_CATS, FIVEM_VEHICLE, GTAV_LOGO, ART, hero, wikiUrl, fileUrl, esc, dlcLabel, brandByMake, bySpawn, byName, makerOf, weaponCat };

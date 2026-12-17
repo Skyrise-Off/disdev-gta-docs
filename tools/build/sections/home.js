@@ -1,5 +1,5 @@
 // Home page, GTA V page and the natives page.
-const { vehicles, weapons, brands, GTAV_LOGO, ART } = require('../lib/data.js');
+const { vehicles, weapons, brands, GTAV_LOGO, ART, hero } = require('../lib/data.js');
 const { logoWidth } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
 const ORGS = require('../i18n/orgs.js');
@@ -10,7 +10,7 @@ const { homeLine: aboutLine } = require('./about.js');
 
 module.exports = function buildHome(lang, s) {
   const { t, S, HX, T, n } = s;
-  page(lang, 'index.md', { title: T.home, nav_order: 1, permalink: link(lang, '/'), cards: [{ title: 'GTA V', url: link(lang, '/gta-v/'), image: GTAV_LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(674 / 515), text: t.home.gtavText }, { title: 'FiveM', url: link(lang, '/fivem/'), image: 'https://github.com/citizenfx.png?size=160', fit: 'contain', text: (FX[lang] || FX.en).homeText }, { title: 'GTA VI', url: link(lang, '/gta-vi/'), image: VI.homeImage, text: VI.homeText(lang) }] }, `
+  page(lang, 'index.md', { title: T.home, nav_order: 1, permalink: link(lang, '/'), cards: [{ title: 'GTA V', url: link(lang, '/gta-v/'), image: ART('gta-v'), overlay: GTAV_LOGO, text: t.home.gtavText }, { title: 'FiveM', url: link(lang, '/fivem/'), image: 'https://github.com/citizenfx.png?size=160', fit: 'contain', text: (FX[lang] || FX.en).homeText }, { title: 'GTA VI', url: link(lang, '/gta-vi/'), image: ART('gta-vi'), overlay: VI.logo, text: VI.homeText(lang) }] }, `
 # DisDev GTA Docs
 
 ${t.home.intro}
@@ -44,7 +44,7 @@ ${aboutLine(lang)}
   ] }, `
 # ${T.gtav}
 
-<img class="dd-banner" src="{{ '/assets/images/cards/gta-v.webp' | relative_url }}" alt="" width="960" height="540">
+${hero('gta-v', GTAV_LOGO)}
 
 ${t.gtav.intro}
 

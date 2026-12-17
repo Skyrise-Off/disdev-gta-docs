@@ -7,17 +7,20 @@ cards:
   - title: "Prezentare și lansare"
     url: "/ro/gta-vi/overview.html"
     text: "Lansare, platforme, amânări și ce se știe oficial."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/2/25/GTAVI-CoverArt.jpg/revision/latest/scale-to-width-down/480"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480"
+    fit: "logo"
+    tone: "dark"
+    logo_w: 48
     icon: "rocket"
   - title: "Locuri"
     url: "/ro/gta-vi/locations.html"
     text: "Leonida, Vice City și regiunile prezentate de Rockstar."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/f/fa/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS8.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/cards/vi-locations.webp"
     icon: "map-pin"
   - title: "Personaje"
     url: "/ro/gta-vi/characters.html"
     text: "Protagoniștii și personajele principale prezentate de Rockstar."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/9/99/Artwork-JasonandLuciaTrailer2-GTAVI.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/cards/vi-characters.webp"
     icon: "users"
   - title: "Grupuri, servicii și meserii"
     url: "/ro/gta-vi/groups.html"
@@ -27,22 +30,18 @@ cards:
   - title: "Vehicule și mărci"
     url: "/ro/gta-vi/vehicles/"
     text: "Toate vehiculele pe care wiki-ul GTA le listează pentru GTA VI, și mărcile."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/0/00/Declasse_Akane.png/revision/latest/scale-to-width-down/480"
-    fit: "contain"
+    image: "/assets/images/cards/vi-vehicles.webp"
     badge: "306 vehicule"
     icon: "car"
   - title: "Gameplay"
     url: "/ro/gta-vi/gameplay.html"
     text: "Sisteme raportate de comunitate: căutarea poliției, securitatea vehiculelor, garaje, viața de zi cu zi."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/c/c9/OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS5.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/cards/vi-gameplay.webp"
     icon: "device-gamepad-2"
   - title: "Surse"
     url: "/ro/gta-vi/sources.html"
     text: "De unde vine fiecare informație, cu datele consultării."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480"
-    fit: "logo"
-    tone: "dark"
-    logo_w: 48
+    image: "/assets/images/cards/vi-sources.webp"
     icon: "book"
 permalink: "/ro/gta-vi/"
 icon: "beach"
@@ -54,10 +53,12 @@ generated: true
 
 # GTA VI
 
-<img class="dd-banner" src="https://static.wikia.nocookie.net/gtawiki/images/0/05/Artwork-Trailer1-original-GTAVI.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540">
+<div class="dd-hero"><img class="dd-banner" src="{{ '/assets/images/cards/gta-vi.webp' | relative_url }}" alt="" width="960" height="540"><img class="dd-overlay" src="https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480" alt=""></div>
 
 Ce este public despre GTA VI: lansare, locuri, personaje, vehicule și gameplay. Fiecare informație are sursă.
 
 {% include cards.html items=page.cards %}
+
+**Imagini.** Imaginile vehiculelor și armelor, precum și logourile mărcilor sunt afișate de pe site-urile sursă (documentația FiveM, GTA Wiki); aparțin Rockstar Games și nu sunt stocate aici. Ilustrațiile cardurilor de categorie au fost generate cu AI (ChatGPT): nu sunt grafică Rockstar.
 
 <small>Nume și imagini: wiki-ul GTA (gta.fandom.com), consultat pe 14 decembrie 2026, neverificate la Rockstar. Imaginile sunt legate, niciodată copiate (Rockstar Games).</small>

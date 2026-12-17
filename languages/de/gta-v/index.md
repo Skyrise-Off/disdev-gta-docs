@@ -69,7 +69,7 @@ generated: true
 
 # GTA V
 
-<img class="dd-banner" src="{{ '/assets/images/cards/gta-v.webp' | relative_url }}" alt="" width="960" height="540">
+<div class="dd-hero"><img class="dd-banner" src="{{ '/assets/images/cards/gta-v.webp' | relative_url }}" alt="" width="960" height="540"><img class="dd-overlay" src="https://static.wikia.nocookie.net/gtawiki/images/1/11/GTAV-Logo.png/revision/latest?cb=20130425164709" alt=""></div>
 
 Wähle eine Kategorie.
 

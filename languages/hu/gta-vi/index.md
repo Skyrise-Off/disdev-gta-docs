@@ -7,17 +7,20 @@ cards:
   - title: "Áttekintés és megjelenés"
     url: "/hu/gta-vi/overview.html"
     text: "Megjelenés, platformok, halasztások és ami hivatalosan ismert."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/2/25/GTAVI-CoverArt.jpg/revision/latest/scale-to-width-down/480"
+    image: "https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480"
+    fit: "logo"
+    tone: "dark"
+    logo_w: 48
     icon: "rocket"
   - title: "Helyszínek"
     url: "/hu/gta-vi/locations.html"
     text: "Leonida, Vice City és a Rockstar által bemutatott régiók."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/f/fa/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS8.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/cards/vi-locations.webp"
     icon: "map-pin"
   - title: "Szereplők"
     url: "/hu/gta-vi/characters.html"
     text: "A Rockstar által bemutatott főhősök és fontos szereplők."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/9/99/Artwork-JasonandLuciaTrailer2-GTAVI.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/cards/vi-characters.webp"
     icon: "users"
   - title: "Csoportok, szolgálatok és foglalkozások"
     url: "/hu/gta-vi/groups.html"
@@ -27,22 +30,18 @@ cards:
   - title: "Járművek és márkák"
     url: "/hu/gta-vi/vehicles/"
     text: "Az összes jármű, amelyet a GTA wiki a GTA VI-hoz listáz, és a márkák."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/0/00/Declasse_Akane.png/revision/latest/scale-to-width-down/480"
-    fit: "contain"
+    image: "/assets/images/cards/vi-vehicles.webp"
     badge: "306 jármű"
     icon: "car"
   - title: "Játékmenet"
     url: "/hu/gta-vi/gameplay.html"
     text: "A közösség által jelentett rendszerek: rendőrségi körözés, járműbiztonság, garázsok, mindennapi élet."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/c/c9/OfficialScreenshots-GTAVI-PromotionalWebsite-JasonDuval-SS5.jpg/revision/latest/scale-to-width-down/480"
+    image: "/assets/images/cards/vi-gameplay.webp"
     icon: "device-gamepad-2"
   - title: "Források"
     url: "/hu/gta-vi/sources.html"
     text: "Honnan származik minden adat, a megtekintés dátumával."
-    image: "https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480"
-    fit: "logo"
-    tone: "dark"
-    logo_w: 48
+    image: "/assets/images/cards/vi-sources.webp"
     icon: "book"
 permalink: "/hu/gta-vi/"
 icon: "beach"
@@ -54,10 +53,12 @@ generated: true
 
 # GTA VI
 
-<img class="dd-banner" src="https://static.wikia.nocookie.net/gtawiki/images/0/05/Artwork-Trailer1-original-GTAVI.png/revision/latest/scale-to-width-down/960" alt="" width="960" height="540">
+<div class="dd-hero"><img class="dd-banner" src="{{ '/assets/images/cards/gta-vi.webp' | relative_url }}" alt="" width="960" height="540"><img class="dd-overlay" src="https://static.wikia.nocookie.net/gtawiki/images/2/23/Logo-GTAVI.png/revision/latest/scale-to-width-down/480" alt=""></div>
 
 Ami a GTA VI-ról nyilvános: megjelenés, helyszínek, szereplők, járművek és játékmenet. Minden adat forrással.
 
 {% include cards.html items=page.cards %}
+
+**Képek.** A járművek és fegyverek képei, valamint a márkalogók a forrásoldalukról jelennek meg (FiveM-dokumentáció, GTA Wiki); a Rockstar Games tulajdonát képezik, és nem itt tároljuk őket. A kategóriakártyák illusztrációi MI-vel (ChatGPT) készültek: nem a Rockstar grafikái.
 
 <small>Nevek és képek: GTA wiki (gta.fandom.com), megtekintve 2026. december 14-én, a Rockstarnál nem ellenőrizve. A képek hivatkozottak, soha nem másoltak (Rockstar Games).</small>
