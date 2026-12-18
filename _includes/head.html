@@ -47,10 +47,12 @@
     {%- assign dd_new = '"headline":"' | append: site.title | append: '"' -%}
     {%- assign dd_seo = dd_seo | replace: dd_old, dd_new -%}
   {%- endif -%}
-  {%- comment -%} Language of the preview: og:locale of the page language (jekyll-seo-tag writes en_US); description: page.description, written by the build in the page language. {%- endcomment -%}
+  {%- comment -%} Language of the preview: og:locale of the page language (jekyll-seo-tag writes the page lang as is, such as pt_br); description: page.description, written by the build in the page language. {%- endcomment -%}
   {%- assign dd_i18n = site.data.i18n[page.lang] -%}
   {%- if dd_i18n.locale -%}
-    {%- assign dd_seo = dd_seo | replace: '<meta property="og:locale" content="en_US" />', '' -%}
+    {%- assign dd_seo_locale = page.lang | default: site.lang | default: 'en_US' | replace: '-', '_' -%}
+    {%- capture dd_seo_old %}<meta property="og:locale" content="{{ dd_seo_locale }}" />{% endcapture -%}
+    {%- assign dd_seo = dd_seo | replace: dd_seo_old, '' -%}
     {%- capture dd_locale %}<meta property="og:locale" content="{{ dd_i18n.locale }}" />{% endcapture -%}
     {%- assign dd_seo = dd_seo | append: dd_locale -%}
   {%- endif -%}
