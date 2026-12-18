@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "Jak si GTA VI stojí z pohledu tvůrců skriptů a serverů k 17. prosinci 2026. Stručně: hra vyšla jen na konzolích a pro PC ani FiveM nebylo nic oznámeno. Nepublikujeme spekulace o datu pro PC.",
+  "gta-vi-dev.release-date-platforms.name": "Vydání a platformy",
+  "gta-vi-dev.release-date-platforms.text": "Vydáno 19. listopadu 2026 na PlayStation 5 a Xbox Series X|S.",
+  "gta-vi-dev.pc-version.name": "Verze pro PC",
+  "gta-vi-dev.pc-version.text": "Rockstar ji neoznámil: žádná verze, datum, obchod ani systémové požadavky k 17. prosinci 2026.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM pro GTA VI",
+  "gta-vi-dev.fivem-gta6.text": "Rockstar ani Cfx.re nic neoznámili. FiveM a RedM zůstávají platformami pro GTA V a Red Dead Redemption 2 a bez verze pro PC není na čem FiveM provozovat.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Rockstar jej spustil v lednu 2026 jako oficiální obchod s módy pro FiveM a RedM. Pokrývá GTA V a Red Dead Redemption 2.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Zásady Rockstaru pro mody",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "Zveřejněny 10. září 2026 pro GTA VI, GTA V a Red Dead Redemption 2. Zakazují mísit mapy, postavy či assety z jedné hry Rockstaru do druhé a umožňují zpeněžení jen schválenými kanály.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Assety z jiných her",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Servery nesmějí importovat mapy ani assety z jiných her, ani z her Rockstaru. Média uvádějí dvoutýdenní pozastavení pro potvrzené porušovatele a ukončení při opakování. Původní příspěvek Cfx.re se nepodařilo najít.",
+  "gta-vi-dev.scripting-data.name": "Skriptovací data",
+  "gta-vi-dev.scripting-data.text": "Nic oficiálního není zveřejněno: žádné nativy, názvy modelů, spawn názvy ani skriptovací API. Názvy na tomto webu jsou zobrazované názvy z hry, nikoli spawn názvy."
+}

@@ -55,7 +55,7 @@ module.exports = function buildGroups(lang, s) {
   const GT = O.titles, ST = X.titles;
   const vehGrid = (list, b, dirs) => vgrid(list.map(v => {
     const html = vehicleCard(bySpawn[v.s], t, L, { brands: `${b}vehicles/brands/`, catalogue: `${b}vehicles/catalogue/`, groups: dirs }, { nameHref: `${b}vehicles/catalogue/${CLASS_SLUG[bySpawn[v.s].class]}.html#${v.s}` });
-    return v.note ? html.replace(/<\/dl>/, `<div class="vnote"><dt>${X.l.note}</dt><dd><span class="vval">${esc(vNote(v.note))}</span></dd></div></dl>`) : html;
+    return v.note ? html.replace(/<\/dl>/, `<div class="vnote"><dt>${X.l.note}</dt><dd><span class="vval">${esc(v.done ? v.note : vNote(v.note))}</span></dd></div></dl>`) : html;
   }));
 
   // ---------- section page and the three categories ----------
@@ -103,7 +103,7 @@ ${c.intro}${note()}
 `);
     for (const x of subs) {
       newPage();
-      const extra = x.cat === 'police' && otherLaw.length ? `\n## ${X.l.otherLaw}\n\n${X.l.otherLawText}\n\n${vehGrid(otherLaw.map(v => ({ s: v.s, note: D(`groups.other-law.${v.s}.reason`, v.reason, 'why this police vehicle belongs to no group') })), '../../', '../')}\n` : '';
+      const extra = x.cat === 'police' && otherLaw.length ? `\n## ${X.l.otherLaw}\n\n${X.l.otherLawText}\n\n${vehGrid(otherLaw.map(v => ({ s: v.s, note: D(`groups.other-law.${v.s}.reason`, v.reason, 'why this police vehicle belongs to no group'), done: true })), '../../', '../')}\n` : '';
       page(lang, `gta-v/groups/${c.slug}/${x.slug}.md`, { title: ST[x.key], parent: c.title, grand_parent: GT.groups, nav_exclude: true, has_toc: false }, `
 # ${ST[x.key]}
 
@@ -177,7 +177,7 @@ ${consulted}${note()}
   const gameJob = j => ({ slug: j.slug, name: j.name, vehicles: j.vehicles, peds: j.peds, kind: j.category, summary: j.summary, place: j.place, source: j.source });
   const jobPic = j => {
     const v = j.vehicles.find(vehImg), p = j.peds.find(pedImg);
-    return v ? picture(vehImg(v), j.name, t.words.noImage, 'contain') : p ? picture(pedImg(p), j.name, t.words.noImage, 'contain', 'person') : glyphPicture('tool', t.words.noImage);
+    return v ? picture(vehImg(v), jName(j), t.words.noImage, 'contain') : p ? picture(pedImg(p), jName(j), t.words.noImage, 'contain', 'person') : glyphPicture('tool', t.words.noImage);
   };
   const jobCard = j => vcard({ id: j.slug, media: jobPic(j), body: `${cardName(jName(j), `${j.slug}.html`)}<p class="vdesc">${esc(jSummary(j))}</p><dl class="vfields">${[
     j.place ? row(O.f.place, esc(j.place), j.place) : '', j.vehicles.length ? row(O.f.veh, String(j.vehicles.length)) : '', j.peds.length ? row(O.f.ped, String(j.peds.length)) : ''].join('')}</dl>` });

@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "Jak wygląda sytuacja GTA VI dla osób tworzących skrypty i serwery, stan na 17 grudnia 2026. Krótko: gra jest tylko na konsolach i nic nie ogłoszono dla PC ani FiveM. Nie publikujemy plotek o dacie wersji PC.",
+  "gta-vi-dev.release-date-platforms.name": "Premiera i platformy",
+  "gta-vi-dev.release-date-platforms.text": "Wydana 19 listopada 2026 na PlayStation 5 i Xbox Series X|S.",
+  "gta-vi-dev.pc-version.name": "Wersja na PC",
+  "gta-vi-dev.pc-version.text": "Nie została ogłoszona przez Rockstar: brak wersji, daty, sklepu i wymagań systemowych, stan na 17 grudnia 2026.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM dla GTA VI",
+  "gta-vi-dev.fivem-gta6.text": "Rockstar ani Cfx.re niczego nie ogłosili. FiveM i RedM pozostają platformami dla GTA V i Red Dead Redemption 2, a bez wersji na PC nie ma na czym uruchomić FiveM.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Uruchomiony w styczniu 2026 przez Rockstar jako oficjalny sklep z modami do FiveM i RedM. Obejmuje GTA V i Red Dead Redemption 2.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Zasady Rockstar dotyczące modów",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "Opublikowane 10 września 2026 dla GTA VI, GTA V i Red Dead Redemption 2. Zabraniają mieszania map, postaci i zasobów z jednej gry Rockstar w innej, a zarabianie dopuszczają tylko oficjalnymi kanałami.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Zasoby z innych gier",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Serwery nie mogą importować map ani zasobów z innych gier, także od Rockstar. Prasa donosi o dwutygodniowym zawieszeniu za potwierdzone naruszenie i o usunięciu przy powtórkach. Oryginalnego wpisu Cfx.re nie znaleziono.",
+  "gta-vi-dev.scripting-data.name": "Dane do skryptowania",
+  "gta-vi-dev.scripting-data.text": "Nic oficjalnego nie zostało opublikowane: brak natywek, nazw modeli, nazw spawnu i API skryptów. Nazwy na tej stronie to nazwy wyświetlane widoczne w grze, a nie nazwy spawnu."
+}

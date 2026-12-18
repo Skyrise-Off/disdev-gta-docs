@@ -105,7 +105,7 @@ We read decompiled game scripts only for facts (no code is copied). Verified fac
 
 - [`RequestIpl`](https://docs.fivem.net/natives/?_0x41B4893843BBDB74), `RemoveIpl.md`, `IsIplActive.md`
 - [`IsInteriorReady`](https://docs.fivem.net/natives/?_0x6726BDCCC1932F0E)
-- DisDev IPL design notes, DisDev IPL design notes
+- DisDev IPL design notes
 - DisDev IPL source: `client/apply.lua`, `client/specials.lua`, `data/basegame.json`, `data/mp2025_02.json`, the DisDev IPL catalogue format
 - `bob74_ipl` (MIT, read only): `lib/common.lua`, `lib/observers/mansionCullHandler.lua`
 - the FiveM documentation

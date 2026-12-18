@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "So steht GTA VI für Script- und Server-Entwickler, Stand 17. Dezember 2026. Kurz gesagt: Das Spiel erscheint nur für Konsolen, für PC oder FiveM ist nichts angekündigt. Gerüchte über einen PC-Termin veröffentlichen wir nicht.",
+  "gta-vi-dev.release-date-platforms.name": "Release und Plattformen",
+  "gta-vi-dev.release-date-platforms.text": "Am 19. November 2026 für PlayStation 5 und Xbox Series X|S erschienen.",
+  "gta-vi-dev.pc-version.name": "PC-Version",
+  "gta-vi-dev.pc-version.text": "Von Rockstar nicht angekündigt: keine Version, kein Termin, kein Store, keine Systemanforderungen, Stand 17. Dezember 2026.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM für GTA VI",
+  "gta-vi-dev.fivem-gta6.text": "Weder von Rockstar noch von Cfx.re wurde etwas angekündigt. FiveM und RedM bleiben Plattformen für GTA V und Red Dead Redemption 2, und ohne PC-Version gibt es nichts, worauf FiveM laufen könnte.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Im Januar 2026 von Rockstar als offizieller Store für FiveM- und RedM-Mods gestartet. Er deckt GTA V und Red Dead Redemption 2 ab.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Rockstar-Mod-Richtlinien",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "Am 10. September 2026 für GTA VI, GTA V und Red Dead Redemption 2 veröffentlicht. Sie verbieten, Karten, Charaktere oder Assets eines Rockstar-Spiels in ein anderes zu übernehmen, und erlauben Monetarisierung nur über freigegebene Kanäle.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Assets aus anderen Spielen",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Server dürfen keine Karten oder Assets aus anderen Spielen importieren, auch nicht von Rockstar. Laut Presse gibt es bei bestätigten Verstößen eine zweiwöchige Sperre und bei Wiederholung die Kündigung. Der ursprüngliche Beitrag von Cfx.re wurde nicht gefunden.",
+  "gta-vi-dev.scripting-data.name": "Scripting-Daten",
+  "gta-vi-dev.scripting-data.text": "Offiziell ist nichts veröffentlicht: keine Natives, Modellnamen, Spawn-Namen oder Script-API. Die Namen auf dieser Seite sind im Spiel sichtbare Anzeigenamen, keine Spawn-Namen."
+}

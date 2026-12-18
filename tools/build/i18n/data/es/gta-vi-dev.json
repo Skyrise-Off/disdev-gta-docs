@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "Dónde está GTA VI para quienes crean scripts y servidores, a 17 de diciembre de 2026. La respuesta corta: el juego solo está en consolas y no hay nada anunciado para PC ni para FiveM. No publicamos rumores sobre una fecha para PC.",
+  "gta-vi-dev.release-date-platforms.name": "Lanzamiento y plataformas",
+  "gta-vi-dev.release-date-platforms.text": "Lanzado el 19 de noviembre de 2026 en PlayStation 5 y Xbox Series X|S.",
+  "gta-vi-dev.pc-version.name": "Versión para PC",
+  "gta-vi-dev.pc-version.text": "Rockstar no la ha anunciado: ni versión, ni fecha, ni tienda, ni requisitos del sistema, a 17 de diciembre de 2026.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM para GTA VI",
+  "gta-vi-dev.fivem-gta6.text": "Rockstar y Cfx.re no han anunciado nada. FiveM y RedM siguen siendo plataformas para GTA V y Red Dead Redemption 2, y sin versión para PC no hay dónde ejecutar FiveM.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Lanzado por Rockstar en enero de 2026 como tienda oficial de mods para FiveM y RedM. Cubre GTA V y Red Dead Redemption 2.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Normas de Rockstar para mods",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "Publicadas el 10 de septiembre de 2026 para GTA VI, GTA V y Red Dead Redemption 2. Prohíben mezclar mapas, personajes o recursos de un juego de Rockstar en otro, y solo permiten monetizar por canales aprobados.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Recursos de otros juegos",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Los servidores no pueden importar mapas ni recursos de otros juegos, ni siquiera de Rockstar. La prensa habla de dos semanas de suspensión para quien lo incumpla y del cierre en caso de reincidencia. No se encontró la publicación original de Cfx.re.",
+  "gta-vi-dev.scripting-data.name": "Datos de scripting",
+  "gta-vi-dev.scripting-data.text": "No hay nada oficial publicado: ni natives, ni nombres de modelos, ni nombres de aparición (spawn), ni API de scripts. Los nombres de este sitio son los que se ven en el juego, no nombres de spawn."
+}

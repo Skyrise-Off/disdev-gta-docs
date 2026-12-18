@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "Situația GTA VI pentru cei care fac scripturi și servere, la 17 decembrie 2026. Răspunsul scurt: jocul există doar pe console și nimic nu este anunțat pentru PC sau FiveM. Nu publicăm zvonuri despre o dată pentru PC.",
+  "gta-vi-dev.release-date-platforms.name": "Lansare și platforme",
+  "gta-vi-dev.release-date-platforms.text": "Lansat pe 19 noiembrie 2026 pe PlayStation 5 și Xbox Series X|S.",
+  "gta-vi-dev.pc-version.name": "Versiunea pentru PC",
+  "gta-vi-dev.pc-version.text": "Neanunțată de Rockstar: nicio versiune, dată, magazin sau cerințe de sistem, la 17 decembrie 2026.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM pentru GTA VI",
+  "gta-vi-dev.fivem-gta6.text": "Nimic anunțat de Rockstar sau Cfx.re. FiveM și RedM rămân platforme pentru GTA V și Red Dead Redemption 2, iar fără o versiune pentru PC nu există pe ce să ruleze FiveM.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Lansat în ianuarie 2026 de Rockstar ca magazin oficial pentru modurile FiveM și RedM. Acoperă GTA V și Red Dead Redemption 2.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Regulile Rockstar pentru moduri",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "Publicate pe 10 septembrie 2026 pentru GTA VI, GTA V și Red Dead Redemption 2. Interzic amestecarea hărților, personajelor sau asset-urilor dintr-un joc Rockstar în altul și permit monetizarea doar prin canale aprobate.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Asset-uri din alte jocuri",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Serverele nu au voie să importe hărți sau asset-uri din alte jocuri, nici măcar Rockstar. Presa relatează o suspendare de două săptămâni pentru cei confirmați și excludere pentru recidiviști. Postarea originală Cfx.re nu a fost găsită.",
+  "gta-vi-dev.scripting-data.name": "Date de scripting",
+  "gta-vi-dev.scripting-data.text": "Nu s-a publicat nimic oficial: fără native, nume de modele, nume de spawn sau API de scripting. Numele de pe acest site sunt nume afișate văzute în joc, nu nume de spawn."
+}

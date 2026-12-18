@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "Où en est GTA VI pour celles et ceux qui créent des scripts et des serveurs, au 17 décembre 2026. En bref : le jeu n'existe que sur consoles, et rien n'est annoncé pour PC ou FiveM. Nous ne publions pas de rumeurs sur une date PC.",
+  "gta-vi-dev.release-date-platforms.name": "Sortie et plateformes",
+  "gta-vi-dev.release-date-platforms.text": "Sorti le 19 novembre 2026 sur PlayStation 5 et Xbox Series X|S.",
+  "gta-vi-dev.pc-version.name": "Version PC",
+  "gta-vi-dev.pc-version.text": "Non annoncée par Rockstar : ni version, ni date, ni boutique, ni configuration requise, au 17 décembre 2026.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM pour GTA VI",
+  "gta-vi-dev.fivem-gta6.text": "Rien d'annoncé par Rockstar ni par Cfx.re. FiveM et RedM restent des plateformes pour GTA V et Red Dead Redemption 2, et sans version PC, FiveM n'a rien sur quoi tourner.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Lancée en janvier 2026 par Rockstar comme boutique officielle des mods FiveM et RedM. Elle couvre GTA V et Red Dead Redemption 2.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Règles de Rockstar pour les mods",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "Publiées le 10 septembre 2026 pour GTA VI, GTA V et Red Dead Redemption 2. Elles interdisent de mélanger cartes, personnages ou ressources d'un jeu Rockstar dans un autre, et n'autorisent la monétisation que par les canaux approuvés.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Ressources d'autres jeux",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Les serveurs ne peuvent pas importer de cartes ou de ressources d'autres jeux, même de Rockstar. La presse fait état d'une suspension de deux semaines pour les contrevenants confirmés et d'une résiliation en cas de récidive. Le message d'origine de Cfx.re n'a pas été retrouvé.",
+  "gta-vi-dev.scripting-data.name": "Données de script",
+  "gta-vi-dev.scripting-data.text": "Rien d'officiel n'est publié : ni natives, ni noms de modèles, ni noms d'apparition, ni API de script. Les noms de ce site sont des noms d'affichage vus dans le jeu, pas des noms d'apparition."
+}

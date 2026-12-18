@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "A GTA VI helyzete a scriptet és szervert készítők számára, 2026. december 17-i állapot szerint. A rövid válasz: a játék csak konzolokon van, és PC-re vagy FiveM-re vonatkozóan semmit sem jelentettek be. PC-s megjelenési dátumról szóló pletykákat nem közlünk.",
+  "gta-vi-dev.release-date-platforms.name": "Megjelenés és platformok",
+  "gta-vi-dev.release-date-platforms.text": "2026. november 19-én jelent meg PlayStation 5-ön és Xbox Series X|S-en.",
+  "gta-vi-dev.pc-version.name": "PC-s változat",
+  "gta-vi-dev.pc-version.text": "A Rockstar nem jelentette be: nincs verzió, dátum, áruház vagy rendszerkövetelmény, 2026. december 17-i állapot szerint.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM a GTA VI-hoz",
+  "gta-vi-dev.fivem-gta6.text": "A Rockstar és a Cfx.re sem jelentett be semmit. A FiveM és a RedM továbbra is a GTA V és a Red Dead Redemption 2 platformja, és PC-s változat nélkül nincs min futtatni a FiveM-et.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "A Rockstar 2026 januárjában indította el a FiveM- és RedM-modok hivatalos áruházaként. A GTA V-öt és a Red Dead Redemption 2-t fedi le.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "A Rockstar modszabályai",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "2026. szeptember 10-én jelentek meg a GTA VI, a GTA V és a Red Dead Redemption 2 számára. Tiltják, hogy egy Rockstar-játék térképeit, karaktereit vagy asseteit egy másikba keverjék, és a pénzzé tételt csak jóváhagyott csatornákon engedik.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Más játékok assetei",
+  "gta-vi-dev.cfx-cross-game-assets.text": "A szerverek nem importálhatnak más játékokból térképeket vagy asseteket, még Rockstar-játékokból sem. A sajtó szerint a megerősített szabályszegők kéthetes felfüggesztést kapnak, az ismétlők pedig megszüntetést. Az eredeti Cfx.re-bejegyzést nem találtuk meg.",
+  "gta-vi-dev.scripting-data.name": "Scripting adatok",
+  "gta-vi-dev.scripting-data.text": "Semmi hivatalos nem jelent meg: nincsenek native-ok, modellnevek, spawn nevek vagy script API. Az oldalon szereplő nevek a játékban látott megjelenített nevek, nem spawn nevek."
+}

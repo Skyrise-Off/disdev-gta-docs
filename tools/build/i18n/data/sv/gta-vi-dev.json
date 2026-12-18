@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "Läget för GTA VI för dig som gör skript och servrar, per den 17 december 2026. Kort svar: spelet finns bara på konsol, och inget är tillkännagivet för PC eller FiveM. Vi publicerar inga rykten om ett PC-datum.",
+  "gta-vi-dev.release-date-platforms.name": "Release och plattformar",
+  "gta-vi-dev.release-date-platforms.text": "Släpptes den 19 november 2026 till PlayStation 5 och Xbox Series X|S.",
+  "gta-vi-dev.pc-version.name": "PC-version",
+  "gta-vi-dev.pc-version.text": "Inte tillkännagiven av Rockstar: ingen version, inget datum, ingen butik och inga systemkrav, per den 17 december 2026.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM för GTA VI",
+  "gta-vi-dev.fivem-gta6.text": "Inget tillkännagivet av Rockstar eller Cfx.re. FiveM och RedM är fortsatt plattformar för GTA V och Red Dead Redemption 2, och utan PC-version finns inget att köra FiveM på.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Lanserades i januari 2026 av Rockstar som den officiella butiken för FiveM- och RedM-moddar. Den gäller GTA V och Red Dead Redemption 2.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Rockstars riktlinjer för moddar",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "Publicerades den 10 september 2026 för GTA VI, GTA V och Red Dead Redemption 2. De förbjuder att blanda kartor, karaktärer eller tillgångar från ett Rockstar-spel in i ett annat, och tillåter intäkter endast via godkända kanaler.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Tillgångar från andra spel",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Servrar får inte importera kartor eller tillgångar från andra spel, inte ens från Rockstar. Pressen rapporterar två veckors avstängning för bekräftade överträdare och permanent avstängning vid upprepning. Det ursprungliga inlägget från Cfx.re hittades inte.",
+  "gta-vi-dev.scripting-data.name": "Skriptdata",
+  "gta-vi-dev.scripting-data.text": "Inget officiellt är publicerat: inga natives, modellnamn, spawn-namn eller skript-API. Namnen på den här sidan är visningsnamn som syns i spelet, inte spawn-namn."
+}

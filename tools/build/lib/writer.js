@@ -53,7 +53,8 @@ function flushPages() {
       if (!r.front.nav_exclude || !r.front.parent) continue;
       let cur = r, hops = 0, found = null;
       while (cur && cur.front.parent && hops++ < 5) {
-        const c = list.filter(x => x !== cur && x.front.title === cur.front.parent && (x.front.parent || null) === (cur.front.grand_parent || null));
+        const top = f => f.rel.split('/')[0]; // GTA V and GTA VI can share a title ("Jobs"): the parent is in the same section
+        const c = list.filter(x => x !== cur && top(x) === top(cur) && x.front.title === cur.front.parent && (x.front.parent || null) === (cur.front.grand_parent || null));
         const listed = c.find(x => !x.front.nav_exclude);
         if (listed) { found = listed; break; }
         cur = c[0];

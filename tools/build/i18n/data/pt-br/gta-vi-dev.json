@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "A situação do GTA VI para quem cria scripts e servidores, em 17 de dezembro de 2026. Resumindo: o jogo existe só em consoles e nada foi anunciado para PC ou FiveM. Não publicamos boatos sobre uma data para PC.",
+  "gta-vi-dev.release-date-platforms.name": "Lançamento e plataformas",
+  "gta-vi-dev.release-date-platforms.text": "Lançado em 19 de novembro de 2026 para PlayStation 5 e Xbox Series X|S.",
+  "gta-vi-dev.pc-version.name": "Versão para PC",
+  "gta-vi-dev.pc-version.text": "Não anunciada pela Rockstar: sem versão, data, loja nem requisitos de sistema, em 17 de dezembro de 2026.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM para o GTA VI",
+  "gta-vi-dev.fivem-gta6.text": "Nada anunciado pela Rockstar ou pela Cfx.re. FiveM e RedM continuam sendo plataformas para o GTA V e o Red Dead Redemption 2 e, sem versão para PC, não há onde rodar o FiveM.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Lançado em janeiro de 2026 pela Rockstar como loja oficial de mods de FiveM e RedM. Abrange o GTA V e o Red Dead Redemption 2.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Diretrizes de mods da Rockstar",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "Publicadas em 10 de setembro de 2026 para o GTA VI, o GTA V e o Red Dead Redemption 2. Proíbem misturar mapas, personagens ou assets de um jogo da Rockstar em outro e só permitem monetização por canais aprovados.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Assets de outros jogos",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Os servidores não podem importar mapas ou assets de outros jogos, nem mesmo da Rockstar. A imprensa relata suspensão de duas semanas para infratores confirmados e banimento definitivo em caso de reincidência. A publicação original da Cfx.re não foi encontrada.",
+  "gta-vi-dev.scripting-data.name": "Dados de script",
+  "gta-vi-dev.scripting-data.text": "Nada oficial foi publicado: sem natives, nomes de modelos, nomes de spawn nem API de script. Os nomes deste site são nomes de exibição vistos no jogo, não nomes de spawn."
+}

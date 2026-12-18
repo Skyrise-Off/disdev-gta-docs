@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "Hvor GTA VI står for dem, der laver scripts og servere, pr. 17. december 2026. Det korte svar: spillet findes kun til konsol, og intet er annonceret til PC eller FiveM. Vi udgiver ikke rygter om en PC-dato.",
+  "gta-vi-dev.release-date-platforms.name": "Udgivelse og platforme",
+  "gta-vi-dev.release-date-platforms.text": "Udgivet den 19. november 2026 til PlayStation 5 og Xbox Series X|S.",
+  "gta-vi-dev.pc-version.name": "PC-version",
+  "gta-vi-dev.pc-version.text": "Ikke annonceret af Rockstar: ingen version, dato, butik eller systemkrav pr. 17. december 2026.",
+  "gta-vi-dev.fivem-gta6.name": "FiveM til GTA VI",
+  "gta-vi-dev.fivem-gta6.text": "Intet annonceret af Rockstar eller Cfx.re. FiveM og RedM er fortsat platforme til GTA V og Red Dead Redemption 2, og uden en PC-version er der intet at køre FiveM på.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Lanceret i januar 2026 af Rockstar som den officielle butik for FiveM- og RedM-mods. Den dækker GTA V og Red Dead Redemption 2.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Rockstars retningslinjer for mods",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "Udgivet den 10. september 2026 for GTA VI, GTA V og Red Dead Redemption 2. De forbyder at blande kort, karakterer eller assets fra ét Rockstar-spil ind i et andet, og tillader kun monetarisering gennem godkendte kanaler.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Assets fra andre spil",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Servere må ikke importere kort eller assets fra andre spil, heller ikke Rockstar-spil. Pressen rapporterer en suspension på to uger for bekræftede overtrædere og udelukkelse ved gentagelser. Det oprindelige opslag fra Cfx.re blev ikke fundet.",
+  "gta-vi-dev.scripting-data.name": "Scripting-data",
+  "gta-vi-dev.scripting-data.text": "Intet officielt er udgivet: ingen natives, modelnavne, spawn-navne eller script-API. Navnene på dette websted er visningsnavne set i spillet, ikke spawn-navne."
+}

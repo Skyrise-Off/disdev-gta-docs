@@ -1,0 +1,17 @@
+{
+  "gta-vi-dev.intro": "GTA VI'nın script ve server geliştiricileri açısından 17 Aralık 2026 itibarıyla durumu. Kısa cevap: oyun yalnızca konsollarda ve PC ya da FiveM için hiçbir şey duyurulmadı. PC çıkış tarihi hakkında söylenti yayımlamıyoruz.",
+  "gta-vi-dev.release-date-platforms.name": "Çıkış ve platformlar",
+  "gta-vi-dev.release-date-platforms.text": "19 Kasım 2026'da PlayStation 5 ve Xbox Series X|S için çıktı.",
+  "gta-vi-dev.pc-version.name": "PC sürümü",
+  "gta-vi-dev.pc-version.text": "Rockstar tarafından duyurulmadı: 17 Aralık 2026 itibarıyla sürüm, tarih, mağaza veya sistem gereksinimi yok.",
+  "gta-vi-dev.fivem-gta6.name": "GTA VI için FiveM",
+  "gta-vi-dev.fivem-gta6.text": "Rockstar veya Cfx.re tarafından hiçbir şey duyurulmadı. FiveM ve RedM, GTA V ve Red Dead Redemption 2 için platform olarak kalır; PC sürümü olmadığı için FiveM'in çalışacağı bir yer de yoktur.",
+  "gta-vi-dev.cfx-marketplace.name": "Cfx Marketplace",
+  "gta-vi-dev.cfx-marketplace.text": "Ocak 2026'da Rockstar tarafından FiveM ve RedM modları için resmi mağaza olarak açıldı. GTA V ve Red Dead Redemption 2'yi kapsar.",
+  "gta-vi-dev.rockstar-mod-guidelines.name": "Rockstar mod kuralları",
+  "gta-vi-dev.rockstar-mod-guidelines.text": "GTA VI, GTA V ve Red Dead Redemption 2 için 10 Eylül 2026'da yayımlandı. Bir Rockstar oyunundaki haritaların, karakterlerin veya asset'lerin başka bir oyuna karıştırılmasını yasaklar ve gelir elde etmeye yalnızca onaylı kanallardan izin verir.",
+  "gta-vi-dev.cfx-cross-game-assets.name": "Diğer oyunlardan asset'ler",
+  "gta-vi-dev.cfx-cross-game-assets.text": "Server'lar, Rockstar oyunları dahil diğer oyunlardan harita veya asset aktaramaz. Basın, doğrulanan ihlalciler için iki haftalık askıya alma, tekrarlayanlar için hesabın kapatılmasını bildiriyor. Cfx.re'nin özgün duyurusu bulunamadı.",
+  "gta-vi-dev.scripting-data.name": "Script verileri",
+  "gta-vi-dev.scripting-data.text": "Resmi olarak hiçbir şey yayımlanmadı: native, model adı, spawn adı veya script API'si yok. Bu sitedeki adlar oyunda görülen görünen adlardır, spawn adları değildir."
+}
