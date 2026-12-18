@@ -330,18 +330,18 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 .dd-browse.is-filtering .dd-sec .vgrid > .vcard:nth-child(n+13) { display: flex; }
 .dd-browse.is-filtering .dd-all { display: none; }
 .dd-browse .vcard[hidden], .dd-browse .dd-sec[hidden] { display: none; }
-// All vehicles page (assets/js/vehicles-all.js): search, energy chips, three menus (class, brand, update), count and reset.
-.dd-vsearch { width: 100%; max-width: 26rem; padding: 8px 12px; border: 1px solid $dd-edge-strong; border-radius: 8px; background: $dd-surface; color: $dd-strong; font: inherit; font-size: 0.9rem; }
+// All vehicles page (assets/js/vehicles-all.js): search, four menus of the same look (energy, class, brand, update) in a 2 × 2 grid, count and reset.
+.dd-vsearch { width: 100%; max-width: 40rem; padding: 8px 12px; border: 1px solid $dd-edge-strong; border-radius: 8px; background: $dd-surface; color: $dd-strong; font: inherit; font-size: 0.9rem; }
 .dd-vsearch:focus-visible, .dd-vsel:focus-visible, .dd-vreset:focus-visible { outline: 2px solid $link-color; outline-offset: 1px; }
-.dd-vrow { display: flex; flex-wrap: wrap; gap: 8px 12px; }
-.dd-vselect { display: flex; flex-direction: column; gap: 3px; flex: 1 1 12rem; max-width: 18rem; margin: 0; font-size: 0.62rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: $dd-muted; }
+.dd-vrow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; max-width: 40rem; }
+.dd-vselect { display: flex; flex-direction: column; gap: 3px; min-width: 0; margin: 0; font-size: 0.62rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: $dd-muted; }
 .dd-vsel { width: 100%; padding: 6px 10px; border: 1px solid $dd-edge-strong; border-radius: 8px; background: $dd-surface; color: $dd-strong; font: inherit; font-size: 0.85rem; font-weight: 400; text-transform: none; letter-spacing: 0; }
 .dd-vstatus { display: flex; align-items: center; gap: 12px; min-height: 28px; }
 .dd-vcount { font-size: 0.85rem; color: $dd-muted; }
 .dd-vreset { padding: 4px 12px; border: 1px solid $dd-edge-strong; border-radius: 999px; background: none; color: $link-color; font: inherit; font-size: 0.8rem; cursor: pointer; }
 .dd-vreset:hover { background: $dd-soft; }
 .dd-vall .vcard[hidden], .dd-vreset[hidden] { display: none; }
-@media (max-width: 50rem) { .dd-vselect { max-width: none; } }
+@media (max-width: 30rem) { .dd-vrow { grid-template-columns: minmax(0, 1fr); } }
 
 // ---- GTA VI: "new in GTA VI" badge, class icon when the wiki has no picture, portraits framed on the face ----
 .vnew { align-self: flex-start; margin: 2px 0 0; padding: 1px 8px; border-radius: 999px; font-size: 0.7rem; line-height: 1.5; font-weight: 600; color: $link-color; background: rgba($link-color, 0.12); }

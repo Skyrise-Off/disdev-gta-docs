@@ -52,13 +52,11 @@
 
   // Current filters, read from the controls.
   function state() {
-    var on = root.querySelector('.dd-vchip.is-on');
-    return { q: search.value.trim(), energy: on ? on.getAttribute('data-v') : '', 'class': selects['class'].value, brand: selects.brand.value, update: selects.update.value };
+    return { q: search.value.trim(), energy: selects.energy.value, 'class': selects['class'].value, brand: selects.brand.value, update: selects.update.value };
   }
   function setState(s) {
     search.value = s.q || '';
-    root.querySelectorAll('.dd-vchip').forEach(function (c) { c.classList.toggle('is-on', c.getAttribute('data-v') === (s.energy || '')); });
-    ['class', 'brand', 'update'].forEach(function (k) {
+    ['energy', 'class', 'brand', 'update'].forEach(function (k) {
       var sel = selects[k], v = s[k] || '';
       sel.value = Array.prototype.some.call(sel.options, function (o) { return o.value === v; }) ? v : '';
     });
@@ -90,12 +88,11 @@
 
   function start(json) {
     data = json;
+    fillSelect('energy', T.allEnergies, T.fuels.map(function (f) { return [f, T.fuel[f]]; }));
     fillSelect('class', T.allClasses, data.classes.map(function (c) { return [c[1], c[0]]; }));
     fillSelect('brand', T.allBrands, data.brands.map(function (b) { return [b[1], b[0]]; }).concat([['-', T.noBrand]]));
-    var updates = [];
-    data.vehicles.forEach(function (v) { if (updates.indexOf(v.d) === -1) updates.push(v.d); });
-    updates.sort(function (a, b) { return a === 'Base game' ? -1 : b === 'Base game' ? 1 : a.localeCompare(b); });
-    fillSelect('update', T.allUpdates, updates.map(function (u) { return [u, u]; }));
+    // Updates come already sorted from the oldest to the newest (tools/build/sections/vehicles-all.js).
+    fillSelect('update', T.allUpdates, data.updates.map(function (u) { return [u, u]; }));
     data.vehicles.forEach(function (v) { v._t = (v.n + ' ' + v.s + ' ' + (v.b !== undefined ? data.brands[v.b][0] : '')).toLowerCase(); });
     grid.innerHTML = data.vehicles.map(card).join('');
     cards = Array.prototype.slice.call(grid.children);
@@ -111,11 +108,7 @@
   search.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { apply(true); }, 120); });
   root.addEventListener('change', function (e) { if (e.target.classList.contains('dd-vsel')) apply(true); });
   root.addEventListener('click', function (e) {
-    var chip = e.target.closest('.dd-vchip');
-    if (chip) {
-      root.querySelectorAll('.dd-vchip').forEach(function (c) { c.classList.toggle('is-on', c === chip); });
-      apply(true);
-    } else if (e.target.closest('.dd-vreset')) {
+    if (e.target.closest('.dd-vreset')) {
       setState({});
       apply(true);
       search.focus();

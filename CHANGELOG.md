@@ -5,6 +5,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+- GTA VI: own pictures (style B) for the Missions and For developers cards and for each of the five mission chapters. The pictures still to make (weapon categories, gangs, services and jobs) are listed with their prompts in `docs/GTA-VI-IMAGES.md`; the build uses a picture as soon as its file exists.
+
+### Changed
+- "All vehicles": the energy filter is a menu like the class, brand and update filters (same look, "All energies" in the 14 languages); the four menus sit in a 2 × 2 grid.
+- "All vehicles": the update menu lists the updates from the oldest (base game) to the newest, by release date (`released` in `tools/build/data/dlc-packs.json`, with its sources). An update without a date stops the build.
+
+### Fixed
+- Obey Omnis e-GT: trunk at the front and at the rear (seen in game); a person fits in the rear one (`person` field).
+
 ## [2.10.0] - 2026-12-18
 
 ### Added

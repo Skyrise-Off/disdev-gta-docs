@@ -5685,7 +5685,7 @@
   "hash": 3789743831,
   "fuel": "electric",
   "dlc": "The Criminal Enterprises (build 2699)",
-  "trunk": {"location":"unknown","front":null,"rear":null,"engine":"rear","person":null,"lids":["bonnet","boot"],"flags":[],"src":["measured"]}
+  "trunk": {"location":"both","front":true,"rear":true,"engine":"rear","person":true,"lids":["bonnet","boot"],"flags":[],"src":["observed","measured"]}
  },
  {
   "spawn": "openwheel1",
