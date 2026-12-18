@@ -5,8 +5,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.11.0] - 2026-12-18
+
 ### Added
-- GTA VI: own pictures (style B) for the Missions and For developers cards and for each of the five mission chapters. The pictures still to make (weapon categories, gangs, services and jobs) are listed with their prompts in `docs/GTA-VI-IMAGES.md`; the build uses a picture as soon as its file exists.
+- GTA VI: own pictures (style B) for the Missions and For developers cards, the five mission chapters, and the 70 gangs, services and jobs.
 
 ### Changed
 - "All vehicles": the energy filter is a menu like the class, brand and update filters (same look, "All energies" in the 14 languages); the four menus sit in a 2 × 2 grid.
@@ -273,7 +275,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.10.0...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.11.0...HEAD
+[2.11.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.10.0...v2.11.0
 [2.10.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.2...v2.10.0
 [2.9.2]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.1...v2.9.2
 [2.9.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.0...v2.9.1
