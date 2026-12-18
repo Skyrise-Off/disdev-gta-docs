@@ -9,6 +9,7 @@ description: "Hasičský sbor Los Santos a okolí, se sedmi stanicemi od letišt
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/factions.html"
+nav_title: "Frakce"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

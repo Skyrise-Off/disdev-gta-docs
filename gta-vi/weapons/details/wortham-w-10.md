@@ -8,6 +8,7 @@ description: "Wortham W-10, Submachine guns (Maker: Wortham)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/submachine-guns.html"
+nav_title: "Submachine guns"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

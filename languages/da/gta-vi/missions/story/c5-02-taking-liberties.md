@@ -9,6 +9,7 @@ permalink: "/da/gta-vi/missions/story/c5-02-taking-liberties.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/missions/chapter-5.html"
+nav_title: "Kapitel 5: Top of the World, Ma"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

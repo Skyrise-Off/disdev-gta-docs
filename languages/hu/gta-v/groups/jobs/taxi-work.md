@@ -9,6 +9,7 @@ description: "A GTA Online Free Mode munkája: vegyél fel utasokat a East Vinew
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/groups/jobs.html"
+nav_title: "Foglalkozások"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

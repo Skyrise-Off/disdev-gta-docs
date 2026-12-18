@@ -9,6 +9,7 @@ description: "Il lavoro iniziale di ogni giocatore in ESX Legacy, QBCore e Qbox.
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/groups/jobs.html"
+nav_title: "Mestieri"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

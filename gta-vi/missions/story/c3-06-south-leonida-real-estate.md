@@ -8,6 +8,7 @@ description: "South Leonida Real Estate. Chapter 3: Tits Ass Drug Money."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/missions/chapter-3.html"
+nav_title: "Chapter 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

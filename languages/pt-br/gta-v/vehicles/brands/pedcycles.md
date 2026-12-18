@@ -8,6 +8,7 @@ description: "Marca de bicicletas, provavelmente inspirada na BMC Switzerland. N
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/vehicles/brands/"
+nav_title: "Marcas de veículos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Trevor, Wade ve Floyd ile birlikte Michael ve Franklin'i, Merrywea
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/story-mode.html"
+nav_title: "GTA V hikâye modu"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

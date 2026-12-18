@@ -9,6 +9,7 @@ description: "Michaelnek pénz kell, hogy rendezze tartozását Martin Madrazóv
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/story-mode.html"
+nav_title: "GTA V történetmód"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

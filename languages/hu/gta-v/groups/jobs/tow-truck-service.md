@@ -9,6 +9,7 @@ description: "Salvage Yard és Towtruck kell hozzá. Vedd el a teherautót, hozd
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/groups/jobs.html"
+nav_title: "Foglalkozások"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

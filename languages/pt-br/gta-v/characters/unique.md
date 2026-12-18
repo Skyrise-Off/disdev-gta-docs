@@ -9,6 +9,7 @@ description: "96 modelo(s), em ordem alfabética. *Tipo* é o tipo de ped dos da
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/characters/"
+nav_title: "Personagens"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Brit gyártó, ultraluxus szedánokat és SUV-kat gyárt."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"
+nav_title: "Járműmárkák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

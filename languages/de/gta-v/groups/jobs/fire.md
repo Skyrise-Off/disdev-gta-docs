@@ -9,6 +9,7 @@ description: "Die Feuerwehr. Die Standard-Joblisten von QBCore und Qbox enthalte
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/groups/jobs.html"
+nav_title: "Berufe"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

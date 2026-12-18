@@ -9,6 +9,7 @@ description: "Netværket bag organisationerne i GTA Online: spilleren starter en
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/groups/factions.html"
+nav_title: "Fraktioner"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

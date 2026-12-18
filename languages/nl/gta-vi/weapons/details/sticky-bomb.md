@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/weapons/details/sticky-bomb.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/weapons/explosives.html"
+nav_title: "Explosieven"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

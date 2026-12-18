@@ -8,6 +8,7 @@ description: "Italiaanse fabrikant van luxe sedans, coupés en SUV’s."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/brands/"
+nav_title: "Voertuigmerken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördin
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/companies/finance.html"
+nav_title: "Financiën"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

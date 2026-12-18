@@ -9,6 +9,7 @@ description: "Uma pequena barraca de rua. O QBCore e o Qbox chamam o emprego de 
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/jobs.html"
+nav_title: "Profissões"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

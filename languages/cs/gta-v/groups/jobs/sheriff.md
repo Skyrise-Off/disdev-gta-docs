@@ -9,6 +9,7 @@ description: "Okresní šerif pro venkovské oblasti a silnice mimo město."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/jobs.html"
+nav_title: "Povolání"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

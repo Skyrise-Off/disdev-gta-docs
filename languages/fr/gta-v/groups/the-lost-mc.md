@@ -9,6 +9,7 @@ description: "Un club de motards hors-la-loi de Liberty City avec une section da
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Sunset. Chapter 4: Vice City, Baby."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/missions/chapter-4.html"
+nav_title: "Chapter 4: Vice City, Baby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

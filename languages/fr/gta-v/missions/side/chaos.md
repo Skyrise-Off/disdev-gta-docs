@@ -9,6 +9,7 @@ description: "Aucun objectif de médaille d’or listé par le wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/side-missions.html"
+nav_title: "Missions secondaires"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

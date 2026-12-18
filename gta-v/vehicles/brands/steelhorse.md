@@ -7,6 +7,7 @@ description: "Motorcycle brand modelled on the defunct US chopper maker American
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"
+nav_title: "Vehicle brands"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

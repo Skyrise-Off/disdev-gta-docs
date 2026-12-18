@@ -51,6 +51,7 @@ description: "Fabrikant van elektrische auto’s die ook elektrische en zware wa
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/weapons/manufacturers/"
+nav_title: "Wapenfabrikanten"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

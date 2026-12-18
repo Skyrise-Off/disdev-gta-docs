@@ -8,6 +8,7 @@ description: "41 model(s), in alphabetical order. *Type* is the ped type of the 
 lang: "en"
 generated: true
 nav_url: "/gta-v/characters/"
+nav_title: "Characters"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -10,6 +10,7 @@ description: "Források: a játék járműlistája; megjelenített nevek, hashek
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/catalogue/"
+nav_title: "Járműkatalógus"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

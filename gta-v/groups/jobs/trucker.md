@@ -8,6 +8,7 @@ description: "Long-distance delivery with trucks and trailers."
 lang: "en"
 generated: true
 nav_url: "/gta-v/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

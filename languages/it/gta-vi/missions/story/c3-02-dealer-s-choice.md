@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/missions/story/c3-02-dealer-s-choice.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/missions/chapter-3.html"
+nav_title: "Capitolo 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

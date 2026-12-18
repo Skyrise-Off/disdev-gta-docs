@@ -8,6 +8,7 @@ description: "Fabricante americana: picapes, muscle cars, esportivos, vans e ve√
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/vehicles/brands/"
+nav_title: "Marcas de ve√≠culos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

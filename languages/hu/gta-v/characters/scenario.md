@@ -9,6 +9,7 @@ description: "152 modell, ábécérendben. A *Típus* a játék adatainak ped-t�
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/characters/"
+nav_title: "Szereplők"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

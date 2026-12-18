@@ -7,6 +7,7 @@ description: "397 stunts in four kinds: 130 stunt jumps, 202 under-the-bridge fl
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

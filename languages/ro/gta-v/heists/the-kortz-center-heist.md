@@ -9,6 +9,7 @@ description: "Mr. Faber îl angajează pe jucător să fure un tablou valoros di
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

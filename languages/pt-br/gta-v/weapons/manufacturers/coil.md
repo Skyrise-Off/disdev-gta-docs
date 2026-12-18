@@ -51,6 +51,7 @@ description: "Fabricante de carros elétricos que também produz armas elétrica
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/weapons/manufacturers/"
+nav_title: "Fabricantes de armas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

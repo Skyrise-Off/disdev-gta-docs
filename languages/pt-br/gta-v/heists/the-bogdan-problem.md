@@ -9,6 +9,7 @@ description: "Ato II de The Doomsday Heist. Uma equipe chega a um submarino em c
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "279 IPL, amelynek helyét és célját az adatok megnevezik, fajta
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"
+nav_title: "IPL-ek"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

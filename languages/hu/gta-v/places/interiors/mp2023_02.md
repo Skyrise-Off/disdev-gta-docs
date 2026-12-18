@@ -8,6 +8,7 @@ description: "Források: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.js
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/interiors.html"
+nav_title: "Belső terek"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

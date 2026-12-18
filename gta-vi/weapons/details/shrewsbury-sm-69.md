@@ -8,6 +8,7 @@ description: "Shrewsbury SM-69, Sniper rifles (Maker: Shrewsbury)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/sniper-rifles.html"
+nav_title: "Sniper rifles"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

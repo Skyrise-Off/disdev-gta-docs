@@ -8,6 +8,7 @@ description: "Michael needs money to settle his debt with Martin Madrazo, so he 
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/story-mode.html"
+nav_title: "GTA V story mode"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

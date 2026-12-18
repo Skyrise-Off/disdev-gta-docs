@@ -8,6 +8,7 @@ description: "7 veicoli di questo marchio nell'elenco della wiki."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/vehicles/brands/"
+nav_title: "Marchi di veicoli"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

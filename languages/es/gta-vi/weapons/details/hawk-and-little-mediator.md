@@ -9,6 +9,7 @@ permalink: "/es/gta-vi/weapons/details/hawk-and-little-mediator.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/weapons/tactical-rifles.html"
+nav_title: "Fusiles tácticos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

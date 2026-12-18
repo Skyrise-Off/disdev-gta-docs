@@ -9,6 +9,7 @@ description: "Culesul strugurilor la o fermă și transformarea lor în vin."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/jobs.html"
+nav_title: "Meserii"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

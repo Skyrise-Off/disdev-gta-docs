@@ -10,6 +10,7 @@ description: "Spielklasse #8: 59 Fahrzeug(e), alphabetisch sortiert."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/vehicles/catalogue/"
+nav_title: "Fahrzeugkatalog"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

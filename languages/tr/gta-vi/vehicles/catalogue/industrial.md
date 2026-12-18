@@ -10,6 +10,7 @@ description: "6 araç, bunların 3 tanesi GTA VI'da yeni. Araç kataloğu · Ara
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/vehicles/catalogue/"
+nav_title: "Araç kataloğu"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

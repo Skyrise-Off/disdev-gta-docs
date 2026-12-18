@@ -8,6 +8,7 @@ description: "Cykelmärke, troligen med BMC Switzerland som förebild. Det syns 
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/vehicles/brands/"
+nav_title: "Fordonsmärken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

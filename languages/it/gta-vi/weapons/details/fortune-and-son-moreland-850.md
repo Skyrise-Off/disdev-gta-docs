@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/weapons/details/fortune-and-son-moreland-850.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/weapons/shotguns.html"
+nav_title: "Fucili a pompa"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

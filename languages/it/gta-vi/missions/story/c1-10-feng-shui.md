@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/missions/story/c1-10-feng-shui.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/missions/chapter-1.html"
+nav_title: "Capitolo 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

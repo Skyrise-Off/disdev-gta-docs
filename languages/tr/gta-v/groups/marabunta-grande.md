@@ -9,6 +9,7 @@ description: "El Burro Heights çevresinde ve geceleri Vespucci Beach'te bulunan
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/groups/gangs.html"
+nav_title: "Çeteler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

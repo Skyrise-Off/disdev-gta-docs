@@ -9,6 +9,7 @@ description: "Un sindicato criminal chino con base en Little Seoul, antes llamad
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/groups/gangs.html"
+nav_title: "Bandas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

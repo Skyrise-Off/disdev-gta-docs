@@ -8,6 +8,7 @@ description: "Stederne er dem, GTA Wiki nÃ¦vner; den giver ingen koordinater, sÃ
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/companies/internet.html"
+nav_title: "Internet"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

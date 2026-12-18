@@ -9,6 +9,7 @@ description: "Ratownicy medyczni to piesi, którzy reagują na poszkodowanych w 
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/groups/factions.html"
+nav_title: "Frakcje"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

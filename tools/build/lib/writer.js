@@ -59,11 +59,11 @@ function flushPages() {
         if (listed) { found = listed; break; }
         cur = c[0];
       }
-      if (found) r.nav = urlOf(found, found.rel);
+      if (found) { r.nav = urlOf(found, found.rel); r.navTitle = found.front.title; }
     }
   }
   for (const r of pending) {
-    const fm = r.nav ? r.fm + '\nnav_url: ' + JSON.stringify(r.nav) : r.fm;
+    const fm = r.nav ? r.fm + '\nnav_url: ' + JSON.stringify(r.nav) + '\nnav_title: ' + JSON.stringify(r.navTitle) : r.fm;
     fs.mkdirSync(path.dirname(r.file), { recursive: true });
     fs.writeFileSync(r.file, `---\n${fm}\n---\n\n${r.tools}\n\n${r.body.trim()}\n`);
     written++;

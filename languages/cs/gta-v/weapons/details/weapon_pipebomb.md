@@ -9,6 +9,7 @@ description: "Součásti a barvy podle dokumentace FiveM."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/weapons/thrown.html"
+nav_title: "Vrhací"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

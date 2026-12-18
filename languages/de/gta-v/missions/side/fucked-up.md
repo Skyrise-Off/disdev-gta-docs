@@ -9,6 +9,7 @@ description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods übe
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/missions/side-missions.html"
+nav_title: "Nebenmissionen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/de/gta-vi/weapons/details/scorpio-nipper-38.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/weapons/pistols.html"
+nav_title: "Pistolen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

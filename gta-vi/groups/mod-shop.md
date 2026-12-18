@@ -7,6 +7,7 @@ description: "The Rideout Customs Mod Shop is an item of the pre-order editions.
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

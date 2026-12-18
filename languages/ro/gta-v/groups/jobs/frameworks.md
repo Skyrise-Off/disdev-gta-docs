@@ -9,6 +9,7 @@ description: "ESX Legacy creează un singur job, unemployed. Orice alt job este 
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/jobs.html"
+nav_title: "Meserii"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

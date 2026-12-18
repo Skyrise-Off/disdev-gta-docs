@@ -9,6 +9,7 @@ description: "Componentes e pinturas segundo a documentação do FiveM."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/weapons/thrown.html"
+nav_title: "Arremessáveis"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

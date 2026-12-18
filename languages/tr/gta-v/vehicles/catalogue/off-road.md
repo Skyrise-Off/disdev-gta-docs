@@ -10,6 +10,7 @@ description: "Oyun sınıfı #9: 70 araç, alfabetik sırayla."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/catalogue/"
+nav_title: "Araç kataloğu"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Componentes y tintes según la documentación de FiveM."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/weapons/assault-rifles.html"
+nav_title: "Fusiles de asalto"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

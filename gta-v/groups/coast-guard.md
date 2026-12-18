@@ -8,6 +8,7 @@ description: "The coast guard, with patrol boats such as the Police Predator and
 lang: "en"
 generated: true
 nav_url: "/gta-v/groups/factions.html"
+nav_title: "Factions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

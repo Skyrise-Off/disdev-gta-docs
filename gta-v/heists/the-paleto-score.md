@@ -8,6 +8,7 @@ description: "Michael, Trevor, a hired gunman and Franklin rob the small bank in
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/story-mode.html"
+nav_title: "GTA V story mode"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Hawk & Little Mediator, Tactical rifles (Maker: Hawk & Little)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/tactical-rifles.html"
+nav_title: "Tactical rifles"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

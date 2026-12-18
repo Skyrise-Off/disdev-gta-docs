@@ -7,6 +7,7 @@ description: "Religious cult only mentioned through enamel pins in oat-brand pac
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

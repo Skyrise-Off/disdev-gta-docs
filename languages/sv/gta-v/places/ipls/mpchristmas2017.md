@@ -8,6 +8,7 @@ description: "13 IPL, i bokstavsordning. DLC-paket: mpchristmas2017."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/places/ipls/"
+nav_title: "IPL"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

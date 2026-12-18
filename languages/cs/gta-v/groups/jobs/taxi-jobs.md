@@ -9,6 +9,7 @@ description: "Sedni do Taxi a stiskem klaksonu požádej rádiového dispečera 
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/jobs.html"
+nav_title: "Povolání"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

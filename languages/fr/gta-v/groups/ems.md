@@ -9,6 +9,7 @@ description: "Les ambulanciers sont des piétons qui répondent aux blessés dan
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/factions.html"
+nav_title: "Factions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

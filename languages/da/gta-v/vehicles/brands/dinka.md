@@ -8,6 +8,7 @@ description: "Japansk producent med et bredt udvalg: biler, motorcykler, både, 
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/brands/"
+nav_title: "Køretøjsmærker"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

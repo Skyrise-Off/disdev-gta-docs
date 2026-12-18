@@ -8,6 +8,7 @@ permalink: "/de/gta-vi/groups/ambrosia-bikers.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

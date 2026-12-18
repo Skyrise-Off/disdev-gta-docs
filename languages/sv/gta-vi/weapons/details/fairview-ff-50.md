@@ -9,6 +9,7 @@ permalink: "/sv/gta-vi/weapons/details/fairview-ff-50.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/weapons/sniper-rifles.html"
+nav_title: "Prickskyttegevär"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

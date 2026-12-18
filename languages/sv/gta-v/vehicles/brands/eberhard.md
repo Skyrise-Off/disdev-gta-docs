@@ -8,6 +8,7 @@ description: "Flygplans- och vapentillverkare (GTA Online, 2024)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/vehicles/brands/"
+nav_title: "Fordonsmärken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

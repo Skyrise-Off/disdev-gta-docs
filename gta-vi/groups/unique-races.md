@@ -7,6 +7,7 @@ description: "40 races at six venues with entry and vehicle rental fees; first p
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

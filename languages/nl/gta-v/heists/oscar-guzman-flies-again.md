@@ -9,6 +9,7 @@ description: "Na de aankoop van de McKenzie Field Hangar helpt de speler wapensm
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

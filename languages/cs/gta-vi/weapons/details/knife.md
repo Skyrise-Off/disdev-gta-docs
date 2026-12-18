@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/weapons/details/knife.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/weapons/melee.html"
+nav_title: "Zbraně na blízko"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

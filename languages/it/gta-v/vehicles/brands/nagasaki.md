@@ -8,6 +8,7 @@ description: "Gruppo giapponese: moto, quad, barche e aerei."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/vehicles/brands/"
+nav_title: "Marche di veicoli"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

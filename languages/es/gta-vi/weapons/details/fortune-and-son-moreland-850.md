@@ -9,6 +9,7 @@ permalink: "/es/gta-vi/weapons/details/fortune-and-son-moreland-850.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/weapons/shotguns.html"
+nav_title: "Escopetas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

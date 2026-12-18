@@ -9,6 +9,7 @@ description: "Csak a GTA Online-ban létező bűnszervezet, a Families és a Mad
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/groups/gangs.html"
+nav_title: "Bandák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

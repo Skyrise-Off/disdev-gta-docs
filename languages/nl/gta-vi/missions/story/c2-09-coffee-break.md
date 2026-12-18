@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/missions/story/c2-09-coffee-break.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/missions/chapter-2.html"
+nav_title: "Hoofdstuk 2: Paradise Lost"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

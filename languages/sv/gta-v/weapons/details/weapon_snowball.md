@@ -9,6 +9,7 @@ description: "Komponenter och färger enligt FiveM-dokumentationen."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/weapons/thrown.html"
+nav_title: "Kastvapen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

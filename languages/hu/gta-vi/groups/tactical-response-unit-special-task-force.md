@@ -8,6 +8,7 @@ permalink: "/hu/gta-vi/groups/tactical-response-unit-special-task-force.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"
+nav_title: "Frakciók"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

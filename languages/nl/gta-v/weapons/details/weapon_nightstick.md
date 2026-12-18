@@ -9,6 +9,7 @@ description: "Onderdelen en kleuren volgens de FiveM-documentatie."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/weapons/melee.html"
+nav_title: "Slagwapens"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/weapons/details/adb-m350.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/machine-guns.html"
+nav_title: "Géppuskák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

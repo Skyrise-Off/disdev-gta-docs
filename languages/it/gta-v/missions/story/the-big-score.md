@@ -9,6 +9,7 @@ description: "Questa missione è un colpo: The Big Score."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/story-mode.html"
+nav_title: "Missioni della storia"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

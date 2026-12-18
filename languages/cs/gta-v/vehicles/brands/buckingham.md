@@ -8,6 +8,7 @@ description: "Výrobce letadel: civilní a vojenská letadla a vrtulníky."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/vehicles/brands/"
+nav_title: "Značky vozidel"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

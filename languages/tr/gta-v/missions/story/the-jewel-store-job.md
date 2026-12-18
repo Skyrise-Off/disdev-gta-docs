@@ -9,6 +9,7 @@ description: "Bu görev bir soygundur: The Jewel Store Job."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
+nav_title: "Hikâye görevleri"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

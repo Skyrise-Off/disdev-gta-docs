@@ -9,6 +9,7 @@ description: "Esta missão é um golpe: The Bureau Raid."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/missions/story-mode.html"
+nav_title: "Missões da história"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

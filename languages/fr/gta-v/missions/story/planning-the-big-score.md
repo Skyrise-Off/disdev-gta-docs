@@ -9,6 +9,7 @@ description: "Aucun objectif de médaille d’or listé par le wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/story-mode.html"
+nav_title: "Missions de l’histoire"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

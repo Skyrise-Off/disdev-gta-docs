@@ -8,6 +8,7 @@ description: "Stederne er dem, GTA Wiki n√¶vner; den giver ingen koordinater, s√
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/companies/fast-food.html"
+nav_title: "Fastfood"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

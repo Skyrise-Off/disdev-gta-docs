@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/weapons/details/girardi-verro.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/weapons/shotguns.html"
+nav_title: "Jachtgeweren"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

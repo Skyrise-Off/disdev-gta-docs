@@ -8,6 +8,7 @@ description: "Girardi Verro, Shotguns (Maker: Girardi)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/shotguns.html"
+nav_title: "Shotguns"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

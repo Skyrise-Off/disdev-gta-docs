@@ -9,6 +9,7 @@ description: "Vier geheime operaties, gestart vanuit de app van Darnell Inc. na 
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Modele: 96, alfabetycznie. *Typ* to typ peda z danych gry; *Nazwa*
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/characters/"
+nav_title: "Postacie"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Det här uppdraget är en kupp: The Merryweather Heist."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/story-mode.html"
+nav_title: "Storyuppdrag"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/da/gta-vi/weapons/details/duke-mustang-357.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/weapons/revolvers.html"
+nav_title: "Revolvere"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

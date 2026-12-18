@@ -8,6 +8,7 @@ description: "A division of the San Andreas Parks Commission that polices Los Sa
 lang: "en"
 generated: true
 nav_url: "/gta-v/groups/factions.html"
+nav_title: "Factions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

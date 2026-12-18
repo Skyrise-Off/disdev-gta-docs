@@ -8,6 +8,7 @@ description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoor
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/brands/soft-drinks.html"
+nav_title: "Erfrischungsgetränke"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

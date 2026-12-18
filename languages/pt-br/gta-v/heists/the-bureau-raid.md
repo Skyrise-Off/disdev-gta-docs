@@ -9,6 +9,7 @@ description: "Michael e Franklin invadem o prédio do FIB para tirar de seus ser
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/story-mode.html"
+nav_title: "Modo história do GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

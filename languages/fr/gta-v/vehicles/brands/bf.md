@@ -8,6 +8,7 @@ description: "Constructeur allemand de véhicules populaires, anciens et tout-te
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/vehicles/brands/"
+nav_title: "Marques de véhicules"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Bronnen: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/places/interiors.html"
+nav_title: "Interieurs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

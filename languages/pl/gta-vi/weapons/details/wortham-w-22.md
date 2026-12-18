@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/weapons/details/wortham-w-22.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Karabiny na drobną zwierzynę"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

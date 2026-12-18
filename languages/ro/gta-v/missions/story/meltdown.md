@@ -9,6 +9,7 @@ description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri G
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
+nav_title: "Misiuni din poveste"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

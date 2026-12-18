@@ -9,6 +9,7 @@ description: "Un gang mexicain plus petit, en turquoise, dans le nord de Rancho 
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

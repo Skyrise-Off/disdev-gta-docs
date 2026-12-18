@@ -8,6 +8,7 @@ description: "Sources : DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.jso
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/places/interiors.html"
+nav_title: "Intérieurs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

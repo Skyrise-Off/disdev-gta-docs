@@ -7,6 +7,7 @@ description: "Locations are the places named by the GTA Wiki; it gives no map co
 lang: "en"
 generated: true
 nav_url: "/gta-v/companies/internet.html"
+nav_title: "Internet"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

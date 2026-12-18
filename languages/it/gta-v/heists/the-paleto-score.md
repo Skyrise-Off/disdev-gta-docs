@@ -9,6 +9,7 @@ description: "Michael, Trevor, un pistolero ingaggiato e Franklin rapinano la pi
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/story-mode.html"
+nav_title: "Modalità storia di GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

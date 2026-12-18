@@ -8,6 +8,7 @@ description: "Rama de motos de Western Company: choppers, cruisers y motos de ca
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/vehicles/brands/"
+nav_title: "Marcas de vehículos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

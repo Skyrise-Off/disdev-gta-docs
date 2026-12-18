@@ -9,6 +9,7 @@ description: "Componente și vopsele conform documentației FiveM."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/smgs.html"
+nav_title: "Pistoale-mitralieră"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

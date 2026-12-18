@@ -9,6 +9,7 @@ description: "Uma gangue mexicana menor, de turquesa, no norte de Rancho e em Bl
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/gangs.html"
+nav_title: "Gangues"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

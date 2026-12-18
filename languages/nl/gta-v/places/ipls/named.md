@@ -8,6 +8,7 @@ description: "279 IPL's waarvan plek en doel in de gegevens staan, per soort."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/places/ipls/"
+nav_title: "IPL's"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/missions/story/c3-11-boobie-time.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/missions/chapter-3.html"
+nav_title: "Hoofdstuk 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

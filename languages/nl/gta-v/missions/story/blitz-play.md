@@ -9,6 +9,7 @@ description: "Deze missie is een overval: Blitz Play."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
+nav_title: "Verhaalmissies"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

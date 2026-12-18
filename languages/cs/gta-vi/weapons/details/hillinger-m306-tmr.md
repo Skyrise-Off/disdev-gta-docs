@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/weapons/details/hillinger-m306-tmr.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/weapons/tactical-rifles.html"
+nav_title: "Taktické pušky"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

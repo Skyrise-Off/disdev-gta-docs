@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/missions/story/c1-12-buck-me.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/missions/chapter-1.html"
+nav_title: "Bölüm 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

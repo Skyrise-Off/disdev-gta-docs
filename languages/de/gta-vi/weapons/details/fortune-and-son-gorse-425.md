@@ -9,6 +9,7 @@ permalink: "/de/gta-vi/weapons/details/fortune-and-son-gorse-425.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/weapons/shotguns.html"
+nav_title: "Schrotflinten"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

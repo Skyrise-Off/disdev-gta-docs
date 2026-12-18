@@ -8,6 +8,7 @@ description: "121 IPL, abecedně. Balíček (balíčky) DLC: mpapartment."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/places/ipls/"
+nav_title: "IPL"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

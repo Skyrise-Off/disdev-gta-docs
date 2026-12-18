@@ -9,6 +9,7 @@ description: "Komponenten und Lackierungen laut FiveM-Dokumentation."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/weapons/thrown.html"
+nav_title: "Wurfwaffen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Fabricante alemán de cupés deportivos (línea Comet) y SUV."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/vehicles/brands/"
+nav_title: "Marcas de vehículos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

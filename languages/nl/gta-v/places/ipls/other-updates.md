@@ -8,6 +8,7 @@ description: "13 IPL('s), alfabetisch. DLC-pakket(ten): mpbiker, mpheist3, mplow
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/places/ipls/"
+nav_title: "IPL's"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

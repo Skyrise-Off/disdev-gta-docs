@@ -9,6 +9,7 @@ description: "Denne mission er et kup: The Big Score."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/story-mode.html"
+nav_title: "Historiemissioner"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

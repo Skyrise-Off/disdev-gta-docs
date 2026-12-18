@@ -9,6 +9,7 @@ description: "Zdroje: GTA Wiki, gta-v-data-dumps. Navštíveno 2026-12-17."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/factions.html"
+nav_title: "Frakce"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

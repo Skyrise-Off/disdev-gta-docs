@@ -8,6 +8,7 @@ description: "The green gang of south Los Santos. Its sets hold Chamberlain Hill
 lang: "en"
 generated: true
 nav_url: "/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

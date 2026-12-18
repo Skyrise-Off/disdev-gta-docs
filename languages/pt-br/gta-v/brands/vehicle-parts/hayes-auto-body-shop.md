@@ -8,6 +8,7 @@ description: "Os locais são os citados pelo GTA Wiki; ele não dá coordenadas,
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/brands/vehicle-parts.html"
+nav_title: "Peças de veículos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

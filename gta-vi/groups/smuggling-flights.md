@@ -7,6 +7,7 @@ description: "Drug and weapon runs for Brian Heder's crew and Pilot Pete, includ
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

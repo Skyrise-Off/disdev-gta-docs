@@ -40,6 +40,7 @@ description: "Aceste joburi sunt idei de roleplay, nu ceva ce arată jocul: doar
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/jobs.html"
+nav_title: "Meserii"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

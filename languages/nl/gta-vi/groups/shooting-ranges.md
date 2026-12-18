@@ -8,6 +8,7 @@ permalink: "/nl/gta-vi/groups/shooting-ranges.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_title: "Beroepen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

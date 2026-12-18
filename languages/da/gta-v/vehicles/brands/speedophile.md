@@ -8,6 +8,7 @@ description: "Kilde: spillets køretøjsliste (visningsnavne på engelsk), med h
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/brands/"
+nav_title: "Køretøjsmærker"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

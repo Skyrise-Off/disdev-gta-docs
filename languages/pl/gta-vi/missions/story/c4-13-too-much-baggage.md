@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/missions/story/c4-13-too-much-baggage.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/missions/chapter-4.html"
+nav_title: "Rozdział 4: Vice City, Baby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

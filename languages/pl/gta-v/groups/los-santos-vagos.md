@@ -9,6 +9,7 @@ description: "Żółty gang z Rancho i Cypress Flats, opisany w grze jako najwi�
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/groups/gangs.html"
+nav_title: "Gangi"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

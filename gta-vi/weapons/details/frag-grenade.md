@@ -8,6 +8,7 @@ description: "Frag Grenade, Explosives."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/explosives.html"
+nav_title: "Explosives"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

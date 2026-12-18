@@ -8,6 +8,7 @@ description: "From a Salvage Yard planning wall, the player picks one of three t
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Llevar un club de golf: carritos, corte de césped y servicio."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/groups/jobs.html"
+nav_title: "Oficios"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Eine Rednecks-Familie rund um Grapeseed in Blaine County, untergeo
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/de/gta-vi/missions/story/c3-05-mami-knows-best.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/missions/chapter-3.html"
+nav_title: "Kapitel 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

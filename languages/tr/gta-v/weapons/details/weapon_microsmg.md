@@ -9,6 +9,7 @@ description: "FiveM belgelerine göre parçalar ve renkler."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/weapons/smgs.html"
+nav_title: "Hafif makineli tüfekler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

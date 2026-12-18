@@ -8,6 +8,7 @@ description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater,
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/insurance.html"
+nav_title: "Försäkring"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/missions/story/c4-08-making-gainz.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/missions/chapter-4.html"
+nav_title: "Fejezet 4: Vice City, Baby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

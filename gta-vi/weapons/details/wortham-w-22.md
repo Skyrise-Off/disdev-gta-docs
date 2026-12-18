@@ -8,6 +8,7 @@ description: "Wortham W-22, Small game rifles (Maker: Wortham)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Small game rifles"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

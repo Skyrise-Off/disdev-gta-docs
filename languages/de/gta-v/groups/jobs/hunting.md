@@ -9,6 +9,7 @@ description: "Trevor kann zwischen 5:00 und 19:00 Uhr in der Chiliad Mountain St
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/groups/jobs.html"
+nav_title: "Berufe"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

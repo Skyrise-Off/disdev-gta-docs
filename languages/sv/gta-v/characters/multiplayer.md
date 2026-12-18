@@ -9,6 +9,7 @@ description: "41 modell(er), i bokstavsordning. *Typ* är ped-typen i speldatan;
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/characters/"
+nav_title: "Karaktärer"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

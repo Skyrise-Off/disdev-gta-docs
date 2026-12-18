@@ -9,6 +9,7 @@ description: "Mr. Faber hyrer spilleren til at stjæle et værdifuldt maleri fra
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

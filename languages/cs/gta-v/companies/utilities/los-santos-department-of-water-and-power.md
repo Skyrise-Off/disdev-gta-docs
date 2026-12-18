@@ -8,6 +8,7 @@ description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, pr
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/companies/utilities.html"
+nav_title: "Veřejné služby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

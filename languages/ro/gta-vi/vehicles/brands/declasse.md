@@ -8,6 +8,7 @@ description: "11 vehicule ale acestei mărci în lista wiki-ului."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/vehicles/brands/"
+nav_title: "Mărci de vehicule"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

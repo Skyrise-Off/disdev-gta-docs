@@ -9,6 +9,7 @@ permalink: "/pt-br/gta-vi/missions/story/c2-05-moses.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/missions/chapter-2.html"
+nav_title: "Capítulo 2: Paradise Lost"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

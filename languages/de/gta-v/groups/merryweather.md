@@ -9,6 +9,7 @@ description: "Die Privatarmee von San Andreas. Sie hat eine Basis im Los Santos 
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/groups/factions.html"
+nav_title: "Fraktionen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

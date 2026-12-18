@@ -8,6 +8,7 @@ description: "279 IPL dont le lieu et le rôle sont nommés dans les données, p
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/places/ipls/"
+nav_title: "IPL"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

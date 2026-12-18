@@ -8,6 +8,7 @@ description: "279 IPLs, deren Ort und Zweck im Datendump genannt sind, nach Art.
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/places/ipls/"
+nav_title: "IPLs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

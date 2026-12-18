@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/weapons/details/klose-k17-mcd.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/weapons/pistols.html"
+nav_title: "Pistole"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

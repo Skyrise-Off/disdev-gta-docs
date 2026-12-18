@@ -9,6 +9,7 @@ description: "Una setta religiosa con un accampamento nella Chiliad Mountain Sta
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/groups/gangs.html"
+nav_title: "Gang"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

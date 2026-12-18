@@ -7,6 +7,7 @@ description: "5 vehicles of this brand in the wiki list."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/vehicles/brands/"
+nav_title: "Vehicle brands"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -7,6 +7,7 @@ description: "Brian lets Jason live rent-free as long as he helps with local sha
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "La fuente los llama vehículos de las fuerzas del orden sin decir 
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/groups/factions.html"
+nav_title: "Facciones"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

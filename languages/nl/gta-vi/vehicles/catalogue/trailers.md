@@ -10,6 +10,7 @@ description: "18 voertuigen, waarvan 1 nieuw in GTA VI. Voertuigcatalogus · Voe
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/vehicles/catalogue/"
+nav_title: "Voertuigcatalogus"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

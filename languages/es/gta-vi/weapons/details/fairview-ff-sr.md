@@ -9,6 +9,7 @@ permalink: "/es/gta-vi/weapons/details/fairview-ff-sr.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/weapons/sniper-rifles.html"
+nav_title: "Rifles de francotirador"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

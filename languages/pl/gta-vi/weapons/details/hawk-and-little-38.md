@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/weapons/details/hawk-and-little-38.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/revolvers.html"
+nav_title: "Rewolwery"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

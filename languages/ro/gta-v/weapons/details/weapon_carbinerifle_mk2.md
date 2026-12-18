@@ -9,6 +9,7 @@ description: "Componente și vopsele conform documentației FiveM."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/assault-rifles.html"
+nav_title: "Puști de asalt"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

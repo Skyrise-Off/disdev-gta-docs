@@ -7,6 +7,7 @@ description: "42 shooting challenges at the Rodgers Ranch ranges in Port Gellhor
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

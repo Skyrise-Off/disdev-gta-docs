@@ -9,6 +9,7 @@ description: "Las fuerzas armadas de Estados Unidos del juego, con base en Fort 
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/groups/factions.html"
+nav_title: "Facciones"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

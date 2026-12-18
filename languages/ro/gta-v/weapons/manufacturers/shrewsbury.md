@@ -93,6 +93,7 @@ description: "Producător de arme: puști de asalt, puști cu alice, mitraliere,
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/manufacturers/"
+nav_title: "Producători de arme"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

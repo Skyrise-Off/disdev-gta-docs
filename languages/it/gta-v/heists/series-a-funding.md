@@ -9,6 +9,7 @@ description: "La squadra ruba droga a diverse gang perché Trevor Philips Indust
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

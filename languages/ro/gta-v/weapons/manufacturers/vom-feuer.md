@@ -153,6 +153,7 @@ description: "Producător austriac de arme: carabine, puști cu lunetă, puști 
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/manufacturers/"
+nav_title: "Producători de arme"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

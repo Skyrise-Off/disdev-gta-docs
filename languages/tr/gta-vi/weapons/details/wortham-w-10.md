@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/wortham-w-10.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/submachine-guns.html"
+nav_title: "Hafif makineli tüfekler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

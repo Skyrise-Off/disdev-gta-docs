@@ -9,6 +9,7 @@ description: "Componente și vopsele conform documentației FiveM."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/shotguns.html"
+nav_title: "Puști cu alice"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Ambulanciers et médecins qui répondent aux appels d'urgence et s
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/jobs.html"
+nav_title: "Métiers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

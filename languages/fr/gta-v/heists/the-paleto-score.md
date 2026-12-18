@@ -9,6 +9,7 @@ description: "Michael, Trevor, un tireur engagé et Franklin braquent la petite 
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/story-mode.html"
+nav_title: "Mode histoire de GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

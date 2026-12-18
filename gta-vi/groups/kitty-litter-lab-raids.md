@@ -7,6 +7,7 @@ description: "Side activity: destroy 20 drug labs hidden in trailers, condos and
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/wortham-w-22.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Küçük av tüfekleri"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/ro/gta-vi/weapons/details/wortham-w-10.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/weapons/submachine-guns.html"
+nav_title: "Pistoale mitralieră"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

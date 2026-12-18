@@ -9,6 +9,7 @@ description: "Een Armeens misdaadsyndicaat rond La Puerta. Franklin werkt eerst 
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/groups/gangs.html"
+nav_title: "Bendes"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

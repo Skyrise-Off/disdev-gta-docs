@@ -9,6 +9,7 @@ permalink: "/sv/gta-vi/weapons/details/goodwin-lmg-6.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/weapons/machine-guns.html"
+nav_title: "Kulsprutor"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Introduktionskuppen i GTA Online, för två spelare. Driver tar me
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

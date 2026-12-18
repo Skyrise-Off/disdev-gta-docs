@@ -8,6 +8,7 @@ description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, pr
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/brands/cosmetics.html"
+nav_title: "Kosmetika"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

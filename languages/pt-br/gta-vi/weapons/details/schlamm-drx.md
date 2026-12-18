@@ -9,6 +9,7 @@ permalink: "/pt-br/gta-vi/weapons/details/schlamm-drx.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/weapons/pistols.html"
+nav_title: "Pistolas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

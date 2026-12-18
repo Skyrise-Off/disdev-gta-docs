@@ -9,6 +9,7 @@ description: "La policía municipal de un servidor de rol: patrulla, controles d
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/groups/jobs.html"
+nav_title: "Oficios"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

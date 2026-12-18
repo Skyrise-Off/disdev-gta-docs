@@ -8,6 +8,7 @@ description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coo
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/brands/software.html"
+nav_title: "Logiciels"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

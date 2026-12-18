@@ -8,6 +8,7 @@ description: "Stederne er dem, GTA Wiki n√¶vner; den giver ingen koordinater, s√
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/companies/culture.html"
+nav_title: "Kultur"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

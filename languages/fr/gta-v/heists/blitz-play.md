@@ -9,6 +9,7 @@ description: "Sur ordre de l'agent du FIB Steve Haines, les trois protagonistes 
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/story-mode.html"
+nav_title: "Mode histoire de GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/weapons/details/wortham-w-22.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Pušky na drobnou zvěř"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

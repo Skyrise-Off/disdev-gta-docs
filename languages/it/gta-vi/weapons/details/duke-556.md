@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/weapons/details/duke-556.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/weapons/assault-rifles.html"
+nav_title: "Fucili d’assalto"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

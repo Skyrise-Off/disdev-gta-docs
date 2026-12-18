@@ -8,6 +8,7 @@ permalink: "/fr/gta-vi/groups/vice-dale-ocean-rescue.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"
+nav_title: "Factions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Korejská mafie Los Santos kolem Ginger Street v Little Seoul. Pra
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/gangs.html"
+nav_title: "Gangy"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

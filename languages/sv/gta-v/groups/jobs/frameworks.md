@@ -9,6 +9,7 @@ description: "ESX Legacy skapar ett enda jobb, unemployed. Alla andra jobb är r
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/groups/jobs.html"
+nav_title: "Yrken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

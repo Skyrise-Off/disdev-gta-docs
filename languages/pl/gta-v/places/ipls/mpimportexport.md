@@ -8,6 +8,7 @@ description: "16 IPL, alfabetycznie. Pakiet(y) DLC: mpimportexport."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/places/ipls/"
+nav_title: "IPL"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

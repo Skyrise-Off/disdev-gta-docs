@@ -10,6 +10,7 @@ description: "Clasa de joc nr. 2: 49 de vehicule, în ordine alfabetică."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/catalogue/"
+nav_title: "Catalog de vehicule"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

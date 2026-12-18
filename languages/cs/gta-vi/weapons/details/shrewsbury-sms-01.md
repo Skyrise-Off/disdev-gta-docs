@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/weapons/details/shrewsbury-sms-01.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/weapons/sniper-rifles.html"
+nav_title: "Odstřelovačské pušky"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

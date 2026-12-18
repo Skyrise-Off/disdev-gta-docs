@@ -7,6 +7,7 @@ description: "Locations are the places named by the GTA Wiki; it gives no map co
 lang: "en"
 generated: true
 nav_url: "/gta-v/companies/fast-food.html"
+nav_title: "Fast food"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

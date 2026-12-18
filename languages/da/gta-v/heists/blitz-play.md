@@ -9,6 +9,7 @@ description: "På ordre fra FIB-agenten Steve Haines angriber de tre hovedperson
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/story-mode.html"
+nav_title: "Historietilstanden i GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

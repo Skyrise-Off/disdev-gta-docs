@@ -9,6 +9,7 @@ description: "Poliția orașului Los Santos. Mașinile ei alb-negre răspund la 
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/factions.html"
+nav_title: "Facțiuni"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

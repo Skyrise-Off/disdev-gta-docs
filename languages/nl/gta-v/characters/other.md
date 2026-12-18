@@ -9,6 +9,7 @@ description: "11 model(len), alfabetisch. *Type* is het ped-type van de speldata
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/characters/"
+nav_title: "Personages"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

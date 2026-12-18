@@ -8,6 +8,7 @@ permalink: "/ro/gta-vi/groups/hunting.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_title: "Meserii"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

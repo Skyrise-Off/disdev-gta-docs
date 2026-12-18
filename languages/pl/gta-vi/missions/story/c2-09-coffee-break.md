@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/missions/story/c2-09-coffee-break.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/missions/chapter-2.html"
+nav_title: "Rozdział 2: Paradise Lost"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

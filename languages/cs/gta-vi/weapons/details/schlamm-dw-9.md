@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/weapons/details/schlamm-dw-9.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/weapons/submachine-guns.html"
+nav_title: "Samopaly"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

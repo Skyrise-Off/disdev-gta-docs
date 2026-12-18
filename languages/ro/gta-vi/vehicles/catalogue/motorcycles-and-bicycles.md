@@ -10,6 +10,7 @@ description: "29 vehicule, dintre care 12 noi în GTA VI. Catalogul vehiculelor 
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/vehicles/catalogue/"
+nav_title: "Catalogul vehiculelor"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

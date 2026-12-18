@@ -8,6 +8,7 @@ description: "Küçük bir elektrikli otomobiliyle tanınan Fransız üretici (G
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/brands/"
+nav_title: "Araç markaları"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

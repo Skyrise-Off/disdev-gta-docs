@@ -9,6 +9,7 @@ description: "San Andreas Parks Commission'ın Los Santos County ve Blaine Count
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/groups/factions.html"
+nav_title: "Gruplar"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

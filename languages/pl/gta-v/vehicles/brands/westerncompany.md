@@ -8,6 +8,7 @@ description: "Amerykański producent statków powietrznych: wojskowe, policyjne 
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/vehicles/brands/"
+nav_title: "Marki pojazdów"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

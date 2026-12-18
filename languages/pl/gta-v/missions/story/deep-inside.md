@@ -9,6 +9,7 @@ description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GT
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/story-mode.html"
+nav_title: "Misje fabularne"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/weapons/details/fairview-ff-sr.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/weapons/sniper-rifles.html"
+nav_title: "Scherpschuttersgeweren"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

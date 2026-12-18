@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/weapons/details/golf-club.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/weapons/melee.html"
+nav_title: "Armi da mischia"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

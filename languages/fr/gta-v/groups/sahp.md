@@ -9,6 +9,7 @@ description: "La patrouille de l'État pour les autoroutes, à moto et en voitur
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/factions.html"
+nav_title: "Factions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/da/gta-vi/weapons/details/wortham-w-14.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/weapons/tactical-rifles.html"
+nav_title: "Taktiske rifler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

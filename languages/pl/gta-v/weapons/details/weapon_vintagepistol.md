@@ -9,6 +9,7 @@ description: "Komponenty i malowania według dokumentacji FiveM."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/weapons/pistols.html"
+nav_title: "Pistolety"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

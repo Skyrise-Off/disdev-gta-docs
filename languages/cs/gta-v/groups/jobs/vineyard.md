@@ -9,6 +9,7 @@ description: "Sběr hroznů na farmě a jejich zpracování na víno."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/jobs.html"
+nav_title: "Povolání"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

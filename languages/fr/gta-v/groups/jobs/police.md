@@ -9,6 +9,7 @@ description: "La police municipale d'un serveur de roleplay : patrouille, contr√
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/jobs.html"
+nav_title: "M√©tiers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

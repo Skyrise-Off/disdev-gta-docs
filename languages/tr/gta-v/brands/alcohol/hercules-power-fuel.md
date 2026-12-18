@@ -8,6 +8,7 @@ description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinat
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/alcohol.html"
+nav_title: "Alkol"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

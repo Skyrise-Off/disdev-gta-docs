@@ -9,6 +9,7 @@ description: "Kartel Martina Madrazo z siedzibą w La Fuente Blanca. W GTA Onlin
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/groups/gangs.html"
+nav_title: "Gangi"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

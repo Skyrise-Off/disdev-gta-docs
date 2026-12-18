@@ -9,6 +9,7 @@ permalink: "/fr/gta-vi/missions/story/c1-01-prologue.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/missions/chapter-1.html"
+nav_title: "Chapitre 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

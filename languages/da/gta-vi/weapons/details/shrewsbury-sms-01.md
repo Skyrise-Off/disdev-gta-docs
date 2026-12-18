@@ -9,6 +9,7 @@ permalink: "/da/gta-vi/weapons/details/shrewsbury-sms-01.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/weapons/sniper-rifles.html"
+nav_title: "Snigskytteriffler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

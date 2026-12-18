@@ -7,6 +7,7 @@ description: "American maker known for its luxury sedans and SUVs."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"
+nav_title: "Vehicle brands"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

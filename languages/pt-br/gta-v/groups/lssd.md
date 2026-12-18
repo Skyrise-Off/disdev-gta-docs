@@ -9,6 +9,7 @@ description: "A polícia do condado de Los Santos County. A wiki diz que ela tam
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/factions.html"
+nav_title: "Facções"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

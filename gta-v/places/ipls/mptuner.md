@@ -7,6 +7,7 @@ description: "7 IPL(s), in alphabetical order. DLC pack(s): mptuner."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"
+nav_title: "IPLs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

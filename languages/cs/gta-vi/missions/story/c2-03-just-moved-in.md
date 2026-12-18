@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/missions/story/c2-03-just-moved-in.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/missions/chapter-2.html"
+nav_title: "Kapitola 2: Paradise Lost"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

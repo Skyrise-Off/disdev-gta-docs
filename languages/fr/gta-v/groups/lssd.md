@@ -9,6 +9,7 @@ description: "La force de l'ordre du comté de Los Santos. Le wiki indique qu'el
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/factions.html"
+nav_title: "Factions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

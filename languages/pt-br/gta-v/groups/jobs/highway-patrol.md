@@ -9,6 +9,7 @@ description: "A polícia rodoviária estadual, para as rodovias e estradas longa
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/jobs.html"
+nav_title: "Profissões"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

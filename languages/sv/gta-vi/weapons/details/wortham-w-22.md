@@ -9,6 +9,7 @@ permalink: "/sv/gta-vi/weapons/details/wortham-w-22.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Smaviltsgevär"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

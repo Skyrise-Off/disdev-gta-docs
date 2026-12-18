@@ -8,6 +8,7 @@ description: "Chopper-Hersteller mit Sitz in Liberty City. Im Spiel als LCC ange
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/vehicles/brands/"
+nav_title: "Fahrzeugmarken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

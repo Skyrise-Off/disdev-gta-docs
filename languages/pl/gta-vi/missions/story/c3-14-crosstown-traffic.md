@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/missions/story/c3-14-crosstown-traffic.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/missions/chapter-3.html"
+nav_title: "Rozdział 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

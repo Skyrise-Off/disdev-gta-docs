@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/missions/story/c1-22-discharge-time.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/missions/chapter-1.html"
+nav_title: "Rozdział 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

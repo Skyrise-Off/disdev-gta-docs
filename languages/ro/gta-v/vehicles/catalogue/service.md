@@ -10,6 +10,7 @@ description: "Clasa de joc nr. 17: 14 vehicule, în ordine alfabetică."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/catalogue/"
+nav_title: "Catalog de vehicule"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

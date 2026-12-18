@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/missions/story/c5-03-vc-baby.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/missions/chapter-5.html"
+nav_title: "Rozdział 5: Top of the World, Ma"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

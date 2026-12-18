@@ -9,6 +9,7 @@ description: "Atto I di The Doomsday Heist. Insieme a Lester e Avon Hertz, la sq
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

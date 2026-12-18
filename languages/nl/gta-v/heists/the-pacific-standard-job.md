@@ -9,6 +9,7 @@ description: "In de laatste van de oorspronkelijke overvallen beroven vier spele
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

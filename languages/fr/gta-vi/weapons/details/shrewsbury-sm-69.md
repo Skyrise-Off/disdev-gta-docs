@@ -9,6 +9,7 @@ permalink: "/fr/gta-vi/weapons/details/shrewsbury-sm-69.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/weapons/sniper-rifles.html"
+nav_title: "Fusils de précision"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

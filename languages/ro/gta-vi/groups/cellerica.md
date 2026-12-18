@@ -8,6 +8,7 @@ permalink: "/ro/gta-vi/groups/cellerica.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"
+nav_title: "Găști"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

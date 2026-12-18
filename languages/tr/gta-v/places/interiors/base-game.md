@@ -8,6 +8,7 @@ description: "Kaynaklar: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.js
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/places/interiors.html"
+nav_title: "İç mekânlar"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

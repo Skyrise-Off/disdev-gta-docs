@@ -10,6 +10,7 @@ description: "Classe di gioco #11: 52 veicolo/i, in ordine alfabetico."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/vehicles/catalogue/"
+nav_title: "Catalogo dei veicoli"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

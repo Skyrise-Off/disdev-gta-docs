@@ -9,6 +9,7 @@ permalink: "/fr/gta-vi/weapons/details/adb-fra.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/weapons/assault-rifles.html"
+nav_title: "Fusils d’assaut"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

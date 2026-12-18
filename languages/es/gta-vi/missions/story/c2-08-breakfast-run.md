@@ -9,6 +9,7 @@ permalink: "/es/gta-vi/missions/story/c2-08-breakfast-run.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/missions/chapter-2.html"
+nav_title: "Capítulo 2: Paradise Lost"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

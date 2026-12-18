@@ -8,6 +8,7 @@ permalink: "/de/gta-vi/groups/music-label.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"
+nav_title: "Berufe"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

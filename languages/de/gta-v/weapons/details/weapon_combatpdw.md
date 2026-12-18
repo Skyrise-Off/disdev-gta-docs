@@ -9,6 +9,7 @@ description: "Komponenten und Lackierungen laut FiveM-Dokumentation."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/weapons/smgs.html"
+nav_title: "Maschinenpistolen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

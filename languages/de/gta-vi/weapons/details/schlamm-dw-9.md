@@ -9,6 +9,7 @@ permalink: "/de/gta-vi/weapons/details/schlamm-dw-9.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/weapons/submachine-guns.html"
+nav_title: "Maschinenpistolen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

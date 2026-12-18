@@ -8,6 +8,7 @@ description: "Wortham W-14, Tactical rifles (Maker: Wortham)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/tactical-rifles.html"
+nav_title: "Tactical rifles"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "El ejército privado de San Andreas. Tiene una base en el Los Sant
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/groups/factions.html"
+nav_title: "Facciones"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

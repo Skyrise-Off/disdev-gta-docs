@@ -9,6 +9,7 @@ description: "Die gelbe Gang von Rancho und Cypress Flats, im Spiel als größte
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

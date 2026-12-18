@@ -8,6 +8,7 @@ description: "Producător britanic de GT-uri de lux și supermașini."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/brands/"
+nav_title: "Mărci de vehicule"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

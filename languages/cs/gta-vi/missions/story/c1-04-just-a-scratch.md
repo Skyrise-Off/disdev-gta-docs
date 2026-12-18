@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/missions/story/c1-04-just-a-scratch.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/missions/chapter-1.html"
+nav_title: "Kapitola 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

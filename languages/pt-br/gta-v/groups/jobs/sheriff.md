@@ -9,6 +9,7 @@ description: "O xerife do condado, para as áreas rurais e as estradas fora da c
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/jobs.html"
+nav_title: "Profissões"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

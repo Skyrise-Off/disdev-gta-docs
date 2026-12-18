@@ -8,6 +8,7 @@ description: "Spor coupe’ler (Comet serisi) ve SUV’lar üreten Alman üretic
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/brands/"
+nav_title: "Araç markaları"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

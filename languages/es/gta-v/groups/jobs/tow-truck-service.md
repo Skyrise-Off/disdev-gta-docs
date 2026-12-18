@@ -9,6 +9,7 @@ description: "Requiere un Salvage Yard con una Towtruck. Coge la grúa, ve a por
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/groups/jobs.html"
+nav_title: "Oficios"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

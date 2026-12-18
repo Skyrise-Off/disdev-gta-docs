@@ -8,6 +8,7 @@ description: "Documentation for developers of FiveM scripts and GTA mods, about 
 lang: "en"
 generated: true
 nav_url: "/gta-v/missions/story-mode.html"
+nav_title: "Story missions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

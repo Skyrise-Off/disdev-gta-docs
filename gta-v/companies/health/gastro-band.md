@@ -7,6 +7,7 @@ description: "Locations are the places named by the GTA Wiki; it gives no map co
 lang: "en"
 generated: true
 nav_url: "/gta-v/companies/health.html"
+nav_title: "Health care"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

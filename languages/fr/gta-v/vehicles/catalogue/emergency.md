@@ -10,6 +10,7 @@ description: "Classe n° 18 du jeu : 34 véhicule(s), par ordre alphabétique."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/vehicles/catalogue/"
+nav_title: "Catalogue des véhicules"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

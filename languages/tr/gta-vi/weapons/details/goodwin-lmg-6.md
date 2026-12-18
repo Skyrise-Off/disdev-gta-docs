@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/goodwin-lmg-6.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/machine-guns.html"
+nav_title: "Makineli tüfekler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

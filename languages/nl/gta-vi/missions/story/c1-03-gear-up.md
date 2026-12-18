@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/missions/story/c1-03-gear-up.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/missions/chapter-1.html"
+nav_title: "Hoofdstuk 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

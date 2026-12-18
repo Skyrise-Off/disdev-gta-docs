@@ -8,6 +8,7 @@ description: "7 jármű ettől a márkától a wiki listájában."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/brands/"
+nav_title: "Járműmárkák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

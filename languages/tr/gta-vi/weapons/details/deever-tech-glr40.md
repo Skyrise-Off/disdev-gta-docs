@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/deever-tech-glr40.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/launchers.html"
+nav_title: "Fırlatıcılar"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Japán vállalatcsoport: sportmotorok és vízi járművek."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"
+nav_title: "Járműmárkák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

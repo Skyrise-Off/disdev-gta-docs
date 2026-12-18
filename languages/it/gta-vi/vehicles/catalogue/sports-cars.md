@@ -10,6 +10,7 @@ description: "13 veicoli, di cui 2 nuovi in GTA VI. Catalogo dei veicoli · Clas
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/vehicles/catalogue/"
+nav_title: "Catalogo dei veicoli"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

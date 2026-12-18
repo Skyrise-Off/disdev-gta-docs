@@ -10,6 +10,7 @@ description: "Klasa gry nr 19: liczba pojazdów: 17, w kolejności alfabetycznej
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/vehicles/catalogue/"
+nav_title: "Katalog pojazdów"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

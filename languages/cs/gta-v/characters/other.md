@@ -9,6 +9,7 @@ description: "Modelů: 11, abecedně. *Typ* je typ peda z dat hry; *Název* je j
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/characters/"
+nav_title: "Postavy"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

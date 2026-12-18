@@ -8,6 +8,7 @@ description: "Ambulance Chaser. Chapter 2: Paradise Lost."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/missions/chapter-2.html"
+nav_title: "Chapter 2: Paradise Lost"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "125 IPL, în ordine alfabetică. Pachet(e) DLC: mpheist4."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/places/ipls/"
+nav_title: "IPL"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

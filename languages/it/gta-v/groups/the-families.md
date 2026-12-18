@@ -9,6 +9,7 @@ description: "La gang verde del sud di Los Santos. I suoi territori comprendono 
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/groups/gangs.html"
+nav_title: "Gang"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

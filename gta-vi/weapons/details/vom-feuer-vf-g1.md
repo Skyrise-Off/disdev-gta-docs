@@ -8,6 +8,7 @@ description: "Vom Feuer VF-G1, Assault rifles (Maker: Vom Feuer)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/assault-rifles.html"
+nav_title: "Assault rifles"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

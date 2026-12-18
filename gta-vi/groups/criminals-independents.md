@@ -7,6 +7,7 @@ description: "Label used by the game's gang-operations list for 13 smaller hideo
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

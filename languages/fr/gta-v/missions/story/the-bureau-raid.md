@@ -9,6 +9,7 @@ description: "Cette mission est un braquage : The Bureau Raid."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/story-mode.html"
+nav_title: "Missions de l’histoire"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

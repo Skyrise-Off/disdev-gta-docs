@@ -9,6 +9,7 @@ permalink: "/sv/gta-vi/weapons/details/shrewsbury-drifter.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/weapons/shotguns.html"
+nav_title: "Hagelgevär"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

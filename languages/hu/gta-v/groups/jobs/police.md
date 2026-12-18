@@ -9,6 +9,7 @@ description: "Egy roleplay szerver városi rendőrsége: járőrözés, közúti
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/groups/jobs.html"
+nav_title: "Foglalkozások"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

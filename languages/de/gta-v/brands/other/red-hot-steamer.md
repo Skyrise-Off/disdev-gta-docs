@@ -8,6 +8,7 @@ description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoor
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/brands/other.html"
+nav_title: "Weitere Marken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -51,6 +51,7 @@ description: "Producător de mașini electrice care produce și arme electrice �
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/manufacturers/"
+nav_title: "Producători de arme"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

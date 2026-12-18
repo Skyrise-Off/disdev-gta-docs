@@ -8,6 +8,7 @@ description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoor
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/brands/jewelry-watches.html"
+nav_title: "Schmuck und Uhren"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

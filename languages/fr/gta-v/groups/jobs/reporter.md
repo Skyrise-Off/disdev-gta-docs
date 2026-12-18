@@ -9,6 +9,7 @@ description: "Journalistes qui couvrent ce qui se passe en ville."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/jobs.html"
+nav_title: "Métiers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

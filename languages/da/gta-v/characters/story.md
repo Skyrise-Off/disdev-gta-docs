@@ -9,6 +9,7 @@ description: "258 model(ler), i alfabetisk orden. *Type* er ped-typen i spildata
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/characters/"
+nav_title: "Personer"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

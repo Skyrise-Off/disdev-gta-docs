@@ -9,6 +9,7 @@ description: "Componente și vopsele conform documentației FiveM."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/thrown.html"
+nav_title: "Arme de aruncat"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

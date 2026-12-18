@@ -9,6 +9,7 @@ permalink: "/de/gta-vi/weapons/details/hillinger-heathen.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/weapons/assault-rifles.html"
+nav_title: "Sturmgewehre"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

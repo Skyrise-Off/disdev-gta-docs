@@ -105,6 +105,7 @@ description: "Wapenfabrikant: pistolen, machinepistolen, bullpupgeweren, granate
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/weapons/manufacturers/"
+nav_title: "Wapenfabrikanten"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

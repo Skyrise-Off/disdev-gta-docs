@@ -9,6 +9,7 @@ description: "Szövetségi osztály Tactical Response Unittal. A főhadiszállá
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/groups/factions.html"
+nav_title: "Frakciók"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

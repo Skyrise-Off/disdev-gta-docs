@@ -8,6 +8,7 @@ description: "The crew steals drugs from several gangs so that Trevor Philips In
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

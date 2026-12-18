@@ -9,6 +9,7 @@ permalink: "/fr/gta-vi/missions/story/c4-07-photo-shoot.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/missions/chapter-4.html"
+nav_title: "Chapitre 4: Vice City, Baby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

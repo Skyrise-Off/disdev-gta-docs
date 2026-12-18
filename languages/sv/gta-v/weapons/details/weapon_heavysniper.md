@@ -9,6 +9,7 @@ description: "Komponenter och färger enligt FiveM-dokumentationen."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/weapons/sniper-rifles.html"
+nav_title: "Prickskyttegevär"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/ro/gta-vi/weapons/details/adb-m350.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/weapons/machine-guns.html"
+nav_title: "Mitraliere"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

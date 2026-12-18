@@ -40,6 +40,7 @@ description: "Te zawody to pomysły na roleplay, a nie coś, co pokazuje gra: z 
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/groups/jobs.html"
+nav_title: "Zawody"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

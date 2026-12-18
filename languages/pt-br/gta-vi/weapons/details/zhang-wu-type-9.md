@@ -9,6 +9,7 @@ permalink: "/pt-br/gta-vi/weapons/details/zhang-wu-type-9.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/weapons/submachine-guns.html"
+nav_title: "Submetralhadoras"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

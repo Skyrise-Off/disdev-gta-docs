@@ -10,6 +10,7 @@ description: "12 jármű, ebből 4 új a GTA VI-ban. Járműkatalógus · Járm�
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"
+nav_title: "Járműkatalógus"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

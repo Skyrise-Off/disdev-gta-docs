@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/weapons/details/schlamm-drx.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/pistols.html"
+nav_title: "Pisztolyok"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

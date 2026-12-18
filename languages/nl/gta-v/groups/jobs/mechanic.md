@@ -9,6 +9,7 @@ description: "Werkplaatsen die voertuigen repareren en aanpassen. QBCore heeft m
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/groups/jobs.html"
+nav_title: "Beroepen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

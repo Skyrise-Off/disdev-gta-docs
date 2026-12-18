@@ -9,6 +9,7 @@ description: "Componentes y tintes según la documentación de FiveM."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/weapons/machine-guns.html"
+nav_title: "Ametralladoras"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Amerikai gyártó, luxus szedánjairól és SUV-jairól ismert."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"
+nav_title: "Járműmárkák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

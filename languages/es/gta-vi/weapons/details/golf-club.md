@@ -9,6 +9,7 @@ permalink: "/es/gta-vi/weapons/details/golf-club.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/weapons/melee.html"
+nav_title: "Armas cuerpo a cuerpo"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

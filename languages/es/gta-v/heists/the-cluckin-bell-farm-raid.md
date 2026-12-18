@@ -9,6 +9,7 @@ description: "Una serie de misiones al estilo de un golpe, sin requisito de rang
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

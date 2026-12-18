@@ -9,6 +9,7 @@ description: "Rancho ve Cypress Flats'in sarı çetesi; oyunda Los Santos'un en 
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/groups/gangs.html"
+nav_title: "Çeteler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

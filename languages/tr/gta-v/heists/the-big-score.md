@@ -9,6 +9,7 @@ description: "Hikâyenin son soygunu Union Depository'nin altın rezervlerini he
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/story-mode.html"
+nav_title: "GTA V hikâye modu"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

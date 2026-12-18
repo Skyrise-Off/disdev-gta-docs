@@ -8,6 +8,7 @@ description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinat
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/other.html"
+nav_title: "Diğer markalar"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

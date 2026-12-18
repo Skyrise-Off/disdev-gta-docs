@@ -8,6 +8,7 @@ description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/clothing.html"
+nav_title: "Mărci de haine"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

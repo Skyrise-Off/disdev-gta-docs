@@ -8,6 +8,7 @@ permalink: "/sv/gta-vi/groups/kolt-and-associates.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"
+nav_title: "Gäng"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

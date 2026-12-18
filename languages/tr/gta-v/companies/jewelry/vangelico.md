@@ -8,6 +8,7 @@ description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinat
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/companies/jewelry.html"
+nav_title: "Kuyumcular"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

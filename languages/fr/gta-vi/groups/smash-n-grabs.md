@@ -8,6 +8,7 @@ permalink: "/fr/gta-vi/groups/smash-n-grabs.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_title: "Métiers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

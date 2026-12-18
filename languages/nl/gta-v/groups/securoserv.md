@@ -9,6 +9,7 @@ description: "Het netwerk achter de organisaties van GTA Online: de speler start
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/groups/factions.html"
+nav_title: "Facties"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

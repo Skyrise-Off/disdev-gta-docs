@@ -9,6 +9,7 @@ description: "Komponenty i malowania według dokumentacji FiveM."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/weapons/melee.html"
+nav_title: "Broń biała"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

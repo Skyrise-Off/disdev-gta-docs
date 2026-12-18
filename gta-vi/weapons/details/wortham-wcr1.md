@@ -8,6 +8,7 @@ description: "Wortham WCR1, Revolvers (Maker: Wortham)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/revolvers.html"
+nav_title: "Revolvers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

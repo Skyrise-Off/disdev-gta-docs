@@ -9,6 +9,7 @@ description: "La mafia coreana di Los Santos, attorno a Ginger Street a Little S
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/groups/gangs.html"
+nav_title: "Gang"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

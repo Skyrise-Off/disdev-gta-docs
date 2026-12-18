@@ -9,6 +9,7 @@ description: "Een kleine kraam op straat. QBCore en Qbox noemen de job hotdog."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/groups/jobs.html"
+nav_title: "Beroepen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ permalink: "/es/gta-vi/groups/club-dancers.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"
+nav_title: "Oficios"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

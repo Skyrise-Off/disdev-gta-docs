@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/weapons/details/wortham-w-22.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Apróvad-puskák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

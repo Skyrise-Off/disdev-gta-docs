@@ -8,6 +8,7 @@ permalink: "/tr/gta-vi/groups/giorgios-orca-team.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"
+nav_title: "Çeteler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

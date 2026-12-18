@@ -9,6 +9,7 @@ description: "Composants et teintes tels que listés par la documentation FiveM.
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/weapons/heavy.html"
+nav_title: "Armes lourdes"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

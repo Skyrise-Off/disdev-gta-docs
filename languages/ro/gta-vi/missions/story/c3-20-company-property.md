@@ -9,6 +9,7 @@ permalink: "/ro/gta-vi/missions/story/c3-20-company-property.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/missions/chapter-3.html"
+nav_title: "Capitolul 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

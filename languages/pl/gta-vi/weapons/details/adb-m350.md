@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/weapons/details/adb-m350.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/machine-guns.html"
+nav_title: "Karabiny maszynowe"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

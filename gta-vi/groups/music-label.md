@@ -7,6 +7,7 @@ description: "Dre'Quan Priest and Boobie Ike run the record label Only Raw Recor
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

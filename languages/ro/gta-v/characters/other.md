@@ -9,6 +9,7 @@ description: "11 model(e), în ordine alfabetică. *Tip* este tipul de ped din d
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/characters/"
+nav_title: "Personaje"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

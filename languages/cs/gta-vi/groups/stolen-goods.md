@@ -8,6 +8,7 @@ permalink: "/cs/gta-vi/groups/stolen-goods.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_title: "Povolání"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

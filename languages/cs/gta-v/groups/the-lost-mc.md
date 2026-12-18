@@ -9,6 +9,7 @@ description: "Motorkářský klub psanců z Liberty City s pobočkou v Blaine Co
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/gangs.html"
+nav_title: "Gangy"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

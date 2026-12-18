@@ -9,6 +9,7 @@ description: "O exército privado de San Andreas. Tem uma base no Los Santos Nav
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/factions.html"
+nav_title: "Facções"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

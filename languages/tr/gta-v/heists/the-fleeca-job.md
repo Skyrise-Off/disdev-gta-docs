@@ -9,6 +9,7 @@ description: "GTA Online'ın iki oyunculu giriş soygunu. Driver zırhlı Kuruma
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

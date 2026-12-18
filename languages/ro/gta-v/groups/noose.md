@@ -9,6 +9,7 @@ description: "Un departament federal cu o Tactical Response Unit. Sediul lui se 
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/factions.html"
+nav_title: "Facțiuni"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

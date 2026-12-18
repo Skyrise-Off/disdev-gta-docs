@@ -9,6 +9,7 @@ permalink: "/ro/gta-vi/missions/story/c5-04-doggie-bag.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/missions/chapter-5.html"
+nav_title: "Capitolul 5: Top of the World, Ma"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

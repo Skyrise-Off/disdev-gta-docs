@@ -9,6 +9,7 @@ permalink: "/es/gta-vi/weapons/details/adb-m350.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/weapons/machine-guns.html"
+nav_title: "Ametralladoras"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

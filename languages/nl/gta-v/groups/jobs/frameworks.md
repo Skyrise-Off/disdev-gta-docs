@@ -9,6 +9,7 @@ description: "ESX Legacy maakt één job aan, unemployed. Elke andere job is een
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/groups/jobs.html"
+nav_title: "Beroepen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

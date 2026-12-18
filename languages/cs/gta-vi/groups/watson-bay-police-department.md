@@ -8,6 +8,7 @@ permalink: "/cs/gta-vi/groups/watson-bay-police-department.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"
+nav_title: "Frakce"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

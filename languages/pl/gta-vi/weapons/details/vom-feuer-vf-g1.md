@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/weapons/details/vom-feuer-vf-g1.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/assault-rifles.html"
+nav_title: "Karabiny szturmowe"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinat
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/clothing.html"
+nav_title: "Giyim markaları"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

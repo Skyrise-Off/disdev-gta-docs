@@ -8,6 +8,7 @@ description: "17 IPL, in ordine alfabetico. Pacchetto/i DLC: mpgunrunning."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/places/ipls/"
+nav_title: "IPL"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

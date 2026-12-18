@@ -9,6 +9,7 @@ description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/side-missions.html"
+nav_title: "Mellékküldetések"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Vyžaduje Salvage Yard s Towtruck. Vezmi odtahovku, vyzvedni ozna�
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/jobs.html"
+nav_title: "Povolání"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

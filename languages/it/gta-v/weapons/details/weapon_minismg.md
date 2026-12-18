@@ -9,6 +9,7 @@ description: "Componenti e colorazioni secondo la documentazione di FiveM."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/weapons/smgs.html"
+nav_title: "Mitragliette"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

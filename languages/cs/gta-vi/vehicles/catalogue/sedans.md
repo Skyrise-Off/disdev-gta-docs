@@ -10,6 +10,7 @@ description: "Vozidla: 29, z toho nová v GTA VI: 15. Katalog vozidel · Třídy
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"
+nav_title: "Katalog vozidel"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

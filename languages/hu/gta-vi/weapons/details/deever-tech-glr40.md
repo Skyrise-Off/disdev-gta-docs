@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/weapons/details/deever-tech-glr40.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/launchers.html"
+nav_title: "Kilövők"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

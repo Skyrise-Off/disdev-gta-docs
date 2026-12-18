@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/weapons/details/kozlov-kvga-12.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/weapons/shotguns.html"
+nav_title: "Brokovnice"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "De paarse bende van Davis en Rancho. In GTA Online is zij de tweed
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/groups/gangs.html"
+nav_title: "Bendes"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

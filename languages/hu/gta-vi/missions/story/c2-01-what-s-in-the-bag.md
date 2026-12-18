@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/missions/story/c2-01-what-s-in-the-bag.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/missions/chapter-2.html"
+nav_title: "Fejezet 2: Paradise Lost"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

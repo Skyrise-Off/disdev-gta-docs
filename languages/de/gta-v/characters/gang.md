@@ -9,6 +9,7 @@ description: "62 Modell(e), alphabetisch. *Typ* ist der Ped-Typ der Spieldaten; 
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/characters/"
+nav_title: "Charaktere"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

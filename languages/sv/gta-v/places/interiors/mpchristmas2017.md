@@ -8,6 +8,7 @@ description: "Källor: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/places/interiors.html"
+nav_title: "Interiörer"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

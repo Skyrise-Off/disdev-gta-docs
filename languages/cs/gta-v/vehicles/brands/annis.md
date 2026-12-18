@@ -8,6 +8,7 @@ description: "Japonský výrobce sportovních kupé a běžných sedanů."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/vehicles/brands/"
+nav_title: "Značky vozidel"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

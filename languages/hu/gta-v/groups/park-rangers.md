@@ -9,6 +9,7 @@ description: "A San Andreas Parks Commission egyik részlege, amely Los Santos C
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/groups/factions.html"
+nav_title: "Frakciók"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

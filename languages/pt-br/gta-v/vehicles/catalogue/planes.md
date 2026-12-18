@@ -10,6 +10,7 @@ description: "Classe #16 do jogo: 46 veículo(s), em ordem alfabética."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/vehicles/catalogue/"
+nav_title: "Catálogo de veículos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/weapons/details/adb-pd-90.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/weapons/submachine-guns.html"
+nav_title: "Machinepistolen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

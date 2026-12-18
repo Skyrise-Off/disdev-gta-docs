@@ -9,6 +9,7 @@ description: "Forțele de ordine ale comitatului Los Santos. Wiki-ul spune că l
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/factions.html"
+nav_title: "Facțiuni"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

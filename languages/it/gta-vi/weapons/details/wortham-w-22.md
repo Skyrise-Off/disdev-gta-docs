@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/weapons/details/wortham-w-22.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Carabine da piccola caccia"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

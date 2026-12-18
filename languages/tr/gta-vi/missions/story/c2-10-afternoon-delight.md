@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/missions/story/c2-10-afternoon-delight.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/missions/chapter-2.html"
+nav_title: "Bölüm 2: Paradise Lost"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

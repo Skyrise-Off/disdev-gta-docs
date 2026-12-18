@@ -9,6 +9,7 @@ description: "Un'agenzia di intelligence. La sua sede è a Pillbox Hill, Downtow
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/groups/factions.html"
+nav_title: "Fazioni"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

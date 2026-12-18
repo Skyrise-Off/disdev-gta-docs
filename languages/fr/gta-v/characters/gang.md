@@ -9,6 +9,7 @@ description: "62 modèle(s), par ordre alphabétique. *Type* est le type de PNJ 
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/characters/"
+nav_title: "Personnages"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

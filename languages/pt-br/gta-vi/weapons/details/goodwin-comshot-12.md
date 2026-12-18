@@ -9,6 +9,7 @@ permalink: "/pt-br/gta-vi/weapons/details/goodwin-comshot-12.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/weapons/shotguns.html"
+nav_title: "Escopetas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/sv/gta-vi/weapons/details/bzi-vatra.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/weapons/submachine-guns.html"
+nav_title: "Kulsprutepistoler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

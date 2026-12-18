@@ -9,6 +9,7 @@ permalink: "/pt-br/gta-vi/missions/story/c5-07-the-end-of-the-road.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/missions/chapter-5.html"
+nav_title: "Capítulo 5: Top of the World, Ma"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

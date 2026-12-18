@@ -8,6 +8,7 @@ description: "7 voertuigen van dit merk in de wikilijst."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/vehicles/brands/"
+nav_title: "Voertuigmerken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

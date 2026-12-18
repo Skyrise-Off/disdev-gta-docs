@@ -8,6 +8,7 @@ permalink: "/it/gta-vi/groups/challenges.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"
+nav_title: "Mestieri"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

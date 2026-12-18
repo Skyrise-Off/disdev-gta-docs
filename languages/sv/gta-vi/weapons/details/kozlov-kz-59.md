@@ -9,6 +9,7 @@ permalink: "/sv/gta-vi/weapons/details/kozlov-kz-59.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/weapons/assault-rifles.html"
+nav_title: "Automatkarbiner"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad 
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/companies/telecom.html"
+nav_title: "Telefontársaságok"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

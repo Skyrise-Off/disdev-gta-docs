@@ -93,6 +93,7 @@ description: "Fabricante de armas: fuzis de assalto, escopetas, metralhadoras, l
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/weapons/manufacturers/"
+nav_title: "Fabricantes de armas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

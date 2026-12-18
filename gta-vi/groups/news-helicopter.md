@@ -7,6 +7,7 @@ description: "A screenshot shows a news helicopter flying over a wooded ridge of
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"
+nav_title: "Factions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

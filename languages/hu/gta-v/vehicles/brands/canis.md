@@ -8,6 +8,7 @@ description: "Amerikai gyártó, 4x4-eseket és terepjárókat gyárt."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"
+nav_title: "Járműmárkák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Le gang violet de Davis et Rancho. Dans GTA Online, il est l'antag
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

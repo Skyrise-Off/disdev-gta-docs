@@ -9,6 +9,7 @@ description: "Un sindacato criminale presente solo in GTA Online, nemico dei Fam
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/groups/gangs.html"
+nav_title: "Gang"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

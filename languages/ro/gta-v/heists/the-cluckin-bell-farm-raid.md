@@ -9,6 +9,7 @@ description: "O serie în stil de jaf, fără cerințe de rang sau proprietate, 
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

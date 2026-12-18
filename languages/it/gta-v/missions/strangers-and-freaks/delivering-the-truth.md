@@ -9,6 +9,7 @@ description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui g
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
+nav_title: "Strangers and Freaks"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

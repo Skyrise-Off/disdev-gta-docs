@@ -8,6 +8,7 @@ description: "6 køretøjer af dette mærke i wikiens liste."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/vehicles/brands/"
+nav_title: "Køretøjsmærker"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

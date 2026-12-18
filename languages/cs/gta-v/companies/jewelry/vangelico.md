@@ -8,6 +8,7 @@ description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, pr
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/companies/jewelry.html"
+nav_title: "Klenotnictví"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

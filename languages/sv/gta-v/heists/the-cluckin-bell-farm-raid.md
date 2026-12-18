@@ -9,6 +9,7 @@ description: "En kupp-liknande uppdragsserie utan krav på rank eller fastighet,
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

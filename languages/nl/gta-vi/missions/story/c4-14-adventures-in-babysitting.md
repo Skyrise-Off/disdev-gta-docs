@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/missions/story/c4-14-adventures-in-babysitting.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/missions/chapter-4.html"
+nav_title: "Hoofdstuk 4: Vice City, Baby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

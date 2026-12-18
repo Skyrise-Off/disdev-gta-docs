@@ -8,6 +8,7 @@ description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędny
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/companies/insurance.html"
+nav_title: "Ubezpieczenia"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

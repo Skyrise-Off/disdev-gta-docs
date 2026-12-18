@@ -8,6 +8,7 @@ permalink: "/sv/gta-vi/groups/stick-ups.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_title: "Yrken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/mason-and-keen-longshot.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/shotguns.html"
+nav_title: "Pompalı tüfekler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

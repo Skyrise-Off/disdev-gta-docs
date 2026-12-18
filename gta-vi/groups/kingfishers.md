@@ -7,6 +7,7 @@ description: "Gang of the Grassrivers swamp that moves drugs and contraband from
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

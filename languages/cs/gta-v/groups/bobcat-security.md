@@ -9,6 +9,7 @@ description: "Společnost zajišťující zabezpečenou přepravu a ochranu dom�
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/factions.html"
+nav_title: "Frakce"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

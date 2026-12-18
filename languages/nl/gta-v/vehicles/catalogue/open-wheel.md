@@ -10,6 +10,7 @@ description: "Gameklasse #22: 4 voertuig(en), in alfabetische volgorde."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/catalogue/"
+nav_title: "Voertuigcatalogus"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

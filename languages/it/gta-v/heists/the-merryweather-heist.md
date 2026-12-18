@@ -9,6 +9,7 @@ description: "Trevor, con Wade e Floyd, coinvolge Michael e Franklin nel furto d
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/story-mode.html"
+nav_title: "Modalità storia di GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

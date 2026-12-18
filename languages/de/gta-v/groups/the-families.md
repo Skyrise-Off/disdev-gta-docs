@@ -9,6 +9,7 @@ description: "Die grüne Gang im Süden von Los Santos. Ihre Sets halten Chamber
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

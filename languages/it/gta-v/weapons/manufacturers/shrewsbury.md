@@ -93,6 +93,7 @@ description: "Produttore di armi: fucili d'assalto, fucili a pompa, mitragliatri
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/weapons/manufacturers/"
+nav_title: "Produttori di armi"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

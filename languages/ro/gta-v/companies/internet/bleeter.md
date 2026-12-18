@@ -8,6 +8,7 @@ description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/internet.html"
+nav_title: "Internet"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

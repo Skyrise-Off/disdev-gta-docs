@@ -105,6 +105,7 @@ description: "Fegyvergyártó: pisztolyok, géppisztolyok, bullpup puskák, grá
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/weapons/manufacturers/"
+nav_title: "Fegyvergyártók"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

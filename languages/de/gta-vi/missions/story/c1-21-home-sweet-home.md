@@ -9,6 +9,7 @@ permalink: "/de/gta-vi/missions/story/c1-21-home-sweet-home.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/missions/chapter-1.html"
+nav_title: "Kapitel 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ permalink: "/ro/gta-vi/groups/vice-dale-police-department.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"
+nav_title: "Facțiuni"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

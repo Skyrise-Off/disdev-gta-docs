@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/missions/story/c5-05-operation-savage-glory.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/missions/chapter-5.html"
+nav_title: "Capitolo 5: Top of the World, Ma"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Los Santos koreanska mobb, runt Ginger Street i Little Seoul. Den 
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/groups/gangs.html"
+nav_title: "Gäng"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

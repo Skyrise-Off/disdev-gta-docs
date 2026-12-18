@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/weapons/details/frag-grenade.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/explosives.html"
+nav_title: "Robbanószerek"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

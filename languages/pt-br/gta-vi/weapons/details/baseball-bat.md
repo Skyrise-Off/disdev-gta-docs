@@ -9,6 +9,7 @@ permalink: "/pt-br/gta-vi/weapons/details/baseball-bat.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/weapons/melee.html"
+nav_title: "Armas corpo a corpo"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

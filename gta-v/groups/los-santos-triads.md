@@ -8,6 +8,7 @@ description: "A Chinese crime syndicate based in Little Seoul, formerly called t
 lang: "en"
 generated: true
 nav_url: "/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

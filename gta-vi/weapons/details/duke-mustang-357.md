@@ -8,6 +8,7 @@ description: "Duke Mustang .357, Revolvers (Maker: Duke)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/revolvers.html"
+nav_title: "Revolvers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

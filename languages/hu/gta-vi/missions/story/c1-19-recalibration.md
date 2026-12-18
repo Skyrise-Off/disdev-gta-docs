@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/missions/story/c1-19-recalibration.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/missions/chapter-1.html"
+nav_title: "Fejezet 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

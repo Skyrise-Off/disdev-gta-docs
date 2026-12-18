@@ -9,6 +9,7 @@ description: "Tato loupež, plánovaná z ponorky Kosatka, posílá hráče na s
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Fonti: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, 
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/places/interiors.html"
+nav_title: "Interni"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

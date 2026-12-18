@@ -9,6 +9,7 @@ description: "A tűzoltóság. Az alap QBCore és Qbox munkalistákban nincs tű
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/groups/jobs.html"
+nav_title: "Foglalkozások"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -7,6 +7,7 @@ description: "22 banks: 14 small teller branches (loot the cash drawer and safe)
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

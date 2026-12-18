@@ -10,6 +10,7 @@ description: "Herní třída č. 9: 70 vozidel, v abecedním pořadí."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/vehicles/catalogue/"
+nav_title: "Katalog vozidel"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

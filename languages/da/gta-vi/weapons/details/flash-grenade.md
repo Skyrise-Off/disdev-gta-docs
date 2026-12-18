@@ -9,6 +9,7 @@ permalink: "/da/gta-vi/weapons/details/flash-grenade.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/weapons/explosives.html"
+nav_title: "Sprængstoffer"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

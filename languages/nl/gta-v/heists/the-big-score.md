@@ -9,6 +9,7 @@ description: "De laatste overval van het verhaal richt zich op de goudreserves v
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/story-mode.html"
+nav_title: "Verhaalmodus van GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

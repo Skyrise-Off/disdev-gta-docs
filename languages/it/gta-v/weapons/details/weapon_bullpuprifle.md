@@ -9,6 +9,7 @@ description: "Componenti e colorazioni secondo la documentazione di FiveM."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/weapons/assault-rifles.html"
+nav_title: "Fucili d'assalto"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

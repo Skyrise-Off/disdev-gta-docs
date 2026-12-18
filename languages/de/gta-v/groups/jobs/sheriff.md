@@ -9,6 +9,7 @@ description: "Der County Sheriff, zuständig für die ländlichen Gebiete und di
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/groups/jobs.html"
+nav_title: "Berufe"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

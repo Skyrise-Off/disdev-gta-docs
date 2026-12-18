@@ -9,6 +9,7 @@ description: "Egy Salvage Yard tervezőfaláról a játékos kiválaszt egyet a 
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Um sindicato do crime exclusivo do GTA Online, inimigo dos Familie
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/gangs.html"
+nav_title: "Gangues"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

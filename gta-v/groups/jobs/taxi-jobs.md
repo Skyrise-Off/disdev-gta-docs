@@ -8,6 +8,7 @@ description: "Sit in a Taxi and press the horn to ask the radio dispatch for a f
 lang: "en"
 generated: true
 nav_url: "/gta-v/groups/jobs.html"
+nav_title: "Jobs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

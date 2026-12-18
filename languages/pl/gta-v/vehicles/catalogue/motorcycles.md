@@ -10,6 +10,7 @@ description: "Klasa gry nr 8: liczba pojazdów: 59, w kolejności alfabetycznej.
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/vehicles/catalogue/"
+nav_title: "Katalog pojazdów"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

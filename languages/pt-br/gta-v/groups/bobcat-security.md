@@ -9,6 +9,7 @@ description: "Uma empresa de transporte de valores e segurança residencial. Seu
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/factions.html"
+nav_title: "Facções"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

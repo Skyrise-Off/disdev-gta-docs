@@ -40,6 +40,7 @@ description: "Estes trabalhos são ideias de roleplay, não algo que o jogo most
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/jobs.html"
+nav_title: "Profissões"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

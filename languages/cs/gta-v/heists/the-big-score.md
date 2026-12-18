@@ -9,6 +9,7 @@ description: "Poslední loupež příběhu míří na zlaté rezervy Union Depos
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/story-mode.html"
+nav_title: "Příběhový režim GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

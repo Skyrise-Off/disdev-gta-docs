@@ -8,6 +8,7 @@ description: "16 IPL, abecedně. Balíček (balíčky) DLC: mpimportexport."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/places/ipls/"
+nav_title: "IPL"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Prologue. Chapter 1: Just Like Paradise."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/missions/chapter-1.html"
+nav_title: "Chapter 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/de/gta-vi/weapons/details/golf-club.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/weapons/melee.html"
+nav_title: "Nahkampfwaffen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

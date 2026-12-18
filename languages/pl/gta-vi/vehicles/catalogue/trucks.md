@@ -10,6 +10,7 @@ description: "Pojazdy: 12, w tym nowe w GTA VI: 4. Katalog pojazdów · Klasy po
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/vehicles/catalogue/"
+nav_title: "Katalog pojazdów"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

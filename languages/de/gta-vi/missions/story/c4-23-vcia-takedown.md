@@ -9,6 +9,7 @@ permalink: "/de/gta-vi/missions/story/c4-23-vcia-takedown.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/missions/chapter-4.html"
+nav_title: "Kapitel 4: Vice City, Baby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

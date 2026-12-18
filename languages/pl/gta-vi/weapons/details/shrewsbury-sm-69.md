@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/weapons/details/shrewsbury-sm-69.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/sniper-rifles.html"
+nav_title: "Karabiny snajperskie"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

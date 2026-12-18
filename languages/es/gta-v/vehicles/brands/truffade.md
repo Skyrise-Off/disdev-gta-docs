@@ -8,6 +8,7 @@ description: "Fabricante francés de superdeportivos de lujo."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/vehicles/brands/"
+nav_title: "Marcas de vehículos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

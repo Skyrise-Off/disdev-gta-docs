@@ -9,6 +9,7 @@ permalink: "/pt-br/gta-vi/weapons/details/fortune-and-son-laird-350.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/weapons/sniper-rifles.html"
+nav_title: "Rifles de precisão"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

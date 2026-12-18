@@ -8,6 +8,7 @@ description: "No gold medal objective listed by the wiki."
 lang: "en"
 generated: true
 nav_url: "/gta-v/missions/side-missions.html"
+nav_title: "Side missions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

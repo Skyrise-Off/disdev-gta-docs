@@ -9,6 +9,7 @@ description: "De strijdkrachten van de Verenigde Staten in de game, gevestigd in
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/groups/factions.html"
+nav_title: "Facties"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "San Andreas' private hær. Den har en base ved Los Santos Naval Po
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/groups/factions.html"
+nav_title: "Fraktioner"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

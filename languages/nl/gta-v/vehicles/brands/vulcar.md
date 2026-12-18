@@ -8,6 +8,7 @@ description: "Zweedse fabrikant van gezinsauto’s (sedans, stationwagens)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/brands/"
+nav_title: "Voertuigmerken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

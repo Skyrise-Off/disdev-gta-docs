@@ -9,6 +9,7 @@ description: "Součásti a barvy podle dokumentace FiveM."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/weapons/sniper-rifles.html"
+nav_title: "Odstřelovací pušky"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

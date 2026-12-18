@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/weapons/details/pool-cue.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/melee.html"
+nav_title: "Broń biała"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

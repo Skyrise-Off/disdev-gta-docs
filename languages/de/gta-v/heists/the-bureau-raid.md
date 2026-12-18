@@ -9,6 +9,7 @@ description: "Michael und Franklin dringen in das FIB-Gebäude ein, um Daten üb
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/story-mode.html"
+nav_title: "Storymodus von GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

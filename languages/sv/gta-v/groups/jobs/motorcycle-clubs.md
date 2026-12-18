@@ -9,6 +9,7 @@ description: "Köp ett Clubhouse och bli sedan ordförande för din egen klubb f
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/groups/jobs.html"
+nav_title: "Yrken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

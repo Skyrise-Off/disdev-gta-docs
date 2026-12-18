@@ -105,6 +105,7 @@ description: "Produttore di armi: pistole, mitragliette, fucili bullpup, granate
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/weapons/manufacturers/"
+nav_title: "Produttori di armi"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

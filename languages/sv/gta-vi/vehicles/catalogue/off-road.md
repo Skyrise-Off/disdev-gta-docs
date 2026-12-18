@@ -10,6 +10,7 @@ description: "8 fordon, varav 3 nya i GTA VI. Fordonskatalog Â· Fordonsklasser Â
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/vehicles/catalogue/"
+nav_title: "Fordonskatalog"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

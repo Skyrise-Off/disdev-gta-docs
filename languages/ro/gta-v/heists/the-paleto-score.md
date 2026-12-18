@@ -9,6 +9,7 @@ description: "Michael, Trevor, un trăgător angajat și Franklin jefuiesc mica 
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/story-mode.html"
+nav_title: "Modul poveste GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

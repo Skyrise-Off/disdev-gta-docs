@@ -9,6 +9,7 @@ description: "A történet utolsó rablása a Union Depository aranytartalékát
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/story-mode.html"
+nav_title: "GTA V történetmód"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/da/gta-vi/weapons/details/girardi-az1200.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/weapons/shotguns.html"
+nav_title: "Haglgeværer"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

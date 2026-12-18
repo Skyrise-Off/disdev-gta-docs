@@ -153,6 +153,7 @@ description: "Østrigsk våbenproducent: karabiner, snigskyttegeværer, haglgev�
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/weapons/manufacturers/"
+nav_title: "Våbenproducenter"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

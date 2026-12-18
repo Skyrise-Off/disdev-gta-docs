@@ -7,6 +7,7 @@ description: "Covert intelligence agency, still active in 2026; Cal Hampton asks
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"
+nav_title: "Factions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

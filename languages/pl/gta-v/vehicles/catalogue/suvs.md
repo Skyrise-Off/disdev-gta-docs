@@ -10,6 +10,7 @@ description: "Klasa gry nr 2: liczba pojazdów: 49, w kolejności alfabetycznej.
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/vehicles/catalogue/"
+nav_title: "Katalog pojazdów"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

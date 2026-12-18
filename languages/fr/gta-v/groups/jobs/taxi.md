@@ -9,6 +9,7 @@ description: "Chauffeurs qui transportent les joueurs à travers la ville contre
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/jobs.html"
+nav_title: "Métiers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Straż pożarna Los Santos i okolic, z siedmioma remizami od lotni
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/groups/factions.html"
+nav_title: "Frakcje"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

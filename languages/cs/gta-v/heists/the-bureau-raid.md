@@ -9,6 +9,7 @@ description: "Michael a Franklin se vloupají do budovy FIB, aby ze serverů zí
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/story-mode.html"
+nav_title: "Příběhový režim GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

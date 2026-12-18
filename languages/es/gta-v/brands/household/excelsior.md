@@ -8,6 +8,7 @@ description: "Los lugares son los que nombra el GTA Wiki; no da coordenadas, as√
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/brands/household.html"
+nav_title: "Productos del hogar"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

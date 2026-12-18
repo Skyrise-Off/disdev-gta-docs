@@ -9,6 +9,7 @@ description: "Trevor trekt met Wade en Floyd Michael en Franklin mee in de diefs
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/story-mode.html"
+nav_title: "Verhaalmodus van GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

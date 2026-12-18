@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/weapons/details/girardi-super400.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/shotguns.html"
+nav_title: "Strzelby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

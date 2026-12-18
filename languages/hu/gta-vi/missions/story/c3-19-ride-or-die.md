@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/missions/story/c3-19-ride-or-die.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/missions/chapter-3.html"
+nav_title: "Fejezet 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

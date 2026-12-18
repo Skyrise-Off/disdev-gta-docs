@@ -8,6 +8,7 @@ description: "Constructeur aéronautique et d'armement (GTA Online, 2024)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/vehicles/brands/"
+nav_title: "Marques de véhicules"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

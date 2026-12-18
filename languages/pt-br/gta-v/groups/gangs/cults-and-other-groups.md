@@ -9,6 +9,7 @@ description: "Fontes: GTA Wiki, gta-v-data-dumps. Consultado em 2026-12-17."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/gangs.html"
+nav_title: "Gangues"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

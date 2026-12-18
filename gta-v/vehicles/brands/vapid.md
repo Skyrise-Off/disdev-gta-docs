@@ -7,6 +7,7 @@ description: "American mass-market maker: cars, pickups, vans, trucks, service v
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"
+nav_title: "Vehicle brands"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

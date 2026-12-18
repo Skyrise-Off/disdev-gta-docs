@@ -8,6 +8,7 @@ permalink: "/pl/gta-vi/groups/stunts.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_title: "Zawody"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Mafia coreeană din Los Santos, în jurul Ginger Street din Little
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/gangs.html"
+nav_title: "Găști"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

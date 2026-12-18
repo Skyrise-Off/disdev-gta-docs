@@ -9,6 +9,7 @@ description: "Parkvakter som bevakar parkerna och landsbygden. Ingår inte i ram
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/groups/jobs.html"
+nav_title: "Yrken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

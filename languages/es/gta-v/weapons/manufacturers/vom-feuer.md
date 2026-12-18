@@ -153,6 +153,7 @@ description: "Fabricante austriaco de armas: carabinas, fusiles de francotirador
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/weapons/manufacturers/"
+nav_title: "Fabricantes de armas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

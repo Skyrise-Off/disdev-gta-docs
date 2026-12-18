@@ -9,6 +9,7 @@ description: "En federal brottsbekämpande myndighet. Michael, Trevor och Frankl
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/groups/factions.html"
+nav_title: "Fraktioner"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

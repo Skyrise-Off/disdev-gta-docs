@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/weapons/details/flash-grenade.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/weapons/explosives.html"
+nav_title: "Výbušniny"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

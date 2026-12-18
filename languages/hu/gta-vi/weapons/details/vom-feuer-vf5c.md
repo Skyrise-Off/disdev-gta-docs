@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/weapons/details/vom-feuer-vf5c.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/submachine-guns.html"
+nav_title: "Géppisztolyok"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

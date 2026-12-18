@@ -8,6 +8,7 @@ description: "Tysk premiumproducent: sedaner, SUV'er, sportsvogne og superbiler.
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/brands/"
+nav_title: "Køretøjsmærker"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

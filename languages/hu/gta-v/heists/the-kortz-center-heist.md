@@ -9,6 +9,7 @@ description: "Mr. Faber felbéreli a játékost, hogy lopjon el egy értékes fe
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

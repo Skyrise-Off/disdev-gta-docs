@@ -8,6 +8,7 @@ description: "Deever Tech DSG, Submachine guns (Maker: Deever Tech)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/submachine-guns.html"
+nav_title: "Submachine guns"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

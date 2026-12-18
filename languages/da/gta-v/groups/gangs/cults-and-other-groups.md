@@ -9,6 +9,7 @@ description: "Kilder: GTA Wiki, gta-v-data-dumps. Set den 2026-12-17."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/groups/gangs.html"
+nav_title: "Bander"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Källor: GTA Wiki, gta-v-data-dumps. Hämtad 2026-12-17."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/groups/gangs.html"
+nav_title: "Gäng"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

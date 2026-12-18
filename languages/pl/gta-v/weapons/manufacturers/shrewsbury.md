@@ -93,6 +93,7 @@ description: "Producent broni: karabiny szturmowe, strzelby, karabiny maszynowe,
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/weapons/manufacturers/"
+nav_title: "Producenci broni"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/frag-grenade.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/explosives.html"
+nav_title: "Patlayıcılar"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Teamet stjäl droger från flera gäng så att Trevor Philips Indu
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

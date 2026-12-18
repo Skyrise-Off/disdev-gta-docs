@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/weapons/details/hillinger-boomer.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/weapons/launchers.html"
+nav_title: "Lanceerinrichtingen"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

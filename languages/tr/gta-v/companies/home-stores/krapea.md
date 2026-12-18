@@ -8,6 +8,7 @@ description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinat
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/companies/home-stores.html"
+nav_title: "Yapı market"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

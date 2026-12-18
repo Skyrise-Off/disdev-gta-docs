@@ -8,6 +8,7 @@ description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, s�
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/brands/vehicle-parts.html"
+nav_title: "Køretøjsdele"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

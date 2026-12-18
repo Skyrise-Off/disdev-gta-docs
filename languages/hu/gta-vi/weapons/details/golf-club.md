@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/weapons/details/golf-club.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/melee.html"
+nav_title: "Közelharci fegyverek"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

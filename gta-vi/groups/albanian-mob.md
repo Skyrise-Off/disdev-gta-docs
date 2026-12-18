@@ -7,6 +7,7 @@ description: "Balkan crime syndicate (Albanian, Serbian, Greek, Turkish) that sh
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

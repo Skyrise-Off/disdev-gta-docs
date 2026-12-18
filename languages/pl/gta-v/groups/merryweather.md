@@ -9,6 +9,7 @@ description: "Prywatna armia San Andreas. Ma bazę w Los Santos Naval Port na El
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/groups/factions.html"
+nav_title: "Frakcje"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

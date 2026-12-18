@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/golf-club.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/melee.html"
+nav_title: "Yakın dövüş silahları"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

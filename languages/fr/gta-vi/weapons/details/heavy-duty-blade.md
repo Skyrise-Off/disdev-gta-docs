@@ -9,6 +9,7 @@ permalink: "/fr/gta-vi/weapons/details/heavy-duty-blade.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/weapons/melee.html"
+nav_title: "Armes de mêlée"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

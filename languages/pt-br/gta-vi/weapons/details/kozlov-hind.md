@@ -9,6 +9,7 @@ permalink: "/pt-br/gta-vi/weapons/details/kozlov-hind.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/weapons/assault-rifles.html"
+nav_title: "Fuzis de assalto"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

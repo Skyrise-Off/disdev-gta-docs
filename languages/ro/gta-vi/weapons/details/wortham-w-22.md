@@ -9,6 +9,7 @@ permalink: "/ro/gta-vi/weapons/details/wortham-w-22.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Puști pentru vânat mic"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

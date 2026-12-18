@@ -9,6 +9,7 @@ description: "Ez a küldetés rablás: The Big Score."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/story-mode.html"
+nav_title: "Történetküldetések"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

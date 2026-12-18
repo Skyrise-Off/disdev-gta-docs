@@ -9,6 +9,7 @@ description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-sp
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/side-missions.html"
+nav_title: "Sidemissioner"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

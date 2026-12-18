@@ -8,6 +8,7 @@ description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coo
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/companies/fast-food.html"
+nav_title: "Restauration rapide"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

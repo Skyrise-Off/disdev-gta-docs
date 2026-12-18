@@ -8,6 +8,7 @@ description: "5 IPL, ábécérendben. DLC-csomag(ok): mpchristmas2018."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"
+nav_title: "IPL-ek"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

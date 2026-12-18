@@ -9,6 +9,7 @@ description: "Trevor, med Wade och Floyd, drar in Michael och Franklin i stölde
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/story-mode.html"
+nav_title: "Storyläget i GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

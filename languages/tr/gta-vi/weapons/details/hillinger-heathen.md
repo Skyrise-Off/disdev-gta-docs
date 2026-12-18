@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/hillinger-heathen.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/assault-rifles.html"
+nav_title: "Hücum tüfekleri"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/da/gta-vi/missions/story/c1-08-hey-arnold.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/missions/chapter-1.html"
+nav_title: "Kapitel 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

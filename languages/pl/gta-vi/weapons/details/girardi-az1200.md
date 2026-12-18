@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/weapons/details/girardi-az1200.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/shotguns.html"
+nav_title: "Strzelby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

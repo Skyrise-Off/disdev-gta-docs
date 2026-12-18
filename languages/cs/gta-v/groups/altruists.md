@@ -9,6 +9,7 @@ description: "Náboženská sekta s táborem v Chiliad Mountain State Wilderness
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/gangs.html"
+nav_title: "Gangy"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

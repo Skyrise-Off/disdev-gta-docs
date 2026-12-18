@@ -8,6 +8,7 @@ description: "This mission is a heist: The Jewel Store Job."
 lang: "en"
 generated: true
 nav_url: "/gta-v/missions/story-mode.html"
+nav_title: "Story missions"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

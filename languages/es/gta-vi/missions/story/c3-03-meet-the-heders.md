@@ -9,6 +9,7 @@ permalink: "/es/gta-vi/missions/story/c3-03-meet-the-heders.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/missions/chapter-3.html"
+nav_title: "Capítulo 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

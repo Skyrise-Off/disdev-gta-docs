@@ -9,6 +9,7 @@ description: "Michael és Franklin betör az FIB épületébe, hogy adatokat sze
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/story-mode.html"
+nav_title: "GTA V történetmód"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

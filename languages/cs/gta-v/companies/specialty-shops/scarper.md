@@ -8,6 +8,7 @@ description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, pr
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/companies/specialty-shops.html"
+nav_title: "Specializované obchody"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

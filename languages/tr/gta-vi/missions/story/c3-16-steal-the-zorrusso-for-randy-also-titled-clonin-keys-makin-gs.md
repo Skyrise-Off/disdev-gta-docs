@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/missions/story/c3-16-steal-the-zorrusso-for-randy-also-ti
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/missions/chapter-3.html"
+nav_title: "Bölüm 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

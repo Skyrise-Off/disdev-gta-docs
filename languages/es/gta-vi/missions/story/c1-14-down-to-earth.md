@@ -9,6 +9,7 @@ permalink: "/es/gta-vi/missions/story/c1-14-down-to-earth.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/missions/chapter-1.html"
+nav_title: "Capítulo 1: Just Like Paradise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

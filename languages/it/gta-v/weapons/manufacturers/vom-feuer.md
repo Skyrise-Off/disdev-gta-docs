@@ -153,6 +153,7 @@ description: "Produttore austriaco di armi: carabine, fucili di precisione, fuci
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/weapons/manufacturers/"
+nav_title: "Produttori di armi"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

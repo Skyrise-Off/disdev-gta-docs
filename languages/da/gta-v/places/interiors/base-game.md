@@ -8,6 +8,7 @@ description: "Kilder: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json,
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/places/interiors.html"
+nav_title: "Interiører"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

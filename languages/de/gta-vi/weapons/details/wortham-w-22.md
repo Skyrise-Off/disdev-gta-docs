@@ -9,6 +9,7 @@ permalink: "/de/gta-vi/weapons/details/wortham-w-22.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Kleinwildgewehre"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

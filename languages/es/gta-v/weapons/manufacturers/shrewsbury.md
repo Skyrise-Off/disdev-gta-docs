@@ -93,6 +93,7 @@ description: "Fabricante de armas: fusiles de asalto, escopetas, ametralladoras,
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/weapons/manufacturers/"
+nav_title: "Fabricantes de armas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

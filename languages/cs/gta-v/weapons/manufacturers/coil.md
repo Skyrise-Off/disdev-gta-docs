@@ -51,6 +51,7 @@ description: "Výrobce elektromobilů, který vyrábí také elektrické a těž
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/weapons/manufacturers/"
+nav_title: "Výrobci zbraní"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "152 model, alfabetik sırayla. *Tür* oyun verilerindeki ped tür�
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/characters/"
+nav_title: "Karakterler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

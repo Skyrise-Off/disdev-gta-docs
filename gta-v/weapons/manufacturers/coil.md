@@ -50,6 +50,7 @@ description: "Electric car maker that also makes electric and heavy weapons. See
 lang: "en"
 generated: true
 nav_url: "/gta-v/weapons/manufacturers/"
+nav_title: "Weapon manufacturers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

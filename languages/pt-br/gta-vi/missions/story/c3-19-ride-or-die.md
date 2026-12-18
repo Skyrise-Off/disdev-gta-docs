@@ -9,6 +9,7 @@ permalink: "/pt-br/gta-vi/missions/story/c3-19-ride-or-die.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/missions/chapter-3.html"
+nav_title: "Capítulo 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

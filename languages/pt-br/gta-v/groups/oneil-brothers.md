@@ -9,6 +9,7 @@ description: "Uma família de caipiras em torno de Grapeseed, em Blaine County, 
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/gangs.html"
+nav_title: "Gangues"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

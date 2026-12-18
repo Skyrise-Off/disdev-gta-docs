@@ -9,6 +9,7 @@ description: "Documentación para desarrolladores de scripts de FiveM y mods de 
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/missions/side-missions.html"
+nav_title: "Misiones secundarias"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

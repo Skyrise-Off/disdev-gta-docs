@@ -9,6 +9,7 @@ permalink: "/nl/gta-vi/weapons/details/adb-m350.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/weapons/machine-guns.html"
+nav_title: "Machinegeweren"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

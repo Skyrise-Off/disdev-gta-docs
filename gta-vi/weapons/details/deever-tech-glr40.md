@@ -8,6 +8,7 @@ description: "Deever Tech GLR40, Launchers (Maker: Deever Tech)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/launchers.html"
+nav_title: "Launchers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

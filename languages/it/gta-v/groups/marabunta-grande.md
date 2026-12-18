@@ -9,6 +9,7 @@ description: "Una gang salvadoregna in blu e bianco, attorno a El Burro Heights 
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/groups/gangs.html"
+nav_title: "Gang"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

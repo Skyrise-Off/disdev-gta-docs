@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/missions/story/c4-16-power-play.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/missions/chapter-4.html"
+nav_title: "Capitolo 4: Vice City, Baby"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -153,6 +153,7 @@ description: "Österreichischer Waffenhersteller: Karabiner, Scharfschützengewe
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/weapons/manufacturers/"
+nav_title: "Waffenhersteller"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

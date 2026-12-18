@@ -8,6 +8,7 @@ description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad 
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/companies/pharmacies.html"
+nav_title: "Gyógyszertárak"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

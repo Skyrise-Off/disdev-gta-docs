@@ -9,6 +9,7 @@ description: "Czterech graczy uwalnia naukowca Maxima Rashkovsky'ego z Bolingbro
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

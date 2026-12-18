@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/missions/story/c2-06-daily-driver.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/missions/chapter-2.html"
+nav_title: "Capitolo 2: Paradise Lost"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

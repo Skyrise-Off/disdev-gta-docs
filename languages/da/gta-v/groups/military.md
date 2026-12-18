@@ -9,6 +9,7 @@ description: "USA's væbnede styrker i spillet, med base ved Fort Zancudo nær M
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/groups/factions.html"
+nav_title: "Fraktioner"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

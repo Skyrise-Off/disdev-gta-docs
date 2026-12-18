@@ -8,6 +8,7 @@ description: "Japanse fabrikant van premium SUV’s en coupés."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/brands/"
+nav_title: "Voertuigmerken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

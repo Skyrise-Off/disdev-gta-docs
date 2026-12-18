@@ -9,6 +9,7 @@ description: "Záchranáři jsou chodci, kteří reagují na zraněné v Ambulan
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/factions.html"
+nav_title: "Frakce"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

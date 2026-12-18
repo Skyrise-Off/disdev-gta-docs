@@ -9,6 +9,7 @@ permalink: "/da/gta-vi/weapons/details/girardi-es9.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/weapons/pistols.html"
+nav_title: "Pistoler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

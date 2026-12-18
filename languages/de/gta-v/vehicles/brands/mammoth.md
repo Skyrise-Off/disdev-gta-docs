@@ -8,6 +8,7 @@ description: "Amerikanischer Hersteller großer SUVs (Patriot-Reihe) und vor all
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/vehicles/brands/"
+nav_title: "Fahrzeugmarken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

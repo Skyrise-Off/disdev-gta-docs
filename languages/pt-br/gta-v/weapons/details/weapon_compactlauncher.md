@@ -9,6 +9,7 @@ description: "Componentes e pinturas segundo a documentação do FiveM."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/weapons/heavy.html"
+nav_title: "Armas pesadas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

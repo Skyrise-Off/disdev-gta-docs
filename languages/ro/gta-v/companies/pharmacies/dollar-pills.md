@@ -8,6 +8,7 @@ description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/pharmacies.html"
+nav_title: "Farmacii"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

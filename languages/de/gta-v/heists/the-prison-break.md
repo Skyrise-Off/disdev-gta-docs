@@ -9,6 +9,7 @@ description: "Vier Spieler befreien den Wissenschaftler Maxim Rashkovsky aus Bol
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

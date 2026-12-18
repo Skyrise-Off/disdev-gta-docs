@@ -9,6 +9,7 @@ description: "Os paramédicos são pedestres que atendem vítimas em uma Ambulan
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/groups/factions.html"
+nav_title: "Facções"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

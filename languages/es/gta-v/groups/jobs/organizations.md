@@ -9,6 +9,7 @@ description: "Un CEO o VIP dirige una organización a través de la red SecuroSe
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/groups/jobs.html"
+nav_title: "Oficios"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

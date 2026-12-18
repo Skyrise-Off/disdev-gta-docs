@@ -9,6 +9,7 @@ permalink: "/es/gta-vi/weapons/details/hauners-h-at.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/weapons/launchers.html"
+nav_title: "Lanzadores"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ permalink: "/hu/gta-vi/groups/dodos-rising.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"
+nav_title: "Bandák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

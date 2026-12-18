@@ -10,6 +10,7 @@ description: "6 køretøjer, heraf 2 nye i GTA VI. Køretøjskatalog · Køretø
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/vehicles/catalogue/"
+nav_title: "Køretøjskatalog"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

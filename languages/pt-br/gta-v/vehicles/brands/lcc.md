@@ -8,6 +8,7 @@ description: "Fabricante de motos chopper sediada em Liberty City. Aparece no jo
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/vehicles/brands/"
+nav_title: "Marcas de veículos"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

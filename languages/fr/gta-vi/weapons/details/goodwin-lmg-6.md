@@ -9,6 +9,7 @@ permalink: "/fr/gta-vi/weapons/details/goodwin-lmg-6.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/weapons/machine-guns.html"
+nav_title: "Mitrailleuses"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

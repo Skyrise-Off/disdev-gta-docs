@@ -7,6 +7,7 @@ description: "279 IPLs whose place and purpose are named in the data dump, by ki
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"
+nav_title: "IPLs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

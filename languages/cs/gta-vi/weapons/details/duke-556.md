@@ -9,6 +9,7 @@ permalink: "/cs/gta-vi/weapons/details/duke-556.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/weapons/assault-rifles.html"
+nav_title: "Útočné pušky"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

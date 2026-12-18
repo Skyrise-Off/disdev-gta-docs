@@ -8,6 +8,7 @@ description: "215 IPL('s), alfabetisch. DLC-pakket(ten): patchday1ng, patchday27
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/places/ipls/"
+nav_title: "IPL's"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

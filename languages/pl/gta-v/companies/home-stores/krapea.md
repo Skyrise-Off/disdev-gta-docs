@@ -8,6 +8,7 @@ description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędny
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/companies/home-stores.html"
+nav_title: "Dom i majsterkowanie"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

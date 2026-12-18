@@ -9,6 +9,7 @@ description: "Chantiers et travaux routiers avec des engins lourds."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/groups/jobs.html"
+nav_title: "Métiers"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Un sindicat criminal armean în jurul La Puerta. Franklin lucreaz�
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/gangs.html"
+nav_title: "Găști"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

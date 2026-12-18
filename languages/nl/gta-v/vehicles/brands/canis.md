@@ -8,6 +8,7 @@ description: "Amerikaanse fabrikant van 4x4’s en terreinvoertuigen."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/brands/"
+nav_title: "Voertuigmerken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

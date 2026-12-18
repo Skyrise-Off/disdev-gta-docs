@@ -9,6 +9,7 @@ description: "Akt III og finale af The Doomsday Heist. Holdet kører et pansret 
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

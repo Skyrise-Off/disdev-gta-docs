@@ -9,6 +9,7 @@ description: "FiveM belgelerine göre parçalar ve renkler."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/weapons/thrown.html"
+nav_title: "Atılabilir"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

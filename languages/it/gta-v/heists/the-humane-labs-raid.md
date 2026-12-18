@@ -9,6 +9,7 @@ description: "Dopo che un EMP toglie la corrente alla struttura, una squadra di 
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

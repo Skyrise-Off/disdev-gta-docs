@@ -9,6 +9,7 @@ description: "FIB ajanı Steve Haines'in emriyle üç ana karakter, uyuşturucu 
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/story-mode.html"
+nav_title: "GTA V hikâye modu"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/it/gta-vi/weapons/details/vom-feuer-vf5.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/weapons/submachine-guns.html"
+nav_title: "Mitragliette"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/fr/gta-vi/weapons/details/wortham-w-22.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/weapons/small-game-rifles.html"
+nav_title: "Carabines de petit gibier"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

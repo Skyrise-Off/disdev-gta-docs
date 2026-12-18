@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/hawk-and-little-mediator.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/tactical-rifles.html"
+nav_title: "Taktik tüfekler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

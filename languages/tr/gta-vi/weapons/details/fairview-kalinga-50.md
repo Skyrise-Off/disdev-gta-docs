@@ -9,6 +9,7 @@ permalink: "/tr/gta-vi/weapons/details/fairview-kalinga-50.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/pistols.html"
+nav_title: "Tabancalar"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

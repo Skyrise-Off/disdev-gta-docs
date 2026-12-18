@@ -9,6 +9,7 @@ description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/side-missions.html"
+nav_title: "Nevenmissies"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

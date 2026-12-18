@@ -9,6 +9,7 @@ description: "Michael are nevoie de bani ca să-și plătească datoria față d
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/story-mode.html"
+nav_title: "Modul poveste GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

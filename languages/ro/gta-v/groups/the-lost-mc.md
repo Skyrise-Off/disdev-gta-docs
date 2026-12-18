@@ -9,6 +9,7 @@ description: "Un club de motocicliști în afara legii din Liberty City, cu o fi
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/gangs.html"
+nav_title: "Găști"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

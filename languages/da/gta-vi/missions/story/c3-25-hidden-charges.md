@@ -9,6 +9,7 @@ permalink: "/da/gta-vi/missions/story/c3-25-hidden-charges.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/missions/chapter-3.html"
+nav_title: "Kapitel 3: Tits Ass Drug Money"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

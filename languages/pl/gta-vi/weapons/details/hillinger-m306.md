@@ -9,6 +9,7 @@ permalink: "/pl/gta-vi/weapons/details/hillinger-m306.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/tactical-rifles.html"
+nav_title: "Karabiny taktyczne"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

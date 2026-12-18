@@ -8,6 +8,7 @@ description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/food.html"
+nav_title: "Alimente"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ permalink: "/ro/gta-vi/weapons/details/scorpio-akulus.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/weapons/revolvers.html"
+nav_title: "Revolvere"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Componentes e pinturas segundo a documentação do FiveM."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/weapons/sniper-rifles.html"
+nav_title: "Fuzis de precisão"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

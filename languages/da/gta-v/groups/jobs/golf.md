@@ -9,6 +9,7 @@ description: "Drift af en golfklub: golfbiler, plæneslåning og service."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/groups/jobs.html"
+nav_title: "Erhverv"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Das Kartell von Martin Madrazo mit Sitz in La Fuente Blanca. In GT
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

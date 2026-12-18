@@ -9,6 +9,7 @@ description: "Alkatrészek és színek a FiveM dokumentációja szerint."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/weapons/misc.html"
+nav_title: "Egyéb"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

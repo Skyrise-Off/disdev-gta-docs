@@ -8,6 +8,7 @@ description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinat
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/pharma.html"
+nav_title: "Laboratori farmaceutici"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

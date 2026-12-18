@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/weapons/details/wortham-wcr1.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/revolvers.html"
+nav_title: "Revolverek"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Klose K17 MCD, Pistols (Maker: Klose)."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/pistols.html"
+nav_title: "Pistols"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

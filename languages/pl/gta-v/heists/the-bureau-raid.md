@@ -9,6 +9,7 @@ description: "Michael i Franklin włamują się do budynku FIB, by wyciągnąć 
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/story-mode.html"
+nav_title: "Tryb fabularny GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

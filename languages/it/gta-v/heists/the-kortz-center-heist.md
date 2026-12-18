@@ -9,6 +9,7 @@ description: "Mr. Faber ingaggia il giocatore per rubare un dipinto di valore da
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
+nav_title: "GTA Online"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

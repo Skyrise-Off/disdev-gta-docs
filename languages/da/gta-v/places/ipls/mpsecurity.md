@@ -8,6 +8,7 @@ description: "19 IPL, alfabetisk. DLC-pakke(r): mpsecurity."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/places/ipls/"
+nav_title: "IPL"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

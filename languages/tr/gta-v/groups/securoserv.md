@@ -9,6 +9,7 @@ description: "GTA Online organizasyonlarının arkasındaki ağ: oyuncu SecuroSe
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/groups/factions.html"
+nav_title: "Gruplar"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

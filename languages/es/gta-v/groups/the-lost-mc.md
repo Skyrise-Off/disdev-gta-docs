@@ -9,6 +9,7 @@ description: "Un club de moteros fuera de la ley de Liberty City con una secció
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/groups/gangs.html"
+nav_title: "Bandas"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

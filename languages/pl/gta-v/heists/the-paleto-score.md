@@ -9,6 +9,7 @@ description: "Michael, Trevor, wynajęty strzelec i Franklin napadają na mały 
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/story-mode.html"
+nav_title: "Tryb fabularny GTA V"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

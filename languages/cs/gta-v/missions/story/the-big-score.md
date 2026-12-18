@@ -9,6 +9,7 @@ description: "Tato mise je loupež: The Big Score."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/story-mode.html"
+nav_title: "Příběhové mise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

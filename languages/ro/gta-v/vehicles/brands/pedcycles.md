@@ -8,6 +8,7 @@ description: "Marcă de biciclete, probabil inspirată de BMC Switzerland. Nu ap
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/brands/"
+nav_title: "Mărci de vehicule"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

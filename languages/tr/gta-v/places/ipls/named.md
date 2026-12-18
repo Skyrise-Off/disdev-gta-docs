@@ -8,6 +8,7 @@ description: "Yeri ve amacı verilerde adlandırılan 279 IPL, türe göre."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/places/ipls/"
+nav_title: "IPL’ler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

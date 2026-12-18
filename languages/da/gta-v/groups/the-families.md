@@ -9,6 +9,7 @@ description: "Den grønne bande i det sydlige Los Santos. Dens territorier omfat
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/groups/gangs.html"
+nav_title: "Bander"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

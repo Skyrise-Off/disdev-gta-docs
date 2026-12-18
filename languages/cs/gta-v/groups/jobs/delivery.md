@@ -9,6 +9,7 @@ description: "Rozvoz balíků a zboží dodávkami a malými nákladními vozy."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/groups/jobs.html"
+nav_title: "Povolání"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

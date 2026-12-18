@@ -10,6 +10,7 @@ description: "Spilklasse #21: 11 køretøjer, i alfabetisk rækkefølge."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/catalogue/"
+nav_title: "Køretøjskatalog"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

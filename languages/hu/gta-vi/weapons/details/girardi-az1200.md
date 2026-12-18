@@ -9,6 +9,7 @@ permalink: "/hu/gta-vi/weapons/details/girardi-az1200.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/shotguns.html"
+nav_title: "Sörétes puskák"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

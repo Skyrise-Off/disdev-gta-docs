@@ -8,6 +8,7 @@ description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinat
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/lab-equipment.html"
+nav_title: "Attrezzatura da laboratorio"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -9,6 +9,7 @@ description: "Den lilla bande i Davis og Rancho. I GTA Online er den den sekund√
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/groups/gangs.html"
+nav_title: "Bander"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

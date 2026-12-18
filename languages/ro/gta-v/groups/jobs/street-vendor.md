@@ -9,6 +9,7 @@ description: "O mică tarabă pe stradă. QBCore și Qbox numesc jobul hotdog."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/groups/jobs.html"
+nav_title: "Meserii"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

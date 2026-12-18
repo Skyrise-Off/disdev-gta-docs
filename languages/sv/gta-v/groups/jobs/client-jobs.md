@@ -9,6 +9,7 @@ description: "Paige Harris ger sex jobb via pekskärmen i Terrorbyte (uppdaterin
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/groups/jobs.html"
+nav_title: "Yrken"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -8,6 +8,7 @@ description: "Components and tints as listed by the FiveM documentation."
 lang: "en"
 generated: true
 nav_url: "/gta-v/weapons/heavy.html"
+nav_title: "Heavy weapons"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

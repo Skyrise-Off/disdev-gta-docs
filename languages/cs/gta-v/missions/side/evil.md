@@ -9,6 +9,7 @@ description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GT
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/side-missions.html"
+nav_title: "Vedlejší mise"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

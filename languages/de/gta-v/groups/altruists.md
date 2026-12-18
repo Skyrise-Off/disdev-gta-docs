@@ -9,6 +9,7 @@ description: "Ein religiöser Kult mit einem Lager in der Chiliad Mountain State
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/groups/gangs.html"
+nav_title: "Gangs"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

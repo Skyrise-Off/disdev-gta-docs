@@ -8,6 +8,7 @@ permalink: "/tr/gta-vi/groups/smash-n-grabs.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_title: "Meslekler"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
