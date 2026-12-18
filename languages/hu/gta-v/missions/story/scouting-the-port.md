@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, II. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Floyd's Apartment, Vespucci Beach, Pier 400, Port of Los Santos, Los Santos Naval Port, Elysian Island</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Mission Time**: Under 20:00 in total.
-- **Employee of the Month**: No container damaged.
-- **Perfect Surveillance**: The 3 requested photos of the boat taken.
-- **An Honest Day's Work**: No trouble caused at the docks.
+- **Mission Time**: Összesen 20:00 alatt.
+- **Employee of the Month**: Egyetlen konténer sem sérült.
+- **Perfect Surveillance**: A hajóról kért 3 fotó elkészítve.
+- **An Honest Day's Work**: Nem okoztál bajt a dokkoknál.
 
 
 <small>Források: GTA Wiki ([Scouting the Port](https://gta.fandom.com/wiki/Scouting_the_Port)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

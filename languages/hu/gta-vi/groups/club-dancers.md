@@ -1,10 +1,10 @@
 ---
-title: "Strip club and dancers"
+title: "Sztriptízklub és táncosok"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike turned his street earnings into a business empire of real estate, a strip club and a recording studio. Screenshots show a Vice City club with…"
+description: "Boobie Ike az utcai keresetét ingatlanokból, egy sztriptízklubból és egy hangstúdióból álló üzleti birodalommá változtatta. A képernyőképeken egy Vice…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/hu/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Strip club and dancers
+# Sztriptízklub és táncosok
 
-Boobie Ike turned his street earnings into a business empire of real estate, a strip club and a recording studio. Screenshots show a Vice City club with dancers at the poles.
+Boobie Ike az utcai keresetét ingatlanokból, egy sztriptízklubból és egy hangstúdióból álló üzleti birodalommá változtatta. A képernyőképeken egy Vice City-i klub látható, ahol táncosok járják a rúdnál.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">biography and screenshots</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">életrajz és képernyőképek</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Hivatalos (Rockstar)</span></dd></div>
 <div><dt>Hely</dt><dd><span class="vval">Vice City</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval"><a href="../characters.html">Boobie Ike</a></span></dd></div>
@@ -28,5 +28,3 @@ Boobie Ike turned his street earnings into a business empire of real estate, a s
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/boobie" target="_blank" rel="noopener">Rockstar: Boobie</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

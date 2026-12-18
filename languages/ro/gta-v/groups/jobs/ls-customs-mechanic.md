@@ -1,21 +1,21 @@
 ---
-title: "Los Santos Customs mechanic"
+title: "Mecanic Los Santos Customs"
 parent: "Joburi din modul poveste"
 grand_parent: "Meserii"
 nav_order: 3
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/ls-customs-mechanic.html"
-description: "A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two…"
+description: "Un mecanic lucrează în fiecare filială Los Santos Customs, cu excepția celei de lângă aeroport, condusă de Hao, și la Beeker's Garage. Jocul are doi peds de…"
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Los Santos Customs mechanic
+# Mecanic Los Santos Customs
 
-A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two mechanic peds, one of them named LS Customs.
+Un mecanic lucrează în fiecare filială Los Santos Customs, cu excepția celei de lângă aeroport, condusă de Hao, și la Beeker's Garage. Jocul are doi peds de mecanici, unul dintre ei numit LS Customs.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Modul poveste</span></dd></div>
@@ -32,12 +32,10 @@ A mechanic works in every Los Santos Customs branch except the one near the airp
 
 ## Pagini asociate
 
-- <a href="mechanic.html">Mechanic</a> (Idee de roleplay)
+- <a href="mechanic.html">Mecanic</a> (Idee de roleplay)
 
 ## Surse
 
 - <a href="https://gta.fandom.com/wiki/Los_Santos_Customs_Mechanic" target="_blank" rel="noopener">GTA Wiki: Los Santos Customs Mechanic</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

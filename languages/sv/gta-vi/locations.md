@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 2
 permalink: "/sv/gta-vi/locations.html"
 icon: "map-pin"
-description: "GTA VI takes place in Leonida, a fictional US state, with Vice City as its main city. Leonida is a fictional counterpart of Florida; the names below are the…"
+description: "GTA VI utspelar sig i Leonida, en fiktiv delstat i USA, med Vice City som huvudstad. Leonida är en fiktiv motsvarighet till Florida; namnen nedan är de som…"
 lang: "sv"
 generated: true
 ---
@@ -13,90 +13,90 @@ generated: true
 
 # Platser
 
-GTA VI takes place in Leonida, a fictional US state, with Vice City as its main city. Leonida is a fictional counterpart of Florida; the names below are the ones Rockstar uses. Last check: 14 December 2026.
+GTA VI utspelar sig i Leonida, en fiktiv delstat i USA, med Vice City som huvudstad. Leonida är en fiktiv motsvarighet till Florida; namnen nedan är de som Rockstar använder. Senast kontrollerad: 14 december 2026.
 
-## The six regions
+## De sex regionerna
 
-On 6 May 2025 Rockstar presented six regions of Leonida ([Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi)); the official site names the same places ([Vice City page](https://www.rockstargames.com/VI/vice-city)). The short descriptions are ours, from those sources.
+Den 6 maj 2025 presenterade Rockstar sex regioner i Leonida ([Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi)); den officiella webbplatsen nämner samma platser ([sidan om Vice City](https://www.rockstargames.com/VI/vice-city)). De korta beskrivningarna är våra egna, utifrån dessa källor.
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/2/2c/ViceCity-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Vice City" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Vice City">Vice City</span><a class="vsub" href="https://gta.fandom.com/wiki/Vice_City_(HD_Universe)"><span>GTA Wiki</span></a><p class="vdesc">The main city. Named areas: Ocean Beach, Little Cuba, the Tisha-Wocka flea market, VC Port.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/59/LeonidaKeys-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Leonida Keys" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Leonida Keys">Leonida Keys</span><a class="vsub" href="https://gta.fandom.com/wiki/Leonida_Keys"><span>GTA Wiki</span></a><p class="vdesc">A beach and island area that mirrors the Florida Keys: boating, retirees, sea turtles.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/d3/Grassrivers-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Grassrivers" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Grassrivers">Grassrivers</span><a class="vsub" href="https://gta.fandom.com/wiki/Grassrivers"><span>GTA Wiki</span></a><p class="vdesc">A swamp region with dangerous wildlife.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/9f/PortGellhorn-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Port Gellhorn" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Port Gellhorn">Port Gellhorn</span><a class="vsub" href="https://gta.fandom.com/wiki/Port_Gellhorn"><span>GTA Wiki</span></a><p class="vdesc">A former holiday spot with abandoned shops.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/60/Ambrosia-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Ambrosia" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Ambrosia">Ambrosia</span><a class="vsub" href="https://gta.fandom.com/wiki/Ambrosia"><span>GTA Wiki</span></a><p class="vdesc">Called the heart of Leonida: factories, traditional values, a local biker gang.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/1e/MountKalaga-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Mount Kalaga National Park" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Mount Kalaga National Park">Mount Kalaga National Park</span><a class="vsub" href="https://gta.fandom.com/wiki/Mount_Kalaga_National_Park"><span>GTA Wiki</span></a><p class="vdesc">Wilderness with trails for hunting, fishing and off-roading.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/2/2c/ViceCity-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Vice City" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Vice City">Vice City</span><a class="vsub" href="https://gta.fandom.com/wiki/Vice_City_(HD_Universe)"><span>GTA Wiki</span></a><p class="vdesc">Huvudstaden. Namngivna områden: Ocean Beach, Little Cuba, loppmarknaden Tisha-Wocka, VC Port.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/5/59/LeonidaKeys-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Leonida Keys" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Leonida Keys">Leonida Keys</span><a class="vsub" href="https://gta.fandom.com/wiki/Leonida_Keys"><span>GTA Wiki</span></a><p class="vdesc">Ett strand- och önärområde som speglar Florida Keys: båtliv, pensionärer, havssköldpaddor.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/d/d3/Grassrivers-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Grassrivers" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Grassrivers">Grassrivers</span><a class="vsub" href="https://gta.fandom.com/wiki/Grassrivers"><span>GTA Wiki</span></a><p class="vdesc">En sumpregion med farligt djurliv.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/9f/PortGellhorn-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Port Gellhorn" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Port Gellhorn">Port Gellhorn</span><a class="vsub" href="https://gta.fandom.com/wiki/Port_Gellhorn"><span>GTA Wiki</span></a><p class="vdesc">Ett före detta semesterställe med övergivna butiker.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/60/Ambrosia-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Ambrosia" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Ambrosia">Ambrosia</span><a class="vsub" href="https://gta.fandom.com/wiki/Ambrosia"><span>GTA Wiki</span></a><p class="vdesc">Kallas Leonidas hjärta: fabriker, traditionella värderingar och ett lokalt motorcykelgäng.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/1e/MountKalaga-GTAVI-CroppedPostcard.png/revision/latest/scale-to-width-down/480" alt="Mount Kalaga National Park" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Mount Kalaga National Park">Mount Kalaga National Park</span><a class="vsub" href="https://gta.fandom.com/wiki/Mount_Kalaga_National_Park"><span>GTA Wiki</span></a><p class="vdesc">Vildmark med stigar för jakt, fiske och terrängkörning.</p></div></div>
 </div>
 
-## Other named places
+## Andra namngivna platser
 
-- **Leonida Penitentiary**: the prison where Lucia served her sentence, according to her [official biography](https://www.rockstargames.com/VI/lucia).
-- **Florida Keys**: where Jason worked for local smugglers before the story, same biography page.
+- **Leonida Penitentiary**: fängelset där Lucia avtjänade sitt straff, enligt hennes [officiella biografi](https://www.rockstargames.com/VI/lucia).
+- **Florida Keys**: där Jason arbetade för lokala smugglare före storyn, samma biografisida.
 
-## More places and counties (GTA Wiki, not verified)
+## Fler platser och countyn (GTA Wiki, inte verifierade)
 
-The [GTA Wiki article](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) (read 14 December 2026) adds the names below. It is a community source, so none of this is checked against Rockstar.
+[Artikeln på GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) (läst den 14 december 2026) lägger till namnen nedan. Det är en källa från communityn, så inget av detta är kontrollerat mot Rockstar.
 
-- **Counties**: Vice-Dale (where Vice City stands), Kelly (Port Gellhorn), Leonard, Mariana and Ambrosia.
-- **Named places**: Vice Beach, Key Lento, Vice City International Airport, Grassrivers Visitor Center, Starlet Motel (Port Gellhorn), Delights (a strip club in Port Gellhorn), Brian's Boat Works & Marina, Sinfrontera National Bank, Hamlet Correctional.
+- **Countyn**: Vice-Dale (där Vice City ligger), Kelly (Port Gellhorn), Leonard, Mariana och Ambrosia.
+- **Namngivna platser**: Vice Beach, Key Lento, Vice City International Airport, Grassrivers Visitor Center, Starlet Motel (Port Gellhorn), Delights (en strippklubb i Port Gellhorn), Brian's Boat Works & Marina, Sinfrontera National Bank, Hamlet Correctional.
 
-## Not available yet
+## Inte tillgängligt än
 
-No coordinates, zone names, interior ids or IPL names for GTA VI are public in our sources. This page will list them when game data is available.
+Inga koordinater, zonnamn, interiör-id eller IPL-namn för GTA VI är publika i våra källor. Den här sidan listar dem när speldata finns tillgänglig.
 
-Pictures: official Rockstar postcards hosted by the [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI), linked and never copied.
-## More places
+Bilder: officiella vykort från Rockstar som ligger på [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI), länkade och aldrig kopierade.
+## Fler platser
 
-Counties, towns, districts and buildings from the wiki gta.wiki and guides. Only entries confirmed by two sources or shown by Rockstar are kept; district names marked "unofficial name" come from the community, not from Rockstar.
+Countyn, städer, stadsdelar och byggnader från wikin gta.wiki och guider. Bara poster som bekräftats av två källor eller visats av Rockstar behålls; stadsdelsnamn markerade ”inofficiellt namn” kommer från communityn, inte från Rockstar.
 
-### Counties
+### Countyn
 
-- **Mariana County**: Contains Key Lento, Capri and the Keys; North Mariana County is a named sub-area.
-- **Vice-Dale County**: Vice City stands here; West and South Vice-Dale are named sub-areas.
-- **Leonard County**: Includes Belville (garage listed there).
-- **Kelly County**: Port Gellhorn and northern Ambrosia.
-- **Lummox County**: Start area of a hunting questline.
+- **Mariana County**: Innehåller Key Lento, Capri och Keys; North Mariana County är ett namngivet delområde.
+- **Vice-Dale County**: Vice City ligger här; West och South Vice-Dale är namngivna delområden.
+- **Leonard County**: Omfattar Belville (garage listat där).
+- **Kelly County**: Port Gellhorn och norra Ambrosia.
+- **Lummox County**: Startområde för en jaktuppdragskedja.
 
-### Towns and areas
+### Städer och områden
 
-- **Key Lento**: Jason's home area; Ammu-Nation, bank, bars.
-- **Hamlet**: Correctional facility, impound, speedway (Boone Speedway).
-- **Rockridge**: Apartments and shops.
-- **Salton**: Chop shop and a garage.
-- **Balsero**: Armory, shooting range, a standout vehicle garage.
-- **Stockyard**: Raul's planning room, a garage.
-- **Capri**: Antique store; a garage.
-- **Millport**: Named in two guides.
-- **Watson Bay**: Safehouse and a warehouse; an edition garage is near it.
-- **La Perle**: Vice City district; trap house, garage.
-- **Waning Sands**: Mission location (Security Expert).
-- **Pelican Valley**: Research outpost, hunting cabin.
-- **Southwind**: Airstrips, boatworks, seaplanes.
+- **Key Lento**: Jasons hemmaområde; Ammu-Nation, bank, barer.
+- **Hamlet**: Fängelse, upplag, racerbana (Boone Speedway).
+- **Rockridge**: Lägenheter och butiker.
+- **Salton**: Skrotverkstad och ett garage.
+- **Balsero**: Vapenförråd, skjutbana, ett garage med ett utmärkande fordon.
+- **Stockyard**: Rauls planeringsrum, ett garage.
+- **Capri**: Antikbutik; ett garage.
+- **Millport**: Nämns i två guider.
+- **Watson Bay**: Gömställe och ett lager; ett utgåvegarage ligger i närheten.
+- **La Perle**: Stadsdel i Vice City; langarhus, garage.
+- **Waning Sands**: Uppdragsplats (Security Expert).
+- **Pelican Valley**: Forskningsstation, jaktstuga.
+- **Southwind**: Landningsbanor, båtvarv, sjöflygplan.
 
-### Vice City districts
+### Stadsdelar i Vice City
 
-- **Ocean Beach**: Seaside district; hotel row. (unofficial name)
-- **Little Cuba**: Latin neighbourhood; Guardia Brothers sites.
-- **Tisha-Wocka flea market**: Official highlight.
-- **VC Port**: Container port and cargo yards.
-- **Crosstown**: Named in two guides. (unofficial name)
-- **Downtown**: Banks, towers, the Cartel Heist. (unofficial name)
-- **Tequesta**: Retreat area with a rooftop and a free garage. (unofficial name)
+- **Ocean Beach**: Stadsdel vid havet; hotellrad. (inofficiellt namn)
+- **Little Cuba**: Latinamerikanskt kvarter; platser kopplade till Guardia Brothers.
+- **Tisha-Wocka flea market**: Officiell höjdpunkt.
+- **VC Port**: Containerhamn och lastupplag.
+- **Crosstown**: Nämns i två guider. (inofficiellt namn)
+- **Downtown**: Banker, torn, Cartel Heist. (inofficiellt namn)
+- **Tequesta**: Tillflyktsområde med ett tak och ett gratis garage. (inofficiellt namn)
 
-### Notable places
+### Anmärkningsvärda platser
 
-- **Y Hotel**: The couple's suite in chapter 4 (room 701).
-- **VYB**: Club used in chapter 4 missions.
-- **Jack of Hearts**: First Vice City club (chapter 3).
-- **Vice City International Airport**: Site of the VCIA Takedown heist.
-- **Sinfrontera National Bank**: Target of the Cartel Heist.
-- **Starlet Motel**: Chapter 2 base in Port Gellhorn.
-- **Delights**: Port Gellhorn club robbed in Afternoon Delight.
-- **The Rusty Anchor**: Key Lento bar.
-- **Ajax Gym**: Gym in Vice City.
-- **Vice City Hospital**: End of chapter 1.
-- **Megamundo HQ**: Corporate site of a chapter 4 mission.
-- **Ammu-Nation (Key Lento) and Chuck's Tackle &amp; Shot**: First gun stores of chapter 1.
+- **Y Hotel**: Parets svit i kapitel 4 (rum 701).
+- **VYB**: Klubb som används i uppdrag i kapitel 4.
+- **Jack of Hearts**: Första klubben i Vice City (kapitel 3).
+- **Vice City International Airport**: Plats för rånet VCIA Takedown.
+- **Sinfrontera National Bank**: Målet för Cartel Heist.
+- **Starlet Motel**: Bas i kapitel 2 i Port Gellhorn.
+- **Delights**: Klubb i Port Gellhorn som rånas i Afternoon Delight.
+- **The Rusty Anchor**: Bar på Key Lento.
+- **Ajax Gym**: Gym i Vice City.
+- **Vice City Hospital**: Slutet på kapitel 1.
+- **Megamundo HQ**: Företagsplats för ett uppdrag i kapitel 4.
+- **Ammu-Nation (Key Lento) och Chuck's Tackle &amp; Shot**: Kapitel 1:s första vapenbutiker.
 
 - <a href="https://wikily.gg/gta-6/map?tab=areas" target="_blank" rel="noopener">Wikily, GTA 6 map areas (published 16 Nov 2026, modified 30 Nov 2026)</a>
 - <a href="https://www.pcgamer.com/games/grand-theft-auto/gta6-map" target="_blank" rel="noopener">PC Gamer, Charting the GTA 6 map (only the county menu was readable)</a>
@@ -104,6 +104,3 @@ Counties, towns, districts and buildings from the wiki gta.wiki and guides. Only
 - <a href="https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/" target="_blank" rel="noopener">KeenGamer, GTA 6 all weapons list (shop and site names)</a>
 - <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (mission locations)</a>
 - <a href="https://www.rockstargames.com/VI/vice-city" target="_blank" rel="noopener">Rockstar Games, official Vice City / regions page</a>
-
-
-<small>Tekniska beskrivningar är på engelska.</small>

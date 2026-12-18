@@ -1,21 +1,21 @@
 ---
-title: "Car dealer"
+title: "Bilforhandler"
 parent: "Biler og værksteder"
 grand_parent: "Roleplay-job"
 nav_order: 25
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/car-dealer.html"
-description: "Selling vehicles to other players from a showroom."
+description: "Salg af køretøjer til andre spillere fra en udstillingshal."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Car dealer
+# Bilforhandler
 
-Selling vehicles to other players from a showroom.
+Salg af køretøjer til andre spillere fra en udstillingshal.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -34,14 +34,12 @@ Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og gra
 
 ## Idéer til aktiviteter
 
-- Test drives
-- Sales and financing
-- Showroom events
+- Prøveture
+- Salg og finansiering
+- Arrangementer i udstillingshallen
 
 ## Kilder
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs og aktiviteter vist af spillet; frameworks = standardjobs og -bander læst i den offentlige kode (commit og dato angivet); ideas = DisDevs ideer til roleplay-jobs, ikke fakta fra spillet.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

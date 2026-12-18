@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část III</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Los Santos International Airport</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Time**: Under 05:30 in total.
-- **Floor It**: Max out the speed of any car.
-- **Clean Escape**: Wanted level shaken off in under 02:00.
-- **News Hound**: Weazel News camera view kept for 15 s.
+- **Time**: Celkem pod 05:30.
+- **Floor It**: Vyžeň jakékoli auto na maximální rychlost.
+- **Clean Escape**: Hledanost setřesena za méně než 02:00.
+- **News Hound**: Pohled kamery Weazel News udržen 15 s.
 
 
 <small>Zdroje: GTA Wiki ([Legal Trouble](https://gta.fandom.com/wiki/Legal_Trouble)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

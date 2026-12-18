@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část I</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Clinton Residence, Strawberry, Los Santos</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Not a Scratch**: Lamar's van kept almost intact.
-- **Homedog**: Chop's view used for 10 s.
-- **Advanced Reflexes**: Franklin's special ability on for 7 s.
+- **Not a Scratch**: Lamarova dodávka udržena téměř neporušená.
+- **Homedog**: Pohled z Chopa použit 10 s.
+- **Advanced Reflexes**: Franklinova speciální schopnost zapnutá 7 s.
 
 
 <small>Zdroje: GTA Wiki ([Chop (mission)](https://gta.fandom.com/wiki/Chop_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

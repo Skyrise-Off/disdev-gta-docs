@@ -21,7 +21,7 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jogo</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte III</span></dd></div>
 <div><dt>Passada por</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">La Mesa, East Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalha de ouro
 
-- **Sneak Thief**: Take the Cutter unseen.
-- **Time**: Under 05:00 in total.
+- **Sneak Thief**: Pegue o Cutter sem ser visto.
+- **Time**: Menos de 05:00 no total.
 
 
 <small>Fontes: GTA Wiki ([Driller](https://gta.fandom.com/wiki/Driller)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

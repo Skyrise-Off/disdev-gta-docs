@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del II</span></dd></div>
 <div><dt>Serie</dt><dd><span class="vval">Lester's Assassinations</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
@@ -36,9 +36,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Sniper Boy**: Target killed with a sniper rifle.
+- **Sniper Boy**: Målet dræbt med en snigskytteriffel.
 
 
 <small>Kilder: GTA Wiki ([The Hotel Assassination](https://gta.fandom.com/wiki/The_Hotel_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

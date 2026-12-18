@@ -1,21 +1,21 @@
 ---
-title: "Sheriff deputy"
+title: "Zástupce šerifa"
 parent: "Veřejné služby"
 grand_parent: "Roleplayová povolání"
 nav_order: 13
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/sheriff.html"
-description: "The county sheriff, for the rural areas and the roads outside the city."
+description: "Okresní šerif pro venkovské oblasti a silnice mimo město."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Sheriff deputy
+# Zástupce šerifa
 
-The county sheriff, for the rural areas and the roads outside the city.
+Okresní šerif pro venkovské oblasti a silnice mimo město.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -49,14 +49,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Rural patrols
-- Court and jail duty
-- Search missions in the countryside
+- Venkovské hlídky
+- Služba u soudu a ve vězení
+- Pátrací akce na venkově
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

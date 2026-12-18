@@ -1,21 +1,21 @@
 ---
-title: "Bail Office and bounties"
+title: "Bail Office ve ödüller"
 parent: "GTA Online işleri"
 grand_parent: "Meslekler"
 nav_order: 6
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/bail-enforcement.html"
-description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
+description: "Bottom Dollar Bounties: bir Bail Office satın al, Maude Eccles'in işini devral ve kızı Jenette ile çalış. İki kefalet takip ajanı işe alınabilir. Canlı…"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bail Office and bounties
+# Bail Office ve ödüller
 
-Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.
+Bottom Dollar Bounties: bir Bail Office satın al, Maude Eccles'in işini devral ve kızı Jenette ile çalış. İki kefalet takip ajanı işe alınabilir. Canlı getirilen hedefler ofisin nezarethanesinde bekler.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -30,12 +30,10 @@ Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccle
 
 ## İlgili sayfalar
 
-- <a href="bounty-hunter.html">Bounty hunter</a> (Roleplay fikri)
+- <a href="bounty-hunter.html">Ödül avcısı</a> (Roleplay fikri)
 
 ## Kaynaklar
 
 - <a href="https://gta.fandom.com/wiki/Bail_Offices" target="_blank" rel="noopener">GTA Wiki: Bail Offices</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

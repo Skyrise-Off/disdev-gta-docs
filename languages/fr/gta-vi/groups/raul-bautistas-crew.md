@@ -1,5 +1,5 @@
 ---
-title: "Raul Bautista's heist crew"
+title: "L'équipe de braquage de Raul Bautista"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
@@ -12,18 +12,18 @@ nav_url: "/fr/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Raul Bautista's heist crew
+# L'équipe de braquage de Raul Bautista
 
 <details class="dd-spoiler"><summary>Divulgâcheur : détails de l’histoire. Cliquez pour afficher.</summary>
 
-Bank-robbery crew run from the Stockyard area: a hacker, a communications and disguise specialist, a pilot contact and a recruited security expert. Rivals: Kordell Grant's crew, Guardia Brothers, La Polilla Negra, Aldo Mendez. Allies: Brian Heder, Abraham Gonzalez. Seen in: Credit Check, Sinfrontera National Bank, Security Expert, The Missing Link, The Cartel Heist, VCIA Takedown.
+Équipe de braquage de banques dirigée depuis le secteur de Stockyard : un hacker, un spécialiste des communications et des déguisements, un contact pilote et un expert en sécurité recruté. Rivaux : l'équipe de Kordell Grant, Guardia Brothers, La Polilla Negra, Aldo Mendez. Alliés : Brian Heder, Abraham Gonzalez. Vus dans : Credit Check, Sinfrontera National Bank, Security Expert, The Missing Link, The Cartel Heist, VCIA Takedown.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Nature de la source</dt><dd><span class="vval">Crew</span></dd></div>
+<div><dt>Nature de la source</dt><dd><span class="vval">Équipe</span></dd></div>
 <div><dt>Fiabilité</dt><dd><span class="vval">Une seule source</span></dd></div>
-<div><dt>Lieu</dt><dd><span class="vval">Vice City (Stockyard), Leonard County (houseboat)</span></dd></div>
+<div><dt>Lieu</dt><dd><span class="vval">Vice City (Stockyard), Leonard County (péniche)</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval"><a href="../characters.html">Raul Bautista, Andrea, Karim, Felipe, Nicole Park</a></span></dd></div>
 </dl>
 
@@ -33,5 +33,3 @@ Bank-robbery crew run from the Stockyard area: a hacker, a communications and di
 - <a href="https://gta.wiki/w/Andrea" target="_blank" rel="noopener">GTA Wiki: Andrea</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

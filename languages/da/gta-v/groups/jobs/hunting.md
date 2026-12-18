@@ -1,21 +1,21 @@
 ---
-title: "Hunting"
+title: "Jagt"
 parent: "Job i historietilstanden"
 grand_parent: "Erhverv"
 nav_order: 2
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/hunting.html"
-description: "Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between 5:00 and 19:00, once he has met Cletus. Each kill is photographed and sent…"
+description: "Trevor kan jage i Chiliad Mountain State Wilderness (Blaine County) mellem kl. 5:00 og 19:00, når han har mødt Cletus. Hvert nedlagt dyr fotograferes og…"
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Hunting
+# Jagt
 
-Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between 5:00 and 19:00, once he has met Cletus. Each kill is photographed and sent to Cletus, who pays according to the animal and the shot. A Blazer waits outside the trailer.
+Trevor kan jage i Chiliad Mountain State Wilderness (Blaine County) mellem kl. 5:00 og 19:00, når han har mødt Cletus. Hvert nedlagt dyr fotograferes og sendes til Cletus, som betaler efter dyret og skuddet. En Blazer venter uden for traileren.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Historietilstand</span></dd></div>
@@ -39,5 +39,3 @@ Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between
 - <a href="https://gta.fandom.com/wiki/Hunting" target="_blank" rel="noopener">GTA Wiki: Hunting</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

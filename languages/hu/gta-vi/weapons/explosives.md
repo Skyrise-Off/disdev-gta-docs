@@ -16,9 +16,9 @@ generated: true
 
 | Fegyver | Hol szerezhető be | Megbízhatóság |
 |---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Egy forrás |
+| **Flash Grenade** | Ammu-Nation <small>(robbanószer-készlet, nem megerősített)</small> | Egy forrás |
 | **Frag Grenade** | Ammu-Nation | Egy forrás |
-| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Egy forrás |
+| **Molotov** | Ammu-Nation <small>(robbanószer-készlet, nem megerősített)</small> | Egy forrás |
 | **Sticky Bomb** | Ammu-Nation | Egy forrás |
 
 ## Források
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

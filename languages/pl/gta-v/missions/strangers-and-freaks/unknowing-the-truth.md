@@ -27,7 +27,7 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Miejsce</dt><dd><span class="vval">West Vinewood</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../strangers-and-freaks/exercising-the-truth.html">Exercising the Truth</a></span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval">Epsilon Tracts</span></dd></div>
-<div><dt>Nagroda</dt><dd><span class="vval">$2,100,000 (options 3 &amp; 4)</span></dd></div>
+<div><dt>Nagroda</dt><dd><span class="vval">$2,100,000 (opcje 3 i 4)</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">Kifflom! (30/)</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval">skrypty tej postaci: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
 </dl>
@@ -35,10 +35,8 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 ## Cele złotego medalu
 
-- **Cult Intervention**: Every Epsilon guard killed.
-- **Show me the Money**: Take the Epsilon money and get away.
+- **Cult Intervention**: Każdy strażnik Epsilon zabity.
+- **Show me the Money**: Zabierz pieniądze Epsilon i uciekaj.
 
 
 <small>Źródła: GTA Wiki ([Unknowing the Truth](https://gta.fandom.com/wiki/Unknowing_the_Truth)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

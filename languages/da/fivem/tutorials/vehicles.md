@@ -4,7 +4,7 @@ parent: "Vejledninger"
 grand_parent: "FiveM"
 nav_order: 6
 permalink: "/da/fivem/tutorials/vehicles.html"
-description: "Custom vehicles are streamed by a resource: players download them when they join. There are two kinds:"
+description: "Brugerdefinerede køretøjer streames af en resource: spillerne downloader dem, når de kommer ind på serveren. Der er to slags:"
 lang: "da"
 generated: true
 ---
@@ -13,32 +13,32 @@ generated: true
 
 # Tilføj køretøjer
 
-Custom vehicles are streamed by a resource: players download them when they join. There are two kinds:
+Brugerdefinerede køretøjer streames af en resource: spillerne downloader dem, når de kommer ind på serveren. Der er to slags:
 
-| Kind | What it does | Files |
+| Slags | Hvad den gør | Filer |
 |---|---|---|
-| **Add-on** | Adds a new model with its own spawn name, next to the game's vehicles | Models in `stream/` **and** meta files declared with `data_file` |
-| **Replace** | Swaps the look of an existing game model (same spawn name, for example `police`) | Only the models in `stream/`, named exactly like the original |
+| **Add-on** | Tilføjer en ny model med eget spawn-navn ved siden af spillets køretøjer | Modeller i `stream/` **og** meta-filer deklareret med `data_file` |
+| **Replace** | Bytter udseendet på en eksisterende spilmodel (samme spawn-navn, for eksempel `police`) | Kun modellerne i `stream/`, navngivet præcis som originalen |
 
 {: .tip }
-**Tip:** Prefer add-ons: they do not change the game's own vehicles, and you can remove them without side effects. Before you add a model, check it does not already exist in the game in our [vehicle catalogue](../../gta-v/vehicles/catalogue/index.md); a recent model may just need a higher [game build](../basics/sv-enforcegamebuild.md).
+**Tip:** Foretræk add-ons: de ændrer ikke spillets egne køretøjer, og du kan fjerne dem uden bivirkninger. Før du tilføjer en model, så tjek, at den ikke allerede findes i spillet i vores [køretøjskatalog](../../gta-v/vehicles/catalogue/index.md); en nyere model kan blot kræve en højere [spilbuild](../basics/sv-enforcegamebuild.md).
 
-## 1. Look at the files you received
+## 1. Se på de filer, du har modtaget
 
-An add-on vehicle usually comes with:
+Et add-on-køretøj leveres som regel med:
 
-| File | Role |
+| Fil | Rolle |
 |---|---|
-| `name.yft`, `name_hi.yft` | Model (normal and high detail) |
-| `name.ytd` | Textures |
-| `name+hi.ytd` (optional) | High-detail textures |
-| `vehicles.meta` | Model name, handling name, class, sounds, layout, wheels |
-| `carvariations.meta` | Colour combinations, liveries, extras, kits |
-| `handling.meta` | Driving behaviour (speed, grip, mass) |
-| `carcols.meta` (optional) | Mod kits, sirens and lights |
-| `vehiclelayouts.meta` (optional) | Seat and door animations of unusual vehicles |
+| `name.yft`, `name_hi.yft` | Model (normal og høj detaljegrad) |
+| `name.ytd` | Teksturer |
+| `name+hi.ytd` (valgfri) | Teksturer i høj detaljegrad |
+| `vehicles.meta` | Modelnavn, handling-navn, klasse, lyde, layout, hjul |
+| `carvariations.meta` | Farvekombinationer, malinger, extras, kits |
+| `handling.meta` | Køreadfærd (fart, greb, masse) |
+| `carcols.meta` (valgfri) | Mod-kits, sirener og lys |
+| `vehiclelayouts.meta` (valgfri) | Animationer for sæder og døre på usædvanlige køretøjer |
 
-## 2. Build the resource
+## 2. Byg resourcen
 
 ```text
 resources/[vehicles]/myvehicle/
@@ -75,22 +75,22 @@ data_file 'VEHICLE_VARIATION_FILE' 'data/carvariations.meta'
 ```
 
 {: .note }
-**Bemærk:** Every file named in `data_file` must also be listed in `files`, or clients never receive it. The `stream` folder needs no line: everything in it is streamed automatically.
+**Bemærk:** Hver fil, der nævnes i `data_file`, skal også stå i `files`, ellers modtager clients den aldrig. Mappen `stream` behøver ingen linje: alt i den streames automatisk.
 
-For a **replace**, the resource only needs `fx_version`, `game` and the `stream/` folder with files named like the original (`police.yft`, `police_hi.yft`, `police.ytd`).
+Til en **replace** behøver resourcen kun `fx_version`, `game` og mappen `stream/` med filer navngivet som originalen (`police.yft`, `police_hi.yft`, `police.ytd`).
 
-## 3. Start it
+## 3. Start den
 
 ```cfg
 ensure myvehicle
 ```
 
-Then `refresh` and `ensure myvehicle` in the console, or restart the server. Reconnect to load the new model.
+Kør derefter `refresh` og `ensure myvehicle` i konsollen, eller genstart serveren. Opret forbindelse igen for at indlæse den nye model.
 
-## 4. Test the spawn
+## 4. Test spawn
 
-1. Find the model name: the `<modelName>` value in `vehicles.meta` (not the file name of a zip).
-2. Spawn it with your framework's admin command (`/car myvehicle` on ESX, QBCore and Qbox, with admin rights) or a small test script:
+1. Find modelnavnet: værdien `<modelName>` i `vehicles.meta` (ikke filnavnet på en zip).
+2. Spawn den med dit frameworks admin-kommando (`/car myvehicle` på ESX, QBCore og Qbox, med admin-rettigheder) eller et lille testscript:
 
 ```lua
 RegisterCommand('testveh', function(_, args)
@@ -107,23 +107,21 @@ RegisterCommand('testveh', function(_, args)
 end, false)
 ```
 
-3. To show a proper name instead of `NULL` or `CARNOTFOUND`, add a text entry on the client: `AddTextEntry('MYVEHICLE', 'My Vehicle')`, where the key is the `<gameName>` of `vehicles.meta`.
+3. For at vise et ordentligt navn i stedet for `NULL` eller `CARNOTFOUND` skal du tilføje en tekstpost på clienten: `AddTextEntry('MYVEHICLE', 'My Vehicle')`, hvor nøglen er `<gameName>` fra `vehicles.meta`.
 
-## Troubleshooting
+## Fejlfinding
 
-| Problem | Fix |
+| Problem | Løsning |
 |---|---|
-| "Model not found" / nothing spawns | Folder not started, files outside `stream/`, wrong model name, or a game model that needs a higher [build](../basics/sv-enforcegamebuild.md). |
-| Vehicle invisible or textures missing | Oversized textures: see [Streaming and asset limits](streaming.md). |
-| Drives like another car | `handlingName` in `vehicles.meta` does not match a `handlingName` in `handling.meta`, or two resources define the same handling name. |
-| Name shows `NULL` | Add the text entry (step 4.3). |
-| Game crash when the car appears | Broken model or meta file; remove resources one by one to find it, and check `carcols.meta` kit IDs are unique. |
-| Two packs fight over the same car | Two resources stream the same file name: keep one. |
+| "Model not found" / intet spawner | Mappen er ikke startet, filer ligger uden for `stream/`, forkert modelnavn, eller en spilmodel, der kræver en højere [build](../basics/sv-enforcegamebuild.md). |
+| Køretøjet er usynligt, eller teksturer mangler | For store teksturer: se [Streaming og assetgrænser](streaming.md). |
+| Kører som en anden bil | `handlingName` i `vehicles.meta` svarer ikke til et `handlingName` i `handling.meta`, eller to resources definerer det samme handling-navn. |
+| Navnet viser `NULL` | Tilføj tekstposten (trin 4.3). |
+| Spilnedbrud, når bilen dukker op | Ødelagt model eller meta-fil; fjern resources én for én for at finde den, og tjek, at kit-id'erne i `carcols.meta` er unikke. |
+| To pakker kæmper om den samme bil | To resources streamer det samme filnavn: behold én. |
 
-## Next steps
+## Næste skridt
 
-- [Streaming and asset limits](streaming.md).
-
-<small>Tekniske beskrivelser er på engelsk.</small>
+- [Streaming og assetgrænser](streaming.md).
 
 <small>Kilder: [Cfx: resource manifest (data_file)](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: data files](https://docs.fivem.net/docs/game-references/data-files/), [Cfx: vehicle models](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/). Set den 2026-12-13.</small>

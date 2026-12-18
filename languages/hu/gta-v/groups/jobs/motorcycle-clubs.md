@@ -1,21 +1,21 @@
 ---
-title: "Motorcycle Clubs"
+title: "Motoros klubok"
 parent: "A GTA Online munkái"
 grand_parent: "Foglalkozások"
 nav_order: 8
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/motorcycle-clubs.html"
-description: "Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as…"
+description: "Vegyél egy Clubhouse-t, majd az Interaction Menüből lehetsz a saját klubod elnöke. Egy klubnak legfeljebb 8 tagja lehet az elnökkel együtt, akik…"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Motorcycle Clubs
+# Motoros klubok
 
-Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as prospects. The president buys warehouses through The Open Road to earn money for the club.
+Vegyél egy Clubhouse-t, majd az Interaction Menüből lehetsz a saját klubod elnöke. Egy klubnak legfeljebb 8 tagja lehet az elnökkel együtt, akik prospectként indulnak. Az elnök a The Open Roaden keresztül vásárol raktárakat, hogy pénzt keressen a klubnak.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -44,5 +44,3 @@ Buy a Clubhouse, then become the president of your own club from the Interaction
 - <a href="https://gta.fandom.com/wiki/Motorcycle_Clubs" target="_blank" rel="noopener">GTA Wiki: Motorcycle Clubs</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

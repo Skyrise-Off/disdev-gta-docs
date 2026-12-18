@@ -1,10 +1,10 @@
 ---
-title: "The biker gang of Ambrosia"
+title: "De motorbende van Ambrosia"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provides the jobs and the local biker gang provides almost everything else. A…"
+description: "Rockstar zegt dat in Ambrosia, in het hart van Leonida, een suikerraffinaderij voor de banen zorgt en de lokale motorbende voor bijna al het andere. Een…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"
@@ -12,12 +12,12 @@ nav_url: "/nl/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# The biker gang of Ambrosia
+# De motorbende van Ambrosia
 
-Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provides the jobs and the local biker gang provides almost everything else. A screenshot shows a motorcycle gang riding together in matching leather vests on an Ambrosia road. The gang has no official name yet.
+Rockstar zegt dat in Ambrosia, in het hart van Leonida, een suikerraffinaderij voor de banen zorgt en de lokale motorbende voor bijna al het andere. Een screenshot toont een motorbende die samenrijdt in bijpassende leren vesten op een weg in Ambrosia. De bende heeft nog geen officiële naam.
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">screenshot and region text</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">screenshot en regiotekst</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Officieel (Rockstar)</span></dd></div>
 <div><dt>Plaats</dt><dd><span class="vval">Ambrosia</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provid
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/ambrosia" target="_blank" rel="noopener">Rockstar: Ambrosia</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

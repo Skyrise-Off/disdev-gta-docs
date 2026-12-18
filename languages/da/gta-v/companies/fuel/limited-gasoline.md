@@ -19,12 +19,12 @@ nav_url: "/da/gta-v/companies/fuel.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:LTDGasoline-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">*Gasoline company *Convenience store chain</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">*Benzinselskab *Convenience-kæde</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">1973</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval"><code>BAWSAQ: LTD</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>LTDGasoline-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -38,5 +38,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Limited Gasoline](https://gta.fandom.com/wiki/Limited_Gasoline)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

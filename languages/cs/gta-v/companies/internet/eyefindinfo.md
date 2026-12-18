@@ -19,7 +19,7 @@ nav_url: "/cs/gta-v/companies/internet.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Eyefind.info-GTA4-logo.PNG) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Website, Search Engine</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Web, vyhledávač</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">Google, Yahoo!, Microsoft Bing</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Eyefind.info](https://gta.fandom.com/wiki/Eyefind.info)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

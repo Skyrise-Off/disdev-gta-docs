@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část II</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Devin Weston</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton, Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Alta Construction Site, Senora Freeway, Cassidy Creek Bridge, Hayes Autos</span></dd></div>
@@ -35,18 +35,16 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Tight Squeeze**: Drive between the two trucks.
-- **Bus Passed**: Drive between the two buses.
-- **Follow the Leader**: Stay behind Trevor in the tunnel.
-- **Time**: Under 12:00 in total.
-- **Split Seconds**: Franklin's special ability used in the race.
+- **Tight Squeeze**: Projeď mezi dvěma kamiony.
+- **Bus Passed**: Projeď mezi dvěma autobusy.
+- **Follow the Leader**: Zůstaň v tunelu za Trevorem.
+- **Time**: Celkem pod 12:00.
+- **Split Seconds**: Franklinova speciální schopnost použita v závodě.
 
 ## Odemčený obsah
 
-- Final Upgrades at Los Santos Customs
-- Nightstick at Ammu-Nation
-- Cheetah and Entity XF available on Legendary Motorsport website
+- Závěrečná vylepšení v Los Santos Customs
+- Nightstick v Ammu-Nation
+- Cheetah a Entity XF dostupné na webu Legendary Motorsport
 
 <small>Zdroje: GTA Wiki ([I Fought the Law...](https://gta.fandom.com/wiki/I_Fought_the_Law...)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

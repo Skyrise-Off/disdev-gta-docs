@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/brands/electronics.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Schmidt-&-Priss-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Eletronic Manufacturer</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Elektronik üreticisi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA IV, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Schmidt &amp; Priss](https://gta.fandom.com/wiki/Schmidt_&_Priss)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

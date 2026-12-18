@@ -19,7 +19,7 @@ nav_url: "/it/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:DoubleDenim-GTAV-Logo2.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Clothing</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Abbigliamento</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Double Denim](https://gta.fandom.com/wiki/Double_Denim)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

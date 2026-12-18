@@ -19,12 +19,12 @@ nav_url: "/da/gta-v/brands/alcohol.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:PatriotBeer-GTAV-Sign.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Beer</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Øl</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">1776</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>PatriotBeer-GTAV-Sign.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Patriot Beer](https://gta.fandom.com/wiki/Patriot_Beer)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

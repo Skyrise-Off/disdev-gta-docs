@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 1
 permalink: "/tr/gta-vi/overview.html"
 icon: "rocket"
-description: "Grand Theft Auto VI is the latest main game of the Grand Theft Auto series, released on 19 November 2026, developed and published by Rockstar Games. This…"
+description: "Grand Theft Auto VI, Grand Theft Auto serisinin en yeni ana oyunudur; 19 Kasım 2026'da çıktı ve Rockstar Games tarafından geliştirildi ve yayımlandı. Bu…"
 lang: "tr"
 generated: true
 ---
@@ -13,65 +13,63 @@ generated: true
 
 # Genel bakış ve çıkış
 
-Grand Theft Auto VI is the latest main game of the Grand Theft Auto series, released on 19 November 2026, developed and published by Rockstar Games. This page keeps only facts that Rockstar states itself or that serious sources report, each with a link. Rumours are not listed. Last check: 14 December 2026.
+Grand Theft Auto VI, Grand Theft Auto serisinin en yeni ana oyunudur; 19 Kasım 2026'da çıktı ve Rockstar Games tarafından geliştirildi ve yayımlandı. Bu sayfa yalnızca Rockstar'ın kendisinin belirttiği veya güvenilir kaynakların bildirdiği gerçekleri, her biri bir bağlantıyla tutar. Söylentiler listelenmez. Son kontrol: 14 Aralık 2026.
 
-## Release (official)
+## Çıkış (resmî)
 
-| Fact | Value | Source |
+| Bilgi | Değer | Kaynak |
 |---|---|---|
-| Release date | 19 November 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [official site](https://www.rockstargames.com/VI) ("Now Available") |
-| Platforms | PlayStation 5 (PS5 Pro Enhanced) and Xbox Series X\|S | [Official site](https://www.rockstargames.com/VI), [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| PlayStation 4 | Not available | [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| PC | No release announced by Rockstar (its official page lists PS5 and Xbox Series X\|S only) | [Official site](https://www.rockstargames.com/VI) |
-| Mode | Single-player | [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| Setting | Vice City and the state of Leonida, USA | [Official site](https://www.rockstargames.com/VI), see [Locations](locations.md) |
-| Main characters | Jason and Lucia, see [Characters](characters.md) | [Official site](https://www.rockstargames.com/VI/lucia) |
-| Age rating | ESRB Mature | [Official site](https://www.rockstargames.com/VI) (footer) |
+| Çıkış tarihi | 19 Kasım 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [resmî site](https://www.rockstargames.com/VI) ("Now Available") |
+| Platformlar | PlayStation 5 (PS5 Pro Enhanced) ve Xbox Series X\|S | [Resmî site](https://www.rockstargames.com/VI), [PlayStation Store sayfası](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| PlayStation 4 | Mevcut değil | [PlayStation Store sayfası](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| PC | Rockstar tarafından duyurulmuş bir çıkış yok (resmî sayfası yalnızca PS5 ve Xbox Series X\|S'i listeler) | [Resmî site](https://www.rockstargames.com/VI) |
+| Mod | Tek oyunculu | [PlayStation Store sayfası](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| Mekân | Vice City ve ABD'nin Leonida eyaleti | [Resmî site](https://www.rockstargames.com/VI), bkz. [Konumlar](locations.md) |
+| Ana karakterler | Jason ve Lucia, bkz. [Karakterler](characters.md) | [Resmî site](https://www.rockstargames.com/VI/lucia) |
+| Yaş sınırı | ESRB Mature | [Resmî site](https://www.rockstargames.com/VI) (alt bilgi) |
 
-## Release history
+## Çıkış geçmişi
 
-| Date | Event | Source |
+| Tarih | Olay | Kaynak |
 |---|---|---|
-| December 2023 | First trailer | [Wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) (secondary source) |
-| 2 May 2025 | Rockstar moves the release to 26 May 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026), [Rockstar on X](https://x.com/RockstarGames/status/1918265468076605706) |
-| 6 May 2025 | Rockstar shows six regions of Leonida | [Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi) |
-| 6 November 2025 | Rockstar moves the release to 19 November 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [Rockstar on X](https://x.com/RockstarGames/status/1986540361011880167) |
-| 19 November 2026 | Release on PlayStation 5 and Xbox Series X\|S | [Official site](https://www.rockstargames.com/VI) |
+| Aralık 2023 | İlk fragman | [Wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) (ikincil kaynak) |
+| 2 Mayıs 2025 | Rockstar çıkışı 26 Mayıs 2026'ya erteler | [Rockstar newswire](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026), [Rockstar'ın X paylaşımı](https://x.com/RockstarGames/status/1918265468076605706) |
+| 6 Mayıs 2025 | Rockstar Leonida'nın altı bölgesini gösterir | [Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi) |
+| 6 Kasım 2025 | Rockstar çıkışı 19 Kasım 2026'ya erteler | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [Rockstar'ın X paylaşımı](https://x.com/RockstarGames/status/1986540361011880167) |
+| 19 Kasım 2026 | PlayStation 5 ve Xbox Series X\|S'te çıkış | [Resmî site](https://www.rockstargames.com/VI) |
 
-The announcement dates (2 May and 6 November 2025) are the publication dates of Rockstar's posts on X, linked in the table.
+Duyuru tarihleri (2 Mayıs ve 6 Kasım 2025), tabloda bağlantısı verilen Rockstar'ın X paylaşımlarının yayın tarihleridir.
 
-## Editions and extras named on the official site
+## Resmî sitede adı geçen sürümler ve ekstralar
 
-Names only, no prices: GTA+ (member benefits for console), Ultimate Edition, Vintage Vice City Pack (digital add-on), The Vice City Collection (collector's box). Source: [official site](https://www.rockstargames.com/VI).
+Yalnızca adlar, fiyat yok: GTA+ (konsol için üyelik avantajları), Ultimate Edition, Vintage Vice City Pack (dijital ek paket), The Vice City Collection (koleksiyoner kutusu). Kaynak: [resmî site](https://www.rockstargames.com/VI).
 
-## FiveM, Cfx.re and modding
+## FiveM, Cfx.re ve modlama
 
-- **GTA VI on FiveM or RedM: no announcement.** As of 14 December 2026 we found no statement from Cfx.re or Rockstar that FiveM works with GTA VI, and Rockstar announced no PC version. FiveM still runs on GTA V.
-- Context that is not about GTA VI itself:
-  - August 2023: Rockstar acquired Cfx.re, the team behind FiveM and RedM ([GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/)). Cfx.re then said the partnership concerned FiveM and RedM, not Rockstar's other projects ([Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/)).
-  - March 2026: Cfx.re announced FiveM for GTA V Enhanced, reported by [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/) (we did not read the Cfx.re post itself).
-  - 10 September 2026: Rockstar published its Mod Guidelines ahead of GTA VI. Per [Game Developer](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down) (22 September 2026), they apply to GTA V and Red Dead Redemption 2, and multiplayer modding is limited to Rockstar's licensed Creator Platform. The article does not name FiveM, Cfx.re or roleplay servers.
-- For a FiveM developer today: nothing in GTA VI can be scripted with FiveM natives, and no GTA VI data (models, hashes, zones, natives) is public in our sources. This page will be extended if Cfx.re or Rockstar announce anything.
+- **GTA VI üzerinde FiveM veya RedM: duyuru yok.** 14 Aralık 2026 itibarıyla Cfx.re veya Rockstar'dan FiveM'in GTA VI ile çalıştığına dair bir açıklama bulamadık ve Rockstar bir PC sürümü duyurmadı. FiveM hâlâ GTA V üzerinde çalışır.
+- GTA VI'nın kendisiyle ilgili olmayan bağlam:
+  - Ağustos 2023: Rockstar, FiveM ve RedM'in arkasındaki ekip olan Cfx.re'yi satın aldı ([GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/)). Cfx.re daha sonra ortaklığın FiveM ve RedM ile ilgili olduğunu, Rockstar'ın diğer projeleriyle ilgili olmadığını söyledi ([Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/)).
+  - Mart 2026: Cfx.re, GTA V Enhanced için FiveM'i duyurdu; [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/) tarafından bildirildi (Cfx.re'nin kendi yazısını okumadık).
+  - 10 Eylül 2026: Rockstar, GTA VI öncesinde Mod Guidelines'ını yayımladı. [Game Developer](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down)'a (22 Eylül 2026) göre GTA V ve Red Dead Redemption 2 için de geçerlidir ve çok oyunculu modlama Rockstar'ın lisanslı Creator Platform'u ile sınırlıdır. Makale FiveM'den, Cfx.re'den veya roleplay server'larından söz etmez.
+- Bugün bir FiveM geliştiricisi için: GTA VI'daki hiçbir şey FiveM native'leriyle script'lenemez ve kaynaklarımızda hiçbir GTA VI verisi (model, hash, bölge, native) herkese açık değildir. Cfx.re veya Rockstar bir şey duyurursa bu sayfa genişletilecektir.
 
-## More facts from the GTA Wiki (not verified)
+## GTA Wiki'den daha fazla bilgi (doğrulanmadı)
 
-From the [GTA Wiki article](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) and the [GTABase hub page](https://www.gtabase.com/fr/gta-6/), read on 14 December 2026. Rockstar does not state these itself on the pages we read, so treat them as **unverified**.
+[GTA Wiki makalesinden](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) ve [GTABase merkez sayfasından](https://www.gtabase.com/fr/gta-6/), 14 Aralık 2026'da okundu. Rockstar bunları okuduğumuz sayfalarda kendisi belirtmiyor; bu yüzden **doğrulanmamış** kabul edin.
 
-| Fact | Value | Source |
+| Bilgi | Değer | Kaynak |
 |---|---|---|
-| Developer and publisher | Rockstar Studios develops, Rockstar Games publishes | GTA Wiki, GTABase |
-| Series position | Seventh game of the HD Universe, 17th of the series (the wiki counts) | GTA Wiki |
-| Premise | A criminal couple, Jason Duval and Lucia Caminos, face a job that goes wrong and a conspiracy across Leonida | GTA Wiki |
-| Story structure | A prologue and five chapters | GTA Wiki |
-| First female protagonist | Lucia is the first female main protagonist of the series | GTABase (single source) |
-| Online mode | No successor to GTA Online announced | GTA Wiki |
-| Timeline | The wiki places the story in 2026 and 2027; GTABase gives 2026. The two sources disagree | GTA Wiki, GTABase |
-| Code name | "Project Americas" in press reports | GTA Wiki (single source) |
+| Geliştirici ve yayıncı | Rockstar Studios geliştirir, Rockstar Games yayımlar | GTA Wiki, GTABase |
+| Serideki yeri | HD Universe'ün yedinci oyunu, serinin 17.'si (wiki'nin sayımına göre) | GTA Wiki |
+| Konu | Suçlu bir çift, Jason Duval ve Lucia Caminos, ters giden bir iş ve Leonida'ya yayılmış bir komployla karşı karşıya kalır | GTA Wiki |
+| Hikâye yapısı | Bir prolog ve beş bölüm | GTA Wiki |
+| İlk kadın kahraman | Lucia, serinin ilk kadın ana kahramanıdır | GTABase (tek kaynak) |
+| Online mod | GTA Online'ın halefi duyurulmadı | GTA Wiki |
+| Zaman çizelgesi | Wiki hikâyeyi 2026 ve 2027'ye yerleştirir; GTABase 2026 verir. İki kaynak çelişir | GTA Wiki, GTABase |
+| Kod adı | Basın haberlerinde "Project Americas" | GTA Wiki (tek kaynak) |
 
-See also [Gameplay](gameplay.md) for the systems reported by the community.
+Topluluğun bildirdiği sistemler için ayrıca [Oynanış](gameplay.md) sayfasına bakın.
 
-## Not listed here
+## Burada listelenmeyenler
 
-Map size, interior counts, animation and dialogue counts, plot details, endings, prices, news headlines, leaks and every other unconfirmed claim: they are rumours or community estimates, not facts.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+Harita boyutu, interior sayıları, animasyon ve diyalog sayıları, hikâye ayrıntıları, sonlar, fiyatlar, haber başlıkları, sızıntılar ve doğrulanmamış diğer her iddia: bunlar söylenti veya topluluk tahminleridir, gerçek değildir.

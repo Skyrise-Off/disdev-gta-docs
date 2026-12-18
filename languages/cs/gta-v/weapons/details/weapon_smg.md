@@ -8,7 +8,7 @@ permalink: "/cs/gta-v/weapons/details/weapon_smg.html"
 description: "Součásti a barvy podle dokumentace FiveM."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/weapons/submachine-guns.html"
+nav_url: "/cs/gta-v/weapons/smgs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

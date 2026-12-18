@@ -35,9 +35,7 @@ nav_url: "/sv/gta-v/missions/side-missions.html"
 
 ## Guldmedaljmål
 
-- **Speedy Killer**: Targets killed as fast as possible.
+- **Speedy Killer**: Målen dödade så snabbt som möjligt.
 
 
 <small>Källor: GTA Wiki ([The Multi Target Assassination](https://gta.fandom.com/wiki/The_Multi_Target_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -18,7 +18,7 @@ nav_url: "/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Sweatbox_Logo_GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Clothing Comapny</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Clothing Company</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parody of</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Founded</dt><dd><span class="vval">—</span></dd></div>

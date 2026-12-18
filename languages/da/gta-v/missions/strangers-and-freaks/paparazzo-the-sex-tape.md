@@ -35,10 +35,8 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljemål
 
-- **Quick Dip**: Jump into the pool while following Beverly.
-- **Money Shot**: Full face recognition reached in the chase.
+- **Quick Dip**: Hop i poolen, mens du følger Beverly.
+- **Money Shot**: Fuld ansigtsgenkendelse nået under jagten.
 
 
 <small>Kilder: GTA Wiki ([Paparazzo - The Sex Tape](https://gta.fandom.com/wiki/Paparazzo_-_The_Sex_Tape)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

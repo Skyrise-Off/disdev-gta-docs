@@ -4,7 +4,7 @@ parent: "Frameworky"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/cs/fivem/frameworks/qbcore.html"
-description: "A roleplay framework built around qb-core and a set of qb-* resources (inventory, garages, banking, phone…). Players are characters identified by a…"
+description: "Roleplay framework postavený kolem qb-core a sady resourců qb-* (inventář, garáže, banka, telefon…). Hráči jsou postavy identifikované pomocí citizenid;…"
 lang: "cs"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # QBCore
 
-A roleplay framework built around `qb-core` and a set of `qb-*` resources (inventory, garages, banking, phone…). Players are characters identified by a `citizenid`; jobs and gangs share the same structure.
+Roleplay framework postavený kolem `qb-core` a sady resourců `qb-*` (inventář, garáže, banka, telefon…). Hráči jsou postavy identifikované pomocí `citizenid`; práce a gangy sdílejí stejnou strukturu.
 
 <dl class="dd-facts">
 <div><dt>Licence</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A roleplay framework built around `qb-core` and a set of `qb-*` resources (inven
 
 ## Instalace
 
-Simplest path: the QBCore recipe of txAdmin (`qbcore-fivem/txAdminRecipe`, OneSync on). It imports the SQL (`players`, `player_vehicles`, `bans`…) and starts `qb-core` before the `[qb]` folder.
+Nejjednodušší cesta: recept QBCore pro txAdmin (`qbcore-fivem/txAdminRecipe`, OneSync zapnutý). Importuje SQL (`players`, `player_vehicles`, `bans`…) a spouští `qb-core` před složkou `[qb]`.
 
 ```cfg
 ensure oxmysql
@@ -50,8 +50,8 @@ ensure [qb]
 | Serverový callback | <code>QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)</code><button type="button" class="vcopy" data-copy="QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)" data-done="Zkopírováno" aria-label="Kopírovat QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Volání z klienta | <code>QBCore.Functions.TriggerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="QBCore.Functions.TriggerCallback('res:name', function(result) end)" data-done="Zkopírováno" aria-label="Kopírovat QBCore.Functions.TriggerCallback('res:name', function(result) end)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Data hráče (klient) | <code>QBCore.Functions.GetPlayerData()</code><button type="button" class="vcopy" data-copy="QBCore.Functions.GetPlayerData()" data-done="Zkopírováno" aria-label="Kopírovat QBCore.Functions.GetPlayerData()" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Peněžní účty | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) |
-| Tabulky databáze | `players` (key `citizenid`), `player_vehicles`, `bans`, `playerskins`, `inventories`… |
+| Peněžní účty | `cash`, `bank`, `crypto` (špinavé peníze jsou předmět `markedbills`) |
+| Tabulky databáze | `players` (klíč `citizenid`), `player_vehicles`, `bans`, `playerskins`, `inventories`… |
 
 ## Eventy
 
@@ -68,9 +68,7 @@ ensure [qb]
 
 ## Poznámky
 
-- Every server function of `QBCore.Functions` is also an export: `exports['qb-core']:GetPlayer(source)`.
-- `QBCore:Server:OnPlayerLoaded` is a net event sent by the client: listen to `QBCore:Server:PlayerLoaded` on the server.
-
-<small>Technické popisy jsou v angličtině.</small>
+- Každá serverová funkce z `QBCore.Functions` je také export: `exports['qb-core']:GetPlayer(source)`.
+- `QBCore:Server:OnPlayerLoaded` je net event odesílaný klientem: na serveru naslouchej `QBCore:Server:PlayerLoaded`.
 
 <small>Verze: poslední vydání nebo verze z manifestu, ověřeno 2026-12-13. Zdroje: <a href="https://docs.qbcore.org/" rel="noopener">Dokumentace</a>, <a href="https://github.com/qbcore-fivem/qb-core" rel="noopener">GitHub</a>.</small>

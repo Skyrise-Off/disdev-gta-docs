@@ -26,7 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/it/gta-vi/vehicles/"
 icon: "car"
-description: "The vehicles known for GTA VI, from the GTA Wiki article Vehicles in GTA VI (read on 14 December 2026), and the vehicle brands the wiki lists for the game.…"
+description: "I veicoli noti per GTA VI, dall'articolo del GTA Wiki Vehicles in GTA VI (letto il 14 dicembre 2026), e i marchi di veicoli che il wiki elenca per il gioco.…"
 lang: "it"
 generated: true
 ---
@@ -35,26 +35,24 @@ generated: true
 
 # Veicoli e marchi
 
-The vehicles known for GTA VI, from the GTA Wiki article [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) (read on 14 December 2026), and the vehicle brands the wiki lists for the game. Rockstar has not published a vehicle list, so every name here is a community-wiki fact: **not verified** against Rockstar. The wiki can change after our reading. The wiki text is licensed CC BY-SA; we list names only and write the rest in our own words.
+I veicoli noti per GTA VI, dall'articolo del GTA Wiki [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) (letto il 14 dicembre 2026), e i marchi di veicoli che il wiki elenca per il gioco. Rockstar non ha pubblicato un elenco di veicoli, quindi ogni nome qui è un dato del wiki della community: **non verificato** con Rockstar. Il wiki può cambiare dopo la nostra lettura. Il testo del wiki è sotto licenza CC BY-SA; elenchiamo solo i nomi e scriviamo il resto con parole nostre.
 
 {% include cards.html items=page.cards %}
 
-## How to read the catalogue
+## Come leggere il catalogo
 
-- **Class**: the class used by the wiki, which follows the vehicle database of the game.
-- **New in GTA VI**: the badge shows when the wiki marks the vehicle as new in this game.
-- **'NN in a name** (for example '85): a model year the wiki uses to tell apart generations that share a name.
-- **Brand**: the first words of the name, shown when they are a known vehicle brand. Many names have no brand in the wiki. We did not check any of this in game.
-- **Pictures**: the picture of each vehicle in the wiki article, linked from the GTA Wiki and never copied. When the wiki has no picture yet, the card shows the icon of the class.
-- No model names (spawn names), hashes or handling data are public in our sources.
+- **Classe**: la classe usata dal wiki, che segue il database dei veicoli del gioco.
+- **New in GTA VI**: il badge compare quando il wiki indica il veicolo come nuovo in questo gioco.
+- **'NN in un nome** (per esempio '85): un anno di modello che il wiki usa per distinguere generazioni che condividono lo stesso nome.
+- **Marchio**: le prime parole del nome, mostrate quando sono un marchio di veicoli noto. Molti nomi non hanno un marchio nel wiki. Non abbiamo controllato nulla di tutto ciò nel gioco.
+- **Immagini**: l'immagine di ogni veicolo nell'articolo del wiki, collegata dal GTA Wiki e mai copiata. Quando il wiki non ha ancora un'immagine, la scheda mostra l'icona della classe.
+- Nelle nostre fonti non sono pubblici nomi di modello (nomi di spawn), hash o dati di guida.
 
-## Vehicle systems in short
+## I sistemi dei veicoli in breve
 
-- Phone app **WAiNK** scans a vehicle: model, condition and security (locks, alarms, tracking devices). See [Gameplay](../gameplay.md).
-- Some stolen vehicles can be sold or registered; a tracker can block this until the vehicle is handled. Details on the [Gameplay](../gameplay.md) page.
+- L'app del telefono **WAiNK** scansiona un veicolo: modello, condizione e sicurezza (serrature, allarmi, localizzatori). Vedi [Gameplay](../gameplay.md).
+- Alcuni veicoli rubati possono essere venduti o immatricolati; un localizzatore può bloccarlo finché il veicolo non viene gestito. Dettagli nella pagina [Gameplay](../gameplay.md).
 
-## More information
+## Altre informazioni
 
-The [GTABase vehicles page](https://www.gtabase.com/fr/gta-6/vehicules/) has its own vehicle database. It is protected by the site, so we took nothing from it and only link to it.
-
-<small>Le descrizioni tecniche sono in inglese.</small>
+La [pagina dei veicoli di GTABase](https://www.gtabase.com/fr/gta-6/vehicules/) ha un proprio database di veicoli. È protetto dal sito, quindi non ne abbiamo preso nulla e ci limitiamo a linkarlo.

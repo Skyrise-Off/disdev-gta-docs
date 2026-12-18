@@ -21,7 +21,7 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jogo</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte III</span></dd></div>
 <div><dt>Passada por</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Mile High Club, Darnell Bros.</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalha de ouro
 
-- **Quick Getaway**: Out of the construction site in under 45 s.
+- **Quick Getaway**: Fora da obra em menos de 45 s.
 
 
 <small>Fontes: GTA Wiki ([Architect's Plans](https://gta.fandom.com/wiki/Architect's_Plans)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

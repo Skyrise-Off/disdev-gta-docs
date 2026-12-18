@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część I</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Los Santos</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 ## Cele złotego medalu
 
-- **Not a Scratch**: The Bison kept almost intact.
-- **Mission Time**: Under 05:30 in total.
-- **Drive-by Killer**: 3 kills from a vehicle.
+- **Not a Scratch**: Bison zachowany prawie bez uszkodzeń.
+- **Mission Time**: W sumie poniżej 05:30.
+- **Drive-by Killer**: 3 zabójstwa z pojazdu.
 
 
 <small>Źródła: GTA Wiki ([Marriage Counseling](https://gta.fandom.com/wiki/Marriage_Counseling)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

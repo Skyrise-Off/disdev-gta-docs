@@ -16,14 +16,14 @@ nav_url: "/hu/gta-vi/groups/jobs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: a történet részletei. Kattints a megjelenítéshez.</summary>
 
-Side activity: destroy 20 drug labs hidden in trailers, condos and lockups (often marked by laundry vans), then face the manufacturer at the main lab in Lummox County. Rivals: Rocky Chavez. Seen in: Here, Kitty Kitty, Spin On This.
+Mellékes tevékenység: semmisíts meg 20 pótkocsikban, lakásokban és garázsokban elrejtett drogkonyhát (gyakran mosodás furgonok jelzik őket), majd szállj szembe a gyártóval a Lummox County-beli fő laborban. Riválisok: Rocky Chavez. Szerepel: Here, Kitty Kitty, Spin On This.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Bűnözői tevékenység</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
-<div><dt>Hely</dt><dd><span class="vval">Vice City (mostly), Lummox County</span></dd></div>
+<div><dt>Hely</dt><dd><span class="vval">Vice City (főleg), Lummox County</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval"><a href="../characters.html">Tyrone Russo, Dook, Rocky Chavez</a></span></dd></div>
 </dl>
 
@@ -32,5 +32,3 @@ Side activity: destroy 20 drug labs hidden in trailers, condos and lockups (ofte
 - <a href="https://gta.wiki/w/Take_Out_Kitty_Litter" target="_blank" rel="noopener">GTA Wiki: Take Out Kitty Litter</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

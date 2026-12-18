@@ -48,9 +48,7 @@ Framework dává serveru hráče s postavou, prací, penězi a předměty. Na se
 
 | Název | Co to je | Licence | Verze | Repozitář |
 |---|---|---|---|---|
-| ND Framework | Character framework; ox_inventory supports it (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Dokumentace</a> |
-| vRP | Older modular framework; the last release dates from 2018. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Dokumentace</a> |
-
-<small>Technické popisy jsou v angličtině.</small>
+| ND Framework | Framework pro postavy; ox_inventory ho podporuje (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Dokumentace</a> |
+| vRP | Starší modulární framework; poslední vydání pochází z roku 2018. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Dokumentace</a> |
 
 <small>Verze: poslední vydání nebo verze z manifestu, ověřeno 2026-12-13. Zdroje: [Cfx documentation](https://docs.fivem.net/docs/server-manual/frameworks/), GitHub.</small>

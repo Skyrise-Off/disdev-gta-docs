@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, II. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">East Vinewood, El Burro Heights</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Time**: Under 5:00 in total.
-- **Undented**: The Trashmaster handed over without a scratch.
-- **In The Dust**: Max out the speed of the Trashmaster.
+- **Time**: Összesen 5:00 alatt.
+- **Undented**: A Trashmaster karc nélkül átadva.
+- **In The Dust**: Érd el a Trashmaster végsebességét.
 
 
 <small>Források: GTA Wiki ([Trash Truck](https://gta.fandom.com/wiki/Trash_Truck)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

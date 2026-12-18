@@ -7,7 +7,7 @@ search_exclude: true
 description: "Components and tints as listed by the FiveM documentation."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/weapons/pistols.html"
+nav_url: "/gta-v/weapons/pistols.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

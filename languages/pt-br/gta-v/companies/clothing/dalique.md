@@ -19,7 +19,7 @@ nav_url: "/pt-br/gta-v/companies/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Dalique-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Fashion retailer</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Varejista de moda</span></dd></div>
 <div><dt>Jogos</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródia de</dt><dd><span class="vval">Lalique</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 ## Produtos
 
-- Designer fashion
+- Moda de grife
 
 
 <small>Fontes: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

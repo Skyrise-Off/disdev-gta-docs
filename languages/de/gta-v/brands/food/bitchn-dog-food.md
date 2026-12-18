@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/brands/food.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:BitchNDogFood-GTAV-Logo2013.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Pet food brand</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Tiernahrungsmarke</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Bitch'n' Dog Food (HD Universe)](https://gta.fandom.com/wiki/Bitch'n'_Dog_Food_%28HD_Universe%29)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

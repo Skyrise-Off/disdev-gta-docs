@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/brands/alcohol.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:RockfordHillReserve-GTAV-BottleLabel.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Alcohol brand</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Alkoholmarke</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Rockford Hill Reserve](https://gta.fandom.com/wiki/Rockford_Hill_Reserve)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

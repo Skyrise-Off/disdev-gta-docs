@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Touchdown**: Velum landed undamaged.
-- **Zondar the Bridge**: Pass under a bridge on the Lago Zancudo.
+- **Touchdown**: Velum přistál nepoškozený.
+- **Zondar the Bridge**: Proleť pod mostem na Lago Zancudo.
 
 
 <small>Zdroje: GTA Wiki ([Delivering the Truth](https://gta.fandom.com/wiki/Delivering_the_Truth)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Odtahová služba"
 parent: "Práce v GTA Online"
 grand_parent: "Povolání"
 nav_order: 5
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Vyžaduje Salvage Yard s Towtruck. Vezmi odtahovku, vyzvedni označené opuštěné auto a přiveď ho zpět do dvora, kde se rozebere na díly. Odtáhnout lze jen…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Odtahová služba
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Vyžaduje Salvage Yard s Towtruck. Vezmi odtahovku, vyzvedni označené opuštěné auto a přiveď ho zpět do dvora, kde se rozebere na díly. Odtáhnout lze jen označené auto.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Související stránky
 
-- <a href="tow.html">Tow truck driver</a> (Roleplayový nápad)
+- <a href="tow.html">Řidič odtahovky</a> (Roleplayový nápad)
 
 ## Zdroje
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

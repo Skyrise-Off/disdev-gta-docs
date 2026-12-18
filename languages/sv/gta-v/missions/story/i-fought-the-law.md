@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del II</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Devin Weston</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton, Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Alta Construction Site, Senora Freeway, Cassidy Creek Bridge, Hayes Autos</span></dd></div>
@@ -35,18 +35,16 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 ## Guldmedaljmål
 
-- **Tight Squeeze**: Drive between the two trucks.
-- **Bus Passed**: Drive between the two buses.
-- **Follow the Leader**: Stay behind Trevor in the tunnel.
-- **Time**: Under 12:00 in total.
-- **Split Seconds**: Franklin's special ability used in the race.
+- **Tight Squeeze**: Kör mellan de två lastbilarna.
+- **Bus Passed**: Kör mellan de två bussarna.
+- **Follow the Leader**: Håll dig bakom Trevor i tunneln.
+- **Time**: Under 12:00 totalt.
+- **Split Seconds**: Franklins specialförmåga använd i racet.
 
 ## Upplåst innehåll
 
-- Final Upgrades at Los Santos Customs
-- Nightstick at Ammu-Nation
-- Cheetah and Entity XF available on Legendary Motorsport website
+- Slutliga uppgraderingar hos Los Santos Customs
+- Nightstick hos Ammu-Nation
+- Cheetah och Entity XF finns på webbplatsen Legendary Motorsport
 
 <small>Källor: GTA Wiki ([I Fought the Law...](https://gta.fandom.com/wiki/I_Fought_the_Law...)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

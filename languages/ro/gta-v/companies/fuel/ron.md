@@ -19,12 +19,12 @@ nav_url: "/ro/gta-v/companies/fuel.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:RON-Vertical-Logo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Gas station chain</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Lanț de benzinării</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval"><code>BAWSAQ: RON</code></span></dd></div>
-<div><dt>Stare</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">Activă</span></dd></div>
 <div><dt>Fișierul logoului</dt><dd><span class="vval"><code>RON-Vertical-Logo-GTAV.png</code></span></dd></div>
 </dl>
 
@@ -39,5 +39,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([RON](https://gta.fandom.com/wiki/RON)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, I. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Darnell Bros., La Mesa, Vangelico, Rockford Hills, Los Santos River, La Mesa</span></dd></div>
@@ -37,15 +37,13 @@ Ez a küldetés rablás: [The Jewel Store Job](../../heists/the-jewel-store-job.
 
 ## Aranyérem-célok
 
-- **Quick Grab**: Jewels grabbed in under 50 s.
-- **Protégé Protected**: Keep Franklin safe in the LS River chase.
-- **Clean Sweep**: All 20 display cases emptied.
+- **Quick Grab**: Ékszerek megszerezve 50 másodpercen belül.
+- **Protégé Protected**: Tartsd biztonságban Franklint az LS River üldözésben.
+- **Clean Sweep**: Mind a 20 vitrin kiürítve.
 
 ## Feloldott tartalom
 
-- Ammu-Nation: Carbine Rifle and Tear Gas
+- Ammu-Nation: Carbine Rifle és Tear Gas
 - Ammu-Nation: Special Carbine
 
 <small>Források: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

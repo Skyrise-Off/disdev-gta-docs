@@ -35,11 +35,9 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Stalker**: Keep near Di Napoli.
-- **Accident and Emergency**: Hit nobody inside the hospital.
-- **Not a Scratch**: Nigel's car kept almost intact.
+- **Stalker**: Maradj Di Napoli közelében.
+- **Accident and Emergency**: Ne üss el senkit a kórházban.
+- **Not a Scratch**: Nigel autója csaknem sértetlen maradt.
 
 
 <small>Források: GTA Wiki ([Vinewood Souvenirs - Al Di Napoli](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Al_Di_Napoli)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

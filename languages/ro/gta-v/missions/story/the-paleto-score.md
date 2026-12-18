@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Blaine County, Partea II</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay, Cluckin' Bell factory, Paleto Bay, Marina Drive, Sandy Shores</span></dd></div>
@@ -37,12 +37,10 @@ Această misiune este un jaf: [The Paleto Score](../../heists/the-paleto-score.m
 
 ## Obiective pentru medalia de aur
 
-- **Let it Rain**: More than 4,000 rounds fired.
-- **Accuracy**: Shooting accuracy: 50% or better.
-- **Mission Time**: Under 16:00 in total.
-- **Collateral Damage**: $1,000,000 of damage in Paleto Bay.
+- **Let it Rain**: Mai mult de 4,000 de gloanțe trase.
+- **Accuracy**: Precizie de tragere: 50% sau mai mult.
+- **Mission Time**: Sub 16:00 în total.
+- **Collateral Damage**: $1,000,000 de pagube în Paleto Bay.
 
 
 <small>Surse: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

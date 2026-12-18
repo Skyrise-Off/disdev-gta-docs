@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del I</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Bertolt Beach House, Pacific Bluffs, Los Santos</span></dd></div>
@@ -35,37 +35,35 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Not a Scratch**: The repossessed car handed over almost intact.
-- **Focused Driver**: Franklin's special ability on for 7 s.
-- **Winner**: Beat Lamar in the race.
-- **We Come in Peace**: Do not run over any alien in the film studio.
+- **Not a Scratch**: Den beslaglagte bil afleveret næsten ubeskadiget.
+- **Focused Driver**: Franklins specialevne aktiv i 7 s.
+- **Winner**: Slå Lamar i løbet.
+- **We Come in Peace**: Kør ikke nogen alien over i filmstudiet.
 
 ## Oplåst indhold
 
-- Barber Shops
+- Frisører
 - Atomic Blimp
-- Stunt Plane Time Trials
+- Tidsløb med stuntfly
 - Ammu-Nation
-- Ammu-Nation Shooting Ranges
+- Ammu-Nation-skydebaner
 - Los Santos Customs
-- Car Washes
+- Bilvaske
 - Beeker's Garage
-- Movie Theaters
-- Strip Club
-- Cable Cars
-- Fairground Rides
-- Stunt Jumps
-- Soapboxers
-- Prostitutes
-- Taxi Fares
-- Stock Markets
-- Convenience Stores
+- Biografer
+- Stripklub
+- Svævebaner
+- Forlystelser i forlystelsesparken
+- Stuntspring
+- Sæbekassebiler
+- Prostituerede
+- Taxakunder
+- Aktiemarkeder
+- Convenience-butikker
 - Monkey Mosaics
-- Peyote Plants
-- Franklin's Safehouse
-- Franklin's Buffalo S
-- Franklin playable
+- Peyote-planter
+- Franklins skjulested
+- Franklins Buffalo S
+- Franklin kan spilles
 
 <small>Kilder: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

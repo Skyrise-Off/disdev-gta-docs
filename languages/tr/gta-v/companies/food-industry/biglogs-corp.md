@@ -19,10 +19,10 @@ nav_url: "/tr/gta-v/companies/food-industry.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Biglogs-GTAO-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Cereal Manufacturer</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Tahıl gevreği üreticisi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA San Andreas, GTA Vice City Stories, GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">Kellogg's</span></dd></div>
-<div><dt>Kuruluş</dt><dd><span class="vval">1908 (HD Universe)</span></dd></div>
+<div><dt>Kuruluş</dt><dd><span class="vval">1908 (HD Evreni)</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Durum</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>Biglogs-GTAO-Logo.png</code></span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Biglogs Corp.](https://gta.fandom.com/wiki/Biglogs_Corp.)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

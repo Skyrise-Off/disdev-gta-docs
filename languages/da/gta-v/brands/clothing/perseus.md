@@ -19,12 +19,12 @@ nav_url: "/da/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Perseus-logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">High-end clothing and accessories</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Eksklusivt tøj og accessories</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>Perseus-logo.png</code></span></dd></div>
 </dl>
 
@@ -38,5 +38,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Perseus](https://gta.fandom.com/wiki/Perseus)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

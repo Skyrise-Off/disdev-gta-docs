@@ -4,7 +4,7 @@ parent: "Geliştirici rehberi"
 grand_parent: "Yerler"
 nav_order: 4
 permalink: "/tr/gta-v/places/guide/recipes.html"
-description: "Four short, tested-pattern recipes: load a property with a style, switch the style for everyone from the server, detect \"player is inside\" without a…"
+description: "Beş kısa, denenmiş kalıp tarifi: stilli bir mülk yükle, stili server'dan herkes için değiştir, karede döngü olmadan \"oyuncu içeride\" durumunu algıla,…"
 lang: "tr"
 generated: true
 ---
@@ -13,11 +13,11 @@ generated: true
 
 # Tarifler
 
-Four short, tested-pattern recipes: load a property with a style, switch the style for everyone from the server, detect "player is inside" without a per-frame loop, teleport in safely, and draw an organisation or club name on its sign. The snippets are trimmed versions of what DisDev IPL does; they assume the helpers `setActive` from page 3.
+Beş kısa, denenmiş kalıp tarifi: stilli bir mülk yükle, stili server'dan herkes için değiştir, karede döngü olmadan "oyuncu içeride" durumunu algıla, güvenle bir interior'a ışınlan ve bir organizasyon veya kulüp adını tabelasına çiz. Kod parçaları DisDev IPL'in yaptıklarının kısaltılmış halleridir; sayfa 3'teki `setActive` yardımcısını varsayarlar.
 
-## 1. Load a property with a style (client)
+## 1. Stilli bir mülk yükle (client)
 
-Example: the Arcadius CEO office. Each style is one IPL (names from DisDev IPL's `data/mpexecutive.json`).
+Örnek: Arcadius CEO ofisi. Her stil bir IPL'dir (adlar DisDev IPL'in `data/mpexecutive.json` dosyasından).
 
 ```lua
 local OFFICE = {
@@ -45,23 +45,23 @@ local function decorate(interior, withCash)
 end
 ```
 
-Build check first: this office needs build 1604 or higher (`minBuild` in the catalogue).
+Önce build kontrolü: bu ofis build 1604 veya üstünü gerektirir (katalogdaki `minBuild`).
 
-## 2. Switch the style at runtime, for everyone
+## 2. Stili çalışma zamanında herkes için değiştir
 
-You want the **server** to decide (an admin command, a purchase, a job event) and **every** client, including late joiners, to show it.
+**Server**'ın karar vermesini (bir admin komutu, bir satın alma, bir meslek event'i) ve geç katılanlar dahil **her** client'ın bunu göstermesini istersin.
 
-### State bag or event?
+### State bag mi, event mi?
 
-| | State bag (`GlobalState`) | Network event |
+| | State bag (`GlobalState`) | Ağ olayı |
 |---|---|---|
-| Late joiners | Read the current value (DisDev IPL reads it once at client start) | Miss it unless you resend on join |
-| Several changes in a tick | You choose when to write (DisDev IPL groups writes, see below) | One event each |
-| `sv_stateBagStrictMode true` | Only the server writes: this is what you want | Not affected |
+| Geç katılanlar | Mevcut değeri okur (DisDev IPL client başlangıcında bir kez okur) | Katılımda yeniden göndermezsen kaçırır |
+| Bir tick'te birkaç değişiklik | Ne zaman yazacağını sen seçersin (DisDev IPL yazmaları gruplar, aşağıya bak) | Her biri için bir event |
+| `sv_stateBagStrictMode true` | Yalnızca server yazar: istediğin bu | Etkilenmez |
 
-For a **shared, persistent world state** a state bag is the better fit. Use an event for one-shot effects. Sources: [docs.fivem.net/docs/scripting-manual/networking/state-bags/](https://docs.fivem.net/docs/scripting-manual/networking/state-bags/) (global state is "server-set, client-read"; with `sv_stateBagStrictMode` only the server can modify a state bag).
+**Paylaşılan, kalıcı bir dünya durumu** için state bag daha uygundur. Tek seferlik efektler için event kullan. Kaynaklar: [docs.fivem.net/docs/scripting-manual/networking/state-bags/](https://docs.fivem.net/docs/scripting-manual/networking/state-bags/) (global state "server yazar, client okur"dur; `sv_stateBagStrictMode` ile yalnızca server bir state bag'i değiştirebilir).
 
-### Server
+### Sunucu
 
 ```lua
 -- server: the only writer. Validate everything, a client never sends this value.
@@ -75,7 +75,7 @@ local function setOfficeStyle(style, cash)
 end
 ```
 
-### Client
+### İstemci
 
 ```lua
 -- apply the value when it changes AND once at start (read the current value; do not wait for a change)
@@ -91,21 +91,21 @@ AddStateBagChangeHandler('myres:office', 'global', function(_, _, value) apply(v
 CreateThread(function() apply(GlobalState['myres:office']) end)
 ```
 
-Details worth copying from DisDev IPL:
+DisDev IPL'den kopyalamaya değer ayrıntılar:
 
-- **The handler receives the new `value` as an argument.** "The old value is still stored in the state bag at the time this callback executes" ([`AddStateBagChangeHandler`](https://docs.fivem.net/natives/?_0x5BA35AAF)): do not read `GlobalState[...]` inside the handler.
-- **Read the current value once at start** (`GlobalState['...']`), then follow changes (`client/main.lua`).
-- **Coalesce changes.** DisDev IPL writes the bag at most once every 250 ms and the client requests one sync per tick, however many things changed (`server/state.lua`: `PUBLISH_MS = 250`; `client/main.lua`: `requestSync`).
-- **Validate on both sides.** The client checks every id and choice against its own catalogue so a forged or mismatched bag cannot break it (`client/apply.lua`, `validLayers`).
-- **Persist on the server** if the choice must survive a restart: DisDev IPL uses the resource key-value store, one key per changed interior (`server/persist.lua`; [`SetResourceKvp`](https://docs.fivem.net/natives/?_0x21C7A35B), `GetResourceKvpString.md`).
-- **Per-player view** (a visitor sees the owner's decor): write `Player(src).state:set('myres:view', value, true)` from the server and listen with the bag filter `('player:%d'):format(GetPlayerServerId(PlayerId()))` (`client/main.lua`).
-- **Do not trust a client request to change the style.** If a player can trigger it (a menu), validate, rate-limit and check ownership on the server before writing the bag.
+- **Handler yeni `value`'yu argüman olarak alır.** "The old value is still stored in the state bag at the time this callback executes" ([`AddStateBagChangeHandler`](https://docs.fivem.net/natives/?_0x5BA35AAF)): handler içinde `GlobalState[...]` okuma.
+- **Mevcut değeri başlangıçta bir kez oku** (`GlobalState['...']`), sonra değişiklikleri izle (`client/main.lua`).
+- **Değişiklikleri birleştir.** DisDev IPL bag'i en fazla her 250 ms'de bir yazar ve client, kaç şey değişirse değişsin tick başına bir senkronizasyon ister (`server/state.lua`: `PUBLISH_MS = 250`; `client/main.lua`: `requestSync`).
+- **Her iki tarafta doğrula.** Client her id'yi ve seçimi kendi kataloğuna karşı kontrol eder; böylece sahte veya uyumsuz bir bag onu bozamaz (`client/apply.lua`, `validLayers`).
+- **Seçim yeniden başlatmadan sonra da kalmalıysa server'da kalıcı kıl**: DisDev IPL resource key-value deposunu kullanır, değişen her interior için bir anahtar (`server/persist.lua`; [`SetResourceKvp`](https://docs.fivem.net/natives/?_0x21C7A35B), `GetResourceKvpString.md`).
+- **Oyuncuya özel görünüm** (bir ziyaretçi sahibin dekorunu görür): server'dan `Player(src).state:set('myres:view', value, true)` yaz ve `('player:%d'):format(GetPlayerServerId(PlayerId()))` bag filtresiyle dinle (`client/main.lua`).
+- **Stili değiştirme isteğine client'a güvenme.** Bir oyuncu bunu tetikleyebiliyorsa (bir menü), bag'i yazmadan önce server'da doğrula, hız sınırla ve sahipliği kontrol et.
 
-## 3. Detect "the player is inside" cheaply
+## 3. "Oyuncu içeride" durumunu ucuza algıla
 
-You do not need a `Wait(0)` loop, and you rarely need a fast loop at all.
+`Wait(0)` döngüsüne ihtiyacın yok ve hızlı bir döngüye nadiren ihtiyaç duyarsın.
 
-**Option A: poll on a slow tick**, comparing the handle you care about:
+**Seçenek A: yavaş bir tick'te yokla**, ilgilendiğin handle'ı karşılaştırarak:
 
 ```lua
 -- 500 ms is enough to know "inside / outside"; what you do at 60 fps is a separate decision
@@ -122,11 +122,11 @@ CreateThread(function()
 end)
 ```
 
-This is the pattern of the loader most servers run (`lib/observers/interiorIdObserver.lua`, 500 ms) and of DisDev IPL's `Apply.whileInside` (check every 500 ms, draw per frame only while inside).
+Bu, çoğu server'ın çalıştırdığı yükleyicinin kalıbıdır (`lib/observers/interiorIdObserver.lua`, 500 ms) ve DisDev IPL'in `Apply.whileInside` kalıbıdır (her 500 ms'de kontrol, karede çizim yalnızca içerideyken).
 
-**Option B: gate by distance first** (best when you have many interiors). DisDev IPL puts every interior in a 256 m grid, sleeps 1500 ms when no interior is within the 9 cells around the player, and wakes to 250 ms only while an interior near the player is still loading (`client/watcher.lua`). At rest the cost is one position read and nine cell lookups every 1.5 s.
+**Seçenek B: önce mesafeyle kapıla** (çok interior'un olduğunda en iyisi). DisDev IPL her interior'u 256 m'lik bir ızgaraya koyar, oyuncunun çevresindeki 9 hücrede interior yoksa 1500 ms uyur ve yalnızca oyuncuya yakın bir interior hâlâ yükleniyorsa 250 ms'ye uyanır (`client/watcher.lua`). Boştayken maliyet, her 1,5 sn'de bir konum okuması ve dokuz hücre aramasıdır.
 
-**If you need per-frame work inside** (drawing, culling), run it only while inside and let the thread sleep outside:
+**İçeride kare başına iş gerekiyorsa** (çizim, culling), yalnızca içerideyken çalıştır ve thread'in dışarıda uyumasına izin ver:
 
 ```lua
 local function whileInside(interior, state, frame)
@@ -142,11 +142,11 @@ local function whileInside(interior, state, frame)
 end
 ```
 
-Create that thread when the player gets near, set `state.stop = true` when he leaves.
+Bu thread'i oyuncu yaklaştığında oluştur, ayrıldığında `state.stop = true` yap.
 
-## 4. Teleport into an interior safely
+## 4. Bir interior'a güvenle ışınlan
 
-Teleporting into a not-yet-streamed interior drops the player through the floor or into a void. What DisDev IPL's debug teleport does (`client/debug.lua`, `Debug.teleport`):
+Henüz stream edilmemiş bir interior'a ışınlanmak oyuncuyu zeminin içinden geçirir veya boşluğa düşürür. DisDev IPL'in debug ışınlanmasının yaptığı (`client/debug.lua`, `Debug.teleport`):
 
 ```lua
 local function teleportIn(p)               -- p = vector4 (x, y, z, heading)
@@ -168,32 +168,32 @@ local function teleportIn(p)               -- p = vector4 (x, y, z, heading)
 end
 ```
 
-Natives: `RequestCollisionAtCoord` (`STREAMING/RequestCollisionAtCoord.md`), `SetEntityCoordsNoOffset` (`ENTITY/SetEntityCoordsNoOffset.md`), `HasCollisionLoadedAroundEntity` (`ENTITY/HasCollisionLoadedAroundEntity.md`), `DoScreenFadeOut` / `DoScreenFadeIn` / `IsScreenFadedOut` (`CAM/`).
+Native'ler: `RequestCollisionAtCoord` (`STREAMING/RequestCollisionAtCoord.md`), `SetEntityCoordsNoOffset` (`ENTITY/SetEntityCoordsNoOffset.md`), `HasCollisionLoadedAroundEntity` (`ENTITY/HasCollisionLoadedAroundEntity.md`), `DoScreenFadeOut` / `DoScreenFadeIn` / `IsScreenFadedOut` (`CAM/`).
 
-Rules that make it robust:
+Onu sağlam yapan kurallar:
 
-- **Request the IPL before the teleport**, so the interior has a chance to stream (recipe 1).
-- **Every wait has a timeout** (1 s for the fade, 5 s for collision). A teleport that waits forever hangs the player.
-- **Keep asking for collision** while you wait (the `RequestCollisionAtCoord` call inside the loop).
-- Fade out and in: it hides the pop-in and the interior "settling".
-- For an interior with entity sets, apply them **after** arrival, once `IsInteriorReady(interior)` (page 3), not before.
+- **Işınlanmadan önce IPL'i iste**, böylece interior'un stream olma şansı olur (tarif 1).
+- **Her beklemenin bir zaman aşımı vardır** (geçiş için 1 sn, collision için 5 sn). Sonsuza dek bekleyen bir ışınlanma oyuncuyu kilitler.
+- **Beklerken collision istemeye devam et** (döngü içindeki `RequestCollisionAtCoord` çağrısı).
+- Karart ve aç: ani belirmeyi ve interior'un "oturmasını" gizler.
+- Entity set'li bir interior için bunları varıştan **sonra**, `IsInteriorReady(interior)` olduğunda uygula (sayfa 3), öncesinde değil.
 
-> **Not verified yet:** `PinInteriorInMemory` / `UnpinInterior` ([`PinInteriorInMemory`](https://docs.fivem.net/natives/?_0x2CA429C029CCF247), `UnpinInterior.md`) are listed in DisDev IPL's research as useful to hold an interior in memory before applying sets away from the player (DisDev IPL research notes, §5), but neither the docs nor our code show exact behavior. Not used in DisDev IPL today.
+> **Henüz doğrulanmadı:** `PinInteriorInMemory` / `UnpinInterior` ([`PinInteriorInMemory`](https://docs.fivem.net/natives/?_0x2CA429C029CCF247), `UnpinInterior.md`), DisDev IPL'in araştırmasında oyuncudan uzakta set uygulamadan önce bir interior'u bellekte tutmak için yararlı olarak listelenir (DisDev IPL araştırma notları, §5); ancak ne dokümanlar ne de kodumuz kesin davranışı gösterir. Bugün DisDev IPL'de kullanılmıyor.
 
-## 5. Organisation and club names on signs (render targets, scaleform)
+## 5. Tabelalarda organizasyon ve kulüp adları (render target'lar, scaleform)
 
-The CEO offices show the organisation name on a wall screen; the biker clubhouses show the club name on a blackboard. The names are **not** entity sets: the game draws a scaleform movie onto a **named render target** that is linked to a prop model. DisDev IPL does it the way the game scripts do (`client/signage.lua`, header: "am_mp_property_int").
+CEO ofisleri organizasyon adını bir duvar ekranında, biker clubhouse'ları kulüp adını bir karatahtada gösterir. Adlar entity set **değildir**: oyun, bir prop modeline bağlı **adlandırılmış bir render target**'a bir scaleform filmi çizer. DisDev IPL bunu oyun script'lerinin yaptığı gibi yapar (`client/signage.lua`, başlık: "am_mp_property_int").
 
-Definitions checked against the game (`shared/catalogue.lua`):
+Oyunla karşılaştırılarak doğrulanan tanımlar (`shared/catalogue.lua`):
 
-| Sign | Render target | Model | Scaleform movie | Method and params |
+| Tabela | Render target | Model | Scaleform filmi | Metot ve parametreler |
 |---|---|---|---|---|
-| CEO office | `prop_ex_office_text` | `ex_prop_ex_office_text` | `ORGANISATION_NAME` | `SET_ORGANISATION_NAME(text, style, 0, 0)`; large render target; draw rect `{0.196, 0.245, 0.46, 0.66}`, gfx align `73, 73` |
-| Biker clubhouse | `clubname_blackboard_01a` | `bkr_prop_clubhouse_blackboard_01a` | `CLUBHOUSE_NAME` | `SET_CLUBHOUSE_NAME(text, 0, 0)`; large render target; draw rect `{0.0975, 0.105, 0.235, 0.35}` |
+| CEO ofisi | `prop_ex_office_text` | `ex_prop_ex_office_text` | `ORGANISATION_NAME` | `SET_ORGANISATION_NAME(text, style, 0, 0)`; büyük render target; çizim dikdörtgeni `{0.196, 0.245, 0.46, 0.66}`, gfx align `73, 73` |
+| Motorcu kulüp binası | `clubname_blackboard_01a` | `bkr_prop_clubhouse_blackboard_01a` | `CLUBHOUSE_NAME` | `SET_CLUBHOUSE_NAME(text, 0, 0)`; büyük render target; çizim dikdörtgeni `{0.0975, 0.105, 0.235, 0.35}` |
 
-The `style` argument of the office sign is an integer per office style: `rich 0, cool 1, contrast 2, warm 3, classical 4, vintage 5, ice 6, conservative 7, polished 8`.
+Ofis tabelasının `style` argümanı, ofis stili başına bir tam sayıdır: `rich 0, cool 1, contrast 2, warm 3, classical 4, vintage 5, ice 6, conservative 7, polished 8`.
 
-The sequence, once, when the player gets near an interior that has a sign text:
+Oyuncu bir tabela metni olan interior'a yaklaştığında, bir kez uygulanan sıra:
 
 ```lua
 RegisterNamedRendertarget('prop_ex_office_text', false)           -- only if not already registered
@@ -212,7 +212,7 @@ EndScaleformMovieMethod()
 SetScaleformMovieToUseLargeRt(movie, true)
 ```
 
-And **every frame, only while the player is inside** (use `whileInside` from recipe 3):
+Ve **her karede, yalnızca oyuncu içerideyken** (tarif 3'teki `whileInside`'ı kullan):
 
 ```lua
 SetTextRenderId(renderId)
@@ -224,37 +224,35 @@ SetTextRenderId(GetDefaultScriptRendertargetRenderId())           -- always give
 ResetScriptGfxAlign()                                             -- office only
 ```
 
-On leaving: `SetScaleformMovieAsNoLongerNeeded(movie)` and `ReleaseNamedRendertarget('prop_ex_office_text')` if you registered it.
+Ayrılırken: `SetScaleformMovieAsNoLongerNeeded(movie)` ve kaydettiysen `ReleaseNamedRendertarget('prop_ex_office_text')`.
 
-What DisDev IPL learned the hard way:
+DisDev IPL'in zor yoldan öğrendikleri:
 
-- **A render target name exists once in the whole game.** Two offices share `prop_ex_office_text`. Reserve it with a **use counter**, release it only when the last user stops, and do it **immediately** on stop, never from a thread that wakes later: otherwise the next sign (teleport from one office to another) draws on a target that was just released (`client/signage.lua`, `Signage.claim` / `unclaim`; also recorded in the studio lessons, 13/12/2026).
-- **Check before registering**: `IsNamedRendertargetRegistered`, `IsNamedRendertargetLinked`; only release what you registered (`owned`).
-- **Load the movie once, draw per frame only inside.** DisDev IPL loads when the player is within the interior's radius and draws only when `GetInteriorFromEntity` says he is inside (checked every 500 ms). Nothing runs when no sign text is set.
-- **Timeout the scaleform load** (5 s) and log once if it fails.
-- **Sign text is plain text.** DisDev IPL refuses `~`, `<` and `>` (game formatting codes) so a player-chosen name cannot inject formatting (README).
-- **Another loader's version** of the office sign loops with `Wait(0)` as long as the player is in the place (DisDev IPL research notes, §2.6 item 6). Avoid it.
+- **Bir render target adı tüm oyunda yalnızca bir kez var olur.** İki ofis `prop_ex_office_text`'i paylaşır. Onu bir **kullanım sayacıyla** ayır, yalnızca son kullanıcı bıraktığında serbest bırak ve bunu durdurma anında **hemen** yap; sonradan uyanan bir thread'den asla: aksi halde sıradaki tabela (bir ofisten diğerine ışınlanma) az önce serbest bırakılmış bir target'a çizer (`client/signage.lua`, `Signage.claim` / `unclaim`; ayrıca stüdyo derslerinde kayıtlıdır, 13/12/2026).
+- **Kaydetmeden önce kontrol et**: `IsNamedRendertargetRegistered`, `IsNamedRendertargetLinked`; yalnızca kaydettiğini serbest bırak (`owned`).
+- **Filmi bir kez yükle, yalnızca içerideyken karede çiz.** DisDev IPL, oyuncu interior'un yarıçapı içindeyken yükler ve yalnızca `GetInteriorFromEntity` onun içeride olduğunu söylediğinde çizer (her 500 ms'de kontrol edilir). Tabela metni ayarlanmamışsa hiçbir şey çalışmaz.
+- **Scaleform yüklemesine zaman aşımı koy** (5 sn) ve başarısız olursa bir kez logla.
+- **Tabela metni düz metindir.** DisDev IPL, oyuncunun seçtiği bir ad biçimlendirme enjekte edemesin diye `~`, `<` ve `>` karakterlerini (oyun biçimlendirme kodları) reddeder (README).
+- **Başka bir yükleyicinin** ofis tabelası sürümü, oyuncu yerdeyken `Wait(0)` ile döner (DisDev IPL araştırma notları, §2.6 madde 6). Bundan kaçın.
 
-Natives used, all in natives: `HUD/RegisterNamedRendertarget`, `LinkNamedRendertarget`, `IsNamedRendertargetRegistered`, `IsNamedRendertargetLinked`, `GetNamedRendertargetRenderId`, `ReleaseNamedRendertarget`, `SetTextRenderId`, `GetDefaultScriptRendertargetRenderId`; `GRAPHICS/RequestScaleformMovie`, `HasScaleformMovieLoaded`, `BeginScaleformMovieMethod`, `ScaleformMovieMethodAddParamLiteralString`, `ScaleformMovieMethodAddParamInt`, `EndScaleformMovieMethod`, `SetScaleformMovieToUseLargeRt`, `DrawScaleformMovie`, `SetScriptGfxDrawOrder`, `SetScriptGfxDrawBehindPausemenu`, `SetScriptGfxAlign`, `ResetScriptGfxAlign`, `SetScaleformMovieAsNoLongerNeeded`.
+Kullanılan native'ler, hepsi native'lerde: `HUD/RegisterNamedRendertarget`, `LinkNamedRendertarget`, `IsNamedRendertargetRegistered`, `IsNamedRendertargetLinked`, `GetNamedRendertargetRenderId`, `ReleaseNamedRendertarget`, `SetTextRenderId`, `GetDefaultScriptRendertargetRenderId`; `GRAPHICS/RequestScaleformMovie`, `HasScaleformMovieLoaded`, `BeginScaleformMovieMethod`, `ScaleformMovieMethodAddParamLiteralString`, `ScaleformMovieMethodAddParamInt`, `EndScaleformMovieMethod`, `SetScaleformMovieToUseLargeRt`, `DrawScaleformMovie`, `SetScriptGfxDrawOrder`, `SetScriptGfxDrawBehindPausemenu`, `SetScriptGfxAlign`, `ResetScriptGfxAlign`, `SetScaleformMovieAsNoLongerNeeded`.
 
-> **Not verified yet:** the meaning of the last two integer parameters of `SET_ORGANISATION_NAME` and of the last parameter of `DrawScaleformMovie` is not documented in our sources (DisDev IPL passes `0, 0` and `0`, as the game does). The nightclub names are entity sets, not a sign (DisDev IPL research notes, §8).
+> **Henüz doğrulanmadı:** `SET_ORGANISATION_NAME`'in son iki tam sayı parametresinin ve `DrawScaleformMovie`'nin son parametresinin anlamı kaynaklarımızda belgelenmemiştir (DisDev IPL, oyunun yaptığı gibi `0, 0` ve `0` geçirir). Gece kulübü adları bir tabela değil, entity set'lerdir (DisDev IPL araştırma notları, §8).
 
-## Common mistakes
+## Sık yapılan hatalar
 
-- **Writing the state bag from the client**, or from a net event without checking who asked.
-- **Reading `GlobalState[key]` inside the change handler** (it still holds the old value).
-- **Forgetting the initial read**: a client that starts after the value was set shows the default style.
-- **A permanent `Wait(0)` thread "to know if the player is inside".** Poll every 500 ms and run per-frame work only inside.
-- **Teleporting first, requesting collision after**, or waiting for collision without a timeout.
-- **Registering a render target twice** or releasing one another sign still uses.
-- **Not giving `SetTextRenderId` back to the default target**: every other draw call then goes to the sign.
-- **Loading a scaleform movie every frame** instead of once.
+- **State bag'i client'tan yazmak** veya kimin istediğini kontrol etmeden bir net event'ten yazmak.
+- **Değişiklik handler'ı içinde `GlobalState[key]` okumak** (hâlâ eski değeri tutar).
+- **İlk okumayı unutmak**: değer ayarlandıktan sonra başlayan bir client varsayılan stili gösterir.
+- **"Oyuncunun içeride olup olmadığını bilmek için" kalıcı bir `Wait(0)` thread'i.** Her 500 ms'de yokla ve kare başına işi yalnızca içeride çalıştır.
+- **Önce ışınlanıp sonra collision istemek** veya collision'ı zaman aşımı olmadan beklemek.
+- **Bir render target'ı iki kez kaydetmek** veya başka bir tabelanın hâlâ kullandığını serbest bırakmak.
+- **`SetTextRenderId`'yi varsayılan target'a geri vermemek**: diğer tüm çizim çağrıları tabelaya gider.
+- **Bir scaleform filmini bir kez yerine her karede yüklemek.**
 
-## Sources
+## Kaynaklar
 
-- [`AddStateBagChangeHandler`](https://docs.fivem.net/natives/?_0x5BA35AAF), [docs.fivem.net/docs/scripting-manual/networking/state-bags/](https://docs.fivem.net/docs/scripting-manual/networking/state-bags/), natives `kvp`
-- natives `INTERIOR`, `STREAMING/`, `ENTITY/`, `CAM/`, `HUD/`, `GRAPHICS/` (files named above)
-- DisDev IPL source: `server/state.lua`, `server/persist.lua`, `client/main.lua`, `client/apply.lua`, `client/watcher.lua`, `client/signage.lua`, `client/debug.lua`, `shared/catalogue.lua`
-- `bob74_ipl` (MIT, read only): `lib/observers/interiorIdObserver.lua`, `lib/common.lua`
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+- [`AddStateBagChangeHandler`](https://docs.fivem.net/natives/?_0x5BA35AAF), [docs.fivem.net/docs/scripting-manual/networking/state-bags/](https://docs.fivem.net/docs/scripting-manual/networking/state-bags/), native'ler `kvp`
+- native'ler `INTERIOR`, `STREAMING/`, `ENTITY/`, `CAM/`, `HUD/`, `GRAPHICS/` (yukarıda adı geçen dosyalar)
+- DisDev IPL kaynağı: `server/state.lua`, `server/persist.lua`, `client/main.lua`, `client/apply.lua`, `client/watcher.lua`, `client/signage.lua`, `client/debug.lua`, `shared/catalogue.lua`
+- `bob74_ipl` (MIT, yalnızca okundu): `lib/observers/interiorIdObserver.lua`, `lib/common.lua`

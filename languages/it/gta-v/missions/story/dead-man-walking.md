@@ -21,7 +21,7 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gioco</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte II</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Federal Investigation Bureau / Dave Norton</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Galileo Observatory, Vinewood Hills, Los Santos County Coroner Office, Strawberry, Murrieta Oil Field, El Burro Heights</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Headshots**: 14 headshot kills.
-- **Time**: Under 09:30 in total.
-- **Focused Killer**: 4 kills with Michael's special ability on.
-- **Unmarked**: Lose little health and armour.
+- **Accuracy**: Precisione di tiro: 70% o più.
+- **Headshots**: 14 uccisioni con colpo alla testa.
+- **Time**: Meno di 09:30 in totale.
+- **Focused Killer**: 4 uccisioni con l'abilità speciale di Michael attiva.
+- **Unmarked**: Perdi poca salute e poca armatura.
 
 
 <small>Fonti: GTA Wiki ([Dead Man Walking](https://gta.fandom.com/wiki/Dead_Man_Walking)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

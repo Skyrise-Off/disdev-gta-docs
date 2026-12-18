@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/other.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:SexShop-GTAIV-Texture-DVD-Steamer.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Adult Entertainment DVD, Adult Entertainment Magazine</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Vuxen-DVD, vuxentidskrift</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Red Hot Steamer](https://gta.fandom.com/wiki/Red_Hot_Steamer)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

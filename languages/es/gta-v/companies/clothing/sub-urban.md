@@ -19,12 +19,12 @@ nav_url: "/es/gta-v/companies/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Stock-SUB.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Clothing store</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Tienda de ropa</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Símbolo bursátil</dt><dd><span class="vval"><code>BAWSAQ: SUB</code></span></dd></div>
-<div><dt>Estado</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Estado</dt><dd><span class="vval">Activa</span></dd></div>
 <div><dt>Archivo del logo</dt><dd><span class="vval"><code>Stock-SUB.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Sub Urban (HD Universe)](https://gta.fandom.com/wiki/Sub_Urban_%28HD_Universe%29)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

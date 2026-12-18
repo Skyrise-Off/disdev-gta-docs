@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Blaine County, Bölüm II</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Trevor Philips, Michael De Santa</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Raton Canyon Bridge, Raton Canyon, Alamo Sea, East of Raton Canyon, North Chumash</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Time**: Under 11:30 in total.
-- **Fastest Speed**: Max out the speed of the Sanchez.
-- **Better than CJ**: Land on the train with the first jump.
+- **Time**: Toplamda 11:30'un altında.
+- **Fastest Speed**: Sanchez'in hızını sonuna kadar çıkar.
+- **Better than CJ**: İlk atlayışta trene in.
 
 
 <small>Kaynaklar: GTA Wiki ([Derailed](https://gta.fandom.com/wiki/Derailed)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

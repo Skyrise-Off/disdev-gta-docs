@@ -4,7 +4,7 @@ parent: "Grunderna i FiveM"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/sv/fivem/basics/resource-structure.html"
-description: "A resource is a folder in resources/ with a fxmanifest.lua. The server can start, stop and restart it at any time. Folders named in brackets, like…"
+description: "En resource är en mapp i resources/ med en fxmanifest.lua. Servern kan starta, stoppa och starta om den när som helst. Mappar med hakparenteser i namnet,…"
 lang: "sv"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # Resursens uppbyggnad
 
-A resource is a folder in `resources/` with a `fxmanifest.lua`. The server can start, stop and restart it at any time. Folders named in brackets, like `[gameplay]`, are categories: `ensure [gameplay]` starts everything inside.
+En resource är en mapp i `resources/` med en `fxmanifest.lua`. Servern kan starta, stoppa och starta om den när som helst. Mappar med hakparenteser i namnet, som `[gameplay]`, är kategorier: `ensure [gameplay]` startar allt som finns i dem.
 
-- **Client scripts** run in each player's game: drawing, controls, NUI, natives that act on the local world.
-- **Server scripts** run once on the server: database, money, items, permissions. The server must check everything a client sends.
-- **Shared scripts** run on both sides: configuration, locales, constants.
+- **Klientskript** körs i varje spelares spel: ritning, kontroller, NUI, natives som påverkar den lokala världen.
+- **Serverskript** körs en gång på servern: databas, pengar, föremål, behörigheter. Servern måste kontrollera allt en klient skickar.
+- **Delade skript** körs på båda sidor: konfiguration, språkfiler, konstanter.
 
-Client and server talk with events (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), with callbacks (ox_lib `lib.callback` or the framework's own), and share state with state bags. Resources call each other with exports.
+Klient och server pratar med events (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), med callbacks (ox_lib `lib.callback` eller ramverkets egna) och delar tillstånd med state bags. Resources anropar varandra med exports.
 
-Runtimes: **Lua** (CfxLua, Lua 5.4 with vectors, quaternions and backtick hashes like `` `adder` ``), **JavaScript** (ES2017 on the client; Node.js 16 on the server, or 22 with `node_version '22'`) and **C#**.
+Körmiljöer: **Lua** (CfxLua, Lua 5.4 med vektorer, kvaternioner och backtick-hashar som `` `adder` ``), **JavaScript** (ES2017 på klienten; Node.js 16 på servern, eller 22 med `node_version '22'`) och **C#**.
 
 ```lua
 -- resource "bank", server side
@@ -30,7 +30,5 @@ exports('getBalance', function(source) return 0 end)
 -- any other server script
 local balance = exports.bank:getBalance(source)
 ```
-
-<small>Tekniska beskrivningar är på engelska.</small>
 
 <small>Källor: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/). Hämtad 2026-12-13.</small>

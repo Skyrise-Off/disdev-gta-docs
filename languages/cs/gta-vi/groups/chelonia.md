@@ -4,7 +4,7 @@ parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/chelonia.html"
-description: "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions."
+description: "Náboženská sekta zmíněná jen přes smaltované odznaky v obalech ovesné značky. Žádné místo, členové ani mise."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/cs/gta-vi/groups/gangs.html"
 
 # Chelonia
 
-Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions.
+Náboženská sekta zmíněná jen přes smaltované odznaky v obalech ovesné značky. Žádné místo, členové ani mise.
 
 <dl class="dd-facts">
-<div><dt>Druh zdroje</dt><dd><span class="vval">Cult</span></dd></div>
+<div><dt>Druh zdroje</dt><dd><span class="vval">Sekta</span></dd></div>
 <div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div>
 </dl>
 
@@ -26,5 +26,3 @@ Religious cult only mentioned through enamel pins in oat-brand packaging. No pla
 - <a href="https://gta.wiki/w/Chelonia" target="_blank" rel="noopener">GTA Wiki: Chelonia</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

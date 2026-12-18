@@ -4,7 +4,7 @@ parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/ptt-youngin.html"
-description: "Young Southside Vice City crew known for viral videos and reckless violence. Its compound can be raided through the Illegal Goods Store bonus."
+description: "Ungt crew fra Southside i Vice City, kendt for virale videoer og hensynsløs vold. Dets anlæg kan angribes via bonussen Illegal Goods Store."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/da/gta-vi/groups/gangs.html"
 
 # PTT Youngin$
 
-Young Southside Vice City crew known for viral videos and reckless violence. Its compound can be raided through the Illegal Goods Store bonus.
+Ungt crew fra Southside i Vice City, kendt for virale videoer og hensynsløs vold. Dets anlæg kan angribes via bonussen Illegal Goods Store.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Gang</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Bande</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Officielt (Rockstar)</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Southside, Vice City</span></dd></div>
 </dl>
@@ -29,5 +29,3 @@ Young Southside Vice City crew known for viral videos and reckless violence. Its
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (Southside, 2 operations)</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

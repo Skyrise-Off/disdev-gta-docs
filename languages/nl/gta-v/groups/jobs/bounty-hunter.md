@@ -1,21 +1,21 @@
 ---
-title: "Bounty hunter"
+title: "Premiejager"
 parent: "Beveiliging en premies"
 grand_parent: "Roleplay-banen"
 nav_order: 30
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/bounty-hunter.html"
-description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
+description: "Mensen opsporen en binnenbrengen die door een bail office worden gezocht. Geen onderdeel van de standaardjobs van de frameworks."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bounty hunter
+# Premiejager
 
-Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.
+Mensen opsporen en binnenbrengen die door een bail office worden gezocht. Geen onderdeel van de standaardjobs van de frameworks.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-idee</span></dd></div>
@@ -40,18 +40,16 @@ Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banenn
 
 ## Ideeën voor activiteiten
 
-- Tracking a target
-- Bringing a person to a bail office
-- Teaming up with police
+- Een doelwit opsporen
+- Iemand naar een bail office brengen
+- Samenwerken met de politie
 
 ## Gerelateerde pagina’s
 
-- <a href="bail-enforcement.html">Bail Office and bounties</a> (GTA Online)
+- <a href="bail-enforcement.html">Bail Office en premies</a> (GTA Online)
 
 ## Bronnen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs en activiteiten die de game toont; frameworks = standaardjobs en -gangs uit de openbare code (commit en datum vermeld); ideas = roleplay-jobideeën van DisDev, geen feiten uit de game.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

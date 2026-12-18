@@ -7,7 +7,7 @@ nav_exclude: true
 description: "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/jobs.html"
+nav_url: "/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

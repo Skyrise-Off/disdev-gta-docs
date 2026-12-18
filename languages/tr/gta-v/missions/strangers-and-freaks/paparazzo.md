@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Smack Down**: Beverly gets his rival on the first try.
-- **Picture Perfect**: Help Beverly take and check 3 photos.
+- **Smack Down**: Beverly rakibini ilk denemede yakalar.
+- **Picture Perfect**: Beverly'ye 3 fotoğraf çekip kontrol etmesinde yardım et.
 
 
 <small>Kaynaklar: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

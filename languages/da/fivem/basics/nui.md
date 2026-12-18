@@ -4,7 +4,7 @@ parent: "Grundlæggende FiveM"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/da/fivem/basics/nui.html"
-description: "NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game."
+description: "NUI er en resources HTML/JS-brugerflade, vist som en fuldskærmsside over spillet."
 lang: "da"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # NUI
 
-NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game.
+NUI er en resources HTML/JS-brugerflade, vist som en fuldskærmsside over spillet.
 
-1. Declare the page with `ui_page` and list every file it loads in `files`. Files are served from `https://cfx-nui-<resource>/`.
-2. Lua to page: `SendNUIMessage(table)`; the page receives it in a `message` event.
-3. Page to Lua: a POST to `https://<resource>/<name>`, handled by `RegisterNUICallback`. Always answer the callback, or the request hangs.
-4. Give the mouse and keyboard with `SetNuiFocus(true, true)`, and give them back when the page closes.
+1. Deklarér siden med `ui_page` og list alle filer, den indlæser, i `files`. Filerne leveres fra `https://cfx-nui-<resource>/`.
+2. Lua til siden: `SendNUIMessage(table)`; siden modtager det i en `message`-event.
+3. Siden til Lua: et POST til `https://<resource>/<name>`, håndteret af `RegisterNUICallback`. Besvar altid callbacken, ellers hænger anmodningen.
+4. Giv mus og tastatur med `SetNuiFocus(true, true)`, og giv dem tilbage, når siden lukkes.
 
-- With `nui_callback_strict_mode 'true'` (default on Enhanced), only the resource's own page may call its callbacks.
-- Debug the page at `http://localhost:13172/` or with `nui_devTools` in F8.
+- Med `nui_callback_strict_mode 'true'` (standard på Enhanced) kan kun resourcens egen side kalde dens callbacks.
+- Fejlfind siden på `http://localhost:13172/` eller med `nui_devTools` i F8.
 
 ## Eksempel
 
@@ -52,7 +52,5 @@ function close() {
   });
 }
 ```
-
-<small>Tekniske beskrivelser er på engelsk.</small>
 
 <small>Kilder: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/nui-development/). Set den 2026-12-13.</small>

@@ -4,7 +4,7 @@ parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/national-park-rangers.html"
-description: "Rangers keep the peace inside parks but do not chase wanted players and attacking them adds no stars. Stations at Moreau Pass State Park and Belpoint.…"
+description: "Korucular parkların içinde düzeni sağlar ama aranan oyuncuları kovalamaz ve onlara saldırmak yıldız eklemez. Moreau Pass State Park ve Belpoint'te…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/tr/gta-vi/groups/factions.html"
 
 # National Park Rangers and Preservation Service
 
-Rangers keep the peace inside parks but do not chase wanted players and attacking them adds no stars. Stations at Moreau Pass State Park and Belpoint. Livery: green and white.
+Korucular parkların içinde düzeni sağlar ama aranan oyuncuları kovalamaz ve onlara saldırmak yıldız eklemez. Moreau Pass State Park ve Belpoint'te istasyonlar. Kaplama: yeşil ve beyaz.
 
 <dl class="dd-facts">
-<div><dt>Kaynak türü</dt><dd><span class="vval">Park service</span></dd></div>
+<div><dt>Kaynak türü</dt><dd><span class="vval">Park hizmeti</span></dd></div>
 <div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Moreau Pass State Park, Belpoint Ranger Station</span></dd></div>
 </dl>
@@ -28,5 +28,3 @@ Rangers keep the peace inside parks but do not chase wanted players and attackin
 - <a href="https://gta.wiki/w/National_Park_Preservation_Service" target="_blank" rel="noopener">GTA Wiki: National Park Preservation Service</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

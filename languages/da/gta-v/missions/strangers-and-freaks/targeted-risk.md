@@ -35,10 +35,8 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljemål
 
-- **Dare Devil**: 8 s of free fall.
-- **Bullseye**: Land on the Flatbed.
+- **Dare Devil**: 8 s frit fald.
+- **Bullseye**: Land på Flatbed.
 
 
 <small>Kilder: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -35,11 +35,9 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Under Par**: Golf club picked up in under 30 s.
-- **Hole in One**: Fostenburg killed with a headshot.
-- **Four!**: Fostenburg and his three guards killed.
+- **Under Par**: Crosa de golf ridicată în sub 30 s.
+- **Hole in One**: Fostenburg ucis cu o lovitură în cap.
+- **Four!**: Fostenburg și cei trei paznici ai lui uciși.
 
 
 <small>Surse: GTA Wiki ([Vinewood Souvenirs - Mark](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Mark)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

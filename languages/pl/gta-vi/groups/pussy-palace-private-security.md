@@ -1,5 +1,5 @@
 ---
-title: "Dante Fresh's private security"
+title: "Prywatna ochrona Dante'a Fresha"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
@@ -12,16 +12,16 @@ nav_url: "/pl/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Dante Fresh's private security
+# Prywatna ochrona Dante'a Fresha
 
 <details class="dd-spoiler"><summary>Spoiler: szczegóły fabuły. Kliknij, aby pokazać.</summary>
 
-Large guard force that protects Dante Fresh's Starfish Island mansion while he is under house arrest. Rivals: Jason Duval, Dre'Quan Priest. Allies: Vice Beach Police Department. Seen in: Fresh Evidence.
+Duża obstawa chroniąca rezydencję Dante'a Fresha na Starfish Island, gdy ten przebywa w areszcie domowym. Rywale: Jason Duval, Dre'Quan Priest. Sojusznicy: Vice Beach Police Department. Występuje w: Fresh Evidence.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">Private security</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Prywatna ochrona</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Starfish Island, Vice Beach</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ Large guard force that protects Dante Fresh's Starfish Island mansion while he i
 - <a href="https://gta.wiki/w/Pussy_Palace_Private_Security" target="_blank" rel="noopener">GTA Wiki: Pussy Palace Private Security</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

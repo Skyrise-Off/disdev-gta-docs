@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea III</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Darnell Bros., La Mesa</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Eagle Eye**: Every licence plate checked.
-- **He Missed a Spot**: Tail the janitor unseen.
-- **Time**: Under 09:00 in total.
+- **Eagle Eye**: Toate numerele de înmatriculare verificate.
+- **He Missed a Spot**: Îl urmărești pe îngrijitor nevăzut.
+- **Time**: Sub 09:00 în total.
 
 
 <small>Surse: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

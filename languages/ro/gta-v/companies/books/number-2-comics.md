@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/companies/books.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Number2Comics-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Comic book publisher</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Editură de benzi desenate</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">Marvel Comics, DC Comics</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Number 2 Comics](https://gta.fandom.com/wiki/Number_2_Comics)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

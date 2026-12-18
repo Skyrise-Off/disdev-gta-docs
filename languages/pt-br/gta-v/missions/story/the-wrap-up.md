@@ -21,7 +21,7 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jogo</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte III</span></dd></div>
 <div><dt>Passada por</dt><dd><span class="vval">Federal Investigation Bureau / Dave Norton</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Kortz Center, Pacific Bluffs</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalha de ouro
 
-- **Time**: Under 07:00 in total.
-- **Headshots**: 18 headshot kills.
-- **Buzz Off!**: Pursuing helicopter downed.
+- **Time**: Menos de 07:00 no total.
+- **Headshots**: 18 mortes com tiro na cabeça.
+- **Buzz Off!**: Helicóptero perseguidor derrubado.
 
 
 <small>Fontes: GTA Wiki ([The Wrap Up](https://gta.fandom.com/wiki/The_Wrap_Up)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

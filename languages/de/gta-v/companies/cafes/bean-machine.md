@@ -19,12 +19,12 @@ nav_url: "/de/gta-v/companies/cafes.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBeanMachine-GTA4-logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Coffeehouse</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Kaffeehaus</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">1970</span></dd></div>
 <div><dt>Börsenkürzel</dt><dd><span class="vval"><code>LCN: BEN</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Logodatei</dt><dd><span class="vval"><code>TheBeanMachine-GTA4-logo.png</code></span></dd></div>
 </dl>
 
@@ -39,5 +39,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Bean Machine](https://gta.fandom.com/wiki/Bean_Machine)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

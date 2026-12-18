@@ -7,7 +7,7 @@ nav_exclude: true
 description: "This page is a roleplay idea, not something the game shows: only the job names and grades come from the public code of the frameworks."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/jobs.html"
+nav_url: "/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

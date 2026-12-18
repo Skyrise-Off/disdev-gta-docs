@@ -35,10 +35,8 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 
 ## Goldmedaillen-Ziele
 
-- **Silent Snapper**: Photo of the princess taken unseen.
-- **Royal Drag**: Photo of the princess as she buys the drugs.
+- **Silent Snapper**: Foto der Prinzessin unbemerkt aufgenommen.
+- **Royal Drag**: Foto der Prinzessin beim Kauf der Drogen.
 
 
 <small>Quellen: GTA Wiki ([Paparazzo - The Highness](https://gta.fandom.com/wiki/Paparazzo_-_The_Highness)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

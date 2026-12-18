@@ -4,7 +4,7 @@ parent: "FiveM temelleri"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/tr/fivem/basics/nui.html"
-description: "NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game."
+description: "NUI, bir resource'un HTML/JS arayüzüdür ve oyunun üzerinde tam ekran bir sayfa olarak gösterilir."
 lang: "tr"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # NUI
 
-NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game.
+NUI, bir resource'un HTML/JS arayüzüdür ve oyunun üzerinde tam ekran bir sayfa olarak gösterilir.
 
-1. Declare the page with `ui_page` and list every file it loads in `files`. Files are served from `https://cfx-nui-<resource>/`.
-2. Lua to page: `SendNUIMessage(table)`; the page receives it in a `message` event.
-3. Page to Lua: a POST to `https://<resource>/<name>`, handled by `RegisterNUICallback`. Always answer the callback, or the request hangs.
-4. Give the mouse and keyboard with `SetNuiFocus(true, true)`, and give them back when the page closes.
+1. Sayfayı `ui_page` ile tanımla ve yüklediği her dosyayı `files` içinde listele. Dosyalar `https://cfx-nui-<resource>/` adresinden sunulur.
+2. Lua'dan sayfaya: `SendNUIMessage(table)`; sayfa bunu bir `message` event'inde alır.
+3. Sayfadan Lua'ya: `https://<resource>/<name>` adresine POST; `RegisterNUICallback` ile karşılanır. Callback'i her zaman yanıtla, yoksa istek askıda kalır.
+4. Fareyi ve klavyeyi `SetNuiFocus(true, true)` ile ver, sayfa kapanınca geri ver.
 
-- With `nui_callback_strict_mode 'true'` (default on Enhanced), only the resource's own page may call its callbacks.
-- Debug the page at `http://localhost:13172/` or with `nui_devTools` in F8.
+- `nui_callback_strict_mode 'true'` ile (Enhanced'da varsayılan olarak açık) callback'lerini yalnızca resource'un kendi sayfası çağırabilir.
+- Sayfayı `http://localhost:13172/` adresinde veya F8'deki `nui_devTools` ile hata ayıkla.
 
 ## Örnek
 
@@ -52,7 +52,5 @@ function close() {
   });
 }
 ```
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 <small>Kaynaklar: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/nui-development/). Erişim tarihi: 2026-12-13.</small>

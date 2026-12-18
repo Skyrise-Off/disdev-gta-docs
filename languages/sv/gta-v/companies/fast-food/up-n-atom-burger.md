@@ -19,12 +19,12 @@ nav_url: "/sv/gta-v/companies/fast-food.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:UpNAtom-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Fast food restaurant</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Snabbmatsrestaurang</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">1947</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>LCN: UPA</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>UpNAtom-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Up-n-Atom Burger](https://gta.fandom.com/wiki/Up-n-Atom_Burger)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

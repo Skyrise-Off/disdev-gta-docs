@@ -35,9 +35,7 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Explosive Action!**: Beverly and his crew killed with one shot.
+- **Explosive Action!**: Beverly et son équipe tués d'un seul tir.
 
 
 <small>Sources: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

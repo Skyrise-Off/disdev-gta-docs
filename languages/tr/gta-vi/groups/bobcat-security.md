@@ -4,7 +4,7 @@ parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/bobcat-security.html"
-description: "Security-camera brand logo seen across the state; no vehicles or role documented."
+description: "Eyalet genelinde görülen güvenlik kamerası markası logosu; araç veya rol belgelenmemiştir."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/tr/gta-vi/groups/factions.html"
 
 # Bobcat Security
 
-Security-camera brand logo seen across the state; no vehicles or role documented.
+Eyalet genelinde görülen güvenlik kamerası markası logosu; araç veya rol belgelenmemiştir.
 
 <dl class="dd-facts">
-<div><dt>Kaynak türü</dt><dd><span class="vval">Private security</span></dd></div>
+<div><dt>Kaynak türü</dt><dd><span class="vval">Özel güvenlik</span></dd></div>
 <div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div>
-<div><dt>Yer</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Yer</dt><dd><span class="vval">eyalet çapında</span></dd></div>
 </dl>
 
 ## Kaynaklar
@@ -27,5 +27,3 @@ Security-camera brand logo seen across the state; no vehicles or role documented
 - <a href="https://gta.wiki/w/Bobcat_Security" target="_blank" rel="noopener">GTA Wiki: Bobcat Security</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

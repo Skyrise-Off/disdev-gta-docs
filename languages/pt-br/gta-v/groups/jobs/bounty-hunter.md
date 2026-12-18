@@ -1,21 +1,21 @@
 ---
-title: "Bounty hunter"
+title: "Caçador de recompensas"
 parent: "Segurança e recompensas"
 grand_parent: "Trabalhos de roleplay"
 nav_order: 30
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/jobs/bounty-hunter.html"
-description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
+description: "Encontrar e trazer pessoas procuradas por um escritório de fianças. Não faz parte dos empregos padrão dos frameworks."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bounty hunter
+# Caçador de recompensas
 
-Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.
+Encontrar e trazer pessoas procuradas por um escritório de fianças. Não faz parte dos empregos padrão dos frameworks.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">Ideia de roleplay</span></dd></div>
@@ -40,18 +40,16 @@ Esta página é uma ideia de roleplay, não algo que o jogo mostra: só os nomes
 
 ## Ideias de atividades
 
-- Tracking a target
-- Bringing a person to a bail office
-- Teaming up with police
+- Rastrear um alvo
+- Levar uma pessoa a um escritório de fianças
+- Trabalhar junto com a polícia
 
 ## Páginas relacionadas
 
-- <a href="bail-enforcement.html">Bail Office and bounties</a> (GTA Online)
+- <a href="bail-enforcement.html">Escritório de fianças e recompensas</a> (GTA Online)
 
 ## Fontes
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = empregos e atividades mostrados pelo jogo; frameworks = empregos e gangues padrão lidos no código público (commit e data indicados); ideas = ideias de empregos de roleplay da DisDev, não fatos do jogo.
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

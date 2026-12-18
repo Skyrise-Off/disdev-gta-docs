@@ -24,7 +24,7 @@ nav_url: "/hu/gta-v/brands/alcohol.html"
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">1969</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Aktív</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>Tequilya-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Tequilya](https://gta.fandom.com/wiki/Tequilya)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

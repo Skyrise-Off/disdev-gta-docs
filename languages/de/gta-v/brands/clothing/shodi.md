@@ -19,12 +19,12 @@ nav_url: "/de/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Shodi-GTA4-logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Fashion brand</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Modemarke</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">GTA San Andreas, GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börsenkürzel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Logodatei</dt><dd><span class="vval"><code>Shodi-GTA4-logo.png</code></span></dd></div>
 </dl>
 
@@ -39,5 +39,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Shodi](https://gta.fandom.com/wiki/Shodi)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část I</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Los Santos</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Not a Scratch**: The Bison kept almost intact.
-- **Mission Time**: Under 05:30 in total.
-- **Drive-by Killer**: 3 kills from a vehicle.
+- **Not a Scratch**: Bison udržen téměř neporušený.
+- **Mission Time**: Celkem pod 05:30.
+- **Drive-by Killer**: 3 zabití z vozidla.
 
 
 <small>Zdroje: GTA Wiki ([Marriage Counseling](https://gta.fandom.com/wiki/Marriage_Counseling)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

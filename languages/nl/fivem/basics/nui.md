@@ -4,7 +4,7 @@ parent: "FiveM-basis"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/nl/fivem/basics/nui.html"
-description: "NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game."
+description: "NUI is de HTML/JS-interface van een resource, getoond als volledige pagina over de game."
 lang: "nl"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # NUI
 
-NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game.
+NUI is de HTML/JS-interface van een resource, getoond als volledige pagina over de game.
 
-1. Declare the page with `ui_page` and list every file it loads in `files`. Files are served from `https://cfx-nui-<resource>/`.
-2. Lua to page: `SendNUIMessage(table)`; the page receives it in a `message` event.
-3. Page to Lua: a POST to `https://<resource>/<name>`, handled by `RegisterNUICallback`. Always answer the callback, or the request hangs.
-4. Give the mouse and keyboard with `SetNuiFocus(true, true)`, and give them back when the page closes.
+1. Declareer de pagina met `ui_page` en noem elk bestand dat ze laadt in `files`. Bestanden worden geserveerd vanaf `https://cfx-nui-<resource>/`.
+2. Van Lua naar pagina: `SendNUIMessage(table)`; de pagina ontvangt dit in een `message`-event.
+3. Van pagina naar Lua: een POST naar `https://<resource>/<name>`, afgehandeld door `RegisterNUICallback`. Beantwoord de callback altijd, anders blijft het verzoek hangen.
+4. Geef muis en toetsenbord met `SetNuiFocus(true, true)` en geef ze terug als de pagina sluit.
 
-- With `nui_callback_strict_mode 'true'` (default on Enhanced), only the resource's own page may call its callbacks.
-- Debug the page at `http://localhost:13172/` or with `nui_devTools` in F8.
+- Met `nui_callback_strict_mode 'true'` (standaard aan op Enhanced) mag alleen de eigen pagina van de resource haar callbacks aanroepen.
+- Debug de pagina op `http://localhost:13172/` of met `nui_devTools` in F8.
 
 ## Voorbeeld
 
@@ -52,7 +52,5 @@ function close() {
   });
 }
 ```
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
 
 <small>Bronnen: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/nui-development/). Geraadpleegd op 2026-12-13.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Dock worker"
+title: "Hamnarbetare"
 parent: "Transport och leverans"
 grand_parent: "Roleplay-yrken"
 nav_order: 35
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/docker.html"
-description: "Loading and moving containers in the harbour."
+description: "Lastning och flytt av containrar i hamnen."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Dock worker
+# Hamnarbetare
 
-Loading and moving containers in the harbour.
+Lastning och flytt av containrar i hamnen.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -50,14 +50,12 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Container handling
-- Forklift work
-- Towing trailers
+- Containerhantering
+- Arbete med truck
+- Dragning av släp
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Motorcycle Clubs"
+title: "Motorkářské kluby"
 parent: "Práce v GTA Online"
 grand_parent: "Povolání"
 nav_order: 8
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/motorcycle-clubs.html"
-description: "Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as…"
+description: "Kup Clubhouse a pak se v Interaction Menu staň prezidentem vlastního klubu. Klub má nejvýše 8 členů včetně prezidenta, členové začínají jako prospecti.…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Motorcycle Clubs
+# Motorkářské kluby
 
-Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as prospects. The president buys warehouses through The Open Road to earn money for the club.
+Kup Clubhouse a pak se v Interaction Menu staň prezidentem vlastního klubu. Klub má nejvýše 8 členů včetně prezidenta, členové začínají jako prospecti. Prezident nakupuje sklady přes The Open Road, aby klubu vydělával peníze.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -44,5 +44,3 @@ Buy a Clubhouse, then become the president of your own club from the Interaction
 - <a href="https://gta.fandom.com/wiki/Motorcycle_Clubs" target="_blank" rel="noopener">GTA Wiki: Motorcycle Clubs</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, III. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Subtle, Vanilla Unicorn, Strawberry, De Santa Residence, Obvious, Vanilla Unicorn, Arcadius Business Center, McKenzie Field Hangar</span></dd></div>
@@ -37,15 +37,13 @@ Ez a küldetés rablás: [The Big Score](../../heists/the-big-score.md).
 
 ## Aranyérem-célok
 
-- **Headshots**: 20 headshot kills.
-- **Signal Man**: Fewer than 10 traffic light switches.
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 20 headshot kills.
-- **Time**: Under 16:00 in total.
-- **Cha-Ching**: Gold dropped on the train in under 30 s.
-- **Accuracy**: Shooting accuracy: 60% or better.
+- **Headshots**: 20 fejlövéses ölés.
+- **Signal Man**: Kevesebb mint 10 közlekedési lámpa-váltás.
+- **Accuracy**: Lövési pontosság: 60% vagy jobb.
+- **Headshots**: 20 fejlövéses ölés.
+- **Time**: Összesen 16:00 alatt.
+- **Cha-Ching**: Az arany ledobva a vonatra 30 másodpercen belül.
+- **Accuracy**: Lövési pontosság: 60% vagy jobb.
 
 
 <small>Források: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

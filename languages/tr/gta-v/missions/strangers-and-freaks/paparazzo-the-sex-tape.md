@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Quick Dip**: Jump into the pool while following Beverly.
-- **Money Shot**: Full face recognition reached in the chase.
+- **Quick Dip**: Beverly'yi takip ederken havuza atla.
+- **Money Shot**: Kovalamacada tam yüz tanıma sağlandı.
 
 
 <small>Kaynaklar: GTA Wiki ([Paparazzo - The Sex Tape](https://gta.fandom.com/wiki/Paparazzo_-_The_Sex_Tape)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

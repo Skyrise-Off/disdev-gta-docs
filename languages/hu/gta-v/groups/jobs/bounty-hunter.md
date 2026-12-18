@@ -1,21 +1,21 @@
 ---
-title: "Bounty hunter"
+title: "Fejvadász"
 parent: "Biztonság és fejvadászat"
 grand_parent: "Roleplay foglalkozások"
 nav_order: 30
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/bounty-hunter.html"
-description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
+description: "Az óvadékiroda által keresett személyek felkutatása és behozatala. Nem része a frameworkök alapértelmezett munkáinak."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bounty hunter
+# Fejvadász
 
-Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.
+Az óvadékiroda által keresett személyek felkutatása és behozatala. Nem része a frameworkök alapértelmezett munkáinak.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">Roleplay-ötlet</span></dd></div>
@@ -40,18 +40,16 @@ Ez az oldal roleplay-ötlet, nem a játék mutatja: csak a munkák nevei és ran
 
 ## Tevékenységötletek
 
-- Tracking a target
-- Bringing a person to a bail office
-- Teaming up with police
+- Célpont követése
+- Személy bevitele egy óvadékirodába
+- Együttműködés a rendőrséggel
 
 ## Kapcsolódó oldalak
 
-- <a href="bail-enforcement.html">Bail Office and bounties</a> (GTA Online)
+- <a href="bail-enforcement.html">Óvadékiroda és fejpénzek</a> (GTA Online)
 
 ## Források
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = a játék által mutatott munkák és tevékenységek; frameworks = a nyilvános kódban olvasott alapértelmezett munkák és bandák (a commit és a dátum megadva); ideas = a DisDev roleplay munkaötletei, nem a játék tényei.
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

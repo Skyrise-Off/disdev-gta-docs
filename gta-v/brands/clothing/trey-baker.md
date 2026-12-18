@@ -18,7 +18,7 @@ nav_url: "/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:TreyBaker-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Clothing &amp; purfume brand</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Clothing &amp; perfume brand</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parody of</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Founded</dt><dd><span class="vval">—</span></dd></div>

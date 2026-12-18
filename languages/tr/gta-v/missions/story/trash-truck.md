@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm II</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">East Vinewood, El Burro Heights</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Time**: Under 5:00 in total.
-- **Undented**: The Trashmaster handed over without a scratch.
-- **In The Dust**: Max out the speed of the Trashmaster.
+- **Time**: Toplamda 5:00'in altında.
+- **Undented**: Trashmaster çiziksiz teslim edildi.
+- **In The Dust**: Trashmaster'ın hızını sonuna kadar çıkar.
 
 
 <small>Kaynaklar: GTA Wiki ([Trash Truck](https://gta.fandom.com/wiki/Trash_Truck)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

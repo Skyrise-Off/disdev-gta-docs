@@ -21,13 +21,13 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del I</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Lester's House, El Burro Heights, Los Santos, Suburban, Hawick Avenue, Alta, Lifeinvader Office, Rockford Hills, De Santa Residence, Rockford Hills</span></dd></div>
 <div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/marriage-counseling.html">Marriage Counseling</a></span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval"><a href="../story/casing-the-jewel-store.html">Casing the Jewel Store</a>, <a href="../story/the-long-stretch.html">The Long Stretch</a>, <a href="../side/the-good-husband.html">The Good Husband</a>, Simeon Yetarian</span></dd></div>
-<div><dt>Belønning</dt><dd><span class="vval">Clothing stores, New items on Los Santos Customs, Stock Market, Hacker for hire: Rickie Lukens</span></dd></div>
+<div><dt>Belønning</dt><dd><span class="vval">Tøjbutikker, Nye varer hos Los Santos Customs, Aktiemarkedet, Hacker til leje: Rickie Lukens</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spilscripts</dt><dd><span class="vval"><span class="dd-code"><code>lester1</code><button type="button" class="vcopy" data-copy="lester1" data-done="Kopieret" aria-label="Kopiér lester1" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/lester1.c">.c</a> <span class="muted">(M_FriendRequest)</span></span></dd></div>
 </dl>
@@ -35,10 +35,8 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Mission Time**: Under 08:30 in total.
-- **Popups Clear**: Every pop-up closed in under 32 s.
+- **Mission Time**: Under 08:30 i alt.
+- **Popups Clear**: Alle pop-ups lukket på under 32 s.
 
 
 <small>Kilder: GTA Wiki ([Friend Request](https://gta.fandom.com/wiki/Friend_Request)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

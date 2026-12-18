@@ -16,14 +16,14 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: a történet részletei. Kattints a megjelenítéshez.</summary>
 
-Federal agency for firearms, explosives and alcohol and tobacco trafficking, tied to the IAA. Black Police Montagnes. Livery: black. Rivals: Pilot Pete, Brian Heder's crew. Allies: International Affairs Agency. Seen in: Company Property.
+Szövetségi hivatal a lőfegyverek, robbanóanyagok, valamint az alkohol- és dohánycsempészet ellen, az IAA-hoz kötődik. Fekete Police Montagne-ok. Festés: fekete. Riválisok: Pilot Pete, Brian Heder csapata. Szövetségesek: International Affairs Agency. Szerepel: Company Property.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Szövetségi hivatal</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
-<div><dt>Hely</dt><dd><span class="vval">federal</span></dd></div>
+<div><dt>Hely</dt><dd><span class="vval">szövetségi</span></dd></div>
 </dl>
 
 ## Források
@@ -31,5 +31,3 @@ Federal agency for firearms, explosives and alcohol and tobacco trafficking, tie
 - <a href="https://gta.wiki/w/Bureau_of_Liquor,_Tobacco,_and_Firearms" target="_blank" rel="noopener">GTA Wiki: Bureau of Liquor, Tobacco, and Firearms</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

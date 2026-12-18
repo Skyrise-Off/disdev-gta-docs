@@ -35,11 +35,9 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Under Par**: Golf club picked up in under 30 s.
-- **Hole in One**: Fostenburg killed with a headshot.
-- **Four!**: Fostenburg and his three guards killed.
+- **Under Par**: A golfütő felvéve 30 másodpercen belül.
+- **Hole in One**: Fostenburg megölve fejlövéssel.
+- **Four!**: Fostenburg és három őre megölve.
 
 
 <small>Források: GTA Wiki ([Vinewood Souvenirs - Mark](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Mark)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

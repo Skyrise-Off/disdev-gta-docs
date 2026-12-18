@@ -27,7 +27,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Helyszín</dt><dd><span class="vval">West Vinewood</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/exercising-the-truth.html">Exercising the Truth</a></span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval">Epsilon Tracts</span></dd></div>
-<div><dt>Jutalom</dt><dd><span class="vval">$2,100,000 (options 3 &amp; 4)</span></dd></div>
+<div><dt>Jutalom</dt><dd><span class="vval">$2,100,000 (3. és 4. opció)</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">Kifflom! (30/)</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval">a szereplő szkriptjei: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
 </dl>
@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Cult Intervention**: Every Epsilon guard killed.
-- **Show me the Money**: Take the Epsilon money and get away.
+- **Cult Intervention**: Minden Epsilon őr megölve.
+- **Show me the Money**: Vidd el az Epsilon pénzét, és menekülj el.
 
 
 <small>Források: GTA Wiki ([Unknowing the Truth](https://gta.fandom.com/wiki/Unknowing_the_Truth)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

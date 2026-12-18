@@ -1,21 +1,21 @@
 ---
-title: "Unemployed (starting job)"
+title: "Nezaměstnaný (výchozí práce)"
 parent: "Zemědělství a každodenní život"
 grand_parent: "Roleplayová povolání"
 nav_order: 32
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/unemployed.html"
-description: "The starting job of every player in ESX Legacy, QBCore and Qbox."
+description: "Výchozí práce každého hráče v ESX Legacy, QBCore a Qbox."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Unemployed (starting job)
+# Nezaměstnaný (výchozí práce)
 
-The starting job of every player in ESX Legacy, QBCore and Qbox.
+Výchozí práce každého hráče v ESX Legacy, QBCore a Qbox.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -34,14 +34,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Starting point before a first job
-- Looking for work
-- Odd jobs
+- Výchozí bod před první prací
+- Hledání práce
+- Příležitostné práce
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

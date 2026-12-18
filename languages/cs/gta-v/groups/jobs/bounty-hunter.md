@@ -1,21 +1,21 @@
 ---
-title: "Bounty hunter"
+title: "Lovec odměn"
 parent: "Ostraha a odměny"
 grand_parent: "Roleplayová povolání"
 nav_order: 30
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/bounty-hunter.html"
-description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
+description: "Vyhledávání a přivádění osob hledaných kaucovní kanceláří. Není součástí výchozích prací frameworků."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bounty hunter
+# Lovec odměn
 
-Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.
+Vyhledávání a přivádění osob hledaných kaucovní kanceláří. Není součástí výchozích prací frameworků.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -40,18 +40,16 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Tracking a target
-- Bringing a person to a bail office
-- Teaming up with police
+- Sledování cíle
+- Přivedení osoby do kaucovní kanceláře
+- Spolupráce s policií
 
 ## Související stránky
 
-- <a href="bail-enforcement.html">Bail Office and bounties</a> (GTA Online)
+- <a href="bail-enforcement.html">Bail Office a odměny</a> (GTA Online)
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

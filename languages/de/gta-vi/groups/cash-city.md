@@ -16,7 +16,7 @@ nav_url: "/de/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: Details der Handlung. Zum Anzeigen klicken.</summary>
 
-Gang of Vice-Dale County hired as protection by the rapper DWNPLY. Rivals: Real Dimez, Dre'Quan Priest, Jason Duval, Lucia Caminos. Allies: DWNPLY. Seen in: Tits, Ass, Drug Money, Vice City, Baby.
+Gang aus Vice-Dale County, die der Rapper DWNPLY als Schutz angeheuert hat. Rivalen: Real Dimez, Dre'Quan Priest, Jason Duval, Lucia Caminos. Verbündete: DWNPLY. Zu sehen in: Tits, Ass, Drug Money, Vice City, Baby.
 
 </details>
 
@@ -32,5 +32,3 @@ Gang of Vice-Dale County hired as protection by the rapper DWNPLY. Rivals: Real 
 - <a href="https://gta.wiki/w/Cash_City" target="_blank" rel="noopener">GTA Wiki: Cash City</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

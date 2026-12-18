@@ -29,16 +29,14 @@ generated: true
 # Gangs, Fraktionen und Berufe
 
 <span id="groups-and-crime"></span><span id="law-enforcement-and-services-seen"></span><span id="jobs-businesses-and-activities-shown"></span>
-Facts about the gangs, services and jobs of GTA VI, each with its source and a confidence level. Rockstar's own pages come first. The wiki gta.wiki and guides (read on 17 December 2026) add more, always with a link and a confidence level; entries that mention story outcomes are folded behind a spoiler warning.
+Fakten zu den Gangs, Diensten und Jobs von GTA VI, jeweils mit Quelle und Verlässlichkeitsstufe. Zuerst kommen die eigenen Seiten von Rockstar. Das Wiki gta.wiki und Guides (gelesen am 17. Dezember 2026) ergänzen weitere, stets mit Link und Verlässlichkeitsstufe; Einträge, die Story-Ausgänge erwähnen, sind hinter einer Spoiler-Warnung eingeklappt.
 
 {% include cards.html items=page.cards %}
 
 ## Bewusst weggelassen
 
-- Entries whose wiki page is flagged as partly built from pre-release leaks: not published, not mentioned.
-- Vehicle lists of gangs and companies: they rest on one source, so they are not published.
-- Any official job list: none is public. The jobs below are activities and side hustles described by the wiki, not a job system.
+- Einträge, deren Wiki-Seite als teilweise auf Leaks vor dem Release beruhend markiert ist: nicht veröffentlicht, nicht erwähnt.
+- Fahrzeuglisten von Gangs und Unternehmen: Sie beruhen auf einer Quelle und werden daher nicht veröffentlicht.
+- Eine offizielle Jobliste: Es gibt keine öffentliche. Die folgenden Jobs sind vom Wiki beschriebene Aktivitäten und Nebenverdienste, kein Jobsystem.
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

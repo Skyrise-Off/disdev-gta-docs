@@ -16,14 +16,14 @@ nav_url: "/sv/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klicka för att visa.</summary>
 
-Division of the VCPD made of corrupt officers known for brutal raids in poor districts. Not the NOOSE Special Task Force. Livery: unmarked cars in random colours. Rivals: Jason Duval, Lucia Caminos, San4San. Allies: Camila Fuentes (Mendez's employer). Seen in: Just Like Paradise, Discharge Time, Bricked Up.
+Avdelning inom VCPD bestående av korrupta poliser som är kända för brutala räder i fattiga områden. Inte NOOSE Special Task Force. Lackering: omärkta bilar i slumpmässiga färger. Rivaler: Jason Duval, Lucia Caminos, San4San. Allierade: Camila Fuentes (Mendez arbetsgivare). Syns i: Just Like Paradise, Discharge Time, Bricked Up.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Typ av källa</dt><dd><span class="vval">Police task force</span></dd></div>
+<div><dt>Typ av källa</dt><dd><span class="vval">Polisens insatsstyrka</span></dd></div>
 <div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">Vice City, Rockridge (Venture Apartments raid)</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">Vice City, Rockridge (razzian mot Venture Apartments)</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval"><a href="../characters.html">Miguel Castro, Dillard</a></span></dd></div>
 </dl>
 
@@ -32,5 +32,3 @@ Division of the VCPD made of corrupt officers known for brutal raids in poor dis
 - <a href="https://gta.wiki/w/Serious_Crime_Task_Force" target="_blank" rel="noopener">GTA Wiki: Serious Crime Task Force</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

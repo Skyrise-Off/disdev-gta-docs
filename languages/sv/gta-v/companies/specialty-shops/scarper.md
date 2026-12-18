@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/companies/specialty-shops.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Scarper-GTAVe-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Store</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Butik</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">Skechers</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Scarper](https://gta.fandom.com/wiki/Scarper)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

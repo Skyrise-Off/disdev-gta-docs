@@ -5,20 +5,20 @@ grand_parent: "Fraktioner"
 nav_order: 24
 nav_exclude: true
 permalink: "/sv/gta-v/groups/saspa.html"
-description: "The authority that runs Bolingbroke Penitentiary. The game has a prison guard ped and two prisoner peds."
+description: "Myndigheten som driver Bolingbroke Penitentiary. Spelet har en fängelsevaktsped och två fångpeds."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/factions.html"
+nav_url: "/sv/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # San Andreas State Prison Authority
 
-The authority that runs Bolingbroke Penitentiary. The game has a prison guard ped and two prisoner peds.
+Myndigheten som driver Bolingbroke Penitentiary. Spelet har en fängelsevaktsped och två fångpeds.
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Prison authority</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Fängelsemyndighet</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Relationsgrupp</dt><dd><span class="vval"><code>security_guard</code>, <code>PRISONER</code></span></dd></div>
 </dl>
@@ -38,7 +38,7 @@ Relationsgruppen är namnet som speldatan ger den här gruppens peds: den avgör
 ### Officiella fordon
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pbus.webp" alt="Police Prison Bus" width="160" height="90" loading="lazy" decoding="async"><span class="vbadge vbadge--petrol" role="img" aria-label="Bensin" title="Bensin. El: flaggan FLAG_IS_ELECTRIC i spelets data. Ingen motor: cyklar, släp och järnvägsvagnar. Bensin: alla andra fordon.">{% include icon.html name="gas-station" %}</span></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#pbus" title="Police Prison Bus">Police Prison Bus</a><span class="vsub vsub--none">Inget märke</span><dl class="vfields"><div><dt>Model</dt><dd title="pbus"><code>pbus</code><button type="button" class="vcopy" data-copy="pbus" data-done="Kopierat" aria-label="Kopiera pbus" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2287941233"><code>2287941233</code><button type="button" class="vcopy" data-copy="2287941233" data-done="Kopierat" aria-label="Kopiera 2287941233" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Grundspelet"><span class="vval">Grundspelet</span></dd></div><div><dt>Klass</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div class="vfuel-row"><dt>Drivning</dt><dd title="Bensin. El: flaggan FLAG_IS_ELECTRIC i spelets data. Ingen motor: cyklar, släp och järnvägsvagnar. Bensin: alla andra fordon."><span class="vval"><span class="vfuel vfuel--petrol">{% include icon.html name="gas-station" %}Bensin</span></span></dd></div><div><dt>Bagageutrymme</dt><dd title="Bak (Källa: mätning i spelet (build 3889))"><span class="vval">Bak</span></dd></div><div class="vused-row"><dt>Används av</dt><dd title="Gruppe Sechs, NOOSE, SASPA"><span class="vval"><a href="gruppe-sechs.html">Gruppe Sechs</a>, <a href="noose.html">NOOSE</a>, <a href="saspa.html">SASPA</a></span></dd></div><div class="vnote"><dt>Anmärkning</dt><dd><span class="vval">Police Prison Bus, the prison service main vehicle</span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pbus.webp" alt="Police Prison Bus" width="160" height="90" loading="lazy" decoding="async"><span class="vbadge vbadge--petrol" role="img" aria-label="Bensin" title="Bensin. El: flaggan FLAG_IS_ELECTRIC i spelets data. Ingen motor: cyklar, släp och järnvägsvagnar. Bensin: alla andra fordon.">{% include icon.html name="gas-station" %}</span></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#pbus" title="Police Prison Bus">Police Prison Bus</a><span class="vsub vsub--none">Inget märke</span><dl class="vfields"><div><dt>Model</dt><dd title="pbus"><code>pbus</code><button type="button" class="vcopy" data-copy="pbus" data-done="Kopierat" aria-label="Kopiera pbus" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2287941233"><code>2287941233</code><button type="button" class="vcopy" data-copy="2287941233" data-done="Kopierat" aria-label="Kopiera 2287941233" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Grundspelet"><span class="vval">Grundspelet</span></dd></div><div><dt>Klass</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div class="vfuel-row"><dt>Drivning</dt><dd title="Bensin. El: flaggan FLAG_IS_ELECTRIC i spelets data. Ingen motor: cyklar, släp och järnvägsvagnar. Bensin: alla andra fordon."><span class="vval"><span class="vfuel vfuel--petrol">{% include icon.html name="gas-station" %}Bensin</span></span></dd></div><div><dt>Bagageutrymme</dt><dd title="Bak (Källa: mätning i spelet (build 3889))"><span class="vval">Bak</span></dd></div><div class="vused-row"><dt>Används av</dt><dd title="Gruppe Sechs, NOOSE, SASPA"><span class="vval"><a href="gruppe-sechs.html">Gruppe Sechs</a>, <a href="noose.html">NOOSE</a>, <a href="saspa.html">SASPA</a></span></dd></div><div class="vnote"><dt>Anmärkning</dt><dd><span class="vval">Police Prison Bus, kriminalvårdens huvudfordon</span></dd></div></dl></div></div>
 </div>
 
 
@@ -52,8 +52,6 @@ Relationsgruppen är namnet som speldatan ger den här gruppens peds: den avgör
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_State_Prison_Authority" target="_blank" rel="noopener">GTA Wiki: San Andreas State Prison Authority</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Fordonslistorna lästes den 2026-12-17 från texterna på GTA Wikis fordonssidor och wikikategorierna Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News samt Vehicles requested via SecuroServ. Official = gruppens egna lackering, märkning eller fordon. Also seen = används med gruppen i ett uppdrag eller på gatan.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

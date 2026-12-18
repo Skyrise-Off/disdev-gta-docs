@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/companies/pet.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AnimalArk-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Pet food stores</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Evcil hayvan maması mağazaları</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">2010</span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Animal Ark](https://gta.fandom.com/wiki/Animal_Ark)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

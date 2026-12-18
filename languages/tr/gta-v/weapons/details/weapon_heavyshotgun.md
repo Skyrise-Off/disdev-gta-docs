@@ -8,7 +8,7 @@ permalink: "/tr/gta-v/weapons/details/weapon_heavyshotgun.html"
 description: "FiveM belgelerine göre parçalar ve renkler."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/weapons/shotguns.html"
+nav_url: "/tr/gta-v/weapons/shotguns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

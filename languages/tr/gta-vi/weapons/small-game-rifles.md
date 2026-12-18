@@ -16,7 +16,7 @@ generated: true
 
 | Silah | Nereden alınır | Güvenilirlik |
 |---|---|---|
-| **Wortham W-22**<br><small>Üretici: Wortham</small> | Bir etkinlik veya görev zincirinin ödülü <small>(hunting questline as Jason) or HUNT</small> | Tek kaynak |
+| **Wortham W-22**<br><small>Üretici: Wortham</small> | Bir etkinlik veya görev zincirinin ödülü <small>(Jason olarak av görev zinciri) veya HUNT</small> | Tek kaynak |
 
 ## Kaynaklar
 
@@ -24,5 +24,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

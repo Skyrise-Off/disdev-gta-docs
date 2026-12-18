@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel III</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Mile High Club, Darnell Bros.</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Quick Getaway**: Out of the construction site in under 45 s.
+- **Quick Getaway**: In minder dan 45 s van de bouwplaats weg.
 
 
 <small>Bronnen: GTA Wiki ([Architect's Plans](https://gta.fandom.com/wiki/Architect's_Plans)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

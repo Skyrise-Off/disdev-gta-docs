@@ -39,5 +39,3 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([What Lies Beneath](https://gta.fandom.com/wiki/What_Lies_Beneath)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Out of the Frying Pan**: No police attention.
-- **Pyromaniac**: Petrol trail poured in one clean go.
+- **Out of the Frying Pan**: Nincs rendőri figyelem.
+- **Pyromaniac**: A benzinnyom egyetlen tiszta mozdulattal kiöntve.
 
 
 <small>Források: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

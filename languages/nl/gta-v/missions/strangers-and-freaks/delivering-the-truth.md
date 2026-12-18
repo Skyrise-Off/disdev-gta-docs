@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Touchdown**: Velum landed undamaged.
-- **Zondar the Bridge**: Pass under a bridge on the Lago Zancudo.
+- **Touchdown**: Velum ongeschonden geland.
+- **Zondar the Bridge**: Vlieg onder een brug door op het Lago Zancudo.
 
 
 <small>Bronnen: GTA Wiki ([Delivering the Truth](https://gta.fandom.com/wiki/Delivering_the_Truth)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

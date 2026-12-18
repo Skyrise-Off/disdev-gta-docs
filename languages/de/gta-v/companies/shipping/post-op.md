@@ -19,12 +19,12 @@ nav_url: "/de/gta-v/companies/shipping.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:PostOP-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Shipping company</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Reederei</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börsenkürzel</dt><dd><span class="vval"><code>BAWSAQ: POP</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Logodatei</dt><dd><span class="vval"><code>PostOP-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -40,5 +40,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Post OP](https://gta.fandom.com/wiki/Post_OP)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

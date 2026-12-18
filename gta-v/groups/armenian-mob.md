@@ -7,7 +7,7 @@ nav_exclude: true
 description: "An Armenian crime syndicate around La Puerta. Franklin first works for Simeon Yetarian, who is linked to it, and the Mob is the enemy of the Madrazo Cartel.…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/gangs.html"
+nav_url: "/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

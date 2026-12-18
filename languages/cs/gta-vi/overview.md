@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 1
 permalink: "/cs/gta-vi/overview.html"
 icon: "rocket"
-description: "Grand Theft Auto VI is the latest main game of the Grand Theft Auto series, released on 19 November 2026, developed and published by Rockstar Games. This…"
+description: "Grand Theft Auto VI je nejnovější hlavní hra série Grand Theft Auto, vydaná 19. listopadu 2026, vyvinutá a vydaná společností Rockstar Games. Tato stránka…"
 lang: "cs"
 generated: true
 ---
@@ -13,65 +13,63 @@ generated: true
 
 # Přehled a vydání
 
-Grand Theft Auto VI is the latest main game of the Grand Theft Auto series, released on 19 November 2026, developed and published by Rockstar Games. This page keeps only facts that Rockstar states itself or that serious sources report, each with a link. Rumours are not listed. Last check: 14 December 2026.
+Grand Theft Auto VI je nejnovější hlavní hra série Grand Theft Auto, vydaná 19. listopadu 2026, vyvinutá a vydaná společností Rockstar Games. Tato stránka uvádí jen fakta, která sám Rockstar potvrzuje nebo která uvádějí seriózní zdroje, každé s odkazem. Spekulace se neuvádějí. Poslední kontrola: 14. prosince 2026.
 
-## Release (official)
+## Vydání (oficiálně)
 
-| Fact | Value | Source |
+| Fakt | Hodnota | Zdroj |
 |---|---|---|
-| Release date | 19 November 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [official site](https://www.rockstargames.com/VI) ("Now Available") |
-| Platforms | PlayStation 5 (PS5 Pro Enhanced) and Xbox Series X\|S | [Official site](https://www.rockstargames.com/VI), [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| PlayStation 4 | Not available | [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| PC | No release announced by Rockstar (its official page lists PS5 and Xbox Series X\|S only) | [Official site](https://www.rockstargames.com/VI) |
-| Mode | Single-player | [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| Setting | Vice City and the state of Leonida, USA | [Official site](https://www.rockstargames.com/VI), see [Locations](locations.md) |
-| Main characters | Jason and Lucia, see [Characters](characters.md) | [Official site](https://www.rockstargames.com/VI/lucia) |
-| Age rating | ESRB Mature | [Official site](https://www.rockstargames.com/VI) (footer) |
+| Datum vydání | 19. listopadu 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [oficiální web](https://www.rockstargames.com/VI) ("Now Available") |
+| Platformy | PlayStation 5 (PS5 Pro Enhanced) a Xbox Series X\|S | [Oficiální web](https://www.rockstargames.com/VI), [stránka v PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| PlayStation 4 | Není k dispozici | [Stránka v PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| PC | Rockstar nepotvrdil žádné vydání (jeho oficiální stránka uvádí jen PS5 a Xbox Series X\|S) | [Oficiální web](https://www.rockstargames.com/VI) |
+| Režim | Pro jednoho hráče | [Stránka v PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| Prostředí | Vice City a stát Leonida, USA | [Oficiální web](https://www.rockstargames.com/VI), viz [Lokace](locations.md) |
+| Hlavní postavy | Jason a Lucia, viz [Postavy](characters.md) | [Oficiální web](https://www.rockstargames.com/VI/lucia) |
+| Věkové hodnocení | ESRB Mature | [Oficiální web](https://www.rockstargames.com/VI) (patička) |
 
-## Release history
+## Historie vydání
 
-| Date | Event | Source |
+| Datum | Událost | Zdroj |
 |---|---|---|
-| December 2023 | First trailer | [Wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) (secondary source) |
-| 2 May 2025 | Rockstar moves the release to 26 May 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026), [Rockstar on X](https://x.com/RockstarGames/status/1918265468076605706) |
-| 6 May 2025 | Rockstar shows six regions of Leonida | [Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi) |
-| 6 November 2025 | Rockstar moves the release to 19 November 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [Rockstar on X](https://x.com/RockstarGames/status/1986540361011880167) |
-| 19 November 2026 | Release on PlayStation 5 and Xbox Series X\|S | [Official site](https://www.rockstargames.com/VI) |
+| Prosinec 2023 | První trailer | [Wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) (sekundární zdroj) |
+| 2. května 2025 | Rockstar posouvá vydání na 26. května 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026), [Rockstar na X](https://x.com/RockstarGames/status/1918265468076605706) |
+| 6. května 2025 | Rockstar ukazuje šest regionů Leonidy | [Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi) |
+| 6. listopadu 2025 | Rockstar posouvá vydání na 19. listopadu 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [Rockstar na X](https://x.com/RockstarGames/status/1986540361011880167) |
+| 19. listopadu 2026 | Vydání na PlayStation 5 a Xbox Series X\|S | [Oficiální web](https://www.rockstargames.com/VI) |
 
-The announcement dates (2 May and 6 November 2025) are the publication dates of Rockstar's posts on X, linked in the table.
+Data oznámení (2. května a 6. listopadu 2025) jsou data zveřejnění příspěvků Rockstaru na X, odkazovaných v tabulce.
 
-## Editions and extras named on the official site
+## Edice a doplňky uvedené na oficiálním webu
 
-Names only, no prices: GTA+ (member benefits for console), Ultimate Edition, Vintage Vice City Pack (digital add-on), The Vice City Collection (collector's box). Source: [official site](https://www.rockstargames.com/VI).
+Jen názvy, bez cen: GTA+ (výhody pro členy na konzolích), Ultimate Edition, Vintage Vice City Pack (digitální doplněk), The Vice City Collection (sběratelská krabice). Zdroj: [oficiální web](https://www.rockstargames.com/VI).
 
-## FiveM, Cfx.re and modding
+## FiveM, Cfx.re a modding
 
-- **GTA VI on FiveM or RedM: no announcement.** As of 14 December 2026 we found no statement from Cfx.re or Rockstar that FiveM works with GTA VI, and Rockstar announced no PC version. FiveM still runs on GTA V.
-- Context that is not about GTA VI itself:
-  - August 2023: Rockstar acquired Cfx.re, the team behind FiveM and RedM ([GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/)). Cfx.re then said the partnership concerned FiveM and RedM, not Rockstar's other projects ([Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/)).
-  - March 2026: Cfx.re announced FiveM for GTA V Enhanced, reported by [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/) (we did not read the Cfx.re post itself).
-  - 10 September 2026: Rockstar published its Mod Guidelines ahead of GTA VI. Per [Game Developer](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down) (22 September 2026), they apply to GTA V and Red Dead Redemption 2, and multiplayer modding is limited to Rockstar's licensed Creator Platform. The article does not name FiveM, Cfx.re or roleplay servers.
-- For a FiveM developer today: nothing in GTA VI can be scripted with FiveM natives, and no GTA VI data (models, hashes, zones, natives) is public in our sources. This page will be extended if Cfx.re or Rockstar announce anything.
+- **GTA VI na FiveM nebo RedM: žádné oznámení.** K 14. prosinci 2026 jsme nenašli žádné prohlášení Cfx.re ani Rockstaru, že FiveM funguje s GTA VI, a Rockstar neoznámil verzi pro PC. FiveM stále běží na GTA V.
+- Souvislosti, které se netýkají přímo GTA VI:
+  - Srpen 2023: Rockstar koupil Cfx.re, tým za FiveM a RedM ([GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/)). Cfx.re poté uvedlo, že se partnerství týká FiveM a RedM, nikoli dalších projektů Rockstaru ([Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/)).
+  - Březen 2026: Cfx.re oznámilo FiveM pro GTA V Enhanced, jak uvádí [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/) (samotný příspěvek Cfx.re jsme nečetli).
+  - 10. září 2026: Rockstar zveřejnil své Mod Guidelines před vydáním GTA VI. Podle [Game Developer](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down) (22. září 2026) platí pro GTA V a Red Dead Redemption 2 a multiplayerový modding je omezen na licencovanou platformu Rockstaru Creator Platform. Článek FiveM, Cfx.re ani roleplay servery nejmenuje.
+- Pro dnešního vývojáře FiveM: nic v GTA VI nelze skriptovat nativy FiveM a v našich zdrojích nejsou veřejná žádná data GTA VI (modely, hashe, zóny, nativy). Tato stránka bude rozšířena, pokud Cfx.re nebo Rockstar něco oznámí.
 
-## More facts from the GTA Wiki (not verified)
+## Další fakta z GTA Wiki (neověřeno)
 
-From the [GTA Wiki article](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) and the [GTABase hub page](https://www.gtabase.com/fr/gta-6/), read on 14 December 2026. Rockstar does not state these itself on the pages we read, so treat them as **unverified**.
+Z [článku GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) a [hlavní stránky GTABase](https://www.gtabase.com/fr/gta-6/), čteno 14. prosince 2026. Rockstar je na stránkách, které jsme četli, sám neuvádí, proto je považuj za **neověřená**.
 
-| Fact | Value | Source |
+| Fakt | Hodnota | Zdroj |
 |---|---|---|
-| Developer and publisher | Rockstar Studios develops, Rockstar Games publishes | GTA Wiki, GTABase |
-| Series position | Seventh game of the HD Universe, 17th of the series (the wiki counts) | GTA Wiki |
-| Premise | A criminal couple, Jason Duval and Lucia Caminos, face a job that goes wrong and a conspiracy across Leonida | GTA Wiki |
-| Story structure | A prologue and five chapters | GTA Wiki |
-| First female protagonist | Lucia is the first female main protagonist of the series | GTABase (single source) |
-| Online mode | No successor to GTA Online announced | GTA Wiki |
-| Timeline | The wiki places the story in 2026 and 2027; GTABase gives 2026. The two sources disagree | GTA Wiki, GTABase |
-| Code name | "Project Americas" in press reports | GTA Wiki (single source) |
+| Vývojář a vydavatel | Rockstar Studios vyvíjí, Rockstar Games vydává | GTA Wiki, GTABase |
+| Pozice v sérii | Sedmá hra HD Universe, 17. v sérii (podle počítání wiki) | GTA Wiki |
+| Výchozí situace | Zločinecký pár, Jason Duval a Lucia Caminos, čelí zakázce, která se pokazí, a spiknutí napříč Leonidou | GTA Wiki |
+| Struktura příběhu | Prolog a pět kapitol | GTA Wiki |
+| První ženská protagonistka | Lucia je první ženská hlavní protagonistka série | GTABase (jediný zdroj) |
+| Online režim | Nástupce GTA Online nebyl oznámen | GTA Wiki |
+| Časová osa | Wiki zasazuje příběh do let 2026 a 2027; GTABase uvádí 2026. Zdroje se liší | GTA Wiki, GTABase |
+| Kódové označení | „Project Americas“ v tiskových zprávách | GTA Wiki (jediný zdroj) |
 
-See also [Gameplay](gameplay.md) for the systems reported by the community.
+Viz také [Hratelnost](gameplay.md) pro systémy hlášené komunitou.
 
-## Not listed here
+## Zde neuvedeno
 
-Map size, interior counts, animation and dialogue counts, plot details, endings, prices, news headlines, leaks and every other unconfirmed claim: they are rumours or community estimates, not facts.
-
-<small>Technické popisy jsou v angličtině.</small>
+Velikost mapy, počty interiérů, animací a dialogů, podrobnosti děje, konce, ceny, titulky zpráv, úniky a každé další nepotvrzené tvrzení: jsou to spekulace nebo odhady komunity, nikoli fakta.

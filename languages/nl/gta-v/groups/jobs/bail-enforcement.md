@@ -1,21 +1,21 @@
 ---
-title: "Bail Office and bounties"
+title: "Bail Office en premies"
 parent: "Banen in GTA Online"
 grand_parent: "Beroepen"
 nav_order: 6
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/bail-enforcement.html"
-description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
+description: "Bottom Dollar Bounties: koop een Bail Office, neem het bedrijf van Maude Eccles over en werk samen met haar dochter Jenette. Er kunnen twee bail enforcement…"
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bail Office and bounties
+# Bail Office en premies
 
-Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.
+Bottom Dollar Bounties: koop een Bail Office, neem het bedrijf van Maude Eccles over en werk samen met haar dochter Jenette. Er kunnen twee bail enforcement agents worden ingehuurd. Doelwitten die levend worden binnengebracht wachten in de cel van het kantoor.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -30,12 +30,10 @@ Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccle
 
 ## Gerelateerde pagina’s
 
-- <a href="bounty-hunter.html">Bounty hunter</a> (Roleplay-idee)
+- <a href="bounty-hunter.html">Premiejager</a> (Roleplay-idee)
 
 ## Bronnen
 
 - <a href="https://gta.fandom.com/wiki/Bail_Offices" target="_blank" rel="noopener">GTA Wiki: Bail Offices</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

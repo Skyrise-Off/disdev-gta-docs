@@ -4,7 +4,7 @@ parent: "Handleidingen"
 grand_parent: "FiveM"
 nav_order: 9
 permalink: "/nl/fivem/tutorials/streaming.html"
-description: "\"Streaming\" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use,…"
+description: "\"Streaming\" is hoe FiveM eigen gamebestanden (modellen, texturen, kaarten, collisions) naar spelers stuurt en laadt als waren het de eigen bestanden van de…"
 lang: "nl"
 generated: true
 ---
@@ -13,74 +13,72 @@ generated: true
 
 # Streaming en assetlimieten
 
-"Streaming" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use, but heavy assets are the first cause of invisible cars, missing textures and long downloads.
+"Streaming" is hoe FiveM eigen gamebestanden (modellen, texturen, kaarten, collisions) naar spelers stuurt en laadt als waren het de eigen bestanden van de game. Het is eenvoudig te gebruiken, maar zware assets zijn de eerste oorzaak van onzichtbare auto's, ontbrekende texturen en lange downloads.
 
-## How the stream folder works
+## Hoe de map stream werkt
 
-- Every file inside a resource's `stream/` folder (subfolders included) is sent to clients and registered with the game. No manifest line is needed.
-- On FiveM for GTAV Enhanced, a `stream_enhanced/` folder is loaded **instead of** `stream/` when it exists. One resource can ship both to support Legacy and Enhanced.
-- Files are matched **by name**. Two resources streaming `police.yft` fight: the one started last wins. A file named like a game file replaces it.
-- Data files (`.meta`) are not streamed: declare them with `files` and `data_file` (see [Add vehicles](vehicles.md)).
+- Elk bestand in de map `stream/` van een resource (submappen inbegrepen) wordt naar clients gestuurd en bij de game geregistreerd. Er is geen regel in het manifest nodig.
+- In FiveM voor GTAV Enhanced wordt een map `stream_enhanced/` geladen **in plaats van** `stream/` als hij bestaat. Eén resource kan beide meeleveren om Legacy en Enhanced te ondersteunen.
+- Bestanden worden **op naam** gekoppeld. Twee resources die `police.yft` streamen, vechten: de laatst gestarte wint. Een bestand dat zo heet als een gamebestand vervangt dat.
+- Databestanden (`.meta`) worden niet gestreamd: declareer ze met `files` en `data_file` (zie [Voertuigen toevoegen](vehicles.md)).
 
-| Extension | Content |
+| Extensie | Inhoud |
 |---|---|
-| `.yft` | Fragment model (vehicles, breakable objects) |
-| `.ydr` | Drawable model (props) |
-| `.ydd` | Drawable dictionary (clothing, ped parts) |
-| `.ytd` | Texture dictionary |
-| `.ybn` | Collision |
-| `.ymap` / `.ytyp` | Map placement / archetypes |
-| `.ymt` | Ped variation data (clothing) |
-| `.ypt` | Particle effects |
+| `.yft` | Fragmentmodel (voertuigen, breekbare objecten) |
+| `.ydr` | Drawable-model (props) |
+| `.ydd` | Drawable-dictionary (kleding, pedonderdelen) |
+| `.ytd` | Textuurdictionary |
+| `.ybn` | Botsing |
+| `.ymap` / `.ytyp` | Kaartplaatsing / archetypes |
+| `.ymt` | Ped-variatiegegevens (kleding) |
+| `.ypt` | Deeltjeseffecten |
 
-## 1. Watch the size warnings
+## 1. Let op de groottewaarschuwingen
 
-When a resource starts, the server console checks each streamed asset. Above a size it prints a warning such as:
+Als een resource start, controleert de serverconsole elk gestreamd asset. Boven een bepaalde grootte print hij een waarschuwing zoals:
 
 ```text
 Asset mypack/myvehicle.ytd uses 42.5 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
 ```
 
 {: .warning }
-**Let op:** Treat every warning as a bug. The community target is **under 16 MiB of physical memory per asset**; warnings grow louder above 32 and 48 MiB. Those thresholds come from community testing, not from an official Cfx table.
+**Let op:** Behandel elke waarschuwing als een bug. Het doel van de community is **minder dan 16 MiB fysiek geheugen per asset**; de waarschuwingen worden luider boven 32 en 48 MiB. Die drempels komen uit tests van de community, niet uit een officiële tabel van Cfx.
 
-## 2. Optimise textures
+## 2. Texturen optimaliseren
 
-Textures (`.ytd`) are almost always the problem: a single 4096×4096 texture weighs more than an entire well-made car.
+Texturen (`.ytd`) zijn bijna altijd het probleem: één enkele textuur van 4096×4096 weegt meer dan een hele goed gemaakte auto.
 
-1. Open the `.ytd` in a texture editor ([Asset tools](asset-tools.md): CodeWalker or OpenIV) and export the textures.
-2. Downscale the big ones: 4096 → 2048 or 1024 is invisible in game for most surfaces. Keep sizes as powers of two (512, 1024, 2048).
-3. Save in compressed DXT formats: DXT1 (BC1) without transparency, DXT5 (BC3) with transparency. Uncompressed formats (A8R8G8B8) are four to eight times bigger.
-4. Generate mipmaps, or the texture flickers at a distance and costs more memory.
-5. Re-import into the `.ytd` and check the console again.
+1. Open de `.ytd` in een textuureditor ([Assettools](asset-tools.md): CodeWalker of OpenIV) en exporteer de texturen.
+2. Verklein de grote: 4096 → 2048 of 1024 is voor de meeste oppervlakken in de game onzichtbaar. Houd de afmetingen machten van twee (512, 1024, 2048).
+3. Sla op in gecomprimeerde DXT-formaten: DXT1 (BC1) zonder transparantie, DXT5 (BC3) met transparantie. Ongecomprimeerde formaten (A8R8G8B8) zijn vier tot acht keer groter.
+4. Genereer mipmaps, anders flikkert de textuur op afstand en kost hij meer geheugen.
+5. Importeer opnieuw in de `.ytd` en controleer de console opnieuw.
 
 {: .tip }
-**Tip:** Fix the source pack once rather than every server: if you sell or share assets, ship them already under 16 MiB.
+**Tip:** Repareer het bronpack één keer in plaats van op elke server: als je assets verkoopt of deelt, lever ze dan al onder 16 MiB.
 
-## 3. Keep downloads reasonable
+## 3. Downloads redelijk houden
 
-- Every player downloads everything you stream when they first join, and again after each change. Remove what you do not use.
-- Group many small files in a few resources rather than hundreds of tiny ones.
-- Players with little memory can lower `str_maxVehicleTextureRes` (client console, default `1024`) to limit vehicle textures, at the cost of quality.
+- Elke speler downloadt alles wat je streamt als hij voor het eerst joint, en opnieuw na elke wijziging. Verwijder wat je niet gebruikt.
+- Groepeer veel kleine bestanden in een paar resources in plaats van honderden minuscule.
+- Spelers met weinig geheugen kunnen `str_maxVehicleTextureRes` verlagen (clientconsole, standaard `1024`) om voertuigtexturen te beperken, ten koste van de kwaliteit.
 
-## 4. Legacy and Enhanced
+## 4. Legacy en Enhanced
 
-Assets made for GTA V Legacy (Gen8) must be converted for FiveM for GTAV Enhanced (Gen9). Cfx's **Alchemist** (Windows 11, from the [Cfx Portal](https://portal.cfx.re/)) converts a folder of Legacy assets and can also clean up ("refine") Legacy assets made with old tools. Put the converted files in `stream_enhanced/`.
+Assets die voor GTA V Legacy (Gen8) zijn gemaakt, moeten worden geconverteerd voor FiveM voor GTAV Enhanced (Gen9). **Alchemist** van Cfx (Windows 11, via het [Cfx Portal](https://portal.cfx.re/)) converteert een map met Legacy-assets en kan ook Legacy-assets opschonen ("refine") die met oude tools zijn gemaakt. Zet de geconverteerde bestanden in `stream_enhanced/`.
 
-## Troubleshooting
+## Problemen oplossen
 
-| Problem | Fix |
+| Probleem | Oplossing |
 |---|---|
-| Car or prop invisible, or low detail only | Oversized asset: shrink its textures. |
-| Textures pop in and out while driving | Too much streamed memory around the player: optimise the biggest `.ytd` files first. |
-| Two different models show for the same name | Two resources stream a file with the same name: rename or remove one. |
-| Changes not visible | `refresh`, restart the resource, and reconnect (clients cache streamed files). |
-| Asset works on Legacy, not on Enhanced | Not converted: run it through Alchemist and use `stream_enhanced/`. |
+| Auto of prop onzichtbaar, of alleen laag detail | Te groot asset: verklein zijn texturen. |
+| Texturen verschijnen en verdwijnen tijdens het rijden | Te veel gestreamd geheugen rond de speler: optimaliseer eerst de grootste `.ytd`-bestanden. |
+| Twee verschillende modellen voor dezelfde naam | Twee resources streamen een bestand met dezelfde naam: hernoem of verwijder er één. |
+| Wijzigingen niet zichtbaar | `refresh`, herstart de resource en verbind opnieuw (clients cachen gestreamde bestanden). |
+| Asset werkt op Legacy, niet op Enhanced | Niet geconverteerd: haal het door Alchemist en gebruik `stream_enhanced/`. |
 
-## Next steps
+## Volgende stappen
 
-- [Asset tools](asset-tools.md).
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
+- [Assettools](asset-tools.md).
 
 <small>Bronnen: [Cfx: introduction to resources](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/), [Cfx: what's changed in FiveM for GTAV Enhanced (stream_enhanced)](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [Cfx: client console commands (str_maxVehicleTextureRes)](https://docs.fivem.net/docs/client-manual/console-commands/), [Cfx forum: optimize texture size, fixing oversized assets](https://forum.cfx.re/t/how-to-optimize-texture-size-fixing-oversized-assets-bring-any-texture-dictionary-under-16-mb-physical-memory/1764640), [Cfx: Alchemist](https://docs.fivem.net/docs/alchemist/). Geraadpleegd op 2026-12-13.</small>

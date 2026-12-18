@@ -5,23 +5,23 @@ grand_parent: "Fraktioner"
 nav_order: 27
 nav_exclude: true
 permalink: "/da/gta-v/groups/ems.html"
-description: "Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own…"
+description: "Paramedicinere er fodgængere, der rykker ud til tilskadekomne i en Ambulance, som i alle spil i serien. Peden hedder Paramedic og har sin egen…"
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/factions.html"
+nav_url: "/da/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Paramedics (EMS)
 
-Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own relationship group, MEDIC.
+Paramedicinere er fodgængere, der rykker ud til tilskadekomne i en Ambulance, som i alle spil i serien. Peden hedder Paramedic og har sin egen relationsgruppe, MEDIC.
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Emergency medical service</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Akutmedicinsk tjeneste</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Relationsgruppe</dt><dd><span class="vval"><code>MEDIC</code></span></dd></div>
-<div><dt>Erhverv</dt><dd><span class="vval"><a href="jobs/ems.html">Paramedic and doctor</a></span></dd></div>
+<div><dt>Erhverv</dt><dd><span class="vval"><a href="jobs/ems.html">Paramediciner og læge</a></span></dd></div>
 </dl>
 
 Relationsgruppen er det navn, spildataene giver denne gruppes peds: den bestemmer, hvordan de behandler andre peds.
@@ -52,8 +52,6 @@ Relationsgruppen er det navn, spildataene giver denne gruppes peds: den bestemme
 
 - <a href="https://gta.fandom.com/wiki/Paramedics" target="_blank" rel="noopener">GTA Wiki: Paramedics</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Køretøjslister aflæst 2026-12-17 fra teksterne på GTA Wikis køretøjssider og wikikategorierne Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News og Vehicles requested via SecuroServ. Officiel = gruppens bemaling, mærkning eller køretøj. Set med = brugt sammen med gruppen i en mission eller på gaden.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

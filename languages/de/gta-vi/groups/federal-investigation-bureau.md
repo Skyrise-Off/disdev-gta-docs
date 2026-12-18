@@ -4,7 +4,7 @@ parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/federal-investigation-bureau.html"
-description: "Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing…"
+description: "Bundesbehörde; in diesem Spiel schlecht finanziert, beschlagnahmt sie zusammen mit dem VCPD illegale Websites und verkauft darauf Werbeflächen. Verbündete:…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/de/gta-vi/groups/factions.html"
 
 # Federal Investigation Bureau (FIB)
 
-Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing (mentioned).
+Bundesbehörde; in diesem Spiel schlecht finanziert, beschlagnahmt sie zusammen mit dem VCPD illegale Websites und verkauft darauf Werbeflächen. Verbündete: VCPD. Zu sehen in: Gone Fishing (erwähnt).
 
 <dl class="dd-facts">
-<div><dt>Art der Quelle</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>Art der Quelle</dt><dd><span class="vval">Bundesbehörde</span></dd></div>
 <div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div>
-<div><dt>Ort</dt><dd><span class="vval">federal (series-wide: Liberty City, Los Santos)</span></dd></div>
+<div><dt>Ort</dt><dd><span class="vval">bundesweit (serienweit: Liberty City, Los Santos)</span></dd></div>
 </dl>
 
 ## Quellen
@@ -27,5 +27,3 @@ Federal agency; in this game poorly funded, it seizes illegal websites with the 
 - <a href="https://gta.wiki/w/Federal_Investigation_Bureau" target="_blank" rel="noopener">GTA Wiki: Federal Investigation Bureau</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

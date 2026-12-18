@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/electronics.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Kakagawa-GTASAde-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Electronics brand</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Elektronikmärke</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA San Andreas, GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -38,9 +38,7 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 ## Produkter
 
-- Products
+- Produkter
 
 
 <small>Källor: GTA Wiki ([Kakagawa](https://gta.fandom.com/wiki/Kakagawa)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel I</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Clinton Residence, Strawberry, Los Santos</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Not a Scratch**: Lamar's van kept almost intact.
-- **Homedog**: Chop's view used for 10 s.
-- **Advanced Reflexes**: Franklin's special ability on for 7 s.
+- **Not a Scratch**: Lamars bestelwagen bijna ongeschonden gehouden.
+- **Homedog**: Chops zicht 10 s lang gebruikt.
+- **Advanced Reflexes**: Franklins speciale vaardigheid 7 s lang aan.
 
 
 <small>Bronnen: GTA Wiki ([Chop (mission)](https://gta.fandom.com/wiki/Chop_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

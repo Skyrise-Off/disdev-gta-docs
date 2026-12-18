@@ -35,10 +35,8 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljemål
 
-- **Silent Snapper**: Photo of the princess taken unseen.
-- **Royal Drag**: Photo of the princess as she buys the drugs.
+- **Silent Snapper**: Foto af prinsessen taget uset.
+- **Royal Drag**: Foto af prinsessen, mens hun køber stofferne.
 
 
 <small>Kilder: GTA Wiki ([Paparazzo - The Highness](https://gta.fandom.com/wiki/Paparazzo_-_The_Highness)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -35,10 +35,8 @@ nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Quick Dip**: Jump into the pool while following Beverly.
-- **Money Shot**: Full face recognition reached in the chase.
+- **Quick Dip**: Tuffati in piscina mentre segui Beverly.
+- **Money Shot**: Riconoscimento facciale completo raggiunto durante l'inseguimento.
 
 
 <small>Fonti: GTA Wiki ([Paparazzo - The Sex Tape](https://gta.fandom.com/wiki/Paparazzo_-_The_Sex_Tape)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

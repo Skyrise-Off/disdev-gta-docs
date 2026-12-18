@@ -4,7 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/de/fivem/frameworks/qbcore.html"
-description: "A roleplay framework built around qb-core and a set of qb-* resources (inventory, garages, banking, phone…). Players are characters identified by a…"
+description: "Ein Roleplay-Framework rund um qb-core und eine Reihe von qb-*-Resources (Inventar, Garagen, Banking, Handy…). Spieler sind Charaktere, die über eine…"
 lang: "de"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # QBCore
 
-A roleplay framework built around `qb-core` and a set of `qb-*` resources (inventory, garages, banking, phone…). Players are characters identified by a `citizenid`; jobs and gangs share the same structure.
+Ein Roleplay-Framework rund um `qb-core` und eine Reihe von `qb-*`-Resources (Inventar, Garagen, Banking, Handy…). Spieler sind Charaktere, die über eine `citizenid` identifiziert werden; Jobs und Gangs teilen dieselbe Struktur.
 
 <dl class="dd-facts">
 <div><dt>Lizenz</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A roleplay framework built around `qb-core` and a set of `qb-*` resources (inven
 
 ## Installation
 
-Simplest path: the QBCore recipe of txAdmin (`qbcore-fivem/txAdminRecipe`, OneSync on). It imports the SQL (`players`, `player_vehicles`, `bans`…) and starts `qb-core` before the `[qb]` folder.
+Einfachster Weg: das QBCore-Recipe von txAdmin (`qbcore-fivem/txAdminRecipe`, OneSync an). Es importiert das SQL (`players`, `player_vehicles`, `bans`…) und startet `qb-core` vor dem Ordner `[qb]`.
 
 ```cfg
 ensure oxmysql
@@ -50,8 +50,8 @@ ensure [qb]
 | Server-Callback | <code>QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)</code><button type="button" class="vcopy" data-copy="QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)" data-done="Kopiert" aria-label="Kopieren QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Vom Client aufrufen | <code>QBCore.Functions.TriggerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="QBCore.Functions.TriggerCallback('res:name', function(result) end)" data-done="Kopiert" aria-label="Kopieren QBCore.Functions.TriggerCallback('res:name', function(result) end)" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Spielerdaten (Client) | <code>QBCore.Functions.GetPlayerData()</code><button type="button" class="vcopy" data-copy="QBCore.Functions.GetPlayerData()" data-done="Kopiert" aria-label="Kopieren QBCore.Functions.GetPlayerData()" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Geldkonten | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) |
-| Datenbanktabellen | `players` (key `citizenid`), `player_vehicles`, `bans`, `playerskins`, `inventories`… |
+| Geldkonten | `cash`, `bank`, `crypto` (Schwarzgeld ist das Item `markedbills`) |
+| Datenbanktabellen | `players` (Schlüssel `citizenid`), `player_vehicles`, `bans`, `playerskins`, `inventories`… |
 
 ## Events
 
@@ -68,9 +68,7 @@ ensure [qb]
 
 ## Hinweise
 
-- Every server function of `QBCore.Functions` is also an export: `exports['qb-core']:GetPlayer(source)`.
-- `QBCore:Server:OnPlayerLoaded` is a net event sent by the client: listen to `QBCore:Server:PlayerLoaded` on the server.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>
+- Jede Serverfunktion von `QBCore.Functions` ist auch ein Export: `exports['qb-core']:GetPlayer(source)`.
+- `QBCore:Server:OnPlayerLoaded` ist ein vom Client gesendetes Net-Event: Höre auf dem Server auf `QBCore:Server:PlayerLoaded`.
 
 <small>Versionen: letzte Veröffentlichung oder Manifest-Version, gesehen am 2026-12-13. Quellen: <a href="https://docs.qbcore.org/" rel="noopener">Dokumentation</a>, <a href="https://github.com/qbcore-fivem/qb-core" rel="noopener">GitHub</a>.</small>

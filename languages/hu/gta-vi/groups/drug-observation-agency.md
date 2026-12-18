@@ -4,7 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/drug-observation-agency.html"
-description: "Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA."
+description: "Szövetségi drogellenes hivatal, amelyet csak a hamis DOA-ügynökökre figyelmeztető turistafigyelmeztetés és plakátok révén látni; egy híradós tévesen…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 # Drug Observation Agency (DOA)
 
-Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA.
+Szövetségi drogellenes hivatal, amelyet csak a hamis DOA-ügynökökre figyelmeztető turistafigyelmeztetés és plakátok révén látni; egy híradós tévesen LTF-ügynököket nevez DOA-nak.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Szövetségi hivatal</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
-<div><dt>Hely</dt><dd><span class="vval">federal</span></dd></div>
+<div><dt>Hely</dt><dd><span class="vval">szövetségi</span></dd></div>
 </dl>
 
 ## Források
@@ -27,5 +27,3 @@ Federal anti-drug agency seen only through a tourist warning about fake DOA agen
 - <a href="https://gta.wiki/w/Drug_Observation_Agency" target="_blank" rel="noopener">GTA Wiki: Drug Observation Agency</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

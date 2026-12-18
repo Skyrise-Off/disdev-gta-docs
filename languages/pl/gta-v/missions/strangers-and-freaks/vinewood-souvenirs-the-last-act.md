@@ -27,7 +27,7 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Miejsce</dt><dd><span class="vval">Power Street, Strawberry, Los Santos, Palmer-Taylor Power Station, RON Alternates Wind Farm, Senora Way, Los Santos County</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli</a></span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Nagroda</dt><dd><span class="vval">$3,000 (If he is released immediately), $10,000 (If he is released close to the train tracks)</span></dd></div>
+<div><dt>Nagroda</dt><dd><span class="vval">$3,000 (jeśli zostanie od razu uwolniony), $10,000 (jeśli zostanie uwolniony blisko torów kolejowych)</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval">skrypty tej postaci: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
 </dl>
@@ -35,10 +35,8 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 ## Cele złotego medalu
 
-- **Skin of your Teeth**: Jump out of the car right before the train hits.
-- **Locomotivation**: Al Di Napoli killed with the train.
+- **Skin of your Teeth**: Wyskocz z auta tuż przed uderzeniem pociągu.
+- **Locomotivation**: Al Di Napoli zabity pociągiem.
 
 
 <small>Źródła: GTA Wiki ([Vinewood Souvenirs - The Last Act](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_The_Last_Act)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

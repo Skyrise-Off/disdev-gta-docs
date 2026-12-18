@@ -16,12 +16,12 @@ nav_url: "/cs/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: podrobnosti příběhu. Kliknutím zobrazíte.</summary>
 
-Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes and Police Riots at four stars. Livery: green and white; SWAT Montagne dark blue and gold. Allies: VCPD (in one chase). Seen in: Discharge Time.
+Šerif Leonard County, zelenobílý. SWAT zasahuje se Police Montagnes a Police Riots při čtyřech hvězdách. Polepy: zelená a bílá; SWAT Montagne tmavě modrá a zlatá. Spojenci: VCPD (v jedné honičce). Vyskytuje se v: Discharge Time.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Druh zdroje</dt><dd><span class="vval">County sheriff</span></dd></div>
+<div><dt>Druh zdroje</dt><dd><span class="vval">Okresní šerif</span></dd></div>
 <div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Leonard County</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes a
 - <a href="https://gta.wiki/w/Leonard_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Leonard County Sheriff's Office</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

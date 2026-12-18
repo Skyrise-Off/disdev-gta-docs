@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/brands/lab-equipment.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Queefstat-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Oscilloscope manufacturer</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Producător de osciloscoape</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Queefstat](https://gta.fandom.com/wiki/Queefstat)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

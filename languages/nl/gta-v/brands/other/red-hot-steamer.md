@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/brands/other.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:SexShop-GTAIV-Texture-DVD-Steamer.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Adult Entertainment DVD, Adult Entertainment Magazine</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Dvd's voor volwassenenentertainment, tijdschrift voor volwassenenentertainment</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Red Hot Steamer](https://gta.fandom.com/wiki/Red_Hot_Steamer)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

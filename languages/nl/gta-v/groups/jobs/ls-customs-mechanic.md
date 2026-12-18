@@ -1,21 +1,21 @@
 ---
-title: "Los Santos Customs mechanic"
+title: "Monteur van Los Santos Customs"
 parent: "Banen in de verhaalmodus"
 grand_parent: "Beroepen"
 nav_order: 3
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/ls-customs-mechanic.html"
-description: "A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two…"
+description: "In elk filiaal van Los Santos Customs werkt een monteur, behalve in het filiaal bij de luchthaven, dat door Hao wordt gerund, en ook bij Beeker's Garage. De…"
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Los Santos Customs mechanic
+# Monteur van Los Santos Customs
 
-A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two mechanic peds, one of them named LS Customs.
+In elk filiaal van Los Santos Customs werkt een monteur, behalve in het filiaal bij de luchthaven, dat door Hao wordt gerund, en ook bij Beeker's Garage. De game heeft twee monteur-peds, waarvan één LS Customs heet.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Verhaalmodus</span></dd></div>
@@ -32,12 +32,10 @@ A mechanic works in every Los Santos Customs branch except the one near the airp
 
 ## Gerelateerde pagina’s
 
-- <a href="mechanic.html">Mechanic</a> (Roleplay-idee)
+- <a href="mechanic.html">Monteur</a> (Roleplay-idee)
 
 ## Bronnen
 
 - <a href="https://gta.fandom.com/wiki/Los_Santos_Customs_Mechanic" target="_blank" rel="noopener">GTA Wiki: Los Santos Customs Mechanic</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

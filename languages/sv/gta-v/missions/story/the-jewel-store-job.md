@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del I</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Darnell Bros., La Mesa, Vangelico, Rockford Hills, Los Santos River, La Mesa</span></dd></div>
@@ -37,15 +37,13 @@ Det här uppdraget är en kupp: [The Jewel Store Job](../../heists/the-jewel-sto
 
 ## Guldmedaljmål
 
-- **Quick Grab**: Jewels grabbed in under 50 s.
-- **Protégé Protected**: Keep Franklin safe in the LS River chase.
-- **Clean Sweep**: All 20 display cases emptied.
+- **Quick Grab**: Juvelerna tagna på under 50 s.
+- **Protégé Protected**: Håll Franklin säker under jakten vid LS River.
+- **Clean Sweep**: Alla 20 monterar tömda.
 
 ## Upplåst innehåll
 
-- Ammu-Nation: Carbine Rifle and Tear Gas
+- Ammu-Nation: Carbine Rifle och Tear Gas
 - Ammu-Nation: Special Carbine
 
 <small>Källor: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

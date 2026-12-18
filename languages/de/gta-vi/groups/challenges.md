@@ -1,10 +1,10 @@
 ---
-title: "Challenges"
+title: "Herausforderungen"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/challenges.html"
-description: "80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+description: "80 optionale Ziele in acht Kategorien: Kampf, Kriminalität, Erkundung, Fitness, Einkaufen, Sport, Überleben, Fahrzeug."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"
@@ -12,14 +12,14 @@ nav_url: "/de/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Challenges
+# Herausforderungen
 
-80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle.
+80 optionale Ziele in acht Kategorien: Kampf, Kriminalität, Erkundung, Fitness, Einkaufen, Sport, Überleben, Fahrzeug.
 
 <dl class="dd-facts">
-<div><dt>Art der Quelle</dt><dd><span class="vval">Activity meta</span></dd></div>
+<div><dt>Art der Quelle</dt><dd><span class="vval">Aktivität (Meta)</span></dd></div>
 <div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div>
-<div><dt>Ort</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Ort</dt><dd><span class="vval">landesweit</span></dd></div>
 </dl>
 
 ## Quellen
@@ -27,5 +27,3 @@ nav_url: "/de/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Challenges_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki: Challenges in GTA VI</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

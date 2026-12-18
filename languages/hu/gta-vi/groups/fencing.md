@@ -1,10 +1,10 @@
 ---
-title: "Fences (selling stolen goods and cars)"
+title: "Orgazdák (lopott áru és autók értékesítése)"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/fencing.html"
-description: "Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery, marked bills), Moses Watkins (Watkins Auto Parts: cars without trackers),…"
+description: "Karakterek, akik lopott árut vagy autókat vásárolnak: Yasmani Cabrera (Tropik Haze: ékszerek, megjelölt bankjegyek), Moses Watkins (Watkins Auto Parts:…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/hu/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Fences (selling stolen goods and cars)
+# Orgazdák (lopott áru és autók értékesítése)
 
-Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery, marked bills), Moses Watkins (Watkins Auto Parts: cars without trackers), Randy Kozlov (Leonida Auto World: cars), Tyrone Russo and Dunk Porter. Seen in: Boobie Time, Moses, Car Service, Randy's Wish List.
+Karakterek, akik lopott árut vagy autókat vásárolnak: Yasmani Cabrera (Tropik Haze: ékszerek, megjelölt bankjegyek), Moses Watkins (Watkins Auto Parts: nyomkövető nélküli autók), Randy Kozlov (Leonida Auto World: autók), Tyrone Russo és Dunk Porter. Szerepel: Boobie Time, Moses, Car Service, Randy's Wish List.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Job crime</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Bűnözői munka</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
 <div><dt>Hely</dt><dd><span class="vval">Little Cuba, Port Gellhorn, Balsero</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval"><a href="../characters.html">Yasmani Cabrera, Moses Watkins, Randy Kozlov, Tyrone Russo, Dunk Porter</a></span></dd></div>
@@ -30,5 +30,3 @@ Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery
 - <a href="https://gta.wiki/w/Leonida_Auto_World" target="_blank" rel="noopener">GTA Wiki: Leonida Auto World</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -19,12 +19,12 @@ nav_url: "/sv/gta-v/brands/vehicle-parts.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:ExhaustSystemsCo-HeavyFlow-King-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Exhaust system manufacturer</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Tillverkare av avgassystem</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Unknown</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Okänd</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>ExhaustSystemsCo-HeavyFlow-King-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Heavy Flow Exhaust Systems Co.](https://gta.fandom.com/wiki/Heavy_Flow_Exhaust_Systems_Co.)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Garbage collector"
+title: "Vuilnisman"
 parent: "Vervoer en bezorging"
 grand_parent: "Roleplay-banen"
 nav_order: 22
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/garbage.html"
-description: "Collecting the bins of the city with a garbage truck."
+description: "De afvalbakken van de stad legen met een vuilniswagen."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Garbage collector
+# Vuilnisman
 
-Collecting the bins of the city with a garbage truck.
+De afvalbakken van de stad legen met een vuilniswagen.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-idee</span></dd></div>
@@ -47,14 +47,12 @@ Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banenn
 
 ## Ideeën voor activiteiten
 
-- Collection rounds
-- Recycling points
-- Teamwork with a partner
+- Ophaalrondes
+- Recyclingpunten
+- Samenwerken met een partner
 
 ## Bronnen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs en activiteiten die de game toont; frameworks = standaardjobs en -gangs uit de openbare code (commit en datum vermeld); ideas = roleplay-jobideeën van DisDev, geen feiten uit de game.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

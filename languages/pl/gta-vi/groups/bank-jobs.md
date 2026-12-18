@@ -1,10 +1,10 @@
 ---
-title: "Bank jobs"
+title: "Napady na banki"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/bank-jobs.html"
-description: "22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery…"
+description: "22 banki: 14 małych oddziałów z kasjerami (łup to szuflada z gotówką i sejf) i 8 dużych ze skarbcami, które otwierają się tylko po dostawie furgonetki…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/pl/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bank jobs
+# Napady na banki
 
-22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery gives a four-star wanted level. Allies: Yasmani Cabrera (sells van-route tips). Seen in: Credit Check unlocks small banks, That's Where the Money Is unlocks vaults.
+22 banki: 14 małych oddziałów z kasjerami (łup to szuflada z gotówką i sejf) i 8 dużych ze skarbcami, które otwierają się tylko po dostawie furgonetki ochrony. Napad na skarbiec daje cztery gwiazdki poszukiwania. Sojusznicy: Yasmani Cabrera (sprzedaje informacje o trasach furgonetek). Występuje w: Credit Check odblokowuje małe banki, That's Where the Money Is odblokowuje skarbce.
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Zajęcie przestępcze</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Vice City, Vice Beach, Ambrosia</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ nav_url: "/pl/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Bank_Jobs" target="_blank" rel="noopener">GTA Wiki: Bank Jobs</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

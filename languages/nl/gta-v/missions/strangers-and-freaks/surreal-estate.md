@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Out of the Frying Pan**: No police attention.
-- **Pyromaniac**: Petrol trail poured in one clean go.
+- **Out of the Frying Pan**: Geen aandacht van de politie.
+- **Pyromaniac**: Benzinespoor in één keer netjes gegoten.
 
 
 <small>Bronnen: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

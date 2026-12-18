@@ -26,7 +26,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "7"
 permalink: "/tr/gta-vi/missions.html"
-description: "The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come…"
+description: "GTA VI'nın 91 ana görevi: bir prolog ve beş bölüm. Adlar, bölümler ve sayılar üç kaynakta da tutarlıdır; görevi verenler, yerler ve özetler çoğunlukla tek…"
 lang: "tr"
 generated: true
 ---
@@ -35,10 +35,8 @@ generated: true
 
 # Görevler
 
-The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come mostly from one detailed guide, so their confidence is lower. Summaries are our own words and are folded because they reveal the story.
+GTA VI'nın 91 ana görevi: bir prolog ve beş bölüm. Adlar, bölümler ve sayılar üç kaynakta da tutarlıdır; görevi verenler, yerler ve özetler çoğunlukla tek bir ayrıntılı rehberden geldiği için güven düzeyleri daha düşüktür. Özetler bize aittir ve hikâyeyi açığa çıkardıkları için katlanmıştır.
 
 {% include cards.html items=page.cards %}
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

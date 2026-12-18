@@ -1,21 +1,21 @@
 ---
-title: "Taxi driver"
+title: "Chauffeur de taxi"
 parent: "Transport et livraison"
 grand_parent: "Métiers roleplay"
 nav_order: 18
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/taxi.html"
-description: "Drivers who carry players across the city for a fare."
+description: "Chauffeurs qui transportent les joueurs à travers la ville contre une course payée."
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi driver
+# Chauffeur de taxi
 
-Drivers who carry players across the city for a fare.
+Chauffeurs qui transportent les joueurs à travers la ville contre une course payée.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">Idée de roleplay</span></dd></div>
@@ -42,19 +42,17 @@ Cette page est une idée de roleplay, pas quelque chose que le jeu montre : seul
 
 ## Idées d’activités
 
-- Fares from the street or the radio
-- Airport runs
-- Night shifts
+- Courses dans la rue ou à la radio
+- Trajets vers l'aéroport
+- Services de nuit
 
 ## Pages liées
 
-- <a href="taxi-jobs.html">Taxi jobs</a> (Mode histoire)
-- <a href="taxi-work.html">Taxi Work</a> (GTA Online)
+- <a href="taxi-jobs.html">Missions de taxi</a> (Mode histoire)
+- <a href="taxi-work.html">Travail en taxi</a> (GTA Online)
 
 ## Sources
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = métiers et activités présentés par le jeu ; frameworks = métiers et gangs par défaut lus dans le code public (commit et date indiqués) ; ideas = idées de métiers roleplay de DisDev, pas des faits du jeu.
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

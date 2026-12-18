@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/cosmetics.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:L'Odorat-GTAVee-3671WhispymoundDrive.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Cosmetics brand</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Kosmetikmärke</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([L'Odorat](https://gta.fandom.com/wiki/L'Odorat)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

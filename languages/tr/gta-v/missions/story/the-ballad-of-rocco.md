@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm III</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Richards Majestic Productions, Backlot City</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Time**: Under 03:00 in total.
+- **Time**: Toplamda 03:00'ün altında.
 
 
 <small>Kaynaklar: GTA Wiki ([The Ballad of Rocco](https://gta.fandom.com/wiki/The_Ballad_of_Rocco)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

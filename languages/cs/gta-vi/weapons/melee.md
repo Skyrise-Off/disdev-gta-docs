@@ -16,11 +16,11 @@ generated: true
 
 | Zbraň | Kde ji získat | Spolehlivost |
 |---|---|---|
-| **Baseball Bat** | K nalezení ve světě <small>(beachfront deck, Key Lento)</small> | Jeden zdroj |
+| **Baseball Bat** | K nalezení ve světě <small>(terasa na pláži, Key Lento)</small> | Jeden zdroj |
 | **Brass Knuckles** | Ammu-Nation | Jeden zdroj |
-| **Hammer** | K nalezení ve světě <small>(tool storage areas)</small> | Jeden zdroj |
-| **Golf Club** | K nalezení ve světě <small>(under a porch, Key Lento)</small> | Jeden zdroj |
-| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Jeden zdroj |
+| **Hammer** | K nalezení ve světě <small>(sklady nářadí)</small> | Jeden zdroj |
+| **Golf Club** | K nalezení ve světě <small>(pod verandou, Key Lento)</small> | Jeden zdroj |
+| **Knife** | Ammu-Nation <small>(typy se liší) nebo průzkum</small> | Jeden zdroj |
 | **Heavy-Duty Blade** | Zdroj to neuvádí | Jeden zdroj |
 | **Wrench** | K nalezení ve světě <small>(Key Lento)</small> | Jeden zdroj |
 | **Pool Cue** | Zdroj to neuvádí | Jeden zdroj |
@@ -32,5 +32,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

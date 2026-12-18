@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea II</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Floyd's Apartment, Vespucci Beach, Pier 400, Port of Los Santos, Los Santos Naval Port, Elysian Island</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Mission Time**: Under 20:00 in total.
-- **Employee of the Month**: No container damaged.
-- **Perfect Surveillance**: The 3 requested photos of the boat taken.
-- **An Honest Day's Work**: No trouble caused at the docks.
+- **Mission Time**: Sub 20:00 în total.
+- **Employee of the Month**: Niciun container avariat.
+- **Perfect Surveillance**: Cele 3 fotografii cerute ale bărcii realizate.
+- **An Honest Day's Work**: Nicio problemă provocată în docuri.
 
 
 <small>Surse: GTA Wiki ([Scouting the Port](https://gta.fandom.com/wiki/Scouting_the_Port)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

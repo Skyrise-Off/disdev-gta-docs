@@ -1,21 +1,21 @@
 ---
-title: "Firefighter"
+title: "Hasič"
 parent: "Veřejné služby"
 grand_parent: "Roleplayová povolání"
 nav_order: 16
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/fire.html"
-description: "The fire department. The base QBCore and Qbox job lists have no fire job: servers add it themselves."
+description: "Hasičský sbor. Základní seznamy prací QBCore a Qbox hasiče nemají: servery si ho přidávají samy."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Firefighter
+# Hasič
 
-The fire department. The base QBCore and Qbox job lists have no fire job: servers add it themselves.
+Hasičský sbor. Základní seznamy prací QBCore a Qbox hasiče nemají: servery si ho přidávají samy.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -51,14 +51,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Fire calls
-- Vehicle rescue
-- Fire safety checks in businesses
+- Výjezdy k požárům
+- Záchrana z vozidel
+- Kontroly požární bezpečnosti v podnicích
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

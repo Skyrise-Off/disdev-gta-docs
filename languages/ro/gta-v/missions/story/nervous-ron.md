@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Blaine County, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Blaine County, Partea I</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Sandy Shores Airfield, McKenzie Field Hangar</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Headshots**: 5 headshot kills.
-- **Time**: Under 12:30 in total.
-- **Nervous Twitch**: Beat Ron in the race.
-- **6 Bridges, 1 Plane**: Pass under 6 bridges on the flight path.
-- **Death on a Wing**: Every biker shot from the plane wing.
+- **Headshots**: 5 eliminări cu lovituri în cap.
+- **Time**: Sub 12:30 în total.
+- **Nervous Twitch**: Îl învingi pe Ron în cursă.
+- **6 Bridges, 1 Plane**: Treci pe sub 6 poduri pe traseul de zbor.
+- **Death on a Wing**: Fiecare motociclist doborât de pe aripa avionului.
 
 
 <small>Surse: GTA Wiki ([Nervous Ron](https://gta.fandom.com/wiki/Nervous_Ron)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

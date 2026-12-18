@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/clothing.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:SantoCapra-Logo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Fashion</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Mode</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">The Ballad of Gay Tony, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">Versace</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Santo Capra](https://gta.fandom.com/wiki/Santo_Capra)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

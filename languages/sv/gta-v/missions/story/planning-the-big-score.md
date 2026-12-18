@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del III</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
@@ -39,5 +39,3 @@ Wikin listar inga guldmedaljmål.
 
 
 <small>Källor: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

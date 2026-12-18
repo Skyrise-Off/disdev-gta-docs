@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The state patrol of the highways, on motorcycles and cruisers. Its officers are seen at fixed spots on the freeways, for example on the Senora Freeway."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

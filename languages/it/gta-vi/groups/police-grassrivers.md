@@ -1,10 +1,10 @@
 ---
-title: "Police chase in the Grassrivers"
+title: "Inseguimento della polizia a Grassrivers"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/police-grassrivers.html"
-description: "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the…"
+description: "Uno screenshot di Grassrivers mostra un elicottero e due auto della polizia che inseguono un pick-up in una palude con alligatori, con un hovercraft sullo…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"
@@ -12,9 +12,9 @@ nav_url: "/it/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police chase in the Grassrivers
+# Inseguimento della polizia a Grassrivers
 
-A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the background.
+Uno screenshot di Grassrivers mostra un elicottero e due auto della polizia che inseguono un pick-up in una palude con alligatori, con un hovercraft sullo sfondo.
 
 <dl class="dd-facts">
 <div><dt>Tipo di fonte</dt><dd><span class="vval">screenshot</span></dd></div>
@@ -27,5 +27,3 @@ A screenshot of the Grassrivers shows a helicopter and two police cars chasing a
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/grassrivers" target="_blank" rel="noopener">Rockstar: Grassrivers</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

@@ -35,10 +35,8 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 
 ## Goldmedaillen-Ziele
 
-- **Weed Killer**: Stealth takedown on the gardener.
-- **Pilferer**: Clothes taken unseen.
+- **Weed Killer**: Den Gärtner lautlos ausschalten.
+- **Pilferer**: Kleidung unbemerkt genommen.
 
 
 <small>Quellen: GTA Wiki ([Vinewood Souvenirs - Tyler](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Tyler)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

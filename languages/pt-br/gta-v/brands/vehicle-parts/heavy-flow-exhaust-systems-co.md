@@ -19,12 +19,12 @@ nav_url: "/pt-br/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ExhaustSystemsCo-HeavyFlow-King-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Exhaust system manufacturer</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Fabricante de sistemas de escapamento</span></dd></div>
 <div><dt>Jogos</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Código na bolsa</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Situação</dt><dd><span class="vval">Unknown</span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">Desconhecido</span></dd></div>
 <div><dt>Arquivo do logo</dt><dd><span class="vval"><code>ExhaustSystemsCo-HeavyFlow-King-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 <small>Fontes: GTA Wiki ([Heavy Flow Exhaust Systems Co.](https://gta.fandom.com/wiki/Heavy_Flow_Exhaust_Systems_Co.)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

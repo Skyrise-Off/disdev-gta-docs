@@ -1,21 +1,21 @@
 ---
-title: "Bail Office and bounties"
+title: "Kautionskontor og dusører"
 parent: "Job i GTA Online"
 grand_parent: "Erhverv"
 nav_order: 6
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/bail-enforcement.html"
-description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
+description: "Bottom Dollar Bounties: køb et Bail Office, overtag Maude Eccles' forretning og arbejd sammen med hendes datter Jenette. To bail enforcement-agenter kan…"
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bail Office and bounties
+# Kautionskontor og dusører
 
-Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.
+Bottom Dollar Bounties: køb et Bail Office, overtag Maude Eccles' forretning og arbejd sammen med hendes datter Jenette. To bail enforcement-agenter kan ansættes. Mål, der bringes ind i live, venter i kontorets arrestcelle.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -30,12 +30,10 @@ Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccle
 
 ## Relaterede sider
 
-- <a href="bounty-hunter.html">Bounty hunter</a> (Roleplay-idé)
+- <a href="bounty-hunter.html">Dusørjæger</a> (Roleplay-idé)
 
 ## Kilder
 
 - <a href="https://gta.fandom.com/wiki/Bail_Offices" target="_blank" rel="noopener">GTA Wiki: Bail Offices</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

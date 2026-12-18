@@ -16,9 +16,9 @@ generated: true
 
 | Silah | Nereden alınır | Güvenilirlik |
 |---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Üretici: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Tek kaynak |
-| **Shrewsbury SM-69**<br><small>Üretici: Shrewsbury</small> | Yalnızca genişletilmiş Ammu-Nation <small>or HUNT (after unlock)</small> | Tek kaynak |
-| **Shrewsbury SMS-01**<br><small>Üretici: Shrewsbury</small> | Bir etkinlik veya görev zincirinin ödülü <small>(ninth hunting quest)</small> | Tek kaynak |
+| **Fortune &amp; Son Laird 350**<br><small>Üretici: Fortune &amp; Son</small> | Ammu-Nation <small>(aynı zamanda av mağazaları)</small> | Tek kaynak |
+| **Shrewsbury SM-69**<br><small>Üretici: Shrewsbury</small> | Yalnızca genişletilmiş Ammu-Nation <small>veya HUNT (kilit açıldıktan sonra)</small> | Tek kaynak |
+| **Shrewsbury SMS-01**<br><small>Üretici: Shrewsbury</small> | Bir etkinlik veya görev zincirinin ödülü <small>(dokuzuncu av görevi)</small> | Tek kaynak |
 | **Fairview FF-SR**<br><small>Üretici: Fairview</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
 | **Fairview FF-50**<br><small>Üretici: Fairview</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
 
@@ -28,5 +28,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

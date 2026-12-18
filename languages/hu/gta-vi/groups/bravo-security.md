@@ -4,7 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/bravo-security.html"
-description: "Guards bank branches and moves cash across the state in white and blue armoured vans. Livery: white and blue."
+description: "Bankfiókokat őriz, és fehér-kék páncélozott furgonokkal szállít készpénzt az államban. Festés: fehér és kék."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 # Bravo Security
 
-Guards bank branches and moves cash across the state in white and blue armoured vans. Livery: white and blue.
+Bankfiókokat őriz, és fehér-kék páncélozott furgonokkal szállít készpénzt az államban. Festés: fehér és kék.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Private security</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Magánbiztonság</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
-<div><dt>Hely</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Hely</dt><dd><span class="vval">az egész államban</span></dd></div>
 </dl>
 
 ## Források
@@ -27,5 +27,3 @@ Guards bank branches and moves cash across the state in white and blue armoured 
 - <a href="https://gta.wiki/w/Bravo_Security" target="_blank" rel="noopener">GTA Wiki: Bravo Security</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

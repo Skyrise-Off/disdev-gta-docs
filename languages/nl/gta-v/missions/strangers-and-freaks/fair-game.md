@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Geen enkele eland merkt je op.
+- **Heart Hunter**: 3 elanden gedood met een schot in het hart.
 
 
 <small>Bronnen: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

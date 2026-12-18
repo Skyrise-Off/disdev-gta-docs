@@ -35,9 +35,7 @@ nav_url: "/hu/gta-v/missions/side-missions.html"
 
 ## Aranyérem-célok
 
-- **Hit and Run**: Target killed with the bus.
+- **Hit and Run**: A célpont megölve a busszal.
 
 
 <small>Források: GTA Wiki ([The Bus Assassination](https://gta.fandom.com/wiki/The_Bus_Assassination)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

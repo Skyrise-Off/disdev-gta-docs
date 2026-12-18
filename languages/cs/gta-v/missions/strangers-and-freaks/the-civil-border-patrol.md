@@ -27,7 +27,7 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Místo</dt><dd><span class="vval">Grand Senora Desert</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/an-american-welcome.html">An American Welcome</a></span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">$500</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">500 $</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>minute1</code>, <code>minute2</code>, <code>minute3</code>, <code>launcher_minute</code></span></dd></div>
 </dl>
@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Mariachi My Ride**: Stun the band, then take their Tornado.
-- **Stop the Music**: Band stopped in under 40 s.
+- **Mariachi My Ride**: Omráči kapelu, pak vezmi jejich Tornado.
+- **Stop the Music**: Kapela zastavena za méně než 40 s.
 
 
 <small>Zdroje: GTA Wiki ([The Civil Border Patrol](https://gta.fandom.com/wiki/The_Civil_Border_Patrol)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

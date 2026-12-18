@@ -35,9 +35,7 @@ nav_url: "/sv/gta-v/missions/side-missions.html"
 
 ## Guldmedaljmål
 
-- **Hit and Run**: Target killed with the bus.
+- **Hit and Run**: Målet dödat med bussen.
 
 
 <small>Källor: GTA Wiki ([The Bus Assassination](https://gta.fandom.com/wiki/The_Bus_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

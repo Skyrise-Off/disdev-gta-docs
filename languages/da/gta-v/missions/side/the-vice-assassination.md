@@ -35,9 +35,7 @@ nav_url: "/da/gta-v/missions/side-missions.html"
 
 ## Guldmedaljemål
 
-- **Clean Escape**: No police attention.
+- **Clean Escape**: Ingen opmærksomhed fra politiet.
 
 
 <small>Kilder: GTA Wiki ([The Vice Assassination](https://gta.fandom.com/wiki/The_Vice_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

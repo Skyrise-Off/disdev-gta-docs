@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Dive Bomber**: Land in water with the parachute closed.
-- **Sky Blazer**: 8 flips on the Blazer.
+- **Dive Bomber**: Szállj le a vízbe zárt ejtőernyővel.
+- **Sky Blazer**: 8 szaltó a Blazerrel.
 
 
 <small>Források: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Police officer"
+title: "Politibetjent"
 parent: "Offentlige tjenester"
 grand_parent: "Roleplay-job"
 nav_order: 12
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/police.html"
-description: "The city police of a roleplay server: patrol, traffic stops, investigations and arrests."
+description: "Byens politi på en roleplay-server: patrulje, trafikkontrol, efterforskning og anholdelser."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police officer
+# Politibetjent
 
-The city police of a roleplay server: patrol, traffic stops, investigations and arrests.
+Byens politi på en roleplay-server: patrulje, trafikkontrol, efterforskning og anholdelser.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -58,14 +58,12 @@ Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og gra
 
 ## Idéer til aktiviteter
 
-- Patrol shifts with a partner
-- Traffic stops and fines
-- Crime scenes and evidence
+- Patruljevagter med en makker
+- Trafikkontrol og bøder
+- Gerningssteder og beviser
 
 ## Kilder
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs og aktiviteter vist af spillet; frameworks = standardjobs og -bander læst i den offentlige kode (commit og dato angivet); ideas = DisDevs ideer til roleplay-jobs, ikke fakta fra spillet.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

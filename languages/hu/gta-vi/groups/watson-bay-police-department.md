@@ -4,7 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/watson-bay-police-department.html"
-description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
+description: "Watson Bay (1886-ban alapított) gyengén finanszírozott rendőrsége, amely egy épületen osztozik a városházával. Festés: fehér fekete és kék elemekkel."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 # Watson Bay Police Department (WBPD)
 
-Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue.
+Watson Bay (1886-ban alapított) gyengén finanszírozott rendőrsége, amely egy épületen osztozik a városházával. Festés: fehér fekete és kék elemekkel.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">City police</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Városi rendőrség</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
 <div><dt>Hely</dt><dd><span class="vval">Watson Bay, Mariana County</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Poorly funded police of Watson Bay (founded 1886) sharing a building with city h
 - <a href="https://gta.wiki/w/Watson_Bay_Police_Department" target="_blank" rel="noopener">GTA Wiki: Watson Bay Police Department</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

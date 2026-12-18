@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **What Goes Around...**: Stun Joe and Josef before killing them.
-- **No Migration**: Joe and Josef killed before they leave the farm.
+- **What Goes Around...**: Joe ve Josef'i öldürmeden önce sersemlet.
+- **No Migration**: Joe ve Josef çiftlikten ayrılmadan öldürüldü.
 
 
 <small>Kaynaklar: GTA Wiki ([Minute Man Blues](https://gta.fandom.com/wiki/Minute_Man_Blues)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

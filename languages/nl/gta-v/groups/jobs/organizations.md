@@ -1,21 +1,21 @@
 ---
-title: "Organizations (CEO and VIP)"
+title: "Organizations (CEO en VIP)"
 parent: "Banen in GTA Online"
 grand_parent: "Beroepen"
 nav_order: 7
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/organizations.html"
-description: "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store…"
+description: "Een CEO of VIP leidt een organisatie via het SecuroServ-netwerk: huur medewerkers en lijfwachten in, koop een kantoor, zoek auto's voor Vehicle Cargo en sla…"
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Organizations (CEO and VIP)
+# Organizations (CEO en VIP)
 
-A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.
+Een CEO of VIP leidt een organisatie via het SecuroServ-netwerk: huur medewerkers en lijfwachten in, koop een kantoor, zoek auto's voor Vehicle Cargo en sla Special Cargo op en verkoop het vanuit magazijnen. Vehicle Cargo-missies ontgrendelen de Special Vehicle Work-missies.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -48,12 +48,10 @@ A CEO or VIP runs an organization through the SecuroServ network: hire associate
 
 ## Gerelateerde pagina’s
 
-- <a href="security.html">Security guard and convoy driver</a> (Roleplay-idee)
+- <a href="security.html">Bewaker en konvooichauffeur</a> (Roleplay-idee)
 
 ## Bronnen
 
 - <a href="https://gta.fandom.com/wiki/Organizations" target="_blank" rel="noopener">GTA Wiki: Organizations</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

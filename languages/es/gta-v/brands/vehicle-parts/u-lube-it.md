@@ -19,7 +19,7 @@ nav_url: "/es/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ULubeIt-Products-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Vehicle products</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Productos para vehículos</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 ## Productos
 
-- Car care products
+- Productos de cuidado del coche
 
 
 <small>Fuentes: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

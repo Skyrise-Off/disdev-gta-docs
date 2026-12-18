@@ -35,10 +35,8 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Mariachi My Ride**: Stun the band, then take their Tornado.
-- **Stop the Music**: Band stopped in under 40 s.
+- **Mariachi My Ride**: Neutraliser le groupe, puis prendre leur Tornado.
+- **Stop the Music**: Groupe arrêté en moins de 40 s.
 
 
 <small>Sources: GTA Wiki ([The Civil Border Patrol](https://gta.fandom.com/wiki/The_Civil_Border_Patrol)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

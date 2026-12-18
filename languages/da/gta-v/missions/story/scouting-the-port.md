@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del II</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Floyd's Apartment, Vespucci Beach, Pier 400, Port of Los Santos, Los Santos Naval Port, Elysian Island</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Mission Time**: Under 20:00 in total.
-- **Employee of the Month**: No container damaged.
-- **Perfect Surveillance**: The 3 requested photos of the boat taken.
-- **An Honest Day's Work**: No trouble caused at the docks.
+- **Mission Time**: Under 20:00 i alt.
+- **Employee of the Month**: Ingen container beskadiget.
+- **Perfect Surveillance**: De 3 ønskede fotos af båden taget.
+- **An Honest Day's Work**: Ingen uro skabt på havnen.
 
 
 <small>Kilder: GTA Wiki ([Scouting the Port](https://gta.fandom.com/wiki/Scouting_the_Port)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

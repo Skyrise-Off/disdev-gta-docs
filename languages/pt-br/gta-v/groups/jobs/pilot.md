@@ -1,21 +1,21 @@
 ---
-title: "Pilot"
+title: "Piloto"
 parent: "Transporte e entrega"
 grand_parent: "Trabalhos de roleplay"
 nav_order: 37
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/jobs/pilot.html"
-description: "Flying passengers and cargo from the airports."
+description: "Transportar passageiros e cargas a partir dos aeroportos."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Pilot
+# Piloto
 
-Flying passengers and cargo from the airports.
+Transportar passageiros e cargas a partir dos aeroportos.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">Ideia de roleplay</span></dd></div>
@@ -55,14 +55,12 @@ Esta página é uma ideia de roleplay, não algo que o jogo mostra: só os nomes
 
 ## Ideias de atividades
 
-- Passenger flights
-- Cargo flights
-- Airport ground crew
+- Voos de passageiros
+- Voos de carga
+- Equipe de solo do aeroporto
 
 ## Fontes
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = empregos e atividades mostrados pelo jogo; frameworks = empregos e gangues padrão lidos no código público (commit e data indicados); ideas = ideias de empregos de roleplay da DisDev, não fatos do jogo.
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

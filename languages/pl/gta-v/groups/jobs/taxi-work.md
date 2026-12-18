@@ -1,21 +1,21 @@
 ---
-title: "Taxi Work"
+title: "Praca taksówkarza"
 parent: "Prace w GTA Online"
 grand_parent: "Zawody"
 nav_order: 4
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/taxi-work.html"
-description: "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi.…"
+description: "Praca w trybie Free Mode w GTA Online: bierz kursy z zajezdni Downtown Cab Co. przy Tangerine Street i Mirror Park Boulevard w East Vinewood albo z dowolnej…"
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_url: "/pl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi Work
+# Praca taksówkarza
 
-A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi. It cannot be started by a member of an Organization or a Motorcycle Club.
+Praca w trybie Free Mode w GTA Online: bierz kursy z zajezdni Downtown Cab Co. przy Tangerine Street i Mirror Park Boulevard w East Vinewood albo z dowolnej taksówki. Nie może jej zacząć członek Organizacji ani Klubu Motocyklowego.
 
 <dl class="dd-facts">
 <div><dt>Tryb</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -32,12 +32,10 @@ A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tan
 
 ## Powiązane strony
 
-- <a href="taxi.html">Taxi driver</a> (Pomysł na roleplay)
+- <a href="taxi.html">Taksówkarz</a> (Pomysł na roleplay)
 
 ## Źródła
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Work" target="_blank" rel="noopener">GTA Wiki: Taxi Work</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

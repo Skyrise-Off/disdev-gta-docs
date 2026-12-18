@@ -1,21 +1,21 @@
 ---
-title: "Organizations (CEO and VIP)"
+title: "Organizzazioni (CEO e VIP)"
 parent: "Lavori di GTA Online"
 grand_parent: "Mestieri"
 nav_order: 7
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/organizations.html"
-description: "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store…"
+description: "Un CEO o un VIP gestisce un'organizzazione tramite la rete SecuroServ: assume soci e guardie del corpo, compra un ufficio, procura auto per Vehicle Cargo e…"
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/groups/jobs.html"
+nav_url: "/it/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Organizations (CEO and VIP)
+# Organizzazioni (CEO e VIP)
 
-A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.
+Un CEO o un VIP gestisce un'organizzazione tramite la rete SecuroServ: assume soci e guardie del corpo, compra un ufficio, procura auto per Vehicle Cargo e immagazzina e vende Special Cargo dai magazzini. Le missioni Vehicle Cargo sbloccano le missioni Special Vehicle Work.
 
 <dl class="dd-facts">
 <div><dt>Modalità</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -48,12 +48,10 @@ A CEO or VIP runs an organization through the SecuroServ network: hire associate
 
 ## Pagine correlate
 
-- <a href="security.html">Security guard and convoy driver</a> (Idea roleplay)
+- <a href="security.html">Guardia giurata e autista di convogli</a> (Idea roleplay)
 
 ## Fonti
 
 - <a href="https://gta.fandom.com/wiki/Organizations" target="_blank" rel="noopener">GTA Wiki: Organizations</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Dirty Rat**: Josh must die.
-- **Hot Pursuit**: Get away in the Police Interceptor.
+- **Dirty Rat**: Josh ölmeli.
+- **Hot Pursuit**: Police Interceptor ile kaç.
 
 
 <small>Kaynaklar: GTA Wiki ([Breach of Contract](https://gta.fandom.com/wiki/Breach_of_Contract)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

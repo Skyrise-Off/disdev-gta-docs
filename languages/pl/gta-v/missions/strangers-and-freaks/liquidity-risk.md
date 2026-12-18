@@ -35,10 +35,8 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 ## Cele złotego medalu
 
-- **Dive Bomber**: Land in water with the parachute closed.
-- **Sky Blazer**: 8 flips on the Blazer.
+- **Dive Bomber**: Wylądowanie w wodzie ze złożonym spadochronem.
+- **Sky Blazer**: 8 obrotów Blazerem.
 
 
 <small>Źródła: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

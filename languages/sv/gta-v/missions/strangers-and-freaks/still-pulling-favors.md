@@ -35,10 +35,8 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljmål
 
-- **Time**: Under 06:00 in total.
-- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
+- **Time**: Under 06:00 totalt.
+- **Unhook Bonus**: Fordonet hänger kvar på kroken fram till avlämningen.
 
 
 <small>Källor: GTA Wiki ([Still Pulling Favors](https://gta.fandom.com/wiki/Still_Pulling_Favors)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

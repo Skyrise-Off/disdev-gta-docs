@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Fist Fury**: Beat Willie without taking a hit.
-- **Entourage**: Speak with the entourage.
+- **Fist Fury**: Győzd le Willie-t úgy, hogy nem találnak el.
+- **Entourage**: Beszélj a kísérettel.
 
 
 <small>Források: GTA Wiki ([Vinewood Souvenirs - Willie](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Willie)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

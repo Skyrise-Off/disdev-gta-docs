@@ -39,5 +39,3 @@ Wiki altın madalya hedefi listelemiyor.
 
 
 <small>Kaynaklar: GTA Wiki ([What Lies Beneath](https://gta.fandom.com/wiki/What_Lies_Beneath)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

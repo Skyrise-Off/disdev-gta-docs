@@ -1,21 +1,21 @@
 ---
-title: "Client Jobs"
+title: "Lucrări pentru clienți"
 parent: "Joburi din GTA Online"
 grand_parent: "Meserii"
 nav_order: 10
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/client-jobs.html"
-description: "Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving…"
+description: "Paige Harris dă șase lucrări prin ecranul tactil al Terrorbyte (actualizarea After Hours), de exemplu furtul de aur în timpul unui jaf de bancă sau…"
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Client Jobs
+# Lucrări pentru clienți
 
-Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving data drives. Four can be played alone, two need two players.
+Paige Harris dă șase lucrări prin ecranul tactil al Terrorbyte (actualizarea After Hours), de exemplu furtul de aur în timpul unui jaf de bancă sau recuperarea unor unități de date. Patru se pot juca singur, două cer doi jucători.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -33,5 +33,3 @@ Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hou
 - <a href="https://gta.fandom.com/wiki/Client_Jobs" target="_blank" rel="noopener">GTA Wiki: Client Jobs</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Los Santos, Teil III</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Franklin Clinton, Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">3671 Whispymound Drive, Vinewood Hills, Paleto Forest Sawmill, Paleto Bay, Lamar Davis' House, Forum Drive</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 ## Goldmedaillen-Ziele
 
-- **Headshots**: 18 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Three Way**: Each of the 3 characters kills at least one enemy.
-- **Time**: Under 13:30 in total.
+- **Headshots**: 18 Kopfschuss-Kills.
+- **Accuracy**: Trefferquote: 70 % oder besser.
+- **Three Way**: Jeder der 3 Charaktere tötet mindestens einen Gegner.
+- **Time**: Insgesamt unter 13:30.
 
 
 <small>Quellen: GTA Wiki ([Lamar Down](https://gta.fandom.com/wiki/Lamar_Down)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

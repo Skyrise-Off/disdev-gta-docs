@@ -1,21 +1,21 @@
 ---
-title: "Lawyer and judge"
+title: "Avocat și judecător"
 parent: "Servicii publice"
 grand_parent: "Meserii roleplay"
 nav_order: 29
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/lawyer-judge.html"
-description: "The legal side of a server: lawyers defend players, judges run hearings."
+description: "Latura juridică a unui server: avocații apără jucătorii, judecătorii conduc ședințele."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Lawyer and judge
+# Avocat și judecător
 
-The legal side of a server: lawyers defend players, judges run hearings.
+Latura juridică a unui server: avocații apără jucătorii, judecătorii conduc ședințele.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -36,14 +36,12 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Hearings and sentences
-- Legal advice in an office
-- Contracts and permits
+- Ședințe și sentințe
+- Consultanță juridică într-un birou
+- Contracte și permise
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

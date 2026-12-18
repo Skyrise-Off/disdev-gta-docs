@@ -19,7 +19,7 @@ nav_url: "/da/gta-v/companies/pet.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AnimalArk-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Pet food stores</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Butikker med kæledyrsfoder</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">2010</span></dd></div>
@@ -37,5 +37,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Animal Ark](https://gta.fandom.com/wiki/Animal_Ark)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

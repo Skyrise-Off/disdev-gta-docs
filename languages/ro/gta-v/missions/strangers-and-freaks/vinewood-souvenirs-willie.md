@@ -35,10 +35,8 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Fist Fury**: Beat Willie without taking a hit.
-- **Entourage**: Speak with the entourage.
+- **Fist Fury**: Îl învingi pe Willie fără să fii lovit.
+- **Entourage**: Vorbești cu anturajul.
 
 
 <small>Surse: GTA Wiki ([Vinewood Souvenirs - Willie](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Willie)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -19,7 +19,7 @@ nav_url: "/cs/gta-v/brands/equipment.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Tossa-Inc-Lifts-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Hydraulic Lift Manufacturer</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Výrobce hydraulických zvedáků</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Tossa Inc.](https://gta.fandom.com/wiki/Tossa_Inc.)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

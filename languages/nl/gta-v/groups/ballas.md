@@ -5,20 +5,20 @@ grand_parent: "Bendes"
 nav_order: 2
 nav_exclude: true
 permalink: "/nl/gta-v/groups/ballas.html"
-description: "The purple gang of Davis and Rancho. In GTA Online it is the secondary antagonist of the Lowriders missions and a main group of The Contract."
+description: "De paarse bende van Davis en Rancho. In GTA Online is zij de tweede tegenstander van de Lowriders-missies en een hoofdgroep van The Contract."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/gangs.html"
+nav_url: "/nl/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Ballas
 
-The purple gang of Davis and Rancho. In GTA Online it is the secondary antagonist of the Lowriders missions and a main group of The Contract.
+De paarse bende van Davis en Rancho. In GTA Online is zij de tweede tegenstander van de Lowriders-missies en een hoofdgroep van The Contract.
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">African-American street gang</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Afro-Amerikaanse straatbende</span></dd></div>
 <div><dt>Kleur</dt><dd><span class="vval"><span class="tint-swatch" style="background: #7d4bb3" aria-hidden="true"></span>Paars</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Gebieden</dt><dd><span class="vval"><a href="../places/zones.html#davis">Davis</a>, <a href="../places/zones.html#rancho">Rancho</a></span></dd></div>
@@ -89,8 +89,6 @@ Adric Howard, Stretch, Little Laita's Cousin, <a href="../groups/the-professiona
 
 - <a href="https://gta.fandom.com/wiki/Ballas_(HD_Universe)" target="_blank" rel="noopener">GTA Wiki: Ballas (HD Universe)</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Voertuiglijsten gelezen op 2026-12-17 uit de teksten van de voertuigpagina's van de GTA Wiki en uit de wikicategorieën Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, en Vehicles requested via SecuroServ. Official = livery, markering of voertuig van de groep. Also seen = met de groep gebruikt in een missie of op straat.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 0
 permalink: "/cs/gta-v/vehicles/all.html"
 icon: "search"
+description: "Všechna vozidla GTA V a GTA Online na jedné stránce (921). Hledejte podle názvu, modelu nebo značky, nebo filtrujte podle pohonu, třídy, značky a…"
 lang: "cs"
 generated: true
 ---

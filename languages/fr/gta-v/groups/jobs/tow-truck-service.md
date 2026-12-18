@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Service de dépannage"
 parent: "Métiers de GTA Online"
 grand_parent: "Métiers"
 nav_order: 5
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Demande une Salvage Yard avec une dépanneuse (Towtruck). Prendre le camion, aller chercher la voiture abandonnée repérée et la ramener à la casse, où elle…"
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Service de dépannage
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Demande une Salvage Yard avec une dépanneuse (Towtruck). Prendre le camion, aller chercher la voiture abandonnée repérée et la ramener à la casse, où elle est démontée pour ses pièces. Seule la voiture repérée peut être remorquée.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Pages liées
 
-- <a href="tow.html">Tow truck driver</a> (Idée de roleplay)
+- <a href="tow.html">Dépanneur</a> (Idée de roleplay)
 
 ## Sources
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

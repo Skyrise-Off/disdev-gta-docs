@@ -7,7 +7,7 @@ nav_exclude: true
 description: "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi.…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/jobs.html"
+nav_url: "/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

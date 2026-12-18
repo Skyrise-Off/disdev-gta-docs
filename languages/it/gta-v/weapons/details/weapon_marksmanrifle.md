@@ -8,7 +8,7 @@ permalink: "/it/gta-v/weapons/details/weapon_marksmanrifle.html"
 description: "Componenti e colorazioni secondo la documentazione di FiveM."
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/weapons/sniper-rifles.html"
+nav_url: "/it/gta-v/weapons/sniper-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

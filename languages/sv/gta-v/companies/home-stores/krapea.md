@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/companies/home-stores.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Krapea-GTAIV-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Furniture store</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Möbelbutik</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Krapea](https://gta.fandom.com/wiki/Krapea)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

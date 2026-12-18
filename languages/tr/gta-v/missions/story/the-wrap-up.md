@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm III</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Federal Investigation Bureau / Dave Norton</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Kortz Center, Pacific Bluffs</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Time**: Under 07:00 in total.
-- **Headshots**: 18 headshot kills.
-- **Buzz Off!**: Pursuing helicopter downed.
+- **Time**: Toplamda 07:00'nin altında.
+- **Headshots**: 18 kafadan vurma.
+- **Buzz Off!**: Takipçi helikopter düşürüldü.
 
 
 <small>Kaynaklar: GTA Wiki ([The Wrap Up](https://gta.fandom.com/wiki/The_Wrap_Up)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -35,10 +35,8 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 
 ## Goldmedaillen-Ziele
 
-- **Mariachi My Ride**: Stun the band, then take their Tornado.
-- **Stop the Music**: Band stopped in under 40 s.
+- **Mariachi My Ride**: Die Band betäuben und dann ihren Tornado nehmen.
+- **Stop the Music**: Band in unter 40 s gestoppt.
 
 
 <small>Quellen: GTA Wiki ([The Civil Border Patrol](https://gta.fandom.com/wiki/The_Civil_Border_Patrol)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

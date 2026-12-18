@@ -25,7 +25,7 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Raton Canyon</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Epsilon website test passed</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, test op de Epsilon-website geslaagd</span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ De wiki noemt geen gouden-medaille-doel.
 
 
 <small>Bronnen: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, II. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Devin Weston</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton, Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Alta Construction Site, Senora Freeway, Cassidy Creek Bridge, Hayes Autos</span></dd></div>
@@ -35,18 +35,16 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Tight Squeeze**: Drive between the two trucks.
-- **Bus Passed**: Drive between the two buses.
-- **Follow the Leader**: Stay behind Trevor in the tunnel.
-- **Time**: Under 12:00 in total.
-- **Split Seconds**: Franklin's special ability used in the race.
+- **Tight Squeeze**: Hajts át a két teherautó között.
+- **Bus Passed**: Hajts át a két busz között.
+- **Follow the Leader**: Maradj Trevor mögött az alagútban.
+- **Time**: Összesen 12:00 alatt.
+- **Split Seconds**: Franklin különleges képessége használva a versenyben.
 
 ## Feloldott tartalom
 
-- Final Upgrades at Los Santos Customs
-- Nightstick at Ammu-Nation
-- Cheetah and Entity XF available on Legendary Motorsport website
+- Végső fejlesztések a Los Santos Customsnál
+- Nightstick az Ammu-Nationnél
+- A Cheetah és az Entity XF elérhető a Legendary Motorsport weboldalán
 
 <small>Források: GTA Wiki ([I Fought the Law...](https://gta.fandom.com/wiki/I_Fought_the_Law...)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

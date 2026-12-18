@@ -7,7 +7,7 @@ nav_exclude: true
 description: "Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/jobs.html"
+nav_url: "/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

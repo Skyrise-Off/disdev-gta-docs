@@ -19,12 +19,12 @@ nav_url: "/it/gta-v/companies/jewelry.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Vangelico_GTA_V.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Jewelry store</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Gioielleria</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">1852</span></dd></div>
 <div><dt>Simbolo di borsa</dt><dd><span class="vval"><code>LCN: VAG</code></span></dd></div>
-<div><dt>Stato</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">Attiva</span></dd></div>
 <div><dt>File del logo</dt><dd><span class="vval"><code>Vangelico GTA V.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Vangelico](https://gta.fandom.com/wiki/Vangelico)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

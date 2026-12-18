@@ -19,7 +19,7 @@ nav_url: "/hu/gta-v/brands/lab-equipment.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:Isomorph-Technologies-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Atmosphere isolator manufacturer</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Atmoszféra-izolátorok gyártója</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Isomorph Technologies](https://gta.fandom.com/wiki/Isomorph_Technologies)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

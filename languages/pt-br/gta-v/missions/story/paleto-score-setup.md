@@ -21,7 +21,7 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jogo</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Blaine County, Parte II</span></dd></div>
 <div><dt>Passada por</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalha de ouro
 
-- **Leisurely Drive**: At the bank in under 03:30.
-- **Winner**: First back to the meth lab.
+- **Leisurely Drive**: No banco em menos de 03:30.
+- **Winner**: O primeiro a voltar ao laboratório de metanfetamina.
 
 ## Conteúdo desbloqueado
 
-- Director Mode: Heist Crew Members
+- Director Mode: integrantes da equipe de assalto
 
 <small>Fontes: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

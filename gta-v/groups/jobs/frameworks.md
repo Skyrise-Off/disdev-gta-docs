@@ -7,7 +7,7 @@ has_toc: false
 description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/jobs.html"
+nav_url: "/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

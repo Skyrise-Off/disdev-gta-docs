@@ -16,12 +16,12 @@ nav_url: "/ro/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detalii despre poveste. Apasă pentru a afișa.</summary>
 
-County police of Vice-Dale County with a Tactical Response Unit (three stars), a Special Response Team for SWAT, and airport police. Livery: white and green; black ghost livery on the Landstalker XL. Seen in: The Cartel Heist (Forced Breakout).
+Poliția comitatului Vice-Dale, cu o Tactical Response Unit (trei stele), o Special Response Team pentru SWAT și poliție aeroportuară. Livrea: alb și verde; livrea neagră fantomă pe Landstalker XL. Văzut în: The Cartel Heist (Forced Breakout).
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">County police</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Poliția comitatului</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Vice-Dale County, Vice City International Airport</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ County police of Vice-Dale County with a Tactical Response Unit (three stars), a
 - <a href="https://gta.wiki/w/Vice-Dale_Police_Department" target="_blank" rel="noopener">GTA Wiki: Vice-Dale Police Department</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

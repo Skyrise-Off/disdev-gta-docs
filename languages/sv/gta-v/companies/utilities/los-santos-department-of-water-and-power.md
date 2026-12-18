@@ -19,12 +19,12 @@ nav_url: "/sv/gta-v/companies/utilities.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:LosSantosDepartmentofWater&Power-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Electricity &amp; water utilities</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">El- och vattenbolag</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>BAWSAQ: WAP</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>LosSantosDepartmentofWater&amp;Power-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Los Santos Department of Water &amp; Power](https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

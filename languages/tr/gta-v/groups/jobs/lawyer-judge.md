@@ -1,21 +1,21 @@
 ---
-title: "Lawyer and judge"
+title: "Avukat ve yargıç"
 parent: "Kamu hizmetleri"
 grand_parent: "Roleplay meslekleri"
 nav_order: 29
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/lawyer-judge.html"
-description: "The legal side of a server: lawyers defend players, judges run hearings."
+description: "Bir server'ın hukuk tarafı: avukatlar oyuncuları savunur, yargıçlar duruşmaları yürütür."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Lawyer and judge
+# Avukat ve yargıç
 
-The legal side of a server: lawyers defend players, judges run hearings.
+Bir server'ın hukuk tarafı: avukatlar oyuncuları savunur, yargıçlar duruşmaları yürütür.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -36,14 +36,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Hearings and sentences
-- Legal advice in an office
-- Contracts and permits
+- Duruşmalar ve cezalar
+- Ofiste hukuki danışmanlık
+- Sözleşmeler ve izinler
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

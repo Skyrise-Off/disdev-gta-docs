@@ -4,7 +4,7 @@ parent: "Basi di FiveM"
 grand_parent: "FiveM"
 nav_order: 9
 permalink: "/it/fivem/basics/asset-escrow.html"
-description: "Asset Escrow is Cfx's protection for paid resources: the code is encrypted and a server that does not own the asset cannot start it (console: \"You lack the…"
+description: "L'Asset Escrow è la protezione di Cfx per le resource a pagamento: il codice è cifrato e un server che non possiede l'asset non può avviarlo (console: \"You…"
 lang: "it"
 generated: true
 ---
@@ -13,13 +13,13 @@ generated: true
 
 # Asset Escrow
 
-Asset Escrow is Cfx's protection for paid resources: the code is encrypted and a server that does not own the asset cannot start it (console: "You lack the required entitlement").
+L'Asset Escrow è la protezione di Cfx per le resource a pagamento: il codice è cifrato e un server che non possiede l'asset non può avviarlo (console: "You lack the required entitlement").
 
-- **Encrypted:** Lua files and the YFT, YDD and YDR models. NUI files are not encrypted.
-- **Left open:** `fxmanifest.lua`, non-Lua files and every path listed in `escrow_ignore` (single files or globs like `'stream/**/*.yft'`).
-- **Upload:** on portal.cfx.re, create an asset from a zip (1 GB maximum); re-upload replaces the version for new downloads.
-- **Sale:** through a Tebex package that delivers the asset; the buyer gets it in their Cfx account and by e-mail. Assets cannot be moved to another account; a subscription asset stops when the subscription ends.
-- Obfuscating your code on top is not needed. Escrow is not available on FiveM for GTA V Enhanced yet.
+- **Cifrati:** i file Lua e i modelli YFT, YDD e YDR. I file NUI non sono cifrati.
+- **Lasciati aperti:** `fxmanifest.lua`, i file non Lua e ogni percorso elencato in `escrow_ignore` (file singoli o glob come `'stream/**/*.yft'`).
+- **Caricamento:** su portal.cfx.re, crea un asset da uno zip (massimo 1 GB); un nuovo caricamento sostituisce la versione per i nuovi download.
+- **Vendita:** tramite un pacchetto Tebex che consegna l'asset; l'acquirente lo riceve nel suo account Cfx e via e-mail. Gli asset non possono essere trasferiti a un altro account; un asset in abbonamento si ferma quando l'abbonamento termina.
+- Non serve offuscare ulteriormente il codice. L'Escrow non è ancora disponibile su FiveM per GTA V Enhanced.
 
 ```lua
 escrow_ignore {
@@ -28,7 +28,5 @@ escrow_ignore {
   'stream/**/*.ytd',
 }
 ```
-
-<small>Le descrizioni tecniche sono in inglese.</small>
 
 <small>Fonti: [Cfx documentation](https://docs.fivem.net/docs/server-manual/asset-escrow/). Consultato il 2026-12-13.</small>

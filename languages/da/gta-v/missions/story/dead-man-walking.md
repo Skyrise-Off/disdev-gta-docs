@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del II</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Federal Investigation Bureau / Dave Norton</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Galileo Observatory, Vinewood Hills, Los Santos County Coroner Office, Strawberry, Murrieta Oil Field, El Burro Heights</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Headshots**: 14 headshot kills.
-- **Time**: Under 09:30 in total.
-- **Focused Killer**: 4 kills with Michael's special ability on.
-- **Unmarked**: Lose little health and armour.
+- **Accuracy**: Skydepræcision: 70 % eller bedre.
+- **Headshots**: 14 drab med hovedskud.
+- **Time**: Under 09:30 i alt.
+- **Focused Killer**: 4 drab med Michaels specialevne aktiv.
+- **Unmarked**: Mist lidt helbred og panser.
 
 
 <small>Kilder: GTA Wiki ([Dead Man Walking](https://gta.fandom.com/wiki/Dead_Man_Walking)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

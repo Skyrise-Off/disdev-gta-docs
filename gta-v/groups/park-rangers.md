@@ -7,7 +7,7 @@ nav_exclude: true
 description: "A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -16,7 +16,7 @@ generated: true
 
 | Våben | Hvor man får det | Pålidelighed |
 |---|---|---|
-| **Wortham W-22**<br><small>Producent: Wortham</small> | Belønning for en aktivitet eller en opgaveserie <small>(hunting questline as Jason) or HUNT</small> | Én kilde |
+| **Wortham W-22**<br><small>Producent: Wortham</small> | Belønning for en aktivitet eller en opgaveserie <small>(jagtquests som Jason) eller HUNT</small> | Én kilde |
 
 ## Kilder
 
@@ -24,5 +24,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

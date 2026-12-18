@@ -27,7 +27,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Helyszín</dt><dd><span class="vval">Grapeseed</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/assuming-the-truth.html">Assuming the Truth</a></span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval"><a href="../strangers-and-freaks/bearing-the-truth.html">Bearing the Truth</a></span></dd></div>
-<div><dt>Jutalom</dt><dd><span class="vval">New contact for Michael: Jimmy Boston</span></dd></div>
+<div><dt>Jutalom</dt><dd><span class="vval">Új kapcsolat Michaelnek: Jimmy Boston</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval">a szereplő szkriptjei: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
 </dl>
@@ -35,9 +35,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Use the Force**: Object found without the detector.
+- **Use the Force**: A tárgy megtalálva detektor nélkül.
 
 
 <small>Források: GTA Wiki ([Chasing the Truth](https://gta.fandom.com/wiki/Chasing_the_Truth)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

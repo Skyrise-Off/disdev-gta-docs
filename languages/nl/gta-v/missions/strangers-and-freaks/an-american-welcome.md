@@ -35,11 +35,9 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Downed**: First immigrant stopped in under 30 s.
-- **Double Downed**: Second immigrant group stopped in under 55 s.
-- **Shock and Awe**: Every immigrant stopped with the stun gun.
+- **Downed**: Eerste immigrant in minder dan 30 s gestopt.
+- **Double Downed**: Tweede groep immigranten in minder dan 55 s gestopt.
+- **Shock and Awe**: Elke immigrant gestopt met de stun gun.
 
 
 <small>Bronnen: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

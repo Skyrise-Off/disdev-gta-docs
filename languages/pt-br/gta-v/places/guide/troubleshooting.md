@@ -4,7 +4,7 @@ parent: "Guia do desenvolvedor"
 grand_parent: "Lugares"
 nav_order: 5
 permalink: "/pt-br/gta-v/places/guide/troubleshooting.html"
-description: "When an interior is black, empty, missing a floor, flickering or \"mixed up\", the cause is nearly always one of a short list. This page gives the symptom…"
+description: "Quando um interior está preto, vazio, sem piso, tremulando ou \"misturado\", a causa quase sempre está em uma lista curta. Esta página traz primeiro a tabela…"
 lang: "pt-br"
 generated: true
 ---
@@ -13,38 +13,38 @@ generated: true
 
 # Solução de problemas
 
-When an interior is black, empty, missing a floor, flickering or "mixed up", the cause is nearly always one of a short list. This page gives the symptom table first, then the checks in the order that finds the cause fastest.
+Quando um interior está preto, vazio, sem piso, tremulando ou "misturado", a causa quase sempre está em uma lista curta. Esta página traz primeiro a tabela de sintomas e depois as verificações na ordem que encontra a causa mais rápido.
 
-> Only causes we verified in the game data, the FiveM docs or running code are stated as fact. Causes that are plausible but unconfirmed say **likely**. Gaps are marked **not verified yet**.
+> Apenas as causas que verificamos nos dados do jogo, na documentação do FiveM ou em código em execução são apresentadas como fato. Causas plausíveis, mas não confirmadas, trazem **provável**. As lacunas são marcadas como **ainda não verificado**.
 
-## Symptom table
+## Tabela de sintomas
 
-| Symptom | Verified or likely cause | Check | Fix |
+| Sintoma | Causa verificada ou provável | Verificação | Correção |
 |---|---|---|---|
-| Interior is **black or empty**, no props | Game build too old for that pack | Client `GetGameBuildNumber()` against the pack table (page 1) | Raise `sv_enforceGameBuild` to at least the pack's build, or hide the interior on older builds |
-| Same | The IPL was never requested, or was removed by another script | `IsIplActive(name)` in the F8 console | Request it; find who removes it (see "two IPL resources") |
-| Same | Interior still streaming | `IsInteriorReady(interior)` is `false` | Wait and retry. DisDev IPL retries every 250 ms for up to 20 s while the player is near |
-| Same | You looked up the interior at the wrong coordinate | `GetInteriorAtCoords` returns `0` | Use a point in the middle of a room |
-| Same, only after a **game update** | A hardcoded interior id no longer matches | Search your code for numeric ids | Look the id up at runtime (probable cause of the same reports in another loader, DisDev IPL research notes, §2.6 item 1; probable, not proven) |
-| Props or furniture **missing**, walls bare | Entity sets not applied, or applied before the interior was ready | `IsInteriorEntitySetActive(interior, set)` | Apply after `IsInteriorReady`, then `RefreshInterior` once |
-| **Two styles on top of each other** | An exclusive group left half on | List the active sets of the group | Switch the others off (page 3) |
-| **Wrong color** or no tint | Set not active when colored, wrong type passed, or index out of range | The set name is a string; the index is inside the interior's range | Activate, then `SetInteriorEntitySetColor`, then refresh |
-| **Hole in the map**, floor missing, buildings half there | The base map fix IPLs are not loaded, or a "remove" IPL was applied without its replacement | Compare with the base fix list of a known loader (`gtav/base.lua`, whose manifest comment says "Base IPLs to fix holes") | Load the pack's fix and LOD IPLs; keep remove and replacement together (page 2) |
-| **Double building**, duplicated props, old facade through the new one | The original state's IPLs are still loaded | `IsIplActive` for each IPL of the old state | Remove the old state's IPLs (page 2, "Remove IPLs") |
-| Broken LODs near a villa | The "generic" IPL of the villa is still loaded when you are close | Distance to the villa | Remove it within about 200 m, request it back beyond (page 2) |
-| **Facade flickers** or hides the interior (The Contract agencies) | A facade model covers the interior and must be culled | You are inside and the facade still draws | `EnableExteriorCullModelThisFrame(model)` and `DisableOcclusionThisFrame()` every frame, only while inside (see below) |
-| Flicker after switching a style | **Likely:** `RefreshInterior` called many times, or an old state still loaded | Count your `RefreshInterior` calls | One refresh per batch; remove the old IPL first |
-| **Missing textures**, white or untextured props | **Not verified yet:** not enough verified evidence to name one cause. Reports in a loader's tracker concern LODs and textures after new builds (issues 123, 185, 187, 189, 192 of that project, DisDev IPL research notes, §2.7) | Is the pack's `*_lod` / `*_legacy_fixes` IPL present? **Likely** | Load the pack's LOD and fix IPLs; test on the exact build |
-| Sign or name screen is **blank** | Render target not registered/linked, movie not loaded, or drawing happens outside the interior | `IsNamedRendertargetRegistered(name)`, `HasScaleformMovieLoaded(movie)` | Follow recipe 5 on page 4 |
-| Archetype **DIFFERENT** in DisDev IPL's debug panel | A custom MLO is streamed at the same place (see below) | Panel line `archetype <name> - DIFFERENT (custom MLO?)` | Let one of them own the place; DisDev IPL leaves the interior untouched |
-| **Two IPL resources** running | Both load and style the same interiors and undo each other | Server console, resource list | Stop all but one (see below) |
-| Works on Legacy, nothing on **Enhanced** | The content is not in the Enhanced build, or a file lives in `stream` | Detect the platform (page 1) | Ship Enhanced-only files in `stream_enhanced` ([docs.fivem.net/docs/developers/legacy-vs-enhanced/](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/)) |
+| O interior está **preto ou vazio**, sem props | Build do jogo antiga demais para aquele pacote | `GetGameBuildNumber()` do client contra a tabela de pacotes (página 1) | Aumente `sv_enforceGameBuild` para pelo menos a build do pacote, ou oculte o interior em builds mais antigas |
+| Igual | O IPL nunca foi requisitado ou foi removido por outro script | `IsIplActive(name)` no console F8 | Requisite-o; descubra quem o remove (veja "dois resources de IPL") |
+| Igual | O interior ainda está em streaming | `IsInteriorReady(interior)` é `false` | Espere e tente de novo. O DisDev IPL tenta a cada 250 ms por até 20 s enquanto o jogador está perto |
+| Igual | Você buscou o interior na coordenada errada | `GetInteriorAtCoords` retorna `0` | Use um ponto no meio de uma sala |
+| Igual, só depois de uma **atualização do jogo** | Um interior id fixado no código não corresponde mais | Procure ids numéricos no seu código | Descubra o id em tempo de execução (causa provável dos mesmos relatos em outro loader, notas de pesquisa do DisDev IPL, §2.6 item 1; provável, não comprovado) |
+| Props ou móveis **faltando**, paredes vazias | Entity sets não aplicados, ou aplicados antes de o interior estar pronto | `IsInteriorEntitySetActive(interior, set)` | Aplique depois de `IsInteriorReady` e depois `RefreshInterior` uma vez |
+| **Dois estilos um sobre o outro** | Um grupo exclusivo ficou meio ligado | Liste os sets ativos do grupo | Desligue os outros (página 3) |
+| **Cor errada** ou sem tint | Set não estava ativo ao colorir, tipo errado passado ou índice fora do intervalo | O nome do set é uma string; o índice está dentro do intervalo do interior | Ative, depois `SetInteriorEntitySetColor`, depois refresh |
+| **Buraco no mapa**, piso faltando, prédios pela metade | Os IPLs de correção do mapa base não estão carregados, ou um IPL de "remoção" foi aplicado sem seu substituto | Compare com a lista de correções base de um loader conhecido (`gtav/base.lua`, cujo comentário no manifest diz "Base IPLs to fix holes") | Carregue os IPLs de correção e de LOD do pacote; mantenha remoção e substituto juntos (página 2) |
+| **Prédio duplo**, props duplicados, fachada antiga através da nova | Os IPLs do estado original ainda estão carregados | `IsIplActive` para cada IPL do estado antigo | Remova os IPLs do estado antigo (página 2, "IPLs de remoção") |
+| LODs quebrados perto de uma vila | O IPL "generic" da vila ainda está carregado quando você está perto | Distância até a vila | Remova-o a cerca de 200 m ou menos e requisite de volta além disso (página 2) |
+| **A fachada pisca** ou esconde o interior (agências de The Contract) | Um modelo de fachada cobre o interior e precisa de culling | Você está dentro e a fachada ainda é desenhada | `EnableExteriorCullModelThisFrame(model)` e `DisableOcclusionThisFrame()` a cada frame, apenas enquanto está dentro (veja abaixo) |
+| Piscada depois de trocar um estilo | **Provável:** `RefreshInterior` chamado muitas vezes, ou um estado antigo ainda carregado | Conte suas chamadas de `RefreshInterior` | Um refresh por lote; remova o IPL antigo primeiro |
+| **Texturas faltando**, props brancos ou sem textura | **Ainda não verificado:** evidências verificadas insuficientes para apontar uma causa. Relatos no rastreador de um loader tratam de LODs e texturas depois de novas builds (issues 123, 185, 187, 189, 192 desse projeto, notas de pesquisa do DisDev IPL, §2.7) | O IPL `*_lod` / `*_legacy_fixes` do pacote está presente? **Provável** | Carregue os IPLs de LOD e de correção do pacote; teste na build exata |
+| A placa ou tela de nome está **em branco** | Render target não registrado/ligado, filme não carregado, ou o desenho acontece fora do interior | `IsNamedRendertargetRegistered(name)`, `HasScaleformMovieLoaded(movie)` | Siga a receita 5 da página 4 |
+| Archetype **DIFFERENT** no painel de debug do DisDev IPL | Um MLO personalizado está em streaming no mesmo lugar (veja abaixo) | Linha do painel `archetype <name> - DIFFERENT (custom MLO?)` | Deixe um dos dois ser o dono do lugar; o DisDev IPL deixa o interior intocado |
+| **Dois resources de IPL** rodando | Os dois carregam e estilizam os mesmos interiores e desfazem o trabalho um do outro | Console do server, lista de resources | Pare todos menos um (veja abaixo) |
+| Funciona no Legacy, nada no **Enhanced** | O conteúdo não está na build Enhanced, ou um arquivo está em `stream` | Detecte a plataforma (página 1) | Coloque arquivos exclusivos do Enhanced em `stream_enhanced` ([docs.fivem.net/docs/developers/legacy-vs-enhanced/](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/)) |
 
-## Archetype "DIFFERENT": a custom MLO sits on a game interior
+## Archetype "DIFFERENT": um MLO personalizado sobre um interior do jogo
 
-A map pack can stream its own interior exactly where a game interior is. Then `GetInteriorAtCoords` returns **their** handle, and applying the game's entity sets to it does nothing useful (or breaks it).
+Um pacote de mapas pode colocar em streaming seu próprio interior exatamente onde há um interior do jogo. Então `GetInteriorAtCoords` retorna o handle **deles**, e aplicar os entity sets do jogo a ele não faz nada de útil (ou o quebra).
 
-DisDev IPL checks the archetype of the interior it found against the one it expects:
+O DisDev IPL confere o archetype do interior que encontrou com o que espera:
 
 ```lua
 local function isOurs(expectedHashes, interior)
@@ -53,71 +53,69 @@ local function isOurs(expectedHashes, interior)
 end
 ```
 
-When the check fails, the resource **leaves that interior untouched** and gives back what it loaded there (`client/apply.lua`: `isOurs`, `markConflict`). If the archetype of an entry is unknown, the check is skipped so there is never a false alarm.
+Quando a verificação falha, o resource **deixa aquele interior intocado** e devolve o que carregou ali (`client/apply.lua`: `isOurs`, `markConflict`). Se o archetype de uma entrada é desconhecido, a verificação é pulada para nunca haver falso alarme.
 
-How to see it: DisDev IPL's debug panel (off by default; `setr disdev_ipl_debug true` in `server.cfg`, then the `/ipldebug` command, which needs the ACE `command.ipldebug`) prints the id, archetype, hash, active sets and build, and appends `DIFFERENT (custom MLO?)` when the archetype is not the expected one.
+Como ver: o painel de debug do DisDev IPL (desligado por padrão; `setr disdev_ipl_debug true` no `server.cfg`, depois o comando `/ipldebug`, que exige o ACE `command.ipldebug`) mostra o id, o archetype, o hash, os sets ativos e a build, e acrescenta `DIFFERENT (custom MLO?)` quando o archetype não é o esperado.
 
-To do the same in your own script, write down the archetype hash of the game interior once (print `GetInteriorLocationAndNamehash` inside it on an unmodified server) and compare at runtime. You can also skip an interior by id with `Config.Disabled` in DisDev IPL.
+Para fazer o mesmo no seu próprio script, anote uma vez o hash do archetype do interior do jogo (imprima `GetInteriorLocationAndNamehash` lá dentro em um server sem modificações) e compare em tempo de execução. Você também pode ignorar um interior pelo id com `Config.Disabled` no DisDev IPL.
 
-Typical stacks where this happens: a police station, car dealer or hospital MLO replacing the base game's one. A loader's tracker has many such reports (DisDev IPL research notes, §2.7, "Conflits avec des MLO").
+Combinações típicas em que isso acontece: um MLO de delegacia, concessionária ou hospital substituindo o do jogo base. O rastreador de um loader tem muitos relatos assim (notas de pesquisa do DisDev IPL, §2.7, "Conflits avec des MLO").
 
-## Two IPL resources at once
+## Dois resources de IPL ao mesmo tempo
 
-Two resources that both request and remove IPLs and switch entity sets for the same interiors undo each other's work, in an order that depends on start timing: results change from one restart to the next.
+Dois resources que requisitam e removem IPLs e trocam entity sets dos mesmos interiores desfazem o trabalho um do outro, em uma ordem que depende do momento de início: os resultados mudam de um restart para o outro.
 
-- DisDev IPL checks, at start and when any resource starts, for these exact resource names: `bob74_ipl`, `fivem-ipl`, `ipl-loader`, `srp_ipl`, `online-interiors`, `ChopShopIPLs`, and prints a warning `<name> is also running: both will fight over the same interiors. Stop one of them.` (`server/conflicts.lua`). It does **not** stop them, and a renamed folder is not detected. Only the name `bob74_ipl` has been verified as a resource; the other names are recorded from community lists and still need a recheck (DisDev IPL research notes, §2.8).
-- **Do:** run exactly one IPL loader. Remove the other from `server.cfg` (`ensure`) and restart.
-- A resource that **depends** on the other loader (one in the list is described as an extension of `bob74_ipl`) cannot simply be stopped; read its own notes first.
-- Not an IPL loader, but related: any script that calls `RemoveIpl` for names you also request.
+- O DisDev IPL verifica, ao iniciar e quando qualquer resource inicia, a presença destes nomes exatos de resource: `bob74_ipl`, `fivem-ipl`, `ipl-loader`, `srp_ipl`, `online-interiors`, `ChopShopIPLs`, e mostra o aviso `<name> is also running: both will fight over the same interiors. Stop one of them.` (`server/conflicts.lua`). Ele **não** os para, e uma pasta renomeada não é detectada. Apenas o nome `bob74_ipl` foi verificado como resource; os outros nomes foram registrados de listas da comunidade e ainda precisam de nova verificação (notas de pesquisa do DisDev IPL, §2.8).
+- **Faça:** rode exatamente um loader de IPL. Remova o outro do `server.cfg` (`ensure`) e reinicie.
+- Um resource que **depende** do outro loader (um da lista é descrito como extensão do `bob74_ipl`) não pode simplesmente ser parado; leia primeiro as notas dele.
+- Não é um loader de IPL, mas é relacionado: qualquer script que chame `RemoveIpl` para nomes que você também requisita.
 
-`GetResourceState` ([`GetResourceState`](https://docs.fivem.net/natives/?_0x4039B485)) tells you whether another resource is running (`started`, `starting`).
+`GetResourceState` ([`GetResourceState`](https://docs.fivem.net/natives/?_0x4039B485)) diz se outro resource está rodando (`started`, `starting`).
 
-## Build too old
+## Build antiga demais
 
-On a client with an older build, an interior of a newer pack may not exist at all. DisDev IPL compares the interior's `minBuild` with the build (client: `GetGameBuildNumber()`, server: `sv_enforceGameBuild`) and:
+Em um client com build mais antiga, um interior de um pacote mais novo pode simplesmente não existir. O DisDev IPL compara o `minBuild` do interior com a build (client: `GetGameBuildNumber()`, server: `sv_enforceGameBuild`) e:
 
-- does nothing for that interior (no half-loaded state, no Lua error);
-- reports once on the server console: `"<id>" needs game build <n> (sv_enforceGameBuild)`;
-- lists it as unavailable with the reason `needs_build` (`ListInteriors` and `GetInterior` return it).
+- não faz nada com aquele interior (nenhum estado pela metade, nenhum erro de Lua);
+- avisa uma vez no console do server: `"<id>" needs game build <n> (sv_enforceGameBuild)`;
+- o lista como indisponível com o motivo `needs_build` (`ListInteriors` e `GetInterior` o retornam).
 
-Fix: set `sv_enforceGameBuild <build>` in `server.cfg` (startup only, "can not be changed at runtime", [docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/)) and restart.
+Correção: defina `sv_enforceGameBuild <build>` no `server.cfg` (somente na inicialização, "can not be changed at runtime", [docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/)) e reinicie.
 
-## Facade culling (The Contract agencies and similar)
+## Culling de fachada (agências de The Contract e similares)
 
-When a facade model covers an interior, tell the renderer, every frame, while the player is inside:
+Quando um modelo de fachada cobre um interior, avise o renderizador, a cada frame, enquanto o jogador está dentro:
 
 ```lua
 EnableExteriorCullModelThisFrame(modelHash)
 DisableOcclusionThisFrame()
 ```
 
-Run that in a thread that exists **only while the player is inside** that interior (page 4, recipe 3). DisDev IPL uses a `exteriorCull:<model>` tag per catalogue entry for this. Another loader runs the same loop with `Wait(0)` for as long as the player is in the place, which is the part to avoid.
+Execute isso em uma thread que existe **apenas enquanto o jogador está dentro** daquele interior (página 4, receita 3). O DisDev IPL usa uma tag `exteriorCull:<model>` por entrada do catálogo para isso. Outro loader roda o mesmo loop com `Wait(0)` enquanto o jogador está no lugar, que é a parte a evitar.
 
-> **Not verified yet:** the facade model names per agency are in DisDev IPL's `data/mpsecurity.json`; we did not list them here because they are only valid for that DLC.
+> **Ainda não verificado:** os nomes dos modelos de fachada por agência estão em `data/mpsecurity.json` do DisDev IPL; não os listamos aqui porque só valem para aquela DLC.
 
-## Quick diagnostic order
+## Ordem rápida de diagnóstico
 
-1. Is the build high enough? (client `GetGameBuildNumber()`)
-2. Is the IPL active? (`IsIplActive`)
-3. Do you get an interior? (`GetInteriorAtCoords`, `IsValidInterior`, `IsInteriorReady`)
-4. Is it the right interior? (`GetInteriorLocationAndNamehash`, compare the hash)
-5. Are the sets on? (`IsInteriorEntitySetActive`)
-6. Is another resource changing it? (resource list; one loader only)
+1. A build é alta o suficiente? (`GetGameBuildNumber()` do client)
+2. O IPL está ativo? (`IsIplActive`)
+3. Você obtém um interior? (`GetInteriorAtCoords`, `IsValidInterior`, `IsInteriorReady`)
+4. É o interior certo? (`GetInteriorLocationAndNamehash`, compare o hash)
+5. Os sets estão ligados? (`IsInteriorEntitySetActive`)
+6. Outro resource está mudando isso? (lista de resources; um único loader)
 
-## Common mistakes
+## Erros comuns
 
-- **Debugging the sets before checking that the interior is the right one.**
-- **Assuming the problem is the same on every client.** Legacy and Enhanced clients, and clients on different builds, can differ.
-- **"Fixing" a conflict by loading everything twice.** Stop one of the two resources instead.
-- **Silencing the error instead of checking the build.** A missing pack is a configuration fact, not a bug in the script.
-- **Leaving the debug tool on** in production; DisDev IPL's is off by default and costs nothing when off.
+- **Depurar os sets antes de verificar se o interior é o certo.**
+- **Supor que o problema é o mesmo em todos os clients.** Clients Legacy e Enhanced, e clients em builds diferentes, podem divergir.
+- **"Corrigir" um conflito carregando tudo duas vezes.** Pare um dos dois resources.
+- **Silenciar o erro em vez de verificar a build.** Um pacote ausente é um fato de configuração, não um bug do script.
+- **Deixar a ferramenta de debug ligada** em produção; a do DisDev IPL vem desligada por padrão e não custa nada quando desligada.
 
-## Sources
+## Fontes
 
 - natives `INTERIOR` (`GetInteriorAtCoords`, `IsInteriorReady`, `GetInteriorLocationAndNamehash`, `IsInteriorEntitySetActive`, `EnableExteriorCullModelThisFrame`), [`DisableOcclusionThisFrame`](https://docs.fivem.net/natives/?_0x3669F1B198DCAA4F), [`GetResourceState`](https://docs.fivem.net/natives/?_0x4039B485)
 - [docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/), [docs.fivem.net/docs/developers/legacy-vs-enhanced/](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/)
-- DisDev IPL source: `client/apply.lua`, `client/debug.lua`, `client/specials.lua`, `server/conflicts.lua`, `server/api.lua`
-- DisDev IPL design notes (§2.6, §2.7, §2.8)
-- `bob74_ipl` (MIT, read only): `fxmanifest.lua`, `lib/observers/officeCullHandler.lua`
-
-<small>As descrições técnicas estão em inglês.</small>
+- Código-fonte do DisDev IPL: `client/apply.lua`, `client/debug.lua`, `client/specials.lua`, `server/conflicts.lua`, `server/api.lua`
+- Notas de design do DisDev IPL (§2.6, §2.7, §2.8)
+- `bob74_ipl` (MIT, somente leitura): `fxmanifest.lua`, `lib/observers/officeCullHandler.lua`

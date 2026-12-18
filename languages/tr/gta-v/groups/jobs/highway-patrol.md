@@ -1,21 +1,21 @@
 ---
-title: "Highway patrol"
+title: "Otoyol devriyesi"
 parent: "Kamu hizmetleri"
 grand_parent: "Roleplay meslekleri"
 nav_order: 14
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/highway-patrol.html"
-description: "The state highway patrol, for the freeways and long roads."
+description: "Otobanlar ve uzun yollar için eyalet otoyol devriyesi."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Highway patrol
+# Otoyol devriyesi
 
-The state highway patrol, for the freeways and long roads.
+Otobanlar ve uzun yollar için eyalet otoyol devriyesi.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -47,14 +47,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Speed checks and pursuits
-- Accident response
-- Escorting large vehicles
+- Hız kontrolleri ve kovalamacalar
+- Kazalara müdahale
+- Büyük araçlara eşlik
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

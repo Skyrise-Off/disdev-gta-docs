@@ -5,20 +5,20 @@ grand_parent: "Frakciók"
 nav_order: 24
 nav_exclude: true
 permalink: "/hu/gta-v/groups/saspa.html"
-description: "The authority that runs Bolingbroke Penitentiary. The game has a prison guard ped and two prisoner peds."
+description: "A Bolingbroke Penitentiary-t üzemeltető hatóság. A játékban van egy börtönőr ped és két fogoly ped."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/factions.html"
+nav_url: "/hu/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # San Andreas State Prison Authority
 
-The authority that runs Bolingbroke Penitentiary. The game has a prison guard ped and two prisoner peds.
+A Bolingbroke Penitentiary-t üzemeltető hatóság. A játékban van egy börtönőr ped és két fogoly ped.
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Prison authority</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Börtönhatóság</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Kapcsolati csoport</dt><dd><span class="vval"><code>security_guard</code>, <code>PRISONER</code></span></dd></div>
 </dl>
@@ -38,7 +38,7 @@ A kapcsolati csoport az a név, amelyet a játék adatai e csoport pedjeinek adn
 ### Hivatalos járművek
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pbus.webp" alt="Police Prison Bus" width="160" height="90" loading="lazy" decoding="async"><span class="vbadge vbadge--petrol" role="img" aria-label="Benzin" title="Benzin. Elektromos: a játék adataiban a FLAG_IS_ELECTRIC jelző. Nincs motor: kerékpárok, pótkocsik és vasúti kocsik. Benzin: minden más jármű.">{% include icon.html name="gas-station" %}</span></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#pbus" title="Police Prison Bus">Police Prison Bus</a><span class="vsub vsub--none">Nincs márka</span><dl class="vfields"><div><dt>Model</dt><dd title="pbus"><code>pbus</code><button type="button" class="vcopy" data-copy="pbus" data-done="Másolva" aria-label="Másolás pbus" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2287941233"><code>2287941233</code><button type="button" class="vcopy" data-copy="2287941233" data-done="Másolva" aria-label="Másolás 2287941233" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Alapjáték"><span class="vval">Alapjáték</span></dd></div><div><dt>Osztály</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div class="vfuel-row"><dt>Energia</dt><dd title="Benzin. Elektromos: a játék adataiban a FLAG_IS_ELECTRIC jelző. Nincs motor: kerékpárok, pótkocsik és vasúti kocsik. Benzin: minden más jármű."><span class="vval"><span class="vfuel vfuel--petrol">{% include icon.html name="gas-station" %}Benzin</span></span></dd></div><div><dt>Csomagtartó</dt><dd title="Hátul (Forrás: játékon belüli mérés (build 3889))"><span class="vval">Hátul</span></dd></div><div class="vused-row"><dt>Használja</dt><dd title="Gruppe Sechs, NOOSE, SASPA"><span class="vval"><a href="gruppe-sechs.html">Gruppe Sechs</a>, <a href="noose.html">NOOSE</a>, <a href="saspa.html">SASPA</a></span></dd></div><div class="vnote"><dt>Megjegyzés</dt><dd><span class="vval">Police Prison Bus, the prison service main vehicle</span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/pbus.webp" alt="Police Prison Bus" width="160" height="90" loading="lazy" decoding="async"><span class="vbadge vbadge--petrol" role="img" aria-label="Benzin" title="Benzin. Elektromos: a játék adataiban a FLAG_IS_ELECTRIC jelző. Nincs motor: kerékpárok, pótkocsik és vasúti kocsik. Benzin: minden más jármű.">{% include icon.html name="gas-station" %}</span></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/emergency.html#pbus" title="Police Prison Bus">Police Prison Bus</a><span class="vsub vsub--none">Nincs márka</span><dl class="vfields"><div><dt>Model</dt><dd title="pbus"><code>pbus</code><button type="button" class="vcopy" data-copy="pbus" data-done="Másolva" aria-label="Másolás pbus" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="2287941233"><code>2287941233</code><button type="button" class="vcopy" data-copy="2287941233" data-done="Másolva" aria-label="Másolás 2287941233" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="Alapjáték"><span class="vval">Alapjáték</span></dd></div><div><dt>Osztály</dt><dd><span class="vval"><a href="../vehicles/catalogue/emergency.html">Emergency</a></span></dd></div><div class="vfuel-row"><dt>Energia</dt><dd title="Benzin. Elektromos: a játék adataiban a FLAG_IS_ELECTRIC jelző. Nincs motor: kerékpárok, pótkocsik és vasúti kocsik. Benzin: minden más jármű."><span class="vval"><span class="vfuel vfuel--petrol">{% include icon.html name="gas-station" %}Benzin</span></span></dd></div><div><dt>Csomagtartó</dt><dd title="Hátul (Forrás: játékon belüli mérés (build 3889))"><span class="vval">Hátul</span></dd></div><div class="vused-row"><dt>Használja</dt><dd title="Gruppe Sechs, NOOSE, SASPA"><span class="vval"><a href="gruppe-sechs.html">Gruppe Sechs</a>, <a href="noose.html">NOOSE</a>, <a href="saspa.html">SASPA</a></span></dd></div><div class="vnote"><dt>Megjegyzés</dt><dd><span class="vval">Police Prison Bus, a börtönszolgálat fő járműve</span></dd></div></dl></div></div>
 </div>
 
 
@@ -52,8 +52,6 @@ A kapcsolati csoport az a név, amelyet a játék adatai e csoport pedjeinek adn
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_State_Prison_Authority" target="_blank" rel="noopener">GTA Wiki: San Andreas State Prison Authority</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- A járműlistákat 2026-12-17-én olvastuk a GTA Wiki járműoldalainak szövegeiből és a wiki következő kategóriáiból: Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, valamint Vehicles requested via SecuroServ. Hivatalos = a csoport festése, jelölése vagy járműve. Szintén látható = a csoporttal együtt használják egy küldetésben vagy az utcán.
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

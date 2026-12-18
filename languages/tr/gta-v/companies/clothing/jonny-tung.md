@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/companies/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Jonny_Tung_GTAV_Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Fashion (shoes) retailer</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Moda (ayakkabı) perakendecisi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">Jimmy Choo</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 ## Ürünler
 
-- Shoes
+- Ayakkabılar
 
 
 <small>Kaynaklar: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

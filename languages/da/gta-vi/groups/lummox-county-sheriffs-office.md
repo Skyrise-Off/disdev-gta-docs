@@ -4,7 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and…"
+description: "Sheriffen i Lummox County med en SWAT Special Response Unit; ingen egen station, bilerne parkerer ved Highway Patrol-stationen i Moreau. Bemaling: sort og…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/da/gta-vi/groups/factions.html"
 
 # Lummox County Sheriff's Office (LSO)
 
-Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and gold, SHERIFF lettering; tactical units black and grey.
+Sheriffen i Lummox County med en SWAT Special Response Unit; ingen egen station, bilerne parkerer ved Highway Patrol-stationen i Moreau. Bemaling: sort og guld, SHERIFF-skrift; taktiske enheder sorte og grå.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">County sheriff</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Countyets sherif</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Lummox County</span></dd></div>
 <div><dt>Karakterer</dt><dd><span class="vval"><a href="../characters.html">Daniel Corman, Chris Deponte</a></span></dd></div>
@@ -28,5 +28,3 @@ Sheriff of Lummox County with a SWAT Special Response Unit; no station of its ow
 - <a href="https://gta.wiki/w/Lummox_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Lummox County Sheriff's Office</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

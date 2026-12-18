@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Hiçbir geyik seni fark etmez.
+- **Heart Hunter**: 3 geyik kalbe atışla öldürüldü.
 
 
 <small>Kaynaklar: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

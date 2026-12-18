@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/brands/electronics.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Schmidt-&-Priss-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Eletronic Manufacturer</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Producător de electronice</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA IV, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Schmidt &amp; Priss](https://gta.fandom.com/wiki/Schmidt_&_Priss)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

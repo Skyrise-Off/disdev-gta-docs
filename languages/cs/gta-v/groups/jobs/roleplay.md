@@ -39,7 +39,7 @@ permalink: "/cs/gta-v/groups/jobs/roleplay.html"
 description: "Tato povolání jsou roleplayové nápady, ne něco, co hra ukazuje: z veřejného kódu frameworků pocházejí jen názvy a hodnosti."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

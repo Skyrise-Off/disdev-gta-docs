@@ -30,9 +30,7 @@ Den samme opgave i hvert framework. De præcise navne kommer fra hvert framework
 | Server-callback | <code>ESX.RegisterServerCallback('res:name', function(source, cb, ...) cb(true) end)</code> | <code>QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)</code> | <code>lib.callback.register('res:name', function(source, ...) return true end)</code> | <code>lib.callback.register('res:name', function(source, ...) return true end)</code> |
 | Kald den fra klienten | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code> | <code>QBCore.Functions.TriggerCallback('res:name', function(result) end)</code> | <code>lib.callback.await('res:name', false, ...)</code> | <code>lib.callback.await('res:name', false, ...)</code> |
 | Spillerdata (klient) | <code>ESX.GetPlayerData()</code> | <code>QBCore.Functions.GetPlayerData()</code> | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code> | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code> |
-| Pengekonti | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
+| Pengekonti | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (beskidte penge er itemet `markedbills`) | `cash`, `bank`, `crypto` (som QBCore); beskidte penge er ox_inventory-itemet `black_money` i recipen | Bankkonti (OxAccount) ejet af en karakter eller en gruppe; kontanter er ox_inventory-itemet `money` |
 | Licens | GPL-3.0 | GPL-3.0 | GPL-3.0 | LGPL-3.0 |
-
-<small>Tekniske beskrivelser er på engelsk.</small>
 
 <small>Versioner: seneste udgivelse eller manifestversion, set 2026-12-13.</small>

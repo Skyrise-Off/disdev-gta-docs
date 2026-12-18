@@ -1,21 +1,21 @@
 ---
-title: "Taxi jobs"
+title: "Taksi işleri"
 parent: "Hikâye modu işleri"
 grand_parent: "Meslekler"
 nav_order: 1
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/taxi-jobs.html"
-description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
+description: "Bir Taxi'ye bin ve telsiz merkezden yolcu istemek için kornaya bas. Alım noktaları sabittir ve en yakını seçilir. Bahşiş taban ücretin yaklaşık yarısıdır;…"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi jobs
+# Taksi işleri
 
-Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.
+Bir Taxi'ye bin ve telsiz merkezden yolcu istemek için kornaya bas. Alım noktaları sabittir ve en yakını seçilir. Bahşiş taban ücretin yaklaşık yarısıdır; yavaşsan veya aracı hasarlarsan azalır. Aranırken yolcu istenemez.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Hikâye modu</span></dd></div>
@@ -30,12 +30,10 @@ Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-
 
 ## İlgili sayfalar
 
-- <a href="taxi.html">Taxi driver</a> (Roleplay fikri)
+- <a href="taxi.html">Taksi şoförü</a> (Roleplay fikri)
 
 ## Kaynaklar
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V" target="_blank" rel="noopener">GTA Wiki: Taxi Jobs in GTA V</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

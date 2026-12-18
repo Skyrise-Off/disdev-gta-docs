@@ -1,21 +1,21 @@
 ---
-title: "Organizations (CEO and VIP)"
+title: "Organisations (PDG et VIP)"
 parent: "Métiers de GTA Online"
 grand_parent: "Métiers"
 nav_order: 7
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/organizations.html"
-description: "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store…"
+description: "Un PDG (CEO) ou un VIP dirige une organisation via le réseau SecuroServ : recruter des associés et des gardes du corps, acheter un bureau, trouver des…"
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Organizations (CEO and VIP)
+# Organisations (PDG et VIP)
 
-A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.
+Un PDG (CEO) ou un VIP dirige une organisation via le réseau SecuroServ : recruter des associés et des gardes du corps, acheter un bureau, trouver des voitures pour Vehicle Cargo, et stocker et vendre du Special Cargo dans des entrepôts. Les missions Vehicle Cargo débloquent les missions Special Vehicle Work.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -48,12 +48,10 @@ A CEO or VIP runs an organization through the SecuroServ network: hire associate
 
 ## Pages liées
 
-- <a href="security.html">Security guard and convoy driver</a> (Idée de roleplay)
+- <a href="security.html">Agent de sécurité et convoyeur</a> (Idée de roleplay)
 
 ## Sources
 
 - <a href="https://gta.fandom.com/wiki/Organizations" target="_blank" rel="noopener">GTA Wiki: Organizations</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

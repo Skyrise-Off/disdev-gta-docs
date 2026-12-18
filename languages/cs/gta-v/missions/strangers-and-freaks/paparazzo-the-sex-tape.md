@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Quick Dip**: Jump into the pool while following Beverly.
-- **Money Shot**: Full face recognition reached in the chase.
+- **Quick Dip**: Skoč do bazénu, zatímco sleduješ Beverlyho.
+- **Money Shot**: Při honičce dosaženo plného rozpoznání obličeje.
 
 
 <small>Zdroje: GTA Wiki ([Paparazzo - The Sex Tape](https://gta.fandom.com/wiki/Paparazzo_-_The_Sex_Tape)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

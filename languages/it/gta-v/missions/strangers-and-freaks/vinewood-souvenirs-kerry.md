@@ -35,9 +35,7 @@ nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Hot on the Paws**: Keep near Dexie for the whole chase.
+- **Hot on the Paws**: Resta vicino a Dexie per tutto l'inseguimento.
 
 
 <small>Fonti: GTA Wiki ([Vinewood Souvenirs - Kerry](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Kerry)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

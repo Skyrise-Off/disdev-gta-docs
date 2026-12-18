@@ -1,21 +1,21 @@
 ---
-title: "Dock worker"
+title: "Scaricatore di porto"
 parent: "Trasporti e consegne"
 grand_parent: "Lavori roleplay"
 nav_order: 35
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/docker.html"
-description: "Loading and moving containers in the harbour."
+description: "Carico e movimentazione di container nel porto."
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/groups/jobs.html"
+nav_url: "/it/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Dock worker
+# Scaricatore di porto
 
-Loading and moving containers in the harbour.
+Carico e movimentazione di container nel porto.
 
 <dl class="dd-facts">
 <div><dt>Modalità</dt><dd><span class="vval">Idea roleplay</span></dd></div>
@@ -50,14 +50,12 @@ Questa pagina è un’idea di roleplay, non qualcosa che il gioco mostra: solo i
 
 ## Idee di attività
 
-- Container handling
-- Forklift work
-- Towing trailers
+- Gestione dei container
+- Lavoro con il carrello elevatore
+- Traino di rimorchi
 
 ## Fonti
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = lavori e attività mostrati dal gioco; frameworks = lavori e gang predefiniti letti nel codice pubblico (con commit e data); ideas = idee di lavori roleplay di DisDev, non fatti del gioco.
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

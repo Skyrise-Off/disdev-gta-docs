@@ -1,21 +1,21 @@
 ---
-title: "Street vendor"
+title: "Vânzător ambulant"
 parent: "Comerț și media"
 grand_parent: "Meserii roleplay"
 nav_order: 27
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/street-vendor.html"
-description: "A small street stall. QBCore and Qbox call the job hotdog."
+description: "O mică tarabă pe stradă. QBCore și Qbox numesc jobul hotdog."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Street vendor
+# Vânzător ambulant
 
-A small street stall. QBCore and Qbox call the job hotdog.
+O mică tarabă pe stradă. QBCore și Qbox numesc jobul hotdog.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -40,14 +40,12 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Selling food on the street
-- Festival stands
-- Supplying a stall
+- Vânzarea de mâncare pe stradă
+- Standuri la festivaluri
+- Aprovizionarea unei tarabe
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

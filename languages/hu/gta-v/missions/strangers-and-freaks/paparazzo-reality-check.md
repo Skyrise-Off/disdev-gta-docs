@@ -35,9 +35,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Explosive Action!**: Beverly and his crew killed with one shot.
+- **Explosive Action!**: Beverly és a csapata megölve egyetlen lövéssel.
 
 
 <small>Források: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

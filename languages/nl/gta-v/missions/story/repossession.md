@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel I</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Premium Deluxe Motorsport, Pillbox Hill, Downtown, Los Santos</span></dd></div>
@@ -35,18 +35,16 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Mission Time**: Under 06:30 in total.
-- **Trail Blazer**: Set the petrol trail alight with a shot.
-- **Headshots**: 6 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
+- **Mission Time**: In totaal onder 06:30.
+- **Trail Blazer**: Steek het benzinespoor met een schot in brand.
+- **Headshots**: 6 kills met een headshot.
+- **Accuracy**: Schietnauwkeurigheid: 70% of beter.
 
 ## Ontgrendelde inhoud
 
 - Letter Scraps
-- New weapons in Ammu-Nation
+- Nieuwe wapens bij Ammu-Nation
 - Director Mode: Simeon Yetarian
-- Lamar is available for friend activities
+- Lamar is beschikbaar voor vriendenactiviteiten
 
 <small>Bronnen: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

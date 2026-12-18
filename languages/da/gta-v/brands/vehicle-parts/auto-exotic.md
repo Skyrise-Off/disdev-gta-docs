@@ -19,7 +19,7 @@ nav_url: "/da/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AutoExotic-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Mod shop</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Tuningværksted</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Auto Exotic](https://gta.fandom.com/wiki/Auto_Exotic)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

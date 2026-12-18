@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/companies/press.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Prattle-GTAV-NewsFeedLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Celebrity gossip magazine</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Klatschmagazin</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">People</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Prattle](https://gta.fandom.com/wiki/Prattle)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

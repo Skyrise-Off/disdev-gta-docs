@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm III</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Los Santos International Airport</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Time**: Under 05:30 in total.
-- **Floor It**: Max out the speed of any car.
-- **Clean Escape**: Wanted level shaken off in under 02:00.
-- **News Hound**: Weazel News camera view kept for 15 s.
+- **Time**: Toplamda 05:30'un altında.
+- **Floor It**: Herhangi bir aracın hızını sonuna kadar çıkar.
+- **Clean Escape**: Aranma seviyesi 02:00'den kısa sürede atlatıldı.
+- **News Hound**: Weazel News kamera görüntüsü 15 sn korundu.
 
 
 <small>Kaynaklar: GTA Wiki ([Legal Trouble](https://gta.fandom.com/wiki/Legal_Trouble)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

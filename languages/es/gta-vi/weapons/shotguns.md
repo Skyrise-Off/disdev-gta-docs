@@ -16,7 +16,7 @@ generated: true
 
 | Arma | Dónde conseguirla | Fiabilidad |
 |---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Fabricante: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Una sola fuente |
+| **Fortune &amp; Son Moreland 850**<br><small>Fabricante: Fortune &amp; Son</small> | Ammu-Nation <small>(descuento en Gear Up)</small> | Una sola fuente |
 | **Fortune &amp; Son Gorse 425**<br><small>Fabricante: Fortune &amp; Son</small> | Ammu-Nation | Una sola fuente |
 | **Shrewsbury Drifter**<br><small>Fabricante: Shrewsbury</small> | Ammu-Nation | Una sola fuente |
 | **Shrewsbury Hobo**<br><small>Fabricante: Shrewsbury</small> | Ammu-Nation | Una sola fuente |
@@ -34,5 +34,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

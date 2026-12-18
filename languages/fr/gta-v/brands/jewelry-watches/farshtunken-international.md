@@ -19,7 +19,7 @@ nav_url: "/fr/gta-v/brands/jewelry-watches.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:FarshtunkenInternational-GTAV-Logo-Texture.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">High-end jewelry and accessories</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Bijoux et accessoires haut de gamme</span></dd></div>
 <div><dt>Jeux</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Farshtunken International](https://gta.fandom.com/wiki/Farshtunken_International)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

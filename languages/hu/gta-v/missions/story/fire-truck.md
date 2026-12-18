@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, III. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **What is your Emergency?**: Dial 911 for the fire department.
-- **Not a Scratch**: The Fire Truck handed over without a scratch.
+- **What is your Emergency?**: Hívd a 911-et a tűzoltóságért.
+- **Not a Scratch**: A Fire Truck karc nélkül átadva.
 
 
 <small>Források: GTA Wiki ([Fire Truck (mission)](https://gta.fandom.com/wiki/Fire_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

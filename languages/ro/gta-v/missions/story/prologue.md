@@ -39,8 +39,6 @@ Wiki-ul nu listează obiective pentru medalia de aur.
 
 ## Conținut deblocat
 
-- Access to GTA Online
+- Acces la GTA Online
 
 <small>Surse: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

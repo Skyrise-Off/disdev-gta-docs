@@ -27,7 +27,7 @@ nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Lugar</dt><dd><span class="vval">Desconocido</span></dd></div>
 <div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a></span></dd></div>
 <div><dt>Desbloquea</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Recompensa</dt><dd><span class="vval">$10,000 per bail jumper (if brought alive), $5,000 per bail jumper (if killed)</span></dd></div>
+<div><dt>Recompensa</dt><dd><span class="vval">$10,000 por fugado de fianza (si se entrega vivo), $5,000 por fugado de fianza (si muere)</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts del juego</dt><dd><span class="vval">scripts de este personaje: <code>maude1</code>, <code>bailbond1</code>, <code>bailbond2</code>, <code>bailbond3</code>, <code>bailbond4</code>, <code>launcher_maude</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ El wiki no lista objetivos de medalla de oro.
 
 
 <small>Fuentes: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

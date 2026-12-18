@@ -19,7 +19,7 @@ nav_url: "/cs/gta-v/companies/books.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Number2Comics-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Comic book publisher</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Vydavatel komiksů</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">Marvel Comics, DC Comics</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Number 2 Comics](https://gta.fandom.com/wiki/Number_2_Comics)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

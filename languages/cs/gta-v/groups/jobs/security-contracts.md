@@ -1,21 +1,21 @@
 ---
-title: "Security Contracts"
+title: "Bezpečnostní zakázky"
 parent: "Práce v GTA Online"
 grand_parent: "Povolání"
 nav_order: 9
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/security-contracts.html"
-description: "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are…"
+description: "Od aktualizace Agency of The Contract dává Franklin Clinton CEO, VIP a prezidentům klubů menší zakázky před velkým klientem. U počítače v Agency se nabízejí…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security Contracts
+# Bezpečnostní zakázky
 
-From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are offered at the Agency computer, with a short wait between two contracts.
+Od aktualizace Agency of The Contract dává Franklin Clinton CEO, VIP a prezidentům klubů menší zakázky před velkým klientem. U počítače v Agency se nabízejí tři náhodné zakázky s krátkou pauzou mezi dvěma zakázkami.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -39,12 +39,10 @@ From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and cl
 
 ## Související stránky
 
-- <a href="security.html">Security guard and convoy driver</a> (Roleplayový nápad)
+- <a href="security.html">Ochranka a řidič konvoje</a> (Roleplayový nápad)
 
 ## Zdroje
 
 - <a href="https://gta.fandom.com/wiki/Security_Contracts" target="_blank" rel="noopener">GTA Wiki: Security Contracts</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

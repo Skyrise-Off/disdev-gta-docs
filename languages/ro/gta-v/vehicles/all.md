@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 0
 permalink: "/ro/gta-v/vehicles/all.html"
 icon: "search"
+description: "Toate vehiculele din GTA V și GTA Online pe o singură pagină (921). Caută după nume, model sau marcă ori filtrează după energie, clasă, marcă și…"
 lang: "ro"
 generated: true
 ---

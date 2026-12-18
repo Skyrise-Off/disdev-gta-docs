@@ -27,7 +27,7 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Loc</dt><dd><span class="vval">Grapeseed</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../strangers-and-freaks/assuming-the-truth.html">Assuming the Truth</a></span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval"><a href="../strangers-and-freaks/bearing-the-truth.html">Bearing the Truth</a></span></dd></div>
-<div><dt>Recompensă</dt><dd><span class="vval">New contact for Michael: Jimmy Boston</span></dd></div>
+<div><dt>Recompensă</dt><dd><span class="vval">Contact nou pentru Michael: Jimmy Boston</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">scripturile acestui personaj: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
 </dl>
@@ -35,9 +35,7 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Use the Force**: Object found without the detector.
+- **Use the Force**: Obiectul găsit fără detector.
 
 
 <small>Surse: GTA Wiki ([Chasing the Truth](https://gta.fandom.com/wiki/Chasing_the_Truth)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

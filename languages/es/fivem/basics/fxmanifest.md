@@ -15,23 +15,23 @@ generated: true
 
 | Campo | Significado |
 |---|---|
-| `fx_version` | Manifest version: `cerulean` (current; NUI in a secure context, NUI callbacks over `https://`), `bodacious`, `adamant`. |
-| `game` | `gta5` (FiveM), `rdr3` (RedM) or `common` (CitizenFX APIs only). |
-| `author / description / version` | Free metadata; any other key can be added the same way. |
-| `client_script(s)` | Files run on the client. The extension picks the runtime: `.lua`, `.js`, `.net.dll`. Globs work (`client/*.lua`). |
-| `server_script(s)` | Files run on the server. |
-| `shared_script(s)` | Files run on both sides (config, locales, `@ox_lib/init.lua`). |
-| `file(s)` | Files sent to clients without running them: NUI files, JSON, data files. |
-| `ui_page` | HTML page of the NUI (the file must also be in `files`). |
-| `dependency / dependencies` | Resources that must start first, and constraints: `/server:<build>`, `/onesync`, `/gameBuild:<build>`, `/native:<hash>`, `/policy:<name>`. |
-| `provide` | This resource replaces another one (for example `provide 'mysql-async'`). |
-| `data_file` | Game data file of a given type: `data_file 'HANDLING_FILE' 'data/handling.meta'`. |
-| `this_is_a_map` | Marks a map resource (`this_is_a_map 'yes'`). |
-| `loadscreen` | HTML loading screen; `loadscreen_manual_shutdown 'yes'` keeps it until the script closes it. |
-| `escrow_ignore` | Files left readable when the resource goes through Asset Escrow. |
-| `server_only` | Clients download nothing from this resource. |
-| `node_version` | Node.js version of server JS: `16` by default, `22` available. |
-| `lua54` | Deprecated: every Lua script now runs on Lua 5.4. |
+| `fx_version` | Versión del manifiesto: `cerulean` (actual; NUI en contexto seguro, callbacks NUI por `https://`), `bodacious`, `adamant`. |
+| `game` | `gta5` (FiveM), `rdr3` (RedM) o `common` (solo APIs de CitizenFX). |
+| `author / description / version` | Metadatos libres; se puede añadir cualquier otra clave de la misma forma. |
+| `client_script(s)` | Archivos que se ejecutan en el cliente. La extensión decide el entorno: `.lua`, `.js`, `.net.dll`. Se admiten globs (`client/*.lua`). |
+| `server_script(s)` | Archivos que se ejecutan en el servidor. |
+| `shared_script(s)` | Archivos que se ejecutan en ambos lados (configuración, idiomas, `@ox_lib/init.lua`). |
+| `file(s)` | Archivos que se envían a los clientes sin ejecutarse: archivos NUI, JSON, archivos de datos. |
+| `ui_page` | Página HTML de la NUI (el archivo también debe estar en `files`). |
+| `dependency / dependencies` | Recursos que deben iniciarse antes, y restricciones: `/server:<build>`, `/onesync`, `/gameBuild:<build>`, `/native:<hash>`, `/policy:<name>`. |
+| `provide` | Este recurso sustituye a otro (por ejemplo `provide 'mysql-async'`). |
+| `data_file` | Archivo de datos del juego de un tipo concreto: `data_file 'HANDLING_FILE' 'data/handling.meta'`. |
+| `this_is_a_map` | Marca un recurso de mapa (`this_is_a_map 'yes'`). |
+| `loadscreen` | Pantalla de carga en HTML; `loadscreen_manual_shutdown 'yes'` la mantiene hasta que el script la cierra. |
+| `escrow_ignore` | Archivos que quedan legibles cuando el recurso pasa por Asset Escrow. |
+| `server_only` | Los clientes no descargan nada de este recurso. |
+| `node_version` | Versión de Node.js del JS de servidor: `16` por defecto, `22` disponible. |
+| `lua54` | Obsoleto: ahora todos los scripts Lua se ejecutan en Lua 5.4. |
 
 ## Ejemplo
 
@@ -52,7 +52,5 @@ files { 'web/index.html', 'web/assets/*' }
 
 dependencies { 'ox_lib', 'oxmysql', '/onesync' }
 ```
-
-<small>Las descripciones técnicas están en inglés.</small>
 
 <small>Fuentes: [Cfx documentation](https://docs.fivem.net/docs/scripting-reference/resource-manifest/resource-manifest/). Consultado el 2026-12-13.</small>

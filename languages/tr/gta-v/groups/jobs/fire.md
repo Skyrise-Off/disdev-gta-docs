@@ -1,21 +1,21 @@
 ---
-title: "Firefighter"
+title: "İtfaiyeci"
 parent: "Kamu hizmetleri"
 grand_parent: "Roleplay meslekleri"
 nav_order: 16
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/fire.html"
-description: "The fire department. The base QBCore and Qbox job lists have no fire job: servers add it themselves."
+description: "İtfaiye. QBCore ve Qbox'ın temel meslek listelerinde itfaiye mesleği yoktur: server'lar onu kendileri ekler."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Firefighter
+# İtfaiyeci
 
-The fire department. The base QBCore and Qbox job lists have no fire job: servers add it themselves.
+İtfaiye. QBCore ve Qbox'ın temel meslek listelerinde itfaiye mesleği yoktur: server'lar onu kendileri ekler.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -51,14 +51,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Fire calls
-- Vehicle rescue
-- Fire safety checks in businesses
+- Yangın çağrıları
+- Araçtan kurtarma
+- İşletmelerde yangın güvenliği kontrolleri
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

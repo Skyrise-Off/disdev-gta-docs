@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/companies/internet.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Eyefind.info-GTA4-logo.PNG) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Website, Search Engine</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Website, zoekmachine</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">Google, Yahoo!, Microsoft Bing</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Eyefind.info](https://gta.fandom.com/wiki/Eyefind.info)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

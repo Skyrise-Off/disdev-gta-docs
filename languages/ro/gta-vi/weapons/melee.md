@@ -16,11 +16,11 @@ generated: true
 
 | Armă | Unde se obține | Încredere |
 |---|---|---|
-| **Baseball Bat** | Se găsește în lume <small>(beachfront deck, Key Lento)</small> | O singură sursă |
+| **Baseball Bat** | Se găsește în lume <small>(terasă pe plajă, Key Lento)</small> | O singură sursă |
 | **Brass Knuckles** | Ammu-Nation | O singură sursă |
-| **Hammer** | Se găsește în lume <small>(tool storage areas)</small> | O singură sursă |
-| **Golf Club** | Se găsește în lume <small>(under a porch, Key Lento)</small> | O singură sursă |
-| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | O singură sursă |
+| **Hammer** | Se găsește în lume <small>(spații de depozitare a uneltelor)</small> | O singură sursă |
+| **Golf Club** | Se găsește în lume <small>(sub o verandă, Key Lento)</small> | O singură sursă |
+| **Knife** | Ammu-Nation <small>(tipurile variază) sau explorare</small> | O singură sursă |
 | **Heavy-Duty Blade** | Nu este precizat de sursă | O singură sursă |
 | **Wrench** | Se găsește în lume <small>(Key Lento)</small> | O singură sursă |
 | **Pool Cue** | Nu este precizat de sursă | O singură sursă |
@@ -32,5 +32,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

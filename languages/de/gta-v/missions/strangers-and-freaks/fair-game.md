@@ -35,10 +35,8 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 
 ## Goldmedaillen-Ziele
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Kein Elch bemerkt dich.
+- **Heart Hunter**: 3 Elche mit einem Herzschuss getötet.
 
 
 <small>Quellen: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

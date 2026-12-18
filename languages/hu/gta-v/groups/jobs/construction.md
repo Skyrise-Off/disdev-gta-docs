@@ -1,21 +1,21 @@
 ---
-title: "Construction worker"
+title: "Építőmunkás"
 parent: "Mezőgazdaság és mindennapok"
 grand_parent: "Roleplay foglalkozások"
 nav_order: 34
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/construction.html"
-description: "Building sites and road works with heavy machines."
+description: "Ez az oldal roleplay-ötlet, nem a játék mutatja: csak a munkák nevei és rangjai származnak a keretrendszerek nyilvános kódjából."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Construction worker
+# Építőmunkás
 
-Building sites and road works with heavy machines.
+Építkezések és útépítések nehézgépekkel.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">Roleplay-ötlet</span></dd></div>
@@ -55,14 +55,12 @@ Ez az oldal roleplay-ötlet, nem a játék mutatja: csak a munkák nevei és ran
 
 ## Tevékenységötletek
 
-- Moving earth
-- Pouring concrete
-- Road works
+- Földmozgatás
+- Betonozás
+- Útépítés
 
 ## Források
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = a játék által mutatott munkák és tevékenységek; frameworks = a nyilvános kódban olvasott alapértelmezett munkák és bandák (a commit és a dátum megadva); ideas = a DisDev roleplay munkaötletei, nem a játék tényei.
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

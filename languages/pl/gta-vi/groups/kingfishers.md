@@ -16,7 +16,7 @@ nav_url: "/pl/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: szczegóły fabuły. Kliknij, aby pokazać.</summary>
 
-Gang of the Grassrivers swamp that moves drugs and contraband from the coast and runs a black market in exotic animals. Rivals of Brian Heder's crew. Rivals: Brian Heder, Jason Duval, Donnie Carter. Allies: Arnold. Seen in: Gone Fishing, Gear Up, Clean Up After Donnie, Swamped.
+Gang z bagien Grassrivers, który przerzuca narkotyki i kontrabandę z wybrzeża oraz prowadzi czarny rynek egzotycznych zwierząt. Rywale ekipy Briana Hedera. Rywale: Brian Heder, Jason Duval, Donnie Carter. Sojusznicy: Arnold. Występuje w: Gone Fishing, Gear Up, Clean Up After Donnie, Swamped.
 
 </details>
 
@@ -32,5 +32,3 @@ Gang of the Grassrivers swamp that moves drugs and contraband from the coast and
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (3 operations, Grassrivers)</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

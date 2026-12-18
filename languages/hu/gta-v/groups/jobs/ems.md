@@ -1,21 +1,21 @@
 ---
-title: "Paramedic and doctor"
+title: "Mentős és orvos"
 parent: "Közszolgálatok"
 grand_parent: "Roleplay foglalkozások"
 nav_order: 15
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/ems.html"
-description: "Paramedics and doctors who answer emergency calls and treat injured players."
+description: "Mentősök és orvosok, akik segélyhívásokra reagálnak, és ellátják a sérült játékosokat."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Paramedic and doctor
+# Mentős és orvos
 
-Paramedics and doctors who answer emergency calls and treat injured players.
+Mentősök és orvosok, akik segélyhívásokra reagálnak, és ellátják a sérült játékosokat.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">Roleplay-ötlet</span></dd></div>
@@ -48,14 +48,12 @@ Ez az oldal roleplay-ötlet, nem a játék mutatja: csak a munkák nevei és ran
 
 ## Tevékenységötletek
 
-- Emergency calls by ambulance
-- Hospital shifts
-- Helicopter rescue
+- Segélyhívások mentővel
+- Kórházi műszakok
+- Helikopteres mentés
 
 ## Források
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = a játék által mutatott munkák és tevékenységek; frameworks = a nyilvános kódban olvasott alapértelmezett munkák és bandák (a commit és a dátum megadva); ideas = a DisDev roleplay munkaötletei, nem a játék tényei.
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

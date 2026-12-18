@@ -1,21 +1,21 @@
 ---
-title: "Taxi driver"
+title: "Taxisofőr"
 parent: "Szállítás és kiszállítás"
 grand_parent: "Roleplay foglalkozások"
 nav_order: 18
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/taxi.html"
-description: "Drivers who carry players across the city for a fare."
+description: "Sofőrök, akik díj ellenében szállítják a játékosokat a városban."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi driver
+# Taxisofőr
 
-Drivers who carry players across the city for a fare.
+Sofőrök, akik díj ellenében szállítják a játékosokat a városban.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">Roleplay-ötlet</span></dd></div>
@@ -42,19 +42,17 @@ Ez az oldal roleplay-ötlet, nem a játék mutatja: csak a munkák nevei és ran
 
 ## Tevékenységötletek
 
-- Fares from the street or the radio
-- Airport runs
-- Night shifts
+- Fuvarok az utcáról vagy a rádión át
+- Repülőtéri fuvarok
+- Éjszakai műszakok
 
 ## Kapcsolódó oldalak
 
-- <a href="taxi-jobs.html">Taxi jobs</a> (Történetmód)
-- <a href="taxi-work.html">Taxi Work</a> (GTA Online)
+- <a href="taxi-jobs.html">Taxis munkák</a> (Történetmód)
+- <a href="taxi-work.html">Taxizás</a> (GTA Online)
 
 ## Források
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = a játék által mutatott munkák és tevékenységek; frameworks = a nyilvános kódban olvasott alapértelmezett munkák és bandák (a commit és a dátum megadva); ideas = a DisDev roleplay munkaötletei, nem a játék tényei.
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

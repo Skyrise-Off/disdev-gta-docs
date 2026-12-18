@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Silent Snapper**: Photo of the princess taken unseen.
-- **Royal Drag**: Photo of the princess as she buys the drugs.
+- **Silent Snapper**: A hercegnőről fotó készítve észrevétlenül.
+- **Royal Drag**: Fotó a hercegnőről, ahogy a drogot veszi.
 
 
 <small>Források: GTA Wiki ([Paparazzo - The Highness](https://gta.fandom.com/wiki/Paparazzo_-_The_Highness)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

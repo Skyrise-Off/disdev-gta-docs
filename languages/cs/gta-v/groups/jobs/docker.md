@@ -1,21 +1,21 @@
 ---
-title: "Dock worker"
+title: "Přístavní dělník"
 parent: "Doprava a rozvoz"
 grand_parent: "Roleplayová povolání"
 nav_order: 35
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/docker.html"
-description: "Loading and moving containers in the harbour."
+description: "Nakládání a přesun kontejnerů v přístavu."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Dock worker
+# Přístavní dělník
 
-Loading and moving containers in the harbour.
+Nakládání a přesun kontejnerů v přístavu.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -50,14 +50,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Container handling
-- Forklift work
-- Towing trailers
+- Manipulace s kontejnery
+- Práce s vysokozdvižným vozíkem
+- Vlečení přívěsů
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -19,7 +19,7 @@ generated: true
 | **Wortham WCR1**<br><small>Fabrikant: Wortham</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
 | **Hawk &amp; Little .38**<br><small>Fabrikant: Hawk &amp; Little</small> | Ammu-Nation | Eén bron |
 | **Duke Mustang .357**<br><small>Fabrikant: Duke</small> | Ammu-Nation | Eén bron |
-| **Scorpio Akulus**<br><small>Fabrikant: Scorpio</small> | Alleen uitgebreide Ammu-Nation <small>or HUNT</small> | Eén bron |
+| **Scorpio Akulus**<br><small>Fabrikant: Scorpio</small> | Alleen uitgebreide Ammu-Nation <small>of HUNT</small> | Eén bron |
 | **Hawk &amp; Little Morgan**<br><small>Fabrikant: Hawk &amp; Little</small> | Item van de Ultimate Edition | Eén bron |
 
 ## Bronnen
@@ -28,5 +28,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

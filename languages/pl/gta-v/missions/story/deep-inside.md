@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część II</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Devin Weston</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Hayes Autos, Little Bighorn Avenue, South Los Santos</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 ## Cele złotego medalu
 
-- **Not a Scratch**: The JB 700 handed over almost intact.
-- **Fastest Speed**: Max out the speed of the JB 700.
-- **Stealthy Recasting**: Stealth takedown on the actor.
-- **Premature Ejector**: Ejector seat used within 10 s.
-- **Second Strike**: Run the actor down with the JB 700.
+- **Not a Scratch**: JB 700 oddany prawie bez uszkodzeń.
+- **Fastest Speed**: Wyciśnij maksymalną prędkość z JB 700.
+- **Stealthy Recasting**: Cichy atak na aktora.
+- **Premature Ejector**: Fotel katapultowy użyty w ciągu 10 s.
+- **Second Strike**: Przejedź aktora JB 700.
 
 
 <small>Źródła: GTA Wiki ([Deep Inside](https://gta.fandom.com/wiki/Deep_Inside)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

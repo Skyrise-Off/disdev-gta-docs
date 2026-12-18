@@ -35,11 +35,9 @@ nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
 
 ## Objetivos de medalla de oro
 
-- **Stalker**: Keep near Di Napoli.
-- **Accident and Emergency**: Hit nobody inside the hospital.
-- **Not a Scratch**: Nigel's car kept almost intact.
+- **Stalker**: Mantente cerca de Di Napoli.
+- **Accident and Emergency**: No atropelles a nadie dentro del hospital.
+- **Not a Scratch**: El coche de Nigel conservado casi intacto.
 
 
 <small>Fuentes: GTA Wiki ([Vinewood Souvenirs - Al Di Napoli](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Al_Di_Napoli)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

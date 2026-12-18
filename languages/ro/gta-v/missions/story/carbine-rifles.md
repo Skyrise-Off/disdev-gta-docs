@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea I</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Los Santos</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Swift Getaway**: Wanted level shaken off in under 02:00.
+- **Swift Getaway**: Nivelul de căutare pierdut în sub 02:00.
 
 ## Conținut deblocat
 
 - FIB
 
 <small>Surse: GTA Wiki ([Carbine Rifles](https://gta.fandom.com/wiki/Carbine_Rifles)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

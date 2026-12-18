@@ -5,20 +5,20 @@ grand_parent: "Gangy"
 nav_order: 11
 nav_exclude: true
 permalink: "/cs/gta-v/groups/oneil-brothers.html"
-description: "A family of rednecks around Grapeseed in Blaine County, minor enemies of the story. The ordinary Grapeseed and Alamo rednecks of the game data use the group…"
+description: "Rodina rednecků kolem Grapeseed v Blaine County, vedlejší nepřátelé příběhu. Běžní rednecci z Grapeseed a Alamo z herních dat používají skupinu pojmenovanou…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/gangs.html"
+nav_url: "/cs/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # O'Neil Brothers
 
-A family of rednecks around Grapeseed in Blaine County, minor enemies of the story. The ordinary Grapeseed and Alamo rednecks of the game data use the group named ambient_gang_hillbilly.
+Rodina rednecků kolem Grapeseed v Blaine County, vedlejší nepřátelé příběhu. Běžní rednecci z Grapeseed a Alamo z herních dat používají skupinu pojmenovanou ambient_gang_hillbilly.
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Redneck gang</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Gang rednecků</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Oblasti</dt><dd><span class="vval"><a href="../places/zones.html#grapes">Grapeseed</a></span></dd></div>
 <div><dt>Skupina vztahů</dt><dd><span class="vval"><code>ambient_gang_hillbilly</code></span></dd></div>
@@ -61,8 +61,6 @@ Trevor Philips Enterprises, <a href="../groups/varrios-los-aztecas.html">Varrios
 
 - <a href="https://gta.fandom.com/wiki/O'Neil_Brothers" target="_blank" rel="noopener">GTA Wiki: O'Neil Brothers</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Seznamy vozidel načtené 2026-12-17 z textů stránek vozidel na GTA Wiki a z kategorií wiki Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News a Vehicles requested via SecuroServ. Official = polepy, označení nebo vozidlo skupiny. Also seen = používáno se skupinou v misi nebo na ulici.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

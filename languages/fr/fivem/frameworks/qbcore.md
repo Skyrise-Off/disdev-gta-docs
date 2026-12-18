@@ -50,8 +50,8 @@ ensure [qb]
 | Callback serveur | <code>QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)</code><button type="button" class="vcopy" data-copy="QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)" data-done="Copié" aria-label="Copier QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | L'appeler du client | <code>QBCore.Functions.TriggerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="QBCore.Functions.TriggerCallback('res:name', function(result) end)" data-done="Copié" aria-label="Copier QBCore.Functions.TriggerCallback('res:name', function(result) end)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Données du joueur (client) | <code>QBCore.Functions.GetPlayerData()</code><button type="button" class="vcopy" data-copy="QBCore.Functions.GetPlayerData()" data-done="Copié" aria-label="Copier QBCore.Functions.GetPlayerData()" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Comptes d'argent | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) |
-| Tables de la base | `players` (key `citizenid`), `player_vehicles`, `bans`, `playerskins`, `inventories`… |
+| Comptes d'argent | `cash`, `bank`, `crypto` (l'argent sale est l'objet `markedbills`) |
+| Tables de la base | `players` (clé `citizenid`), `player_vehicles`, `bans`, `playerskins`, `inventories`… |
 
 ## Events
 
@@ -70,7 +70,5 @@ ensure [qb]
 
 - Chaque fonction serveur de `QBCore.Functions` est aussi un export : `exports['qb-core']:GetPlayer(source)`.
 - `QBCore:Server:OnPlayerLoaded` est un net event envoyé par le client : côté serveur, écoutez `QBCore:Server:PlayerLoaded`.
-
-<small>Les descriptions techniques sont en anglais.</small>
 
 <small>Versions : dernière publication ou version du manifeste vue le 2026-12-13. Sources: <a href="https://docs.qbcore.org/" rel="noopener">Documentation</a>, <a href="https://github.com/qbcore-fivem/qb-core" rel="noopener">GitHub</a>.</small>

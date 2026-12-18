@@ -21,7 +21,7 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte II</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
@@ -37,17 +37,15 @@ Esta misión es un golpe: [The Merryweather Heist](../../heists/the-merryweather
 
 ## Objetivos de medalla de oro
 
-- **Headshots**: 12 headshot kills.
-- **Accuracy**: Shooting accuracy: 80% or better.
-- **Ninja**: 12 stealth kills.
-- **No Alarms**: Reach the inside of the ship unseen.
-- **Container Hunter**: Container located in under 60 s.
-- **Salvager**: Container located in under 02:00.
-- **Time**: Under 14:30 in total.
-- **Show no Mercenary**: Every Merryweather pursuer killed.
-- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
+- **Headshots**: 12 muertes de un disparo en la cabeza.
+- **Accuracy**: Precisión de tiro: 80% o más.
+- **Ninja**: 12 muertes sigilosas.
+- **No Alarms**: Llega al interior del barco sin ser visto.
+- **Container Hunter**: Contenedor localizado en menos de 60 s.
+- **Salvager**: Contenedor localizado en menos de 02:00.
+- **Time**: En menos de 14:30 en total.
+- **Show no Mercenary**: Todos los perseguidores de Merryweather muertos.
+- **Weathering the Storm**: Perseguidores de Merryweather despistados en menos de 04:00.
 
 
 <small>Fuentes: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

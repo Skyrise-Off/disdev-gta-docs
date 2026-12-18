@@ -19,12 +19,12 @@ nav_url: "/es/gta-v/companies/internet.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ZiT-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">*Music identification service *Digital audio streaming service</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">*Servicio de identificación de música *Servicio de streaming de audio digital</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">GTA IV, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Símbolo bursátil</dt><dd><span class="vval"><code>BAWSAQ: ZIT</code></span></dd></div>
-<div><dt>Estado</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Estado</dt><dd><span class="vval">Activa</span></dd></div>
 <div><dt>Archivo del logo</dt><dd><span class="vval"><code>ZiT-GTAIV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([ZiT](https://gta.fandom.com/wiki/ZiT)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

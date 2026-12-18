@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, I. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Darnell Bros.</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Sneaky Pest**: Take the Bugstars van unseen.
+- **Sneaky Pest**: Vidd el a Bugstars furgont észrevétlenül.
 
 
 <small>Források: GTA Wiki ([Bugstars Equipment](https://gta.fandom.com/wiki/Bugstars_Equipment)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

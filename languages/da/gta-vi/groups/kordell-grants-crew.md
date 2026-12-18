@@ -1,5 +1,5 @@
 ---
-title: "Kordell Grant's crew"
+title: "Kordell Grants crew"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
@@ -12,11 +12,11 @@ nav_url: "/da/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Kordell Grant's crew
+# Kordell Grants crew
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klik for at vise.</summary>
 
-Bodybuilder robbery crew based at Ajax Gym in Vice Beach; former partners of Raul Bautista. Rivals: Raul Bautista, Jason Duval, Lucia Caminos. Seen in: Heavy Lifting, Making Gainz, Blood Sweat and Gear, Power Play, Team Building, VCIA Takedown.
+Røvercrew af bodybuildere med base i Ajax Gym i Vice Beach; tidligere partnere til Raul Bautista. Rivaler: Raul Bautista, Jason Duval, Lucia Caminos. Set i: Heavy Lifting, Making Gainz, Blood Sweat and Gear, Power Play, Team Building, VCIA Takedown.
 
 </details>
 
@@ -33,5 +33,3 @@ Bodybuilder robbery crew based at Ajax Gym in Vice Beach; former partners of Rau
 - <a href="https://gta.wiki/w/Francisco_Delgado" target="_blank" rel="noopener">GTA Wiki: Francisco Delgado</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

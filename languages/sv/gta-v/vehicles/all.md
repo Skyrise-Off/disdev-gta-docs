@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 0
 permalink: "/sv/gta-v/vehicles/all.html"
 icon: "search"
+description: "De 921 fordonen i GTA V och GTA Online på en sida. Sök på namn, modell eller märke, eller filtrera på drivning, klass, märke och uppdatering; adressen…"
 lang: "sv"
 generated: true
 ---

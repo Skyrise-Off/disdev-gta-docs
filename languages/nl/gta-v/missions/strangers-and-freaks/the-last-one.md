@@ -25,9 +25,9 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Sasquatch Hunter</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Mount Chiliad, Blaine County, San Andreas</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval">100% completion reached</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval">100% voltooiing bereikt</span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Beloning</dt><dd><span class="vval">Golden Peyote Plants will spawn if the player has collected all 27 Peyote Plants (enhanced version only)</span></dd></div>
+<div><dt>Beloning</dt><dd><span class="vval">Golden Peyote Plants verschijnen als de speler alle 27 Peyote Plants heeft verzameld (alleen Enhanced-versie)</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelscripts</dt><dd><span class="vval">scripts van dit personage: <code>thelastone</code>, <code>launcher_thelastone</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Wounded**: 3 shots on the Sasquatch before catching it.
-- **Hunter**: 4 animals killed during the Sasquatch chase.
-- **Mr Green**: Reach the scat site on foot.
+- **Wounded**: 3 schoten op de Sasquatch voordat je hem vangt.
+- **Hunter**: 4 dieren gedood tijdens de achtervolging van de Sasquatch.
+- **Mr Green**: Bereik de plek met de uitwerpselen te voet.
 
 
 <small>Bronnen: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

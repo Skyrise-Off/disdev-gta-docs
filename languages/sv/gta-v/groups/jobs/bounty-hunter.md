@@ -1,21 +1,21 @@
 ---
-title: "Bounty hunter"
+title: "Prisjägare"
 parent: "Säkerhet och prisjakt"
 grand_parent: "Roleplay-yrken"
 nav_order: 30
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/bounty-hunter.html"
-description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
+description: "Att hitta och föra in personer som eftersöks av ett borgenskontor. Ingår inte i ramverkens standardjobb."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bounty hunter
+# Prisjägare
 
-Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.
+Att hitta och föra in personer som eftersöks av ett borgenskontor. Ingår inte i ramverkens standardjobb.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -40,18 +40,16 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Tracking a target
-- Bringing a person to a bail office
-- Teaming up with police
+- Spåra ett mål
+- Föra en person till ett borgenskontor
+- Samarbete med polisen
 
 ## Relaterade sidor
 
-- <a href="bail-enforcement.html">Bail Office and bounties</a> (GTA Online)
+- <a href="bail-enforcement.html">Borgenskontor och prisjakt</a> (GTA Online)
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -16,7 +16,7 @@ generated: true
 
 | Silah | Nereden alınır | Güvenilirlik |
 |---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Üretici: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Tek kaynak |
+| **Fortune &amp; Son Moreland 850**<br><small>Üretici: Fortune &amp; Son</small> | Ammu-Nation <small>(Gear Up'ta indirim)</small> | Tek kaynak |
 | **Fortune &amp; Son Gorse 425**<br><small>Üretici: Fortune &amp; Son</small> | Ammu-Nation | Tek kaynak |
 | **Shrewsbury Drifter**<br><small>Üretici: Shrewsbury</small> | Ammu-Nation | Tek kaynak |
 | **Shrewsbury Hobo**<br><small>Üretici: Shrewsbury</small> | Ammu-Nation | Tek kaynak |
@@ -34,5 +34,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

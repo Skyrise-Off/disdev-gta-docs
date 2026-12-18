@@ -29,16 +29,14 @@ generated: true
 # Çeteler, gruplar ve meslekler
 
 <span id="groups-and-crime"></span><span id="law-enforcement-and-services-seen"></span><span id="jobs-businesses-and-activities-shown"></span>
-Facts about the gangs, services and jobs of GTA VI, each with its source and a confidence level. Rockstar's own pages come first. The wiki gta.wiki and guides (read on 17 December 2026) add more, always with a link and a confidence level; entries that mention story outcomes are folded behind a spoiler warning.
+GTA VI'nın çeteleri, hizmetleri ve meslekleri hakkında, her biri kaynağı ve bir güven düzeyiyle birlikte gerçekler. Önce Rockstar'ın kendi sayfaları gelir. gta.wiki wiki'si ve rehberler (17 Aralık 2026'da okundu) daha fazlasını ekler; her zaman bir bağlantı ve güven düzeyiyle birlikte. Hikâye sonuçlarından söz eden girdiler bir spoiler uyarısının arkasında katlanmıştır.
 
 {% include cards.html items=page.cards %}
 
 ## Bilerek dışarıda bırakılanlar
 
-- Entries whose wiki page is flagged as partly built from pre-release leaks: not published, not mentioned.
-- Vehicle lists of gangs and companies: they rest on one source, so they are not published.
-- Any official job list: none is public. The jobs below are activities and side hustles described by the wiki, not a job system.
+- Wiki sayfası kısmen yayın öncesi sızıntılardan oluşturulmuş olarak işaretlenen girdiler: yayımlanmaz, anılmaz.
+- Çetelerin ve şirketlerin araç listeleri: tek bir kaynağa dayandıkları için yayımlanmaz.
+- Resmi bir meslek listesi: herkese açık olan yok. Aşağıdaki meslekler, bir meslek sistemi değil, wiki'nin anlattığı etkinlikler ve yan işlerdir.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

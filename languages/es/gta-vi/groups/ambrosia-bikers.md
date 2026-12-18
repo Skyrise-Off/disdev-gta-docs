@@ -1,10 +1,10 @@
 ---
-title: "The biker gang of Ambrosia"
+title: "La banda de moteros de Ambrosia"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provides the jobs and the local biker gang provides almost everything else. A…"
+description: "Rockstar dice que en Ambrosia, en el corazón de Leonida, una refinería de azúcar da los empleos y la banda de moteros local da casi todo lo demás. Una…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"
@@ -12,12 +12,12 @@ nav_url: "/es/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# The biker gang of Ambrosia
+# La banda de moteros de Ambrosia
 
-Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provides the jobs and the local biker gang provides almost everything else. A screenshot shows a motorcycle gang riding together in matching leather vests on an Ambrosia road. The gang has no official name yet.
+Rockstar dice que en Ambrosia, en el corazón de Leonida, una refinería de azúcar da los empleos y la banda de moteros local da casi todo lo demás. Una captura muestra a una banda de motos recorriendo juntos una carretera de Ambrosia con chalecos de cuero iguales. La banda aún no tiene nombre oficial.
 
 <dl class="dd-facts">
-<div><dt>Tipo de fuente</dt><dd><span class="vval">screenshot and region text</span></dd></div>
+<div><dt>Tipo de fuente</dt><dd><span class="vval">captura y texto de la región</span></dd></div>
 <div><dt>Fiabilidad</dt><dd><span class="vval">Oficial (Rockstar)</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Ambrosia</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provid
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/ambrosia" target="_blank" rel="noopener">Rockstar: Ambrosia</a>
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

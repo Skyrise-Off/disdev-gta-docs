@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea III</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
@@ -39,5 +39,3 @@ Wiki-ul nu listează obiective pentru medalia de aur.
 
 
 <small>Surse: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

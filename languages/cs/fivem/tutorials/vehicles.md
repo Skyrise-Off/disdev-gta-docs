@@ -4,7 +4,7 @@ parent: "Návody"
 grand_parent: "FiveM"
 nav_order: 6
 permalink: "/cs/fivem/tutorials/vehicles.html"
-description: "Custom vehicles are streamed by a resource: players download them when they join. There are two kinds:"
+description: "Vlastní vozidla streamuje resource: hráči si je stahují při připojení. Existují dva druhy:"
 lang: "cs"
 generated: true
 ---
@@ -13,32 +13,32 @@ generated: true
 
 # Přidání vozidel
 
-Custom vehicles are streamed by a resource: players download them when they join. There are two kinds:
+Vlastní vozidla streamuje resource: hráči si je stahují při připojení. Existují dva druhy:
 
-| Kind | What it does | Files |
+| Druh | Co dělá | Soubory |
 |---|---|---|
-| **Add-on** | Adds a new model with its own spawn name, next to the game's vehicles | Models in `stream/` **and** meta files declared with `data_file` |
-| **Replace** | Swaps the look of an existing game model (same spawn name, for example `police`) | Only the models in `stream/`, named exactly like the original |
+| **Add-on** | Přidá nový model s vlastním spawn názvem vedle vozidel hry | Modely ve `stream/` **a** meta soubory deklarované pomocí `data_file` |
+| **Replace** | Změní vzhled existujícího herního modelu (stejný spawn název, například `police`) | Jen modely ve `stream/`, pojmenované přesně jako originál |
 
 {: .tip }
-**Tip:** Prefer add-ons: they do not change the game's own vehicles, and you can remove them without side effects. Before you add a model, check it does not already exist in the game in our [vehicle catalogue](../../gta-v/vehicles/catalogue/index.md); a recent model may just need a higher [game build](../basics/sv-enforcegamebuild.md).
+**Tip:** Dávej přednost add-onům: nemění vozidla samotné hry a lze je odebrat bez vedlejších účinků. Než model přidáš, zkontroluj v našem [katalogu vozidel](../../gta-v/vehicles/catalogue/index.md), že ve hře už neexistuje; nedávný model může jen potřebovat vyšší [build hry](../basics/sv-enforcegamebuild.md).
 
-## 1. Look at the files you received
+## 1. Prohlédni si soubory, které jsi dostal
 
-An add-on vehicle usually comes with:
+Add-on vozidlo obvykle přichází s:
 
-| File | Role |
+| Soubor | Role |
 |---|---|
-| `name.yft`, `name_hi.yft` | Model (normal and high detail) |
-| `name.ytd` | Textures |
-| `name+hi.ytd` (optional) | High-detail textures |
-| `vehicles.meta` | Model name, handling name, class, sounds, layout, wheels |
-| `carvariations.meta` | Colour combinations, liveries, extras, kits |
-| `handling.meta` | Driving behaviour (speed, grip, mass) |
-| `carcols.meta` (optional) | Mod kits, sirens and lights |
-| `vehiclelayouts.meta` (optional) | Seat and door animations of unusual vehicles |
+| `name.yft`, `name_hi.yft` | Model (běžný a s vysokým detailem) |
+| `name.ytd` | Textury |
+| `name+hi.ytd` (volitelné) | Textury s vysokým detailem |
+| `vehicles.meta` | Název modelu, název handlingu, třída, zvuky, rozložení, kola |
+| `carvariations.meta` | Kombinace barev, polepy, extras, kity |
+| `handling.meta` | Chování při jízdě (rychlost, přilnavost, hmotnost) |
+| `carcols.meta` (volitelné) | Mod kity, sirény a světla |
+| `vehiclelayouts.meta` (volitelné) | Animace sedadel a dveří neobvyklých vozidel |
 
-## 2. Build the resource
+## 2. Sestavení resourcu
 
 ```text
 resources/[vehicles]/myvehicle/
@@ -75,22 +75,22 @@ data_file 'VEHICLE_VARIATION_FILE' 'data/carvariations.meta'
 ```
 
 {: .note }
-**Poznámka:** Every file named in `data_file` must also be listed in `files`, or clients never receive it. The `stream` folder needs no line: everything in it is streamed automatically.
+**Poznámka:** Každý soubor uvedený v `data_file` musí být uveden i ve `files`, jinak ho klienti nikdy nedostanou. Složka `stream` žádný řádek nepotřebuje: vše v ní se streamuje automaticky.
 
-For a **replace**, the resource only needs `fx_version`, `game` and the `stream/` folder with files named like the original (`police.yft`, `police_hi.yft`, `police.ytd`).
+U **replace** resource potřebuje jen `fx_version`, `game` a složku `stream/` se soubory pojmenovanými jako originál (`police.yft`, `police_hi.yft`, `police.ytd`).
 
-## 3. Start it
+## 3. Spuštění
 
 ```cfg
 ensure myvehicle
 ```
 
-Then `refresh` and `ensure myvehicle` in the console, or restart the server. Reconnect to load the new model.
+Pak `refresh` a `ensure myvehicle` v konzoli, nebo restartuj server. Pro načtení nového modelu se znovu připoj.
 
-## 4. Test the spawn
+## 4. Test spawnu
 
-1. Find the model name: the `<modelName>` value in `vehicles.meta` (not the file name of a zip).
-2. Spawn it with your framework's admin command (`/car myvehicle` on ESX, QBCore and Qbox, with admin rights) or a small test script:
+1. Najdi název modelu: hodnota `<modelName>` ve `vehicles.meta` (ne název souboru zipu).
+2. Spawni ho admin příkazem svého frameworku (`/car myvehicle` na ESX, QBCore a Qbox, s právy správce) nebo malým testovacím skriptem:
 
 ```lua
 RegisterCommand('testveh', function(_, args)
@@ -107,23 +107,21 @@ RegisterCommand('testveh', function(_, args)
 end, false)
 ```
 
-3. To show a proper name instead of `NULL` or `CARNOTFOUND`, add a text entry on the client: `AddTextEntry('MYVEHICLE', 'My Vehicle')`, where the key is the `<gameName>` of `vehicles.meta`.
+3. Aby se místo `NULL` nebo `CARNOTFOUND` zobrazil správný název, přidej na klientu textový záznam: `AddTextEntry('MYVEHICLE', 'My Vehicle')`, kde klíč je `<gameName>` ze `vehicles.meta`.
 
-## Troubleshooting
+## Řešení potíží
 
-| Problem | Fix |
+| Problém | Oprava |
 |---|---|
-| "Model not found" / nothing spawns | Folder not started, files outside `stream/`, wrong model name, or a game model that needs a higher [build](../basics/sv-enforcegamebuild.md). |
-| Vehicle invisible or textures missing | Oversized textures: see [Streaming and asset limits](streaming.md). |
-| Drives like another car | `handlingName` in `vehicles.meta` does not match a `handlingName` in `handling.meta`, or two resources define the same handling name. |
-| Name shows `NULL` | Add the text entry (step 4.3). |
-| Game crash when the car appears | Broken model or meta file; remove resources one by one to find it, and check `carcols.meta` kit IDs are unique. |
-| Two packs fight over the same car | Two resources stream the same file name: keep one. |
+| „Model not found“ / nic se nespawnuje | Složka není spuštěna, soubory jsou mimo `stream/`, špatný název modelu, nebo herní model vyžaduje vyšší [build](../basics/sv-enforcegamebuild.md). |
+| Vozidlo neviditelné nebo chybí textury | Příliš velké textury: viz [Streamování a limity assetů](streaming.md). |
+| Jede jako jiné auto | `handlingName` ve `vehicles.meta` neodpovídá žádnému `handlingName` v `handling.meta`, nebo dva resourcy definují stejný název handlingu. |
+| Název ukazuje `NULL` | Přidej textový záznam (krok 4.3). |
+| Pád hry při objevení auta | Rozbitý model nebo meta soubor; odebírej resourcy jeden po druhém, abys ho našel, a zkontroluj, že ID kitů v `carcols.meta` jsou unikátní. |
+| Dva balíčky se perou o stejné auto | Dva resourcy streamují stejný název souboru: ponech jeden. |
 
-## Next steps
+## Další kroky
 
-- [Streaming and asset limits](streaming.md).
-
-<small>Technické popisy jsou v angličtině.</small>
+- [Streamování a limity assetů](streaming.md).
 
 <small>Zdroje: [Cfx: resource manifest (data_file)](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: data files](https://docs.fivem.net/docs/game-references/data-files/), [Cfx: vehicle models](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/). Navštíveno 2026-12-13.</small>

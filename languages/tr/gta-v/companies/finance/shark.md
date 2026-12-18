@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/companies/finance.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Sharkcompany-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Credit card company</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Kredi kartı şirketi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Shark (company)](https://gta.fandom.com/wiki/Shark_%28company%29)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

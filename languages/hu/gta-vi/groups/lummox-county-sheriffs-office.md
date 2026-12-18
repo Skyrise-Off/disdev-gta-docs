@@ -4,7 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and…"
+description: "Lummox County seriffje SWAT Special Response Unittal; saját őrse nincs, az autók a moreau-i Highway Patrol őrsnél parkolnak. Festés: fekete és arany,…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 # Lummox County Sheriff's Office (LSO)
 
-Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and gold, SHERIFF lettering; tactical units black and grey.
+Lummox County seriffje SWAT Special Response Unittal; saját őrse nincs, az autók a moreau-i Highway Patrol őrsnél parkolnak. Festés: fekete és arany, SHERIFF felirat; a taktikai egységek feketék és szürkék.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">County sheriff</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Megyei seriff</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
 <div><dt>Hely</dt><dd><span class="vval">Lummox County</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval"><a href="../characters.html">Daniel Corman, Chris Deponte</a></span></dd></div>
@@ -28,5 +28,3 @@ Sheriff of Lummox County with a SWAT Special Response Unit; no station of its ow
 - <a href="https://gta.wiki/w/Lummox_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Lummox County Sheriff's Office</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

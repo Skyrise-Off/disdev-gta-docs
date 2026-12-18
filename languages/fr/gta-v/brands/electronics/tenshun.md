@@ -19,7 +19,7 @@ nav_url: "/fr/gta-v/brands/electronics.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Tenshun-Logo-GTAO.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Consumer electronics &amp; industrial equipment</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Électronique grand public et équipement industriel</span></dd></div>
 <div><dt>Jeux</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 ## Produits
 
-- Products
+- Produits
 
 
 <small>Sources: GTA Wiki ([Tenshun](https://gta.fandom.com/wiki/Tenshun)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

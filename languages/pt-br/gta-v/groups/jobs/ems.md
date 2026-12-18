@@ -1,21 +1,21 @@
 ---
-title: "Paramedic and doctor"
+title: "Paramédico e médico"
 parent: "Serviços públicos"
 grand_parent: "Trabalhos de roleplay"
 nav_order: 15
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/jobs/ems.html"
-description: "Paramedics and doctors who answer emergency calls and treat injured players."
+description: "Paramédicos e médicos que atendem chamados de emergência e tratam jogadores feridos."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Paramedic and doctor
+# Paramédico e médico
 
-Paramedics and doctors who answer emergency calls and treat injured players.
+Paramédicos e médicos que atendem chamados de emergência e tratam jogadores feridos.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">Ideia de roleplay</span></dd></div>
@@ -48,14 +48,12 @@ Esta página é uma ideia de roleplay, não algo que o jogo mostra: só os nomes
 
 ## Ideias de atividades
 
-- Emergency calls by ambulance
-- Hospital shifts
-- Helicopter rescue
+- Chamados de emergência de ambulância
+- Turnos no hospital
+- Resgate de helicóptero
 
 ## Fontes
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = empregos e atividades mostrados pelo jogo; frameworks = empregos e gangues padrão lidos no código público (commit e data indicados); ideas = ideias de empregos de roleplay da DisDev, não fatos do jogo.
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

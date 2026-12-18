@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/companies/books.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:SpinesBookshop-GTAVe-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Bookstore</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Boekhandel</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">Borders Book &amp; Music</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Spines Bookshop](https://gta.fandom.com/wiki/Spines_Bookshop)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

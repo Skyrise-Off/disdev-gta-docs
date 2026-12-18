@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část I</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Premium Deluxe Motorsport, Pillbox Hill, Downtown, Los Santos</span></dd></div>
@@ -35,18 +35,16 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Mission Time**: Under 06:30 in total.
-- **Trail Blazer**: Set the petrol trail alight with a shot.
-- **Headshots**: 6 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
+- **Mission Time**: Celkem pod 06:30.
+- **Trail Blazer**: Zapal stopu z benzínu výstřelem.
+- **Headshots**: 6 zabití střelou do hlavy.
+- **Accuracy**: Přesnost střelby: 70 % nebo lepší.
 
 ## Odemčený obsah
 
-- Letter Scraps
-- New weapons in Ammu-Nation
+- Útržky dopisů
+- Nové zbraně v Ammu-Nation
 - Director Mode: Simeon Yetarian
-- Lamar is available for friend activities
+- Lamar je dostupný pro aktivity s přáteli
 
 <small>Zdroje: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

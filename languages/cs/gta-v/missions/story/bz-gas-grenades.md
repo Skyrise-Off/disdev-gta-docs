@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část I</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Darnell Bros.</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Loose Cargo**: Shoot the rear doors so the cargo falls out.
+- **Loose Cargo**: Zastřel zadní dveře, aby náklad vypadl.
 
 
 <small>Zdroje: GTA Wiki ([BZ Gas Grenades](https://gta.fandom.com/wiki/BZ_Gas_Grenades)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

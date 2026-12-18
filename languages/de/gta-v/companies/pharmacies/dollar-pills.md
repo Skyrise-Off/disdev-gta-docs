@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/companies/pharmacies.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:DollarPillsLogo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Pharmacy brand</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Apothekenmarke</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Dollar Pills](https://gta.fandom.com/wiki/Dollar_Pills)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

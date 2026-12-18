@@ -4,7 +4,7 @@ parent: "FiveM temelleri"
 grand_parent: "FiveM"
 nav_order: 7
 permalink: "/tr/fivem/basics/game-builds.html"
-description: "sv_enforceGameBuild sets which game update (DLC content) every player loads. Each build includes everything before it. Set it at startup (number or alias),…"
+description: "sv_enforceGameBuild, her oyuncunun hangi oyun güncellemesini (DLC içeriğini) yükleyeceğini belirler. Her build, kendisinden öncekilerin hepsini içerir.…"
 lang: "tr"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # Oyun build’leri
 
-`sv_enforceGameBuild` sets which game update (DLC content) every player loads. Each build includes everything before it. Set it at startup (number or alias), or require a minimum in a manifest with `dependency '/gameBuild:<value>'`.
+`sv_enforceGameBuild`, her oyuncunun hangi oyun güncellemesini (DLC içeriğini) yükleyeceğini belirler. Her build, kendisinden öncekilerin hepsini içerir. Başlangıçta ayarla (sayı veya takma ad) ya da bir manifest'te `dependency '/gameBuild:<value>'` ile asgari bir build iste.
 
 Tüm ayrıntılar (ayarlama, Legacy ve Enhanced, kodda kontrol, sık hatalar, her build’in içeriği): [sv_enforceGameBuild](sv-enforcegamebuild.md).
 
@@ -38,10 +38,8 @@ Tüm ayrıntılar (ayarlama, Legacy ve Enhanced, kodda kontrol, sık hatalar, he
 | <code>sv_enforceGameBuild 3751</code><button type="button" class="vcopy" data-copy="sv_enforceGameBuild 3751" data-done="Kopyalandı" aria-label="Kopyala sv_enforceGameBuild 3751" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> | `mp2025_02` | A Safehouse in the Hills | 2025 |
 | <code>sv_enforceGameBuild 3889</code><button type="button" class="vcopy" data-copy="sv_enforceGameBuild 3889" data-done="Kopyalandı" aria-label="Kopyala sv_enforceGameBuild 3889" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> | `mp2026_01` | The Kortz Center Heist | 2026 |
 
-- FiveM for GTA V Enhanced supports only the latest build, loaded when the convar is missing; `sv_enforceGameBuild 1` gives the base game without DLC. The older builds apply to FiveM Legacy.
-- Build 1604 also contains every update released before Arena War (2013 to 2018).
-- Some content of the game data exists only on GTA V Enhanced: the five Expanded & Enhanced vehicles (pack `mpg9ec`) do not spawn on FiveM Legacy. They are marked « Enhanced only » in our [vehicle catalogue](../../gta-v/vehicles/catalogue/index.md).
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+- GTA V Enhanced için FiveM yalnızca en son build'i destekler; convar eksikse o yüklenir; `sv_enforceGameBuild 1` DLC'siz temel oyunu verir. Eski build'ler FiveM Legacy için geçerlidir.
+- Build 1604, Arena War'dan önce çıkan tüm güncellemeleri (2013'ten 2018'e) de içerir.
+- Oyun verisindeki bazı içerikler yalnızca GTA V Enhanced'da bulunur: beş Expanded & Enhanced araç (`mpg9ec` paketi) FiveM Legacy'de oluşmaz. [Araç kataloğumuzda](../../gta-v/vehicles/catalogue/index.md) « Yalnızca Enhanced » olarak işaretlenmiştir.
 
 <small>Kaynaklar: [Cfx documentation](https://docs.fivem.net/docs/server-manual/server-commands/#sv_enforcegamebuild-build). Erişim tarihi: 2026-12-13.</small>

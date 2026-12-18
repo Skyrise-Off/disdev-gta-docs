@@ -52,7 +52,7 @@ ensure ox_inventory
 | L'appeler du client | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="ESX.TriggerServerCallback('res:name', function(result) end)" data-done="Copié" aria-label="Copier ESX.TriggerServerCallback('res:name', function(result) end)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Données du joueur (client) | <code>ESX.GetPlayerData()</code><button type="button" class="vcopy" data-copy="ESX.GetPlayerData()" data-done="Copié" aria-label="Copier ESX.GetPlayerData()" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Comptes d'argent | `money`, `bank`, `black_money` |
-| Tables de la base | `users` (key `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` comes from esx_vehicleshop. |
+| Tables de la base | `users` (clé `identifier`), `jobs`, `job_grades`, `items` ; `owned_vehicles` vient d'esx_vehicleshop. |
 
 ## Events
 
@@ -70,7 +70,5 @@ ensure ox_inventory
 
 - Avec ox_inventory, utilisez ses exports (`exports.ox_inventory:AddItem`, `Search`…) plutôt que les fonctions d'objets du xPlayer.
 - Le métier est aussi dans le state bag répliqué `Player(source).state.job`.
-
-<small>Les descriptions techniques sont en anglais.</small>
 
 <small>Versions : dernière publication ou version du manifeste vue le 2026-12-13. Sources: <a href="https://documentation.esx-framework.org/" rel="noopener">Documentation</a>, <a href="https://github.com/esx-framework/esx_core" rel="noopener">GitHub</a>.</small>

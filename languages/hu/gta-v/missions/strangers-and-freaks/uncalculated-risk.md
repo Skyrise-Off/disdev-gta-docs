@@ -25,7 +25,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Megbízó</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Land Act Reservoir, Land Act Dam</span></dd></div>
-<div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, the 13 parachute jumps done</span></dd></div>
+<div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, a 13 ejtőernyős ugrás teljesítve</span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Leap of Faith**: Jump from the Land Act Dam too and land safely.
+- **Leap of Faith**: Ugorj le a Land Act Damról is, és szállj le épségben.
 
 
 <small>Források: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

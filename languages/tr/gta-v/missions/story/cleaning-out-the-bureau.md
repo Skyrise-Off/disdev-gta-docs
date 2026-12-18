@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm III</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Darnell Bros., La Mesa</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Eagle Eye**: Every licence plate checked.
-- **He Missed a Spot**: Tail the janitor unseen.
-- **Time**: Under 09:00 in total.
+- **Eagle Eye**: Her plaka kontrol edildi.
+- **He Missed a Spot**: Temizlikçiyi fark edilmeden takip et.
+- **Time**: Toplamda 09:00'un altında.
 
 
 <small>Kaynaklar: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Time**: Under 05:00 in total.
-- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
+- **Time**: Celkem pod 05:00.
+- **Unhook Bonus**: Vozidlo zůstane na háku až do místa předání.
 
 
 <small>Zdroje: GTA Wiki ([Pulling One Last Favor](https://gta.fandom.com/wiki/Pulling_One_Last_Favor)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

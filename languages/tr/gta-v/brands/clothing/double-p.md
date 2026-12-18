@@ -24,7 +24,7 @@ nav_url: "/tr/gta-v/brands/clothing.html"
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Aktif</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>Double-P-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,9 +36,7 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 ## Ürünler
 
-- Merchandise
+- Ürünler (merchandise)
 
 
 <small>Kaynaklar: GTA Wiki ([Double-P](https://gta.fandom.com/wiki/Double-P)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

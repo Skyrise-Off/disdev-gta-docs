@@ -16,11 +16,11 @@ generated: true
 
 | Wapen | Waar te krijgen | Betrouwbaarheid |
 |---|---|---|
-| **Baseball Bat** | In de wereld te vinden <small>(beachfront deck, Key Lento)</small> | Eén bron |
+| **Baseball Bat** | In de wereld te vinden <small>(terras aan het strand, Key Lento)</small> | Eén bron |
 | **Brass Knuckles** | Ammu-Nation | Eén bron |
-| **Hammer** | In de wereld te vinden <small>(tool storage areas)</small> | Eén bron |
-| **Golf Club** | In de wereld te vinden <small>(under a porch, Key Lento)</small> | Eén bron |
-| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Eén bron |
+| **Hammer** | In de wereld te vinden <small>(gereedschapsopslag)</small> | Eén bron |
+| **Golf Club** | In de wereld te vinden <small>(onder een veranda, Key Lento)</small> | Eén bron |
+| **Knife** | Ammu-Nation <small>(types verschillen) of verkenning</small> | Eén bron |
 | **Heavy-Duty Blade** | Niet vermeld door de bron | Eén bron |
 | **Wrench** | In de wereld te vinden <small>(Key Lento)</small> | Eén bron |
 | **Pool Cue** | Niet vermeld door de bron | Eén bron |
@@ -32,5 +32,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

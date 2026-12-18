@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/brands/alcohol.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:CostaDelPerro-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Alcohol brand</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Brand de alcool</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Costa Del Perro](https://gta.fandom.com/wiki/Costa_Del_Perro)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

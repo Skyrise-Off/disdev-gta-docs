@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm III</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Davis Quartz, Grand Senora Desert</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Time**: Under 04:30 in total.
-- **Undetected**: Take the train unseen.
+- **Time**: Toplamda 04:30'un altında.
+- **Undetected**: Treni fark edilmeden al.
 
 
 <small>Kaynaklar: GTA Wiki ([Sidetracked](https://gta.fandom.com/wiki/Sidetracked)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

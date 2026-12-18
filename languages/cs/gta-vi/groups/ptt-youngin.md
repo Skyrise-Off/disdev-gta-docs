@@ -4,7 +4,7 @@ parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/ptt-youngin.html"
-description: "Young Southside Vice City crew known for viral videos and reckless violence. Its compound can be raided through the Illegal Goods Store bonus."
+description: "Mladá parta z jižní části Vice City známá virálními videi a bezohledným násilím. Jejich areál lze přepadnout díky bonusu Illegal Goods Store."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"
@@ -14,7 +14,7 @@ nav_url: "/cs/gta-vi/groups/gangs.html"
 
 # PTT Youngin$
 
-Young Southside Vice City crew known for viral videos and reckless violence. Its compound can be raided through the Illegal Goods Store bonus.
+Mladá parta z jižní části Vice City známá virálními videi a bezohledným násilím. Jejich areál lze přepadnout díky bonusu Illegal Goods Store.
 
 <dl class="dd-facts">
 <div><dt>Druh zdroje</dt><dd><span class="vval">Gang</span></dd></div>
@@ -29,5 +29,3 @@ Young Southside Vice City crew known for viral videos and reckless violence. Its
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (Southside, 2 operations)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

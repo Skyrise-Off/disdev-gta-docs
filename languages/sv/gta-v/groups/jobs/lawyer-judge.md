@@ -1,21 +1,21 @@
 ---
-title: "Lawyer and judge"
+title: "Advokat och domare"
 parent: "Offentliga tjänster"
 grand_parent: "Roleplay-yrken"
 nav_order: 29
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/lawyer-judge.html"
-description: "The legal side of a server: lawyers defend players, judges run hearings."
+description: "Serverns juridiska sida: advokater försvarar spelare, domare leder förhandlingar."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Lawyer and judge
+# Advokat och domare
 
-The legal side of a server: lawyers defend players, judges run hearings.
+Serverns juridiska sida: advokater försvarar spelare, domare leder förhandlingar.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -36,14 +36,12 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Hearings and sentences
-- Legal advice in an office
-- Contracts and permits
+- Förhandlingar och domar
+- Juridisk rådgivning på ett kontor
+- Kontrakt och tillstånd
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

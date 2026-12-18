@@ -35,10 +35,8 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Time**: Under 07:00 in total.
-- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
+- **Time**: Moins de 07:00 au total.
+- **Unhook Bonus**: Le véhicule reste accroché jusqu'au point de dépose.
 
 
 <small>Sources: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

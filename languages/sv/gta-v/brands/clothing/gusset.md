@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/clothing.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Guss%C3%A9t-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Clothing store</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Klädbutik</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Gussét](https://gta.fandom.com/wiki/Guss%C3%A9t)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

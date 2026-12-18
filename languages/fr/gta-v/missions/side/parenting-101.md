@@ -27,7 +27,7 @@ nav_url: "/fr/gta-v/missions/side-missions.html"
 <div><dt>Lieu</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Récompense</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
+<div><dt>Récompense</dt><dd><span class="vval">Sorties avec Jimmy de nouveau possibles pour Michael</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval">Inconnu</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ULubeIt-Products-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Vehicle products</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Produse pentru vehicule</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 ## Produse
 
-- Car care products
+- Produse de întreținere auto
 
 
 <small>Surse: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

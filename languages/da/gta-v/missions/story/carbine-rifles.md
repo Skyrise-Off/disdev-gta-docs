@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del I</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Los Santos</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Swift Getaway**: Wanted level shaken off in under 02:00.
+- **Swift Getaway**: Eftersøgningen ryst af på under 02:00.
 
 ## Oplåst indhold
 
 - FIB
 
 <small>Kilder: GTA Wiki ([Carbine Rifles](https://gta.fandom.com/wiki/Carbine_Rifles)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

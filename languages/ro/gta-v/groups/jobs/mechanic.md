@@ -1,21 +1,21 @@
 ---
-title: "Mechanic"
+title: "Mecanic"
 parent: "Mașini și ateliere"
 grand_parent: "Meserii roleplay"
 nav_order: 17
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/mechanic.html"
-description: "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one."
+description: "Ateliere care repară și personalizează vehicule. QBCore are mai multe joburi de atelier (mechanic, mechanic2, mechanic3, beeker, bennys), iar Qbox unul."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Mechanic
+# Mecanic
 
-Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one.
+Ateliere care repară și personalizează vehicule. QBCore are mai multe joburi de atelier (mechanic, mechanic2, mechanic3, beeker, bennys), iar Qbox unul.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -56,18 +56,16 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Repairs and tuning
-- Painting and custom parts
-- Roadside repairs
+- Reparații și tuning
+- Vopsire și piese personalizate
+- Reparații pe drum
 
 ## Pagini asociate
 
-- <a href="ls-customs-mechanic.html">Los Santos Customs mechanic</a> (Modul poveste)
+- <a href="ls-customs-mechanic.html">Mecanic Los Santos Customs</a> (Modul poveste)
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

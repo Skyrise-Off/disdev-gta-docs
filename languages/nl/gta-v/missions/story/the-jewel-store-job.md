@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel I</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Darnell Bros., La Mesa, Vangelico, Rockford Hills, Los Santos River, La Mesa</span></dd></div>
@@ -37,15 +37,13 @@ Deze missie is een overval: [The Jewel Store Job](../../heists/the-jewel-store-j
 
 ## Gouden-medaille-doelen
 
-- **Quick Grab**: Jewels grabbed in under 50 s.
-- **Protégé Protected**: Keep Franklin safe in the LS River chase.
-- **Clean Sweep**: All 20 display cases emptied.
+- **Quick Grab**: Juwelen in minder dan 50 s gegrepen.
+- **Protégé Protected**: Houd Franklin veilig tijdens de achtervolging bij de LS River.
+- **Clean Sweep**: Alle 20 vitrines leeggehaald.
 
 ## Ontgrendelde inhoud
 
-- Ammu-Nation: Carbine Rifle and Tear Gas
+- Ammu-Nation: Carbine Rifle en Tear Gas
 - Ammu-Nation: Special Carbine
 
 <small>Bronnen: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

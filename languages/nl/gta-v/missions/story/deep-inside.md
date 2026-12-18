@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel II</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Devin Weston</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Hayes Autos, Little Bighorn Avenue, South Los Santos</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Not a Scratch**: The JB 700 handed over almost intact.
-- **Fastest Speed**: Max out the speed of the JB 700.
-- **Stealthy Recasting**: Stealth takedown on the actor.
-- **Premature Ejector**: Ejector seat used within 10 s.
-- **Second Strike**: Run the actor down with the JB 700.
+- **Not a Scratch**: De JB 700 bijna ongeschonden afgeleverd.
+- **Fastest Speed**: Haal de maximumsnelheid van de JB 700.
+- **Stealthy Recasting**: Stealth takedown op de acteur.
+- **Premature Ejector**: Schietstoel binnen 10 s gebruikt.
+- **Second Strike**: Rij de acteur aan met de JB 700.
 
 
 <small>Bronnen: GTA Wiki ([Deep Inside](https://gta.fandom.com/wiki/Deep_Inside)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

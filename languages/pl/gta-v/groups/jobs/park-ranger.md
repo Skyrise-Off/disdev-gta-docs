@@ -1,21 +1,21 @@
 ---
-title: "Park ranger"
+title: "Strażnik parku"
 parent: "Służby publiczne"
 grand_parent: "Zawody roleplay"
 nav_order: 31
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/park-ranger.html"
-description: "Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks."
+description: "Strażnicy parków, którzy pilnują parków i terenów wiejskich. Nie należy do domyślnych prac frameworków."
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_url: "/pl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Park ranger
+# Strażnik parku
 
-Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks.
+Strażnicy parków, którzy pilnują parków i terenów wiejskich. Nie należy do domyślnych prac frameworków.
 
 <dl class="dd-facts">
 <div><dt>Tryb</dt><dd><span class="vval">Pomysł na roleplay</span></dd></div>
@@ -48,14 +48,12 @@ Ta strona to pomysł na roleplay, a nie coś, co pokazuje gra: z publicznego kod
 
 ## Pomysły na aktywności
 
-- Patrols of the hills and trails
-- Wildlife and hunting checks
-- Search and rescue of lost hikers
+- Patrole wzgórz i szlaków
+- Kontrole dzikiej fauny i polowań
+- Poszukiwania i ratowanie zagubionych turystów
 
 ## Źródła
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = prace i zajęcia pokazane przez grę; frameworks = domyślne prace i gangi odczytane w publicznym kodzie (podano commit i datę); ideas = pomysły DisDev na prace roleplay, a nie fakty z gry.
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

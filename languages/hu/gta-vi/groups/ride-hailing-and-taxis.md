@@ -1,5 +1,5 @@
 ---
-title: "Ride-hailing and taxis (player as passenger)"
+title: "Telefonos fuvarmegosztás és taxik (a játékos utasként)"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
@@ -12,18 +12,18 @@ nav_url: "/hu/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Ride-hailing and taxis (player as passenger)
+# Telefonos fuvarmegosztás és taxik (a játékos utasként)
 
 <details class="dd-spoiler"><summary>Spoiler: a történet részletei. Kattints a megjelenítéshez.</summary>
 
-RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lucia drove for RydeMe before the story and her suspended account starts the prologue robbery.
+A RydeMe alkalmazás és a taxitársaságok gyors utazást kínálnak; minden főszereplő hívhat taxit. Lucia a történet előtt a RydeMe-nek vezetett, és a felfüggesztett fiókja indítja a prológus rablását.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Service</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Szolgáltatás</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
-<div><dt>Hely</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Hely</dt><dd><span class="vval">az egész államban</span></dd></div>
 </dl>
 
 ## Források
@@ -32,5 +32,3 @@ RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lu
 - <a href="https://gta.wiki/w/Paradise_Taxi" target="_blank" rel="noopener">GTA Wiki: Paradise Taxi</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

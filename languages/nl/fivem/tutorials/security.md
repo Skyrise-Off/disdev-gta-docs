@@ -4,7 +4,7 @@ parent: "Handleidingen"
 grand_parent: "FiveM"
 nav_order: 12
 permalink: "/nl/fivem/tutorials/security.html"
-description: "A few settings and habits stop most attacks on a new FiveM server. Do them before you open the server to the public."
+description: "Een paar instellingen en gewoonten stoppen de meeste aanvallen op een nieuwe FiveM-server. Doe ze voordat je de server voor het publiek opent."
 lang: "nl"
 generated: true
 ---
@@ -13,11 +13,11 @@ generated: true
 
 # Basisbeveiliging
 
-A few settings and habits stop most attacks on a new FiveM server. Do them before you open the server to the public.
+Een paar instellingen en gewoonten stoppen de meeste aanvallen op een nieuwe FiveM-server. Doe ze voordat je de server voor het publiek opent.
 
-## 1. Keep the secrets secret
+## 1. Houd de geheimen geheim
 
-- Your **license key**, the database password and any API keys go in a separate file that you never share, for example `secrets.cfg`, loaded from `server.cfg`:
+- Je **licentiesleutel**, het databasewachtwoord en eventuele API-sleutels horen in een apart bestand dat je nooit deelt, bijvoorbeeld `secrets.cfg`, geladen vanuit `server.cfg`:
 
 ```cfg
 # server.cfg
@@ -30,36 +30,36 @@ sv_licenseKey "your-key-from-portal.cfx.re"
 set mysql_connection_string "mysql://fivem:password@localhost/fivem"
 ```
 
-- Use `set` for private values. `setr` sends a value to every client and `sets` publishes it in the server list.
+- Gebruik `set` voor privéwaarden. `setr` stuurt een waarde naar elke client en `sets` publiceert hem in de serverlijst.
 
-## 2. Remote console off
+## 2. Remote console uit
 
-RCON (remote console over UDP) is off as long as `rcon_password` is not set. Manage the server from txAdmin instead.
+RCON (remote console via UDP) staat uit zolang `rcon_password` niet is ingesteld. Beheer de server liever vanuit txAdmin.
 
 {: .warning }
-**Let op:** If you really need RCON, use a long random password and never reuse it. Anyone with it controls the server.
+**Let op:** Als je RCON echt nodig hebt, gebruik dan een lang willekeurig wachtwoord en hergebruik het nooit. Wie het heeft, bestuurt de server.
 
-## 3. Refuse Script Hook
+## 3. Script Hook weigeren
 
 ```cfg
 sv_scriptHookAllowed 0
 ```
 
-`0` (false) is the default: keep it. Allowing Script Hook V lets players run local mod menus on your server.
+`0` (false) is de standaard: houd dat zo. Als je Script Hook V toestaat, kunnen spelers lokale modmenu's op je server draaien.
 
-## 4. Steam identifiers (optional)
+## 4. Steam-identifiers (optioneel)
 
-`steam_webApiKey` no longer works (since 2026-11-04). If your rules or scripts rely on `steam:` identifiers, require a linked Steam account instead:
+`steam_webApiKey` werkt niet meer (sinds 2026-11-04). Als je regels of scripts op `steam:`-identifiers vertrouwen, eis dan in plaats daarvan een gekoppeld Steam-account:
 
 ```cfg
 set sv_enforceSteamAuth true
 ```
 
-Otherwise prefer the `license:` or `fivem:` identifiers, which every player has.
+Gebruik anders liever de identifiers `license:` of `fivem:`, die elke speler heeft.
 
-## 5. Permissions with ACE
+## 5. Rechten met ACE
 
-FiveM's built-in access control gives rights (**ACEs**) to **principals** (groups or players). Give admin rights to identifiers, never to names:
+De ingebouwde toegangscontrole van FiveM geeft rechten (**ACE's**) aan **principals** (groepen of spelers). Geef adminrechten aan identifiers, nooit aan namen:
 
 ```cfg
 # rights of the admin group
@@ -71,39 +71,37 @@ add_principal identifier.fivem:1234567 group.admin
 ```
 
 {: .tip }
-**Tip:** Frameworks map their own groups to ACE (`group.admin`, `qbcore.god`…): follow your framework's guide. txAdmin has its own admin accounts and permissions, separate from in-game ACE.
+**Tip:** Frameworks koppelen hun eigen groepen aan ACE (`group.admin`, `qbcore.god`…): volg de gids van je framework. txAdmin heeft eigen beheerdersaccounts en rechten, los van de ACE in de game.
 
-## 6. Hide player IPs
+## 6. Speler-IP's verbergen
 
 ```cfg
 set sv_endpointPrivacy true
 ```
 
-Player IP addresses are then hidden from public server reports.
+IP-adressen van spelers zijn dan verborgen in openbare serverrapporten.
 
-## 7. Never run leaked scripts
+## 7. Draai nooit gelekte scripts
 
-Leaked, "nulled" or cracked resources are a common way to plant **backdoors**: hidden code that gives a stranger admin rights, runs commands, steals your database or your license key, or calls a remote server. They also break the Cfx terms and the author's rights.
+Gelekte, "nulled" of gekraakte resources zijn een gangbare manier om **backdoors** te planten: verborgen code die een vreemde adminrechten geeft, commando's uitvoert, je database of je licentiesleutel steelt of een externe server aanroept. Ze overtreden ook de voorwaarden van Cfx en de rechten van de auteur.
 
-- Download resources only from their author (GitHub releases, the author's store, Cfx Portal for escrowed assets).
-- Before installing a free script from an unknown source, search it for `PerformHttpRequest`, `load(`, `assert(load`, long encoded strings and obfuscated code.
-- Paid resources protected with Asset Escrow are delivered to your Cfx account: you never need a "free copy".
+- Download resources alleen bij hun auteur (GitHub-releases, de winkel van de auteur, het Cfx Portal voor escrow-assets).
+- Doorzoek een gratis script van een onbekende bron voor je het installeert op `PerformHttpRequest`, `load(`, `assert(load`, lange gecodeerde strings en geobfusceerde code.
+- Betaalde resources die met Asset Escrow zijn beschermd, worden aan je Cfx-account geleverd: je hebt nooit een "gratis kopie" nodig.
 
-## 8. Server-side checks in your own scripts
+## 8. Servercontroles in je eigen scripts
 
-The client can be modified: never trust what it sends. The server must check permissions, distances, amounts and cooldowns for every event that gives money or items. Turn on `setr sv_stateBagStrictMode true` when your resources write state bags only from the server (see [State bags](../basics/state-bags.md)).
+De client kan worden aangepast: vertrouw nooit wat hij stuurt. De server moet rechten, afstanden, bedragen en cooldowns controleren voor elk event dat geld of items geeft. Zet `setr sv_stateBagStrictMode true` aan als je resources state bags alleen vanaf de server schrijven (zie [State bags](../basics/state-bags.md)).
 
 ## Checklist
 
-| Item | Done when |
+| Onderdeel | Klaar als |
 |---|---|
-| License key and passwords | in `secrets.cfg`, not shared |
-| RCON | `rcon_password` not set |
+| Licentiesleutel en wachtwoorden | in `secrets.cfg`, niet gedeeld |
+| RCON | `rcon_password` niet ingesteld |
 | Script Hook | `sv_scriptHookAllowed 0` |
-| Admins | ACE on identifiers, txAdmin accounts with strong passwords |
-| txAdmin port 40120 | closed to the internet or limited to your IP |
-| Resources | from their authors only, kept up to date ([Update the server](update.md)) |
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
+| Admins | ACE op identifiers, txAdmin-accounts met sterke wachtwoorden |
+| txAdmin-poort 40120 | gesloten voor het internet of beperkt tot jouw IP |
+| Resources | alleen van hun auteurs, up-to-date gehouden ([De server bijwerken](update.md)) |
 
 <small>Bronnen: [Cfx: server commands (rcon_password, sv_scriptHookAllowed, sv_enforceSteamAuth, add_ace)](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: built-in ACL security](https://docs.fivem.net/docs/cookbook/2021/07/17/quick-note-on-using-built-in-acl-security/), [Cfx: txAdmin permissions](https://docs.fivem.net/docs/resources/txAdmin/permissions/), [Cfx: what's changed in FiveM for GTAV Enhanced](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [Cfx: Asset Escrow](https://docs.fivem.net/docs/server-manual/asset-escrow/). Geraadpleegd op 2026-12-13.</small>

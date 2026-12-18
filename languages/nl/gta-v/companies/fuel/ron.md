@@ -19,12 +19,12 @@ nav_url: "/nl/gta-v/companies/fuel.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:RON-Vertical-Logo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Gas station chain</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Keten van tankstations</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval"><code>BAWSAQ: RON</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Actief</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>RON-Vertical-Logo-GTAV.png</code></span></dd></div>
 </dl>
 
@@ -39,5 +39,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([RON](https://gta.fandom.com/wiki/RON)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

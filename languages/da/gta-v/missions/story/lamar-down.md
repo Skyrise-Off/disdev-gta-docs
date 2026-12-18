@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del III</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Franklin Clinton, Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">3671 Whispymound Drive, Vinewood Hills, Paleto Forest Sawmill, Paleto Bay, Lamar Davis' House, Forum Drive</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Headshots**: 18 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Three Way**: Each of the 3 characters kills at least one enemy.
-- **Time**: Under 13:30 in total.
+- **Headshots**: 18 drab med hovedskud.
+- **Accuracy**: Skydepræcision: 70 % eller bedre.
+- **Three Way**: Hver af de 3 karakterer dræber mindst én fjende.
+- **Time**: Under 13:30 i alt.
 
 
 <small>Kilder: GTA Wiki ([Lamar Down](https://gta.fandom.com/wiki/Lamar_Down)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

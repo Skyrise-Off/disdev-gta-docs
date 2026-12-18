@@ -1,21 +1,21 @@
 ---
-title: "Highway patrol"
+title: "Snelwegpolitie"
 parent: "Openbare diensten"
 grand_parent: "Roleplay-banen"
 nav_order: 14
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/highway-patrol.html"
-description: "The state highway patrol, for the freeways and long roads."
+description: "De staatspolitie voor de snelwegen en lange wegen."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Highway patrol
+# Snelwegpolitie
 
-The state highway patrol, for the freeways and long roads.
+De staatspolitie voor de snelwegen en lange wegen.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-idee</span></dd></div>
@@ -47,14 +47,12 @@ Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banenn
 
 ## Ideeën voor activiteiten
 
-- Speed checks and pursuits
-- Accident response
-- Escorting large vehicles
+- Snelheidscontroles en achtervolgingen
+- Hulp bij ongelukken
+- Begeleiding van grote voertuigen
 
 ## Bronnen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs en activiteiten die de game toont; frameworks = standaardjobs en -gangs uit de openbare code (commit en datum vermeld); ideas = roleplay-jobideeën van DisDev, geen feiten uit de game.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

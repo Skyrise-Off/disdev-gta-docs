@@ -24,7 +24,7 @@ nav_url: "/it/gta-v/brands/alcohol.html"
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbolo di borsa</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Stato</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">Attiva</span></dd></div>
 <div><dt>File del logo</dt><dd><span class="vval"><code>RaggaRum-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Ragga Rum](https://gta.fandom.com/wiki/Ragga_Rum)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

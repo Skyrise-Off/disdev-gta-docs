@@ -35,9 +35,7 @@ nav_url: "/pl/gta-v/missions/side-missions.html"
 
 ## Cele złotego medalu
 
-- **Hit and Run**: Target killed with the bus.
+- **Hit and Run**: Cel zabity autobusem.
 
 
 <small>Źródła: GTA Wiki ([The Bus Assassination](https://gta.fandom.com/wiki/The_Bus_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

@@ -4,7 +4,7 @@ parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/chelonia.html"
-description: "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions."
+description: "Setta religiosa citata solo tramite spille smaltate nelle confezioni di un marchio di avena. Nessun luogo, membro o missione."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/it/gta-vi/groups/gangs.html"
 
 # Chelonia
 
-Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions.
+Setta religiosa citata solo tramite spille smaltate nelle confezioni di un marchio di avena. Nessun luogo, membro o missione.
 
 <dl class="dd-facts">
-<div><dt>Tipo di fonte</dt><dd><span class="vval">Cult</span></dd></div>
+<div><dt>Tipo di fonte</dt><dd><span class="vval">Setta</span></dd></div>
 <div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div>
 </dl>
 
@@ -26,5 +26,3 @@ Religious cult only mentioned through enamel pins in oat-brand packaging. No pla
 - <a href="https://gta.wiki/w/Chelonia" target="_blank" rel="noopener">GTA Wiki: Chelonia</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

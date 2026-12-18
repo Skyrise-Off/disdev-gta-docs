@@ -39,8 +39,6 @@ A wiki nem sorol fel aranyérem-célt.
 
 ## Feloldott tartalom
 
-- Access to GTA Online
+- Hozzáférés a GTA Online-hoz
 
 <small>Források: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

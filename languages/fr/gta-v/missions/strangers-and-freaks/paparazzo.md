@@ -35,10 +35,8 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Smack Down**: Beverly gets his rival on the first try.
-- **Picture Perfect**: Help Beverly take and check 3 photos.
+- **Smack Down**: Beverly atteint son rival du premier coup.
+- **Picture Perfect**: Aider Beverly à prendre et vérifier 3 photos.
 
 
 <small>Sources: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

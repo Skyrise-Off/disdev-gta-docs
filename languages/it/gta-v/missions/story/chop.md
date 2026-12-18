@@ -21,7 +21,7 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gioco</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte I</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Clinton Residence, Strawberry, Los Santos</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Not a Scratch**: Lamar's van kept almost intact.
-- **Homedog**: Chop's view used for 10 s.
-- **Advanced Reflexes**: Franklin's special ability on for 7 s.
+- **Not a Scratch**: Il furgone di Lamar mantenuto quasi intatto.
+- **Homedog**: Visuale di Chop usata per 10 s.
+- **Advanced Reflexes**: Abilità speciale di Franklin attiva per 7 s.
 
 
 <small>Fonti: GTA Wiki ([Chop (mission)](https://gta.fandom.com/wiki/Chop_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

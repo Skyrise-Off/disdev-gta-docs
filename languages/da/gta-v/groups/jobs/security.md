@@ -1,21 +1,21 @@
 ---
-title: "Security guard and convoy driver"
+title: "Vagt og chauffør i værditransport"
 parent: "Sikkerhed og dusører"
 grand_parent: "Roleplay-job"
 nav_order: 28
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/security.html"
-description: "Private guards for buildings, convoys and events."
+description: "Private vagter til bygninger, konvojer og arrangementer."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security guard and convoy driver
+# Vagt og chauffør i værditransport
 
-Private guards for buildings, convoys and events.
+Private vagter til bygninger, konvojer og arrangementer.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -51,19 +51,17 @@ Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og gra
 
 ## Idéer til aktiviteter
 
-- Guarding a site
-- Escorting cash or people
-- Event security
+- Bevogtning af et område
+- Eskorte af kontanter eller personer
+- Sikkerhed til arrangementer
 
 ## Relaterede sider
 
-- <a href="organizations.html">Organizations (CEO and VIP)</a> (GTA Online)
-- <a href="security-contracts.html">Security Contracts</a> (GTA Online)
+- <a href="organizations.html">Organizations (CEO og VIP)</a> (GTA Online)
+- <a href="security-contracts.html">Sikkerhedskontrakter</a> (GTA Online)
 
 ## Kilder
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs og aktiviteter vist af spillet; frameworks = standardjobs og -bander læst i den offentlige kode (commit og dato angivet); ideas = DisDevs ideer til roleplay-jobs, ikke fakta fra spillet.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

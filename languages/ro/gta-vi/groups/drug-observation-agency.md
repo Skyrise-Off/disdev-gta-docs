@@ -4,7 +4,7 @@ parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/drug-observation-agency.html"
-description: "Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA."
+description: "Agenție federală antidrog văzută doar printr-un avertisment pentru turiști despre agenți DOA falși și prin afișe; un reporter de știri îi numește greșit DOA…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/ro/gta-vi/groups/factions.html"
 
 # Drug Observation Agency (DOA)
 
-Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA.
+Agenție federală antidrog văzută doar printr-un avertisment pentru turiști despre agenți DOA falși și prin afișe; un reporter de știri îi numește greșit DOA pe agenții LTF.
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Agenție federală</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">federal</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Federal anti-drug agency seen only through a tourist warning about fake DOA agen
 - <a href="https://gta.wiki/w/Drug_Observation_Agency" target="_blank" rel="noopener">GTA Wiki: Drug Observation Agency</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

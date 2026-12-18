@@ -35,10 +35,8 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Time**: Under 07:00 in total.
-- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
+- **Time**: Sub 07:00 în total.
+- **Unhook Bonus**: Vehiculul rămâne în cârlig până la punctul de predare.
 
 
 <small>Surse: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

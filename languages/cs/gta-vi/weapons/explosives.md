@@ -16,9 +16,9 @@ generated: true
 
 | Zbraň | Kde ji získat | Spolehlivost |
 |---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jeden zdroj |
+| **Flash Grenade** | Ammu-Nation <small>(zásoba výbušnin, nepotvrzeno)</small> | Jeden zdroj |
 | **Frag Grenade** | Ammu-Nation | Jeden zdroj |
-| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Jeden zdroj |
+| **Molotov** | Ammu-Nation <small>(zásoba výbušnin, nepotvrzeno)</small> | Jeden zdroj |
 | **Sticky Bomb** | Ammu-Nation | Jeden zdroj |
 
 ## Zdroje
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

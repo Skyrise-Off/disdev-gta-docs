@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 9
 permalink: "/tr/gta-vi/gameplay.html"
 icon: "device-gamepad-2"
-description: "Gameplay systems reported for GTA VI. Everything on this page comes from the community GTA Wiki and its vehicles article, or from the fan database GTABase…"
+description: "GTA VI için bildirilen oynanış sistemleri. Bu sayfadaki her şey topluluk GTA Wiki'sinden ve araçlar makalesinden ya da hayran veri tabanı GTABase'ten gelir…"
 lang: "tr"
 generated: true
 ---
@@ -13,108 +13,108 @@ generated: true
 
 # Oynanış
 
-Gameplay systems reported for GTA VI. Everything on this page comes from the community [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) and its [vehicles article](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI), or from the fan database [GTABase](https://www.gtabase.com/fr/gta-6/) (all read on 14 December 2026). None of it comes from Rockstar, so it is **not verified**; the "Source" column says where each fact comes from. The text is ours, and numbers that only one source gives are marked. Nothing here is usable by FiveM: these are game design facts, not scripting data.
+GTA VI için bildirilen oynanış sistemleri. Bu sayfadaki her şey topluluk [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI)'sinden ve [araçlar makalesinden](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) ya da hayran veri tabanı [GTABase](https://www.gtabase.com/fr/gta-6/)'ten gelir (hepsi 14 Aralık 2026'da okundu). Hiçbiri Rockstar'dan gelmez; bu yüzden **doğrulanmamıştır**; "Kaynak" sütunu her bilginin nereden geldiğini söyler. Metin bize aittir ve yalnızca tek bir kaynağın verdiği sayılar işaretlenmiştir. Buradakilerin hiçbiri FiveM tarafından kullanılamaz: bunlar script verisi değil, oyun tasarımı bilgileridir.
 
-## Characters and partner
+## Karakterler ve partner
 
-| System | What the sources say | Source |
+| Sistem | Kaynakların söylediği | Kaynak |
 |---|---|---|
-| Two protagonists | The player switches between Jason and Lucia. | GTA Wiki |
-| AI partner | The other protagonist follows a daily routine, can be called by phone and given simple orders (for example cover hostages, search rooms, carry bags, drive faster). | GTA Wiki |
-| Relationship System | The relationship between the two protagonists is tracked and has an effect on how the story ends. | GTA Wiki |
-| Camera | Third-person only at launch; first person appears only in a few short moments (phone while driving, scopes, looking around on foot). | GTA Wiki, GTABase |
+| İki kahraman | Oyuncu Jason ve Lucia arasında geçiş yapar. | GTA Wiki |
+| Yapay zekâ partner | Diğer kahraman günlük bir rutini izler, telefonla aranabilir ve basit emirler verilebilir (örneğin rehineleri kolla, odaları ara, çanta taşı, daha hızlı sür). | GTA Wiki |
+| İlişki Sistemi | İki kahraman arasındaki ilişki takip edilir ve hikâyenin nasıl biteceğini etkiler. | GTA Wiki |
+| Kamera | Çıkışta yalnızca üçüncü şahıs; birinci şahıs yalnızca birkaç kısa anda görünür (sürerken telefon, dürbünler, yürürken etrafa bakma). | GTA Wiki, GTABase |
 
-## Police, heat and profile
+## Polis, ısı ve profil
 
-| System | What the sources say | Source |
+| Sistem | Kaynakların söylediği | Kaynak |
 |---|---|---|
-| Wanted level | Up to 6 stars. Police need a witness, an alarm or a camera to learn about a crime, and no longer appear out of thin air around the player. | GTA Wiki (not verified) |
-| Heat | Small icons under the stars show what the police currently know about the player. It cools down after leaving the area. | GTA Wiki (not verified) |
-| Criminal Profile | Each protagonist has a profile that tracks how they behave during crimes, for example going beyond what the job needs. | GTA Wiki (not verified) |
-| Focus | A mechanic that slows time to aim at weak points or spot police. | GTA Wiki (not verified) |
-| Combat | Grappling and melee: Jason uses a brawler style, Lucia a kickboxing or mixed-martial-arts style. | GTA Wiki (not verified) |
+| Aranma seviyesi | En fazla 6 yıldız. Polis bir suçtan haberdar olmak için bir tanığa, bir alarma veya bir kameraya ihtiyaç duyar ve artık oyuncunun çevresinde yoktan var olmaz. | GTA Wiki (doğrulanmadı) |
+| Isı | Yıldızların altındaki küçük simgeler polisin oyuncu hakkında şu an ne bildiğini gösterir. Bölgeden ayrıldıktan sonra soğur. | GTA Wiki (doğrulanmadı) |
+| Suçlu Profili | Her kahramanın, suçlar sırasında nasıl davrandığını (örneğin işin gerektirdiğinin ötesine geçmesini) takip eden bir profili vardır. | GTA Wiki (doğrulanmadı) |
+| Odaklanma | Zayıf noktalara nişan almak veya polisi fark etmek için zamanı yavaşlatan bir mekanik. | GTA Wiki (doğrulanmadı) |
+| Dövüş | Boğuşma ve yakın dövüş: Jason kavgacı bir stil, Lucia kickboks veya karma dövüş sanatları stili kullanır. | GTA Wiki (doğrulanmadı) |
 
-## Daily life and activities
+## Günlük yaşam ve etkinlikler
 
-| System | What the sources say | Source |
+| Sistem | Kaynakların söylediği | Kaynak |
 |---|---|---|
-| Hunger and fitness | Food and drink are tracked in the phone Fitness app and give temporary boosts. Eating, sleeping, showering and working out matter. | GTA Wiki (not verified) |
-| Activities | House upkeep and painting, basketball, scuba diving, weightlifting, kayaking, base jumping, strip clubs. | GTA Wiki (not verified) |
-| Safehouses and gyms | Places to rest and train; the wiki compares safehouses to the camps of Red Dead Redemption 2. | GTA Wiki (not verified) |
-| Shops | Most stores let the player buy items. | GTA Wiki (not verified) |
-| Cheats | Classic cheat codes return and disable saving. One source gives a number of codes and says they unlock after the story; we do not list it. | GTA Wiki, GTABase (not verified) |
+| Açlık ve kondisyon | Yiyecek ve içecek telefondaki Fitness uygulamasında takip edilir ve geçici güçlendirmeler verir. Yemek, uyku, duş ve antrenman önemlidir. | GTA Wiki (doğrulanmadı) |
+| Etkinlikler | Ev bakımı ve boyama, basketbol, tüplü dalış, halter, kano, base jumping, striptiz kulüpleri. | GTA Wiki (doğrulanmadı) |
+| Sığınaklar ve spor salonları | Dinlenme ve antrenman yerleri; wiki sığınakları Red Dead Redemption 2'nin kamplarıyla karşılaştırır. | GTA Wiki (doğrulanmadı) |
+| Dükkânlar | Çoğu mağaza oyuncunun eşya satın almasına izin verir. | GTA Wiki (doğrulanmadı) |
+| Hileler | Klasik hile kodları geri döner ve kaydetmeyi devre dışı bırakır. Bir kaynak bir kod sayısı verir ve kodların hikâyeden sonra açıldığını söyler; biz bunu listelemiyoruz. | GTA Wiki, GTABase (doğrulanmadı) |
 
-## Vehicles
+## Araçlar
 
-| System | What the sources say | Source |
+| Sistem | Kaynakların söylediği | Kaynak |
 |---|---|---|
-| Handling and damage | Heavier, more realistic handling; an overturned vehicle can be flipped back; more detailed crash damage. | GTABase (not verified) |
-| Fuel | Cars and motorbikes use fuel (low-fuel warning, fuel stations); electric vehicles recharge at charging stations. | GTABase (not verified) |
-| Vehicle security | A parked vehicle may be locked, alarmed, keyless or fitted with a tracker. The player scans it with the WAiNK app, can hotwire it, and needs a key cloner for keyless models. | GTA Wiki, GTABase (not verified) |
-| Trackers | Three kinds: none (the vehicle can be registered or sold); standard (blocks modification until it is registered, which is done at a Pay 'n' Spray once available); advanced (alerts the police when the vehicle slows or stops, and needs story progress before it can be registered or sold). | GTA Wiki (not verified) |
-| No dealerships | Vehicles are not bought; they are stolen, then registered (a paid service unlocked by the story). Stolen vehicles can also be sold to fences and buyers. | GTABase (not verified) |
-| Garages | The base game has 12 garages according to one source: 8 bought through a real-estate phone app from the second chapter, 4 given by the story. Each garage space registers one more vehicle. | GTABase (single source, not verified) |
-| Personal vehicles | Each protagonist has a personal vehicle that can always be recovered. A stolen vehicle that is not registered is lost for good if it is destroyed. | GTABase (single source, not verified) |
-| Trunk | Personal vehicle: weapons, outfits and items such as loot bags. A stolen vehicle: items only, lost if the player is arrested. | GTABase (single source, not verified) |
-| Tuning shops | Each shop specialises in one vehicle type and offers its own parts and complete "builds". Standout vehicles lose their unique parts if removed. | GTABase (not verified) |
-| Taxis | Hail one, call a taxi company, or use a phone ride app to travel quickly. | GTABase (not verified) |
-| Radio | In-vehicle radio on the d-pad; the right stick for lights and windows. | GTABase (not verified) |
+| Direksiyon ve hasar | Daha ağır, daha gerçekçi direksiyon; ters dönen bir araç yeniden çevrilebilir; daha ayrıntılı çarpışma hasarı. | GTABase (doğrulanmadı) |
+| Yakıt | Arabalar ve motosikletler yakıt kullanır (düşük yakıt uyarısı, benzin istasyonları); elektrikli araçlar şarj istasyonlarında şarj olur. | GTABase (doğrulanmadı) |
+| Araç güvenliği | Park halindeki araç kilitli, alarmlı, anahtarsız veya takip cihazlı olabilir. Oyuncu onu WAiNK uygulamasıyla tarar, kontağı kısa devre yapabilir ve anahtarsız modeller için bir anahtar kopyalayıcıya ihtiyaç duyar. | GTA Wiki, GTABase (doğrulanmadı) |
+| Takip cihazları | Üç tür: yok (araç tescil edilebilir veya satılabilir); standart (tescil edilene kadar modifikasyonu engeller; tescil, açıldığında bir Pay 'n' Spray'de yapılır); gelişmiş (araç yavaşladığında veya durduğunda polise haber verir ve tescil edilmeden ya da satılmadan önce hikâyede ilerleme gerektirir). | GTA Wiki (doğrulanmadı) |
+| Galeri yok | Araçlar satın alınmaz; çalınır, sonra tescil edilir (hikâyeyle açılan ücretli bir hizmet). Çalınan araçlar ayrıca alıcılara ve hurdacılara satılabilir. | GTABase (doğrulanmadı) |
+| Garajlar | Bir kaynağa göre temel oyunda 12 garaj vardır: ikinci bölümden itibaren bir emlak telefon uygulamasıyla satın alınan 8'i ve hikâyenin verdiği 4'ü. Her garaj yeri bir aracı daha tescil eder. | GTABase (tek kaynak, doğrulanmadı) |
+| Kişisel araçlar | Her kahramanın her zaman geri alınabilen bir kişisel aracı vardır. Tescil edilmemiş çalıntı bir araç yok edilirse sonsuza dek kaybolur. | GTABase (tek kaynak, doğrulanmadı) |
+| Bagaj | Kişisel araç: silahlar, kıyafetler ve ganimet çantaları gibi eşyalar. Çalıntı araç: yalnızca eşyalar, oyuncu tutuklanırsa kaybolur. | GTABase (tek kaynak, doğrulanmadı) |
+| Tuning dükkânları | Her dükkân bir araç türünde uzmanlaşır ve kendi parçalarını ve komple "build"lerini sunar. Öne çıkan araçlar, kaldırılırsa benzersiz parçalarını kaybeder. | GTABase (doğrulanmadı) |
+| Taksiler | Hızlı seyahat için bir taksi çevir, bir taksi şirketini ara veya bir telefon sürüş uygulamasını kullan. | GTABase (doğrulanmadı) |
+| Radyo | Araç içi radyo yön tuşuyla; farlar ve camlar için sağ analog. | GTABase (doğrulanmadı) |
 
-## Editions
+## Sürümler
 
-| Edition | What the sources say | Source |
+| Sürüm | Kaynakların söylediği | Kaynak |
 |---|---|---|
-| Ultimate Edition | Adds clothes, stores and extra vehicles, weapons and side missions. The official site only names the edition, see [Overview](overview.md). | GTA Wiki, GTABase (not verified) |
-| Bonus safehouse vehicles | Two bonus vehicles are named by a single source. We do not list them. | GTABase (single source, not verified) |
+| Ultimate Edition | Kıyafetler, mağazalar ve ek araçlar, silahlar ve yan görevler ekler. Resmî site yalnızca sürümün adını verir, bkz. [Genel bakış](overview.md). | GTA Wiki, GTABase (doğrulanmadı) |
+| Bonus sığınak araçları | İki bonus araç tek bir kaynak tarafından adlandırılır. Bunları listelemiyoruz. | GTABase (tek kaynak, doğrulanmadı) |
 
-## Not listed here
+## Burada listelenmeyenler
 
-Plot details, endings, prices, performance targets, numeric estimates (animation, dialogue and interior counts) and everything that comes from rumours or leaks.
-## Activities and systems
+Hikâye ayrıntıları, sonlar, fiyatlar, performans hedefleri, sayısal tahminler (animasyon, diyalog ve interior sayıları) ve söylentilerden veya sızıntılardan gelen her şey.
+## Etkinlikler ve sistemler
 
-Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one source (most heists and strangers, the heat icons, the criminal profile) are left out for now.
+Yalnızca iki kaynakla doğrulanan veya Rockstar tarafından gösterilen gerçekler. Tek bir kaynağa dayanan gerçekler (çoğu soygun ve yabancı, ısı simgeleri, suçlu profili) şimdilik dışarıda bırakıldı.
 
-### Heists and robberies
+### Soygunlar ve hırsızlıklar
 
-- **The Cartel Heist**: Bank robbery with a crew, prepared by scouting (Sinfrontera National Bank), a security expert, tower explosives (Hidden Charges) and two Fleeca bank jobs (Credit Check).
-- **Hit Kingpin Bowling**: Rob the compound and escape; a unique shotgun is among its valuables.
+- **The Cartel Heist**: Bir ekiple banka soygunu; keşif (Sinfrontera National Bank), bir güvenlik uzmanı, kule patlayıcıları (Hidden Charges) ve iki Fleeca bankası işiyle (Credit Check) hazırlanır.
+- **Hit Kingpin Bowling**: Yerleşkeyi soy ve kaç; değerli eşyaları arasında benzersiz bir av tüfeği vardır.
 
-### Strangers and freaks
+### Yabancılar ve ucubeler
 
-- **Cal (fishing bet)**: Fishing challenges; the final catch opens a free garage (places.json).
-- **Kyle (McKittrick Farm)**: Choose whether to side with Kyle or the police; finishing the line gives an aircraft (vehicles-delta.json).
-- **Billy (dirt bike crew)**: Dirt bike crew jobs and a robbery line.
-- **Bret Vogel (hunting business)**: Jason-only hunting questline (a guide calls it Veteran Hunted, starting in Lummox County); rewards unique rifles.
-- **Yasmani (robbery jobs)**: Jewellery and vault jobs.
-- **Randy (wish list)**: Steal listed cars with a key cloner; completing it gives a supercar and a garage.
-- **Eddie Acosta (crypto)**: Party invitation and a crypto pitch; one guide advises to refuse the offer.
+- **Cal (balık tutma bahsi)**: Balık tutma meydan okumaları; son av ücretsiz bir garajın kilidini açar (places.json).
+- **Kyle (McKittrick Farm)**: Kyle'ın mı polisin mi yanında olacağını seç; görev zincirini bitirmek bir hava aracı verir (vehicles-delta.json).
+- **Billy (arazi motosikleti ekibi)**: Arazi motosikleti ekibi işleri ve bir soygun zinciri.
+- **Bret Vogel (avcılık işi)**: Yalnızca Jason'ın oynadığı av görev zinciri (bir rehber ona Veteran Hunted der, Lummox County'de başlar); benzersiz tüfekler ödül verir.
+- **Yasmani (soygun işleri)**: Mücevher ve kasa işleri.
+- **Randy (istek listesi)**: Listelenen arabaları anahtar kopyalayıcıyla çal; tamamlamak bir süper araba ve bir garaj verir.
+- **Eddie Acosta (kripto)**: Parti daveti ve bir kripto teklifi; bir rehber teklifi reddetmeyi öneriyor.
 
-### Side activities
+### Yan etkinlikler
 
-- **Shooting ranges**: Medals unlock weapons (a rifle) and cheats (ammo cheats need bronze/silver/gold medals).
-- **Pool**: In bars.
-- **Basketball**: Courts and a hoop at Jason's house.
-- **Video games**: Playable in the safehouse (the parody console also appears in a mission).
-- **Fishing**: Confirmed by Rockstar before launch; 35 fish entries in the Progress menu.
-- **Hunting**: Confirmed on Rockstar's website (Mount Kalaga National Park); 61 huntable animals, each with a location and a recommended weapon.
-- **Scuba diving**: Introduced in chapter 1 (Island Dreams); wrecks and sunken items hold unique weapons.
-- **Gyms and workouts**: 100 workouts unlock a cheat; Ajax Gym appears in a story mission.
+- **Atış poligonları**: Madalyalar silahların (bir tüfek) ve hilelerin kilidini açar (cephane hileleri bronz/gümüş/altın madalya gerektirir).
+- **Bilardo**: Barlarda.
+- **Basketbol**: Sahalar ve Jason'ın evinde bir pota.
+- **Video oyunları**: Sığınakta oynanabilir (parodi konsol bir görevde de görünür).
+- **Balık tutma**: Rockstar tarafından çıkıştan önce doğrulandı; Progress menüsünde 35 balık girdisi.
+- **Avcılık**: Rockstar'ın web sitesinde doğrulandı (Mount Kalaga National Park); her biri bir konuma ve önerilen bir silaha sahip 61 avlanabilir hayvan.
+- **Tüplü dalış**: 1. bölümde tanıtılır (Island Dreams); batıklar ve batık eşyalar benzersiz silahlar barındırır.
+- **Spor salonları ve antrenmanlar**: 100 antrenman bir hilenin kilidini açar; Ajax Gym bir hikâye görevinde görünür.
 
-### Illegal operations
+### Yasa dışı operasyonlar
 
-- **Illegal Operations (gang hideouts)**: Gang sites to raid; each holds a unique weapon or a standout vehicle. A trophy needs one operation per group.
-- **Kolt &amp; Associates sites**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, a stash house (all Port Gellhorn).
-- **Final Chapter sites**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
-- **San4San sites**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments, others.
-- **Guardia Brothers sites**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
+- **Illegal Operations (çete sığınakları)**: Baskın yapılacak çete mekânları; her birinde benzersiz bir silah veya öne çıkan bir araç bulunur. Bir kupa için grup başına bir operasyon gerekir.
+- **Kolt &amp; Associates mekânları**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, bir zula evi (hepsi Port Gellhorn).
+- **Final Chapter mekânları**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
+- **San4San mekânları**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments ve diğerleri.
+- **Guardia Brothers mekânları**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
 
-### Game systems
+### Oyun sistemleri
 
-- **Wanted level (stars)**: One to six stars (one more than GTA V). Police react to a witness report, an alarm or a tracker; unreported crimes show only hollow stars.
-- **Switching between Jason and Lucia**: Not free at the start: unlocked in chapter 2 (the mission Coffee Break); afterwards a partner menu lets the player take over the other character, and some missions fix or swap the character automatically.
-- **Garages and properties**: Only garages can be bought. 8 garages are bought in the 'Vice City Real Estate' phone app (unlocked after the chapter 2 mission Daily Driver), 4 more come free with the story, plus secret, reward and edition garages. Houses, apartments and businesses cannot be bought.
-- **Vehicle registration and delivery**: Vehicles are stolen, then registered (taught in chapter 2 by Moses, then at any Pay 'n' Spray) and stored in a garage; registered vehicles are delivered with the Scooter Bros phone app.
-- **Cheats**: 61 cheats (10 player, 11 combat, 21 vehicle spawns, 3 environment, 16 screen filters). Entered as a D-pad sequence on the phone (Up to open the phone, hold L1/LB, press R1/RB, then the sequence); no phone numbers exist. They unlock only after finishing the story, most also need a challenge; using one disables saving, trophies and achievements.
+- **Aranma seviyesi (yıldızlar)**: Bir ile altı yıldız arası (GTA V'ten bir fazla). Polis bir tanık bildirimine, bir alarma veya bir takip cihazına tepki verir; bildirilmeyen suçlar yalnızca boş yıldızlar gösterir.
+- **Jason ve Lucia arasında geçiş**: Başta serbest değil: 2. bölümde (Coffee Break görevi) açılır; sonrasında bir partner menüsü oyuncunun diğer karakteri devralmasını sağlar ve bazı görevler karakteri otomatik olarak sabitler veya değiştirir.
+- **Garajlar ve mülkler**: Yalnızca garajlar satın alınabilir. 8 garaj 'Vice City Real Estate' telefon uygulamasından satın alınır (2. bölüm görevi Daily Driver'dan sonra açılır), 4 tanesi hikâyeyle ücretsiz gelir; ayrıca gizli, ödül ve sürüm garajları vardır. Evler, daireler ve işletmeler satın alınamaz.
+- **Araç tescili ve teslimatı**: Araçlar çalınır, sonra tescil edilir (2. bölümde Moses öğretir, sonra herhangi bir Pay 'n' Spray'de) ve bir garajda saklanır; tescilli araçlar Scooter Bros telefon uygulamasıyla teslim edilir.
+- **Hileler**: 61 hile (10 oyuncu, 11 savaş, 21 araç çağırma, 3 çevre, 16 ekran filtresi). Telefonda bir yön tuşu dizisi olarak girilir (telefonu açmak için Yukarı, L1/LB'yi basılı tut, R1/RB'ye bas, sonra diziyi gir); telefon numarası yoktur. Yalnızca hikâye bitirildikten sonra açılır, çoğu ayrıca bir meydan okuma gerektirir; birini kullanmak kaydetmeyi, kupaları ve başarımları devre dışı bırakır.
 
 - <a href="https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/" target="_blank" rel="noopener">KeenGamer, GTA 6 walkthrough (story missions)</a>
 - <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (mission types, optional jobs)</a>
@@ -131,6 +131,3 @@ Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one
 - <a href="https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/" target="_blank" rel="noopener">KeenGamer, GTA 6 all garage locations and prices</a>
 - <a href="https://www.redbull.com/us-en/gta-6-cheat-codes" target="_blank" rel="noopener">Red Bull, GTA 6 cheat codes (published 21 Nov 2026)</a>
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion (MIT): 61 cheats, 91 missions</a>
-
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -25,7 +25,7 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Donnée par</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Los Santos</span></dd></div>
-<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/extra-commission.html">Extra Commission</a>, all 15 For Sale signs destroyed</span></dd></div>
+<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/extra-commission.html">Extra Commission</a>, les 15 panneaux « À vendre » détruits</span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/surreal-estate.html">Surreal Estate</a></span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Pulverizer**: Beat Avery up with a melee weapon.
-- **Seized**: Avery's car stopped in under 40 s.
+- **Pulverizer**: Passer Avery à tabac avec une arme de mêlée.
+- **Seized**: Voiture d'Avery arrêtée en moins de 40 s.
 
 
 <small>Sources: GTA Wiki ([Closing the Deal](https://gta.fandom.com/wiki/Closing_the_Deal)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

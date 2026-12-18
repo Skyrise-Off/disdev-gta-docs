@@ -4,7 +4,7 @@ parent: "FiveM alapok"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/hu/fivem/basics/sv-enforcegamebuild.html"
-description: "sv_enforceGameBuild tells every client which game update (title update and DLC content) to load on your server. Vehicles, weapons, clothing, interiors and…"
+description: "Az sv_enforceGameBuild megmondja minden kliensnek, melyik játékfrissítést (title update és DLC-tartalom) töltse be a szervereden. Egy frissítés járművei,…"
 lang: "hu"
 generated: true
 ---
@@ -13,14 +13,14 @@ generated: true
 
 # sv_enforceGameBuild
 
-`sv_enforceGameBuild` tells every client which game update (title update and DLC content) to load on your server. Vehicles, weapons, clothing, interiors and map changes of an update only exist in game when the server enforces that build or a later one. Each build contains everything added before it.
+Az `sv_enforceGameBuild` megmondja minden kliensnek, melyik játékfrissítést (title update és DLC-tartalom) töltse be a szervereden. Egy frissítés járművei, fegyverei, ruházata, interiorjai és térképváltozásai csak akkor léteznek a játékban, ha a szerver az adott vagy egy későbbi buildet kényszeríti. Minden build tartalmaz mindent, ami előtte került hozzá.
 
-## Set it
+## Beállítás
 
-1. Open `server.cfg` and add the line near the top, before the `ensure` lines. A number or one of its aliases both work.
-2. With txAdmin, you can instead put `+set sv_enforceGameBuild 3889` in **Settings → FXServer → Additional Arguments**.
-3. Restart the whole server (stop and start FXServer, or restart it from txAdmin). The value is read at startup only: `restart`, `refresh` or changing the convar while the server runs does nothing.
-4. Connect once. Each player's FiveM restarts the game on the new build the first time (« build transition »). Players can skip it by starting FiveM with `-b<build>` in a shortcut (for example `FiveM.exe -b3889`).
+1. Nyisd meg a `server.cfg`-t, és add hozzá a sort a fájl elejéhez közel, az `ensure` sorok előtt. Egy szám és annak aliasa is működik.
+2. txAdmin esetén ehelyett a `+set sv_enforceGameBuild 3889` is megadható a **Settings → FXServer → Additional Arguments** mezőben.
+3. Indítsd újra a teljes szervert (állítsd le és indítsd el az FXServert, vagy indítsd újra a txAdminból). Az érték csak indításkor töltődik be: a `restart`, a `refresh` vagy a convar futás közbeni módosítása nem csinál semmit.
+4. Csatlakozz egyszer. Minden játékos FiveM-je az első alkalommal újraindítja a játékot az új buildre (« build transition »). A játékosok átugorhatják, ha a FiveM-et a parancsikonban `-b<build>` kapcsolóval indítják (például `FiveM.exe -b3889`).
 
 ```cfg
 # server.cfg: near the top, before the resources
@@ -30,9 +30,9 @@ sv_enforceGameBuild 3889
 # sv_enforceGameBuild mp2026_01
 ```
 
-## Every build
+## Minden build
 
-The copy button copies the whole `server.cfg` line. Rows without a number are updates that FiveM never got as a separate build: their content arrives with the next build.
+A másolás gomb az egész `server.cfg` sort kimásolja. A szám nélküli sorok olyan frissítések, amelyeket a FiveM sosem kapott külön buildként: a tartalmuk a következő build-del érkezik.
 
 | Build | Aliasok | Frissítés | Év | Járművek | Fegyverek | Pedek | IPL-ek |
 |---|---|---|---|---|---|---|---|
@@ -55,33 +55,33 @@ The copy button copies the whole `server.cfg` line. Rows without a number are up
 | <code>sv_enforceGameBuild 3751</code><button type="button" class="vcopy" data-copy="sv_enforceGameBuild 3751" data-done="Másolva" aria-label="Másolás sv_enforceGameBuild 3751" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> | `mp2025_02` | A Safehouse in the Hills | 2025 | [15](#build-3751) | 0 | [12](../../gta-v/characters/index.md) | [20](../../gta-v/places/ipls/mp2025_02.md) |
 | <code>sv_enforceGameBuild 3889</code><button type="button" class="vcopy" data-copy="sv_enforceGameBuild 3889" data-done="Másolva" aria-label="Másolás sv_enforceGameBuild 3889" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> | `mp2026_01` | The Kortz Center Heist | 2026 | még nincs az adatainkban |  |  |  |
 
-## FiveM Legacy and FiveM for GTAV Enhanced
+## FiveM Legacy és FiveM for GTAV Enhanced
 
 | | FiveM Legacy | FiveM for GTAV Enhanced |
 |---|---|---|
-| Builds | every build of the table | only the latest one (The Kortz Center Heist) |
-| Without the convar | set it explicitly | the latest build loads |
-| `sv_enforceGameBuild 1` | base game without DLC | base game without DLC |
-| Expanded & Enhanced vehicles (`mpg9ec`) | never spawn | available |
-| Streamed assets | `stream` folder | `stream_enhanced` folder if present, else `stream` |
+| Buildek | a táblázat minden builde | csak a legújabb (The Kortz Center Heist) |
+| Convar nélkül | add meg kifejezetten | a legújabb build töltődik be |
+| `sv_enforceGameBuild 1` | alapjáték DLC nélkül | alapjáték DLC nélkül |
+| Expanded & Enhanced járművek (`mpg9ec`) | soha nem spawnolnak | elérhetők |
+| Streamelt assetek | `stream` mappa | `stream_enhanced` mappa, ha van, különben `stream` |
 
-On Enhanced, choosing an older build is not possible: write your resources for the latest build, and check the content with `IsModelInCdimage` before you use it if your resource also targets Legacy servers.
+Az Enhanced-en nem lehet régebbi buildet választani: a resource-aidat a legújabb buildre írd, és ha a resource Legacy szervereket is céloz, használat előtt ellenőrizd a tartalmat az `IsModelInCdimage`-dzsel.
 
 ## sv_replaceExeToSwitchBuilds
 
-This experimental convar decides how a client runs an older build:
+Ez a kísérleti convar dönti el, hogyan futtat a kliens egy régebbi buildet:
 
-- `true` (default on server versions up to 12871): the client downloads the files of that build and runs its old game executable.
-- `false` (default from server version 12872): the client keeps the latest game executable and only loads the DLC packs of the enforced build.
-- With `sv_enforceGameBuild 1`, the client always behaves as with `false`.
+- `true` (alapértelmezett a 12871-es szerververzióig): a kliens letölti az adott build fájljait, és annak régi játék-futtatható fájlját futtatja.
+- `false` (alapértelmezett a 12872-es szerververziótól): a kliens a legújabb játék-futtatható fájlt tartja meg, és csak a kikényszerített build DLC-csomagjait tölti be.
+- Az `sv_enforceGameBuild 1` esetén a kliens mindig úgy viselkedik, mint a `false` mellett.
 
-Players should see no difference. Cfx plans to make `false` the only behaviour; report any difference you notice as a bug.
+A játékosoknak nem szabad különbséget látniuk. A Cfx azt tervezi, hogy a `false` lesz az egyetlen viselkedés; minden észlelt eltérést jelents hibaként.
 
-## Check the build in code
+## A build ellenőrzése kódban
 
-- **Client:** `GetGameBuildNumber()` returns the build the game runs. The list of possible values also contains internal builds (such as 3323 or 3788), so compare with `>=` and never with `==`.
-- **Server:** `GetGameBuildNumber()` returns `0` on FXServer. Read the convar instead: `GetConvarInt('sv_enforceGameBuild', 0)`.
-- **Manifest:** `dependency '/gameBuild:2944'` (number or alias) stops the resource from starting on a lower build, with a clear message in the console.
+- **Kliens:** a `GetGameBuildNumber()` a játék által futtatott buildet adja vissza. A lehetséges értékek listája belső buildeket is tartalmaz (például 3323 vagy 3788), ezért `>=`-lal hasonlíts, soha `==`-val.
+- **Szerver:** a `GetGameBuildNumber()` az FXServeren `0`-t ad vissza. Helyette olvasd ki a convart: `GetConvarInt('sv_enforceGameBuild', 0)`.
+- **Manifest:** a `dependency '/gameBuild:2944'` (szám vagy alias) megakadályozza, hogy a resource alacsonyabb buildre induljon el, érthető üzenettel a konzolban.
 
 ```lua
 -- client: use a vehicle of The Chop Shop only when the build has it
@@ -99,18 +99,18 @@ print(('Server enforces game build %d'):format(build))
 -- dependency '/gameBuild:2944'
 ```
 
-## Common errors
+## Gyakori hibák
 
-| What you see | Why | Fix |
+| Amit látsz | Ok | Megoldás |
 |---|---|---|
-| A vehicle, ped or weapon of a recent update does not spawn; the model is invalid or `IsModelInCdimage` returns false | The enforced build is older than the update | Raise `sv_enforceGameBuild` to that update's build (see the table) and restart the server |
-| One of the five Expanded & Enhanced vehicles (`arbitergt`, `astron2`, `cyclone2`, `ignus2`, `s95`) never spawns | Pack `mpg9ec` content exists only in GTA V Enhanced | Use another model on FiveM Legacy |
-| A resource does not start; the console names a `gameBuild` dependency | Its manifest asks for a higher build | Raise the build or use an older version of the resource |
-| An interior or IPL of an update is empty or missing | Build too low, or a map resource such as bob74_ipl expects a newer build | Raise the build; update the map resource |
-| You changed the value and nothing changed | The convar is read at startup only | Stop and start the whole server |
-| Players restart their game when they join | First connection on a new build | Normal; a shortcut with `-b<build>` avoids it |
-| Add-on clothing shows the wrong pieces after a build change | Global drawable indexes shift when official collections are added | Save clothing with collection names and local indexes (collection-based natives) |
-| `sv_enforceGameBuild 3407` on an Enhanced server has no effect | Enhanced supports only the latest build | Remove the line, or use `1` for the base game |
+| Egy friss frissítés járműve, pedje vagy fegyvere nem spawnol; a modell érvénytelen, vagy az `IsModelInCdimage` hamisat ad | A kikényszerített build régebbi, mint a frissítés | Emeld az `sv_enforceGameBuild` értékét a frissítés buildjére (lásd a táblázatot), és indítsd újra a szervert |
+| Az öt Expanded & Enhanced jármű egyike (`arbitergt`, `astron2`, `cyclone2`, `ignus2`, `s95`) soha nem spawnol | Az `mpg9ec` csomag tartalma csak a GTA V Enhanced-ben létezik | FiveM Legacy-n használj másik modellt |
+| Egy resource nem indul el; a konzol egy `gameBuild` függőséget nevez meg | A manifestje magasabb buildet kér | Emeld a buildet, vagy használd a resource régebbi verzióját |
+| Egy frissítés interiorja vagy IPL-je üres vagy hiányzik | A build túl alacsony, vagy egy térkép-resource, például a bob74_ipl újabb buildet vár | Emeld a buildet; frissítsd a térkép-resource-ot |
+| Megváltoztattad az értéket, és semmi sem változott | A convar csak indításkor töltődik be | Állítsd le és indítsd el újra a teljes szervert |
+| A játékosok újraindítják a játékukat csatlakozáskor | Első csatlakozás egy új buildre | Normális; egy `-b<build>` kapcsolós parancsikon elkerüli |
+| Az add-on ruházat rossz darabokat mutat egy buildváltás után | A globális drawable indexek eltolódnak, amikor hivatalos gyűjtemények kerülnek be | A ruházatot gyűjteménynevekkel és helyi indexekkel mentsd (gyűjtemény-alapú native-ok) |
+| Az `sv_enforceGameBuild 3407` egy Enhanced szerveren hatástalan | Az Enhanced csak a legújabb buildet támogatja | Töröld a sort, vagy az alapjátékhoz használd az `1`-et |
 
 ## Az egyes buildek által hozzáadott tartalom
 
@@ -255,7 +255,5 @@ Számok és listák az oldal adataiból. Egy build mindent tartalmaz, amit a kor
 **Pedek:** [12](../../gta-v/characters/index.md)
 
 **IPL-ek:** [20](../../gta-v/places/ipls/mp2025_02.md)
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 <small>Források: [Cfx: server commands (sv_enforceGameBuild, sv_replaceExeToSwitchBuilds)](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: what's changed in FiveM for GTAV Enhanced](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [Cfx: GET_GAME_BUILD_NUMBER](https://docs.fivem.net/natives/?_0x804B9F7B), [Cfx: resource manifest (gameBuild constraint)](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: drawable components and props by collection](https://docs.fivem.net/docs/scripting-manual/using-new-game-features/collection-based-natives/), [GTABase: GTA Online title updates (release years)](https://www.gtabase.com/grand-theft-auto-v/title-updates/). Megtekintve: 2026-12-13.</small>

@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del I</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Franklin's House, Strawberry, Rogers Salvage &amp; Scrap, La Puerta</span></dd></div>
@@ -35,15 +35,13 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 ## Guldmedaljmål
 
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 10 headshot kills.
-- **Unmarked**: Lose little health and armour.
-- **Mission Time**: Under 10:30 in total.
+- **Accuracy**: Träffsäkerhet: 60 % eller bättre.
+- **Headshots**: 10 dödade med skott i huvudet.
+- **Unmarked**: Förlora lite hälsa och skydd.
+- **Mission Time**: Under 10:30 totalt.
 
 ## Upplåst innehåll
 
-- Director Mode: Lamar Davis and Stretch
+- Director Mode: Lamar Davis och Stretch
 
 <small>Källor: GTA Wiki ([The Long Stretch](https://gta.fandom.com/wiki/The_Long_Stretch)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

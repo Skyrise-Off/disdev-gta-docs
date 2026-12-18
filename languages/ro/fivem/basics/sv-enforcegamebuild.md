@@ -4,7 +4,7 @@ parent: "Noțiuni de bază FiveM"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/ro/fivem/basics/sv-enforcegamebuild.html"
-description: "sv_enforceGameBuild tells every client which game update (title update and DLC content) to load on your server. Vehicles, weapons, clothing, interiors and…"
+description: "sv_enforceGameBuild spune fiecărui client ce actualizare a jocului (title update și conținut DLC) să încarce pe serverul tău. Vehiculele, armele, hainele,…"
 lang: "ro"
 generated: true
 ---
@@ -13,14 +13,14 @@ generated: true
 
 # sv_enforceGameBuild
 
-`sv_enforceGameBuild` tells every client which game update (title update and DLC content) to load on your server. Vehicles, weapons, clothing, interiors and map changes of an update only exist in game when the server enforces that build or a later one. Each build contains everything added before it.
+`sv_enforceGameBuild` spune fiecărui client ce actualizare a jocului (title update și conținut DLC) să încarce pe serverul tău. Vehiculele, armele, hainele, interioarele și modificările de hartă ale unei actualizări există în joc doar dacă serverul impune acel build sau unul mai nou. Fiecare build conține tot ce a fost adăugat înainte.
 
-## Set it
+## Setează-l
 
-1. Open `server.cfg` and add the line near the top, before the `ensure` lines. A number or one of its aliases both work.
-2. With txAdmin, you can instead put `+set sv_enforceGameBuild 3889` in **Settings → FXServer → Additional Arguments**.
-3. Restart the whole server (stop and start FXServer, or restart it from txAdmin). The value is read at startup only: `restart`, `refresh` or changing the convar while the server runs does nothing.
-4. Connect once. Each player's FiveM restarts the game on the new build the first time (« build transition »). Players can skip it by starting FiveM with `-b<build>` in a shortcut (for example `FiveM.exe -b3889`).
+1. Deschide `server.cfg` și adaugă linia aproape de început, înaintea liniilor `ensure`. Merge atât un număr, cât și unul dintre aliasurile lui.
+2. Cu txAdmin, poți pune în schimb `+set sv_enforceGameBuild 3889` în **Settings → FXServer → Additional Arguments**.
+3. Repornește tot serverul (oprește și pornește FXServer sau repornește-l din txAdmin). Valoarea este citită doar la pornire: `restart`, `refresh` sau schimbarea convar-ului cât timp serverul rulează nu fac nimic.
+4. Conectează-te o dată. FiveM-ul fiecărui jucător repornește jocul pe noul build prima dată (« build transition »). Jucătorii pot sări peste asta pornind FiveM cu `-b<build>` într-o scurtătură (de exemplu `FiveM.exe -b3889`).
 
 ```cfg
 # server.cfg: near the top, before the resources
@@ -30,9 +30,9 @@ sv_enforceGameBuild 3889
 # sv_enforceGameBuild mp2026_01
 ```
 
-## Every build
+## Toate build-urile
 
-The copy button copies the whole `server.cfg` line. Rows without a number are updates that FiveM never got as a separate build: their content arrives with the next build.
+Butonul de copiere copiază întreaga linie `server.cfg`. Rândurile fără număr sunt actualizări pe care FiveM nu le-a primit ca build separat: conținutul lor vine cu build-ul următor.
 
 | Build | Aliasuri | Actualizare | An | Vehicule | Arme | Pedi | IPL |
 |---|---|---|---|---|---|---|---|
@@ -55,33 +55,33 @@ The copy button copies the whole `server.cfg` line. Rows without a number are up
 | <code>sv_enforceGameBuild 3751</code><button type="button" class="vcopy" data-copy="sv_enforceGameBuild 3751" data-done="Copiat" aria-label="Copiază sv_enforceGameBuild 3751" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> | `mp2025_02` | A Safehouse in the Hills | 2025 | [15](#build-3751) | 0 | [12](../../gta-v/characters/index.md) | [20](../../gta-v/places/ipls/mp2025_02.md) |
 | <code>sv_enforceGameBuild 3889</code><button type="button" class="vcopy" data-copy="sv_enforceGameBuild 3889" data-done="Copiat" aria-label="Copiază sv_enforceGameBuild 3889" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> | `mp2026_01` | The Kortz Center Heist | 2026 | încă nu e în datele noastre |  |  |  |
 
-## FiveM Legacy and FiveM for GTAV Enhanced
+## FiveM Legacy și FiveM for GTAV Enhanced
 
 | | FiveM Legacy | FiveM for GTAV Enhanced |
 |---|---|---|
-| Builds | every build of the table | only the latest one (The Kortz Center Heist) |
-| Without the convar | set it explicitly | the latest build loads |
-| `sv_enforceGameBuild 1` | base game without DLC | base game without DLC |
-| Expanded & Enhanced vehicles (`mpg9ec`) | never spawn | available |
-| Streamed assets | `stream` folder | `stream_enhanced` folder if present, else `stream` |
+| Build-uri | toate build-urile din tabel | doar ultimul (The Kortz Center Heist) |
+| Fără convar | setează-l explicit | se încarcă ultimul build |
+| `sv_enforceGameBuild 1` | jocul de bază fără DLC | jocul de bază fără DLC |
+| Vehicule Expanded & Enhanced (`mpg9ec`) | nu apar niciodată | disponibile |
+| Resurse streamed | folderul `stream` | folderul `stream_enhanced` dacă există, altfel `stream` |
 
-On Enhanced, choosing an older build is not possible: write your resources for the latest build, and check the content with `IsModelInCdimage` before you use it if your resource also targets Legacy servers.
+Pe Enhanced nu se poate alege un build mai vechi: scrie-ți resursele pentru ultimul build și verifică conținutul cu `IsModelInCdimage` înainte de a-l folosi, dacă resursa ta vizează și servere Legacy.
 
 ## sv_replaceExeToSwitchBuilds
 
-This experimental convar decides how a client runs an older build:
+Acest convar experimental stabilește cum rulează un client un build mai vechi:
 
-- `true` (default on server versions up to 12871): the client downloads the files of that build and runs its old game executable.
-- `false` (default from server version 12872): the client keeps the latest game executable and only loads the DLC packs of the enforced build.
-- With `sv_enforceGameBuild 1`, the client always behaves as with `false`.
+- `true` (implicit la versiunile de server până la 12871): clientul descarcă fișierele acelui build și rulează vechiul executabil al jocului.
+- `false` (implicit de la versiunea de server 12872): clientul păstrează ultimul executabil al jocului și încarcă doar pachetele DLC ale build-ului impus.
+- Cu `sv_enforceGameBuild 1`, clientul se comportă mereu ca la `false`.
 
-Players should see no difference. Cfx plans to make `false` the only behaviour; report any difference you notice as a bug.
+Jucătorii nu ar trebui să observe nicio diferență. Cfx plănuiește să facă din `false` singurul comportament; raportează ca bug orice diferență observată.
 
-## Check the build in code
+## Verifică build-ul în cod
 
-- **Client:** `GetGameBuildNumber()` returns the build the game runs. The list of possible values also contains internal builds (such as 3323 or 3788), so compare with `>=` and never with `==`.
-- **Server:** `GetGameBuildNumber()` returns `0` on FXServer. Read the convar instead: `GetConvarInt('sv_enforceGameBuild', 0)`.
-- **Manifest:** `dependency '/gameBuild:2944'` (number or alias) stops the resource from starting on a lower build, with a clear message in the console.
+- **Client:** `GetGameBuildNumber()` returnează build-ul pe care rulează jocul. Lista valorilor posibile conține și build-uri interne (cum ar fi 3323 sau 3788), așa că compară cu `>=` și niciodată cu `==`.
+- **Server:** `GetGameBuildNumber()` returnează `0` pe FXServer. Citește în schimb convar-ul: `GetConvarInt('sv_enforceGameBuild', 0)`.
+- **Manifest:** `dependency '/gameBuild:2944'` (număr sau alias) împiedică pornirea resursei pe un build mai mic, cu un mesaj clar în consolă.
 
 ```lua
 -- client: use a vehicle of The Chop Shop only when the build has it
@@ -99,18 +99,18 @@ print(('Server enforces game build %d'):format(build))
 -- dependency '/gameBuild:2944'
 ```
 
-## Common errors
+## Erori frecvente
 
-| What you see | Why | Fix |
+| Ce vezi | De ce | Remediere |
 |---|---|---|
-| A vehicle, ped or weapon of a recent update does not spawn; the model is invalid or `IsModelInCdimage` returns false | The enforced build is older than the update | Raise `sv_enforceGameBuild` to that update's build (see the table) and restart the server |
-| One of the five Expanded & Enhanced vehicles (`arbitergt`, `astron2`, `cyclone2`, `ignus2`, `s95`) never spawns | Pack `mpg9ec` content exists only in GTA V Enhanced | Use another model on FiveM Legacy |
-| A resource does not start; the console names a `gameBuild` dependency | Its manifest asks for a higher build | Raise the build or use an older version of the resource |
-| An interior or IPL of an update is empty or missing | Build too low, or a map resource such as bob74_ipl expects a newer build | Raise the build; update the map resource |
-| You changed the value and nothing changed | The convar is read at startup only | Stop and start the whole server |
-| Players restart their game when they join | First connection on a new build | Normal; a shortcut with `-b<build>` avoids it |
-| Add-on clothing shows the wrong pieces after a build change | Global drawable indexes shift when official collections are added | Save clothing with collection names and local indexes (collection-based natives) |
-| `sv_enforceGameBuild 3407` on an Enhanced server has no effect | Enhanced supports only the latest build | Remove the line, or use `1` for the base game |
+| Un vehicul, ped sau o armă dintr-o actualizare recentă nu apare; modelul este invalid sau `IsModelInCdimage` returnează false | Build-ul impus este mai vechi decât actualizarea | Ridică `sv_enforceGameBuild` la build-ul acelei actualizări (vezi tabelul) și repornește serverul |
+| Unul dintre cele cinci vehicule Expanded & Enhanced (`arbitergt`, `astron2`, `cyclone2`, `ignus2`, `s95`) nu apare niciodată | Conținutul pachetului `mpg9ec` există doar în GTA V Enhanced | Folosește alt model pe FiveM Legacy |
+| O resursă nu pornește; consola indică o dependență `gameBuild` | Manifestul ei cere un build mai mare | Ridică build-ul sau folosește o versiune mai veche a resursei |
+| Un interior sau un IPL dintr-o actualizare este gol sau lipsește | Build prea mic, sau o resursă de hartă precum bob74_ipl așteaptă un build mai nou | Ridică build-ul; actualizează resursa de hartă |
+| Ai schimbat valoarea și nu s-a schimbat nimic | Convar-ul este citit doar la pornire | Oprește și pornește tot serverul |
+| Jucătorii își repornesc jocul când intră | Prima conectare pe un build nou | Normal; o scurtătură cu `-b<build>` o evită |
+| Hainele add-on afișează piesele greșite după o schimbare de build | Indecșii drawable globali se deplasează când se adaugă colecții oficiale | Salvează hainele cu nume de colecții și indecși locali (native bazate pe colecții) |
+| `sv_enforceGameBuild 3407` pe un server Enhanced nu are efect | Enhanced suportă doar ultimul build | Șterge linia sau folosește `1` pentru jocul de bază |
 
 ## Conținut adăugat de fiecare build
 
@@ -255,7 +255,5 @@ Cifre și liste din datele acestui site. Un build conține și tot ce au adăuga
 **Pedi:** [12](../../gta-v/characters/index.md)
 
 **IPL:** [20](../../gta-v/places/ipls/mp2025_02.md)
-
-<small>Descrierile tehnice sunt în engleză.</small>
 
 <small>Surse: [Cfx: server commands (sv_enforceGameBuild, sv_replaceExeToSwitchBuilds)](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: what's changed in FiveM for GTAV Enhanced](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [Cfx: GET_GAME_BUILD_NUMBER](https://docs.fivem.net/natives/?_0x804B9F7B), [Cfx: resource manifest (gameBuild constraint)](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: drawable components and props by collection](https://docs.fivem.net/docs/scripting-manual/using-new-game-features/collection-based-natives/), [GTABase: GTA Online title updates (release years)](https://www.gtabase.com/grand-theft-auto-v/title-updates/). Consultat la 2026-12-13.</small>

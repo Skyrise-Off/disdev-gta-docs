@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część II</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Clinton Residence, Strawberry</span></dd></div>
@@ -35,16 +35,14 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 ## Cele złotego medalu
 
-- **Time**: Under 07:00 in total.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Headshots**: 12 headshot kills.
+- **Time**: W sumie poniżej 07:00.
+- **Accuracy**: Celność: 70% lub więcej.
+- **Headshots**: 12 zabójstw strzałem w głowę.
 
 ## Odblokowana zawartość
 
-- Sea Races
+- Wyścigi morskie
 - Ammu-Nation: Machine Pistol
-- Lamar and Trevor able to hang out
+- Lamar i Trevor mogą się spotykać
 
 <small>Źródła: GTA Wiki ([Hood Safari](https://gta.fandom.com/wiki/Hood_Safari)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

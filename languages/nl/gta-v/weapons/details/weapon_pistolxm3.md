@@ -8,7 +8,7 @@ permalink: "/nl/gta-v/weapons/details/weapon_pistolxm3.html"
 description: "Onderdelen en kleuren volgens de FiveM-documentatie."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/weapons/pistols.html"
+nav_url: "/nl/gta-v/weapons/pistols.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

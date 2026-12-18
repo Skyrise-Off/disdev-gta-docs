@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del II</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Devin Weston</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Hayes Autos, Little Bighorn Avenue, South Los Santos</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Not a Scratch**: The JB 700 handed over almost intact.
-- **Fastest Speed**: Max out the speed of the JB 700.
-- **Stealthy Recasting**: Stealth takedown on the actor.
-- **Premature Ejector**: Ejector seat used within 10 s.
-- **Second Strike**: Run the actor down with the JB 700.
+- **Not a Scratch**: JB 700 afleveret næsten ubeskadiget.
+- **Fastest Speed**: JB 700's topfart nået.
+- **Stealthy Recasting**: Lydløst angreb på skuespilleren.
+- **Premature Ejector**: Katapultsædet brugt inden for 10 s.
+- **Second Strike**: Kør skuespilleren ned med JB 700.
 
 
 <small>Kilder: GTA Wiki ([Deep Inside](https://gta.fandom.com/wiki/Deep_Inside)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -25,7 +25,7 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Dată de</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Land Act Reservoir, Land Act Dam</span></dd></div>
-<div><dt>Deblocată de</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, the 13 parachute jumps done</span></dd></div>
+<div><dt>Deblocată de</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, cele 13 salturi cu parașuta făcute</span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Leap of Faith**: Jump from the Land Act Dam too and land safely.
+- **Leap of Faith**: Sari și de la Land Act Dam și aterizezi în siguranță.
 
 
 <small>Surse: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

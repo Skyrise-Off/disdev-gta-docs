@@ -19,7 +19,7 @@ nav_url: "/da/gta-v/companies/tv-radio.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Weazel_Logo_GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Television network</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Tv-kanal</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA Vice City, GTA San Andreas, GTA Liberty City Stories, GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">Fox</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

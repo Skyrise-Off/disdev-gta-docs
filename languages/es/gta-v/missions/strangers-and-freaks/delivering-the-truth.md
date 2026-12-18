@@ -35,10 +35,8 @@ nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
 
 ## Objetivos de medalla de oro
 
-- **Touchdown**: Velum landed undamaged.
-- **Zondar the Bridge**: Pass under a bridge on the Lago Zancudo.
+- **Touchdown**: Velum aterrizado sin daños.
+- **Zondar the Bridge**: Pasa bajo un puente en el Lago Zancudo.
 
 
 <small>Fuentes: GTA Wiki ([Delivering the Truth](https://gta.fandom.com/wiki/Delivering_the_Truth)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

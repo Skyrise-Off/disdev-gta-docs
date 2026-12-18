@@ -8,7 +8,7 @@ permalink: "/es/gta-v/weapons/details/weapon_tecpistol.html"
 description: "Componentes y tintes según la documentación de FiveM."
 lang: "es"
 generated: true
-nav_url: "/es/gta-vi/weapons/submachine-guns.html"
+nav_url: "/es/gta-v/weapons/smgs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

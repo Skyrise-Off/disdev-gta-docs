@@ -7,7 +7,7 @@ has_children: true
 has_toc: false
 permalink: "/hu/gta-v/places/guide/"
 icon: "book"
-description: "A practical guide for FiveM developers. Every page has a short intro, working snippets, a \"Common mistakes\" list and its sources. Unverified points are…"
+description: "Gyakorlati útmutató FiveM-fejlesztőknek. Minden oldalon van egy rövid bevezető, működő kódrészletek, egy „Gyakori hibák” lista és a források. A nem…"
 lang: "hu"
 generated: true
 ---
@@ -16,16 +16,14 @@ generated: true
 
 # Fejlesztői útmutató
 
-A practical guide for FiveM developers. Every page has a short intro, working snippets, a "Common mistakes" list and its sources. Unverified points are marked **not verified yet**, never guessed.
+Gyakorlati útmutató FiveM-fejlesztőknek. Minden oldalon van egy rövid bevezető, működő kódrészletek, egy „Gyakori hibák” lista és a források. A nem ellenőrzött pontokat **még nem ellenőrzött** jelzéssel láttuk el, soha nem találgatunk.
 
-1. [Concepts](concepts.md): IPL, interior, room, entity set, MLO, ytyp, archetype; builds, Legacy and Enhanced.
-2. [Loading and removing IPLs](loading-ipls.md): the natives, ordering, remove lists, what the game scripts do.
-3. [Entity sets, tints and styles](entity-sets-and-styles.md): finding the interior, switching sets, tints, `RefreshInterior`, numbered sets.
-4. [Recipes](recipes.md): load a styled property, sync a style for everyone, detect "inside" cheaply, teleport in safely, organisation and club signs.
-5. [Troubleshooting](troubleshooting.md): symptom table, custom MLO conflicts, two IPL resources, old builds.
-6. [Performance and good practice](performance.md): zero idle cost, unloading, persistence.
-7. [Using DisDev IPL from your script](using-disdev-ipl.md): exports and events.
+1. [Fogalmak](concepts.md): IPL, interior, room, entity set, MLO, ytyp, archetype; buildek, Legacy és Enhanced.
+2. [IPL-ek betöltése és eltávolítása](loading-ipls.md): a native-ok, a sorrend, az eltávolítási listák, mit csinálnak a játék scriptjei.
+3. [Entity setek, árnyalatok és stílusok](entity-sets-and-styles.md): az interior megkeresése, setek váltása, árnyalatok, `RefreshInterior`, számozott setek.
+4. [Receptek](recipes.md): stílusos ingatlan betöltése, egy stílus szinkronizálása mindenkinek, olcsó „bent van” felismerés, biztonságos teleportálás, szervezeti és klubfeliratok.
+5. [Hibaelhárítás](troubleshooting.md): tünettáblázat, egyedi MLO-ütközések, két IPL-resource, régi buildek.
+6. [Teljesítmény és jó gyakorlat](performance.md): nulla üresjárati költség, eltávolítás, tartósság.
+7. [A DisDev IPL használata a scriptedből](using-disdev-ipl.md): exportok és események.
 
-Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. No game file is included.
-
-<small>A műszaki leírások angol nyelvűek.</small>
+Nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és nem támogatják. Játékfájlt nem tartalmaz.

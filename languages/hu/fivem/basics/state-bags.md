@@ -4,7 +4,7 @@ parent: "FiveM alapok"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/hu/fivem/basics/state-bags.html"
-description: "State bags are key/value pairs attached to an entity, a player or the whole server, synced by OneSync. They replace bursts of events for shared state."
+description: "A state bagek kulcs-érték párok, amelyek egy entitáshoz, egy játékoshoz vagy az egész szerverhez kapcsolódnak, és a OneSync szinkronizálja őket. A…"
 lang: "hu"
 generated: true
 ---
@@ -13,17 +13,17 @@ generated: true
 
 # State bags
 
-State bags are key/value pairs attached to an entity, a player or the whole server, synced by OneSync. They replace bursts of events for shared state.
+A state bagek kulcs-érték párok, amelyek egy entitáshoz, egy játékoshoz vagy az egész szerverhez kapcsolódnak, és a OneSync szinkronizálja őket. A megosztott állapotnál kiváltják az eseménysorozatokat.
 
-| Bag | Code | Who can write (default) |
+| Bag | Kód | Ki írhatja (alapértelmezés) |
 |---|---|---|
-| Entity | `Entity(vehicle).state.fuel` | the server and the entity's owner |
-| Player | `Player(source).state.job` (server), `LocalPlayer.state.job` (client) | the server and that player |
-| Global | `GlobalState.weather` | the server only |
+| Entitás | `Entity(vehicle).state.fuel` | a szerver és az entitás tulajdonosa |
+| Játékos | `Player(source).state.job` (szerver), `LocalPlayer.state.job` (kliens) | a szerver és az adott játékos |
+| Globális | `GlobalState.weather` | csak a szerver |
 
-- State set by the server is replicated; state set by a client is not, unless it uses `state:set(key, value, true)`.
-- Only the top-level key replicates: `state.x.y = 1` is not sent. Use flat keys such as `state['x:y']`.
-- `setr sv_stateBagStrictMode true` (server 12739+) lets only the server write. Never trust a value a client could write: check permissions in server memory.
+- A szerver által beállított állapot replikálódik; a kliens által beállított nem, hacsak nem a `state:set(key, value, true)` hívást használja.
+- Csak a legfelső szintű kulcs replikálódik: az `state.x.y = 1` nem kerül elküldésre. Használj lapos kulcsokat, például `state['x:y']`.
+- A `setr sv_stateBagStrictMode true` (szerver 12739+) csak a szervernek engedi az írást. Soha ne bízz meg olyan értékben, amelyet egy kliens írhatott: a jogosultságokat a szerver memóriájában ellenőrizd.
 
 ## Példa
 
@@ -38,7 +38,5 @@ AddStateBagChangeHandler('locked', nil, function(bagName, key, value)
   -- the old value is still in the bag here; the handler cannot refuse the change
 end)
 ```
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 <small>Források: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/networking/state-bags/). Megtekintve: 2026-12-13.</small>

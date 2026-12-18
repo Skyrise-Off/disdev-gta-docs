@@ -1,21 +1,21 @@
 ---
-title: "Bail Office and bounties"
+title: "Bail Office a odměny"
 parent: "Práce v GTA Online"
 grand_parent: "Povolání"
 nav_order: 6
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/bail-enforcement.html"
-description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
+description: "Bottom Dollar Bounties: kup si Bail Office, převez podnik Maude Eccles a pracuj s její dcerou Jenette. Lze najmout dva agenty pro vymáhání kauce. Cíle…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bail Office and bounties
+# Bail Office a odměny
 
-Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.
+Bottom Dollar Bounties: kup si Bail Office, převez podnik Maude Eccles a pracuj s její dcerou Jenette. Lze najmout dva agenty pro vymáhání kauce. Cíle přivedené živé čekají v cele kanceláře.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -30,12 +30,10 @@ Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccle
 
 ## Související stránky
 
-- <a href="bounty-hunter.html">Bounty hunter</a> (Roleplayový nápad)
+- <a href="bounty-hunter.html">Lovec odměn</a> (Roleplayový nápad)
 
 ## Zdroje
 
 - <a href="https://gta.fandom.com/wiki/Bail_Offices" target="_blank" rel="noopener">GTA Wiki: Bail Offices</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

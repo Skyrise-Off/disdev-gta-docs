@@ -1,10 +1,10 @@
 ---
-title: "Independent criminals (catch-all)"
+title: "Onafhankelijke criminelen (verzamelgroep)"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/criminals-independents.html"
-description: "Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang."
+description: "Label dat de lijst met bendeoperaties van de game gebruikt voor 13 kleinere schuilplaatsen verspreid over de staat die bij geen benoemde bende horen."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"
@@ -12,14 +12,14 @@ nav_url: "/nl/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Independent criminals (catch-all)
+# Onafhankelijke criminelen (verzamelgroep)
 
-Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang.
+Label dat de lijst met bendeoperaties van de game gebruikt voor 13 kleinere schuilplaatsen verspreid over de staat die bij geen benoemde bende horen.
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">Gang group</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">Bendegroep</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div>
-<div><dt>Plaats</dt><dd><span class="vval">Leonida (statewide)</span></dd></div>
+<div><dt>Plaats</dt><dd><span class="vval">Leonida (in de hele staat)</span></dd></div>
 </dl>
 
 ## Bronnen
@@ -27,5 +27,3 @@ Label used by the game's gang-operations list for 13 smaller hideouts spread ove
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

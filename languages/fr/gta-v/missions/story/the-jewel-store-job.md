@@ -21,7 +21,7 @@ nav_url: "/fr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jeu</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Partie</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Partie</dt><dd><span class="vval">Los Santos, partie I</span></dd></div>
 <div><dt>Donnée par</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Darnell Bros., La Mesa, Vangelico, Rockford Hills, Los Santos River, La Mesa</span></dd></div>
@@ -37,15 +37,13 @@ Cette mission est un braquage : [The Jewel Store Job](../../heists/the-jewel-sto
 
 ## Objectifs de médaille d’or
 
-- **Quick Grab**: Jewels grabbed in under 50 s.
-- **Protégé Protected**: Keep Franklin safe in the LS River chase.
-- **Clean Sweep**: All 20 display cases emptied.
+- **Quick Grab**: Bijoux ramassés en moins de 50 s.
+- **Protégé Protected**: Garder Franklin en sécurité pendant la poursuite sur la LS River.
+- **Clean Sweep**: Les 20 vitrines vidées.
 
 ## Contenu débloqué
 
-- Ammu-Nation: Carbine Rifle and Tear Gas
-- Ammu-Nation: Special Carbine
+- Ammu-Nation : Carbine Rifle et Tear Gas
+- Ammu-Nation : Special Carbine
 
 <small>Sources: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

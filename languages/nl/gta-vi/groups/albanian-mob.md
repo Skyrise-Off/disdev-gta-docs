@@ -16,14 +16,14 @@ nav_url: "/nl/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: details van het verhaal. Klik om te tonen.</summary>
 
-Balkan crime syndicate (Albanian, Serbian, Greek, Turkish) that ships Leonida cocaine to Europe. Niko Bellic works for it in this game. Rivals: Olaf Jensen. Allies: Giorgio Gallo, Rocco (dog). Seen in: Taking Liberties, Operation Savage Glory, Paradise Lost.
+Balkan-misdaadsyndicaat (Albanees, Servisch, Grieks, Turks) dat cocaïne uit Leonida naar Europa verscheept. Niko Bellic werkt er in deze game voor. Rivalen: Olaf Jensen. Bondgenoten: Giorgio Gallo, Rocco (hond). Te zien in: Taking Liberties, Operation Savage Glory, Paradise Lost.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">Crime syndicate</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">Misdaadsyndicaat</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div>
-<div><dt>Plaats</dt><dd><span class="vval">Europe, Leonida (cocaine source)</span></dd></div>
+<div><dt>Plaats</dt><dd><span class="vval">Europa, Leonida (bron van cocaïne)</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval"><a href="../characters.html">Niko Bellic, Dardan, Burim, Alexis</a></span></dd></div>
 </dl>
 
@@ -32,5 +32,3 @@ Balkan crime syndicate (Albanian, Serbian, Greek, Turkish) that ships Leonida co
 - <a href="https://gta.wiki/w/Albanian_Mob_(GTA_VI)" target="_blank" rel="noopener">GTA Wiki: Albanian Mob (GTA VI)</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

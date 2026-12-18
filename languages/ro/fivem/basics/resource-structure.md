@@ -4,7 +4,7 @@ parent: "Noțiuni de bază FiveM"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/ro/fivem/basics/resource-structure.html"
-description: "A resource is a folder in resources/ with a fxmanifest.lua. The server can start, stop and restart it at any time. Folders named in brackets, like…"
+description: "O resursă (resource) este un folder din resources/ care conține un fxmanifest.lua. Serverul o poate porni, opri și reporni oricând. Folderele cu nume între…"
 lang: "ro"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # Structura unei resurse
 
-A resource is a folder in `resources/` with a `fxmanifest.lua`. The server can start, stop and restart it at any time. Folders named in brackets, like `[gameplay]`, are categories: `ensure [gameplay]` starts everything inside.
+O resursă (resource) este un folder din `resources/` care conține un `fxmanifest.lua`. Serverul o poate porni, opri și reporni oricând. Folderele cu nume între paranteze drepte, precum `[gameplay]`, sunt categorii: `ensure [gameplay]` pornește tot ce conține.
 
-- **Client scripts** run in each player's game: drawing, controls, NUI, natives that act on the local world.
-- **Server scripts** run once on the server: database, money, items, permissions. The server must check everything a client sends.
-- **Shared scripts** run on both sides: configuration, locales, constants.
+- **Scripturile client** rulează în jocul fiecărui jucător: desen pe ecran, controale, NUI, native care acționează asupra lumii locale.
+- **Scripturile server** rulează o singură dată, pe server: baza de date, banii, obiectele, permisiunile. Serverul trebuie să verifice tot ce trimite un client.
+- **Scripturile shared** rulează pe ambele părți: configurație, traduceri, constante.
 
-Client and server talk with events (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), with callbacks (ox_lib `lib.callback` or the framework's own), and share state with state bags. Resources call each other with exports.
+Clientul și serverul comunică prin evenimente (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), prin callback-uri (`lib.callback` din ox_lib sau cele ale framework-ului) și își împart starea prin state bags. Resursele se apelează între ele prin exports.
 
-Runtimes: **Lua** (CfxLua, Lua 5.4 with vectors, quaternions and backtick hashes like `` `adder` ``), **JavaScript** (ES2017 on the client; Node.js 16 on the server, or 22 with `node_version '22'`) and **C#**.
+Runtime-uri: **Lua** (CfxLua, Lua 5.4 cu vectori, cuaternioni și hash-uri cu apostrof invers, precum `` `adder` ``), **JavaScript** (ES2017 pe client; Node.js 16 pe server, sau 22 cu `node_version '22'`) și **C#**.
 
 ```lua
 -- resource "bank", server side
@@ -30,7 +30,5 @@ exports('getBalance', function(source) return 0 end)
 -- any other server script
 local balance = exports.bank:getBalance(source)
 ```
-
-<small>Descrierile tehnice sunt în engleză.</small>
 
 <small>Surse: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/). Consultat la 2026-12-13.</small>

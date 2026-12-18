@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Blaine County, del II</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Leisurely Drive**: At the bank in under 03:30.
-- **Winner**: First back to the meth lab.
+- **Leisurely Drive**: Ved banken på under 03:30.
+- **Winner**: Først tilbage til metamfetaminlaboratoriet.
 
 ## Oplåst indhold
 
-- Director Mode: Heist Crew Members
+- Director Mode: Heist-crewmedlemmer
 
 <small>Kilder: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

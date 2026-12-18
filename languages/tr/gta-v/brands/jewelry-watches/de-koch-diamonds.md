@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/brands/jewelry-watches.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:DeKoch-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Jewelry store</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Mücevher dükkânı</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">De Beers</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([De Koch Diamonds](https://gta.fandom.com/wiki/De_Koch_Diamonds)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

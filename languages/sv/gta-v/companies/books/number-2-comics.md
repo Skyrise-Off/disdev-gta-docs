@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/companies/books.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Number2Comics-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Comic book publisher</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Serietidningsförlag</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">Marvel Comics, DC Comics</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Number 2 Comics](https://gta.fandom.com/wiki/Number_2_Comics)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

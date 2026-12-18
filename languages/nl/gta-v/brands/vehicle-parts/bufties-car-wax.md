@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Bufties-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Automotive wax</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Autowas</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Bufties Car Wax](https://gta.fandom.com/wiki/Bufties_Car_Wax)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

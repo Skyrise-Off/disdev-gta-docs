@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/brands/cosmetics.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:FacepalmCosmetics-GTAV-Logo-Texture.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Cosmetics Company</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Cosmeticabedrijf</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Facepalm Cosmetics](https://gta.fandom.com/wiki/Facepalm_Cosmetics)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

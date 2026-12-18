@@ -19,10 +19,10 @@ nav_url: "/hu/gta-v/brands/clothing.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:Rimmers-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Fashion brand</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Divatmárka</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Alapítva</dt><dd><span class="vval">1974 (see logo)</span></dd></div>
+<div><dt>Alapítva</dt><dd><span class="vval">1974 (lásd a logót)</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Állapot</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>Rimmers-Logo.svg</code></span></dd></div>
@@ -38,5 +38,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Rimmers](https://gta.fandom.com/wiki/Rimmers)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -19,7 +19,7 @@ generated: true
 | **Wortham WCR1**<br><small>Gyártó: Wortham</small> | Ammu-Nation, feloldás után | Egy forrás |
 | **Hawk &amp; Little .38**<br><small>Gyártó: Hawk &amp; Little</small> | Ammu-Nation | Egy forrás |
 | **Duke Mustang .357**<br><small>Gyártó: Duke</small> | Ammu-Nation | Egy forrás |
-| **Scorpio Akulus**<br><small>Gyártó: Scorpio</small> | Csak a bővített Ammu-Nation <small>or HUNT</small> | Egy forrás |
+| **Scorpio Akulus**<br><small>Gyártó: Scorpio</small> | Csak a bővített Ammu-Nation <small>vagy HUNT</small> | Egy forrás |
 | **Hawk &amp; Little Morgan**<br><small>Gyártó: Hawk &amp; Little</small> | Az Ultimate Edition tartalma | Egy forrás |
 
 ## Források
@@ -28,5 +28,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

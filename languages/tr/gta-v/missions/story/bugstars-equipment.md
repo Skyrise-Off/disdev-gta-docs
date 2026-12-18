@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm I</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Darnell Bros.</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Sneaky Pest**: Take the Bugstars van unseen.
+- **Sneaky Pest**: Bugstars minibüsünü fark edilmeden al.
 
 
 <small>Kaynaklar: GTA Wiki ([Bugstars Equipment](https://gta.fandom.com/wiki/Bugstars_Equipment)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

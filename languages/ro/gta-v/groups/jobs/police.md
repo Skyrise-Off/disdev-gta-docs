@@ -1,21 +1,21 @@
 ---
-title: "Police officer"
+title: "Polițist"
 parent: "Servicii publice"
 grand_parent: "Meserii roleplay"
 nav_order: 12
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/police.html"
-description: "The city police of a roleplay server: patrol, traffic stops, investigations and arrests."
+description: "Poliția orașului pe un server de roleplay: patrule, opriri în trafic, anchete și arestări."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police officer
+# Polițist
 
-The city police of a roleplay server: patrol, traffic stops, investigations and arrests.
+Poliția orașului pe un server de roleplay: patrule, opriri în trafic, anchete și arestări.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -58,14 +58,12 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Patrol shifts with a partner
-- Traffic stops and fines
-- Crime scenes and evidence
+- Ture de patrulare cu un partener
+- Opriri în trafic și amenzi
+- Locuri ale infracțiunilor și probe
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -35,10 +35,8 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Dare Devil**: 8 s of free fall.
-- **Bullseye**: Land on the Flatbed.
+- **Dare Devil**: 8 s de chute libre.
+- **Bullseye**: Atterrir sur le Flatbed.
 
 
 <small>Sources: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

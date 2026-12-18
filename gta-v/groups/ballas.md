@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The purple gang of Davis and Rancho. In GTA Online it is the secondary antagonist of the Lowriders missions and a main group of The Contract."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/gangs.html"
+nav_url: "/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

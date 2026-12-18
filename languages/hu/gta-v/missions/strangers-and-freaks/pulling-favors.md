@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Mission Time**: Under 05:00 in total.
-- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
+- **Mission Time**: Összesen 05:00 alatt.
+- **Unhook Bonus**: A jármű a leadásig a horgon marad.
 
 
 <small>Források: GTA Wiki ([Pulling Favors](https://gta.fandom.com/wiki/Pulling_Favors)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

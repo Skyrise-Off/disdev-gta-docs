@@ -21,7 +21,7 @@ nav_url: "/fr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jeu</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Partie</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Partie</dt><dd><span class="vval">Los Santos, partie III</span></dd></div>
 <div><dt>Donnée par</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/fr/gta-v/missions/story-mode.html"
 
 ## Objectifs de médaille d’or
 
-- **Escapee**: Police Transporter taken and away in under 02:00.
-- **Not a Scratch**: The Police Transporter handed over without a scratch.
+- **Escapee**: Police Transporter pris et parti en moins de 02:00.
+- **Not a Scratch**: Le Police Transporter livré sans une égratignure.
 
 
 <small>Sources: GTA Wiki ([Stingers](https://gta.fandom.com/wiki/Stingers)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

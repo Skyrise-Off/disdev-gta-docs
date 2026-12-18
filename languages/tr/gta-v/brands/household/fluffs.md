@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/brands/household.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Fluffs-GTAV-Logo1.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Facial tissue</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Yüz mendili</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Fluffs](https://gta.fandom.com/wiki/Fluffs)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

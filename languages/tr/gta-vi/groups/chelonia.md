@@ -4,7 +4,7 @@ parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/chelonia.html"
-description: "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions."
+description: "Yalnızca yulaf markası ambalajlarındaki emaye rozetler üzerinden anılan dini tarikat. Yer, üye veya görev yok."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/tr/gta-vi/groups/gangs.html"
 
 # Chelonia
 
-Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions.
+Yalnızca yulaf markası ambalajlarındaki emaye rozetler üzerinden anılan dini tarikat. Yer, üye veya görev yok.
 
 <dl class="dd-facts">
-<div><dt>Kaynak türü</dt><dd><span class="vval">Cult</span></dd></div>
+<div><dt>Kaynak türü</dt><dd><span class="vval">Tarikat</span></dd></div>
 <div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div>
 </dl>
 
@@ -26,5 +26,3 @@ Religious cult only mentioned through enamel pins in oat-brand packaging. No pla
 - <a href="https://gta.wiki/w/Chelonia" target="_blank" rel="noopener">GTA Wiki: Chelonia</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

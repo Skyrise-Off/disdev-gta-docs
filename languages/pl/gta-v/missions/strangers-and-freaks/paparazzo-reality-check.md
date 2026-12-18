@@ -35,9 +35,7 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 ## Cele złotego medalu
 
-- **Explosive Action!**: Beverly and his crew killed with one shot.
+- **Explosive Action!**: Beverly i jego ekipa zabici jednym strzałem.
 
 
 <small>Źródła: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

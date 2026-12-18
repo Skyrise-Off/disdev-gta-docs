@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, I. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Darnell Bros., La Mesa, East Los Santos, Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Mission Time**: Under 08:00 in total.
-- **Picture Perfect**: One photo showing the three security features.
+- **Mission Time**: Összesen 08:00 alatt.
+- **Picture Perfect**: Egy fotó, amely mutatja a három biztonsági elemet.
 
 
 <small>Források: GTA Wiki ([Casing the Jewel Store](https://gta.fandom.com/wiki/Casing_the_Jewel_Store)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

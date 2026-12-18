@@ -4,7 +4,7 @@ parent: "Tutoriale"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/ro/fivem/tutorials/clothing.html"
-description: "Add-on clothing adds new pieces to the multiplayer characters (mp_m_freemode_01 for men, mp_f_freemode_01 for women) without replacing the game's own…"
+description: "Hainele add-on adaugă piese noi personajelor multiplayer (mp_m_freemode_01 pentru bărbați, mp_f_freemode_01 pentru femei) fără să înlocuiască hainele…"
 lang: "ro"
 generated: true
 ---
@@ -13,28 +13,28 @@ generated: true
 
 # Adăugarea hainelor
 
-Add-on clothing adds new pieces to the multiplayer characters (`mp_m_freemode_01` for men, `mp_f_freemode_01` for women) without replacing the game's own clothes. Packs of uniforms (often called EUP-style packs) work this way.
+Hainele add-on adaugă piese noi personajelor multiplayer (`mp_m_freemode_01` pentru bărbați, `mp_f_freemode_01` pentru femei) fără să înlocuiască hainele proprii ale jocului. Pachetele de uniforme (numite adesea pachete de tip EUP) funcționează așa.
 
 {: .warning }
-**Atenție:** Use only packs you have the right to use. Many uniform packs are under their authors' terms; do not stream content ripped from paid or leaked packs.
+**Atenție:** Folosește doar pachete pe care ai dreptul să le folosești. Multe pachete de uniforme sunt sub termenii autorilor lor; nu transmite prin streaming conținut extras din pachete plătite sau scurse.
 
-## How an add-on pack is named
+## Cum se numește un pachet add-on
 
-Every pack has a **collection name**, for example `mp_m_freemode_01_mypack`. Every file of the pack starts with it:
+Fiecare pachet are un **nume de colecție**, de exemplu `mp_m_freemode_01_mypack`. Fiecare fișier al pachetului începe cu el:
 
-| File | Role |
+| Fișier | Rol |
 |---|---|
-| `mp_m_freemode_01_mypack.ymt` | List of the pack's drawables and textures for the male model |
-| `mp_m_freemode_01_mypack^jbib_000_u.ydd` | Drawable 0 of component `jbib` (tops) |
-| `mp_m_freemode_01_mypack^jbib_diff_000_a_uni.ytd` | Texture `a` of that drawable |
-| `mp_m_freemode_01_p_mypack^p_head_000.ydd` | A prop (hats: `p_head`) |
-| `mp_m_freemode_01_mypack.meta` (optional) | Shop data (`SHOP_PED_APPAREL_META_FILE`) |
+| `mp_m_freemode_01_mypack.ymt` | Lista drawables și a texturilor pachetului pentru modelul masculin |
+| `mp_m_freemode_01_mypack^jbib_000_u.ydd` | Drawable 0 al componentei `jbib` (topuri) |
+| `mp_m_freemode_01_mypack^jbib_diff_000_a_uni.ytd` | Textura `a` a acelui drawable |
+| `mp_m_freemode_01_p_mypack^p_head_000.ydd` | Un prop (pălării: `p_head`) |
+| `mp_m_freemode_01_mypack.meta` (opțional) | Date de magazin (`SHOP_PED_APPAREL_META_FILE`) |
 
-The same set exists with `mp_f_freemode_01` for the female model. Names are all lower case.
+Același set există cu `mp_f_freemode_01` pentru modelul feminin. Numele sunt toate cu litere mici.
 
-## 1. Build the resource
+## 1. Construiește resursa
 
-Tools such as grzyClothTool or durty-cloth-tool generate the whole resource from your models. A typical result:
+Unelte precum grzyClothTool sau durty-cloth-tool generează întreaga resursă din modelele tale. Un rezultat tipic:
 
 ```text
 resources/[clothing]/mypack/
@@ -60,46 +60,44 @@ data_file 'SHOP_PED_APPAREL_META_FILE' 'mp_f_freemode_01_mypack.meta'
 ```
 
 {: .note }
-**Notă:** The `.meta` files are only needed for shop data (names, prices, outfits used by the game's own stores). Without them, the pieces are still streamed and selectable by index.
+**Notă:** Fișierele `.meta` sunt necesare doar pentru datele de magazin (nume, prețuri, ținute folosite de magazinele proprii ale jocului). Fără ele, piesele sunt totuși transmise prin streaming și pot fi selectate după index.
 
-## 2. Start it
+## 2. Pornește-o
 
 ```cfg
 ensure mypack
 ```
 
-Start clothing packs before your clothing menu resource. Reconnect to load them.
+Pornește pachetele de haine înaintea resursei tale de meniu de haine. Reconectează-te ca să le încarci.
 
-## 3. Know the limits
+## 3. Cunoaște limitele
 
-| Limit | Value (community-tested, varies with the build) |
+| Limită | Valoare (testată de comunitate, variază cu build-ul) |
 |---|---|
-| Drawables per component, per `.ymt` | 128 (`000` to `127`); split bigger sets into several packs |
-| Textures per drawable | 26 (`a` to `z`) |
-| `.ymt` files per gender | about 80 to 100 in total, game included; too many crash `SetPlayerModel` |
-| Props in the whole game, per gender | about 255 (game and add-ons together) |
+| Drawables pe componentă, pe `.ymt` | 128 (`000` la `127`); împarte seturile mai mari în mai multe pachete |
+| Texturi pe drawable | 26 (`a` la `z`) |
+| Fișiere `.ymt` pe gen | aproximativ 80 până la 100 în total, jocul inclus; prea multe blochează `SetPlayerModel` |
+| Props în tot jocul, pe gen | aproximativ 255 (jocul și add-on-urile la un loc) |
 
 {: .tip }
-**Sfat:** Merge small packs into a few bigger ones with a cloth tool: the number of `.ymt` files is the limit servers reach first.
+**Sfat:** Combină pachetele mici în câteva mai mari cu o unealtă de haine: numărul de fișiere `.ymt` este limita pe care serverele o ating prima.
 
-## 4. Save clothes the right way in scripts
+## 4. Salvează hainele corect în scripturi
 
-Each game update adds official collections **before** the custom ones, so the global index of an add-on piece changes after a [build](../basics/sv-enforcegamebuild.md) change. Save a piece as **collection name + local index** with the collection natives (`GetPedDrawableVariationCollectionName`, `GetPedDrawableVariationCollectionLocalIndex`, `SetPedCollectionComponentVariation`), and outfits keep working after updates.
+Fiecare actualizare a jocului adaugă colecții oficiale **înaintea** celor personalizate, deci indexul global al unei piese add-on se schimbă după o schimbare de [build](../basics/sv-enforcegamebuild.md). Salvează o piesă ca **nume de colecție + index local** cu native-urile de colecție (`GetPedDrawableVariationCollectionName`, `GetPedDrawableVariationCollectionLocalIndex`, `SetPedCollectionComponentVariation`), iar ținutele continuă să funcționeze după actualizări.
 
-## Troubleshooting
+## Depanare
 
-| Problem | Fix |
+| Problemă | Remediu |
 |---|---|
-| Pieces do not appear in the menu | Pack not started, names not matching the `.ymt` collection name, or the menu caches old counts: restart it. |
-| Crash when changing the player model | Too many `.ymt` files per gender: merge packs. |
-| Invisible body parts or holes | The piece hides skin it should not, or a wrong `_u`/`_r` variant; fix in the cloth tool. |
-| Wrong pieces after a game build change | Global indexes shifted: use collection-based saving (step 4). |
-| Textures blurry or missing | Oversized `.ytd`: see [Streaming and asset limits](streaming.md). |
+| Piesele nu apar în meniu | Pachetul nu este pornit, numele nu se potrivesc cu numele colecției din `.ymt` sau meniul ține în cache numere vechi: repornește-l. |
+| Crash la schimbarea modelului jucătorului | Prea multe fișiere `.ymt` pe gen: combină pachetele. |
+| Părți ale corpului invizibile sau goluri | Piesa ascunde piele pe care nu ar trebui sau o variantă `_u`/`_r` greșită; repar-o în unealta de haine. |
+| Piese greșite după o schimbare de build al jocului | Indexurile globale s-au deplasat: folosește salvarea bazată pe colecții (pasul 4). |
+| Texturi neclare sau lipsă | `.ytd` prea mare: vezi [Streaming și limite de asset-uri](streaming.md). |
 
-## Next steps
+## Pașii următori
 
-- [Streaming and asset limits](streaming.md).
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- [Streaming și limite de asset-uri](streaming.md).
 
 <small>Surse: [Cfx: data files (SHOP_PED_APPAREL_META_FILE)](https://docs.fivem.net/docs/game-references/data-files/), [Cfx: drawable components and props by collection](https://docs.fivem.net/docs/scripting-manual/using-new-game-features/collection-based-natives/), [Cfx forum: stream clothes and props as add-ons](https://forum.cfx.re/t/how-to-stream-clothes-and-props-as-addons-for-mp-freemode-models/3345474), [durty-cloth-tool wiki: YMT game limit](https://github.com/DurtyFree/durty-cloth-tool/wiki/YMT-Game-Limit-And-Crash-Issues). Consultat la 2026-12-13.</small>

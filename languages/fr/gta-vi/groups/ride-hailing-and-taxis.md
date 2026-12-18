@@ -1,5 +1,5 @@
 ---
-title: "Ride-hailing and taxis (player as passenger)"
+title: "VTC et taxis (le joueur comme passager)"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
@@ -12,18 +12,18 @@ nav_url: "/fr/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Ride-hailing and taxis (player as passenger)
+# VTC et taxis (le joueur comme passager)
 
 <details class="dd-spoiler"><summary>Divulgâcheur : détails de l’histoire. Cliquez pour afficher.</summary>
 
-RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lucia drove for RydeMe before the story and her suspended account starts the prologue robbery.
+L'application RydeMe et les compagnies de taxis offrent des déplacements rapides ; chaque protagoniste peut appeler un taxi. Lucia conduisait pour RydeMe avant l'histoire et son compte suspendu déclenche le braquage du prologue.
 
 </details>
 
 <dl class="dd-facts">
 <div><dt>Nature de la source</dt><dd><span class="vval">Service</span></dd></div>
 <div><dt>Fiabilité</dt><dd><span class="vval">Une seule source</span></dd></div>
-<div><dt>Lieu</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Lieu</dt><dd><span class="vval">tout l'État</span></dd></div>
 </dl>
 
 ## Sources
@@ -32,5 +32,3 @@ RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lu
 - <a href="https://gta.wiki/w/Paradise_Taxi" target="_blank" rel="noopener">GTA Wiki: Paradise Taxi</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

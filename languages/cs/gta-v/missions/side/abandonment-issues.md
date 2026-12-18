@@ -27,7 +27,7 @@ nav_url: "/cs/gta-v/missions/side-missions.html"
 <div><dt>Místo</dt><dd><span class="vval">Isiah Friedlander's Office, Pacific Bluffs</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/reuniting-the-family.html">Reuniting the Family</a>, <a href="../story/the-bureau-raid.html">The Bureau Raid</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">$2005~$2300 (optional: can be picked up from Isiah Friedlander's body if he is killed)</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">2005 $ ~ 2300 $ (volitelné: lze sebrat z těla Isiaha Friedlandera, pokud je zabit)</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">Neznámé</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki neuvádí žádný cíl zlaté medaile.
 
 
 <small>Zdroje: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

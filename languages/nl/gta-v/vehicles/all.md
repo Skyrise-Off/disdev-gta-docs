@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 0
 permalink: "/nl/gta-v/vehicles/all.html"
 icon: "search"
+description: "De 921 voertuigen van GTA V en GTA Online op één pagina. Zoek op naam, model of merk, of filter op energie, klasse, merk en update; het adres bewaart de…"
 lang: "nl"
 generated: true
 ---

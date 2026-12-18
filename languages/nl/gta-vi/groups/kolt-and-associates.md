@@ -16,12 +16,12 @@ nav_url: "/nl/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: details van het verhaal. Klik om te tonen.</summary>
 
-Family-run crime group based in Port Gellhorn that deals in painkillers cut with other substances. Five raidable hideouts. Rivals: Dunk Porter, Vicki. Seen in: Girls' Trip, Slam Dunk, random event One for the Road.
+Misdaadgroep van een familie met als thuisbasis Port Gellhorn, die handelt in pijnstillers vermengd met andere stoffen. Vijf schuilplaatsen die je kunt overvallen. Rivalen: Dunk Porter, Vicki. Te zien in: Girls' Trip, Slam Dunk, random event One for the Road.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">Gang</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">Bende</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Bevestigd door meerdere bronnen</span></dd></div>
 <div><dt>Plaats</dt><dd><span class="vval">Port Gellhorn, Kelly County</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval"><a href="../characters.html">Booker, Declan</a></span></dd></div>
@@ -33,5 +33,3 @@ Family-run crime group based in Port Gellhorn that deals in painkillers cut with
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (5 operations, same five sites)</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

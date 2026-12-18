@@ -19,12 +19,12 @@ nav_url: "/nl/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAV-LSCustoms-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Vehicle customization</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Voertuigaanpassing</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">1987</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval"><code>BAWSAQ: LSC</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Actief</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>GTAV-LSCustoms-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Los Santos Customs](https://gta.fandom.com/wiki/Los_Santos_Customs)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

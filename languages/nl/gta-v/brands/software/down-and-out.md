@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/brands/software.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Down&Out-GTAV-PosterLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">File storage software</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Software voor bestandsopslag</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

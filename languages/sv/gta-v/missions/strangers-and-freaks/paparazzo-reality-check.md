@@ -35,9 +35,7 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljmål
 
-- **Explosive Action!**: Beverly and his crew killed with one shot.
+- **Explosive Action!**: Beverly och hans team dödade med ett skott.
 
 
 <small>Källor: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

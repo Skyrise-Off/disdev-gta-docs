@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm II</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Federal Investigation Bureau / Dave Norton</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Galileo Observatory, Vinewood Hills, Los Santos County Coroner Office, Strawberry, Murrieta Oil Field, El Burro Heights</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Headshots**: 14 headshot kills.
-- **Time**: Under 09:30 in total.
-- **Focused Killer**: 4 kills with Michael's special ability on.
-- **Unmarked**: Lose little health and armour.
+- **Accuracy**: Atış isabeti: %70 veya üstü.
+- **Headshots**: 14 kafadan vurma.
+- **Time**: Toplamda 09:30'un altında.
+- **Focused Killer**: Michael'ın özel yeteneği açıkken 4 öldürme.
+- **Unmarked**: Az can ve zırh kaybet.
 
 
 <small>Kaynaklar: GTA Wiki ([Dead Man Walking](https://gta.fandom.com/wiki/Dead_Man_Walking)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -1,10 +1,10 @@
 ---
-title: "Military (Mile Zero Air Station)"
+title: "Hadsereg (Mile Zero Air Station)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/military.html"
-description: "Armed forces shown at Mile Zero Air Station (Goose Key); personnel wear Woodland MARPAT and olive clothing."
+description: "A Mile Zero Air Stationön (Goose Key) látható fegyveres erők; a személyzet Woodland MARPAT és olívazöld ruhát visel."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"
@@ -12,12 +12,12 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Military (Mile Zero Air Station)
+# Hadsereg (Mile Zero Air Station)
 
-Armed forces shown at Mile Zero Air Station (Goose Key); personnel wear Woodland MARPAT and olive clothing.
+A Mile Zero Air Stationön (Goose Key) látható fegyveres erők; a személyzet Woodland MARPAT és olívazöld ruhát visel.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Armed forces</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Fegyveres erők</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
 <div><dt>Hely</dt><dd><span class="vval">Mile Zero Air Station, Goose Key, Mariana County</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Armed forces shown at Mile Zero Air Station (Goose Key); personnel wear Woodland
 - <a href="https://gta.wiki/w/Military_(HD_Universe)" target="_blank" rel="noopener">GTA Wiki: Military (HD Universe)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

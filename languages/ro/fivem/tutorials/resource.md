@@ -4,7 +4,7 @@ parent: "Tutoriale"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/ro/fivem/tutorials/resource.html"
-description: "A resource is a folder with a fxmanifest.lua (see Resource structure). Installing one means: put the folder in the right place, start it after what it…"
+description: "O resursă este un folder cu un fxmanifest.lua (vezi Structura unei resurse). A instala una înseamnă: pui folderul la locul potrivit, o pornești după ce are…"
 lang: "ro"
 generated: true
 ---
@@ -13,14 +13,14 @@ generated: true
 
 # Instalarea unei resurse
 
-A resource is a folder with a `fxmanifest.lua` (see [Resource structure](../basics/resource-structure.md)). Installing one means: put the folder in the right place, start it after what it needs, and read the console.
+O resursă este un folder cu un `fxmanifest.lua` (vezi [Structura unei resurse](../basics/resource-structure.md)). A instala una înseamnă: pui folderul la locul potrivit, o pornești după ce are nevoie și citești consola.
 
-## 1. Put the folder in place
+## 1. Pune folderul la locul lui
 
-1. Download the resource. Take a **release** zip when the author publishes one: the source code of the repository may need building (NUI) or be newer than the docs.
-2. Extract it. The folder that contains `fxmanifest.lua` is the resource; its name is the resource name.
-3. Rename the folder if needed: `mything-main` must become `mything` when the README or other resources refer to `mything`.
-4. Move it into `resources/`, optionally inside a category folder in brackets:
+1. Descarcă resursa. Ia un zip de **release** când autorul publică unul: codul sursă din depozit poate avea nevoie de build (NUI) sau poate fi mai nou decât documentația.
+2. Extrage-l. Folderul care conține `fxmanifest.lua` este resursa; numele lui este numele resursei.
+3. Redenumește folderul dacă este nevoie: `mything-main` trebuie să devină `mything` când README-ul sau alte resurse se referă la `mything`.
+4. Mută-l în `resources/`, opțional într-un folder de categorie între paranteze drepte:
 
 ```text
 resources/
@@ -31,20 +31,20 @@ resources/
 ```
 
 {: .warning }
-**Atenție:** Do not nest the folder twice (`resources/mything/mything/fxmanifest.lua`): the server then sees no manifest and the resource does not exist.
+**Atenție:** Nu imbrica folderul de două ori (`resources/mything/mything/fxmanifest.lua`): serverul nu vede atunci niciun manifest și resursa nu există.
 
-## 2. Read the dependencies
+## 2. Citește dependențele
 
-Open `fxmanifest.lua` and the README. Look for:
+Deschide `fxmanifest.lua` și README-ul. Caută:
 
-- `dependencies { ... }` or `dependency '...'`: resources that must run first (`ox_lib`, `oxmysql`, a framework);
-- `'@ox_lib/init.lua'` or `'@oxmysql/lib/MySQL.lua'` in the script lists: same thing;
-- an `.sql` file to import ([Set up the database](database.md), step 4);
-- items to add to your inventory, a `config.lua` to fill in.
+- `dependencies { ... }` sau `dependency '...'`: resurse care trebuie să ruleze primele (`ox_lib`, `oxmysql`, un framework);
+- `'@ox_lib/init.lua'` sau `'@oxmysql/lib/MySQL.lua'` în listele de scripturi: același lucru;
+- un fișier `.sql` de importat ([Configurează baza de date](database.md), pasul 4);
+- obiecte de adăugat în inventarul tău, un `config.lua` de completat.
 
-## 3. Add it to server.cfg
+## 3. Adaug-o în server.cfg
 
-Add an `ensure` line **after** its dependencies:
+Adaugă o linie `ensure` **după** dependențele ei:
 
 ```cfg
 ensure oxmysql
@@ -53,43 +53,41 @@ ensure es_extended
 ensure mything
 ```
 
-`ensure [standalone]` starts every resource of a category folder, in alphabetical order. Name the resources that depend on each other one by one when order matters.
+`ensure [standalone]` pornește fiecare resursă dintr-un folder de categorie, în ordine alfabetică. Numește una câte una resursele care depind una de alta când ordinea contează.
 
-## 4. Start it without a full restart
+## 4. Pornește-o fără restart complet
 
-In the server console or in txAdmin *Live Console*:
+În consola serverului sau în txAdmin *Live Console*:
 
 ```cfg
 refresh
 ensure mything
 ```
 
-`refresh` makes the server read new or changed manifests; `ensure` starts the resource, or restarts it when it already runs (`restart mything` does the same for a running one, `stop mything` stops it).
+`refresh` face serverul să citească manifestele noi sau modificate; `ensure` pornește resursa sau o repornește când rulează deja (`restart mything` face același lucru pentru una care rulează, `stop mything` o oprește).
 
 {: .tip }
-**Sfat:** Changing `fxmanifest.lua`, adding files or streamed assets needs `refresh` then a restart of the resource. Players may need to reconnect to see new streamed models.
+**Sfat:** Modificarea `fxmanifest.lua`, adăugarea de fișiere sau de asset-uri streamed cere `refresh`, apoi un restart al resursei. Jucătorii pot avea nevoie să se reconecteze ca să vadă modelele streamed noi.
 
-## 5. Read the errors
+## 5. Citește erorile
 
-- **Server console** (or txAdmin): errors of server scripts, SQL errors, missing dependencies.
-- **Client console**: press **F8** in game for errors of client scripts and NUI.
-- Errors name the file and line: `@mything/client/main.lua:42: attempt to index a nil value`.
+- **Consola serverului** (sau txAdmin): erorile scripturilor de server, erori SQL, dependențe lipsă.
+- **Consola clientului**: apasă **F8** în joc pentru erorile scripturilor de client și ale NUI.
+- Erorile numesc fișierul și linia: `@mything/client/main.lua:42: attempt to index a nil value`.
 
-## Troubleshooting
+## Depanare
 
-| Console message | Meaning | Fix |
+| Mesaj din consolă | Semnificație | Remediu |
 |---|---|---|
-| `Couldn't find resource mything` | No folder with a `fxmanifest.lua` under that name | Check the folder name and nesting, then `refresh`. |
-| `Could not find dependency ox_lib for resource mything` | A dependency is missing or not started | Install it and `ensure` it earlier. |
-| `attempt to index a nil value (global 'ESX')` (or `QBCore`, `lib`) | The framework or ox_lib loaded after the resource, or is not declared in its manifest | Fix the start order; check the resource is made for your framework. |
-| `No such export ... in resource ...` | Wrong resource name or version | Install the version the README asks for. |
-| `Table ... doesn't exist` | The SQL was not imported | Import the resource's `.sql`. |
-| NUI stays blank | NUI files not built or missing from `files` | Use the release zip, not the raw source. |
+| `Couldn't find resource mything` | Niciun folder cu un `fxmanifest.lua` sub acel nume | Verifică numele folderului și imbricarea, apoi `refresh`. |
+| `Could not find dependency ox_lib for resource mything` | O dependență lipsește sau nu este pornită | Instal-o și dă-i `ensure` mai devreme. |
+| `attempt to index a nil value (global 'ESX')` (sau `QBCore`, `lib`) | Framework-ul sau ox_lib s-a încărcat după resursă sau nu este declarat în manifestul ei | Repară ordinea de pornire; verifică dacă resursa este făcută pentru framework-ul tău. |
+| `No such export ... in resource ...` | Nume de resursă sau versiune greșite | Instalează versiunea cerută de README. |
+| `Table ... doesn't exist` | SQL-ul nu a fost importat | Importă `.sql` al resursei. |
+| NUI rămâne gol | Fișierele NUI nu sunt compilate sau lipsesc din `files` | Folosește zip-ul de release, nu sursa brută. |
 
-## Next steps
+## Pașii următori
 
-- [Add vehicles](vehicles.md), [maps](maps.md) or [clothing](clothing.md).
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- [Adaugă vehicule](vehicles.md), [hărți](maps.md) sau [haine](clothing.md).
 
 <small>Surse: [Cfx: introduction to resources](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/), [Cfx: resource manifest](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: server commands](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: finding resources](https://docs.fivem.net/docs/server-manual/finding-resources/). Consultat la 2026-12-13.</small>

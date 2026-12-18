@@ -1,21 +1,21 @@
 ---
-title: "Los Santos Customs mechanic"
+title: "Los Santos Customs tamircisi"
 parent: "Hikâye modu işleri"
 grand_parent: "Meslekler"
 nav_order: 3
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/ls-customs-mechanic.html"
-description: "A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two…"
+description: "Havalimanı yakınındaki ve Hao tarafından işletilen şube dışında her Los Santos Customs şubesinde ve ayrıca Beeker's Garage'da bir tamirci çalışır. Oyunda…"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Los Santos Customs mechanic
+# Los Santos Customs tamircisi
 
-A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two mechanic peds, one of them named LS Customs.
+Havalimanı yakınındaki ve Hao tarafından işletilen şube dışında her Los Santos Customs şubesinde ve ayrıca Beeker's Garage'da bir tamirci çalışır. Oyunda iki tamirci ped'i vardır; birinin adı LS Customs'tır.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Hikâye modu</span></dd></div>
@@ -32,12 +32,10 @@ A mechanic works in every Los Santos Customs branch except the one near the airp
 
 ## İlgili sayfalar
 
-- <a href="mechanic.html">Mechanic</a> (Roleplay fikri)
+- <a href="mechanic.html">Tamirci</a> (Roleplay fikri)
 
 ## Kaynaklar
 
 - <a href="https://gta.fandom.com/wiki/Los_Santos_Customs_Mechanic" target="_blank" rel="noopener">GTA Wiki: Los Santos Customs Mechanic</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

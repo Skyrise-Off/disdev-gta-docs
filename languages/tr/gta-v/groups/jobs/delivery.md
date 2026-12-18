@@ -1,21 +1,21 @@
 ---
-title: "Delivery driver"
+title: "Kurye"
 parent: "Ulaşım ve teslimat"
 grand_parent: "Roleplay meslekleri"
 nav_order: 33
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/delivery.html"
-description: "Delivering parcels and goods in vans and small trucks."
+description: "Paket ve malları minibüs ve küçük kamyonlarla teslim etmek."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Delivery driver
+# Kurye
 
-Delivering parcels and goods in vans and small trucks.
+Paket ve malları minibüs ve küçük kamyonlarla teslim etmek.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -55,14 +55,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Parcel rounds
-- Store deliveries
-- Express runs
+- Paket turları
+- Mağaza teslimatları
+- Ekspres seferler
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

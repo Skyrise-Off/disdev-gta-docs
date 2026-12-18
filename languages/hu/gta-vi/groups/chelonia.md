@@ -4,7 +4,7 @@ parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/chelonia.html"
-description: "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions."
+description: "Vallási szekta, amelyet csak zabmárka-csomagolásokban talált zománcozott kitűzők említenek. Nincs hely, tag vagy küldetés."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/hu/gta-vi/groups/gangs.html"
 
 # Chelonia
 
-Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions.
+Vallási szekta, amelyet csak zabmárka-csomagolásokban talált zománcozott kitűzők említenek. Nincs hely, tag vagy küldetés.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Cult</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Szekta</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
 </dl>
 
@@ -26,5 +26,3 @@ Religious cult only mentioned through enamel pins in oat-brand packaging. No pla
 - <a href="https://gta.wiki/w/Chelonia" target="_blank" rel="noopener">GTA Wiki: Chelonia</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Weed Killer**: Stealth takedown on the gardener.
-- **Pilferer**: Clothes taken unseen.
+- **Weed Killer**: Csendes leszámolás a kertésszel.
+- **Pilferer**: A ruhák elvéve észrevétlenül.
 
 
 <small>Források: GTA Wiki ([Vinewood Souvenirs - Tyler](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Tyler)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

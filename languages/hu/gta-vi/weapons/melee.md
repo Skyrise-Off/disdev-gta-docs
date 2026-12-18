@@ -16,11 +16,11 @@ generated: true
 
 | Fegyver | Hol szerezhető be | Megbízhatóság |
 |---|---|---|
-| **Baseball Bat** | A világban található <small>(beachfront deck, Key Lento)</small> | Egy forrás |
+| **Baseball Bat** | A világban található <small>(tengerparti terasz, Key Lento)</small> | Egy forrás |
 | **Brass Knuckles** | Ammu-Nation | Egy forrás |
-| **Hammer** | A világban található <small>(tool storage areas)</small> | Egy forrás |
-| **Golf Club** | A világban található <small>(under a porch, Key Lento)</small> | Egy forrás |
-| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Egy forrás |
+| **Hammer** | A világban található <small>(szerszámtárolók)</small> | Egy forrás |
+| **Golf Club** | A világban található <small>(egy veranda alatt, Key Lento)</small> | Egy forrás |
+| **Knife** | Ammu-Nation <small>(a típusok változnak) vagy felfedezés</small> | Egy forrás |
 | **Heavy-Duty Blade** | A forrás nem közli | Egy forrás |
 | **Wrench** | A világban található <small>(Key Lento)</small> | Egy forrás |
 | **Pool Cue** | A forrás nem közli | Egy forrás |
@@ -32,5 +32,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

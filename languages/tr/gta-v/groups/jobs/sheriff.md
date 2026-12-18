@@ -1,21 +1,21 @@
 ---
-title: "Sheriff deputy"
+title: "Şerif yardımcısı"
 parent: "Kamu hizmetleri"
 grand_parent: "Roleplay meslekleri"
 nav_order: 13
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/sheriff.html"
-description: "The county sheriff, for the rural areas and the roads outside the city."
+description: "Kırsal bölgeler ve şehir dışı yollar için ilçe şerifi."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Sheriff deputy
+# Şerif yardımcısı
 
-The county sheriff, for the rural areas and the roads outside the city.
+Kırsal bölgeler ve şehir dışı yollar için ilçe şerifi.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -49,14 +49,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Rural patrols
-- Court and jail duty
-- Search missions in the countryside
+- Kırsal devriyeler
+- Mahkeme ve hapishane görevi
+- Kırsalda arama görevleri
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

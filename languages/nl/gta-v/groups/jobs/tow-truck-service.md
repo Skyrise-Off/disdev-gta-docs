@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Sleepdienst"
 parent: "Banen in GTA Online"
 grand_parent: "Beroepen"
 nav_order: 5
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Vereist een Salvage Yard met een Towtruck. Neem de wagen, haal de gemarkeerde achtergelaten auto op en breng hem terug naar het terrein, waar hij wordt…"
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Sleepdienst
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Vereist een Salvage Yard met een Towtruck. Neem de wagen, haal de gemarkeerde achtergelaten auto op en breng hem terug naar het terrein, waar hij wordt gesloopt voor onderdelen. Alleen de gemarkeerde auto kan worden gesleept.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Gerelateerde pagina’s
 
-- <a href="tow.html">Tow truck driver</a> (Roleplay-idee)
+- <a href="tow.html">Sleepwagenchauffeur</a> (Roleplay-idee)
 
 ## Bronnen
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

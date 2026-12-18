@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Thick of It**: Keep near Poppy for the whole chase.
-- **DUI Diva**: Photo of Poppy once she is handcuffed.
+- **Thick of It**: Drž se u Poppy po celou honičku.
+- **DUI Diva**: Fotka Poppy poté, co je v poutech.
 
 
 <small>Zdroje: GTA Wiki ([Paparazzo - The Meltdown](https://gta.fandom.com/wiki/Paparazzo_-_The_Meltdown)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

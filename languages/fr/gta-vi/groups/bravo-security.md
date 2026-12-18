@@ -4,7 +4,7 @@ parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/bravo-security.html"
-description: "Guards bank branches and moves cash across the state in white and blue armoured vans. Livery: white and blue."
+description: "Garde des agences bancaires et transporte de l'argent à travers l'État dans des fourgons blindés blancs et bleus. Livrée : blanc et bleu."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/fr/gta-vi/groups/factions.html"
 
 # Bravo Security
 
-Guards bank branches and moves cash across the state in white and blue armoured vans. Livery: white and blue.
+Garde des agences bancaires et transporte de l'argent à travers l'État dans des fourgons blindés blancs et bleus. Livrée : blanc et bleu.
 
 <dl class="dd-facts">
-<div><dt>Nature de la source</dt><dd><span class="vval">Private security</span></dd></div>
+<div><dt>Nature de la source</dt><dd><span class="vval">Sécurité privée</span></dd></div>
 <div><dt>Fiabilité</dt><dd><span class="vval">Une seule source</span></dd></div>
-<div><dt>Lieu</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Lieu</dt><dd><span class="vval">tout l'État</span></dd></div>
 </dl>
 
 ## Sources
@@ -27,5 +27,3 @@ Guards bank branches and moves cash across the state in white and blue armoured 
 - <a href="https://gta.wiki/w/Bravo_Security" target="_blank" rel="noopener">GTA Wiki: Bravo Security</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

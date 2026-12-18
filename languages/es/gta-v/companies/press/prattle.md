@@ -19,7 +19,7 @@ nav_url: "/es/gta-v/companies/press.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Prattle-GTAV-NewsFeedLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Celebrity gossip magazine</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Revista del corazón</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia de</dt><dd><span class="vval">People</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Prattle](https://gta.fandom.com/wiki/Prattle)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

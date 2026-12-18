@@ -17,7 +17,7 @@ generated: true
 | Wapen | Waar te krijgen | Betrouwbaarheid |
 |---|---|---|
 | **Kozlov KZ-59**<br><small>Fabrikant: Kozlov</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
-| **Duke 556**<br><small>Fabrikant: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Eén bron |
+| **Duke 556**<br><small>Fabrikant: Duke</small> | Ammu-Nation <small>(ook een jachtwinkel)</small> | Eén bron |
 | **Kozlov Hind**<br><small>Fabrikant: Kozlov</small> | Ammu-Nation | Eén bron |
 | **Hillinger Heathen**<br><small>Fabrikant: Hillinger</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
 | **ADB FRA**<br><small>Fabrikant: ADB</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
@@ -29,5 +29,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

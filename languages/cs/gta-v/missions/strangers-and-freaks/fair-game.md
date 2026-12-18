@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Žádný los si tě nevšimne.
+- **Heart Hunter**: 3 losi zabiti střelou do srdce.
 
 
 <small>Zdroje: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

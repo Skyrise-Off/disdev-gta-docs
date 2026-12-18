@@ -21,13 +21,13 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Los Santos, Teil III</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Covert, Darnell Bros., FIB Headquarters, Lester's House ---- Roof, Darnell Bros., NOOSE Headquarters, FIB Headquarters, 3671 Whispymound Drive</span></dd></div>
 <div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../story/architects-plans.html">Architect's Plans</a>, <a href="../story/fire-truck.html">Fire Truck</a>, Getaway Vehicle</span></dd></div>
 <div><dt>Schaltet frei</dt><dd><span class="vval"><a href="../story/the-wrap-up.html">The Wrap Up</a>, <a href="../side/abandonment-issues.html">Abandonment Issues</a></span></dd></div>
-<div><dt>Belohnung</dt><dd><span class="vval">$149,392 - $242,346 (Franklin only)</span></dd></div>
+<div><dt>Belohnung</dt><dd><span class="vval">$149,392 - $242,346 (nur Franklin)</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">The Government Gimps</span></dd></div>
 <div><dt>Überfall</dt><dd><span class="vval"><a href="../../heists/the-bureau-raid.html">The Bureau Raid</a></span></dd></div>
 <div><dt>Spielskripte</dt><dd><span class="vval"><span class="dd-code"><code>agency_heist3a</code><button type="button" class="vcopy" data-copy="agency_heist3a" data-done="Kopiert" aria-label="Kopieren agency_heist3a" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/agency_heist3a.c">.c</a> <span class="muted">(aus der Nummerierung abgeleitet)</span><br><span class="dd-code"><code>agency_heist3b</code><button type="button" class="vcopy" data-copy="agency_heist3b" data-done="Kopiert" aria-label="Kopieren agency_heist3b" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/agency_heist3b.c">.c</a> <span class="muted">(M_AH3B)</span><br><span class="dd-code"><code>heist_ctrl_agency</code><button type="button" class="vcopy" data-copy="heist_ctrl_agency" data-done="Kopiert" aria-label="Kopieren heist_ctrl_agency" title="Kopieren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/heist_ctrl_agency.c">.c</a> <span class="muted">(aus der Nummerierung abgeleitet)</span></span></dd></div>
@@ -37,18 +37,16 @@ Diese Mission ist ein Überfall: [The Bureau Raid](../../heists/the-bureau-raid.
 
 ## Goldmedaillen-Ziele
 
-- **Time**: Under 18:00 in total.
-- **Out of Breath**: Get out with 40% oxygen or more.
-- **You Missed a Spot**: Mopping part done in under 03:00.
-- **Abseiler**: Down the lift shaft on the rope in under 30 s.
-- **Time**: Under 19:00 in total.
-- **No Innocents**: No innocent bystander killed.
-- **Headshots**: 20 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Perfect Drop**: Touch down on the main part of the roof.
-- **Hacker**: System hacked in under 45 s.
+- **Time**: Insgesamt unter 18:00.
+- **Out of Breath**: Mit 40 % Sauerstoff oder mehr herauskommen.
+- **You Missed a Spot**: Wischteil in unter 03:00 erledigt.
+- **Abseiler**: In unter 30 s am Seil den Aufzugschacht hinunter.
+- **Time**: Insgesamt unter 19:00.
+- **No Innocents**: Keinen unbeteiligten Zivilisten getötet.
+- **Headshots**: 20 Kopfschuss-Kills.
+- **Accuracy**: Trefferquote: 70 % oder besser.
+- **Perfect Drop**: Auf dem Hauptteil des Dachs aufsetzen.
+- **Hacker**: System in unter 45 s gehackt.
 
 
 <small>Quellen: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -35,9 +35,7 @@ nav_url: "/fr/gta-v/missions/side-missions.html"
 
 ## Objectifs de médaille d’or
 
-- **Hit and Run**: Target killed with the bus.
+- **Hit and Run**: Cible tuée avec le bus.
 
 
 <small>Sources: GTA Wiki ([The Bus Assassination](https://gta.fandom.com/wiki/The_Bus_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

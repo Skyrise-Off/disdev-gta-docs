@@ -25,9 +25,9 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Dată de</dt><dd><span class="vval">Sasquatch Hunter</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Mount Chiliad, Blaine County, San Andreas</span></dd></div>
-<div><dt>Deblocată de</dt><dd><span class="vval">100% completion reached</span></dd></div>
+<div><dt>Deblocată de</dt><dd><span class="vval">100% finalizare atinsă</span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Recompensă</dt><dd><span class="vval">Golden Peyote Plants will spawn if the player has collected all 27 Peyote Plants (enhanced version only)</span></dd></div>
+<div><dt>Recompensă</dt><dd><span class="vval">Plantele de peyote aurii apar dacă jucătorul a colectat toate cele 27 de plante de peyote (doar în versiunea Enhanced)</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">scripturile acestui personaj: <code>thelastone</code>, <code>launcher_thelastone</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Wounded**: 3 shots on the Sasquatch before catching it.
-- **Hunter**: 4 animals killed during the Sasquatch chase.
-- **Mr Green**: Reach the scat site on foot.
+- **Wounded**: 3 focuri în Sasquatch înainte de a-l prinde.
+- **Hunter**: 4 animale ucise în timpul urmăririi lui Sasquatch.
+- **Mr Green**: Ajungi pe jos la locul cu excremente.
 
 
 <small>Surse: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

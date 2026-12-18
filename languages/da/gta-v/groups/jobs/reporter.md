@@ -5,17 +5,17 @@ grand_parent: "Roleplay-job"
 nav_order: 23
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/reporter.html"
-description: "Journalists who report what happens in the city."
+description: "Journalister, der rapporterer om, hvad der sker i byen."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Reporter
 
-Journalists who report what happens in the city.
+Journalister, der rapporterer om, hvad der sker i byen.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -42,14 +42,12 @@ Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og gra
 
 ## Idéer til aktiviteter
 
-- News articles and live reports
+- Nyhedsartikler og live-reportager
 - Interviews
-- Event coverage
+- Dækning af arrangementer
 
 ## Kilder
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs og aktiviteter vist af spillet; frameworks = standardjobs og -bander læst i den offentlige kode (commit og dato angivet); ideas = DisDevs ideer til roleplay-jobs, ikke fakta fra spillet.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

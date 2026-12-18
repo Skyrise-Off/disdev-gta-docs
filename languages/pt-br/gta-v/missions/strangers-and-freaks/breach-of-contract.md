@@ -35,10 +35,8 @@ nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
 
 ## Objetivos de medalha de ouro
 
-- **Dirty Rat**: Josh must die.
-- **Hot Pursuit**: Get away in the Police Interceptor.
+- **Dirty Rat**: Josh deve morrer.
+- **Hot Pursuit**: Fuja no Police Interceptor.
 
 
 <small>Fontes: GTA Wiki ([Breach of Contract](https://gta.fandom.com/wiki/Breach_of_Contract)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

@@ -19,7 +19,7 @@ nav_url: "/hu/gta-v/companies/salons.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:Bmlogo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Hair &amp; Beauty Salon</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Fodrász- és kozmetikai szalon</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 ## Termékek
 
-- Beauty products
+- Szépségápolási termékek
 
 
 <small>Források: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

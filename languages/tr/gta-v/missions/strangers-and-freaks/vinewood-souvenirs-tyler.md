@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Weed Killer**: Stealth takedown on the gardener.
-- **Pilferer**: Clothes taken unseen.
+- **Weed Killer**: Bahçıvana sessiz indirme yap.
+- **Pilferer**: Kıyafetler fark edilmeden alındı.
 
 
 <small>Kaynaklar: GTA Wiki ([Vinewood Souvenirs - Tyler](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Tyler)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Crevis-GTA4-logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Casual Clothing/Streetwear</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Günlük giyim / sokak modası</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">Adidas, The North Face</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Crevis](https://gta.fandom.com/wiki/Crevis)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Police officer"
+title: "Polis"
 parent: "Offentliga tjänster"
 grand_parent: "Roleplay-yrken"
 nav_order: 12
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/police.html"
-description: "The city police of a roleplay server: patrol, traffic stops, investigations and arrests."
+description: "Stadspolisen på en roleplay-server: patrull, trafikstopp, utredningar och gripanden."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police officer
+# Polis
 
-The city police of a roleplay server: patrol, traffic stops, investigations and arrests.
+Stadspolisen på en roleplay-server: patrull, trafikstopp, utredningar och gripanden.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -58,14 +58,12 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Patrol shifts with a partner
-- Traffic stops and fines
-- Crime scenes and evidence
+- Patrullpass med en partner
+- Trafikstopp och böter
+- Brottsplatser och bevis
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

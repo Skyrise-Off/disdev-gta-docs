@@ -5,17 +5,17 @@ grand_parent: "Roleplay meslekleri"
 nav_order: 37
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/pilot.html"
-description: "Flying passengers and cargo from the airports."
+description: "Havalimanlarından yolcu ve kargo uçurmak."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Pilot
 
-Flying passengers and cargo from the airports.
+Havalimanlarından yolcu ve kargo uçurmak.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -55,14 +55,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Passenger flights
-- Cargo flights
-- Airport ground crew
+- Yolcu uçuşları
+- Kargo uçuşları
+- Havalimanı yer ekibi
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

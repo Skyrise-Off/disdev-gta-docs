@@ -19,7 +19,7 @@ nav_url: "/cs/gta-v/brands/alcohol.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:HerculesPowerFuel-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Drink brand</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Značka nápojů</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Hercules Power Fuel](https://gta.fandom.com/wiki/Hercules_Power_Fuel)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

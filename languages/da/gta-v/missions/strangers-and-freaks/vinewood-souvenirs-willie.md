@@ -35,10 +35,8 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljemål
 
-- **Fist Fury**: Beat Willie without taking a hit.
-- **Entourage**: Speak with the entourage.
+- **Fist Fury**: Slå Willie uden at tage et slag.
+- **Entourage**: Tal med følget.
 
 
 <small>Kilder: GTA Wiki ([Vinewood Souvenirs - Willie](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Willie)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

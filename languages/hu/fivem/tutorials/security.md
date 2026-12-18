@@ -4,7 +4,7 @@ parent: "Útmutatók"
 grand_parent: "FiveM"
 nav_order: 12
 permalink: "/hu/fivem/tutorials/security.html"
-description: "A few settings and habits stop most attacks on a new FiveM server. Do them before you open the server to the public."
+description: "Néhány beállítás és szokás megállítja az új FiveM szerverek elleni támadások többségét. Csináld meg őket, mielőtt megnyitod a szervert a nyilvánosság előtt."
 lang: "hu"
 generated: true
 ---
@@ -13,11 +13,11 @@ generated: true
 
 # Alapvető biztonság
 
-A few settings and habits stop most attacks on a new FiveM server. Do them before you open the server to the public.
+Néhány beállítás és szokás megállítja az új FiveM szerverek elleni támadások többségét. Csináld meg őket, mielőtt megnyitod a szervert a nyilvánosság előtt.
 
-## 1. Keep the secrets secret
+## 1. A titkok maradjanak titkok
 
-- Your **license key**, the database password and any API keys go in a separate file that you never share, for example `secrets.cfg`, loaded from `server.cfg`:
+- A **licenckulcsod**, az adatbázisjelszavad és minden API-kulcs egy külön fájlba kerüljön, amelyet sosem osztasz meg, például `secrets.cfg`, amelyet a `server.cfg` tölt be:
 
 ```cfg
 # server.cfg
@@ -30,36 +30,36 @@ sv_licenseKey "your-key-from-portal.cfx.re"
 set mysql_connection_string "mysql://fivem:password@localhost/fivem"
 ```
 
-- Use `set` for private values. `setr` sends a value to every client and `sets` publishes it in the server list.
+- A privát értékekhez `set`-et használj. A `setr` minden kliensnek elküldi az értéket, a `sets` pedig közzéteszi a szerverlistában.
 
-## 2. Remote console off
+## 2. A távoli konzol kikapcsolva
 
-RCON (remote console over UDP) is off as long as `rcon_password` is not set. Manage the server from txAdmin instead.
+Az RCON (távoli konzol UDP-n) ki van kapcsolva, amíg az `rcon_password` nincs beállítva. Helyette a szervert a txAdminból kezeld.
 
 {: .warning }
-**Figyelem:** If you really need RCON, use a long random password and never reuse it. Anyone with it controls the server.
+**Figyelem:** Ha tényleg szükséged van az RCON-ra, használj hosszú, véletlenszerű jelszót, és soha ne használd újra. Aki megszerzi, az irányítja a szervert.
 
-## 3. Refuse Script Hook
+## 3. A Script Hook elutasítása
 
 ```cfg
 sv_scriptHookAllowed 0
 ```
 
-`0` (false) is the default: keep it. Allowing Script Hook V lets players run local mod menus on your server.
+A `0` (false) az alapértelmezés: tartsd meg. A Script Hook V engedélyezése lehetővé teszi, hogy a játékosok helyi mod menüket futtassanak a szervereden.
 
-## 4. Steam identifiers (optional)
+## 4. Steam azonosítók (opcionális)
 
-`steam_webApiKey` no longer works (since 2026-11-04). If your rules or scripts rely on `steam:` identifiers, require a linked Steam account instead:
+A `steam_webApiKey` már nem működik (2026-11-04 óta). Ha a szabályaid vagy a scriptjeid `steam:` azonosítókra támaszkodnak, inkább kérj összekötött Steam-fiókot:
 
 ```cfg
 set sv_enforceSteamAuth true
 ```
 
-Otherwise prefer the `license:` or `fivem:` identifiers, which every player has.
+Egyébként a `license:` vagy a `fivem:` azonosítókat részesítsd előnyben, amelyek minden játékosnak megvannak.
 
-## 5. Permissions with ACE
+## 5. Jogosultságok ACE-vel
 
-FiveM's built-in access control gives rights (**ACEs**) to **principals** (groups or players). Give admin rights to identifiers, never to names:
+A FiveM beépített hozzáférés-vezérlése jogokat (**ACE-ket**) ad **principaloknak** (csoportoknak vagy játékosoknak). Az admin jogokat azonosítóknak add, soha nem neveknek:
 
 ```cfg
 # rights of the admin group
@@ -71,39 +71,37 @@ add_principal identifier.fivem:1234567 group.admin
 ```
 
 {: .tip }
-**Tipp:** Frameworks map their own groups to ACE (`group.admin`, `qbcore.god`…): follow your framework's guide. txAdmin has its own admin accounts and permissions, separate from in-game ACE.
+**Tipp:** A frameworkök a saját csoportjaikat az ACE-hez rendelik (`group.admin`, `qbcore.god`…): kövesd a frameworköd útmutatóját. A txAdminnak saját admin fiókjai és jogosultságai vannak, amelyek függetlenek a játékbeli ACE-től.
 
-## 6. Hide player IPs
+## 6. A játékosok IP-címének elrejtése
 
 ```cfg
 set sv_endpointPrivacy true
 ```
 
-Player IP addresses are then hidden from public server reports.
+A játékosok IP-címei ekkor el vannak rejtve a nyilvános szerverjelentések elől.
 
-## 7. Never run leaked scripts
+## 7. Soha ne futtass kiszivárgott scripteket
 
-Leaked, "nulled" or cracked resources are a common way to plant **backdoors**: hidden code that gives a stranger admin rights, runs commands, steals your database or your license key, or calls a remote server. They also break the Cfx terms and the author's rights.
+A kiszivárgott, „nulled” vagy crackelt resource-ok a **backdoorok** elhelyezésének gyakori módja: rejtett kód, amely adminjogot ad egy idegennek, parancsokat futtat, ellopja az adatbázisodat vagy a licenckulcsodat, vagy egy távoli szervert hív. Emellett sértik a Cfx feltételeit és a szerző jogait.
 
-- Download resources only from their author (GitHub releases, the author's store, Cfx Portal for escrowed assets).
-- Before installing a free script from an unknown source, search it for `PerformHttpRequest`, `load(`, `assert(load`, long encoded strings and obfuscated code.
-- Paid resources protected with Asset Escrow are delivered to your Cfx account: you never need a "free copy".
+- Resource-okat csak a szerzőjüktől tölts le (GitHub release-ek, a szerző boltja, a Cfx Portal az escrow-olt asseteknél).
+- Mielőtt ismeretlen forrásból telepítesz egy ingyenes scriptet, keresd benne a `PerformHttpRequest`, `load(`, `assert(load` kifejezéseket, a hosszú kódolt stringeket és az obfuszkált kódot.
+- Az Asset Escrow-val védett fizetős resource-ok a Cfx-fiókodhoz érkeznek: sosem kell „ingyenes másolat”.
 
-## 8. Server-side checks in your own scripts
+## 8. Szerveroldali ellenőrzések a saját scriptjeidben
 
-The client can be modified: never trust what it sends. The server must check permissions, distances, amounts and cooldowns for every event that gives money or items. Turn on `setr sv_stateBagStrictMode true` when your resources write state bags only from the server (see [State bags](../basics/state-bags.md)).
+A kliens módosítható: soha ne bízz abban, amit küld. A szervernek minden olyan eseménynél, amely pénzt vagy tárgyakat ad, ellenőriznie kell a jogosultságokat, a távolságokat, az összegeket és a cooldownokat. Kapcsold be a `setr sv_stateBagStrictMode true` beállítást, ha a resource-aid csak a szerverről írnak state bageket (lásd [State bagek](../basics/state-bags.md)).
 
-## Checklist
+## Ellenőrzőlista
 
-| Item | Done when |
+| Tétel | Kész, ha |
 |---|---|
-| License key and passwords | in `secrets.cfg`, not shared |
-| RCON | `rcon_password` not set |
+| Licenckulcs és jelszavak | a `secrets.cfg`-ben vannak, nincsenek megosztva |
+| RCON | az `rcon_password` nincs beállítva |
 | Script Hook | `sv_scriptHookAllowed 0` |
-| Admins | ACE on identifiers, txAdmin accounts with strong passwords |
-| txAdmin port 40120 | closed to the internet or limited to your IP |
-| Resources | from their authors only, kept up to date ([Update the server](update.md)) |
-
-<small>A műszaki leírások angol nyelvűek.</small>
+| Adminok | ACE az azonosítókon, txAdmin fiókok erős jelszóval |
+| A txAdmin 40120-as portja | zárva az internet felé, vagy az IP-dre korlátozva |
+| Resource-ok | csak a szerzőiktől, naprakészen tartva ([A szerver frissítése](update.md)) |
 
 <small>Források: [Cfx: server commands (rcon_password, sv_scriptHookAllowed, sv_enforceSteamAuth, add_ace)](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: built-in ACL security](https://docs.fivem.net/docs/cookbook/2021/07/17/quick-note-on-using-built-in-acl-security/), [Cfx: txAdmin permissions](https://docs.fivem.net/docs/resources/txAdmin/permissions/), [Cfx: what's changed in FiveM for GTAV Enhanced](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [Cfx: Asset Escrow](https://docs.fivem.net/docs/server-manual/asset-escrow/). Megtekintve: 2026-12-13.</small>

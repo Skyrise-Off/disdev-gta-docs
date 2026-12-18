@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del I</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Clinton Residence, Strawberry, Los Santos</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 ## Guldmedaljmål
 
-- **Not a Scratch**: Lamar's van kept almost intact.
-- **Homedog**: Chop's view used for 10 s.
-- **Advanced Reflexes**: Franklin's special ability on for 7 s.
+- **Not a Scratch**: Lamars skåpbil hålls nästan hel.
+- **Homedog**: Chops syn används i 10 s.
+- **Advanced Reflexes**: Franklins specialförmåga på i 7 s.
 
 
 <small>Källor: GTA Wiki ([Chop (mission)](https://gta.fandom.com/wiki/Chop_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

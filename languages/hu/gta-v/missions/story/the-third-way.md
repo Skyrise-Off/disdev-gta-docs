@@ -21,13 +21,13 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, III. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton, Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Lester's House, Grand Banks Steel Foundry, Del Perro Pier, BJ Smith Recreational Center, Pacific Bluffs Country Club, Devin Weston's Mansion, Paleto Cove</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/the-big-score.html">The Big Score</a></span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval"><a href="../strangers-and-freaks/mrs-philips.html">Mrs. Philips</a>, Hot Rod Blazer</span></dd></div>
-<div><dt>Jutalom</dt><dd><span class="vval">Big Score cut, Ammu-Nation (Enhanced edition): Gusenberg Sweeper, Hang-outs with each other back for Michael and Trevor</span></dd></div>
+<div><dt>Jutalom</dt><dd><span class="vval">A Big Score részesedése, Ammu-Nation (Enhanced kiadás): Gusenberg Sweeper, A közös programok egymással visszatérnek Michaelnek és Trevornek</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">To Live or Die in Los Santos, Career Criminal (If 100% Completion is achieved)</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval"><span class="dd-code"><code>finale_intro</code><button type="button" class="vcopy" data-copy="finale_intro" data-done="Másolva" aria-label="Másolás finale_intro" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/finale_intro.c">.c</a> <span class="muted">(M_FinaleChoice)</span><br><span class="dd-code"><code>finalec1</code><button type="button" class="vcopy" data-copy="finalec1" data-done="Másolva" aria-label="Másolás finalec1" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/finalec1.c">.c</a> <span class="muted">(a számozásból következtetve)</span><br><span class="dd-code"><code>finalec2</code><button type="button" class="vcopy" data-copy="finalec2" data-done="Másolva" aria-label="Másolás finalec2" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/finalec2.c">.c</a> <span class="muted">(a számozásból következtetve)</span></span></dd></div>
 </dl>
@@ -35,14 +35,12 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Time**: Under 21:30 in total.
-- **Headshots**: 20 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Stick, Tick... Boom!**: Cheng killed with a sticky bomb.
-- **Lead Lobotomy**: Steve Haines killed with a headshot.
-- **Stretched Out**: Stretch killed in melee.
+- **Time**: Összesen 21:30 alatt.
+- **Headshots**: 20 fejlövéses ölés.
+- **Accuracy**: Lövési pontosság: 70% vagy jobb.
+- **Stick, Tick... Boom!**: Cheng megölve ragadós bombával.
+- **Lead Lobotomy**: Steve Haines megölve fejlövéssel.
+- **Stretched Out**: Stretch megölve közelharcban.
 
 
 <small>Források: GTA Wiki ([The Third Way](https://gta.fandom.com/wiki/The_Third_Way)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

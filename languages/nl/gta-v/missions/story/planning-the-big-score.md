@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel III</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
@@ -39,5 +39,3 @@ De wiki noemt geen gouden-medaille-doel.
 
 
 <small>Bronnen: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

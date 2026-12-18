@@ -4,7 +4,7 @@ parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/bobcat-security.html"
-description: "Security-camera brand logo seen across the state; no vehicles or role documented."
+description: "Logo značky bezpečnostních kamer, který je vidět po celém státě; nejsou zdokumentována žádná vozidla ani role."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/cs/gta-vi/groups/factions.html"
 
 # Bobcat Security
 
-Security-camera brand logo seen across the state; no vehicles or role documented.
+Logo značky bezpečnostních kamer, který je vidět po celém státě; nejsou zdokumentována žádná vozidla ani role.
 
 <dl class="dd-facts">
-<div><dt>Druh zdroje</dt><dd><span class="vval">Private security</span></dd></div>
+<div><dt>Druh zdroje</dt><dd><span class="vval">Soukromá ostraha</span></dd></div>
 <div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">celý stát</span></dd></div>
 </dl>
 
 ## Zdroje
@@ -27,5 +27,3 @@ Security-camera brand logo seen across the state; no vehicles or role documented
 - <a href="https://gta.wiki/w/Bobcat_Security" target="_blank" rel="noopener">GTA Wiki: Bobcat Security</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

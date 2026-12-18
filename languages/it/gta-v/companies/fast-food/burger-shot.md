@@ -19,12 +19,12 @@ nav_url: "/it/gta-v/companies/fast-food.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:BurgerShot-HDLogo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Fast-food burger restaurant</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Fast food di hamburger</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbolo di borsa</dt><dd><span class="vval"><code>LCN: BGR</code></span></dd></div>
-<div><dt>Stato</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">Attiva</span></dd></div>
 <div><dt>File del logo</dt><dd><span class="vval"><code>BurgerShot-HDLogo.svg</code></span></dd></div>
 </dl>
 
@@ -40,5 +40,3 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Burger Shot (HD Universe)](https://gta.fandom.com/wiki/Burger_Shot_%28HD_Universe%29)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

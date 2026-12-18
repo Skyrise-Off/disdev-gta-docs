@@ -35,10 +35,8 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Dive Bomber**: Land in water with the parachute closed.
-- **Sky Blazer**: 8 flips on the Blazer.
+- **Dive Bomber**: Atterrir dans l'eau avec le parachute fermé.
+- **Sky Blazer**: 8 flips avec le Blazer.
 
 
 <small>Sources: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

@@ -19,12 +19,12 @@ nav_url: "/hu/gta-v/companies/insurance.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:MorsMutual-Logo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Health and automotive insurance company</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Egészség- és autóbiztosító</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval"><code>LCN: MOR</code></span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Aktív</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>MorsMutual-Logo-GTAV.png</code></span></dd></div>
 </dl>
 
@@ -38,5 +38,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Mors Mutual Insurance](https://gta.fandom.com/wiki/Mors_Mutual_Insurance)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Time**: Under 07:00 in total.
-- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
+- **Time**: In totaal onder 07:00.
+- **Unhook Bonus**: Het voertuig blijft aan de haak tot de afleverplaats.
 
 
 <small>Bronnen: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

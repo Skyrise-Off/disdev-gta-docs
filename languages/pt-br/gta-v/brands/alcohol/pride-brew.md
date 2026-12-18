@@ -24,7 +24,7 @@ nav_url: "/pt-br/gta-v/brands/alcohol.html"
 <div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Código na bolsa</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Situação</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">Ativa</span></dd></div>
 <div><dt>Arquivo do logo</dt><dd><span class="vval"><code>PrideBrew-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 <small>Fontes: GTA Wiki ([Pride Brew](https://gta.fandom.com/wiki/Pride_Brew)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

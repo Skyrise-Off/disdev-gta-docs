@@ -39,5 +39,3 @@ Il wiki non elenca obiettivi della medaglia d’oro.
 
 
 <small>Fonti: GTA Wiki ([Vinewood Souvenirs - Nigel and Mrs. Thornhill](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Nigel_and_Mrs._Thornhill)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

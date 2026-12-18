@@ -4,7 +4,7 @@ parent: "Handleidingen"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/nl/fivem/tutorials/install-linux.html"
-description: "Run FXServer on a Debian or Ubuntu machine (VPS or dedicated server), keep it running in the background, and manage it with txAdmin."
+description: "Draai FXServer op een Debian- of Ubuntu-machine (VPS of dedicated server), laat hem op de achtergrond draaien en beheer hem met txAdmin."
 lang: "nl"
 generated: true
 ---
@@ -13,20 +13,20 @@ generated: true
 
 # Een server installeren op Linux
 
-Run FXServer on a Debian or Ubuntu machine (VPS or dedicated server), keep it running in the background, and manage it with txAdmin.
+Draai FXServer op een Debian- of Ubuntu-machine (VPS of dedicated server), laat hem op de achtergrond draaien en beheer hem met txAdmin.
 
 {: .note }
-**Opmerking:** Cfx provides the Linux server as a courtesy port: problems are more likely to be fixed on Windows. Many hosts still run Linux without trouble.
+**Opmerking:** Cfx levert de Linuxserver als gunst: problemen worden op Windows waarschijnlijker verholpen. Veel hosts draaien toch zonder problemen Linux.
 
-## What you need
+## Wat je nodig hebt
 
-- Debian 12 or Ubuntu 22.04/24.04 (64-bit), with `sudo`.
-- A license key from the [Cfx Portal](https://portal.cfx.re/).
-- An SSH connection to the machine.
+- Debian 12 of Ubuntu 22.04/24.04 (64-bit), met `sudo`.
+- Een licentiesleutel van het [Cfx Portal](https://portal.cfx.re/).
+- Een SSH-verbinding met de machine.
 
-## 1. Install the dependencies and a user
+## 1. De afhankelijkheden en een gebruiker installeren
 
-Never run the server as `root`. Create a user for it:
+Draai de server nooit als `root`. Maak er een gebruiker voor aan:
 
 ```bash
 sudo apt update && sudo apt install -y xz-utils git wget tar screen ca-certificates
@@ -34,10 +34,10 @@ sudo adduser --disabled-password --gecos "" fivem
 sudo -iu fivem
 ```
 
-## 2. Download and extract the artifacts
+## 2. De artifacts downloaden en uitpakken
 
-1. Open the [Linux artifacts page](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/) and copy the link of **Latest Recommended** (`fx.tar.xz`).
-2. Download and extract it into its own folder:
+1. Open de [pagina met Linux-artifacts](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/) en kopieer de link van **Latest Recommended** (`fx.tar.xz`).
+2. Download en pak hem uit in een eigen map:
 
 ```bash
 mkdir -p ~/FXServer/server && cd ~/FXServer/server
@@ -45,32 +45,32 @@ wget -O fx.tar.xz "PASTE-THE-ARTIFACT-LINK-HERE"
 tar xf fx.tar.xz && rm fx.tar.xz
 ```
 
-You now have `run.sh` and an `alpine/` folder.
+Je hebt nu `run.sh` en een map `alpine/`.
 
 {: .note }
-**Opmerking:** On FiveM for GTAV Enhanced, the archive is named `cfx-server-linux_x64`.
+**Opmerking:** Bij FiveM voor GTAV Enhanced heet het archief `cfx-server-linux_x64`.
 
-## 3. First start with txAdmin
+## 3. Eerste start met txAdmin
 
 ```bash
 cd ~/FXServer/server
 bash run.sh
 ```
 
-Without `+exec`, the server starts txAdmin. The console prints an address on port **40120** and a PIN: open `http://YOUR-IP:40120` in a browser and follow the same steps as on Windows (link your Cfx account, password, recipe, license key). See [Install a server on Windows](install-windows.md), step 3.
+Zonder `+exec` start de server txAdmin. De console print een adres op poort **40120** en een pincode: open `http://YOUR-IP:40120` in een browser en volg dezelfde stappen als op Windows (Cfx-account koppelen, wachtwoord, recept, licentiesleutel). Zie [Een server op Windows installeren](install-windows.md), stap 3.
 
-## 4. Keep it running
+## 4. Hem laten draaien
 
-Pick one of the two ways.
+Kies een van de twee manieren.
 
-**screen (quick):**
+**screen (snel):**
 
 ```bash
 screen -S fivem bash ~/FXServer/server/run.sh
 # leave the console: Ctrl+A then D     come back: screen -r fivem
 ```
 
-**systemd (starts with the machine, restarts on crash):** as an admin user, create `/etc/systemd/system/fivem.service`:
+**systemd (start met de machine, herstart bij een crash):** maak als admin-gebruiker `/etc/systemd/system/fivem.service` aan:
 
 ```ini
 [Unit]
@@ -90,7 +90,7 @@ RestartSec=10
 WantedBy=multi-user.target
 ```
 
-Then:
+Daarna:
 
 ```bash
 sudo systemctl daemon-reload
@@ -99,9 +99,9 @@ sudo journalctl -u fivem -f      # follow the console output
 ```
 
 {: .tip }
-**Tip:** With systemd you lose the interactive console; use the txAdmin *Live Console* page instead.
+**Tip:** Met systemd verlies je de interactieve console; gebruik in plaats daarvan de txAdmin-pagina *Live Console*.
 
-## 5. Open the ports
+## 5. De poorten openen
 
 ```bash
 sudo ufw allow 30120/tcp
@@ -111,23 +111,21 @@ sudo ufw enable
 ```
 
 {: .warning }
-**Let op:** Port 40120 (txAdmin) is reachable by default. Either allow it only from your own IP (`sudo ufw allow from YOUR.IP to any port 40120 proto tcp`) or use an SSH tunnel (`ssh -L 40120:localhost:40120 user@server`).
+**Let op:** Poort 40120 (txAdmin) is standaard bereikbaar. Sta hem alleen toe vanaf je eigen IP (`sudo ufw allow from YOUR.IP to any port 40120 proto tcp`) of gebruik een SSH-tunnel (`ssh -L 40120:localhost:40120 user@server`).
 
-## Troubleshooting
+## Problemen oplossen
 
-| Problem | Fix |
+| Probleem | Oplossing |
 |---|---|
-| `tar: xz: Cannot exec` | Install `xz-utils`. |
-| `Permission denied` on `run.sh` | Run it with `bash run.sh`, or `chmod +x run.sh`. |
-| txAdmin page does not open | Port 40120 blocked by ufw or by the host's firewall panel. |
-| Server stops when you close SSH | Start it in `screen` or as a systemd service. |
-| Database connection refused | MariaDB not installed or not started: see [Set up the database](database.md). |
+| `tar: xz: Cannot exec` | Installeer `xz-utils`. |
+| `Permission denied` op `run.sh` | Draai hem met `bash run.sh`, of met `chmod +x run.sh`. |
+| De txAdmin-pagina opent niet | Poort 40120 is geblokkeerd door ufw of door het firewallpaneel van de host. |
+| De server stopt als je SSH sluit | Start hem in `screen` of als systemd-service. |
+| Databaseverbinding geweigerd | MariaDB is niet geïnstalleerd of niet gestart: zie [De database instellen](database.md). |
 
-## Next steps
+## Volgende stappen
 
-- [Set up the database](database.md) and [install a framework](framework.md).
-- [Basic security](security.md).
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
+- [Stel de database in](database.md) en [installeer een framework](framework.md).
+- [Basisbeveiliging](security.md).
 
 <small>Bronnen: [Cfx: vanilla server (Linux)](https://docs.fivem.net/docs/server-manual/setting-up-a-server-vanilla/#linux), [Cfx: txAdmin](https://docs.fivem.net/docs/resources/txAdmin/), [Linux artifacts](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/), [ESX: installation (Linux)](https://documentation.esx-framework.org/legacy/installation), [systemd.service manual](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html). Geraadpleegd op 2026-12-13.</small>

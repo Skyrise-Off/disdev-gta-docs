@@ -4,7 +4,7 @@ parent: "Fejlesztői útmutató"
 grand_parent: "Helyszínek"
 nav_order: 2
 permalink: "/hu/gta-v/places/guide/loading-ipls.html"
-description: "An IPL is loaded by name, from the client, with three natives. The hard part is not the calls: it is knowing which IPLs go together, which ones you must…"
+description: "Egy IPL-t név szerint, a kliensről, három native-dal töltünk be. A nehéz rész nem a hívás: hanem annak tudása, mely IPL-ek tartoznak össze, melyeket kell…"
 lang: "hu"
 generated: true
 ---
@@ -13,17 +13,17 @@ generated: true
 
 # IPL-ek betöltése és eltávolítása
 
-An IPL is loaded by name, from the client, with three natives. The hard part is not the calls: it is knowing which IPLs go together, which ones you must remove, and how to keep several scripts from undoing each other. This page covers the natives, ordering, the "remove" IPLs that stop old buildings from showing through, and what the game's own scripts tell us.
+Egy IPL-t név szerint, a kliensről, három native-dal töltünk be. A nehéz rész nem a hívás: hanem annak tudása, mely IPL-ek tartoznak össze, melyeket kell eltávolítanod, és hogyan akadályozd meg, hogy több script visszacsinálja egymás munkáját. Ez az oldal a native-okat, a sorrendet, a régi épületek átlátszását megakadályozó „eltávolító” IPL-eket, és azt tárgyalja, mit árulnak el a játék saját scriptjei.
 
-## The three natives
+## A három native
 
-| Native | Signature | Side | File |
+| Native | Szignatúra | Oldal | Fájl |
 |---|---|---|---|
-| `RequestIpl` | `RequestIpl(iplName)` | client | [`RequestIpl`](https://docs.fivem.net/natives/?_0x41B4893843BBDB74) |
-| `RemoveIpl` | `RemoveIpl(iplName)` | client | [`RemoveIpl`](https://docs.fivem.net/natives/?_0xEE6C5AD3ECE0A82D) |
-| `IsIplActive` | `IsIplActive(iplName) -> boolean` | client | [`IsIplActive`](https://docs.fivem.net/natives/?_0x88A741E44A2B3495) |
+| `RequestIpl` | `RequestIpl(iplName)` | kliens | [`RequestIpl`](https://docs.fivem.net/natives/?_0x41B4893843BBDB74) |
+| `RemoveIpl` | `RemoveIpl(iplName)` | kliens | [`RemoveIpl`](https://docs.fivem.net/natives/?_0xEE6C5AD3ECE0A82D) |
+| `IsIplActive` | `IsIplActive(iplName) -> boolean` | kliens | [`IsIplActive`](https://docs.fivem.net/natives/?_0x88A741E44A2B3495) |
 
-The side (client only) comes from the DisDev IPL research table of natives, checked against the native database (DisDev IPL design notes, §5; the native database). The pages in `natives-gta` give only the names and one example, so the behaviour below is what running loaders do.
+Az oldal (csak kliens) a DisDev IPL kutatás native-táblájából származik, amelyet a native-adatbázissal vetettünk össze (DisDev IPL tervezési jegyzetek, §5; a native-adatbázis). A `natives-gta` oldalak csak a neveket és egy példát adnak, ezért az alábbi viselkedés az, amit a futó loaderek csinálnak.
 
 ```lua
 -- client
@@ -33,27 +33,27 @@ if IsIplActive('ex_dt1_02_office_02b') then
 end
 ```
 
-The IPL name above is the "rich" style of the Arcadius office in DisDev IPL's `data/mpexecutive.json`.
+A fenti IPL-név az Arcadius iroda „gazdag” stílusa a DisDev IPL `data/mpexecutive.json` fájljából.
 
-Things the natives do **not** do for you:
+Amit a native-ok **nem** csinálnak meg helyetted:
 
-- The IPL list is not in the docs: you get names from data dumps. DisDev IPL ships 895 addressable IPL names (DisDev IPL design notes, §7.6) in its catalogue.
-- The IPL only exists if the player's game has the DLC. On an older build the request does nothing useful, so gate it by build (page 1).
-- Both loaders we read call `RequestIpl` for every needed IPL when the client starts, and let the game stream it by distance. DisDev IPL's comment: "requested for every enabled interior at start and after each change (the game streams them by distance)" (`client/apply.lua`).
+- Az IPL-lista nincs a dokumentációban: a neveket adatexportokból szerzed. A DisDev IPL a katalógusában 895 címezhető IPL-nevet szállít (DisDev IPL tervezési jegyzetek, §7.6).
+- Az IPL csak akkor létezik, ha a játékos játékában megvan a DLC. Régebbi buildnél a kérés semmi hasznosat nem tesz, ezért buildhez kösd (1. oldal).
+- Mindkét általunk olvasott loader a kliens indulásakor minden szükséges IPL-re meghívja a `RequestIpl`-t, és hagyja, hogy a játék távolság szerint streamelje. A DisDev IPL megjegyzése: „requested for every enabled interior at start and after each change (the game streams them by distance)” (`client/apply.lua`).
 
-## Ordering and dependencies
+## Sorrend és függőségek
 
-The natives take one name at a time and have no ordering guarantee between interior placement and facade. What the code we read does:
+A native-ok egyszerre egy nevet fogadnak, és nincs sorrendi garancia az interior-elhelyezés és a homlokzat között. Amit az általunk olvasott kód csinál:
 
-1. **Request every IPL of the wanted state in one pass** (a table of names), then let the game stream. No `Wait` between calls was needed by either loader.
-2. **Request a state, then touch the interior.** Entity sets and tints can only be set on an interior that exists and is ready. Check `IsInteriorReady(interior)` before applying them (page 3).
-3. **Remove first, then request the replacement** when two states exclude each other (see below), so the old placement is never visible with the new one.
+1. **A kívánt állapot minden IPL-jét egy menetben kéri** (névtáblázat), majd hagyja a játékot streamelni. Egyik loadernél sem kellett `Wait` a hívások közé.
+2. **Állapotot kér, aztán nyúl az interiorhoz.** Az entity setek és az árnyalatok csak olyan interioron állíthatók be, amely létezik és kész. Alkalmazásuk előtt ellenőrizd az `IsInteriorReady(interior)` értékét (3. oldal).
+3. **Előbb eltávolít, aztán kéri a cserét**, ha két állapot kizárja egymást (lásd alább), így a régi elhelyezés sosem látszik az újjal együtt.
 
-> **Not verified yet:** no source we have says whether `RequestIpl` followed immediately by an interior native in the same frame can fail. Both loaders avoid it by waiting for `IsInteriorReady`. Do the same.
+> **Még nem ellenőrzött:** egyik forrásunk sem mondja meg, hogy meghibásodhat-e a `RequestIpl` közvetlenül követő interior-native ugyanabban a frame-ben. Mindkét loader úgy kerüli el, hogy megvárja az `IsInteriorReady`-t. Tedd te is ugyanezt.
 
-### Statelessness: track what you loaded
+### Állapotmentesség: kövesd, mit töltöttél be
 
-`IsIplActive` is cheap, and the common helper is:
+Az `IsIplActive` olcsó, és a gyakori segédfüggvény ez:
 
 ```lua
 local function enableIpl(name, on)
@@ -65,62 +65,60 @@ local function enableIpl(name, on)
 end
 ```
 
-This is the helper of the loader used by most servers (`lib/common.lua`, function `EnableIpl`). DisDev IPL keeps its own table of what it requested and calls `RemoveIpl` only for names it requested, plus the explicit "remove" lists described next. Reason: if two resources share the world, "remove everything that looks like mine" breaks the other one.
+Ez a legtöbb szerver által használt loader segédfüggvénye (`lib/common.lua`, `EnableIpl` függvény). A DisDev IPL saját táblát vezet arról, mit kért, és a `RemoveIpl`-t csak a kért nevekre hívja, valamint az alább leírt kifejezett „remove” listákra. Az ok: ha két resource osztozik a világon, a „távolíts el mindent, ami az enyémnek látszik” eltöri a másikat.
 
-> **Not verified yet:** whether repeated `RequestIpl` calls for an already loaded IPL are harmless is not documented. Avoid them.
+> **Még nem ellenőrzött:** hogy ártalmatlan-e a `RequestIpl` ismételt hívása egy már betöltött IPL-re, nincs dokumentálva. Kerüld.
 
-## Remove IPLs: old buildings, duplicates and holes
+## Eltávolító IPL-ek: régi épületek, duplikátumok és lyukak
 
-Some map updates replace a building. The new state is one IPL and the old state is other IPLs that must be **removed**, or you get overlapping geometry (duplicates), flickering, or the old interior visible through the new one.
+Néhány térképfrissítés lecserél egy épületet. Az új állapot egy IPL, a régi állapot pedig más IPL-ek, amelyeket **el kell távolítani**, különben átfedő geometriát (duplikátumokat), villogást kapsz, vagy az új interioron át látszik a régi.
 
-A verified example from the DisDev catalogue (`data/basegame.json`, entry `world.fix.fibfountain`):
+Ellenőrzött példa a DisDev katalógusból (`data/basegame.json`, `world.fix.fibfountain` bejegyzés):
 
 ```json
 "ipls": { "base": ["dt1_05_hc_remove"], "remove": ["dt1_05_hc_end", "dt1_05_hc_req"] }
 ```
 
-Meaning: request the "remove" placement and take away the two construction-site IPLs. A larger one (`data/mp2025_02.json`, entry `mansions.villa.vinewood`) requests the new villa and its LODs, and removes the original mansion, original props, original railings, shutters and original roads:
+Jelentése: kérd az „eltávolító” elhelyezést, és vedd el a két építkezési IPL-t. Egy nagyobb példa (`data/mp2025_02.json`, `mansions.villa.vinewood` bejegyzés) kéri az új villát és a LOD-jait, és eltávolítja az eredeti kastélyt, az eredeti propokat, az eredeti korlátokat, a redőnyöket és az eredeti utakat:
 
 ```
 remove: apa_ch2_04_mansion_original, apa_ch2_04_props_original, apa_ch2_04_mansion_railings_m,
         apa_ch2_04_mansion_shutters, hei_ch1_roads_original
 ```
 
-The rules DisDev IPL applies (`client/apply.lua`, `Apply.iplPlan` and `Apply.syncIpls`):
+A DisDev IPL által alkalmazott szabályok (`client/apply.lua`, `Apply.iplPlan` és `Apply.syncIpls`):
 
-- an IPL wanted by any active state is never removed by another (wanted wins);
-- an IPL listed in `remove` is removed only while its interior is active, and **requested back** when the interior is switched off;
-- IPLs of the other exclusive states of the same place are removed if loaded (`exclusiveWith`), so a place never has two states at once.
+- egy IPL-t, amelyet bármely aktív állapot kíván, soha nem távolít el egy másik (a kívánt nyer);
+- a `remove`-ban szereplő IPL-t csak addig távolítja el, amíg az interiorja aktív, és **visszakéri**, amikor az interiort kikapcsolják;
+- ugyanazon hely többi kizárólagos állapotának IPL-jeit eltávolítja, ha be vannak töltve (`exclusiveWith`), így egy helynek sosem lesz egyszerre két állapota.
 
-### The "generic" IPL swap (LOD holes)
+### A „generic” IPL-csere (LOD-lyukak)
 
-Some villas have a "generic" IPL that must be removed while the player is close, otherwise LODs break. A loader removes it when the player is within 200 m and requests it back beyond that. This is a hand-written rule (`client/specials.lua`, tag `mansionGenericSwap`; the other loader has the same rule in `lib/observers/mansionCullHandler.lua`, polling every 1000 ms). It is checked only on a slow tick, not every frame.
+Néhány villának van egy „generic” IPL-je, amelyet el kell távolítani, amíg a játékos közel van, különben a LOD-ok elromlanak. Egy loader 200 m-en belül eltávolítja, azon túl pedig visszakéri. Ez kézzel írt szabály (`client/specials.lua`, `mansionGenericSwap` címke; a másik loadernek ugyanez a szabálya a `lib/observers/mansionCullHandler.lua` fájlban van, 1000 ms-os lekérdezéssel). Csak lassú tickben ellenőrzik, nem minden frame-ben.
 
-## What the game's own scripts do
+## Mit csinálnak a játék saját scriptjei
 
-We read decompiled game scripts only for facts (no code is copied). Verified facts relevant to loading:
+A dekompilált játékscripteket csak tényekért olvastuk (kódot nem másolunk). A betöltésre vonatkozó ellenőrzött tények:
 
-- The game scripts that run interiors (for example `am_mp_biker_warehouse` for biker labs) switch **entity sets** on the interior and add room timecycles; the cannabis plant stages are **cumulative** (stage 1, then 1 and 2, then 1 to 3) (DisDev IPL design notes, §6.1, from the FiveM documentation).
-- The game draws the organisation and club names with scaleform movies on render targets (page 4), in scripts such as `am_mp_property_int` (`client/signage.lua` header).
+- Az interioreket futtató játékscriptek (például az `am_mp_biker_warehouse` a motoros laborokhoz) **entity seteket** kapcsolnak az interioron, és room timecycle-öket adnak hozzá; a kannabisznövény fázisai **kumulatívak** (1. fázis, majd 1 és 2, majd 1-től 3-ig) (DisDev IPL tervezési jegyzetek, §6.1, a FiveM-dokumentációból).
+- A játék a szervezetek és klubok nevét scaleform filmekkel rajzolja render targetekre (4. oldal), olyan scriptekben, mint az `am_mp_property_int` (`client/signage.lua` fejléc).
 
-> **Not verified yet:** which IPLs the freemode script requests or removes at session start, and in what order. We did not extract that list from the decompiled scripts (the files are very large; see DisDev IPL research notes, §1 "Limite de cette session"). Do not rely on a claim about it until it is read.
+> **Még nem ellenőrzött:** melyik IPL-eket kéri vagy távolítja el a freemode script a munkamenet indulásakor, és milyen sorrendben. Ezt a listát nem nyertük ki a dekompilált scriptekből (a fájlok nagyon nagyok; lásd a DisDev IPL kutatási jegyzetek §1 „Limite de cette session” részét). Ne támaszkodj erre vonatkozó állításra, amíg el nem olvasták.
 
-## Common mistakes
+## Gyakori hibák
 
-- **Two resources loading the same IPLs** (a classic loader plus your own). They fight: one removes what the other requests. Run one IPL resource (page 5).
-- **Removing an IPL you did not request**, which breaks another resource or the map's own fix IPLs.
-- **Forgetting the remove list of a replacement**, then seeing a double building or the original facade through the new one.
-- **Requesting an IPL on a build that lacks it**, then debugging an "empty" interior (page 5).
-- **Not giving an exclusive state back**: switching an office style by only requesting the new IPL leaves the old one loaded. Remove the old style's IPL first.
-- **Loading everything for every player**, including far scenes (North Yankton, the Cayo Perico island). DisDev IPL keeps those off by default (`config.lua`: `northyankton = false`, `cayoperico = false`).
+- **Két resource ugyanazokat az IPL-eket tölti be** (egy klasszikus loader és a sajátod). Összeütköznek: az egyik eltávolítja, amit a másik kér. Egyetlen IPL-resource-ot futtass (5. oldal).
+- **Olyan IPL eltávolítása, amelyet nem te kértél**, ami eltöri egy másik resource-ot vagy a térkép saját javító IPL-jeit.
+- **Egy csere remove listájának elfelejtése**, majd dupla épület vagy az eredeti homlokzat átlátszása az új mögül.
+- **IPL kérése olyan buildre, amelyen nincs meg**, majd „üres” interior debuggolása (5. oldal).
+- **Egy kizárólagos állapot vissza nem adása**: egy irodastílus váltása pusztán az új IPL kérésével betöltve hagyja a régit. Előbb a régi stílus IPL-jét távolítsd el.
+- **Mindent betölteni minden játékosnak**, a távoli jeleneteket is (North Yankton, Cayo Perico sziget). A DisDev IPL ezeket alapból kikapcsolva tartja (`config.lua`: `northyankton = false`, `cayoperico = false`).
 
-## Sources
+## Források
 
 - [`RequestIpl`](https://docs.fivem.net/natives/?_0x41B4893843BBDB74), `RemoveIpl.md`, `IsIplActive.md`
 - [`IsInteriorReady`](https://docs.fivem.net/natives/?_0x6726BDCCC1932F0E)
-- DisDev IPL design notes, DisDev IPL design notes
-- DisDev IPL source: `client/apply.lua`, `client/specials.lua`, `data/basegame.json`, `data/mp2025_02.json`, the DisDev IPL catalogue format
-- `bob74_ipl` (MIT, read only): `lib/common.lua`, `lib/observers/mansionCullHandler.lua`
-- the FiveM documentation
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- DisDev IPL tervezési jegyzetek
+- DisDev IPL forrás: `client/apply.lua`, `client/specials.lua`, `data/basegame.json`, `data/mp2025_02.json`, a DisDev IPL katalógusformátum
+- `bob74_ipl` (MIT, csak olvasva): `lib/common.lua`, `lib/observers/mansionCullHandler.lua`
+- a FiveM-dokumentáció

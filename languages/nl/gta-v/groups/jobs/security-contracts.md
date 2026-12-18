@@ -1,21 +1,21 @@
 ---
-title: "Security Contracts"
+title: "Beveiligingscontracten"
 parent: "Banen in GTA Online"
 grand_parent: "Beroepen"
 nav_order: 9
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/security-contracts.html"
-description: "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are…"
+description: "Vanaf de update Agency of The Contract geeft Franklin Clinton CEO's, VIP's en clubvoorzitters kleinere klussen vóór de grote klant. Op de computer van de…"
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security Contracts
+# Beveiligingscontracten
 
-From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are offered at the Agency computer, with a short wait between two contracts.
+Vanaf de update Agency of The Contract geeft Franklin Clinton CEO's, VIP's en clubvoorzitters kleinere klussen vóór de grote klant. Op de computer van de Agency worden drie willekeurige contracten aangeboden, met een korte wachttijd tussen twee contracten.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -39,12 +39,10 @@ From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and cl
 
 ## Gerelateerde pagina’s
 
-- <a href="security.html">Security guard and convoy driver</a> (Roleplay-idee)
+- <a href="security.html">Bewaker en konvooichauffeur</a> (Roleplay-idee)
 
 ## Bronnen
 
 - <a href="https://gta.fandom.com/wiki/Security_Contracts" target="_blank" rel="noopener">GTA Wiki: Security Contracts</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

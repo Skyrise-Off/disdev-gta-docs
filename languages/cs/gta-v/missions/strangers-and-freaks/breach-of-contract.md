@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Dirty Rat**: Josh must die.
-- **Hot Pursuit**: Get away in the Police Interceptor.
+- **Dirty Rat**: Josh musí zemřít.
+- **Hot Pursuit**: Uteč v Police Interceptor.
 
 
 <small>Zdroje: GTA Wiki ([Breach of Contract](https://gta.fandom.com/wiki/Breach_of_Contract)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

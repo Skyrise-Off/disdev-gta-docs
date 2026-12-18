@@ -19,12 +19,12 @@ nav_url: "/da/gta-v/companies/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Stock-SUB.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Clothing store</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Tøjbutik</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval"><code>BAWSAQ: SUB</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>Stock-SUB.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Sub Urban (HD Universe)](https://gta.fandom.com/wiki/Sub_Urban_%28HD_Universe%29)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

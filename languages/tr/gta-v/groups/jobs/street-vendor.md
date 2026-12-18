@@ -1,21 +1,21 @@
 ---
-title: "Street vendor"
+title: "Seyyar satıcı"
 parent: "Ticaret ve medya"
 grand_parent: "Roleplay meslekleri"
 nav_order: 27
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/street-vendor.html"
-description: "A small street stall. QBCore and Qbox call the job hotdog."
+description: "Küçük bir sokak tezgâhı. QBCore ve Qbox mesleğe hotdog der."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Street vendor
+# Seyyar satıcı
 
-A small street stall. QBCore and Qbox call the job hotdog.
+Küçük bir sokak tezgâhı. QBCore ve Qbox mesleğe hotdog der.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -40,14 +40,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Selling food on the street
-- Festival stands
-- Supplying a stall
+- Sokakta yemek satmak
+- Festival standları
+- Tezgâhı beslemek
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

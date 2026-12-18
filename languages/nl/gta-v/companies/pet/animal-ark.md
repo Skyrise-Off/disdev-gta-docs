@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/companies/pet.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AnimalArk-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Pet food stores</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Winkels voor dierenvoeding</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">2010</span></dd></div>
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Animal Ark](https://gta.fandom.com/wiki/Animal_Ark)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

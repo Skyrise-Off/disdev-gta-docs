@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część I</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Los Santos</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 ## Cele złotego medalu
 
-- **Swift Getaway**: Wanted level shaken off in under 02:00.
+- **Swift Getaway**: Poziom poszukiwania zgubiony w mniej niż 02:00.
 
 ## Odblokowana zawartość
 
 - FIB
 
 <small>Źródła: GTA Wiki ([Carbine Rifles](https://gta.fandom.com/wiki/Carbine_Rifles)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

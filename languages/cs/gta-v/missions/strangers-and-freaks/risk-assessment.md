@@ -27,7 +27,7 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Místo</dt><dd><span class="vval">Vinewood Hills, Mount Chiliad</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/liquidity-risk.html">Liquidity Risk</a></span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">Unlocks Parachute Jumps</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">Odemyká seskoky padákem</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>extreme1</code>, <code>extreme2</code>, <code>extreme3</code>, <code>extreme4</code>, <code>launcher_extreme</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Free Faller**: 7 s of free fall before the parachute opens.
-- **Big Air**: 2 s airborne in the bike race.
-- **Downhill King**: Beat Dom on the bike.
+- **Free Faller**: 7 s volného pádu, než se otevře padák.
+- **Big Air**: 2 s ve vzduchu v závodě na motorkách.
+- **Downhill King**: Poraž Doma na motorce.
 
 
 <small>Zdroje: GTA Wiki ([Risk Assessment](https://gta.fandom.com/wiki/Risk_Assessment)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

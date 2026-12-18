@@ -16,14 +16,14 @@ nav_url: "/da/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klik for at vise.</summary>
 
-Federal agency for firearms, explosives and alcohol and tobacco trafficking, tied to the IAA. Black Police Montagnes. Livery: black. Rivals: Pilot Pete, Brian Heder's crew. Allies: International Affairs Agency. Seen in: Company Property.
+Føderalt agentur for skydevåben, sprængstoffer og smugling af alkohol og tobak, knyttet til IAA. Sorte Police Montagnes. Bemaling: sort. Rivaler: Pilot Pete, Brian Heders crew. Allierede: International Affairs Agency. Set i: Company Property.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Føderalt agentur</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
-<div><dt>Sted</dt><dd><span class="vval">federal</span></dd></div>
+<div><dt>Sted</dt><dd><span class="vval">føderalt</span></dd></div>
 </dl>
 
 ## Kilder
@@ -31,5 +31,3 @@ Federal agency for firearms, explosives and alcohol and tobacco trafficking, tie
 - <a href="https://gta.wiki/w/Bureau_of_Liquor,_Tobacco,_and_Firearms" target="_blank" rel="noopener">GTA Wiki: Bureau of Liquor, Tobacco, and Firearms</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

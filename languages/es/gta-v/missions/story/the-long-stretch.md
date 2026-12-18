@@ -21,7 +21,7 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte I</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Franklin's House, Strawberry, Rogers Salvage &amp; Scrap, La Puerta</span></dd></div>
@@ -35,15 +35,13 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalla de oro
 
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 10 headshot kills.
-- **Unmarked**: Lose little health and armour.
-- **Mission Time**: Under 10:30 in total.
+- **Accuracy**: Precisión de tiro: 60% o más.
+- **Headshots**: 10 muertes de un disparo en la cabeza.
+- **Unmarked**: Pierde poca salud y poco chaleco.
+- **Mission Time**: En menos de 10:30 en total.
 
 ## Contenido desbloqueado
 
-- Director Mode: Lamar Davis and Stretch
+- Director Mode: Lamar Davis y Stretch
 
 <small>Fuentes: GTA Wiki ([The Long Stretch](https://gta.fandom.com/wiki/The_Long_Stretch)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

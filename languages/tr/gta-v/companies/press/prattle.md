@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/companies/press.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Prattle-GTAV-NewsFeedLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Celebrity gossip magazine</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Ünlü dedikodu dergisi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">People</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Prattle](https://gta.fandom.com/wiki/Prattle)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

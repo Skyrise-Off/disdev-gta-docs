@@ -21,13 +21,13 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část II</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Innocence Boulevard, East Los Santos</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../story/caida-libre.html">Caida Libre</a>, <a href="../side/negativity.html">Negativity</a></span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">New contact for Michael: Solomon Richards, Michael can access Backlot City, Director Mode: Solomon Richards, Ammu-Nation: Musket</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">Nový kontakt pro Michaela: Solomon Richards, Michael má přístup do Backlot City, Director Mode: Solomon Richards, Ammu-Nation: Musket</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval"><span class="dd-code"><code>solomon1</code><button type="button" class="vcopy" data-copy="solomon1" data-done="Zkopírováno" aria-label="Kopírovat solomon1" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/solomon1.c">.c</a> <span class="muted">(M_MrRichards)</span></span></dd></div>
 </dl>
@@ -35,12 +35,10 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Mission Time**: Under 10:00 in total.
-- **Silent Assassin**: 3 stealth kills.
-- **Can't Touch This 2.0**: Beat Rocco without taking a hit.
-- **Perfect Touchdown**: Frogger landed undamaged.
+- **Mission Time**: Celkem pod 10:00.
+- **Silent Assassin**: 3 tichá zabití.
+- **Can't Touch This 2.0**: Poraž Rocca, aniž by tě zasáhl.
+- **Perfect Touchdown**: Frogger přistál nepoškozený.
 
 
 <small>Zdroje: GTA Wiki ([Mr. Richards](https://gta.fandom.com/wiki/Mr._Richards)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Security guard and convoy driver"
+title: "Agent de pază și șofer de convoi"
 parent: "Securitate și recompense"
 grand_parent: "Meserii roleplay"
 nav_order: 28
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/security.html"
-description: "Private guards for buildings, convoys and events."
+description: "Paznici privați pentru clădiri, convoaie și evenimente."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security guard and convoy driver
+# Agent de pază și șofer de convoi
 
-Private guards for buildings, convoys and events.
+Paznici privați pentru clădiri, convoaie și evenimente.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -51,19 +51,17 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Guarding a site
-- Escorting cash or people
-- Event security
+- Paza unui obiectiv
+- Escortarea banilor sau a persoanelor
+- Securitate la evenimente
 
 ## Pagini asociate
 
-- <a href="organizations.html">Organizations (CEO and VIP)</a> (GTA Online)
-- <a href="security-contracts.html">Security Contracts</a> (GTA Online)
+- <a href="organizations.html">Organizations (CEO și VIP)</a> (GTA Online)
+- <a href="security-contracts.html">Contracte de securitate</a> (GTA Online)
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

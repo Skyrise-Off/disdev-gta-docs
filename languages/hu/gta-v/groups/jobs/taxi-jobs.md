@@ -1,21 +1,21 @@
 ---
-title: "Taxi jobs"
+title: "Taxis munkák"
 parent: "Történetmód munkái"
 grand_parent: "Foglalkozások"
 nav_order: 1
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/taxi-jobs.html"
-description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
+description: "Ülj be egy Taxiba, és nyomd meg a kürtöt, hogy fuvart kérj a rádiós diszpécserétől. A felvételi pontok fixek, és a legközelebbit választja a rendszer. A…"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi jobs
+# Taxis munkák
 
-Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.
+Ülj be egy Taxiba, és nyomd meg a kürtöt, hogy fuvart kérj a rádiós diszpécserétől. A felvételi pontok fixek, és a legközelebbit választja a rendszer. A borravaló az alapdíj nagyjából fele, és csökken, ha lassú vagy, vagy megrongálod az autót. Keresettség alatt nem kérhetsz fuvart.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">Történetmód</span></dd></div>
@@ -30,12 +30,10 @@ Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-
 
 ## Kapcsolódó oldalak
 
-- <a href="taxi.html">Taxi driver</a> (Roleplay-ötlet)
+- <a href="taxi.html">Taxisofőr</a> (Roleplay-ötlet)
 
 ## Források
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V" target="_blank" rel="noopener">GTA Wiki: Taxi Jobs in GTA V</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

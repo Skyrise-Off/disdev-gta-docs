@@ -1,10 +1,10 @@
 ---
-title: "Independent criminals (catch-all)"
+title: "Független bűnözők (gyűjtőcsoport)"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/criminals-independents.html"
-description: "Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang."
+description: "A játék bandaműveleti listájának címkéje 13 kisebb, az államban szétszórt rejtekhelyre, amelyek egyetlen megnevezett bandához sem tartoznak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"
@@ -12,14 +12,14 @@ nav_url: "/hu/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Independent criminals (catch-all)
+# Független bűnözők (gyűjtőcsoport)
 
-Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang.
+A játék bandaműveleti listájának címkéje 13 kisebb, az államban szétszórt rejtekhelyre, amelyek egyetlen megnevezett bandához sem tartoznak.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Gang group</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Bandacsoport</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
-<div><dt>Hely</dt><dd><span class="vval">Leonida (statewide)</span></dd></div>
+<div><dt>Hely</dt><dd><span class="vval">Leonida (az egész államban)</span></dd></div>
 </dl>
 
 ## Források
@@ -27,5 +27,3 @@ Label used by the game's gang-operations list for 13 smaller hideouts spread ove
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

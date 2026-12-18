@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část II</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Floyd's Apartment, Vespucci Beach, Pier 400, Port of Los Santos, Los Santos Naval Port, Elysian Island</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Mission Time**: Under 20:00 in total.
-- **Employee of the Month**: No container damaged.
-- **Perfect Surveillance**: The 3 requested photos of the boat taken.
-- **An Honest Day's Work**: No trouble caused at the docks.
+- **Mission Time**: Celkem pod 20:00.
+- **Employee of the Month**: Žádný kontejner nepoškozen.
+- **Perfect Surveillance**: Pořízeny 3 požadované fotky lodi.
+- **An Honest Day's Work**: V docích nezpůsobeny žádné potíže.
 
 
 <small>Zdroje: GTA Wiki ([Scouting the Port](https://gta.fandom.com/wiki/Scouting_the_Port)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

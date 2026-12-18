@@ -1,21 +1,21 @@
 ---
-title: "Taxi Work"
+title: "Taksi işleri"
 parent: "GTA Online işleri"
 grand_parent: "Meslekler"
 nav_order: 4
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/taxi-work.html"
-description: "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi.…"
+description: "GTA Online'ın bir Free Mode işi: East Vinewood'daki Tangerine Street ve Mirror Park Boulevard üzerindeki Downtown Cab Co. deposundan veya herhangi bir…"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi Work
+# Taksi işleri
 
-A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi. It cannot be started by a member of an Organization or a Motorcycle Club.
+GTA Online'ın bir Free Mode işi: East Vinewood'daki Tangerine Street ve Mirror Park Boulevard üzerindeki Downtown Cab Co. deposundan veya herhangi bir taksiden yolcu al. Bir Organization veya Motorcycle Club üyesi bunu başlatamaz.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -32,12 +32,10 @@ A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tan
 
 ## İlgili sayfalar
 
-- <a href="taxi.html">Taxi driver</a> (Roleplay fikri)
+- <a href="taxi.html">Taksi şoförü</a> (Roleplay fikri)
 
 ## Kaynaklar
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Work" target="_blank" rel="noopener">GTA Wiki: Taxi Work</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

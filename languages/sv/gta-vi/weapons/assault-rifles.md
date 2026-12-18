@@ -17,7 +17,7 @@ generated: true
 | Vapen | Var man får det | Tillförlitlighet |
 |---|---|---|
 | **Kozlov KZ-59**<br><small>Tillverkare: Kozlov</small> | Ammu-Nation, efter upplåsning | En källa |
-| **Duke 556**<br><small>Tillverkare: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | En källa |
+| **Duke 556**<br><small>Tillverkare: Duke</small> | Ammu-Nation <small>(även en jaktbutik)</small> | En källa |
 | **Kozlov Hind**<br><small>Tillverkare: Kozlov</small> | Ammu-Nation | En källa |
 | **Hillinger Heathen**<br><small>Tillverkare: Hillinger</small> | Endast utökad Ammu-Nation | En källa |
 | **ADB FRA**<br><small>Tillverkare: ADB</small> | Ammu-Nation, efter upplåsning | En källa |
@@ -29,5 +29,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

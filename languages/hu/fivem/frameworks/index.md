@@ -48,9 +48,7 @@ A keretrendszer karakterrel, munkával, pénzzel és tárgyakkal rendelkező já
 
 | Név | Mi ez | Licenc | Verzió | Tároló |
 |---|---|---|---|---|
-| ND Framework | Character framework; ox_inventory supports it (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Dokumentáció</a> |
-| vRP | Older modular framework; the last release dates from 2018. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Dokumentáció</a> |
-
-<small>A műszaki leírások angol nyelvűek.</small>
+| ND Framework | Karakter-framework; az ox_inventory támogatja (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Dokumentáció</a> |
+| vRP | Régebbi moduláris framework; az utolsó kiadás 2018-ból származik. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Dokumentáció</a> |
 
 <small>Verziók: a legutóbbi kiadás vagy manifest-verzió, 2026-12-13-i állapot. Források: [Cfx documentation](https://docs.fivem.net/docs/server-manual/frameworks/), GitHub.</small>

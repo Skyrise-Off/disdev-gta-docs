@@ -1,21 +1,21 @@
 ---
-title: "Delivery driver"
+title: "Bezorger"
 parent: "Vervoer en bezorging"
 grand_parent: "Roleplay-banen"
 nav_order: 33
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/delivery.html"
-description: "Delivering parcels and goods in vans and small trucks."
+description: "Pakketten en goederen bezorgen met bestelwagens en kleine vrachtwagens."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Delivery driver
+# Bezorger
 
-Delivering parcels and goods in vans and small trucks.
+Pakketten en goederen bezorgen met bestelwagens en kleine vrachtwagens.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-idee</span></dd></div>
@@ -55,14 +55,12 @@ Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banenn
 
 ## Ideeën voor activiteiten
 
-- Parcel rounds
-- Store deliveries
-- Express runs
+- Pakketrondes
+- Leveringen aan winkels
+- Expressritten
 
 ## Bronnen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs en activiteiten die de game toont; frameworks = standaardjobs en -gangs uit de openbare code (commit en datum vermeld); ideas = roleplay-jobideeën van DisDev, geen feiten uit de game.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

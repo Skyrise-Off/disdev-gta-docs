@@ -16,9 +16,9 @@ generated: true
 
 | Armă | Unde se obține | Încredere |
 |---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | O singură sursă |
+| **Flash Grenade** | Ammu-Nation <small>(stoc de explozibili, neconfirmat)</small> | O singură sursă |
 | **Frag Grenade** | Ammu-Nation | O singură sursă |
-| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | O singură sursă |
+| **Molotov** | Ammu-Nation <small>(stoc de explozibili, neconfirmat)</small> | O singură sursă |
 | **Sticky Bomb** | Ammu-Nation | O singură sursă |
 
 ## Surse
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

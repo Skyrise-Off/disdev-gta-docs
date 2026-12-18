@@ -8,7 +8,7 @@ permalink: "/pl/gta-v/weapons/details/weapon_musket.html"
 description: "Komponenty i malowania według dokumentacji FiveM."
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/weapons/sniper-rifles.html"
+nav_url: "/pl/gta-v/weapons/sniper-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

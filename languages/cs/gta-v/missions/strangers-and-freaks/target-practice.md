@@ -35,11 +35,9 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **2 for 1**: Two coyotes killed with one bullet.
-- **Pop! Pop!**: The 3 tyres shot with 75% accuracy or better.
-- **Bad Signal**: The 3 satellite dishes shot with no miss.
+- **2 for 1**: Dva kojoti zabiti jednou kulkou.
+- **Pop! Pop!**: 3 pneumatiky zastřeleny s přesností 75 % nebo lepší.
+- **Bad Signal**: 3 satelitní antény zastřeleny bez minutí.
 
 
 <small>Zdroje: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

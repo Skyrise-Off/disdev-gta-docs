@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Smack Down**: Beverly gets his rival on the first try.
-- **Picture Perfect**: Help Beverly take and check 3 photos.
+- **Smack Down**: Beverly elsőre elkapja a riválisát.
+- **Picture Perfect**: Segíts Beverlynek 3 fotót készíteni és ellenőrizni.
 
 
 <small>Források: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

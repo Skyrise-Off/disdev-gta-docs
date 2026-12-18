@@ -1,21 +1,21 @@
 ---
-title: "Tow truck driver"
+title: "Dépanneur"
 parent: "Transport et livraison"
 grand_parent: "Métiers roleplay"
 nav_order: 19
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/tow.html"
-description: "Tow truck drivers who move broken or abandoned vehicles."
+description: "Dépanneurs qui déplacent les véhicules en panne ou abandonnés."
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow truck driver
+# Dépanneur
 
-Tow truck drivers who move broken or abandoned vehicles.
+Dépanneurs qui déplacent les véhicules en panne ou abandonnés.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">Idée de roleplay</span></dd></div>
@@ -44,18 +44,16 @@ Cette page est une idée de roleplay, pas quelque chose que le jeu montre : seul
 
 ## Idées d’activités
 
-- Calls from players
-- Impound runs
-- Roadside help
+- Appels de joueurs
+- Trajets vers la fourrière
+- Aide sur la route
 
 ## Pages liées
 
-- <a href="tow-truck-service.html">Tow Truck Service</a> (GTA Online)
+- <a href="tow-truck-service.html">Service de dépannage</a> (GTA Online)
 
 ## Sources
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = métiers et activités présentés par le jeu ; frameworks = métiers et gangs par défaut lus dans le code public (commit et date indiqués) ; ideas = idées de métiers roleplay de DisDev, pas des faits du jeu.
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

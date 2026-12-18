@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/brands/other.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Freedom_Fireworks_GTA_V.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Fireworks Company</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Feuerwerkshersteller</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Freedom Fireworks](https://gta.fandom.com/wiki/Freedom_Fireworks)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

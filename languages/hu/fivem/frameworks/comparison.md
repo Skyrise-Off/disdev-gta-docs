@@ -30,9 +30,7 @@ Ugyanaz a feladat minden keretrendszerben. A pontos nevek az egyes keretrendszer
 | Szerver-callback | <code>ESX.RegisterServerCallback('res:name', function(source, cb, ...) cb(true) end)</code> | <code>QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)</code> | <code>lib.callback.register('res:name', function(source, ...) return true end)</code> | <code>lib.callback.register('res:name', function(source, ...) return true end)</code> |
 | Hívás a kliensről | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code> | <code>QBCore.Functions.TriggerCallback('res:name', function(result) end)</code> | <code>lib.callback.await('res:name', false, ...)</code> | <code>lib.callback.await('res:name', false, ...)</code> |
 | Játékosadatok (kliens) | <code>ESX.GetPlayerData()</code> | <code>QBCore.Functions.GetPlayerData()</code> | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code> | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code> |
-| Pénzszámlák | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
+| Pénzszámlák | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (a piszkos pénz a `markedbills` tárgy) | `cash`, `bank`, `crypto` (mint a QBCore-ban); a piszkos pénz a recipe-ben az ox_inventory `black_money` tárgya | Bankszámlák (OxAccount), amelyeknek egy karakter vagy egy csoport a tulajdonosa; a készpénz az ox_inventory `money` tárgya |
 | Licenc | GPL-3.0 | GPL-3.0 | GPL-3.0 | LGPL-3.0 |
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 <small>Verziók: a legutóbbi kiadás vagy manifest-verzió, 2026-12-13-i állapot.</small>

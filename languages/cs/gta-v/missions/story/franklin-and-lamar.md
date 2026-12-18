@@ -21,13 +21,13 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část I</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Bertolt Beach House, Pacific Bluffs, Los Santos</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/prologue.html">Prologue</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a></span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">$250</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">250 $</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">Welcome to Los Santos</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval"><span class="dd-code"><code>armenian1</code><button type="button" class="vcopy" data-copy="armenian1" data-done="Zkopírováno" aria-label="Kopírovat armenian1" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/armenian1.c">.c</a> <span class="muted">(M_FranklinAndLamar)</span></span></dd></div>
 </dl>
@@ -35,37 +35,35 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Not a Scratch**: The repossessed car handed over almost intact.
-- **Focused Driver**: Franklin's special ability on for 7 s.
-- **Winner**: Beat Lamar in the race.
-- **We Come in Peace**: Do not run over any alien in the film studio.
+- **Not a Scratch**: Zabavené auto předáno téměř neporušené.
+- **Focused Driver**: Franklinova speciální schopnost zapnutá 7 s.
+- **Winner**: Poraž Lamara v závodě.
+- **We Come in Peace**: Nepřejeď žádného vetřelce ve filmovém studiu.
 
 ## Odemčený obsah
 
-- Barber Shops
+- Holičství
 - Atomic Blimp
-- Stunt Plane Time Trials
+- Časovky s akrobatickým letadlem
 - Ammu-Nation
-- Ammu-Nation Shooting Ranges
+- Střelnice Ammu-Nation
 - Los Santos Customs
-- Car Washes
+- Myčky aut
 - Beeker's Garage
-- Movie Theaters
-- Strip Club
-- Cable Cars
-- Fairground Rides
-- Stunt Jumps
+- Kina
+- Striptýzový klub
+- Lanovky
+- Pouťové atrakce
+- Kaskadérské skoky
 - Soapboxers
-- Prostitutes
-- Taxi Fares
-- Stock Markets
-- Convenience Stores
+- Prostitutky
+- Taxi jízdy
+- Burzy
+- Večerky
 - Monkey Mosaics
-- Peyote Plants
-- Franklin's Safehouse
-- Franklin's Buffalo S
-- Franklin playable
+- Rostliny peyotlu
+- Franklinův úkryt
+- Franklinův Buffalo S
+- Franklin je hratelný
 
 <small>Zdroje: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

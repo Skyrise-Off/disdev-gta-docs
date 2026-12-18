@@ -21,7 +21,7 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte II</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">East Vinewood, El Burro Heights</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalla de oro
 
-- **Time**: Under 5:00 in total.
-- **Undented**: The Trashmaster handed over without a scratch.
-- **In The Dust**: Max out the speed of the Trashmaster.
+- **Time**: En menos de 5:00 en total.
+- **Undented**: El Trashmaster entregado sin un rasguño.
+- **In The Dust**: Lleva el Trashmaster a su velocidad máxima.
 
 
 <small>Fuentes: GTA Wiki ([Trash Truck](https://gta.fandom.com/wiki/Trash_Truck)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

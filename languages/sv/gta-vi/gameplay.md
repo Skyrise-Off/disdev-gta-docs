@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 9
 permalink: "/sv/gta-vi/gameplay.html"
 icon: "device-gamepad-2"
-description: "Gameplay systems reported for GTA VI. Everything on this page comes from the community GTA Wiki and its vehicles article, or from the fan database GTABase…"
+description: "Gameplay-system som har rapporterats för GTA VI. Allt på den här sidan kommer från communityns GTA Wiki och dess fordonsartikel, eller från fandatabasen…"
 lang: "sv"
 generated: true
 ---
@@ -13,108 +13,108 @@ generated: true
 
 # Spelupplägg
 
-Gameplay systems reported for GTA VI. Everything on this page comes from the community [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) and its [vehicles article](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI), or from the fan database [GTABase](https://www.gtabase.com/fr/gta-6/) (all read on 14 December 2026). None of it comes from Rockstar, so it is **not verified**; the "Source" column says where each fact comes from. The text is ours, and numbers that only one source gives are marked. Nothing here is usable by FiveM: these are game design facts, not scripting data.
+Gameplay-system som har rapporterats för GTA VI. Allt på den här sidan kommer från communityns [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) och dess [fordonsartikel](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI), eller från fandatabasen [GTABase](https://www.gtabase.com/fr/gta-6/) (alla lästa den 14 december 2026). Inget av det kommer från Rockstar, så det är **inte verifierat**; kolumnen "Källa" anger varifrån varje uppgift kommer. Texten är vår, och siffror som bara en källa anger är markerade. Inget här kan användas av FiveM: det är fakta om speldesign, inte skriptdata.
 
-## Characters and partner
+## Karaktärer och partner
 
-| System | What the sources say | Source |
+| System | Vad källorna säger | Källa |
 |---|---|---|
-| Two protagonists | The player switches between Jason and Lucia. | GTA Wiki |
-| AI partner | The other protagonist follows a daily routine, can be called by phone and given simple orders (for example cover hostages, search rooms, carry bags, drive faster). | GTA Wiki |
-| Relationship System | The relationship between the two protagonists is tracked and has an effect on how the story ends. | GTA Wiki |
-| Camera | Third-person only at launch; first person appears only in a few short moments (phone while driving, scopes, looking around on foot). | GTA Wiki, GTABase |
+| Två huvudpersoner | Spelaren växlar mellan Jason och Lucia. | GTA Wiki |
+| AI-partner | Den andra huvudpersonen följer en daglig rutin, kan ringas upp och få enkla order (till exempel hålla gisslan under uppsikt, genomsöka rum, bära väskor, köra fortare). | GTA Wiki |
+| Relationship System | Förhållandet mellan de två huvudpersonerna registreras och påverkar hur storyn slutar. | GTA Wiki |
+| Kamera | Endast tredjeperson vid lanseringen; förstaperson förekommer bara i några korta ögonblick (telefon under körning, kikarsikten, att se sig omkring till fots). | GTA Wiki, GTABase |
 
-## Police, heat and profile
+## Polis, heat och profil
 
-| System | What the sources say | Source |
+| System | Vad källorna säger | Källa |
 |---|---|---|
-| Wanted level | Up to 6 stars. Police need a witness, an alarm or a camera to learn about a crime, and no longer appear out of thin air around the player. | GTA Wiki (not verified) |
-| Heat | Small icons under the stars show what the police currently know about the player. It cools down after leaving the area. | GTA Wiki (not verified) |
-| Criminal Profile | Each protagonist has a profile that tracks how they behave during crimes, for example going beyond what the job needs. | GTA Wiki (not verified) |
-| Focus | A mechanic that slows time to aim at weak points or spot police. | GTA Wiki (not verified) |
-| Combat | Grappling and melee: Jason uses a brawler style, Lucia a kickboxing or mixed-martial-arts style. | GTA Wiki (not verified) |
+| Efterlysningsnivå | Upp till 6 stjärnor. Polisen behöver ett vittne, ett larm eller en kamera för att få veta om ett brott, och dyker inte längre upp ur tomma intet runt spelaren. | GTA Wiki (inte verifierat) |
+| Heat | Små ikoner under stjärnorna visar vad polisen just nu vet om spelaren. Det svalnar när man lämnar området. | GTA Wiki (inte verifierat) |
+| Criminal Profile | Varje huvudperson har en profil som följer hur de beter sig under brott, till exempel om de går längre än jobbet kräver. | GTA Wiki (inte verifierat) |
+| Focus | En mekanik som saktar ner tiden för att sikta på svaga punkter eller upptäcka polis. | GTA Wiki (inte verifierat) |
+| Strid | Grappling och närstrid: Jason använder en slagskämpastil, Lucia en kickboxnings- eller MMA-stil. | GTA Wiki (inte verifierat) |
 
-## Daily life and activities
+## Vardagsliv och aktiviteter
 
-| System | What the sources say | Source |
+| System | Vad källorna säger | Källa |
 |---|---|---|
-| Hunger and fitness | Food and drink are tracked in the phone Fitness app and give temporary boosts. Eating, sleeping, showering and working out matter. | GTA Wiki (not verified) |
-| Activities | House upkeep and painting, basketball, scuba diving, weightlifting, kayaking, base jumping, strip clubs. | GTA Wiki (not verified) |
-| Safehouses and gyms | Places to rest and train; the wiki compares safehouses to the camps of Red Dead Redemption 2. | GTA Wiki (not verified) |
-| Shops | Most stores let the player buy items. | GTA Wiki (not verified) |
-| Cheats | Classic cheat codes return and disable saving. One source gives a number of codes and says they unlock after the story; we do not list it. | GTA Wiki, GTABase (not verified) |
+| Hunger och kondition | Mat och dryck registreras i telefonappen Fitness och ger tillfälliga förstärkningar. Att äta, sova, duscha och träna spelar roll. | GTA Wiki (inte verifierat) |
+| Aktiviteter | Underhåll och målning av huset, basket, sportdykning, styrketräning, kajakpaddling, basehopp, strippklubbar. | GTA Wiki (inte verifierat) |
+| Gömställen och gym | Platser att vila och träna på; wikin jämför gömställena med lägren i Red Dead Redemption 2. | GTA Wiki (inte verifierat) |
+| Butiker | I de flesta butiker kan spelaren köpa föremål. | GTA Wiki (inte verifierat) |
+| Fusk | Klassiska fuskkoder återkommer och stänger av sparande. En källa anger ett antal koder och säger att de låses upp efter storyn; vi listar det inte. | GTA Wiki, GTABase (inte verifierat) |
 
-## Vehicles
+## Fordon
 
-| System | What the sources say | Source |
+| System | Vad källorna säger | Källa |
 |---|---|---|
-| Handling and damage | Heavier, more realistic handling; an overturned vehicle can be flipped back; more detailed crash damage. | GTABase (not verified) |
-| Fuel | Cars and motorbikes use fuel (low-fuel warning, fuel stations); electric vehicles recharge at charging stations. | GTABase (not verified) |
-| Vehicle security | A parked vehicle may be locked, alarmed, keyless or fitted with a tracker. The player scans it with the WAiNK app, can hotwire it, and needs a key cloner for keyless models. | GTA Wiki, GTABase (not verified) |
-| Trackers | Three kinds: none (the vehicle can be registered or sold); standard (blocks modification until it is registered, which is done at a Pay 'n' Spray once available); advanced (alerts the police when the vehicle slows or stops, and needs story progress before it can be registered or sold). | GTA Wiki (not verified) |
-| No dealerships | Vehicles are not bought; they are stolen, then registered (a paid service unlocked by the story). Stolen vehicles can also be sold to fences and buyers. | GTABase (not verified) |
-| Garages | The base game has 12 garages according to one source: 8 bought through a real-estate phone app from the second chapter, 4 given by the story. Each garage space registers one more vehicle. | GTABase (single source, not verified) |
-| Personal vehicles | Each protagonist has a personal vehicle that can always be recovered. A stolen vehicle that is not registered is lost for good if it is destroyed. | GTABase (single source, not verified) |
-| Trunk | Personal vehicle: weapons, outfits and items such as loot bags. A stolen vehicle: items only, lost if the player is arrested. | GTABase (single source, not verified) |
-| Tuning shops | Each shop specialises in one vehicle type and offers its own parts and complete "builds". Standout vehicles lose their unique parts if removed. | GTABase (not verified) |
-| Taxis | Hail one, call a taxi company, or use a phone ride app to travel quickly. | GTABase (not verified) |
-| Radio | In-vehicle radio on the d-pad; the right stick for lights and windows. | GTABase (not verified) |
+| Köregenskaper och skador | Tyngre, mer realistiska köregenskaper; ett vält fordon kan vändas tillbaka; mer detaljerade krockskador. | GTABase (inte verifierat) |
+| Bränsle | Bilar och motorcyklar använder bränsle (varning för lågt bränsle, bensinstationer); elfordon laddas vid laddstationer. | GTABase (inte verifierat) |
+| Fordonssäkerhet | Ett parkerat fordon kan vara låst, ha larm, vara nyckellöst eller ha en spårare. Spelaren skannar det med appen WAiNK, kan kortsluta det och behöver ett nyckelkloningsverktyg för nyckellösa modeller. | GTA Wiki, GTABase (inte verifierat) |
+| Spårare | Tre sorter: ingen (fordonet kan registreras eller säljas); standard (blockerar modifiering tills det registreras, vilket görs på en Pay 'n' Spray när den finns tillgänglig); avancerad (larmar polisen när fordonet saktar in eller stannar, och kräver storyframsteg innan det kan registreras eller säljas). | GTA Wiki (inte verifierat) |
+| Inga bilhandlare | Fordon köps inte; de stjäls och registreras sedan (en betaltjänst som storyn låser upp). Stulna fordon kan också säljas till hälare och köpare. | GTABase (inte verifierat) |
+| Garage | Grundspelet har 12 garage enligt en källa: 8 köps via en telefonapp för fastigheter från andra kapitlet, 4 ges av storyn. Varje garageplats registrerar ett fordon till. | GTABase (en enda källa, inte verifierat) |
+| Personliga fordon | Varje huvudperson har ett personligt fordon som alltid kan återfås. Ett stulet fordon som inte är registrerat går förlorat för alltid om det förstörs. | GTABase (en enda källa, inte verifierat) |
+| Bagageutrymme | Personligt fordon: vapen, outfits och föremål som bytesväskor. Stulet fordon: bara föremål, som går förlorade om spelaren grips. | GTABase (en enda källa, inte verifierat) |
+| Tuningverkstäder | Varje verkstad specialiserar sig på en fordonstyp och erbjuder egna delar och kompletta "builds". Utmärkande fordon förlorar sina unika delar om de tas bort. | GTABase (inte verifierat) |
+| Taxi | Stoppa en, ring ett taxibolag eller använd en åkapp i telefonen för att ta sig fram snabbt. | GTABase (inte verifierat) |
+| Radio | Radio i fordonet styrs med riktningsknapparna; höger spak för ljus och rutor. | GTABase (inte verifierat) |
 
-## Editions
+## Utgåvor
 
-| Edition | What the sources say | Source |
+| Utgåva | Vad källorna säger | Källa |
 |---|---|---|
-| Ultimate Edition | Adds clothes, stores and extra vehicles, weapons and side missions. The official site only names the edition, see [Overview](overview.md). | GTA Wiki, GTABase (not verified) |
-| Bonus safehouse vehicles | Two bonus vehicles are named by a single source. We do not list them. | GTABase (single source, not verified) |
+| Ultimate Edition | Lägger till kläder, butiker och extra fordon, vapen och sidouppdrag. Den officiella webbplatsen nämner bara utgåvan, se [Översikt](overview.md). | GTA Wiki, GTABase (inte verifierat) |
+| Bonusfordon till gömställen | Två bonusfordon nämns av en enda källa. Vi listar dem inte. | GTABase (en enda källa, inte verifierat) |
 
-## Not listed here
+## Listas inte här
 
-Plot details, endings, prices, performance targets, numeric estimates (animation, dialogue and interior counts) and everything that comes from rumours or leaks.
-## Activities and systems
+Handlingsdetaljer, slut, priser, prestandamål, numeriska uppskattningar (antal animationer, dialoger och interiörer) och allt som kommer från rykten eller läckor.
+## Aktiviteter och system
 
-Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one source (most heists and strangers, the heat icons, the criminal profile) are left out for now.
+Bara fakta som bekräftats av två källor eller visats av Rockstar. Fakta som bygger på en enda källa (de flesta rån och strangers, värmeikonerna, den kriminella profilen) utelämnas tills vidare.
 
-### Heists and robberies
+### Rån och stölder
 
-- **The Cartel Heist**: Bank robbery with a crew, prepared by scouting (Sinfrontera National Bank), a security expert, tower explosives (Hidden Charges) and two Fleeca bank jobs (Credit Check).
-- **Hit Kingpin Bowling**: Rob the compound and escape; a unique shotgun is among its valuables.
+- **The Cartel Heist**: Bankrån med ett team, förberett genom spaning (Sinfrontera National Bank), en säkerhetsexpert, sprängladdningar på master (Hidden Charges) och två bankjobb hos Fleeca (Credit Check).
+- **Hit Kingpin Bowling**: Råna anläggningen och ta dig undan; en unik hagelbössa finns bland värdesakerna.
 
-### Strangers and freaks
+### Främlingar och original
 
-- **Cal (fishing bet)**: Fishing challenges; the final catch opens a free garage (places.json).
-- **Kyle (McKittrick Farm)**: Choose whether to side with Kyle or the police; finishing the line gives an aircraft (vehicles-delta.json).
-- **Billy (dirt bike crew)**: Dirt bike crew jobs and a robbery line.
-- **Bret Vogel (hunting business)**: Jason-only hunting questline (a guide calls it Veteran Hunted, starting in Lummox County); rewards unique rifles.
-- **Yasmani (robbery jobs)**: Jewellery and vault jobs.
-- **Randy (wish list)**: Steal listed cars with a key cloner; completing it gives a supercar and a garage.
-- **Eddie Acosta (crypto)**: Party invitation and a crypto pitch; one guide advises to refuse the offer.
+- **Cal (fiskevad)**: Fiskeutmaningar; den sista fångsten öppnar ett gratis garage (places.json).
+- **Kyle (McKittrick Farm)**: Välj om du ställer dig på Kyles eller polisens sida; att slutföra kedjan ger ett flygplan (vehicles-delta.json).
+- **Billy (crossgäng)**: Jobb för ett crossgäng och en rånkedja.
+- **Bret Vogel (jaktföretag)**: Jaktuppdragskedja enbart för Jason (en guide kallar den Veteran Hunted, med start i Lummox County); belönar med unika gevär.
+- **Yasmani (rånjobb)**: Jobb med smycken och valv.
+- **Randy (önskelista)**: Stjäl listade bilar med ett nyckelkloningsverktyg; att slutföra det ger en superbil och ett garage.
+- **Eddie Acosta (krypto)**: Festinbjudan och ett kryptoförslag; en guide råder dig att tacka nej till erbjudandet.
 
-### Side activities
+### Sidoaktiviteter
 
-- **Shooting ranges**: Medals unlock weapons (a rifle) and cheats (ammo cheats need bronze/silver/gold medals).
-- **Pool**: In bars.
-- **Basketball**: Courts and a hoop at Jason's house.
-- **Video games**: Playable in the safehouse (the parody console also appears in a mission).
-- **Fishing**: Confirmed by Rockstar before launch; 35 fish entries in the Progress menu.
-- **Hunting**: Confirmed on Rockstar's website (Mount Kalaga National Park); 61 huntable animals, each with a location and a recommended weapon.
-- **Scuba diving**: Introduced in chapter 1 (Island Dreams); wrecks and sunken items hold unique weapons.
-- **Gyms and workouts**: 100 workouts unlock a cheat; Ajax Gym appears in a story mission.
+- **Skjutbanor**: Medaljer låser upp vapen (ett gevär) och fusk (ammunitionsfusk kräver brons-, silver- eller guldmedaljer).
+- **Biljard**: På barer.
+- **Basket**: Planer och en korg vid Jasons hus.
+- **Tv-spel**: Spelbara i gömstället (parodikonsolen syns också i ett uppdrag).
+- **Fiske**: Bekräftat av Rockstar före lanseringen; 35 fiskposter i menyn Progress.
+- **Jakt**: Bekräftat på Rockstars webbplats (Mount Kalaga National Park); 61 jaktbara djur, vart och ett med en plats och ett rekommenderat vapen.
+- **Sportdykning**: Introduceras i kapitel 1 (Island Dreams); vrak och sjunkna föremål innehåller unika vapen.
+- **Gym och träningspass**: 100 träningspass låser upp ett fusk; Ajax Gym syns i ett storyuppdrag.
 
-### Illegal operations
+### Illegala operationer
 
-- **Illegal Operations (gang hideouts)**: Gang sites to raid; each holds a unique weapon or a standout vehicle. A trophy needs one operation per group.
-- **Kolt &amp; Associates sites**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, a stash house (all Port Gellhorn).
-- **Final Chapter sites**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
-- **San4San sites**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments, others.
-- **Guardia Brothers sites**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
+- **Illegal Operations (gänggömställen)**: Gängplatser att rensa; var och en innehåller ett unikt vapen eller ett utmärkande fordon. En trofé kräver en operation per grupp.
+- **Platser för Kolt &amp; Associates**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, ett gömställe för varor (alla i Port Gellhorn).
+- **Platser för Final Chapter**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
+- **Platser för San4San**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments, fler.
+- **Platser för Guardia Brothers**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
 
-### Game systems
+### Spelsystem
 
-- **Wanted level (stars)**: One to six stars (one more than GTA V). Police react to a witness report, an alarm or a tracker; unreported crimes show only hollow stars.
-- **Switching between Jason and Lucia**: Not free at the start: unlocked in chapter 2 (the mission Coffee Break); afterwards a partner menu lets the player take over the other character, and some missions fix or swap the character automatically.
-- **Garages and properties**: Only garages can be bought. 8 garages are bought in the 'Vice City Real Estate' phone app (unlocked after the chapter 2 mission Daily Driver), 4 more come free with the story, plus secret, reward and edition garages. Houses, apartments and businesses cannot be bought.
-- **Vehicle registration and delivery**: Vehicles are stolen, then registered (taught in chapter 2 by Moses, then at any Pay 'n' Spray) and stored in a garage; registered vehicles are delivered with the Scooter Bros phone app.
-- **Cheats**: 61 cheats (10 player, 11 combat, 21 vehicle spawns, 3 environment, 16 screen filters). Entered as a D-pad sequence on the phone (Up to open the phone, hold L1/LB, press R1/RB, then the sequence); no phone numbers exist. They unlock only after finishing the story, most also need a challenge; using one disables saving, trophies and achievements.
+- **Efterlysningsnivå (stjärnor)**: Ett till sex stjärnor (en mer än i GTA V). Polisen reagerar på en vittnesrapport, ett larm eller en spårare; orapporterade brott visar bara ihåliga stjärnor.
+- **Byte mellan Jason och Lucia**: Inte fritt från början: låses upp i kapitel 2 (uppdraget Coffee Break); därefter låter en partnermeny spelaren ta över den andra karaktären, och vissa uppdrag fastställer eller byter karaktär automatiskt.
+- **Garage och fastigheter**: Bara garage kan köpas. 8 garage köps i telefonappen 'Vice City Real Estate' (låses upp efter uppdraget Daily Driver i kapitel 2), 4 till följer gratis med storyn, plus hemliga garage, belöningsgarage och utgåvegarage. Hus, lägenheter och företag kan inte köpas.
+- **Fordonsregistrering och leverans**: Fordon stjäls, registreras sedan (lärs ut i kapitel 2 av Moses, därefter på valfri Pay 'n' Spray) och förvaras i ett garage; registrerade fordon levereras med telefonappen Scooter Bros.
+- **Fusk**: 61 fusk (10 för spelaren, 11 för strid, 21 fordonsspawns, 3 för miljön, 16 skärmfilter). Matas in som en riktningsknappssekvens på telefonen (upp för att öppna telefonen, håll L1/LB, tryck R1/RB, sedan sekvensen); inga telefonnummer finns. De låses upp först efter att storyn är slutförd, de flesta kräver också en utmaning; att använda ett stänger av sparande, troféer och prestationer.
 
 - <a href="https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/" target="_blank" rel="noopener">KeenGamer, GTA 6 walkthrough (story missions)</a>
 - <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (mission types, optional jobs)</a>
@@ -131,6 +131,3 @@ Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one
 - <a href="https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/" target="_blank" rel="noopener">KeenGamer, GTA 6 all garage locations and prices</a>
 - <a href="https://www.redbull.com/us-en/gta-6-cheat-codes" target="_blank" rel="noopener">Red Bull, GTA 6 cheat codes (published 21 Nov 2026)</a>
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion (MIT): 61 cheats, 91 missions</a>
-
-
-<small>Tekniska beskrivningar är på engelska.</small>

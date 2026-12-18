@@ -4,7 +4,7 @@ parent: "Návody"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/cs/fivem/tutorials/resource.html"
-description: "A resource is a folder with a fxmanifest.lua (see Resource structure). Installing one means: put the folder in the right place, start it after what it…"
+description: "Resource je složka s fxmanifest.lua (viz Struktura resourcu). Instalace znamená: dát složku na správné místo, spustit ji po tom, co potřebuje, a přečíst si…"
 lang: "cs"
 generated: true
 ---
@@ -13,14 +13,14 @@ generated: true
 
 # Instalace zdroje
 
-A resource is a folder with a `fxmanifest.lua` (see [Resource structure](../basics/resource-structure.md)). Installing one means: put the folder in the right place, start it after what it needs, and read the console.
+Resource je složka s `fxmanifest.lua` (viz [Struktura resourcu](../basics/resource-structure.md)). Instalace znamená: dát složku na správné místo, spustit ji po tom, co potřebuje, a přečíst si konzoli.
 
-## 1. Put the folder in place
+## 1. Umístění složky
 
-1. Download the resource. Take a **release** zip when the author publishes one: the source code of the repository may need building (NUI) or be newer than the docs.
-2. Extract it. The folder that contains `fxmanifest.lua` is the resource; its name is the resource name.
-3. Rename the folder if needed: `mything-main` must become `mything` when the README or other resources refer to `mything`.
-4. Move it into `resources/`, optionally inside a category folder in brackets:
+1. Stáhni resource. Pokud autor publikuje **release** zip, vezmi ten: zdrojový kód repozitáře může vyžadovat sestavení (NUI) nebo být novější než dokumentace.
+2. Rozbal ho. Složka obsahující `fxmanifest.lua` je resource; její název je název resourcu.
+3. Podle potřeby složku přejmenuj: `mything-main` se musí stát `mything`, pokud README nebo jiné resourcy odkazují na `mything`.
+4. Přesuň ji do `resources/`, případně do kategorické složky v hranatých závorkách:
 
 ```text
 resources/
@@ -31,20 +31,20 @@ resources/
 ```
 
 {: .warning }
-**Pozor:** Do not nest the folder twice (`resources/mything/mything/fxmanifest.lua`): the server then sees no manifest and the resource does not exist.
+**Pozor:** Nezanořuj složku dvakrát (`resources/mything/mything/fxmanifest.lua`): server pak nevidí žádný manifest a resource neexistuje.
 
-## 2. Read the dependencies
+## 2. Přečti si závislosti
 
-Open `fxmanifest.lua` and the README. Look for:
+Otevři `fxmanifest.lua` a README. Hledej:
 
-- `dependencies { ... }` or `dependency '...'`: resources that must run first (`ox_lib`, `oxmysql`, a framework);
-- `'@ox_lib/init.lua'` or `'@oxmysql/lib/MySQL.lua'` in the script lists: same thing;
-- an `.sql` file to import ([Set up the database](database.md), step 4);
-- items to add to your inventory, a `config.lua` to fill in.
+- `dependencies { ... }` nebo `dependency '...'`: resourcy, které musí běžet první (`ox_lib`, `oxmysql`, framework);
+- `'@ox_lib/init.lua'` nebo `'@oxmysql/lib/MySQL.lua'` v seznamech skriptů: totéž;
+- soubor `.sql` k importu ([Nastavení databáze](database.md), krok 4);
+- předměty k přidání do inventáře, `config.lua` k vyplnění.
 
-## 3. Add it to server.cfg
+## 3. Přidej ho do server.cfg
 
-Add an `ensure` line **after** its dependencies:
+Přidej řádek `ensure` **za** jeho závislosti:
 
 ```cfg
 ensure oxmysql
@@ -53,43 +53,41 @@ ensure es_extended
 ensure mything
 ```
 
-`ensure [standalone]` starts every resource of a category folder, in alphabetical order. Name the resources that depend on each other one by one when order matters.
+`ensure [standalone]` spustí každý resource kategorické složky v abecedním pořadí. Když záleží na pořadí, resourcy, které na sobě závisejí, jmenuj jeden po druhém.
 
-## 4. Start it without a full restart
+## 4. Spuštění bez úplného restartu
 
-In the server console or in txAdmin *Live Console*:
+V konzoli serveru nebo v txAdmin *Live Console*:
 
 ```cfg
 refresh
 ensure mything
 ```
 
-`refresh` makes the server read new or changed manifests; `ensure` starts the resource, or restarts it when it already runs (`restart mything` does the same for a running one, `stop mything` stops it).
+`refresh` donutí server načíst nové nebo změněné manifesty; `ensure` spustí resource, nebo ho restartuje, pokud už běží (`restart mything` dělá totéž pro běžící, `stop mything` ho zastaví).
 
 {: .tip }
-**Tip:** Changing `fxmanifest.lua`, adding files or streamed assets needs `refresh` then a restart of the resource. Players may need to reconnect to see new streamed models.
+**Tip:** Změna `fxmanifest.lua`, přidání souborů nebo streamovaných assetů vyžaduje `refresh` a poté restart resourcu. Hráči se mohou muset znovu připojit, aby viděli nové streamované modely.
 
-## 5. Read the errors
+## 5. Čtení chyb
 
-- **Server console** (or txAdmin): errors of server scripts, SQL errors, missing dependencies.
-- **Client console**: press **F8** in game for errors of client scripts and NUI.
-- Errors name the file and line: `@mything/client/main.lua:42: attempt to index a nil value`.
+- **Konzole serveru** (nebo txAdmin): chyby serverových skriptů, chyby SQL, chybějící závislosti.
+- **Konzole klienta**: ve hře stiskni **F8** pro chyby klientských skriptů a NUI.
+- Chyby uvádějí soubor a řádek: `@mything/client/main.lua:42: attempt to index a nil value`.
 
-## Troubleshooting
+## Řešení potíží
 
-| Console message | Meaning | Fix |
+| Zpráva v konzoli | Význam | Oprava |
 |---|---|---|
-| `Couldn't find resource mything` | No folder with a `fxmanifest.lua` under that name | Check the folder name and nesting, then `refresh`. |
-| `Could not find dependency ox_lib for resource mything` | A dependency is missing or not started | Install it and `ensure` it earlier. |
-| `attempt to index a nil value (global 'ESX')` (or `QBCore`, `lib`) | The framework or ox_lib loaded after the resource, or is not declared in its manifest | Fix the start order; check the resource is made for your framework. |
-| `No such export ... in resource ...` | Wrong resource name or version | Install the version the README asks for. |
-| `Table ... doesn't exist` | The SQL was not imported | Import the resource's `.sql`. |
-| NUI stays blank | NUI files not built or missing from `files` | Use the release zip, not the raw source. |
+| `Couldn't find resource mything` | Žádná složka s `fxmanifest.lua` pod tímto názvem | Zkontroluj název složky a zanoření, pak `refresh`. |
+| `Could not find dependency ox_lib for resource mything` | Závislost chybí nebo není spuštěna | Nainstaluj ji a dej jí `ensure` dříve. |
+| `attempt to index a nil value (global 'ESX')` (nebo `QBCore`, `lib`) | Framework nebo ox_lib se načetl po resourcu, nebo není deklarován v jeho manifestu | Oprav pořadí startu; ověř, že je resource určen pro tvůj framework. |
+| `No such export ... in resource ...` | Špatný název resourcu nebo verze | Nainstaluj verzi, kterou požaduje README. |
+| `Table ... doesn't exist` | SQL nebylo naimportováno | Naimportuj `.sql` resourcu. |
+| NUI zůstává prázdné | Soubory NUI nejsou sestaveny nebo chybí ve `files` | Použij release zip, ne surový zdroj. |
 
-## Next steps
+## Další kroky
 
-- [Add vehicles](vehicles.md), [maps](maps.md) or [clothing](clothing.md).
-
-<small>Technické popisy jsou v angličtině.</small>
+- [Přidej vozidla](vehicles.md), [mapy](maps.md) nebo [oblečení](clothing.md).
 
 <small>Zdroje: [Cfx: introduction to resources](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/), [Cfx: resource manifest](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: server commands](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: finding resources](https://docs.fivem.net/docs/server-manual/finding-resources/). Navštíveno 2026-12-13.</small>

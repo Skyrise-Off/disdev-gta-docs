@@ -1,10 +1,10 @@
 ---
-title: "News helicopter"
+title: "Nieuwshelikopter"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/news-helicopter.html"
-description: "A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park."
+description: "Een screenshot toont een nieuwshelikopter die over een beboste bergrug van Mount Kalaga National Park vliegt."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"
@@ -12,9 +12,9 @@ nav_url: "/nl/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# News helicopter
+# Nieuwshelikopter
 
-A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park.
+Een screenshot toont een nieuwshelikopter die over een beboste bergrug van Mount Kalaga National Park vliegt.
 
 <dl class="dd-facts">
 <div><dt>Soort bron</dt><dd><span class="vval">screenshot</span></dd></div>
@@ -27,5 +27,3 @@ A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/kalaga" target="_blank" rel="noopener">Rockstar: Mount Kalaga</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

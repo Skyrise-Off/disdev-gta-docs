@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del II</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Daisy Lee, Terminal, Plaice Place, Port of Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Mission Time**: Under 08:30 in total.
-- **No Boarding**: Submersible taken without setting foot on the boat.
+- **Mission Time**: Under 08:30 i alt.
+- **No Boarding**: Ubåden taget uden at sætte fod på båden.
 
 
 <small>Kilder: GTA Wiki ([Minisub](https://gta.fandom.com/wiki/Minisub)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

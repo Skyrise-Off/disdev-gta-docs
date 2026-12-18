@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/companies/pharma.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:BettaPharmaceuticals-GTAIV-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Medicine</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Medicin</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,9 +37,7 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 ## Produkter
 
-- Pharmaceuticals
+- Läkemedel
 
 
 <small>Källor: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

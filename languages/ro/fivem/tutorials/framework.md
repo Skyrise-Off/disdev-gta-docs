@@ -4,7 +4,7 @@ parent: "Tutoriale"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/ro/fivem/tutorials/framework.html"
-description: "A framework gives your server characters, jobs, money and items. Pick one per server: ESX Legacy, QBCore or Qbox (compared in Framework comparison). The…"
+description: "Un framework dă serverului tău personaje, joburi, bani și obiecte. Alege unul pe server: ESX Legacy, QBCore sau Qbox (comparate în Comparația…"
 lang: "ro"
 generated: true
 ---
@@ -13,32 +13,32 @@ generated: true
 
 # Instalarea unui framework
 
-A framework gives your server characters, jobs, money and items. Pick **one** per server: [ESX Legacy](../frameworks/esx.md), [QBCore](../frameworks/qbcore.md) or [Qbox](../frameworks/qbox.md) (compared in [Framework comparison](../frameworks/comparison.md)). The quickest and safest way is a txAdmin recipe.
+Un framework dă serverului tău personaje, joburi, bani și obiecte. Alege **unul** pe server: [ESX Legacy](../frameworks/esx.md), [QBCore](../frameworks/qbcore.md) sau [Qbox](../frameworks/qbox.md) (comparate în [Comparația framework-urilor](../frameworks/comparison.md)). Cea mai rapidă și mai sigură cale este o rețetă txAdmin.
 
-## Before you start
+## Înainte să începi
 
-- A server with txAdmin ([Windows](install-windows.md) or [Linux](install-linux.md)).
-- A MariaDB database and user ([Set up the database](database.md)).
-- Your license key from the [Cfx Portal](https://portal.cfx.re/).
+- Un server cu txAdmin ([Windows](install-windows.md) sau [Linux](install-linux.md)).
+- O bază de date MariaDB și un utilizator ([Configurează baza de date](database.md)).
+- Cheia ta de licență de pe [Cfx Portal](https://portal.cfx.re/).
 
-## 1. With a txAdmin recipe (recommended)
+## 1. Cu o rețetă txAdmin (recomandat)
 
-1. Start a new server profile in txAdmin (first start, or *Settings* → *Master Actions* → reset, on a fresh install).
-2. Choose **Popular Recipes** and the framework: *ESX Legacy*, *QBCore Framework* or *QBox Framework*.
-3. Keep the suggested data folder and open the **Recipe Deployer**.
-4. Paste the license key. Open the database options: host `localhost`, port `3306`, your database user, password and database name.
-5. Click **Run Recipe**. The recipe downloads the resources, imports the SQL and writes `server.cfg`.
-6. Read the generated `server.cfg`, keep a copy, then **Save & Run Server**.
-7. On QBCore, let the first start finish: it installs Node packages (yarn) once.
+1. Pornește un profil de server nou în txAdmin (prima pornire sau *Settings* → *Master Actions* → reset, pe o instalare nouă).
+2. Alege **Popular Recipes** și framework-ul: *ESX Legacy*, *QBCore Framework* sau *QBox Framework*.
+3. Păstrează folderul de date sugerat și deschide **Recipe Deployer**.
+4. Lipește cheia de licență. Deschide opțiunile bazei de date: host `localhost`, port `3306`, utilizatorul, parola și numele bazei tale de date.
+5. Apasă **Run Recipe**. Rețeta descarcă resursele, importă SQL-ul și scrie `server.cfg`.
+6. Citește `server.cfg` generat, păstrează o copie, apoi **Save & Run Server**.
+7. Pe QBCore, lasă prima pornire să se termine: instalează o singură dată pachete Node (yarn).
 
 {: .tip }
-**Sfat:** A recipe gives a coherent set of versions that start in the right order. Rebuilding the same thing by hand is the main source of "it does not start" questions.
+**Sfat:** O rețetă dă un set coerent de versiuni care pornesc în ordinea corectă. Reconstruirea aceluiași lucru de mână este sursa principală a întrebărilor „nu pornește".
 
-## 2. By hand
+## 2. De mână
 
-Download the latest releases from GitHub (not the green *Code* button when a release exists), put them in `resources/`, import the SQL files, then start them in this order.
+Descarcă ultimele release-uri de pe GitHub (nu butonul verde *Code* când există un release), pune-le în `resources/`, importă fișierele SQL, apoi pornește-le în această ordine.
 
-**ESX Legacy** (import `es_extended.sql`, then the SQL of each addon):
+**ESX Legacy** (importă `es_extended.sql`, apoi SQL-ul fiecărui addon):
 
 ```cfg
 ensure oxmysql
@@ -48,7 +48,7 @@ ensure ox_inventory
 # then the [esx_addons] folder and your other resources
 ```
 
-**QBCore** (import `qbcore.sql`):
+**QBCore** (importă `qbcore.sql`):
 
 ```cfg
 ensure oxmysql
@@ -56,7 +56,7 @@ ensure qb-core
 ensure [qb]
 ```
 
-**Qbox** (OneSync and recent ox_lib and ox_inventory are required):
+**Qbox** (sunt necesare OneSync și ox_lib și ox_inventory recente):
 
 ```cfg
 setr inventory:framework "qbx"
@@ -68,39 +68,37 @@ ensure [qbx]
 ```
 
 {: .warning }
-**Atenție:** The framework must start before every resource that uses it, and oxmysql before the framework. A resource started too early fails with errors such as `attempt to index a nil value (global 'ESX')`.
+**Atenție:** Framework-ul trebuie să pornească înaintea oricărei resurse care îl folosește, iar oxmysql înaintea framework-ului. O resursă pornită prea devreme eșuează cu erori precum `attempt to index a nil value (global 'ESX')`.
 
-## 3. The ox resources
+## 3. Resursele ox
 
-Most modern scripts rely on the Overextended resources, whatever the framework (details in [Resources](../resources.md) and [Libraries](../libraries.md)):
+Majoritatea scripturilor moderne se bazează pe resursele Overextended, indiferent de framework (detalii în [Resurse](../resources.md) și [Biblioteci](../libraries.md)):
 
-| Resource | What it does | Note |
+| Resursă | Ce face | Notă |
 |---|---|---|
-| `ox_lib` | Shared UI and utility library (menus, notifications, callbacks, zones) | Load it in a manifest with `shared_script '@ox_lib/init.lua'` |
-| `oxmysql` | Database access | Starts first, needs `mysql_connection_string` |
-| `ox_inventory` | Slot inventory, items, shops, stashes | Items in `ox_inventory/data/items.lua`; starts right after the framework |
-| `ox_target` | "Third eye" interaction targeting | Starts before the scripts that add targets |
+| `ox_lib` | Bibliotecă comună de UI și utilitare (meniuri, notificări, callback-uri, zone) | Încarc-o într-un manifest cu `shared_script '@ox_lib/init.lua'` |
+| `oxmysql` | Acces la baza de date | Pornește primul, are nevoie de `mysql_connection_string` |
+| `ox_inventory` | Inventar cu sloturi, obiecte, magazine, stash-uri | Obiectele în `ox_inventory/data/items.lua`; pornește imediat după framework |
+| `ox_target` | Țintire de interacțiune „third eye" | Pornește înaintea scripturilor care adaugă ținte |
 
-## 4. Check
+## 4. Verifică
 
-1. Watch the console during start: every resource line should end without red errors.
-2. Connect, create a character, open the inventory.
-3. Give yourself admin rights with ACE (see [Basic security](security.md)).
+1. Urmărește consola în timpul pornirii: fiecare linie de resursă trebuie să se termine fără erori roșii.
+2. Conectează-te, creează un personaj, deschide inventarul.
+3. Dă-ți drepturi de admin cu ACE (vezi [Securitate de bază](security.md)).
 
-## Troubleshooting
+## Depanare
 
-| Problem | Fix |
+| Problemă | Remediu |
 |---|---|
-| Recipe fails while downloading | GitHub rate limit or network issue: run it again a bit later. |
-| `Table 'fivem.users' doesn't exist` (ESX) or `players` (QBCore) | The framework SQL was not imported into the right database. |
-| Qbox refuses to start | OneSync off, `inventory:framework` not set, or ox_lib/ox_inventory too old. |
-| Inventory is empty or items missing | ox_inventory started before the framework, or the item is not defined in `items.lua`. |
-| Black screen on character creation | A skin or multicharacter resource of another framework is mixed in: use the recipe's set. |
+| Rețeta eșuează la descărcare | Limită de rată GitHub sau problemă de rețea: rulează-o din nou puțin mai târziu. |
+| `Table 'fivem.users' doesn't exist` (ESX) sau `players` (QBCore) | SQL-ul framework-ului nu a fost importat în baza de date corectă. |
+| Qbox refuză să pornească | OneSync oprit, `inventory:framework` nesetat sau ox_lib/ox_inventory prea vechi. |
+| Inventarul este gol sau lipsesc obiecte | ox_inventory a pornit înaintea framework-ului sau obiectul nu este definit în `items.lua`. |
+| Ecran negru la crearea personajului | O resursă de skin sau multicharacter a altui framework este amestecată: folosește setul rețetei. |
 
-## Next steps
+## Pașii următori
 
-- [Install a resource](resource.md).
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- [Instalează o resursă](resource.md).
 
 <small>Surse: [Cfx: frameworks](https://docs.fivem.net/docs/server-manual/frameworks/), [ESX: installation](https://documentation.esx-framework.org/legacy/installation), [QBCore: Windows installation](https://qbcore.org/docs/guides/windows-installation), [Qbox: installation](https://docs.qbox.re/installation), [Overextended documentation (ox_lib, ox_inventory, ox_target)](https://overextended.dev/). Consultat la 2026-12-13.</small>

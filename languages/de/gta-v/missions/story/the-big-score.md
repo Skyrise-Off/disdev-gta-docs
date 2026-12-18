@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Los Santos, Teil III</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Subtle, Vanilla Unicorn, Strawberry, De Santa Residence, Obvious, Vanilla Unicorn, Arcadius Business Center, McKenzie Field Hangar</span></dd></div>
@@ -37,15 +37,13 @@ Diese Mission ist ein Überfall: [The Big Score](../../heists/the-big-score.md).
 
 ## Goldmedaillen-Ziele
 
-- **Headshots**: 20 headshot kills.
-- **Signal Man**: Fewer than 10 traffic light switches.
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 20 headshot kills.
-- **Time**: Under 16:00 in total.
-- **Cha-Ching**: Gold dropped on the train in under 30 s.
-- **Accuracy**: Shooting accuracy: 60% or better.
+- **Headshots**: 20 Kopfschuss-Kills.
+- **Signal Man**: Weniger als 10 Ampelschaltungen.
+- **Accuracy**: Trefferquote: 60 % oder besser.
+- **Headshots**: 20 Kopfschuss-Kills.
+- **Time**: Insgesamt unter 16:00.
+- **Cha-Ching**: Gold in unter 30 s auf dem Zug abgeworfen.
+- **Accuracy**: Trefferquote: 60 % oder besser.
 
 
 <small>Quellen: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

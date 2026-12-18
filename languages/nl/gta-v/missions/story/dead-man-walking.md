@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel II</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Federal Investigation Bureau / Dave Norton</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Galileo Observatory, Vinewood Hills, Los Santos County Coroner Office, Strawberry, Murrieta Oil Field, El Burro Heights</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Headshots**: 14 headshot kills.
-- **Time**: Under 09:30 in total.
-- **Focused Killer**: 4 kills with Michael's special ability on.
-- **Unmarked**: Lose little health and armour.
+- **Accuracy**: Schietnauwkeurigheid: 70% of beter.
+- **Headshots**: 14 kills met een headshot.
+- **Time**: In totaal onder 09:30.
+- **Focused Killer**: 4 kills met Michaels speciale vaardigheid aan.
+- **Unmarked**: Verlies weinig gezondheid en kogelvrij vest.
 
 
 <small>Bronnen: GTA Wiki ([Dead Man Walking](https://gta.fandom.com/wiki/Dead_Man_Walking)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

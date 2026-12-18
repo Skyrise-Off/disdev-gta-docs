@@ -4,7 +4,7 @@ parent: "Fejlesztői útmutató"
 grand_parent: "Helyszínek"
 nav_order: 4
 permalink: "/hu/gta-v/places/guide/recipes.html"
-description: "Four short, tested-pattern recipes: load a property with a style, switch the style for everyone from the server, detect \"player is inside\" without a…"
+description: "Öt rövid, kipróbált mintájú recept: ingatlan betöltése stílussal, a stílus váltása mindenkinek a szerverről, a „a játékos bent van” felismerése…"
 lang: "hu"
 generated: true
 ---
@@ -13,11 +13,11 @@ generated: true
 
 # Receptek
 
-Four short, tested-pattern recipes: load a property with a style, switch the style for everyone from the server, detect "player is inside" without a per-frame loop, teleport in safely, and draw an organisation or club name on its sign. The snippets are trimmed versions of what DisDev IPL does; they assume the helpers `setActive` from page 3.
+Öt rövid, kipróbált mintájú recept: ingatlan betöltése stílussal, a stílus váltása mindenkinek a szerverről, a „a játékos bent van” felismerése képkockánkénti ciklus nélkül, biztonságos teleportálás, valamint szervezet- vagy klubnév kirajzolása a feliratra. A kódrészletek a DisDev IPL által csináltak lerövidített változatai; feltételezik a 3. oldal `setActive` segédfüggvényét.
 
-## 1. Load a property with a style (client)
+## 1. Ingatlan betöltése stílussal (kliens)
 
-Example: the Arcadius CEO office. Each style is one IPL (names from DisDev IPL's `data/mpexecutive.json`).
+Példa: az Arcadius CEO iroda. Minden stílus egy IPL (a nevek a DisDev IPL `data/mpexecutive.json` fájljából).
 
 ```lua
 local OFFICE = {
@@ -45,23 +45,23 @@ local function decorate(interior, withCash)
 end
 ```
 
-Build check first: this office needs build 1604 or higher (`minBuild` in the catalogue).
+Előbb a build ellenőrzése: ehhez az irodához 1604-es vagy magasabb build kell (`minBuild` a katalógusban).
 
-## 2. Switch the style at runtime, for everyone
+## 2. A stílus váltása futásidőben, mindenkinek
 
-You want the **server** to decide (an admin command, a purchase, a job event) and **every** client, including late joiners, to show it.
+Azt akarod, hogy a **szerver** döntsön (admin parancs, vásárlás, job esemény), és **minden** kliens, a későn csatlakozók is, ezt mutassa.
 
-### State bag or event?
+### State bag vagy esemény?
 
-| | State bag (`GlobalState`) | Network event |
+| | State bag (`GlobalState`) | Hálózati esemény |
 |---|---|---|
-| Late joiners | Read the current value (DisDev IPL reads it once at client start) | Miss it unless you resend on join |
-| Several changes in a tick | You choose when to write (DisDev IPL groups writes, see below) | One event each |
-| `sv_stateBagStrictMode true` | Only the server writes: this is what you want | Not affected |
+| Későn csatlakozók | Kiolvassák az aktuális értéket (a DisDev IPL egyszer olvassa a kliens indulásakor) | Lemaradnak róla, hacsak nem küldöd újra csatlakozáskor |
+| Több változás egy tickben | Te választod meg, mikor írsz (a DisDev IPL csoportosítja az írásokat, lásd alább) | Mindegyikhez egy esemény |
+| `sv_stateBagStrictMode true` | Csak a szerver ír: ez az, amit akarsz | Nem érinti |
 
-For a **shared, persistent world state** a state bag is the better fit. Use an event for one-shot effects. Sources: [docs.fivem.net/docs/scripting-manual/networking/state-bags/](https://docs.fivem.net/docs/scripting-manual/networking/state-bags/) (global state is "server-set, client-read"; with `sv_stateBagStrictMode` only the server can modify a state bag).
+Egy **megosztott, tartós világállapotra** a state bag illik jobban. Esemény egyszeri hatásokra való. Források: [docs.fivem.net/docs/scripting-manual/networking/state-bags/](https://docs.fivem.net/docs/scripting-manual/networking/state-bags/) (a global state „server-set, client-read”; `sv_stateBagStrictMode` esetén csak a szerver módosíthat egy state bagot).
 
-### Server
+### Szerver
 
 ```lua
 -- server: the only writer. Validate everything, a client never sends this value.
@@ -75,7 +75,7 @@ local function setOfficeStyle(style, cash)
 end
 ```
 
-### Client
+### Kliens
 
 ```lua
 -- apply the value when it changes AND once at start (read the current value; do not wait for a change)
@@ -91,21 +91,21 @@ AddStateBagChangeHandler('myres:office', 'global', function(_, _, value) apply(v
 CreateThread(function() apply(GlobalState['myres:office']) end)
 ```
 
-Details worth copying from DisDev IPL:
+A DisDev IPL-ből érdemes átvenni:
 
-- **The handler receives the new `value` as an argument.** "The old value is still stored in the state bag at the time this callback executes" ([`AddStateBagChangeHandler`](https://docs.fivem.net/natives/?_0x5BA35AAF)): do not read `GlobalState[...]` inside the handler.
-- **Read the current value once at start** (`GlobalState['...']`), then follow changes (`client/main.lua`).
-- **Coalesce changes.** DisDev IPL writes the bag at most once every 250 ms and the client requests one sync per tick, however many things changed (`server/state.lua`: `PUBLISH_MS = 250`; `client/main.lua`: `requestSync`).
-- **Validate on both sides.** The client checks every id and choice against its own catalogue so a forged or mismatched bag cannot break it (`client/apply.lua`, `validLayers`).
-- **Persist on the server** if the choice must survive a restart: DisDev IPL uses the resource key-value store, one key per changed interior (`server/persist.lua`; [`SetResourceKvp`](https://docs.fivem.net/natives/?_0x21C7A35B), `GetResourceKvpString.md`).
-- **Per-player view** (a visitor sees the owner's decor): write `Player(src).state:set('myres:view', value, true)` from the server and listen with the bag filter `('player:%d'):format(GetPlayerServerId(PlayerId()))` (`client/main.lua`).
-- **Do not trust a client request to change the style.** If a player can trigger it (a menu), validate, rate-limit and check ownership on the server before writing the bag.
+- **A handler az új `value`-t argumentumként kapja.** „The old value is still stored in the state bag at the time this callback executes” ([`AddStateBagChangeHandler`](https://docs.fivem.net/natives/?_0x5BA35AAF)): ne olvasd a `GlobalState[...]`-t a handleren belül.
+- **Az aktuális értéket egyszer olvasd ki induláskor** (`GlobalState['...']`), aztán kövesd a változásokat (`client/main.lua`).
+- **Vonj össze változásokat.** A DisDev IPL legfeljebb 250 ms-onként ír a bagbe, a kliens pedig tickenként egy szinkront kér, akárhány dolog változott (`server/state.lua`: `PUBLISH_MS = 250`; `client/main.lua`: `requestSync`).
+- **Mindkét oldalon validálj.** A kliens minden id-t és választást a saját katalógusa ellen ellenőriz, hogy egy hamisított vagy eltérő bag ne törhesse el (`client/apply.lua`, `validLayers`).
+- **Tartósítsd a szerveren**, ha a választásnak túl kell élnie egy újraindítást: a DisDev IPL a resource kulcs-érték tárát használja, változott interiorokonként egy kulccsal (`server/persist.lua`; [`SetResourceKvp`](https://docs.fivem.net/natives/?_0x21C7A35B), `GetResourceKvpString.md`).
+- **Játékosonkénti nézet** (egy látogató a tulajdonos dekorját látja): a szerverről írd a `Player(src).state:set('myres:view', value, true)` hívást, és a `('player:%d'):format(GetPlayerServerId(PlayerId()))` bag-szűrővel figyelj (`client/main.lua`).
+- **Ne bízz egy kliens stílusváltási kérésében.** Ha egy játékos kiválthatja (menü), a bag írása előtt a szerveren validálj, korlátozd a gyakoriságot, és ellenőrizd a tulajdonjogot.
 
-## 3. Detect "the player is inside" cheaply
+## 3. A „a játékos bent van” olcsó felismerése
 
-You do not need a `Wait(0)` loop, and you rarely need a fast loop at all.
+Nincs szükséged `Wait(0)` ciklusra, és gyors ciklusra is ritkán van szükség.
 
-**Option A: poll on a slow tick**, comparing the handle you care about:
+**A opció: lekérdezés lassú tickben**, a számodra fontos handle összehasonlításával:
 
 ```lua
 -- 500 ms is enough to know "inside / outside"; what you do at 60 fps is a separate decision
@@ -122,11 +122,11 @@ CreateThread(function()
 end)
 ```
 
-This is the pattern of the loader most servers run (`lib/observers/interiorIdObserver.lua`, 500 ms) and of DisDev IPL's `Apply.whileInside` (check every 500 ms, draw per frame only while inside).
+Ez a legtöbb szerver által futtatott loader mintája (`lib/observers/interiorIdObserver.lua`, 500 ms), valamint a DisDev IPL `Apply.whileInside` függvényéé (500 ms-onként ellenőriz, frame-enként csak bent rajzol).
 
-**Option B: gate by distance first** (best when you have many interiors). DisDev IPL puts every interior in a 256 m grid, sleeps 1500 ms when no interior is within the 9 cells around the player, and wakes to 250 ms only while an interior near the player is still loading (`client/watcher.lua`). At rest the cost is one position read and nine cell lookups every 1.5 s.
+**B opció: előbb távolság szerinti szűrés** (a legjobb, ha sok interiorod van). A DisDev IPL minden interiort egy 256 m-es rácsba tesz, 1500 ms-ot alszik, ha a játékos körüli 9 cellában nincs interior, és csak akkor ébred 250 ms-ra, amíg a játékos közelében lévő interior még töltődik (`client/watcher.lua`). Nyugalmi állapotban a költség egy pozícióolvasás és kilenc cellakeresés 1,5 másodpercenként.
 
-**If you need per-frame work inside** (drawing, culling), run it only while inside and let the thread sleep outside:
+**Ha frame-enkénti munka kell bent** (rajzolás, culling), csak bent futtasd, és kint hagyd aludni a szálat:
 
 ```lua
 local function whileInside(interior, state, frame)
@@ -142,11 +142,11 @@ local function whileInside(interior, state, frame)
 end
 ```
 
-Create that thread when the player gets near, set `state.stop = true` when he leaves.
+Ezt a szálat akkor hozd létre, amikor a játékos közel ér, és állítsd `state.stop = true`-ra, amikor távozik.
 
-## 4. Teleport into an interior safely
+## 4. Biztonságos teleportálás egy interiorba
 
-Teleporting into a not-yet-streamed interior drops the player through the floor or into a void. What DisDev IPL's debug teleport does (`client/debug.lua`, `Debug.teleport`):
+Egy még nem streamelt interiorba teleportálva a játékos átesik a padlón vagy egy ürességbe kerül. Amit a DisDev IPL debug teleportja csinál (`client/debug.lua`, `Debug.teleport`):
 
 ```lua
 local function teleportIn(p)               -- p = vector4 (x, y, z, heading)
@@ -168,32 +168,32 @@ local function teleportIn(p)               -- p = vector4 (x, y, z, heading)
 end
 ```
 
-Natives: `RequestCollisionAtCoord` (`STREAMING/RequestCollisionAtCoord.md`), `SetEntityCoordsNoOffset` (`ENTITY/SetEntityCoordsNoOffset.md`), `HasCollisionLoadedAroundEntity` (`ENTITY/HasCollisionLoadedAroundEntity.md`), `DoScreenFadeOut` / `DoScreenFadeIn` / `IsScreenFadedOut` (`CAM/`).
+Native-ok: `RequestCollisionAtCoord` (`STREAMING/RequestCollisionAtCoord.md`), `SetEntityCoordsNoOffset` (`ENTITY/SetEntityCoordsNoOffset.md`), `HasCollisionLoadedAroundEntity` (`ENTITY/HasCollisionLoadedAroundEntity.md`), `DoScreenFadeOut` / `DoScreenFadeIn` / `IsScreenFadedOut` (`CAM/`).
 
-Rules that make it robust:
+Szabályok, amelyek robusztussá teszik:
 
-- **Request the IPL before the teleport**, so the interior has a chance to stream (recipe 1).
-- **Every wait has a timeout** (1 s for the fade, 5 s for collision). A teleport that waits forever hangs the player.
-- **Keep asking for collision** while you wait (the `RequestCollisionAtCoord` call inside the loop).
-- Fade out and in: it hides the pop-in and the interior "settling".
-- For an interior with entity sets, apply them **after** arrival, once `IsInteriorReady(interior)` (page 3), not before.
+- **Az IPL-t a teleport előtt kérd**, hogy az interiornak legyen esélye streamelődni (1. recept).
+- **Minden várakozásnak van időkorlátja** (1 mp a elhalványításra, 5 mp az ütközésre). Az örökké váró teleport lefagyasztja a játékost.
+- **Várakozás közben folyamatosan kérj ütközést** (a `RequestCollisionAtCoord` hívás a cikluson belül).
+- Elhalványítás és visszahalványítás: elrejti a megjelenő elemeket és az interior „beállását”.
+- Entity setekkel rendelkező interiornál **érkezés után** alkalmazd őket, amint az `IsInteriorReady(interior)` igaz (3. oldal), ne előtte.
 
-> **Not verified yet:** `PinInteriorInMemory` / `UnpinInterior` ([`PinInteriorInMemory`](https://docs.fivem.net/natives/?_0x2CA429C029CCF247), `UnpinInterior.md`) are listed in DisDev IPL's research as useful to hold an interior in memory before applying sets away from the player (DisDev IPL research notes, §5), but neither the docs nor our code show exact behavior. Not used in DisDev IPL today.
+> **Még nem ellenőrzött:** a `PinInteriorInMemory` / `UnpinInterior` ([`PinInteriorInMemory`](https://docs.fivem.net/natives/?_0x2CA429C029CCF247), `UnpinInterior.md`) a DisDev IPL kutatásában hasznosként szerepel egy interior memóriában tartására, mielőtt a játékostól távol alkalmazol seteket (DisDev IPL kutatási jegyzetek, §5), de sem a dokumentáció, sem a kódunk nem mutatja a pontos viselkedést. A DisDev IPL ma nem használja.
 
-## 5. Organisation and club names on signs (render targets, scaleform)
+## 5. Szervezet- és klubnevek a feliratokon (render targetek, scaleform)
 
-The CEO offices show the organisation name on a wall screen; the biker clubhouses show the club name on a blackboard. The names are **not** entity sets: the game draws a scaleform movie onto a **named render target** that is linked to a prop model. DisDev IPL does it the way the game scripts do (`client/signage.lua`, header: "am_mp_property_int").
+A CEO irodák a szervezet nevét egy falképernyőn mutatják; a motoros klubházak a klub nevét egy táblán. A nevek **nem** entity setek: a játék egy scaleform filmet rajzol egy **elnevezett render targetre**, amely egy prop modellhez van kötve. A DisDev IPL úgy csinálja, ahogy a játékscriptek (`client/signage.lua`, fejléc: „am_mp_property_int”).
 
-Definitions checked against the game (`shared/catalogue.lua`):
+A játékkal ellenőrzött definíciók (`shared/catalogue.lua`):
 
-| Sign | Render target | Model | Scaleform movie | Method and params |
+| Felirat | Render target | Modell | Scaleform film | Metódus és paraméterek |
 |---|---|---|---|---|
-| CEO office | `prop_ex_office_text` | `ex_prop_ex_office_text` | `ORGANISATION_NAME` | `SET_ORGANISATION_NAME(text, style, 0, 0)`; large render target; draw rect `{0.196, 0.245, 0.46, 0.66}`, gfx align `73, 73` |
-| Biker clubhouse | `clubname_blackboard_01a` | `bkr_prop_clubhouse_blackboard_01a` | `CLUBHOUSE_NAME` | `SET_CLUBHOUSE_NAME(text, 0, 0)`; large render target; draw rect `{0.0975, 0.105, 0.235, 0.35}` |
+| CEO iroda | `prop_ex_office_text` | `ex_prop_ex_office_text` | `ORGANISATION_NAME` | `SET_ORGANISATION_NAME(text, style, 0, 0)`; nagy render target; rajzolási téglalap `{0.196, 0.245, 0.46, 0.66}`, gfx align `73, 73` |
+| Motoros klubház | `clubname_blackboard_01a` | `bkr_prop_clubhouse_blackboard_01a` | `CLUBHOUSE_NAME` | `SET_CLUBHOUSE_NAME(text, 0, 0)`; nagy render target; rajzolási téglalap `{0.0975, 0.105, 0.235, 0.35}` |
 
-The `style` argument of the office sign is an integer per office style: `rich 0, cool 1, contrast 2, warm 3, classical 4, vintage 5, ice 6, conservative 7, polished 8`.
+Az irodafelirat `style` argumentuma irodastílusonként egy egész szám: `rich 0, cool 1, contrast 2, warm 3, classical 4, vintage 5, ice 6, conservative 7, polished 8`.
 
-The sequence, once, when the player gets near an interior that has a sign text:
+A sorrend, egyszer, amikor a játékos olyan interior közelébe ér, amelynek van felirat-szövege:
 
 ```lua
 RegisterNamedRendertarget('prop_ex_office_text', false)           -- only if not already registered
@@ -212,7 +212,7 @@ EndScaleformMovieMethod()
 SetScaleformMovieToUseLargeRt(movie, true)
 ```
 
-And **every frame, only while the player is inside** (use `whileInside` from recipe 3):
+És **minden frame-ben, csak amíg a játékos bent van** (használd a 3. recept `whileInside` függvényét):
 
 ```lua
 SetTextRenderId(renderId)
@@ -224,37 +224,35 @@ SetTextRenderId(GetDefaultScriptRendertargetRenderId())           -- always give
 ResetScriptGfxAlign()                                             -- office only
 ```
 
-On leaving: `SetScaleformMovieAsNoLongerNeeded(movie)` and `ReleaseNamedRendertarget('prop_ex_office_text')` if you registered it.
+Távozáskor: `SetScaleformMovieAsNoLongerNeeded(movie)` és `ReleaseNamedRendertarget('prop_ex_office_text')`, ha te regisztráltad.
 
-What DisDev IPL learned the hard way:
+Amit a DisDev IPL a nehezebb úton tanult meg:
 
-- **A render target name exists once in the whole game.** Two offices share `prop_ex_office_text`. Reserve it with a **use counter**, release it only when the last user stops, and do it **immediately** on stop, never from a thread that wakes later: otherwise the next sign (teleport from one office to another) draws on a target that was just released (`client/signage.lua`, `Signage.claim` / `unclaim`; also recorded in the studio lessons, 13/12/2026).
-- **Check before registering**: `IsNamedRendertargetRegistered`, `IsNamedRendertargetLinked`; only release what you registered (`owned`).
-- **Load the movie once, draw per frame only inside.** DisDev IPL loads when the player is within the interior's radius and draws only when `GetInteriorFromEntity` says he is inside (checked every 500 ms). Nothing runs when no sign text is set.
-- **Timeout the scaleform load** (5 s) and log once if it fails.
-- **Sign text is plain text.** DisDev IPL refuses `~`, `<` and `>` (game formatting codes) so a player-chosen name cannot inject formatting (README).
-- **Another loader's version** of the office sign loops with `Wait(0)` as long as the player is in the place (DisDev IPL research notes, §2.6 item 6). Avoid it.
+- **Egy render target neve a teljes játékban egyszer létezik.** Két iroda osztozik a `prop_ex_office_text`-en. Foglald le **használatszámlálóval**, csak akkor engedd el, amikor az utolsó használó is leáll, és **azonnal** állj le, soha ne egy később ébredő szálból: különben a következő felirat (teleport egyik irodából a másikba) egy éppen elengedett targetre rajzol (`client/signage.lua`, `Signage.claim` / `unclaim`; a stúdió tanulságai között is rögzítve, 2026. 12. 13.).
+- **Regisztrálás előtt ellenőrizz**: `IsNamedRendertargetRegistered`, `IsNamedRendertargetLinked`; csak azt engedd el, amit te regisztráltál (`owned`).
+- **A filmet egyszer töltsd be, frame-enként csak bent rajzolj.** A DisDev IPL akkor tölt, amikor a játékos az interior sugarán belül van, és csak akkor rajzol, ha a `GetInteriorFromEntity` szerint bent van (500 ms-onként ellenőrizve). Semmi sem fut, ha nincs beállítva felirat-szöveg.
+- **A scaleform betöltésnek legyen időkorlátja** (5 mp), és hiba esetén egyszer naplózz.
+- **A felirat szövege egyszerű szöveg.** A DisDev IPL elutasítja a `~`, `<` és `>` karaktereket (játékbeli formázókódok), így egy játékos által választott név nem injektálhat formázást (README).
+- **Egy másik loader változata** az irodafeliratból `Wait(0)`-val ciklizál, amíg a játékos a helyen van (DisDev IPL kutatási jegyzetek, §2.6 6. pont). Kerüld.
 
-Natives used, all in natives: `HUD/RegisterNamedRendertarget`, `LinkNamedRendertarget`, `IsNamedRendertargetRegistered`, `IsNamedRendertargetLinked`, `GetNamedRendertargetRenderId`, `ReleaseNamedRendertarget`, `SetTextRenderId`, `GetDefaultScriptRendertargetRenderId`; `GRAPHICS/RequestScaleformMovie`, `HasScaleformMovieLoaded`, `BeginScaleformMovieMethod`, `ScaleformMovieMethodAddParamLiteralString`, `ScaleformMovieMethodAddParamInt`, `EndScaleformMovieMethod`, `SetScaleformMovieToUseLargeRt`, `DrawScaleformMovie`, `SetScriptGfxDrawOrder`, `SetScriptGfxDrawBehindPausemenu`, `SetScriptGfxAlign`, `ResetScriptGfxAlign`, `SetScaleformMovieAsNoLongerNeeded`.
+Használt native-ok, mind a native-ok között: `HUD/RegisterNamedRendertarget`, `LinkNamedRendertarget`, `IsNamedRendertargetRegistered`, `IsNamedRendertargetLinked`, `GetNamedRendertargetRenderId`, `ReleaseNamedRendertarget`, `SetTextRenderId`, `GetDefaultScriptRendertargetRenderId`; `GRAPHICS/RequestScaleformMovie`, `HasScaleformMovieLoaded`, `BeginScaleformMovieMethod`, `ScaleformMovieMethodAddParamLiteralString`, `ScaleformMovieMethodAddParamInt`, `EndScaleformMovieMethod`, `SetScaleformMovieToUseLargeRt`, `DrawScaleformMovie`, `SetScriptGfxDrawOrder`, `SetScriptGfxDrawBehindPausemenu`, `SetScriptGfxAlign`, `ResetScriptGfxAlign`, `SetScaleformMovieAsNoLongerNeeded`.
 
-> **Not verified yet:** the meaning of the last two integer parameters of `SET_ORGANISATION_NAME` and of the last parameter of `DrawScaleformMovie` is not documented in our sources (DisDev IPL passes `0, 0` and `0`, as the game does). The nightclub names are entity sets, not a sign (DisDev IPL research notes, §8).
+> **Még nem ellenőrzött:** a `SET_ORGANISATION_NAME` utolsó két egész paraméterének és a `DrawScaleformMovie` utolsó paraméterének jelentése nincs dokumentálva forrásainkban (a DisDev IPL `0, 0`-t és `0`-t ad át, ahogy a játék). Az éjszakai klubok nevei entity setek, nem felirat (DisDev IPL kutatási jegyzetek, §8).
 
-## Common mistakes
+## Gyakori hibák
 
-- **Writing the state bag from the client**, or from a net event without checking who asked.
-- **Reading `GlobalState[key]` inside the change handler** (it still holds the old value).
-- **Forgetting the initial read**: a client that starts after the value was set shows the default style.
-- **A permanent `Wait(0)` thread "to know if the player is inside".** Poll every 500 ms and run per-frame work only inside.
-- **Teleporting first, requesting collision after**, or waiting for collision without a timeout.
-- **Registering a render target twice** or releasing one another sign still uses.
-- **Not giving `SetTextRenderId` back to the default target**: every other draw call then goes to the sign.
-- **Loading a scaleform movie every frame** instead of once.
+- **A state bag írása a kliensről**, vagy egy net eseményből anélkül, hogy ellenőriznéd, ki kérte.
+- **A `GlobalState[key]` olvasása a változáskezelőn belül** (még a régi értéket tartja).
+- **A kezdeti olvasás elfelejtése**: az a kliens, amely az érték beállítása után indul, az alapértelmezett stílust mutatja.
+- **Állandó `Wait(0)` szál a „bent van-e a játékos” megtudásához.** 500 ms-onként kérdezz le, és a frame-enkénti munkát csak bent futtasd.
+- **Előbb teleportálni, utána kérni az ütközést**, vagy időkorlát nélkül várni az ütközésre.
+- **Egy render target kétszeri regisztrálása**, vagy olyan elengedése, amelyet egy másik felirat még használ.
+- **A `SetTextRenderId` alapértelmezett targetre vissza nem adása**: ekkor minden más rajzolási hívás a feliratra kerül.
+- **Egy scaleform film betöltése minden frame-ben** egyszeri helyett.
 
-## Sources
+## Források
 
 - [`AddStateBagChangeHandler`](https://docs.fivem.net/natives/?_0x5BA35AAF), [docs.fivem.net/docs/scripting-manual/networking/state-bags/](https://docs.fivem.net/docs/scripting-manual/networking/state-bags/), natives `kvp`
-- natives `INTERIOR`, `STREAMING/`, `ENTITY/`, `CAM/`, `HUD/`, `GRAPHICS/` (files named above)
-- DisDev IPL source: `server/state.lua`, `server/persist.lua`, `client/main.lua`, `client/apply.lua`, `client/watcher.lua`, `client/signage.lua`, `client/debug.lua`, `shared/catalogue.lua`
-- `bob74_ipl` (MIT, read only): `lib/observers/interiorIdObserver.lua`, `lib/common.lua`
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- natives `INTERIOR`, `STREAMING/`, `ENTITY/`, `CAM/`, `HUD/`, `GRAPHICS/` (a fent megnevezett fájlok)
+- DisDev IPL forrás: `server/state.lua`, `server/persist.lua`, `client/main.lua`, `client/apply.lua`, `client/watcher.lua`, `client/signage.lua`, `client/debug.lua`, `shared/catalogue.lua`
+- `bob74_ipl` (MIT, csak olvasva): `lib/observers/interiorIdObserver.lua`, `lib/common.lua`

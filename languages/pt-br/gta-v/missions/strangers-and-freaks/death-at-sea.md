@@ -25,7 +25,7 @@ nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Passada por</dt><dd><span class="vval">Abigail Mathers</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Sonar Collections Dock, Paleto Cove</span></dd></div>
-<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Sonar Collections Dock bought</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Sonar Collections Dock comprado</span></dd></div>
 <div><dt>Desbloqueia</dt><dd><span class="vval"><a href="../strangers-and-freaks/what-lies-beneath.html">What Lies Beneath</a></span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Conquista</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ O wiki não lista objetivos de medalha de ouro.
 
 
 <small>Fontes: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

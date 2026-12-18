@@ -1,21 +1,21 @@
 ---
-title: "Garbage collector"
+title: "Popelář"
 parent: "Doprava a rozvoz"
 grand_parent: "Roleplayová povolání"
 nav_order: 22
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/garbage.html"
-description: "Collecting the bins of the city with a garbage truck."
+description: "Svoz popelnic ve městě popelářským vozem."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Garbage collector
+# Popelář
 
-Collecting the bins of the city with a garbage truck.
+Svoz popelnic ve městě popelářským vozem.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -47,14 +47,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Collection rounds
-- Recycling points
-- Teamwork with a partner
+- Svozové okruhy
+- Recyklační místa
+- Týmová práce s parťákem
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

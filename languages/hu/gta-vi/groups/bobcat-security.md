@@ -4,7 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/bobcat-security.html"
-description: "Security-camera brand logo seen across the state; no vehicles or role documented."
+description: "Biztonsági kamera márka logója, amely az egész államban látható; járművek vagy szerep nem dokumentált."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 # Bobcat Security
 
-Security-camera brand logo seen across the state; no vehicles or role documented.
+Biztonsági kamera márka logója, amely az egész államban látható; járművek vagy szerep nem dokumentált.
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Private security</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Magánbiztonság</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
-<div><dt>Hely</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Hely</dt><dd><span class="vval">az egész államban</span></dd></div>
 </dl>
 
 ## Források
@@ -27,5 +27,3 @@ Security-camera brand logo seen across the state; no vehicles or role documented
 - <a href="https://gta.wiki/w/Bobcat_Security" target="_blank" rel="noopener">GTA Wiki: Bobcat Security</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

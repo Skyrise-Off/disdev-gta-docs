@@ -27,7 +27,7 @@ nav_url: "/pl/gta-v/missions/side-missions.html"
 <div><dt>Miejsce</dt><dd><span class="vval">Isiah Friedlander's Office, Pacific Bluffs</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/reuniting-the-family.html">Reuniting the Family</a>, <a href="../story/the-bureau-raid.html">The Bureau Raid</a></span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Nagroda</dt><dd><span class="vval">$2005~$2300 (optional: can be picked up from Isiah Friedlander's body if he is killed)</span></dd></div>
+<div><dt>Nagroda</dt><dd><span class="vval">$2005~$2300 (opcjonalnie: można zabrać z ciała Isiaha Friedlandera, jeśli zostanie zabity)</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval">Nieznane</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki nie podaje celów złotego medalu.
 
 
 <small>Źródła: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

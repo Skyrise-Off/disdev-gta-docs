@@ -19,7 +19,7 @@ nav_url: "/cs/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Guss%C3%A9t-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Clothing store</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Obchod s oblečením</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Gussét](https://gta.fandom.com/wiki/Guss%C3%A9t)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

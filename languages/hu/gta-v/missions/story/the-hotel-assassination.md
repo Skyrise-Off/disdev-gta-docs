@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, II. rész</span></dd></div>
 <div><dt>Sorozat</dt><dd><span class="vval">Lester's Assassinations</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
@@ -36,9 +36,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Sniper Boy**: Target killed with a sniper rifle.
+- **Sniper Boy**: A célpont megölve mesterlövész puskával.
 
 
 <small>Források: GTA Wiki ([The Hotel Assassination](https://gta.fandom.com/wiki/The_Hotel_Assassination)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

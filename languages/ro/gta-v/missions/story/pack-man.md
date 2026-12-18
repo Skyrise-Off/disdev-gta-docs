@@ -21,13 +21,13 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea III</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Devin Weston</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Lamar's House, Strawberry, Glass Heroes Auto Repairs, Strawberry, Hayes Autos, South Los Santos, Procopio Truck Stop, Senora Freeway</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/bury-the-hatchet.html">Bury the Hatchet</a></span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval"><a href="../story/fresh-meat.html">Fresh Meat</a></span></dd></div>
-<div><dt>Recompensă</dt><dd><span class="vval">Monroe available to purchase from Legendary Motorsport</span></dd></div>
+<div><dt>Recompensă</dt><dd><span class="vval">Monroe disponibil pentru cumpărare de la Legendary Motorsport</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval"><span class="dd-code"><code>carsteal4</code><button type="button" class="vcopy" data-copy="carsteal4" data-done="Copiat" aria-label="Copiază carsteal4" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/carsteal4.c">.c</a> <span class="muted">(M_PackMan)</span></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Time**: Under 12:00 in total.
-- **Not a Scratch**: The JB 700 kept almost intact.
-- **Shredder**: 3 police cars stopped with the spike strips.
+- **Time**: Sub 12:00 în total.
+- **Not a Scratch**: JB 700 păstrat aproape intact.
+- **Shredder**: 3 mașini de poliție oprite cu benzile cu țepi.
 
 
 <small>Surse: GTA Wiki ([Pack Man](https://gta.fandom.com/wiki/Pack_Man)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

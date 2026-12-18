@@ -8,7 +8,7 @@ permalink: "/fr/gta-v/weapons/details/weapon_gusenberg.html"
 description: "Composants et teintes tels que listés par la documentation FiveM."
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/weapons/machine-guns.html"
+nav_url: "/fr/gta-v/weapons/machine-guns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

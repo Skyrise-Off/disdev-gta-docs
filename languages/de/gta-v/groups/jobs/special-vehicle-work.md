@@ -1,21 +1,21 @@
 ---
-title: "Special Vehicle Work"
+title: "Spezialfahrzeug-Aufträge"
 parent: "Jobs in GTA Online"
 grand_parent: "Berufe"
 nav_order: 11
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/special-vehicle-work.html"
-description: "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused,…"
+description: "Von SecuroServ geplante Missionen mit modifizierten Fahrzeugen, gestartet am Büro-Computer. Jede wird freigeschaltet, nachdem vier weitere…"
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Special Vehicle Work
+# Spezialfahrzeug-Aufträge
 
-Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused, and its vehicle then costs less at Warstock Cache and Carry.
+Von SecuroServ geplante Missionen mit modifizierten Fahrzeugen, gestartet am Büro-Computer. Jede wird freigeschaltet, nachdem vier weitere Vehicle-Cargo-Autos eingelagert wurden; ihr Fahrzeug kostet dann bei Warstock Cache and Carry weniger.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -41,5 +41,3 @@ Missions planned by SecuroServ with modified vehicles, started from the office c
 - <a href="https://gta.fandom.com/wiki/Special_Vehicle_Work" target="_blank" rel="noopener">GTA Wiki: Special Vehicle Work</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

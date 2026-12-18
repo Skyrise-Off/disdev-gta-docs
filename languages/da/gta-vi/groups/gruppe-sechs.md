@@ -4,7 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/gruppe-sechs.html"
-description: "Armoured-car company. The wiki lists only one vehicle for this game, the Stockade, shown being robbed in the trailer. No locations, uniforms or missions are…"
+description: "Firma med pansrede værditransportbiler. Wikien opfører kun ét køretøj for dette spil, Stockade, vist røvet i traileren. Ingen steder, uniformer eller…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/da/gta-vi/groups/factions.html"
 
 # Gruppe Sechs
 
-Armoured-car company. The wiki lists only one vehicle for this game, the Stockade, shown being robbed in the trailer. No locations, uniforms or missions are documented, which confirms the gap the studio saw.
+Firma med pansrede værditransportbiler. Wikien opfører kun ét køretøj for dette spil, Stockade, vist røvet i traileren. Ingen steder, uniformer eller missioner er dokumenteret, hvilket bekræfter det hul, studiet så.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Private security armored cars</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Privat sikkerhed, pansrede biler</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
 </dl>
 
@@ -26,5 +26,3 @@ Armoured-car company. The wiki lists only one vehicle for this game, the Stockad
 - <a href="https://gta.wiki/w/Gruppe_Sechs_(HD_Universe)" target="_blank" rel="noopener">GTA Wiki: Gruppe Sechs (HD Universe)</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

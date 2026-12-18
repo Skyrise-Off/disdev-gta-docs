@@ -27,7 +27,7 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Loc</dt><dd><span class="vval">Vinewood Hills, Mount Chiliad</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval"><a href="../strangers-and-freaks/liquidity-risk.html">Liquidity Risk</a></span></dd></div>
-<div><dt>Recompensă</dt><dd><span class="vval">Unlocks Parachute Jumps</span></dd></div>
+<div><dt>Recompensă</dt><dd><span class="vval">Deblochează Parachute Jumps</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">scripturile acestui personaj: <code>extreme1</code>, <code>extreme2</code>, <code>extreme3</code>, <code>extreme4</code>, <code>launcher_extreme</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Free Faller**: 7 s of free fall before the parachute opens.
-- **Big Air**: 2 s airborne in the bike race.
-- **Downhill King**: Beat Dom on the bike.
+- **Free Faller**: 7 s de cădere liberă înainte să se deschidă parașuta.
+- **Big Air**: 2 s în aer în cursa cu bicicleta.
+- **Downhill King**: Îl învingi pe Dom cu bicicleta.
 
 
 <small>Surse: GTA Wiki ([Risk Assessment](https://gta.fandom.com/wiki/Risk_Assessment)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

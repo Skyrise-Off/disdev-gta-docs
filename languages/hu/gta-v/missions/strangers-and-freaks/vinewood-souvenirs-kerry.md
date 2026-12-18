@@ -35,9 +35,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Hot on the Paws**: Keep near Dexie for the whole chase.
+- **Hot on the Paws**: Maradj Dexie közelében az egész üldözés alatt.
 
 
 <small>Források: GTA Wiki ([Vinewood Souvenirs - Kerry](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Kerry)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

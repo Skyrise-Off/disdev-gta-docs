@@ -4,7 +4,7 @@ parent: "Guider"
 grand_parent: "FiveM"
 nav_order: 9
 permalink: "/sv/fivem/tutorials/streaming.html"
-description: "\"Streaming\" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use,…"
+description: "\"Streaming\" är hur FiveM skickar egna spelfiler (modeller, texturer, kartor, kollisioner) till spelare och laddar dem som spelets egna. Det är enkelt att…"
 lang: "sv"
 generated: true
 ---
@@ -13,74 +13,72 @@ generated: true
 
 # Streaming och asset-gränser
 
-"Streaming" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use, but heavy assets are the first cause of invisible cars, missing textures and long downloads.
+"Streaming" är hur FiveM skickar egna spelfiler (modeller, texturer, kartor, kollisioner) till spelare och laddar dem som spelets egna. Det är enkelt att använda, men tunga assets är den vanligaste orsaken till osynliga bilar, saknade texturer och långa nedladdningar.
 
-## How the stream folder works
+## Så fungerar stream-mappen
 
-- Every file inside a resource's `stream/` folder (subfolders included) is sent to clients and registered with the game. No manifest line is needed.
-- On FiveM for GTAV Enhanced, a `stream_enhanced/` folder is loaded **instead of** `stream/` when it exists. One resource can ship both to support Legacy and Enhanced.
-- Files are matched **by name**. Two resources streaming `police.yft` fight: the one started last wins. A file named like a game file replaces it.
-- Data files (`.meta`) are not streamed: declare them with `files` and `data_file` (see [Add vehicles](vehicles.md)).
+- Varje fil i en resources `stream/`-mapp (undermappar inräknade) skickas till klienterna och registreras i spelet. Ingen rad i manifestet behövs.
+- På FiveM för GTAV Enhanced laddas en mapp `stream_enhanced/` **i stället för** `stream/` när den finns. En resource kan leverera båda för att stödja Legacy och Enhanced.
+- Filer matchas **efter namn**. Två resources som streamar `police.yft` slåss: den som startades sist vinner. En fil som heter som en spelfil ersätter den.
+- Datafiler (`.meta`) streamas inte: deklarera dem med `files` och `data_file` (se [Lägg till fordon](vehicles.md)).
 
-| Extension | Content |
+| Filändelse | Innehåll |
 |---|---|
-| `.yft` | Fragment model (vehicles, breakable objects) |
-| `.ydr` | Drawable model (props) |
-| `.ydd` | Drawable dictionary (clothing, ped parts) |
-| `.ytd` | Texture dictionary |
-| `.ybn` | Collision |
-| `.ymap` / `.ytyp` | Map placement / archetypes |
-| `.ymt` | Ped variation data (clothing) |
-| `.ypt` | Particle effects |
+| `.yft` | Fragmentmodell (fordon, objekt som går sönder) |
+| `.ydr` | Drawable-modell (props) |
+| `.ydd` | Drawable-ordbok (kläder, ped-delar) |
+| `.ytd` | Texturordbok |
+| `.ybn` | Kollision |
+| `.ymap` / `.ytyp` | Kartplacering / archetypes |
+| `.ymt` | Ped-variationsdata (kläder) |
+| `.ypt` | Partikeleffekter |
 
-## 1. Watch the size warnings
+## 1. Håll koll på storleksvarningarna
 
-When a resource starts, the server console checks each streamed asset. Above a size it prints a warning such as:
+När en resource startar kontrollerar serverkonsolen varje streamad asset. Över en viss storlek skriver den ut en varning som:
 
 ```text
 Asset mypack/myvehicle.ytd uses 42.5 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
 ```
 
 {: .warning }
-**Varning:** Treat every warning as a bug. The community target is **under 16 MiB of physical memory per asset**; warnings grow louder above 32 and 48 MiB. Those thresholds come from community testing, not from an official Cfx table.
+**Varning:** Behandla varje varning som en bugg. Communitys mål är **under 16 MiB fysiskt minne per asset**; varningarna blir kraftigare över 32 och 48 MiB. Tröskelvärdena kommer från tester i communityn, inte från en officiell tabell från Cfx.
 
-## 2. Optimise textures
+## 2. Optimera texturer
 
-Textures (`.ytd`) are almost always the problem: a single 4096×4096 texture weighs more than an entire well-made car.
+Texturer (`.ytd`) är nästan alltid problemet: en enda textur på 4096×4096 väger mer än en hel välgjord bil.
 
-1. Open the `.ytd` in a texture editor ([Asset tools](asset-tools.md): CodeWalker or OpenIV) and export the textures.
-2. Downscale the big ones: 4096 → 2048 or 1024 is invisible in game for most surfaces. Keep sizes as powers of two (512, 1024, 2048).
-3. Save in compressed DXT formats: DXT1 (BC1) without transparency, DXT5 (BC3) with transparency. Uncompressed formats (A8R8G8B8) are four to eight times bigger.
-4. Generate mipmaps, or the texture flickers at a distance and costs more memory.
-5. Re-import into the `.ytd` and check the console again.
+1. Öppna `.ytd` i en textureditor ([Asset-verktyg](asset-tools.md): CodeWalker eller OpenIV) och exportera texturerna.
+2. Skala ner de stora: 4096 → 2048 eller 1024 syns inte i spelet på de flesta ytor. Behåll storlekar som är tvåpotenser (512, 1024, 2048).
+3. Spara i komprimerade DXT-format: DXT1 (BC1) utan transparens, DXT5 (BC3) med transparens. Okomprimerade format (A8R8G8B8) är fyra till åtta gånger större.
+4. Generera mipmaps, annars flimrar texturen på avstånd och kostar mer minne.
+5. Importera tillbaka i `.ytd` och kontrollera konsolen igen.
 
 {: .tip }
-**Tips:** Fix the source pack once rather than every server: if you sell or share assets, ship them already under 16 MiB.
+**Tips:** Rätta källpaketet en gång i stället för på varje server: om du säljer eller delar assets, leverera dem redan under 16 MiB.
 
-## 3. Keep downloads reasonable
+## 3. Håll nedladdningarna rimliga
 
-- Every player downloads everything you stream when they first join, and again after each change. Remove what you do not use.
-- Group many small files in a few resources rather than hundreds of tiny ones.
-- Players with little memory can lower `str_maxVehicleTextureRes` (client console, default `1024`) to limit vehicle textures, at the cost of quality.
+- Varje spelare laddar ner allt du streamar när de först ansluter, och igen efter varje ändring. Ta bort det du inte använder.
+- Samla många små filer i några få resources i stället för hundratals små.
+- Spelare med lite minne kan sänka `str_maxVehicleTextureRes` (klientkonsolen, standard `1024`) för att begränsa fordonstexturer, på bekostnad av kvaliteten.
 
-## 4. Legacy and Enhanced
+## 4. Legacy och Enhanced
 
-Assets made for GTA V Legacy (Gen8) must be converted for FiveM for GTAV Enhanced (Gen9). Cfx's **Alchemist** (Windows 11, from the [Cfx Portal](https://portal.cfx.re/)) converts a folder of Legacy assets and can also clean up ("refine") Legacy assets made with old tools. Put the converted files in `stream_enhanced/`.
+Assets gjorda för GTA V Legacy (Gen8) måste konverteras för FiveM för GTAV Enhanced (Gen9). Cfx **Alchemist** (Windows 11, från [Cfx Portal](https://portal.cfx.re/)) konverterar en mapp med Legacy-assets och kan också städa upp ("refine") Legacy-assets som gjorts med gamla verktyg. Lägg de konverterade filerna i `stream_enhanced/`.
 
-## Troubleshooting
+## Felsökning
 
-| Problem | Fix |
+| Problem | Åtgärd |
 |---|---|
-| Car or prop invisible, or low detail only | Oversized asset: shrink its textures. |
-| Textures pop in and out while driving | Too much streamed memory around the player: optimise the biggest `.ytd` files first. |
-| Two different models show for the same name | Two resources stream a file with the same name: rename or remove one. |
-| Changes not visible | `refresh`, restart the resource, and reconnect (clients cache streamed files). |
-| Asset works on Legacy, not on Enhanced | Not converted: run it through Alchemist and use `stream_enhanced/`. |
+| Bil eller prop är osynlig, eller visas bara med låg detaljnivå | För stor asset: krymp dess texturer. |
+| Texturer poppar in och ut under körning | För mycket streamat minne runt spelaren: optimera de största `.ytd`-filerna först. |
+| Två olika modeller visas för samma namn | Två resources streamar en fil med samma namn: byt namn på eller ta bort en. |
+| Ändringar syns inte | `refresh`, starta om resourcen och anslut på nytt (klienter cachar streamade filer). |
+| Assets fungerar på Legacy, inte på Enhanced | Inte konverterad: kör den genom Alchemist och använd `stream_enhanced/`. |
 
-## Next steps
+## Nästa steg
 
-- [Asset tools](asset-tools.md).
-
-<small>Tekniska beskrivningar är på engelska.</small>
+- [Asset-verktyg](asset-tools.md).
 
 <small>Källor: [Cfx: introduction to resources](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/), [Cfx: what's changed in FiveM for GTAV Enhanced (stream_enhanced)](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [Cfx: client console commands (str_maxVehicleTextureRes)](https://docs.fivem.net/docs/client-manual/console-commands/), [Cfx forum: optimize texture size, fixing oversized assets](https://forum.cfx.re/t/how-to-optimize-texture-size-fixing-oversized-assets-bring-any-texture-dictionary-under-16-mb-physical-memory/1764640), [Cfx: Alchemist](https://docs.fivem.net/docs/alchemist/). Hämtad 2026-12-13.</small>

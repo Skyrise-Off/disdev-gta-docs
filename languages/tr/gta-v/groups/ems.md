@@ -5,23 +5,23 @@ grand_parent: "Gruplar"
 nav_order: 27
 nav_exclude: true
 permalink: "/tr/gta-v/groups/ems.html"
-description: "Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own…"
+description: "Sağlık görevlileri (paramedic), serinin her oyununda olduğu gibi bir Ambulance ile yaralılara müdahale eden yayalardır. Ped'in adı Paramedic'tir ve kendi…"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/factions.html"
+nav_url: "/tr/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Paramedics (EMS)
 
-Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own relationship group, MEDIC.
+Sağlık görevlileri (paramedic), serinin her oyununda olduğu gibi bir Ambulance ile yaralılara müdahale eden yayalardır. Ped'in adı Paramedic'tir ve kendi ilişki grubu MEDIC'tir.
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Emergency medical service</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Acil sağlık hizmeti</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>İlişki grubu</dt><dd><span class="vval"><code>MEDIC</code></span></dd></div>
-<div><dt>Meslek</dt><dd><span class="vval"><a href="jobs/ems.html">Paramedic and doctor</a></span></dd></div>
+<div><dt>Meslek</dt><dd><span class="vval"><a href="jobs/ems.html">Sağlık görevlisi ve doktor</a></span></dd></div>
 </dl>
 
 İlişki grubu, oyun verilerinin bu grubun pedlerine verdiği addır: diğer pedlere nasıl davranacaklarını belirler.
@@ -52,8 +52,6 @@ Paramedics are pedestrians who respond to casualties in an Ambulance, as in ever
 
 - <a href="https://gta.fandom.com/wiki/Paramedics" target="_blank" rel="noopener">GTA Wiki: Paramedics</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Araç listeleri 2026-12-17 tarihinde GTA Wiki araç sayfalarının metinlerinden ve şu wiki kategorilerinden okundu: Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News ve Vehicles requested via SecuroServ. Resmi = grubun kaplaması, işareti veya aracı. Ayrıca görülen = bir görevde veya sokakta grupla birlikte kullanılan.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

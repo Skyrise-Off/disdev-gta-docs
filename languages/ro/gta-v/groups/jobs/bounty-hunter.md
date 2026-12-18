@@ -1,21 +1,21 @@
 ---
-title: "Bounty hunter"
+title: "Vânător de recompense"
 parent: "Securitate și recompense"
 grand_parent: "Meserii roleplay"
 nav_order: 30
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/bounty-hunter.html"
-description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
+description: "Găsirea și aducerea persoanelor căutate de un bail office. Nu face parte din joburile implicite ale framework-urilor."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bounty hunter
+# Vânător de recompense
 
-Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.
+Găsirea și aducerea persoanelor căutate de un bail office. Nu face parte din joburile implicite ale framework-urilor.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -40,18 +40,16 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Tracking a target
-- Bringing a person to a bail office
-- Teaming up with police
+- Urmărirea unei ținte
+- Aducerea unei persoane la un bail office
+- Colaborarea cu poliția
 
 ## Pagini asociate
 
-- <a href="bail-enforcement.html">Bail Office and bounties</a> (GTA Online)
+- <a href="bail-enforcement.html">Bail Office și recompense</a> (GTA Online)
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

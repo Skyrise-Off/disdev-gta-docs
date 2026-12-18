@@ -1,5 +1,5 @@
 ---
-title: "Treasure diving (Island Dreams)"
+title: "Schatztauchen (Island Dreams)"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
@@ -12,16 +12,16 @@ nav_url: "/de/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Treasure diving (Island Dreams)
+# Schatztauchen (Island Dreams)
 
 <details class="dd-spoiler"><summary>Spoiler: Details der Handlung. Zum Anzeigen klicken.</summary>
 
-Kenton Rees sends the player to dive sites for finds that he fences; also boat charters and a bachelor-party mission. Rivals: Sir Todd Bancroft. Seen in: Island Dreams, Search the Dive Sites, Check in with Kenton, Maritime Disputes.
+Kenton Rees schickt den Spieler zu Tauchplätzen, um Fundstücke zu holen, die er weiterverkauft; dazu Bootscharter und eine Junggesellenabschied-Mission. Rivalen: Sir Todd Bancroft. Zu sehen in: Island Dreams, Search the Dive Sites, Check in with Kenton, Maritime Disputes.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Art der Quelle</dt><dd><span class="vval">Activity job</span></dd></div>
+<div><dt>Art der Quelle</dt><dd><span class="vval">Aktivität (Job)</span></dd></div>
 <div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Key Lento</span></dd></div>
 <div><dt>Figuren</dt><dd><span class="vval"><a href="../characters.html">Kenton Rees</a></span></dd></div>
@@ -33,5 +33,3 @@ Kenton Rees sends the player to dive sites for finds that he fences; also boat c
 - <a href="https://gta.wiki/w/Island_Dreams" target="_blank" rel="noopener">GTA Wiki: Island Dreams</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -4,7 +4,7 @@ parent: "Frameworky"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/cs/fivem/frameworks/ox-core.html"
-description: "A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs…"
+description: "Framework od Overextended (ox_lib, ox_inventory), napsaný v TypeScriptu a navržený kolem OneSync, state bagů a serverových entit. Práce a gangy jsou…"
 lang: "cs"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ox_core
 
-A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs are "groups"; money lives in bank accounts that characters and groups own.
+Framework od Overextended (ox_lib, ox_inventory), napsaný v TypeScriptu a navržený kolem OneSync, state bagů a serverových entit. Práce a gangy jsou "skupiny"; peníze jsou na bankovních účtech, které vlastní postavy a skupiny.
 
 <dl class="dd-facts">
 <div><dt>Licence</dt><dd><span class="vval">LGPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and de
 
 ## Instalace
 
-Download a release (or build it with `bun i` and `bun run build`), or use the Overextended txAdmin recipe. Start `oxmysql`, `ox_lib`, `ox_core`, then `ox_target` and `ox_inventory`. Settings are convars (`ox:characterSlots`, `ox:spawnLocation`…).
+Stáhni vydání (nebo ho sestav pomocí `bun i` a `bun run build`), nebo použij recept Overextended pro txAdmin. Spusť `oxmysql`, `ox_lib`, `ox_core`, pak `ox_target` a `ox_inventory`. Nastavení jsou convary (`ox:characterSlots`, `ox:spawnLocation`…).
 
 ```cfg
 ensure oxmysql
@@ -52,8 +52,8 @@ ensure ox_inventory
 | Serverový callback | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Zkopírováno" aria-label="Kopírovat lib.callback.register('res:name', function(source, ...) return true end)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Volání z klienta | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Zkopírováno" aria-label="Kopírovat lib.callback.await('res:name', false, ...)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Data hráče (klient) | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code><button type="button" class="vcopy" data-copy="-- client OxPlayer: userId, charId, stateId, get(), getGroup()" data-done="Zkopírováno" aria-label="Kopírovat -- client OxPlayer: userId, charId, stateId, get(), getGroup()" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Peněžní účty | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
-| Tabulky databáze | `users`, `characters`, `ox_groups`, `accounts`… (created by ox_core on start) |
+| Peněžní účty | Bankovní účty (OxAccount) vlastněné postavou nebo skupinou; hotovost je předmět `money` z ox_inventory |
+| Tabulky databáze | `users`, `characters`, `ox_groups`, `accounts`… (vytvoří ox_core při spuštění) |
 
 ## Eventy
 
@@ -69,9 +69,7 @@ ensure ox_inventory
 
 ## Poznámky
 
-- State bags: `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
-- JavaScript and TypeScript resources use the npm package `@overextended/ox_core`.
-
-<small>Technické popisy jsou v angličtině.</small>
+- State bagy: `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
+- Resourcy v JavaScriptu a TypeScriptu používají balíček npm `@overextended/ox_core`.
 
 <small>Verze: poslední vydání nebo verze z manifestu, ověřeno 2026-12-13. Zdroje: <a href="https://coxdocs.dev/ox_core" rel="noopener">Dokumentace</a>, <a href="https://github.com/overextended/ox_core" rel="noopener">GitHub</a>.</small>

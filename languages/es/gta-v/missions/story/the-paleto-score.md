@@ -21,7 +21,7 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Blaine County, Parte II</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay, Cluckin' Bell factory, Paleto Bay, Marina Drive, Sandy Shores</span></dd></div>
@@ -37,12 +37,10 @@ Esta misión es un golpe: [The Paleto Score](../../heists/the-paleto-score.md).
 
 ## Objetivos de medalla de oro
 
-- **Let it Rain**: More than 4,000 rounds fired.
-- **Accuracy**: Shooting accuracy: 50% or better.
-- **Mission Time**: Under 16:00 in total.
-- **Collateral Damage**: $1,000,000 of damage in Paleto Bay.
+- **Let it Rain**: Más de 4,000 disparos efectuados.
+- **Accuracy**: Precisión de tiro: 50% o más.
+- **Mission Time**: En menos de 16:00 en total.
+- **Collateral Damage**: $1,000,000 en daños en Paleto Bay.
 
 
 <small>Fuentes: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

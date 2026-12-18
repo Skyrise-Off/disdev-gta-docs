@@ -7,7 +7,7 @@ nav_exclude: true
 description: "A smaller Mexican gang in turquoise, in northern Rancho and in Blaine County. Trevor is listed as a former associate."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/gangs.html"
+nav_url: "/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

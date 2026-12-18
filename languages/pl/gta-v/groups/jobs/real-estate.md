@@ -1,21 +1,21 @@
 ---
-title: "Real estate agent"
+title: "Pośrednik nieruchomości"
 parent: "Handel i media"
 grand_parent: "Zawody roleplay"
 nav_order: 24
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/real-estate.html"
-description: "Ta strona to pomysł na roleplay, a nie coś, co pokazuje gra: z publicznego kodu frameworków pochodzą tylko nazwy i stopnie."
+description: "Agenci, którzy sprzedają i wynajmują nieruchomości."
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_url: "/pl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Real estate agent
+# Pośrednik nieruchomości
 
-Agents who sell and rent properties.
+Agenci, którzy sprzedają i wynajmują nieruchomości.
 
 <dl class="dd-facts">
 <div><dt>Tryb</dt><dd><span class="vval">Pomysł na roleplay</span></dd></div>
@@ -34,14 +34,12 @@ Ta strona to pomysł na roleplay, a nie coś, co pokazuje gra: z publicznego kod
 
 ## Pomysły na aktywności
 
-- Property visits
-- Sales and rents
-- Advertising listings
+- Pokazy nieruchomości
+- Sprzedaż i wynajem
+- Ogłoszenia
 
 ## Źródła
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = prace i zajęcia pokazane przez grę; frameworks = domyślne prace i gangi odczytane w publicznym kodzie (podano commit i datę); ideas = pomysły DisDev na prace roleplay, a nie fakty z gry.
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

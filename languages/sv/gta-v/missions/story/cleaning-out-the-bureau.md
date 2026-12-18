@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del III</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Darnell Bros., La Mesa</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 ## Guldmedaljmål
 
-- **Eagle Eye**: Every licence plate checked.
-- **He Missed a Spot**: Tail the janitor unseen.
-- **Time**: Under 09:00 in total.
+- **Eagle Eye**: Varje registreringsskylt kontrollerad.
+- **He Missed a Spot**: Följ vaktmästaren osedd.
+- **Time**: Under 09:00 totalt.
 
 
 <small>Källor: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

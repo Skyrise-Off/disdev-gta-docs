@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del I</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Bertolt Beach House, Pacific Bluffs, Los Santos</span></dd></div>
@@ -35,37 +35,35 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 ## Guldmedaljmål
 
-- **Not a Scratch**: The repossessed car handed over almost intact.
-- **Focused Driver**: Franklin's special ability on for 7 s.
-- **Winner**: Beat Lamar in the race.
-- **We Come in Peace**: Do not run over any alien in the film studio.
+- **Not a Scratch**: Den återtagna bilen lämnas över nästan hel.
+- **Focused Driver**: Franklins specialförmåga på i 7 s.
+- **Winner**: Slå Lamar i racet.
+- **We Come in Peace**: Kör inte över någon utomjording i filmstudion.
 
 ## Upplåst innehåll
 
-- Barber Shops
+- Barberare
 - Atomic Blimp
-- Stunt Plane Time Trials
+- Tidsrace med stuntplan
 - Ammu-Nation
-- Ammu-Nation Shooting Ranges
+- Skjutbanor hos Ammu-Nation
 - Los Santos Customs
-- Car Washes
+- Biltvättar
 - Beeker's Garage
-- Movie Theaters
-- Strip Club
-- Cable Cars
-- Fairground Rides
-- Stunt Jumps
+- Biografer
+- Strippklubb
+- Linbanor
+- Nöjesfältsattraktioner
+- Stunthopp
 - Soapboxers
-- Prostitutes
-- Taxi Fares
-- Stock Markets
-- Convenience Stores
+- Prostituerade
+- Taxiresor
+- Aktiemarknader
+- Närbutiker
 - Monkey Mosaics
-- Peyote Plants
-- Franklin's Safehouse
-- Franklin's Buffalo S
-- Franklin playable
+- Peyotekaktusar
+- Franklins gömställe
+- Franklins Buffalo S
+- Franklin spelbar
 
 <small>Källor: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

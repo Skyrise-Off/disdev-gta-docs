@@ -1,21 +1,21 @@
 ---
-title: "Street vendor"
+title: "Pouliční prodejce"
 parent: "Obchod a média"
 grand_parent: "Roleplayová povolání"
 nav_order: 27
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/street-vendor.html"
-description: "A small street stall. QBCore and Qbox call the job hotdog."
+description: "Malý pouliční stánek. QBCore a Qbox tuto práci nazývají hotdog."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Street vendor
+# Pouliční prodejce
 
-A small street stall. QBCore and Qbox call the job hotdog.
+Malý pouliční stánek. QBCore a Qbox tuto práci nazývají hotdog.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -40,14 +40,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Selling food on the street
-- Festival stands
-- Supplying a stall
+- Prodej jídla na ulici
+- Stánky na festivalech
+- Zásobování stánku
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

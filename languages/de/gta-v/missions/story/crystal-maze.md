@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Blaine County, Part I</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Blaine County, Teil I</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Tao Cheng</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Yellow Jack Inn, Sandy Shores, O'Neil Ranch, Grapeseed</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 ## Goldmedaillen-Ziele
 
-- **Headshots**: 10 headshot kills.
-- **Unmarked**: Lose little health and armour.
-- **2 Birds 1 Stone**: Two kills with a single bullet.
-- **Accuracy**: Shooting accuracy: 80% or better.
+- **Headshots**: 10 Kopfschuss-Kills.
+- **Unmarked**: Wenig Gesundheit und Rüstung verlieren.
+- **2 Birds 1 Stone**: Zwei Kills mit einer einzigen Kugel.
+- **Accuracy**: Trefferquote: 80 % oder besser.
 
 
 <small>Quellen: GTA Wiki ([Crystal Maze](https://gta.fandom.com/wiki/Crystal_Maze)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/alcohol.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:TheMountBourbonWhiskey-GTAO-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Whiskey Company</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Whiskybolag</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([The Mount Distilling Co.](https://gta.fandom.com/wiki/The_Mount_Distilling_Co.)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

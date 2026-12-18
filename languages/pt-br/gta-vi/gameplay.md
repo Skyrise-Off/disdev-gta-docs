@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 9
 permalink: "/pt-br/gta-vi/gameplay.html"
 icon: "device-gamepad-2"
-description: "Gameplay systems reported for GTA VI. Everything on this page comes from the community GTA Wiki and its vehicles article, or from the fan database GTABase…"
+description: "Sistemas de jogabilidade relatados para o GTA VI. Tudo nesta página vem da GTA Wiki da comunidade e do seu artigo de veículos, ou do banco de dados de fãs…"
 lang: "pt-br"
 generated: true
 ---
@@ -13,108 +13,108 @@ generated: true
 
 # Jogabilidade
 
-Gameplay systems reported for GTA VI. Everything on this page comes from the community [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) and its [vehicles article](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI), or from the fan database [GTABase](https://www.gtabase.com/fr/gta-6/) (all read on 14 December 2026). None of it comes from Rockstar, so it is **not verified**; the "Source" column says where each fact comes from. The text is ours, and numbers that only one source gives are marked. Nothing here is usable by FiveM: these are game design facts, not scripting data.
+Sistemas de jogabilidade relatados para o GTA VI. Tudo nesta página vem da [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) da comunidade e do seu [artigo de veículos](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI), ou do banco de dados de fãs [GTABase](https://www.gtabase.com/fr/gta-6/) (tudo lido em 14 de dezembro de 2026). Nada disso vem da Rockstar, portanto **não é verificado**; a coluna "Fonte" indica de onde vem cada fato. O texto é nosso, e números que só uma fonte informa são marcados. Nada aqui é utilizável pelo FiveM: são fatos de design do jogo, não dados de script.
 
-## Characters and partner
+## Personagens e parceiro
 
-| System | What the sources say | Source |
+| Sistema | O que dizem as fontes | Fonte |
 |---|---|---|
-| Two protagonists | The player switches between Jason and Lucia. | GTA Wiki |
-| AI partner | The other protagonist follows a daily routine, can be called by phone and given simple orders (for example cover hostages, search rooms, carry bags, drive faster). | GTA Wiki |
-| Relationship System | The relationship between the two protagonists is tracked and has an effect on how the story ends. | GTA Wiki |
-| Camera | Third-person only at launch; first person appears only in a few short moments (phone while driving, scopes, looking around on foot). | GTA Wiki, GTABase |
+| Dois protagonistas | O jogador alterna entre Jason e Lucia. | GTA Wiki |
+| Parceiro controlado pela IA | O outro protagonista segue uma rotina diária, pode ser chamado por telefone e receber ordens simples (por exemplo cobrir reféns, revistar cômodos, carregar bolsas, dirigir mais rápido). | GTA Wiki |
+| Relationship System | A relação entre os dois protagonistas é monitorada e influencia o final da história. | GTA Wiki |
+| Câmera | Somente em terceira pessoa no lançamento; a primeira pessoa aparece apenas em alguns momentos curtos (celular ao dirigir, miras, olhar ao redor a pé). | GTA Wiki, GTABase |
 
-## Police, heat and profile
+## Polícia, calor e perfil
 
-| System | What the sources say | Source |
+| Sistema | O que dizem as fontes | Fonte |
 |---|---|---|
-| Wanted level | Up to 6 stars. Police need a witness, an alarm or a camera to learn about a crime, and no longer appear out of thin air around the player. | GTA Wiki (not verified) |
-| Heat | Small icons under the stars show what the police currently know about the player. It cools down after leaving the area. | GTA Wiki (not verified) |
-| Criminal Profile | Each protagonist has a profile that tracks how they behave during crimes, for example going beyond what the job needs. | GTA Wiki (not verified) |
-| Focus | A mechanic that slows time to aim at weak points or spot police. | GTA Wiki (not verified) |
-| Combat | Grappling and melee: Jason uses a brawler style, Lucia a kickboxing or mixed-martial-arts style. | GTA Wiki (not verified) |
+| Nível de procurado | Até 6 estrelas. A polícia precisa de uma testemunha, um alarme ou uma câmera para saber de um crime e não surge mais do nada ao redor do jogador. | GTA Wiki (não verificado) |
+| Calor (Heat) | Pequenos ícones sob as estrelas mostram o que a polícia sabe sobre o jogador no momento. Esfria ao sair da área. | GTA Wiki (não verificado) |
+| Criminal Profile | Cada protagonista tem um perfil que registra seu comportamento durante crimes, por exemplo ir além do que o trabalho exige. | GTA Wiki (não verificado) |
+| Focus | Uma mecânica que desacelera o tempo para mirar em pontos fracos ou localizar policiais. | GTA Wiki (não verificado) |
+| Combate | Agarrões e combate corpo a corpo: Jason usa um estilo de briga, Lucia um estilo de kickboxing ou artes marciais mistas. | GTA Wiki (não verificado) |
 
-## Daily life and activities
+## Vida diária e atividades
 
-| System | What the sources say | Source |
+| Sistema | O que dizem as fontes | Fonte |
 |---|---|---|
-| Hunger and fitness | Food and drink are tracked in the phone Fitness app and give temporary boosts. Eating, sleeping, showering and working out matter. | GTA Wiki (not verified) |
-| Activities | House upkeep and painting, basketball, scuba diving, weightlifting, kayaking, base jumping, strip clubs. | GTA Wiki (not verified) |
-| Safehouses and gyms | Places to rest and train; the wiki compares safehouses to the camps of Red Dead Redemption 2. | GTA Wiki (not verified) |
-| Shops | Most stores let the player buy items. | GTA Wiki (not verified) |
-| Cheats | Classic cheat codes return and disable saving. One source gives a number of codes and says they unlock after the story; we do not list it. | GTA Wiki, GTABase (not verified) |
+| Fome e condicionamento | Comida e bebida são monitoradas no app Fitness do celular e dão bônus temporários. Comer, dormir, tomar banho e treinar importam. | GTA Wiki (não verificado) |
+| Atividades | Manutenção e pintura da casa, basquete, mergulho, musculação, caiaque, base jump, casas de strip-tease. | GTA Wiki (não verificado) |
+| Esconderijos e academias | Locais para descansar e treinar; a wiki compara os esconderijos aos acampamentos do Red Dead Redemption 2. | GTA Wiki (não verificado) |
+| Lojas | A maioria das lojas permite comprar itens. | GTA Wiki (não verificado) |
+| Cheats | Os códigos de trapaça clássicos voltam e desativam o salvamento. Uma fonte informa uma quantidade de códigos e diz que eles são desbloqueados após a história; não a listamos. | GTA Wiki, GTABase (não verificado) |
 
-## Vehicles
+## Veículos
 
-| System | What the sources say | Source |
+| Sistema | O que dizem as fontes | Fonte |
 |---|---|---|
-| Handling and damage | Heavier, more realistic handling; an overturned vehicle can be flipped back; more detailed crash damage. | GTABase (not verified) |
-| Fuel | Cars and motorbikes use fuel (low-fuel warning, fuel stations); electric vehicles recharge at charging stations. | GTABase (not verified) |
-| Vehicle security | A parked vehicle may be locked, alarmed, keyless or fitted with a tracker. The player scans it with the WAiNK app, can hotwire it, and needs a key cloner for keyless models. | GTA Wiki, GTABase (not verified) |
-| Trackers | Three kinds: none (the vehicle can be registered or sold); standard (blocks modification until it is registered, which is done at a Pay 'n' Spray once available); advanced (alerts the police when the vehicle slows or stops, and needs story progress before it can be registered or sold). | GTA Wiki (not verified) |
-| No dealerships | Vehicles are not bought; they are stolen, then registered (a paid service unlocked by the story). Stolen vehicles can also be sold to fences and buyers. | GTABase (not verified) |
-| Garages | The base game has 12 garages according to one source: 8 bought through a real-estate phone app from the second chapter, 4 given by the story. Each garage space registers one more vehicle. | GTABase (single source, not verified) |
-| Personal vehicles | Each protagonist has a personal vehicle that can always be recovered. A stolen vehicle that is not registered is lost for good if it is destroyed. | GTABase (single source, not verified) |
-| Trunk | Personal vehicle: weapons, outfits and items such as loot bags. A stolen vehicle: items only, lost if the player is arrested. | GTABase (single source, not verified) |
-| Tuning shops | Each shop specialises in one vehicle type and offers its own parts and complete "builds". Standout vehicles lose their unique parts if removed. | GTABase (not verified) |
-| Taxis | Hail one, call a taxi company, or use a phone ride app to travel quickly. | GTABase (not verified) |
-| Radio | In-vehicle radio on the d-pad; the right stick for lights and windows. | GTABase (not verified) |
+| Direção e danos | Direção mais pesada e realista; um veículo capotado pode ser desvirado; danos de colisão mais detalhados. | GTABase (não verificado) |
+| Combustível | Carros e motos usam combustível (aviso de combustível baixo, postos); veículos elétricos recarregam em estações de recarga. | GTABase (não verificado) |
+| Segurança do veículo | Um veículo estacionado pode estar trancado, com alarme, sem chave ou com rastreador. O jogador o escaneia com o app WAiNK, pode fazer ligação direta e precisa de um clonador de chaves para modelos sem chave. | GTA Wiki, GTABase (não verificado) |
+| Rastreadores | Três tipos: nenhum (o veículo pode ser registrado ou vendido); padrão (bloqueia modificações até o registro, feito em um Pay 'n' Spray quando disponível); avançado (avisa a polícia quando o veículo diminui a velocidade ou para, e exige progresso na história antes de poder ser registrado ou vendido). | GTA Wiki (não verificado) |
+| Sem concessionárias | Os veículos não são comprados; são roubados e depois registrados (um serviço pago desbloqueado pela história). Veículos roubados também podem ser vendidos a receptadores e compradores. | GTABase (não verificado) |
+| Garagens | O jogo base tem 12 garagens segundo uma fonte: 8 compradas por um app imobiliário no celular a partir do segundo capítulo, 4 dadas pela história. Cada vaga de garagem registra mais um veículo. | GTABase (fonte única, não verificado) |
+| Veículos pessoais | Cada protagonista tem um veículo pessoal que sempre pode ser recuperado. Um veículo roubado que não foi registrado é perdido para sempre se for destruído. | GTABase (fonte única, não verificado) |
+| Porta-malas | Veículo pessoal: armas, roupas e itens como sacos de saque. Veículo roubado: apenas itens, perdidos se o jogador for preso. | GTABase (fonte única, não verificado) |
+| Oficinas de tuning | Cada oficina se especializa em um tipo de veículo e oferece suas próprias peças e "builds" completas. Veículos de destaque perdem suas peças exclusivas se forem removidas. | GTABase (não verificado) |
+| Táxis | Chame um na rua, ligue para uma empresa de táxi ou use um app de corrida no celular para viajar rápido. | GTABase (não verificado) |
+| Rádio | Rádio do veículo pelo direcional; o analógico direito para faróis e vidros. | GTABase (não verificado) |
 
-## Editions
+## Edições
 
-| Edition | What the sources say | Source |
+| Edição | O que dizem as fontes | Fonte |
 |---|---|---|
-| Ultimate Edition | Adds clothes, stores and extra vehicles, weapons and side missions. The official site only names the edition, see [Overview](overview.md). | GTA Wiki, GTABase (not verified) |
-| Bonus safehouse vehicles | Two bonus vehicles are named by a single source. We do not list them. | GTABase (single source, not verified) |
+| Ultimate Edition | Acrescenta roupas, lojas e veículos, armas e missões secundárias extras. O site oficial apenas cita a edição, veja a [Visão geral](overview.md). | GTA Wiki, GTABase (não verificado) |
+| Veículos bônus do esconderijo | Dois veículos bônus são citados por uma única fonte. Não os listamos. | GTABase (fonte única, não verificado) |
 
-## Not listed here
+## Não listado aqui
 
-Plot details, endings, prices, performance targets, numeric estimates (animation, dialogue and interior counts) and everything that comes from rumours or leaks.
-## Activities and systems
+Detalhes do enredo, finais, preços, metas de desempenho, estimativas numéricas (quantidade de animações, diálogos e interiores) e tudo o que vem de boatos ou vazamentos.
+## Atividades e sistemas
 
-Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one source (most heists and strangers, the heat icons, the criminal profile) are left out for now.
+Apenas fatos confirmados por duas fontes ou mostrados pela Rockstar. Fatos que dependem de uma única fonte (a maioria dos assaltos e desconhecidos, os ícones de calor, o perfil criminal) ficam de fora por enquanto.
 
-### Heists and robberies
+### Assaltos e roubos
 
-- **The Cartel Heist**: Bank robbery with a crew, prepared by scouting (Sinfrontera National Bank), a security expert, tower explosives (Hidden Charges) and two Fleeca bank jobs (Credit Check).
-- **Hit Kingpin Bowling**: Rob the compound and escape; a unique shotgun is among its valuables.
+- **The Cartel Heist**: Assalto a banco com uma equipe, preparado por reconhecimento (Sinfrontera National Bank), um especialista em segurança, explosivos para as torres (Hidden Charges) e dois trabalhos em bancos Fleeca (Credit Check).
+- **Hit Kingpin Bowling**: Roube o complexo e fuja; uma escopeta única está entre os objetos de valor.
 
-### Strangers and freaks
+### Desconhecidos e figuras excêntricas
 
-- **Cal (fishing bet)**: Fishing challenges; the final catch opens a free garage (places.json).
-- **Kyle (McKittrick Farm)**: Choose whether to side with Kyle or the police; finishing the line gives an aircraft (vehicles-delta.json).
-- **Billy (dirt bike crew)**: Dirt bike crew jobs and a robbery line.
-- **Bret Vogel (hunting business)**: Jason-only hunting questline (a guide calls it Veteran Hunted, starting in Lummox County); rewards unique rifles.
-- **Yasmani (robbery jobs)**: Jewellery and vault jobs.
-- **Randy (wish list)**: Steal listed cars with a key cloner; completing it gives a supercar and a garage.
-- **Eddie Acosta (crypto)**: Party invitation and a crypto pitch; one guide advises to refuse the offer.
+- **Cal (fishing bet)**: Desafios de pesca; a última captura abre uma garagem gratuita (places.json).
+- **Kyle (McKittrick Farm)**: Escolha se vai ficar do lado de Kyle ou da polícia; concluir a série dá uma aeronave (vehicles-delta.json).
+- **Billy (dirt bike crew)**: Trabalhos da turma de motos de trilha e uma série de roubos.
+- **Bret Vogel (hunting business)**: Série de missões de caça só com Jason (um guia a chama de Veteran Hunted, começando em Lummox County); dá rifles únicos como recompensa.
+- **Yasmani (robbery jobs)**: Trabalhos em joalheria e em cofre.
+- **Randy (wish list)**: Roube os carros da lista com um clonador de chaves; concluir dá um supercarro e uma garagem.
+- **Eddie Acosta (crypto)**: Convite para uma festa e uma oferta de criptomoedas; um guia aconselha recusar a proposta.
 
-### Side activities
+### Atividades secundárias
 
-- **Shooting ranges**: Medals unlock weapons (a rifle) and cheats (ammo cheats need bronze/silver/gold medals).
-- **Pool**: In bars.
-- **Basketball**: Courts and a hoop at Jason's house.
-- **Video games**: Playable in the safehouse (the parody console also appears in a mission).
-- **Fishing**: Confirmed by Rockstar before launch; 35 fish entries in the Progress menu.
-- **Hunting**: Confirmed on Rockstar's website (Mount Kalaga National Park); 61 huntable animals, each with a location and a recommended weapon.
-- **Scuba diving**: Introduced in chapter 1 (Island Dreams); wrecks and sunken items hold unique weapons.
-- **Gyms and workouts**: 100 workouts unlock a cheat; Ajax Gym appears in a story mission.
+- **Estandes de tiro**: As medalhas desbloqueiam armas (um rifle) e cheats (os cheats de munição exigem medalhas de bronze/prata/ouro).
+- **Sinuca**: Em bares.
+- **Basquete**: Quadras e uma cesta na casa de Jason.
+- **Videogames**: Jogáveis no esconderijo (o console de paródia também aparece em uma missão).
+- **Pesca**: Confirmada pela Rockstar antes do lançamento; 35 entradas de peixes no menu Progress.
+- **Caça**: Confirmada no site da Rockstar (Mount Kalaga National Park); 61 animais caçáveis, cada um com um local e uma arma recomendada.
+- **Mergulho**: Apresentado no capítulo 1 (Island Dreams); naufrágios e itens afundados guardam armas únicas.
+- **Academias e treinos**: 100 treinos desbloqueiam um cheat; a Ajax Gym aparece em uma missão da história.
 
-### Illegal operations
+### Operações ilegais
 
-- **Illegal Operations (gang hideouts)**: Gang sites to raid; each holds a unique weapon or a standout vehicle. A trophy needs one operation per group.
-- **Kolt &amp; Associates sites**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, a stash house (all Port Gellhorn).
-- **Final Chapter sites**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
-- **San4San sites**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments, others.
-- **Guardia Brothers sites**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
+- **Illegal Operations (gang hideouts)**: Locais de gangues para invadir; cada um guarda uma arma única ou um veículo de destaque. Um troféu exige uma operação por grupo.
+- **Locais da Kolt &amp; Associates**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, uma casa de estoque (todos em Port Gellhorn).
+- **Locais do Final Chapter**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
+- **Locais da San4San**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments, entre outros.
+- **Locais dos Guardia Brothers**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
 
-### Game systems
+### Sistemas do jogo
 
-- **Wanted level (stars)**: One to six stars (one more than GTA V). Police react to a witness report, an alarm or a tracker; unreported crimes show only hollow stars.
-- **Switching between Jason and Lucia**: Not free at the start: unlocked in chapter 2 (the mission Coffee Break); afterwards a partner menu lets the player take over the other character, and some missions fix or swap the character automatically.
-- **Garages and properties**: Only garages can be bought. 8 garages are bought in the 'Vice City Real Estate' phone app (unlocked after the chapter 2 mission Daily Driver), 4 more come free with the story, plus secret, reward and edition garages. Houses, apartments and businesses cannot be bought.
-- **Vehicle registration and delivery**: Vehicles are stolen, then registered (taught in chapter 2 by Moses, then at any Pay 'n' Spray) and stored in a garage; registered vehicles are delivered with the Scooter Bros phone app.
-- **Cheats**: 61 cheats (10 player, 11 combat, 21 vehicle spawns, 3 environment, 16 screen filters). Entered as a D-pad sequence on the phone (Up to open the phone, hold L1/LB, press R1/RB, then the sequence); no phone numbers exist. They unlock only after finishing the story, most also need a challenge; using one disables saving, trophies and achievements.
+- **Nível de procurado (estrelas)**: De uma a seis estrelas (uma a mais que no GTA V). A polícia reage a um relato de testemunha, a um alarme ou a um rastreador; crimes não reportados mostram apenas estrelas vazias.
+- **Alternar entre Jason e Lucia**: Não é livre no início: é desbloqueado no capítulo 2 (a missão Coffee Break); depois disso, um menu de parceiro permite assumir o outro personagem, e algumas missões fixam ou trocam o personagem automaticamente.
+- **Garagens e propriedades**: Só garagens podem ser compradas. 8 garagens são compradas no app de celular 'Vice City Real Estate' (desbloqueado após a missão Daily Driver do capítulo 2), 4 vêm de graça com a história, além de garagens secretas, de recompensa e de edição. Casas, apartamentos e negócios não podem ser comprados.
+- **Registro e entrega de veículos**: Os veículos são roubados, depois registrados (ensinado no capítulo 2 por Moses, depois em qualquer Pay 'n' Spray) e guardados em uma garagem; os veículos registrados são entregues pelo app de celular Scooter Bros.
+- **Cheats**: 61 cheats (10 de jogador, 11 de combate, 21 de spawn de veículos, 3 de ambiente, 16 filtros de tela). Digitados como uma sequência de direcionais no celular (Cima para abrir o celular, segure L1/LB, aperte R1/RB e então a sequência); não existem números de telefone. Só são desbloqueados após terminar a história, a maioria também exige um desafio; usar um desativa o salvamento, os troféus e as conquistas.
 
 - <a href="https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/" target="_blank" rel="noopener">KeenGamer, GTA 6 walkthrough (story missions)</a>
 - <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (mission types, optional jobs)</a>
@@ -131,6 +131,3 @@ Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one
 - <a href="https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/" target="_blank" rel="noopener">KeenGamer, GTA 6 all garage locations and prices</a>
 - <a href="https://www.redbull.com/us-en/gta-6-cheat-codes" target="_blank" rel="noopener">Red Bull, GTA 6 cheat codes (published 21 Nov 2026)</a>
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion (MIT): 61 cheats, 91 missions</a>
-
-
-<small>As descrições técnicas estão em inglês.</small>

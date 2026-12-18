@@ -35,10 +35,8 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljemål
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Ingen elg opdager dig.
+- **Heart Hunter**: 3 elge dræbt med et skud i hjertet.
 
 
 <small>Kilder: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

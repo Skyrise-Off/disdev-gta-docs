@@ -27,7 +27,7 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Lieu</dt><dd><span class="vval">Grapeseed</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/assuming-the-truth.html">Assuming the Truth</a></span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/bearing-the-truth.html">Bearing the Truth</a></span></dd></div>
-<div><dt>Récompense</dt><dd><span class="vval">New contact for Michael: Jimmy Boston</span></dd></div>
+<div><dt>Récompense</dt><dd><span class="vval">Nouveau contact pour Michael : Jimmy Boston</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval">scripts de ce personnage: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
 </dl>
@@ -35,9 +35,7 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Use the Force**: Object found without the detector.
+- **Use the Force**: Objet trouvé sans le détecteur.
 
 
 <small>Sources: GTA Wiki ([Chasing the Truth](https://gta.fandom.com/wiki/Chasing_the_Truth)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

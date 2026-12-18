@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/alcohol.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Nogovodkalogo_GTAIV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Alcohol Beverage Company</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Alkoholdrycksbolag</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Nogo Vodka](https://gta.fandom.com/wiki/Nogo_Vodka)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

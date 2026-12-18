@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Servizio carro attrezzi"
 parent: "Lavori di GTA Online"
 grand_parent: "Mestieri"
 nav_order: 5
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Richiede una Salvage Yard con un Towtruck. Prendi il camion, recupera l'auto abbandonata segnata e riportala alla yard, dove viene smontata per i ricambi.…"
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/groups/jobs.html"
+nav_url: "/it/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Servizio carro attrezzi
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Richiede una Salvage Yard con un Towtruck. Prendi il camion, recupera l'auto abbandonata segnata e riportala alla yard, dove viene smontata per i ricambi. Si può rimorchiare solo l'auto segnata.
 
 <dl class="dd-facts">
 <div><dt>Modalità</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Pagine correlate
 
-- <a href="tow.html">Tow truck driver</a> (Idea roleplay)
+- <a href="tow.html">Autista di carro attrezzi</a> (Idea roleplay)
 
 ## Fonti
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

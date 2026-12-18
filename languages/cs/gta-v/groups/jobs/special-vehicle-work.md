@@ -1,21 +1,21 @@
 ---
-title: "Special Vehicle Work"
+title: "Práce se speciálními vozidly"
 parent: "Práce v GTA Online"
 grand_parent: "Povolání"
 nav_order: 11
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/special-vehicle-work.html"
-description: "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused,…"
+description: "Mise plánované SecuroServ s upravenými vozidly, zahajované z počítače v kanceláři. Každá se odemkne po dalších čtyřech uskladněných autech z Vehicle Cargo a…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Special Vehicle Work
+# Práce se speciálními vozidly
 
-Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused, and its vehicle then costs less at Warstock Cache and Carry.
+Mise plánované SecuroServ s upravenými vozidly, zahajované z počítače v kanceláři. Každá se odemkne po dalších čtyřech uskladněných autech z Vehicle Cargo a její vozidlo je pak v Warstock Cache and Carry levnější.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -41,5 +41,3 @@ Missions planned by SecuroServ with modified vehicles, started from the office c
 - <a href="https://gta.fandom.com/wiki/Special_Vehicle_Work" target="_blank" rel="noopener">GTA Wiki: Special Vehicle Work</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

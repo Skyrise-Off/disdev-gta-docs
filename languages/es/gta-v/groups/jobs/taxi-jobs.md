@@ -1,21 +1,21 @@
 ---
-title: "Taxi jobs"
+title: "Trabajos de taxi"
 parent: "Trabajos del modo historia"
 grand_parent: "Oficios"
 nav_order: 1
 nav_exclude: true
 permalink: "/es/gta-v/groups/jobs/taxi-jobs.html"
-description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
+description: "Sube a un Taxi y pulsa el claxon para pedir un servicio a la central por radio. Los puntos de recogida son fijos y se elige el más cercano. La propina es…"
 lang: "es"
 generated: true
-nav_url: "/es/gta-vi/groups/jobs.html"
+nav_url: "/es/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi jobs
+# Trabajos de taxi
 
-Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.
+Sube a un Taxi y pulsa el claxon para pedir un servicio a la central por radio. Los puntos de recogida son fijos y se elige el más cercano. La propina es aproximadamente la mitad de la tarifa base y baja si vas lento o dañas el coche. No se pueden pedir servicios mientras te busca la policía.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">Modo historia</span></dd></div>
@@ -30,12 +30,10 @@ Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-
 
 ## Páginas relacionadas
 
-- <a href="taxi.html">Taxi driver</a> (Idea de rol)
+- <a href="taxi.html">Taxista</a> (Idea de rol)
 
 ## Fuentes
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V" target="_blank" rel="noopener">GTA Wiki: Taxi Jobs in GTA V</a>
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

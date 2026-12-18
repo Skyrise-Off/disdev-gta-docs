@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część II</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Devin Weston</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Franklin Clinton, Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Alta Construction Site, Senora Freeway, Cassidy Creek Bridge, Hayes Autos</span></dd></div>
@@ -35,18 +35,16 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 ## Cele złotego medalu
 
-- **Tight Squeeze**: Drive between the two trucks.
-- **Bus Passed**: Drive between the two buses.
-- **Follow the Leader**: Stay behind Trevor in the tunnel.
-- **Time**: Under 12:00 in total.
-- **Split Seconds**: Franklin's special ability used in the race.
+- **Tight Squeeze**: Przejedź między dwiema ciężarówkami.
+- **Bus Passed**: Przejedź między dwoma autobusami.
+- **Follow the Leader**: Zostań za Trevorem w tunelu.
+- **Time**: W sumie poniżej 12:00.
+- **Split Seconds**: Umiejętność specjalna Franklina użyta w wyścigu.
 
 ## Odblokowana zawartość
 
-- Final Upgrades at Los Santos Customs
-- Nightstick at Ammu-Nation
-- Cheetah and Entity XF available on Legendary Motorsport website
+- Ostatnie ulepszenia w Los Santos Customs
+- Nightstick w Ammu-Nation
+- Cheetah i Entity XF dostępne na stronie Legendary Motorsport
 
 <small>Źródła: GTA Wiki ([I Fought the Law...](https://gta.fandom.com/wiki/I_Fought_the_Law...)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

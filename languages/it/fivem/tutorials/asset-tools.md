@@ -4,7 +4,7 @@ parent: "Tutorial"
 grand_parent: "FiveM"
 nav_order: 10
 permalink: "/it/fivem/tutorials/asset-tools.html"
-description: "The programs the community uses to open, edit and create GTA V assets, and what each one is for. More links in Developer tools."
+description: "I programmi che la community usa per aprire, modificare e creare asset di GTA V, e a cosa serve ciascuno. Altri link in Strumenti per sviluppatori."
 lang: "it"
 generated: true
 ---
@@ -13,44 +13,42 @@ generated: true
 
 # Strumenti per gli asset
 
-The programs the community uses to open, edit and create GTA V assets, and what each one is for. More links in [Developer tools](../tools.md).
+I programmi che la community usa per aprire, modificare e creare asset di GTA V, e a cosa serve ciascuno. Altri link in [Strumenti per sviluppatori](../tools.md).
 
-| Tool | Use it for | Price, licence |
+| Strumento | A cosa serve | Prezzo, licenza |
 |---|---|---|
-| **CodeWalker** | Explore the game files (RPF Explorer), view and edit the map in 3D, place props, edit `.ymap`/`.ytyp`, view and edit textures, export and import XML | Free, open source (GitHub); releases and nametables on its Discord |
-| **OpenIV** | Browse and extract game archives, view models and textures, edit `.ytd` and meta files | Free download, closed source; last release 4.1 (January 2022) |
-| **Blender + Sollumz** | Create or modify models (vehicles, props, MLOs, clothing), collisions and LODs, and export them in GTA formats | Both free; Blender GPL, Sollumz is an open-source Blender add-on (GitHub) |
-| **Alchemist** (Cfx) | Convert Legacy assets for FiveM for GTAV Enhanced, and fix ("refine") old Legacy assets | Free, Windows 11, from the Cfx Portal |
-| **Catalyst** (Cfx) | Create particle effects (`.ypt`) as node graphs with a live preview, for Legacy and Enhanced | From Cfx |
-| **Cloth tools** (grzyClothTool, durty-cloth-tool) | Build add-on clothing packs and their `.ymt` | Community tools; read each licence |
+| **CodeWalker** | Esplorare i file del gioco (RPF Explorer), vedere e modificare la mappa in 3D, posizionare prop, modificare `.ymap`/`.ytyp`, vedere e modificare texture, esportare e importare XML | Gratuito, open source (GitHub); release e nametable sul suo Discord |
+| **OpenIV** | Sfogliare ed estrarre gli archivi del gioco, vedere modelli e texture, modificare `.ytd` e file meta | Download gratuito, sorgente chiuso; ultima release 4.1 (gennaio 2022) |
+| **Blender + Sollumz** | Creare o modificare modelli (veicoli, prop, MLO, vestiti), collisioni e LOD, ed esportarli nei formati di GTA | Entrambi gratuiti; Blender è GPL, Sollumz è un add-on open source di Blender (GitHub) |
+| **Alchemist** (Cfx) | Convertire gli asset Legacy per FiveM for GTAV Enhanced e sistemare ("refine") vecchi asset Legacy | Gratuito, Windows 11, dal Cfx Portal |
+| **Catalyst** (Cfx) | Creare effetti particellari (`.ypt`) come grafi di nodi con anteprima in tempo reale, per Legacy ed Enhanced | Da Cfx |
+| **Strumenti per i vestiti** (grzyClothTool, durty-cloth-tool) | Costruire pacchetti di vestiti add-on e i loro `.ymt` | Strumenti della community; leggi ogni licenza |
 
-## Set up a workspace (Cfx assets manual, part 1)
+## Prepara uno spazio di lavoro (manuale degli asset di Cfx, parte 1)
 
-1. **CodeWalker:** download the latest release from its Discord (`#releases`), extract it, start *CodeWalker RPF Explorer*, point it to your GTA V folder, and enable *Options → Start in Edit Mode*. Download the updated `nametables.rpf` it links, so asset names resolve.
-2. **Blender:** install the current release from [blender.org](https://www.blender.org/download/).
-3. **Sollumz:** download `Sollumz.zip` from the [releases](https://github.com/Sollumz/Sollumz/releases), then in Blender *Edit → Preferences → Get Extensions → Install from Disk*. Accept the optional native library when asked: it enables direct binary import and export.
+1. **CodeWalker:** scarica l'ultima release dal suo Discord (`#releases`), estraila, avvia *CodeWalker RPF Explorer*, indicagli la cartella di GTA V e attiva *Options → Start in Edit Mode*. Scarica il `nametables.rpf` aggiornato che indica, così i nomi degli asset vengono risolti.
+2. **Blender:** installa la release attuale da [blender.org](https://www.blender.org/download/).
+3. **Sollumz:** scarica `Sollumz.zip` dalle [release](https://github.com/Sollumz/Sollumz/releases), poi in Blender *Edit → Preferences → Get Extensions → Install from Disk*. Accetta la libreria nativa facoltativa quando richiesto: abilita l'importazione e l'esportazione binaria diretta.
 
 {: .warning }
-**Attenzione:** Work on copies. Never edit the RPF archives of the GTA V installation you play FiveM with: FiveM streams your changes from resources, and a modified game install can break or get flagged. Export what you need, edit it, and put the result in a resource's `stream/` folder.
+**Attenzione:** Lavora su copie. Non modificare mai gli archivi RPF dell'installazione di GTA V con cui giochi a FiveM: FiveM carica in streaming le tue modifiche dalle resource, e un'installazione del gioco modificata può rompersi o essere segnalata. Esporta ciò che ti serve, modificalo e metti il risultato nella cartella `stream/` di una resource.
 
 {: .note }
-**Nota:** OpenIV and CodeWalker read the game files for you; the assets you extract still belong to Rockstar Games. Share your own creations, not the game's files.
+**Nota:** OpenIV e CodeWalker leggono per te i file del gioco; gli asset che estrai appartengono comunque a Rockstar Games. Condividi le tue creazioni, non i file del gioco.
 
-## Which tool for which job
+## Quale strumento per quale lavoro
 
-| Job | Tool |
+| Lavoro | Strumento |
 |---|---|
-| Find a prop's name and position | CodeWalker (world view, selection) |
-| Shrink an oversized texture | CodeWalker or OpenIV texture editor (see [Streaming and asset limits](streaming.md)) |
-| Move or add objects on the map | CodeWalker (ymap edit), then save the `.ymap` into a resource |
-| Build an MLO or a new model | Blender + Sollumz, then CodeWalker to place it |
-| Make a clothing pack | Blender + Sollumz for the models, a cloth tool for the pack |
-| Run Legacy assets on Enhanced | Alchemist |
+| Trovare il nome e la posizione di un prop | CodeWalker (vista del mondo, selezione) |
+| Ridurre una texture sovradimensionata | Editor di texture di CodeWalker o OpenIV (vedi [Streaming e limiti degli asset](streaming.md)) |
+| Spostare o aggiungere oggetti sulla mappa | CodeWalker (modifica ymap), poi salva il `.ymap` in una resource |
+| Costruire un MLO o un nuovo modello | Blender + Sollumz, poi CodeWalker per posizionarlo |
+| Fare un pacchetto di vestiti | Blender + Sollumz per i modelli, uno strumento per i vestiti per il pacchetto |
+| Far girare asset Legacy su Enhanced | Alchemist |
 
-## Next steps
+## Prossimi passi
 
-- [Add maps and MLOs](maps.md), [Add vehicles](vehicles.md), [Add clothing](clothing.md).
-
-<small>Le descrizioni tecniche sono in inglese.</small>
+- [Aggiungi mappe e MLO](maps.md), [Aggiungi veicoli](vehicles.md), [Aggiungi vestiti](clothing.md).
 
 <small>Fonti: [Cfx: assets manual, tooling and workspace setup](https://docs.fivem.net/docs/assets-manual/beginner-series/part-1/), [Cfx: Alchemist](https://docs.fivem.net/docs/alchemist/), [Cfx: Catalyst](https://docs.fivem.net/docs/catalyst/), [CodeWalker (GitHub)](https://github.com/dexyfex/CodeWalker), [OpenIV](https://openiv.com/), [Sollumz (GitHub)](https://github.com/Sollumz/Sollumz), [Blender](https://www.blender.org/download/). Consultato il 2026-12-13.</small>

@@ -4,7 +4,7 @@ parent: "Ramverk"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/sv/fivem/frameworks/qbox.html"
-description: "A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts…"
+description: "En fork av QBCore av tidigare QBCore-bidragsgivare, inriktad på prestanda och säkerhet och byggd på ox_lib och ox_inventory. En brygga gör att de flesta…"
 lang: "sv"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # Qbox
 
-A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts working: `qbx_core` provides `qb-core`.
+En fork av QBCore av tidigare QBCore-bidragsgivare, inriktad på prestanda och säkerhet och byggd på ox_lib och ox_inventory. En brygga gör att de flesta QBCore-skript fortsätter fungera: `qbx_core` tillhandahåller `qb-core`.
 
 <dl class="dd-facts">
 <div><dt>Licens</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A fork of QBCore by former QBCore contributors, focused on performance and secur
 
 ## Installation
 
-Use the Qbox recipe of txAdmin. The server refuses to start without OneSync, a recent ox_lib and ox_inventory, and `setr inventory:framework "qbx"`. Start order: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
+Använd Qbox-receptet i txAdmin. Servern vägrar starta utan OneSync, en nyare ox_lib och ox_inventory, och `setr inventory:framework "qbx"`. Startordning: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
 
 ```cfg
 setr inventory:framework "qbx"
@@ -53,8 +53,8 @@ ensure [qbx]
 | Server-callback | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Kopierat" aria-label="Kopiera lib.callback.register('res:name', function(source, ...) return true end)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Anropa från klienten | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Kopierat" aria-label="Kopiera lib.callback.await('res:name', false, ...)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Spelardata (klient) | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code><button type="button" class="vcopy" data-copy="exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" data-done="Kopierat" aria-label="Kopiera exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Pengakonton | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe |
-| Databastabeller | `players` (as QBCore), `player_vehicles` from qbx_vehicles (unique plate). |
+| Pengakonton | `cash`, `bank`, `crypto` (som QBCore); svarta pengar är ox_inventory-föremålet `black_money` i receptet |
+| Databastabeller | `players` (som QBCore), `player_vehicles` från qbx_vehicles (unik registreringsskylt). |
 
 ## Events
 
@@ -70,9 +70,7 @@ ensure [qbx]
 
 ## Anteckningar
 
-- Players can hold several jobs and gangs (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
-- The `qb-core` bridge can be turned off with `setr qbx:enableBridge "false"`.
-
-<small>Tekniska beskrivningar är på engelska.</small>
+- Spelare kan ha flera jobb och gäng (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
+- Bryggan `qb-core` kan stängas av med `setr qbx:enableBridge "false"`.
 
 <small>Versioner: senaste release eller manifestversion, sedd 2026-12-13. Källor: <a href="https://docs.qbox.re/" rel="noopener">Dokumentation</a>, <a href="https://github.com/Qbox-project/qbx_core" rel="noopener">GitHub</a>.</small>

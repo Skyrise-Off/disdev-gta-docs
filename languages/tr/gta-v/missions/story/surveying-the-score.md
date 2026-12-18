@@ -21,13 +21,13 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm III</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Vanilla Unicorn, Strawberry</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../story/bury-the-hatchet.html">Bury the Hatchet</a>, <a href="../strangers-and-freaks/surreal-estate.html">Surreal Estate</a></span></dd></div>
-<div><dt>Ödül</dt><dd><span class="vval">First part of the Union Depository Intel</span></dd></div>
+<div><dt>Ödül</dt><dd><span class="vval">Union Depository istihbaratının ilk kısmı</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval"><span class="dd-code"><code>finale_heist1</code><button type="button" class="vcopy" data-copy="finale_heist1" data-done="Kopyalandı" aria-label="Kopyala finale_heist1" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/finale_heist1.c">.c</a> <span class="muted">(M_TheBigScoreSetup)</span></span></dd></div>
 </dl>
@@ -35,13 +35,11 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Perfect Distance**: Tail the vans with no distance warning.
-- **Cavity Search**: Construction hole found in under 20 s.
-- **Under the Bridge**: Pass under the bridge while tailing the security vans.
-- **Tunnel Flight**: Pass through the tunnel while tailing the security vans.
-- **Mission Time**: Under 11:00 in total.
+- **Perfect Distance**: Minibüsleri mesafe uyarısı almadan takip et.
+- **Cavity Search**: İnşaat çukuru 20 sn'den kısa sürede bulundu.
+- **Under the Bridge**: Güvenlik minibüslerini takip ederken köprünün altından geç.
+- **Tunnel Flight**: Güvenlik minibüslerini takip ederken tünelden geç.
+- **Mission Time**: Toplamda 11:00'ın altında.
 
 
 <small>Kaynaklar: GTA Wiki ([Surveying the Score](https://gta.fandom.com/wiki/Surveying_the_Score)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

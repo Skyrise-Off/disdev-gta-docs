@@ -19,12 +19,12 @@ nav_url: "/nl/gta-v/brands/soft-drinks.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AlcoHolla-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Alcoholic energy drink company</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Bedrijf voor alcoholische energiedranken</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Actief</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>AlcoHolla-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,9 +36,7 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 ## Producten
 
-- Products
+- Producten
 
 
 <small>Bronnen: GTA Wiki ([Alcoholla](https://gta.fandom.com/wiki/Alcoholla)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

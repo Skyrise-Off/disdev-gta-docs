@@ -16,12 +16,12 @@ nav_url: "/ro/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detalii despre poveste. Apasă pentru a afișa.</summary>
 
-Female-centred multi-level marketing group that looks like a wellness brand and sells Manifesticks vapes laced with crack. Pastel green identity; a $5,000 entry fee paid through BuckMe. Rivals: Lucia Caminos. Seen in: Climbing the Cellerichain, Pay the Cellerica Fee, Peach!, Read the Label, Puff Puff Pass.
+Grup de marketing multi-nivel centrat pe femei, care arată ca un brand de wellness și vinde vape-uri Manifesticks amestecate cu crack. Identitate în verde pastel; taxă de intrare de 5.000 $ plătită prin BuckMe. Rivali: Lucia Caminos. Văzut în: Climbing the Cellerichain, Pay the Cellerica Fee, Peach!, Read the Label, Puff Puff Pass.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Cult mlm</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Sectă de tip MLM</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Belville, Leonard County (Cellerica Campus)</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval"><a href="../characters.html">Andy Lee-Scott, Felix the Ten</a></span></dd></div>
@@ -32,5 +32,3 @@ Female-centred multi-level marketing group that looks like a wellness brand and 
 - <a href="https://gta.wiki/w/Cellerica" target="_blank" rel="noopener">GTA Wiki: Cellerica</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

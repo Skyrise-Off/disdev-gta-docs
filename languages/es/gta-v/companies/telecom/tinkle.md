@@ -19,12 +19,12 @@ nav_url: "/es/gta-v/companies/telecom.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Tinkle-Logo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Phone company</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Empresa de telefonía</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Símbolo bursátil</dt><dd><span class="vval"><code>BAWSAQ: TNK</code></span></dd></div>
-<div><dt>Estado</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Estado</dt><dd><span class="vval">Activa</span></dd></div>
 <div><dt>Archivo del logo</dt><dd><span class="vval"><code>Tinkle-Logo-GTAV.png</code></span></dd></div>
 </dl>
 
@@ -38,10 +38,8 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 ## Productos
 
-- Tinkle Cellphone (in partnership with Panoramic)
+- Tinkle Cellphone (en colaboración con Panoramic)
 - Tinkle Watersport Phone
 
 
 <small>Fuentes: GTA Wiki ([Tinkle](https://gta.fandom.com/wiki/Tinkle)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

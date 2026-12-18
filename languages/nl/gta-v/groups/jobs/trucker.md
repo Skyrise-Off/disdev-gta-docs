@@ -1,21 +1,21 @@
 ---
-title: "Trucker"
+title: "Vrachtwagenchauffeur"
 parent: "Vervoer en bezorging"
 grand_parent: "Roleplay-banen"
 nav_order: 21
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/trucker.html"
-description: "Long-distance delivery with trucks and trailers."
+description: "Langeafstandstransport met vrachtwagens en trailers."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Trucker
+# Vrachtwagenchauffeur
 
-Long-distance delivery with trucks and trailers.
+Langeafstandstransport met vrachtwagens en trailers.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-idee</span></dd></div>
@@ -62,14 +62,12 @@ Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banenn
 
 ## Ideeën voor activiteiten
 
-- Deliveries between companies
-- Cargo with a trailer
-- Night runs
+- Leveringen tussen bedrijven
+- Vracht met een trailer
+- Nachtritten
 
 ## Bronnen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs en activiteiten die de game toont; frameworks = standaardjobs en -gangs uit de openbare code (commit en datum vermeld); ideas = roleplay-jobideeën van DisDev, geen feiten uit de game.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

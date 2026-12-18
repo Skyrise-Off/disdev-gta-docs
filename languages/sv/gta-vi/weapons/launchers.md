@@ -17,8 +17,8 @@ generated: true
 | Vapen | Var man får det | Tillförlitlighet |
 |---|---|---|
 | **Hillinger Boomer**<br><small>Tillverkare: Hillinger</small> | Endast utökad Ammu-Nation | En källa |
-| **Deever Tech GLR40**<br><small>Tillverkare: Deever Tech</small> | Endast utökad Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | En källa |
-| **Hauners H-AT**<br><small>Tillverkare: Hauners</small> | Endast utökad Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | En källa |
+| **Deever Tech GLR40**<br><small>Tillverkare: Deever Tech</small> | Endast utökad Ammu-Nation <small>, eller gratis i ett motellgarage i Tequesta</small> | En källa |
+| **Hauners H-AT**<br><small>Tillverkare: Hauners</small> | Endast utökad Ammu-Nation <small>, eller ett herrelöst exemplar i ett underjordiskt vapenförråd nära en skjutbana i Balsero</small> | En källa |
 
 ## Källor
 
@@ -26,5 +26,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

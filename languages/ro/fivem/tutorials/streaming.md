@@ -4,7 +4,7 @@ parent: "Tutoriale"
 grand_parent: "FiveM"
 nav_order: 9
 permalink: "/ro/fivem/tutorials/streaming.html"
-description: "\"Streaming\" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use,…"
+description: "„Streaming\" este modul în care FiveM trimite jucătorilor fișierele personalizate ale jocului (modele, texturi, hărți, coliziuni) și le încarcă ca pe cele…"
 lang: "ro"
 generated: true
 ---
@@ -13,74 +13,72 @@ generated: true
 
 # Streaming și limitele asset-urilor
 
-"Streaming" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use, but heavy assets are the first cause of invisible cars, missing textures and long downloads.
+„Streaming" este modul în care FiveM trimite jucătorilor fișierele personalizate ale jocului (modele, texturi, hărți, coliziuni) și le încarcă ca pe cele proprii ale jocului. Este simplu de folosit, dar asset-urile grele sunt prima cauză a mașinilor invizibile, a texturilor lipsă și a descărcărilor lungi.
 
-## How the stream folder works
+## Cum funcționează folderul stream
 
-- Every file inside a resource's `stream/` folder (subfolders included) is sent to clients and registered with the game. No manifest line is needed.
-- On FiveM for GTAV Enhanced, a `stream_enhanced/` folder is loaded **instead of** `stream/` when it exists. One resource can ship both to support Legacy and Enhanced.
-- Files are matched **by name**. Two resources streaming `police.yft` fight: the one started last wins. A file named like a game file replaces it.
-- Data files (`.meta`) are not streamed: declare them with `files` and `data_file` (see [Add vehicles](vehicles.md)).
+- Fiecare fișier din folderul `stream/` al unei resurse (subfolderele incluse) este trimis clienților și înregistrat în joc. Nu este nevoie de nicio linie în manifest.
+- Pe FiveM for GTAV Enhanced, un folder `stream_enhanced/` se încarcă **în locul** lui `stream/` când există. O resursă poate livra ambele, ca să suporte Legacy și Enhanced.
+- Fișierele se potrivesc **după nume**. Două resurse care transmit `police.yft` se bat: cea pornită ultima câștigă. Un fișier numit ca un fișier al jocului îl înlocuiește.
+- Fișierele de date (`.meta`) nu sunt transmise prin streaming: declară-le cu `files` și `data_file` (vezi [Adaugă vehicule](vehicles.md)).
 
-| Extension | Content |
+| Extensie | Conținut |
 |---|---|
-| `.yft` | Fragment model (vehicles, breakable objects) |
-| `.ydr` | Drawable model (props) |
-| `.ydd` | Drawable dictionary (clothing, ped parts) |
-| `.ytd` | Texture dictionary |
-| `.ybn` | Collision |
-| `.ymap` / `.ytyp` | Map placement / archetypes |
-| `.ymt` | Ped variation data (clothing) |
-| `.ypt` | Particle effects |
+| `.yft` | Model fragment (vehicule, obiecte care se sparg) |
+| `.ydr` | Model drawable (props) |
+| `.ydd` | Dicționar de drawables (haine, părți de ped) |
+| `.ytd` | Dicționar de texturi |
+| `.ybn` | Coliziune |
+| `.ymap` / `.ytyp` | Plasare pe hartă / archetype-uri |
+| `.ymt` | Date de variație ped (haine) |
+| `.ypt` | Efecte de particule |
 
-## 1. Watch the size warnings
+## 1. Urmărește avertismentele de dimensiune
 
-When a resource starts, the server console checks each streamed asset. Above a size it prints a warning such as:
+Când pornește o resursă, consola serverului verifică fiecare asset transmis. Peste o anumită dimensiune afișează un avertisment precum:
 
 ```text
 Asset mypack/myvehicle.ytd uses 42.5 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
 ```
 
 {: .warning }
-**Atenție:** Treat every warning as a bug. The community target is **under 16 MiB of physical memory per asset**; warnings grow louder above 32 and 48 MiB. Those thresholds come from community testing, not from an official Cfx table.
+**Atenție:** Tratează fiecare avertisment ca pe un bug. Ținta comunității este **sub 16 MiB de memorie fizică pe asset**; avertismentele devin mai serioase peste 32 și 48 MiB. Aceste praguri provin din teste ale comunității, nu dintr-un tabel oficial Cfx.
 
-## 2. Optimise textures
+## 2. Optimizează texturile
 
-Textures (`.ytd`) are almost always the problem: a single 4096×4096 texture weighs more than an entire well-made car.
+Texturile (`.ytd`) sunt aproape întotdeauna problema: o singură textură de 4096×4096 cântărește mai mult decât o mașină întreagă, bine făcută.
 
-1. Open the `.ytd` in a texture editor ([Asset tools](asset-tools.md): CodeWalker or OpenIV) and export the textures.
-2. Downscale the big ones: 4096 → 2048 or 1024 is invisible in game for most surfaces. Keep sizes as powers of two (512, 1024, 2048).
-3. Save in compressed DXT formats: DXT1 (BC1) without transparency, DXT5 (BC3) with transparency. Uncompressed formats (A8R8G8B8) are four to eight times bigger.
-4. Generate mipmaps, or the texture flickers at a distance and costs more memory.
-5. Re-import into the `.ytd` and check the console again.
+1. Deschide `.ytd` într-un editor de texturi ([Unelte pentru asset-uri](asset-tools.md): CodeWalker sau OpenIV) și exportă texturile.
+2. Micșorează-le pe cele mari: 4096 → 2048 sau 1024 nu se vede în joc pe majoritatea suprafețelor. Păstrează dimensiunile ca puteri ale lui doi (512, 1024, 2048).
+3. Salvează în formate comprimate DXT: DXT1 (BC1) fără transparență, DXT5 (BC3) cu transparență. Formatele necomprimate (A8R8G8B8) sunt de patru până la opt ori mai mari.
+4. Generează mipmaps, altfel textura pâlpâie la distanță și costă mai multă memorie.
+5. Reimportă în `.ytd` și verifică din nou consola.
 
 {: .tip }
-**Sfat:** Fix the source pack once rather than every server: if you sell or share assets, ship them already under 16 MiB.
+**Sfat:** Repară pachetul sursă o singură dată, nu pe fiecare server: dacă vinzi sau împarți asset-uri, livrează-le deja sub 16 MiB.
 
-## 3. Keep downloads reasonable
+## 3. Ține descărcările rezonabile
 
-- Every player downloads everything you stream when they first join, and again after each change. Remove what you do not use.
-- Group many small files in a few resources rather than hundreds of tiny ones.
-- Players with little memory can lower `str_maxVehicleTextureRes` (client console, default `1024`) to limit vehicle textures, at the cost of quality.
+- Fiecare jucător descarcă tot ce transmiți prin streaming când intră prima dată și din nou după fiecare schimbare. Elimină ce nu folosești.
+- Grupează multe fișiere mici în câteva resurse, nu sute de resurse mărunte.
+- Jucătorii cu puțină memorie pot reduce `str_maxVehicleTextureRes` (consola clientului, implicit `1024`) ca să limiteze texturile vehiculelor, în schimbul calității.
 
-## 4. Legacy and Enhanced
+## 4. Legacy și Enhanced
 
-Assets made for GTA V Legacy (Gen8) must be converted for FiveM for GTAV Enhanced (Gen9). Cfx's **Alchemist** (Windows 11, from the [Cfx Portal](https://portal.cfx.re/)) converts a folder of Legacy assets and can also clean up ("refine") Legacy assets made with old tools. Put the converted files in `stream_enhanced/`.
+Asset-urile făcute pentru GTA V Legacy (Gen8) trebuie convertite pentru FiveM for GTAV Enhanced (Gen9). **Alchemist** de la Cfx (Windows 11, de pe [Cfx Portal](https://portal.cfx.re/)) convertește un folder de asset-uri Legacy și poate curăța („refine") și asset-uri Legacy făcute cu unelte vechi. Pune fișierele convertite în `stream_enhanced/`.
 
-## Troubleshooting
+## Depanare
 
-| Problem | Fix |
+| Problemă | Remediu |
 |---|---|
-| Car or prop invisible, or low detail only | Oversized asset: shrink its textures. |
-| Textures pop in and out while driving | Too much streamed memory around the player: optimise the biggest `.ytd` files first. |
-| Two different models show for the same name | Two resources stream a file with the same name: rename or remove one. |
-| Changes not visible | `refresh`, restart the resource, and reconnect (clients cache streamed files). |
-| Asset works on Legacy, not on Enhanced | Not converted: run it through Alchemist and use `stream_enhanced/`. |
+| Mașină sau prop invizibil sau doar cu detaliu redus | Asset prea mare: micșorează-i texturile. |
+| Texturile apar și dispar în timp ce conduci | Prea multă memorie transmisă în jurul jucătorului: optimizează mai întâi cele mai mari fișiere `.ytd`. |
+| Se văd două modele diferite pentru același nume | Două resurse transmit un fișier cu același nume: redenumește sau elimină una. |
+| Schimbările nu se văd | `refresh`, repornește resursa și reconectează-te (clienții țin în cache fișierele transmise). |
+| Asset-ul merge pe Legacy, nu pe Enhanced | Neconvertit: trece-l prin Alchemist și folosește `stream_enhanced/`. |
 
-## Next steps
+## Pașii următori
 
-- [Asset tools](asset-tools.md).
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- [Unelte pentru asset-uri](asset-tools.md).
 
 <small>Surse: [Cfx: introduction to resources](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/), [Cfx: what's changed in FiveM for GTAV Enhanced (stream_enhanced)](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [Cfx: client console commands (str_maxVehicleTextureRes)](https://docs.fivem.net/docs/client-manual/console-commands/), [Cfx forum: optimize texture size, fixing oversized assets](https://forum.cfx.re/t/how-to-optimize-texture-size-fixing-oversized-assets-bring-any-texture-dictionary-under-16-mb-physical-memory/1764640), [Cfx: Alchemist](https://docs.fivem.net/docs/alchemist/). Consultat la 2026-12-13.</small>

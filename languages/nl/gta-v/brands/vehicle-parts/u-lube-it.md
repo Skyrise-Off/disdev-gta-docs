@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ULubeIt-Products-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Vehicle products</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Voertuigproducten</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 ## Producten
 
-- Car care products
+- Auto-onderhoudsproducten
 
 
 <small>Bronnen: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

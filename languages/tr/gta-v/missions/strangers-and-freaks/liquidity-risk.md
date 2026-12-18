@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Dive Bomber**: Land in water with the parachute closed.
-- **Sky Blazer**: 8 flips on the Blazer.
+- **Dive Bomber**: Kapalı paraşütle suya in.
+- **Sky Blazer**: Blazer ile 8 takla.
 
 
 <small>Kaynaklar: GTA Wiki ([Liquidity Risk](https://gta.fandom.com/wiki/Liquidity_Risk)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

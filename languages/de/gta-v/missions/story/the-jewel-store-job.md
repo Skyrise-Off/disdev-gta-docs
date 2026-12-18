@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Los Santos, Teil I</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Darnell Bros., La Mesa, Vangelico, Rockford Hills, Los Santos River, La Mesa</span></dd></div>
@@ -37,15 +37,13 @@ Diese Mission ist ein Überfall: [The Jewel Store Job](../../heists/the-jewel-st
 
 ## Goldmedaillen-Ziele
 
-- **Quick Grab**: Jewels grabbed in under 50 s.
-- **Protégé Protected**: Keep Franklin safe in the LS River chase.
-- **Clean Sweep**: All 20 display cases emptied.
+- **Quick Grab**: Schmuck in unter 50 s eingesackt.
+- **Protégé Protected**: Franklin bei der Verfolgungsjagd am LS River in Sicherheit halten.
+- **Clean Sweep**: Alle 20 Vitrinen ausgeräumt.
 
 ## Freigeschaltete Inhalte
 
-- Ammu-Nation: Carbine Rifle and Tear Gas
+- Ammu-Nation: Carbine Rifle und Tear Gas
 - Ammu-Nation: Special Carbine
 
 <small>Quellen: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Park ranger"
+title: "Garde forestier"
 parent: "Services publics"
 grand_parent: "Métiers roleplay"
 nav_order: 31
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/park-ranger.html"
-description: "Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks."
+description: "Gardes forestiers qui surveillent les parcs et la campagne. Ne fait pas partie des métiers par défaut des frameworks."
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Park ranger
+# Garde forestier
 
-Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks.
+Gardes forestiers qui surveillent les parcs et la campagne. Ne fait pas partie des métiers par défaut des frameworks.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">Idée de roleplay</span></dd></div>
@@ -48,14 +48,12 @@ Cette page est une idée de roleplay, pas quelque chose que le jeu montre : seul
 
 ## Idées d’activités
 
-- Patrols of the hills and trails
-- Wildlife and hunting checks
-- Search and rescue of lost hikers
+- Patrouilles des collines et des sentiers
+- Contrôles de la faune et de la chasse
+- Recherche et sauvetage de randonneurs perdus
 
 ## Sources
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = métiers et activités présentés par le jeu ; frameworks = métiers et gangs par défaut lus dans le code public (commit et date indiqués) ; ideas = idées de métiers roleplay de DisDev, pas des faits du jeu.
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

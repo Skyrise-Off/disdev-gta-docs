@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm I</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Bertolt Beach House, Pacific Bluffs, Los Santos</span></dd></div>
@@ -35,37 +35,35 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Not a Scratch**: The repossessed car handed over almost intact.
-- **Focused Driver**: Franklin's special ability on for 7 s.
-- **Winner**: Beat Lamar in the race.
-- **We Come in Peace**: Do not run over any alien in the film studio.
+- **Not a Scratch**: Haczedilen araç neredeyse hasarsız teslim edildi.
+- **Focused Driver**: Franklin'in özel yeteneği 7 sn açık.
+- **Winner**: Yarışta Lamar'ı geç.
+- **We Come in Peace**: Film stüdyosunda hiçbir uzaylıyı ezme.
 
 ## Açılan içerik
 
-- Barber Shops
+- Berberler
 - Atomic Blimp
-- Stunt Plane Time Trials
+- Akrobasi Uçağı Zaman Yarışları
 - Ammu-Nation
-- Ammu-Nation Shooting Ranges
+- Ammu-Nation Atış Poligonları
 - Los Santos Customs
-- Car Washes
+- Oto Yıkamalar
 - Beeker's Garage
-- Movie Theaters
-- Strip Club
-- Cable Cars
-- Fairground Rides
-- Stunt Jumps
+- Sinemalar
+- Striptiz Kulübü
+- Teleferikler
+- Lunapark Oyuncakları
+- Akrobasi Atlayışları
 - Soapboxers
-- Prostitutes
-- Taxi Fares
-- Stock Markets
-- Convenience Stores
+- Fahişeler
+- Taksi Yolcuları
+- Borsalar
+- Marketler
 - Monkey Mosaics
-- Peyote Plants
-- Franklin's Safehouse
-- Franklin's Buffalo S
-- Franklin playable
+- Peyote Bitkileri
+- Franklin'in Sığınağı
+- Franklin'in Buffalo S'i
+- Franklin oynanabilir
 
 <small>Kaynaklar: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

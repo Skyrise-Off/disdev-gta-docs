@@ -25,7 +25,7 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Abigail Mathers</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Sonar Collections Dock, Paleto Cove</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Sonar Collections Dock bought</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Sonar Collections Dock gekocht</span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval"><a href="../strangers-and-freaks/what-lies-beneath.html">What Lies Beneath</a></span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ De wiki noemt geen gouden-medaille-doel.
 
 
 <small>Bronnen: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

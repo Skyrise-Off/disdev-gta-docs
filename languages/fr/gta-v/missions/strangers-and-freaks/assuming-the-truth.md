@@ -25,7 +25,7 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Donnée par</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Grapeseed</span></dd></div>
-<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a>, $5,000 given to the Epsilon Program</span></dd></div>
+<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a>, $5,000 donnés au programme Epsilon</span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a></span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([Assuming the Truth](https://gta.fandom.com/wiki/Assuming_the_Truth)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

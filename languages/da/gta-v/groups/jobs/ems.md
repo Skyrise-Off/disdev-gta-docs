@@ -1,21 +1,21 @@
 ---
-title: "Paramedic and doctor"
+title: "Paramediciner og læge"
 parent: "Offentlige tjenester"
 grand_parent: "Roleplay-job"
 nav_order: 15
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/ems.html"
-description: "Paramedics and doctors who answer emergency calls and treat injured players."
+description: "Paramedicinere og læger, der besvarer nødopkald og behandler tilskadekomne spillere."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Paramedic and doctor
+# Paramediciner og læge
 
-Paramedics and doctors who answer emergency calls and treat injured players.
+Paramedicinere og læger, der besvarer nødopkald og behandler tilskadekomne spillere.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -48,14 +48,12 @@ Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og gra
 
 ## Idéer til aktiviteter
 
-- Emergency calls by ambulance
-- Hospital shifts
-- Helicopter rescue
+- Nødopkald i ambulance
+- Vagter på hospitalet
+- Redning med helikopter
 
 ## Kilder
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs og aktiviteter vist af spillet; frameworks = standardjobs og -bander læst i den offentlige kode (commit og dato angivet); ideas = DisDevs ideer til roleplay-jobs, ikke fakta fra spillet.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

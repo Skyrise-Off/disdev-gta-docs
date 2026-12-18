@@ -1,21 +1,21 @@
 ---
-title: "Hunting"
+title: "Chasse"
 parent: "Métiers du mode histoire"
 grand_parent: "Métiers"
 nav_order: 2
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/hunting.html"
-description: "Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between 5:00 and 19:00, once he has met Cletus. Each kill is photographed and sent…"
+description: "Trevor peut chasser dans la réserve naturelle de l'État du mont Chiliad (comté de Blaine) entre 5 h et 19 h, une fois qu'il a rencontré Cletus. Chaque…"
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Hunting
+# Chasse
 
-Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between 5:00 and 19:00, once he has met Cletus. Each kill is photographed and sent to Cletus, who pays according to the animal and the shot. A Blazer waits outside the trailer.
+Trevor peut chasser dans la réserve naturelle de l'État du mont Chiliad (comté de Blaine) entre 5 h et 19 h, une fois qu'il a rencontré Cletus. Chaque animal abattu est photographié et envoyé à Cletus, qui paie selon l'animal et le tir. Un Blazer attend devant la caravane.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">Mode histoire</span></dd></div>
@@ -39,5 +39,3 @@ Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between
 - <a href="https://gta.fandom.com/wiki/Hunting" target="_blank" rel="noopener">GTA Wiki: Hunting</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

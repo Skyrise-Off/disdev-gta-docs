@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del III</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Los Santos International Airport</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 ## Guldmedaljmål
 
-- **Time**: Under 05:30 in total.
-- **Floor It**: Max out the speed of any car.
-- **Clean Escape**: Wanted level shaken off in under 02:00.
-- **News Hound**: Weazel News camera view kept for 15 s.
+- **Time**: Under 05:30 totalt.
+- **Floor It**: Maxa hastigheten på valfri bil.
+- **Clean Escape**: Efterlysningen avskakad på under 02:00.
+- **News Hound**: Weazel News-kamerans vy hållen i 15 s.
 
 
 <small>Källor: GTA Wiki ([Legal Trouble](https://gta.fandom.com/wiki/Legal_Trouble)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -19,12 +19,12 @@ nav_url: "/cs/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Coolhand-Lube-Motor-Oil-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Motor oil</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Motorový olej</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Stav</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">Aktivní</span></dd></div>
 <div><dt>Soubor loga</dt><dd><span class="vval"><code>Coolhand-Lube-Motor-Oil-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Coolhand Lube](https://gta.fandom.com/wiki/Coolhand_Lube)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -1,10 +1,10 @@
 ---
-title: "Unique races"
+title: "Courses uniques"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/unique-races.html"
-description: "40 races at six venues with entry and vehicle rental fees; first place pays more than both. Winning one opens the next. Seen in: Dealer's Choice opens Hit…"
+description: "40 courses sur six sites avec droits d'inscription et de location de véhicule ; la première place rapporte plus que les deux réunis. En gagner une ouvre la…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/fr/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Unique races
+# Courses uniques
 
-40 races at six venues with entry and vehicle rental fees; first place pays more than both. Winning one opens the next. Seen in: Dealer's Choice opens Hit 'N Run VC races, Billy's questline opens Thrillbilly Mud Club races.
+40 courses sur six sites avec droits d'inscription et de location de véhicule ; la première place rapporte plus que les deux réunis. En gagner une ouvre la suivante. Vus dans : Dealer's Choice ouvre les courses de Hit 'N Run VC, la série de quêtes de Billy ouvre les courses du Thrillbilly Mud Club.
 
 <dl class="dd-facts">
-<div><dt>Nature de la source</dt><dd><span class="vval">Activity sport</span></dd></div>
+<div><dt>Nature de la source</dt><dd><span class="vval">Activité sportive</span></dd></div>
 <div><dt>Fiabilité</dt><dd><span class="vval">Une seule source</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Hit 'N Run VC, Animal Crackers, Gellhorn International Raceway</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval"><a href="../characters.html">Yago Jimenez, Billy</a></span></dd></div>
@@ -28,5 +28,3 @@ nav_url: "/fr/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Unique_Races" target="_blank" rel="noopener">GTA Wiki: Unique Races</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

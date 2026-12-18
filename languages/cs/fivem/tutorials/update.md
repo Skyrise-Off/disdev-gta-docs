@@ -4,7 +4,7 @@ parent: "Návody"
 grand_parent: "FiveM"
 nav_order: 11
 permalink: "/cs/fivem/tutorials/update.html"
-description: "Keeping a server up to date means three things: the server program (artifacts, with txAdmin inside), your resources, and the game build players load."
+description: "Udržovat server aktuální znamená tři věci: program serveru (artifacts, s txAdmin uvnitř), tvé resourcy a build hry, který hráči načítají."
 lang: "cs"
 generated: true
 ---
@@ -13,64 +13,62 @@ generated: true
 
 # Aktualizace serveru
 
-Keeping a server up to date means three things: the server program (artifacts, with txAdmin inside), your resources, and the game build players load.
+Udržovat server aktuální znamená tři věci: program serveru (artifacts, s txAdmin uvnitř), tvé resourcy a build hry, který hráči načítají.
 
-## Why it matters
+## Proč na tom záleží
 
-- Cfx supports a **recommended** artifact until six weeks after the next one, a **latest** one until two weeks after the next one.
-- Outdated servers show players an end-of-support (grey) or end-of-life (red) warning. Unsupported artifacts older than three months are no longer joinable from the server browser.
+- Cfx podporuje **recommended** artifact do šesti týdnů po vydání dalšího, **latest** do dvou týdnů po vydání dalšího.
+- Zastaralé servery ukazují hráčům varování o konci podpory (šedé) nebo konci životnosti (červené). K nepodporovaným artifacts starším než tři měsíce se už nelze připojit ze seznamu serverů.
 
-## 1. Update the artifacts (and txAdmin)
+## 1. Aktualizace artifacts (a txAdmin)
 
-txAdmin ships inside FXServer: updating the artifacts updates txAdmin too.
+txAdmin je součástí FXServeru: aktualizací artifacts se aktualizuje i txAdmin.
 
-1. Announce a restart and stop the server (txAdmin → *Stop*).
-2. **Back up** the artifacts folder (`server/`), your `txData/` and your database.
-3. Download the new **Latest Recommended** build ([Windows](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) or [Linux](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/)).
-4. Delete the **content** of `server/` and extract the new build into it. On Linux: `rm -rf alpine run.sh` in that folder, then `tar xf fx.tar.xz`.
-5. Start the server as before and check the console and the version shown by txAdmin.
+1. Oznam restart a zastav server (txAdmin → *Stop*).
+2. **Zálohuj** složku artifacts (`server/`), svůj `txData/` a databázi.
+3. Stáhni nový build **Latest Recommended** ([Windows](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) nebo [Linux](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/)).
+4. Smaž **obsah** `server/` a rozbal do ní nový build. Na Linuxu: `rm -rf alpine run.sh` v té složce, pak `tar xf fx.tar.xz`.
+5. Spusť server jako dříve a zkontroluj konzoli a verzi zobrazenou v txAdmin.
 
 {: .warning }
-**Pozor:** Only replace the artifacts folder. Your resources, `server.cfg` and txAdmin data live in `txData/` (or your server-data folder) and must not be deleted.
+**Pozor:** Nahrazuj jen složku artifacts. Tvé resourcy, `server.cfg` a data txAdmin jsou v `txData/` (nebo ve tvé složce server-data) a nesmí se mazat.
 
 {: .tip }
-**Tip:** Try a new artifact on a test copy first, especially a *Latest Optional* one. If something breaks, put the backup of `server/` back: going back is just swapping folders.
+**Tip:** Nový artifact nejdřív zkus na testovací kopii, zejména *Latest Optional*. Když se něco rozbije, vrať zálohu `server/`: návrat je jen výměna složek.
 
-## 2. Update your resources
+## 2. Aktualizace resourců
 
-1. Read the changelog or release notes of each resource before updating: look for **breaking changes**, new dependencies and SQL migrations.
-2. Keep your own changes out of the original files when you can (config files, `editable` files), so an update does not overwrite them.
-3. Replace the folder with the new release, keep your config, run the SQL migration if there is one.
-4. Update the core first, in order: oxmysql → ox_lib → framework → ox_inventory/ox_target → the rest.
-5. Restart the server and read the console.
+1. Před aktualizací si přečti changelog nebo poznámky k vydání každého resourcu: hledej **zásadní změny**, nové závislosti a migrace SQL.
+2. Vlastní změny drž mimo původní soubory, kdykoli to jde (konfigurační soubory, soubory `editable`), aby je aktualizace nepřepsala.
+3. Nahraď složku novým vydáním, ponech svou konfiguraci, spusť migraci SQL, pokud existuje.
+4. Jádro aktualizuj jako první, v pořadí: oxmysql → ox_lib → framework → ox_inventory/ox_target → zbytek.
+5. Restartuj server a přečti si konzoli.
 
 {: .note }
-**Poznámka:** Resources installed with Git can be updated with `git pull` in their folder; check for conflicts with your local edits first.
+**Poznámka:** Resourcy nainstalované přes Git lze aktualizovat pomocí `git pull` v jejich složce; předem zkontroluj konflikty s lokálními úpravami.
 
-## 3. Choose the game build
+## 3. Výběr buildu hry
 
-The game build decides which DLC content (vehicles, clothing, interiors) exists on your server. It is read at startup only:
+Build hry rozhoduje, jaký obsah DLC (vozidla, oblečení, interiéry) na serveru existuje. Čte se jen při startu:
 
 ```cfg
 sv_enforceGameBuild 3889
 ```
 
-1. Check that your resources support the build you want (maps and clothing packs often name a minimum).
-2. Change the line, restart the whole server, connect once: players switch build automatically.
-3. After a build change, check add-on clothing and anything that stores clothing indexes.
+1. Ověř, že tvé resourcy podporují build, který chceš (mapy a balíčky oblečení často uvádějí minimum).
+2. Změň řádek, restartuj celý server, jednou se připoj: hráči přepnou build automaticky.
+3. Po změně buildu zkontroluj add-on oblečení a vše, co ukládá indexy oblečení.
 
-All builds, aliases and what each one adds: [sv_enforceGameBuild](../basics/sv-enforcegamebuild.md).
+Všechny buildy, aliasy a co který přidává: [sv_enforceGameBuild](../basics/sv-enforcegamebuild.md).
 
-## Troubleshooting
+## Řešení potíží
 
-| Problem | Fix |
+| Problém | Oprava |
 |---|---|
-| Server does not start after an update | Restore the previous `server/` folder, then update the resource that fails (often an old one using a removed feature). |
-| txAdmin asks to set up again | You deleted `txData/` or changed its location: restore it or start with the same `txDataPath`. |
-| SQL errors after a resource update | A migration was not run: apply the resource's SQL update. |
-| New DLC vehicles do not spawn | The game build is too low: raise `sv_enforceGameBuild`. |
-| Players see an end-of-life warning | The artifacts are too old: update them (step 1). |
-
-<small>Technické popisy jsou v angličtině.</small>
+| Server po aktualizaci nestartuje | Obnov předchozí složku `server/`, pak aktualizuj resource, který selhává (často starý, používající odstraněnou funkci). |
+| txAdmin žádá o nové nastavení | Smazal jsi `txData/` nebo změnil jeho umístění: obnov ho, nebo spusť se stejným `txDataPath`. |
+| Chyby SQL po aktualizaci resourcu | Nebyla spuštěna migrace: aplikuj SQL aktualizaci resourcu. |
+| Nová vozidla z DLC se nespawnují | Build hry je příliš nízký: zvyš `sv_enforceGameBuild`. |
+| Hráči vidí varování o konci životnosti | Artifacts jsou příliš staré: aktualizuj je (krok 1). |
 
 <small>Zdroje: [Cfx: txAdmin (updates come with FXServer)](https://docs.fivem.net/docs/resources/txAdmin/), [Cfx: server download](https://docs.fivem.net/docs/server-download/), [Cfx: end of support and end of life of server builds](https://docs.fivem.net/docs/server-manual/end-of-support-end-of-life/), [Cfx: server commands (sv_enforceGameBuild)](https://docs.fivem.net/docs/server-manual/server-commands/), [ESX: updating](https://documentation.esx-framework.org/legacy/updating). Navštíveno 2026-12-13.</small>

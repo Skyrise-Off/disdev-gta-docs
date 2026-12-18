@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Blaine County, deel II</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Great Ocean Highway, North Chumash, Sandy Shores Airfield, Sandy Shores, Raton Canyon, Blaine County</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Time**: Under 9:00 in total.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Headshots**: 3 headshot kills.
-- **Thin the Herd**: No animal killed.
+- **Time**: In totaal onder 9:00.
+- **Accuracy**: Schietnauwkeurigheid: 70% of beter.
+- **Headshots**: 3 kills met een headshot.
+- **Thin the Herd**: Geen enkel dier gedood.
 
 
 <small>Bronnen: GTA Wiki ([Predator (mission)](https://gta.fandom.com/wiki/Predator_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

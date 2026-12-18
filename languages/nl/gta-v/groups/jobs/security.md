@@ -1,21 +1,21 @@
 ---
-title: "Security guard and convoy driver"
+title: "Bewaker en konvooichauffeur"
 parent: "Beveiliging en premies"
 grand_parent: "Roleplay-banen"
 nav_order: 28
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/security.html"
-description: "Private guards for buildings, convoys and events."
+description: "Particuliere bewakers voor gebouwen, konvooien en evenementen."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security guard and convoy driver
+# Bewaker en konvooichauffeur
 
-Private guards for buildings, convoys and events.
+Particuliere bewakers voor gebouwen, konvooien en evenementen.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-idee</span></dd></div>
@@ -51,19 +51,17 @@ Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banenn
 
 ## Ideeën voor activiteiten
 
-- Guarding a site
-- Escorting cash or people
-- Event security
+- Een locatie bewaken
+- Geld of personen begeleiden
+- Beveiliging bij evenementen
 
 ## Gerelateerde pagina’s
 
-- <a href="organizations.html">Organizations (CEO and VIP)</a> (GTA Online)
-- <a href="security-contracts.html">Security Contracts</a> (GTA Online)
+- <a href="organizations.html">Organizations (CEO en VIP)</a> (GTA Online)
+- <a href="security-contracts.html">Beveiligingscontracten</a> (GTA Online)
 
 ## Bronnen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs en activiteiten die de game toont; frameworks = standaardjobs en -gangs uit de openbare code (commit en datum vermeld); ideas = roleplay-jobideeën van DisDev, geen feiten uit de game.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

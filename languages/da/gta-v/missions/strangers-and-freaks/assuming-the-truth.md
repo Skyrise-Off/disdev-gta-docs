@@ -25,7 +25,7 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Grapeseed</span></dd></div>
-<div><dt>Låses op af</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a>, $5,000 given to the Epsilon Program</span></dd></div>
+<div><dt>Låses op af</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a>, $5,000 givet til Epsilon-programmet</span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a></span></dd></div>
 <div><dt>Belønning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Wikien angiver ingen guldmedaljemål.
 
 
 <small>Kilder: GTA Wiki ([Assuming the Truth](https://gta.fandom.com/wiki/Assuming_the_Truth)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -1,10 +1,10 @@
 ---
-title: "Police boat and helicopter"
+title: "Barco e helicóptero da polícia"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/groups/police-boat.html"
-description: "A top-down screenshot of the Shitzu Squalo boat shows a police boat close by and a police helicopter overhead."
+description: "Uma captura de tela vista de cima do barco Shitzu Squalo mostra um barco da polícia por perto e um helicóptero da polícia sobrevoando."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"
@@ -12,12 +12,12 @@ nav_url: "/pt-br/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police boat and helicopter
+# Barco e helicóptero da polícia
 
-A top-down screenshot of the Shitzu Squalo boat shows a police boat close by and a police helicopter overhead.
+Uma captura de tela vista de cima do barco Shitzu Squalo mostra um barco da polícia por perto e um helicóptero da polícia sobrevoando.
 
 <dl class="dd-facts">
-<div><dt>Tipo de fonte</dt><dd><span class="vval">screenshot</span></dd></div>
+<div><dt>Tipo de fonte</dt><dd><span class="vval">captura de tela</span></dd></div>
 <div><dt>Confiabilidade</dt><dd><span class="vval">Oficial (Rockstar)</span></dd></div>
 </dl>
 
@@ -28,5 +28,3 @@ A top-down screenshot of the Shitzu Squalo boat shows a police boat close by and
 - <a href="https://www.rockstargames.com/VI/editions" target="_blank" rel="noopener">Rockstar: editions</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

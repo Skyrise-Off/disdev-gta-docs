@@ -35,10 +35,8 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Weed Killer**: Stealth takedown on the gardener.
-- **Pilferer**: Clothes taken unseen.
+- **Weed Killer**: Eliminare stealth a grădinarului.
+- **Pilferer**: Hainele luate nevăzut.
 
 
 <small>Surse: GTA Wiki ([Vinewood Souvenirs - Tyler](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Tyler)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -4,7 +4,7 @@ parent: "Útmutatók"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/hu/fivem/tutorials/database.html"
-description: "Most frameworks and scripts store players, money and items in a MySQL-compatible database, reached through the oxmysql resource. MariaDB is the usual choice."
+description: "A legtöbb framework és script MySQL-kompatibilis adatbázisban tárolja a játékosokat, a pénzt és a tárgyakat, az oxmysql resource-on keresztül. A MariaDB a…"
 lang: "hu"
 generated: true
 ---
@@ -13,23 +13,23 @@ generated: true
 
 # Az adatbázis előkészítése
 
-Most frameworks and scripts store players, money and items in a MySQL-compatible database, reached through the **oxmysql** resource. MariaDB is the usual choice.
+A legtöbb framework és script MySQL-kompatibilis adatbázisban tárolja a játékosokat, a pénzt és a tárgyakat, az **oxmysql** resource-on keresztül. A MariaDB a szokásos választás.
 
-## What you need
+## Amire szükséged van
 
-- A running server ([Windows](install-windows.md) or [Linux](install-linux.md)).
-- On Windows, [HeidiSQL](https://www.heidisql.com/) to look at the data (the MariaDB installer can install it too).
+- Egy futó szerver ([Windows](install-windows.md) vagy [Linux](install-linux.md)).
+- Windowson a [HeidiSQL](https://www.heidisql.com/) az adatok megtekintéséhez (a MariaDB telepítője is telepítheti).
 
 {: .note }
-**Megjegyzés:** Qbox asks for MariaDB (10.9 or later at the time of writing); MySQL and XAMPP are not supported there. oxmysql recommends MariaDB too: many resources were written for MySQL 5.7 and can fail on MySQL 8.
+**Megjegyzés:** A Qbox MariaDB-t kér (az írás idején 10.9 vagy újabb); a MySQL és az XAMPP ott nem támogatott. Az oxmysql is a MariaDB-t ajánlja: sok resource MySQL 5.7-re készült, és MySQL 8-on hibázhat.
 
-## 1. Install MariaDB
+## 1. A MariaDB telepítése
 
 **Windows**
 
-1. Download the MariaDB installer (`.msi`, a current LTS version) from [mariadb.org](https://mariadb.org/download/).
-2. Run it, keep the defaults, and set a strong password for the `root` user when asked.
-3. Keep *Install as service* checked so the database starts with Windows. The default port is **3306**.
+1. Töltsd le a MariaDB telepítőjét (`.msi`, egy aktuális LTS verzió) a [mariadb.org](https://mariadb.org/download/) oldalról.
+2. Futtasd, hagyd az alapbeállításokat, és amikor kéri, adj erős jelszót a `root` felhasználónak.
+3. Hagyd bejelölve az *Install as service* opciót, hogy az adatbázis a Windowsszal induljon. Az alapértelmezett port a **3306**.
 
 **Debian / Ubuntu**
 
@@ -39,11 +39,11 @@ sudo systemctl enable --now mariadb
 sudo mariadb-secure-installation
 ```
 
-Answer the questions: set a root password (or keep socket authentication), remove anonymous users, disallow remote root login, remove the test database.
+Válaszolj a kérdésekre: állíts be root jelszót (vagy tartsd meg a socket-hitelesítést), távolítsd el a névtelen felhasználókat, tiltsd le a távoli root-bejelentkezést, töröld a teszt adatbázist.
 
-## 2. Create the database and its user
+## 2. Az adatbázis és felhasználója létrehozása
 
-Give the server its own user that can only reach its own database. Open a SQL console (`sudo mariadb` on Linux, or the query tab of HeidiSQL logged in as `root`) and run:
+Adj a szervernek egy saját felhasználót, amely csak a saját adatbázisát éri el. Nyiss egy SQL-konzolt (`sudo mariadb` Linuxon, vagy a HeidiSQL lekérdezés lapja `root`-ként bejelentkezve), és futtasd:
 
 ```sql
 CREATE DATABASE fivem CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
@@ -53,58 +53,56 @@ FLUSH PRIVILEGES;
 ```
 
 {: .tip }
-**Tipp:** ESX lists `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE` and `ALTER` as the rights it needs. Granting everything on `fivem.*` only is simpler and still keeps the user away from other databases.
+**Tipp:** Az ESX a `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE` és `ALTER` jogokat sorolja fel szükségesként. Egyszerűbb mindent megadni a `fivem.*`-on, és ez is távol tartja a felhasználót a többi adatbázistól.
 
-With HeidiSQL instead: right-click the session → *Create new* → *Database*; then *Tools* → *User manager* → *Add*, give a name and a password, *Add object* → your database, tick the rights, *Save*.
+HeidiSQL-lel helyette: jobb klikk a munkamenetre → *Create new* → *Database*; majd *Tools* → *User manager* → *Add*, adj nevet és jelszót, *Add object* → az adatbázisod, jelöld be a jogokat, *Save*.
 
-## 3. Connect oxmysql
+## 3. Az oxmysql csatlakoztatása
 
-1. Put `oxmysql` in your resources (txAdmin recipes already include it).
-2. In `server.cfg`, set the connection string **before** any resource that uses the database, then start oxmysql first:
+1. Tedd az `oxmysql`-t a resource-aid közé (a txAdmin receptek már tartalmazzák).
+2. A `server.cfg`-ben add meg a kapcsolati stringet **bármely, az adatbázist használó resource előtt**, majd az oxmysql-t indítsd először:
 
 ```cfg
 set mysql_connection_string "mysql://fivem:change-this-password@localhost:3306/fivem?charset=utf8mb4"
 ensure oxmysql
 ```
 
-The other accepted form:
+A másik elfogadott forma:
 
 ```cfg
 set mysql_connection_string "user=fivem;password=change-this-password;host=localhost;port=3306;database=fivem"
 ```
 
 {: .warning }
-**Figyelem:** Always `set`, never `setr` or `sets`: those would send your password to every player or publish it. Avoid `; , / ? : @ & = + $ #` in the password, or use the second form if you must.
+**Figyelem:** Mindig `set`, soha `setr` vagy `sets`: azok a jelszavadat elküldenék minden játékosnak, vagy közzétennék. Kerüld a `; , / ? : @ & = + $ #` karaktereket a jelszóban, vagy használd a második formát, ha muszáj.
 
-Optional helpers:
+Opcionális segédek:
 
 ```cfg
 set mysql_slow_query_warning 150    # warn about slow queries
 set mysql_debug true                # print every query (development only)
 ```
 
-## 4. Import the SQL of a resource
+## 4. Egy resource SQL-jének importálása
 
-Many resources ship a `.sql` file. In HeidiSQL: select the `fivem` database, *File* → *Run SQL file*. On Linux:
+Sok resource `.sql` fájlt szállít. HeidiSQL-ben: válaszd ki a `fivem` adatbázist, *File* → *Run SQL file*. Linuxon:
 
 ```bash
 mariadb -u fivem -p fivem < /path/to/resource/install.sql
 ```
 
-## Troubleshooting
+## Hibaelhárítás
 
-| Problem | Fix |
+| Probléma | Megoldás |
 |---|---|
-| `ECONNREFUSED 127.0.0.1:3306` | MariaDB is not running, or listens on another port. Start the service, check the port. |
-| `Access denied for user` | Wrong user or password, or the user was created for another host. Recreate it for `localhost`. |
-| `Unknown database` | The name in the connection string does not match the database. |
-| Errors with special characters in names | The database is not `utf8mb4`: recreate it with the line above. |
-| `Table ... doesn't exist` | The SQL of the framework or resource was not imported. |
+| `ECONNREFUSED 127.0.0.1:3306` | A MariaDB nem fut, vagy másik porton hallgat. Indítsd el a szolgáltatást, ellenőrizd a portot. |
+| `Access denied for user` | Rossz felhasználó vagy jelszó, vagy a felhasználó másik hosztra lett létrehozva. Hozd létre újra `localhost`-ra. |
+| `Unknown database` | A kapcsolati stringben lévő név nem egyezik az adatbázis nevével. |
+| Hibák a nevekben lévő speciális karakterekkel | Az adatbázis nem `utf8mb4`: hozd létre újra a fenti sorral. |
+| `Table ... doesn't exist` | A framework vagy a resource SQL-je nem lett importálva. |
 
-## Next steps
+## Következő lépések
 
-- [Install a framework](framework.md).
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- [Telepíts egy frameworköt](framework.md).
 
 <small>Források: [oxmysql documentation](https://overextended.dev/oxmysql), [MariaDB downloads](https://mariadb.org/download/), [MariaDB: CREATE USER and GRANT](https://mariadb.com/kb/en/grant/), [HeidiSQL](https://www.heidisql.com/), [ESX: installation (database)](https://documentation.esx-framework.org/legacy/installation), [Qbox: installation](https://docs.qbox.re/installation). Megtekintve: 2026-12-13.</small>

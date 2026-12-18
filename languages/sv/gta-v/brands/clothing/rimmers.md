@@ -19,10 +19,10 @@ nav_url: "/sv/gta-v/brands/clothing.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Rimmers-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Fashion brand</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Modemärke</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Grundat</dt><dd><span class="vval">1974 (see logo)</span></dd></div>
+<div><dt>Grundat</dt><dd><span class="vval">1974 (se logotypen)</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Status</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>Rimmers-Logo.svg</code></span></dd></div>
@@ -38,5 +38,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Rimmers](https://gta.fandom.com/wiki/Rimmers)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Tow truck driver"
+title: "Abschleppwagenfahrer"
 parent: "Transport und Lieferung"
 grand_parent: "Roleplay-Jobs"
 nav_order: 19
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/tow.html"
-description: "Tow truck drivers who move broken or abandoned vehicles."
+description: "Abschleppwagenfahrer, die liegengebliebene oder verlassene Fahrzeuge wegbringen."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow truck driver
+# Abschleppwagenfahrer
 
-Tow truck drivers who move broken or abandoned vehicles.
+Abschleppwagenfahrer, die liegengebliebene oder verlassene Fahrzeuge wegbringen.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-Idee</span></dd></div>
@@ -44,18 +44,16 @@ Diese Seite ist eine Roleplay-Idee und nichts, was das Spiel zeigt: nur die Jobn
 
 ## Ideen für Aktivitäten
 
-- Calls from players
-- Impound runs
-- Roadside help
+- Anrufe von Spielern
+- Fahrten zum Abschlepphof
+- Pannenhilfe am Straßenrand
 
 ## Verwandte Seiten
 
-- <a href="tow-truck-service.html">Tow Truck Service</a> (GTA Online)
+- <a href="tow-truck-service.html">Abschleppdienst</a> (GTA Online)
 
 ## Quellen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = vom Spiel gezeigte Jobs und Aktivitäten; frameworks = Standard-Jobs und -Gangs, gelesen im öffentlichen Code (Commit und Datum angegeben); ideas = Roleplay-Job-Ideen von DisDev, keine Fakten des Spiels.
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

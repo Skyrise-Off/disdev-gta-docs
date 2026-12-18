@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel III</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Federal Investigation Bureau / Dave Norton</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Kortz Center, Pacific Bluffs</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Time**: Under 07:00 in total.
-- **Headshots**: 18 headshot kills.
-- **Buzz Off!**: Pursuing helicopter downed.
+- **Time**: In totaal onder 07:00.
+- **Headshots**: 18 kills met een headshot.
+- **Buzz Off!**: Achtervolgende helikopter neergehaald.
 
 
 <small>Bronnen: GTA Wiki ([The Wrap Up](https://gta.fandom.com/wiki/The_Wrap_Up)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

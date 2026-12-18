@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea I</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Bertolt Beach House, Pacific Bluffs, Los Santos</span></dd></div>
@@ -35,37 +35,35 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Not a Scratch**: The repossessed car handed over almost intact.
-- **Focused Driver**: Franklin's special ability on for 7 s.
-- **Winner**: Beat Lamar in the race.
-- **We Come in Peace**: Do not run over any alien in the film studio.
+- **Not a Scratch**: Mașina recuperată predată aproape intactă.
+- **Focused Driver**: Abilitatea specială a lui Franklin activă timp de 7 s.
+- **Winner**: Îl învingi pe Lamar în cursă.
+- **We Come in Peace**: Nu calci niciun extraterestru în studioul de film.
 
 ## Conținut deblocat
 
-- Barber Shops
+- Frizerii
 - Atomic Blimp
-- Stunt Plane Time Trials
+- Contra-cronometru cu avionul de acrobații
 - Ammu-Nation
-- Ammu-Nation Shooting Ranges
+- Poligoanele Ammu-Nation
 - Los Santos Customs
-- Car Washes
+- Spălătorii auto
 - Beeker's Garage
-- Movie Theaters
-- Strip Club
-- Cable Cars
-- Fairground Rides
-- Stunt Jumps
+- Cinematografe
+- Club de striptease
+- Telecabine
+- Atracții de târg
+- Salturi acrobatice
 - Soapboxers
-- Prostitutes
-- Taxi Fares
-- Stock Markets
-- Convenience Stores
+- Prostituate
+- Curse de taxi
+- Burse
+- Magazine de proximitate
 - Monkey Mosaics
-- Peyote Plants
-- Franklin's Safehouse
-- Franklin's Buffalo S
-- Franklin playable
+- Plante de peyote
+- Ascunzătoarea lui Franklin
+- Buffalo S al lui Franklin
+- Franklin jucabil
 
 <small>Surse: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

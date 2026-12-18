@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:White-Widow-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Clothing Company</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Kledingbedrijf</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([White Widow](https://gta.fandom.com/wiki/White_Widow)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -16,10 +16,10 @@ generated: true
 
 | Silah | Nereden alınır | Güvenilirlik |
 |---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Üretici: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Tek kaynak |
+| **Hawk &amp; Little Mediator**<br><small>Üretici: Hawk &amp; Little</small> | Ammu-Nation <small>(Gear Up'ta indirim)</small> | Tek kaynak |
 | **Wortham W-14**<br><small>Üretici: Wortham</small> | Ammu-Nation | Tek kaynak |
-| **Hillinger M306**<br><small>Üretici: Hillinger</small> | Yalnızca genişletilmiş Ammu-Nation <small>or HUNT (after unlock)</small> | Tek kaynak |
-| **Hillinger M306 TMR**<br><small>Üretici: Hillinger</small> | Bir etkinlik veya görev zincirinin ödülü <small>(gold medals at the shooting range)</small> | Tek kaynak |
+| **Hillinger M306**<br><small>Üretici: Hillinger</small> | Yalnızca genişletilmiş Ammu-Nation <small>veya HUNT (kilit açıldıktan sonra)</small> | Tek kaynak |
+| **Hillinger M306 TMR**<br><small>Üretici: Hillinger</small> | Bir etkinlik veya görev zincirinin ödülü <small>(atış poligonunda altın madalyalar)</small> | Tek kaynak |
 
 ## Kaynaklar
 
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -39,5 +39,3 @@ Wikien angiver ingen guldmedaljemål.
 
 
 <small>Kilder: GTA Wiki ([What Lies Beneath](https://gta.fandom.com/wiki/What_Lies_Beneath)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

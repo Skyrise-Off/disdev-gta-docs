@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/companies/culture.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:FullMoonTheater-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Theater</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Teatru</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">The Key Club</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Full Moon Film Theater](https://gta.fandom.com/wiki/Full_Moon_Film_Theater)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

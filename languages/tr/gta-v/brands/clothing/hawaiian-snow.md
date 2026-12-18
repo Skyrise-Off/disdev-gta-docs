@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:HawaiianSnow-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Sports apparel</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Spor giyim</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -37,9 +37,7 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 ## Ürünler
 
-- Merchandise
+- Ürünler (merchandise)
 
 
 <small>Kaynaklar: GTA Wiki ([Hawaiian Snow](https://gta.fandom.com/wiki/Hawaiian_Snow)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

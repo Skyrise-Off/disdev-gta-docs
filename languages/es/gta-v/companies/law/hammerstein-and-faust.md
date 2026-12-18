@@ -19,7 +19,7 @@ nav_url: "/es/gta-v/companies/law.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Hammerstein&Faust-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Law Firm</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Bufete de abogados</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Hammerstein &amp; Faust](https://gta.fandom.com/wiki/Hammerstein_&_Faust)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

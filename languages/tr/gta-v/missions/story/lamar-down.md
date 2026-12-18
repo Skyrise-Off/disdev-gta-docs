@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Los Santos, Bölüm III</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Franklin Clinton, Michael De Santa, Trevor Philips</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">3671 Whispymound Drive, Vinewood Hills, Paleto Forest Sawmill, Paleto Bay, Lamar Davis' House, Forum Drive</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Headshots**: 18 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Three Way**: Each of the 3 characters kills at least one enemy.
-- **Time**: Under 13:30 in total.
+- **Headshots**: 18 kafadan vurma.
+- **Accuracy**: Atış isabeti: %70 veya üstü.
+- **Three Way**: 3 karakterin her biri en az bir düşman öldürür.
+- **Time**: Toplamda 13:30'un altında.
 
 
 <small>Kaynaklar: GTA Wiki ([Lamar Down](https://gta.fandom.com/wiki/Lamar_Down)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

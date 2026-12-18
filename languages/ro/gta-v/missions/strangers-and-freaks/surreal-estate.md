@@ -35,10 +35,8 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Out of the Frying Pan**: No police attention.
-- **Pyromaniac**: Petrol trail poured in one clean go.
+- **Out of the Frying Pan**: Fără atenția poliției.
+- **Pyromaniac**: Dâra de benzină turnată dintr-o singură mișcare curată.
 
 
 <small>Surse: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

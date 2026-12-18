@@ -1,21 +1,21 @@
 ---
-title: "Park ranger"
+title: "Park korucusu"
 parent: "Kamu hizmetleri"
 grand_parent: "Roleplay meslekleri"
 nav_order: 31
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/park-ranger.html"
-description: "Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks."
+description: "Parkları ve kırsalı gözeten park korucuları. Framework'lerin varsayılan mesleklerinde yer almaz."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Park ranger
+# Park korucusu
 
-Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks.
+Parkları ve kırsalı gözeten park korucuları. Framework'lerin varsayılan mesleklerinde yer almaz.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -48,14 +48,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Patrols of the hills and trails
-- Wildlife and hunting checks
-- Search and rescue of lost hikers
+- Tepelerde ve patikalarda devriye
+- Yaban hayatı ve av kontrolleri
+- Kaybolan yürüyüşçüleri arama kurtarma
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

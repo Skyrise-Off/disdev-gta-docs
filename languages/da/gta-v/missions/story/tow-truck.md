@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del II</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Autopia Parkway, La Puerta, Los Santos, El Burro Heights</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Time**: Under 3:00 in total.
-- **Not a Scratch**: The Tow Truck handed over without a scratch.
-- **Truckin**: Max out the speed of the Tow Truck.
+- **Time**: Under 3:00 i alt.
+- **Not a Scratch**: Bjergningsbilen afleveret uden en ridse.
+- **Truckin**: Bjergningsbilens topfart nået.
 
 
 <small>Kilder: GTA Wiki ([Tow Truck (mission)](https://gta.fandom.com/wiki/Tow_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

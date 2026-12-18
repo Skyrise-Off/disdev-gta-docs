@@ -21,7 +21,7 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gioco</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte I</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Bertolt Beach House, Pacific Bluffs, Los Santos</span></dd></div>
@@ -35,37 +35,35 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Not a Scratch**: The repossessed car handed over almost intact.
-- **Focused Driver**: Franklin's special ability on for 7 s.
-- **Winner**: Beat Lamar in the race.
-- **We Come in Peace**: Do not run over any alien in the film studio.
+- **Not a Scratch**: L'auto da recuperare consegnata quasi intatta.
+- **Focused Driver**: Abilità speciale di Franklin attiva per 7 s.
+- **Winner**: Batti Lamar nella gara.
+- **We Come in Peace**: Non investire nessun alieno negli studi cinematografici.
 
 ## Contenuti sbloccati
 
-- Barber Shops
+- Barbieri
 - Atomic Blimp
-- Stunt Plane Time Trials
+- Prove a tempo con l'aereo acrobatico
 - Ammu-Nation
-- Ammu-Nation Shooting Ranges
+- Poligoni di tiro di Ammu-Nation
 - Los Santos Customs
-- Car Washes
+- Autolavaggi
 - Beeker's Garage
-- Movie Theaters
-- Strip Club
-- Cable Cars
-- Fairground Rides
-- Stunt Jumps
-- Soapboxers
-- Prostitutes
-- Taxi Fares
-- Stock Markets
-- Convenience Stores
-- Monkey Mosaics
-- Peyote Plants
-- Franklin's Safehouse
-- Franklin's Buffalo S
-- Franklin playable
+- Cinema
+- Strip club
+- Funivie
+- Giostre del luna park
+- Salti acrobatici
+- Soapboxer
+- Prostitute
+- Corse in taxi
+- Borse
+- Minimarket
+- Mosaici delle scimmie
+- Piante di peyote
+- Nascondiglio di Franklin
+- Buffalo S di Franklin
+- Franklin giocabile
 
 <small>Fonti: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

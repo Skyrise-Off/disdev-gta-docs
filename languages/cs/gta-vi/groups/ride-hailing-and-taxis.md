@@ -1,5 +1,5 @@
 ---
-title: "Ride-hailing and taxis (player as passenger)"
+title: "Sdílená jízda a taxi (hráč jako pasažér)"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
@@ -12,18 +12,18 @@ nav_url: "/cs/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Ride-hailing and taxis (player as passenger)
+# Sdílená jízda a taxi (hráč jako pasažér)
 
 <details class="dd-spoiler"><summary>Spoiler: podrobnosti příběhu. Kliknutím zobrazíte.</summary>
 
-RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lucia drove for RydeMe before the story and her suspended account starts the prologue robbery.
+Aplikace RydeMe a taxislužby nabízejí rychlé cestování; každý protagonista může zavolat taxi. Lucia před příběhem jezdila pro RydeMe a její pozastavený účet spouští loupež v prologu.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Druh zdroje</dt><dd><span class="vval">Service</span></dd></div>
+<div><dt>Druh zdroje</dt><dd><span class="vval">Služba</span></dd></div>
 <div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">celý stát</span></dd></div>
 </dl>
 
 ## Zdroje
@@ -32,5 +32,3 @@ RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lu
 - <a href="https://gta.wiki/w/Paradise_Taxi" target="_blank" rel="noopener">GTA Wiki: Paradise Taxi</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

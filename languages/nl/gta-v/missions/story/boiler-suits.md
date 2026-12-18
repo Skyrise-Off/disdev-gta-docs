@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel II</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Ammu-Nation, Strawberry</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Quick Shopper**: All outfits bought in under 30 s.
-- **United Colors**: Each character gets a different colour.
+- **Quick Shopper**: Alle outfits in minder dan 30 s gekocht.
+- **United Colors**: Elk personage krijgt een andere kleur.
 
 
 <small>Bronnen: GTA Wiki ([Boiler Suits](https://gta.fandom.com/wiki/Boiler_Suits)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

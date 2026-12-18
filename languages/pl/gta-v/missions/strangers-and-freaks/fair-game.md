@@ -35,10 +35,8 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 ## Cele złotego medalu
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Żaden łoś cię nie zauważa.
+- **Heart Hunter**: 3 łosie zabite strzałem w serce.
 
 
 <small>Źródła: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

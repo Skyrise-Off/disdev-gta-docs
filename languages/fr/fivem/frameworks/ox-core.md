@@ -52,8 +52,8 @@ ensure ox_inventory
 | Callback serveur | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Copié" aria-label="Copier lib.callback.register('res:name', function(source, ...) return true end)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | L'appeler du client | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Copié" aria-label="Copier lib.callback.await('res:name', false, ...)" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Données du joueur (client) | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code><button type="button" class="vcopy" data-copy="-- client OxPlayer: userId, charId, stateId, get(), getGroup()" data-done="Copié" aria-label="Copier -- client OxPlayer: userId, charId, stateId, get(), getGroup()" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Comptes d'argent | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
-| Tables de la base | `users`, `characters`, `ox_groups`, `accounts`… (created by ox_core on start) |
+| Comptes d'argent | Comptes bancaires (OxAccount) possédés par un personnage ou un groupe ; l'argent liquide est l'objet `money` d'ox_inventory |
+| Tables de la base | `users`, `characters`, `ox_groups`, `accounts`… (créées par ox_core au démarrage) |
 
 ## Events
 
@@ -71,7 +71,5 @@ ensure ox_inventory
 
 - State bags : `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
 - Les ressources JavaScript et TypeScript utilisent le paquet npm `@overextended/ox_core`.
-
-<small>Les descriptions techniques sont en anglais.</small>
 
 <small>Versions : dernière publication ou version du manifeste vue le 2026-12-13. Sources: <a href="https://coxdocs.dev/ox_core" rel="noopener">Documentation</a>, <a href="https://github.com/overextended/ox_core" rel="noopener">GitHub</a>.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Security Contracts"
+title: "Biztonsági megbízások"
 parent: "A GTA Online munkái"
 grand_parent: "Foglalkozások"
 nav_order: 9
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/security-contracts.html"
-description: "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are…"
+description: "Az Agency of The Contract frissítéstől Franklin Clinton kisebb munkákat ad a CEO-knak, VIP-knek és klubelnököknek a nagy ügyfél előtt. Az Agency…"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security Contracts
+# Biztonsági megbízások
 
-From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are offered at the Agency computer, with a short wait between two contracts.
+Az Agency of The Contract frissítéstől Franklin Clinton kisebb munkákat ad a CEO-knak, VIP-knek és klubelnököknek a nagy ügyfél előtt. Az Agency számítógépén három véletlenszerű szerződést kínálnak, két szerződés között rövid várakozással.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -39,12 +39,10 @@ From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and cl
 
 ## Kapcsolódó oldalak
 
-- <a href="security.html">Security guard and convoy driver</a> (Roleplay-ötlet)
+- <a href="security.html">Biztonsági őr és szállítmánykísérő sofőr</a> (Roleplay-ötlet)
 
 ## Források
 
 - <a href="https://gta.fandom.com/wiki/Security_Contracts" target="_blank" rel="noopener">GTA Wiki: Security Contracts</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

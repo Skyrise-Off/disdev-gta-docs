@@ -26,7 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/cs/gta-vi/vehicles/"
 icon: "car"
-description: "The vehicles known for GTA VI, from the GTA Wiki article Vehicles in GTA VI (read on 14 December 2026), and the vehicle brands the wiki lists for the game.…"
+description: "Vozidla známá z GTA VI podle článku GTA Wiki Vehicles in GTA VI (čteno 14. prosince 2026) a značky vozidel, které wiki pro hru uvádí. Rockstar seznam…"
 lang: "cs"
 generated: true
 ---
@@ -35,26 +35,24 @@ generated: true
 
 # Vozidla a značky
 
-The vehicles known for GTA VI, from the GTA Wiki article [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) (read on 14 December 2026), and the vehicle brands the wiki lists for the game. Rockstar has not published a vehicle list, so every name here is a community-wiki fact: **not verified** against Rockstar. The wiki can change after our reading. The wiki text is licensed CC BY-SA; we list names only and write the rest in our own words.
+Vozidla známá z GTA VI podle článku GTA Wiki [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) (čteno 14. prosince 2026) a značky vozidel, které wiki pro hru uvádí. Rockstar seznam vozidel nezveřejnil, takže každý zde uvedený název je fakt z komunitní wiki: **neověřeno** u Rockstaru. Wiki se může po našem přečtení změnit. Text wiki je licencován CC BY-SA; uvádíme jen názvy a zbytek píšeme vlastními slovy.
 
 {% include cards.html items=page.cards %}
 
-## How to read the catalogue
+## Jak číst katalog
 
-- **Class**: the class used by the wiki, which follows the vehicle database of the game.
-- **New in GTA VI**: the badge shows when the wiki marks the vehicle as new in this game.
-- **'NN in a name** (for example '85): a model year the wiki uses to tell apart generations that share a name.
-- **Brand**: the first words of the name, shown when they are a known vehicle brand. Many names have no brand in the wiki. We did not check any of this in game.
-- **Pictures**: the picture of each vehicle in the wiki article, linked from the GTA Wiki and never copied. When the wiki has no picture yet, the card shows the icon of the class.
-- No model names (spawn names), hashes or handling data are public in our sources.
+- **Třída**: třída používaná wiki, která vychází z databáze vozidel hry.
+- **Nové v GTA VI**: odznak se zobrazí, když wiki označuje vozidlo jako nové v této hře.
+- **'NN v názvu** (například '85): modelový rok, kterým wiki rozlišuje generace sdílející jeden název.
+- **Značka**: první slova názvu, zobrazená, pokud jde o známou značku vozidel. Mnoho názvů nemá na wiki žádnou značku. Nic z toho jsme ve hře neověřovali.
+- **Obrázky**: obrázek každého vozidla z článku wiki, odkazovaný z GTA Wiki a nikdy nekopírovaný. Když wiki zatím obrázek nemá, karta ukáže ikonu třídy.
+- V našich zdrojích nejsou veřejné žádné názvy modelů (spawn názvy), hashe ani data o řízení.
 
-## Vehicle systems in short
+## Systémy vozidel ve zkratce
 
-- Phone app **WAiNK** scans a vehicle: model, condition and security (locks, alarms, tracking devices). See [Gameplay](../gameplay.md).
-- Some stolen vehicles can be sold or registered; a tracker can block this until the vehicle is handled. Details on the [Gameplay](../gameplay.md) page.
+- Telefonní aplikace **WAiNK** naskenuje vozidlo: model, stav a zabezpečení (zámky, alarmy, sledovací zařízení). Viz [Hratelnost](../gameplay.md).
+- Některá ukradená vozidla lze prodat nebo zaregistrovat; sledovač to může blokovat, dokud se s vozidlem nenaloží. Podrobnosti na stránce [Hratelnost](../gameplay.md).
 
-## More information
+## Další informace
 
-The [GTABase vehicles page](https://www.gtabase.com/fr/gta-6/vehicules/) has its own vehicle database. It is protected by the site, so we took nothing from it and only link to it.
-
-<small>Technické popisy jsou v angličtině.</small>
+[Stránka vozidel GTABase](https://www.gtabase.com/fr/gta-6/vehicules/) má vlastní databázi vozidel. Je chráněna webem, proto jsme z ní nic nepřevzali a jen na ni odkazujeme.

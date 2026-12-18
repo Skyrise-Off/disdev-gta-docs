@@ -16,12 +16,12 @@ nav_url: "/ro/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detalii despre poveste. Apasă pentru a afișa.</summary>
 
-Police of Vice Beach with a station and parking garage in Ocean Beach. Chases the protagonists in the trailer and is on Dante Fresh's payroll. Livery: black and white. Rivals: Jason Duval, Dre'Quan Priest. Allies: Dante Fresh. Seen in: Fresh Evidence.
+Poliția din Vice Beach, cu o secție și un garaj de parcare în Ocean Beach. Îi urmărește pe protagoniști în trailer și este plătită de Dante Fresh. Livrea: alb-negru. Rivali: Jason Duval, Dre'Quan Priest. Aliați: Dante Fresh. Văzut în: Fresh Evidence.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">City police</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Poliția orașului</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Vice Beach, Ocean Beach</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ Police of Vice Beach with a station and parking garage in Ocean Beach. Chases th
 - <a href="https://gta.wiki/w/Vice_Beach_Police_Department" target="_blank" rel="noopener">GTA Wiki: Vice Beach Police Department</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

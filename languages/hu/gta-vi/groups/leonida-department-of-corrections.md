@@ -16,12 +16,12 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: a történet részletei. Kattints a megjelenítéshez.</summary>
 
-State prison authority, founded 1887. Runs Hamlet Correctional Facility and Leonida State Prison; employs social workers. Livery: all-white vans and minibus.
+Állami börtönhatóság, 1887-ben alapították. A Hamlet Correctional Facilityt és a Leonida State Prisont üzemelteti; szociális munkásokat foglalkoztat. Festés: teljesen fehér furgonok és kisbusz.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Prison authority</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Börtönhatóság</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div>
 <div><dt>Hely</dt><dd><span class="vval">Hamlet Correctional Facility (Vice-Dale County), Leonida State Prison (Gellhorn, Kelly County)</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval"><a href="../characters.html">CO Wilson</a></span></dd></div>
@@ -32,5 +32,3 @@ State prison authority, founded 1887. Runs Hamlet Correctional Facility and Leon
 - <a href="https://gta.wiki/w/Leonida_Department_of_Corrections" target="_blank" rel="noopener">GTA Wiki: Leonida Department of Corrections</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

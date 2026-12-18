@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel II</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Daisy Lee, Terminal, Plaice Place, Port of Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Mission Time**: Under 08:30 in total.
-- **No Boarding**: Submersible taken without setting foot on the boat.
+- **Mission Time**: In totaal onder 08:30.
+- **No Boarding**: Onderzeeër genomen zonder een voet op de boot te zetten.
 
 
 <small>Bronnen: GTA Wiki ([Minisub](https://gta.fandom.com/wiki/Minisub)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

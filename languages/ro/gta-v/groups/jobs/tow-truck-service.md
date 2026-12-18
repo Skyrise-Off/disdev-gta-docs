@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Serviciu de tractare"
 parent: "Joburi din GTA Online"
 grand_parent: "Meserii"
 nav_order: 5
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Necesită un Salvage Yard cu un Towtruck. Iei camionul, aduci mașina abandonată marcată și o duci înapoi la șantier, unde este valorificată pe piese. Poate…"
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Serviciu de tractare
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Necesită un Salvage Yard cu un Towtruck. Iei camionul, aduci mașina abandonată marcată și o duci înapoi la șantier, unde este valorificată pe piese. Poate fi remorcată doar mașina marcată.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Pagini asociate
 
-- <a href="tow.html">Tow truck driver</a> (Idee de roleplay)
+- <a href="tow.html">Șofer de camion de remorcare</a> (Idee de roleplay)
 
 ## Surse
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

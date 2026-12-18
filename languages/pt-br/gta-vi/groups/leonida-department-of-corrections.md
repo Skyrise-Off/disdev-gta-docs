@@ -16,12 +16,12 @@ nav_url: "/pt-br/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detalhes da história. Clique para mostrar.</summary>
 
-State prison authority, founded 1887. Runs Hamlet Correctional Facility and Leonida State Prison; employs social workers. Livery: all-white vans and minibus.
+Autoridade penitenciária estadual, fundada em 1887. Administra a Hamlet Correctional Facility e a Leonida State Prison; emprega assistentes sociais. Pintura: vans e micro-ônibus totalmente brancos.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipo de fonte</dt><dd><span class="vval">Prison authority</span></dd></div>
+<div><dt>Tipo de fonte</dt><dd><span class="vval">Administração penitenciária</span></dd></div>
 <div><dt>Confiabilidade</dt><dd><span class="vval">Confirmado por várias fontes</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Hamlet Correctional Facility (Vice-Dale County), Leonida State Prison (Gellhorn, Kelly County)</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval"><a href="../characters.html">CO Wilson</a></span></dd></div>
@@ -32,5 +32,3 @@ State prison authority, founded 1887. Runs Hamlet Correctional Facility and Leon
 - <a href="https://gta.wiki/w/Leonida_Department_of_Corrections" target="_blank" rel="noopener">GTA Wiki: Leonida Department of Corrections</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

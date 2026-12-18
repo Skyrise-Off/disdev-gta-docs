@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Abschleppdienst"
 parent: "Jobs in GTA Online"
 grand_parent: "Berufe"
 nav_order: 5
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Benötigt einen Salvage Yard mit einem Towtruck. Nimm den Truck, hol das markierte verlassene Auto und bring es zum Hof, wo es ausgeschlachtet wird. Nur das…"
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Abschleppdienst
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Benötigt einen Salvage Yard mit einem Towtruck. Nimm den Truck, hol das markierte verlassene Auto und bring es zum Hof, wo es ausgeschlachtet wird. Nur das markierte Auto kann abgeschleppt werden.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Verwandte Seiten
 
-- <a href="tow.html">Tow truck driver</a> (Roleplay-Idee)
+- <a href="tow.html">Abschleppwagenfahrer</a> (Roleplay-Idee)
 
 ## Quellen
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Taxi jobs"
+title: "Curse de taxi"
 parent: "Joburi din modul poveste"
 grand_parent: "Meserii"
 nav_order: 1
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/taxi-jobs.html"
-description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
+description: "Urcă într-un Taxi și apasă claxonul pentru a cere o cursă dispeceratului radio. Punctele de îmbarcare sunt fixe și se alege cel mai apropiat. Bacșișul este…"
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi jobs
+# Curse de taxi
 
-Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.
+Urcă într-un Taxi și apasă claxonul pentru a cere o cursă dispeceratului radio. Punctele de îmbarcare sunt fixe și se alege cel mai apropiat. Bacșișul este aproximativ jumătate din tariful de bază și scade dacă ești lent sau dacă avariezi mașina. Nu se pot cere curse cât timp ești căutat de poliție.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Modul poveste</span></dd></div>
@@ -30,12 +30,10 @@ Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-
 
 ## Pagini asociate
 
-- <a href="taxi.html">Taxi driver</a> (Idee de roleplay)
+- <a href="taxi.html">Taximetrist</a> (Idee de roleplay)
 
 ## Surse
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V" target="_blank" rel="noopener">GTA Wiki: Taxi Jobs in GTA V</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

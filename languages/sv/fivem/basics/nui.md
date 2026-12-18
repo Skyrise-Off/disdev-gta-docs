@@ -4,7 +4,7 @@ parent: "Grunderna i FiveM"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/sv/fivem/basics/nui.html"
-description: "NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game."
+description: "NUI är en resources HTML/JS-gränssnitt, som visas som en helskärmssida över spelet."
 lang: "sv"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # NUI
 
-NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game.
+NUI är en resources HTML/JS-gränssnitt, som visas som en helskärmssida över spelet.
 
-1. Declare the page with `ui_page` and list every file it loads in `files`. Files are served from `https://cfx-nui-<resource>/`.
-2. Lua to page: `SendNUIMessage(table)`; the page receives it in a `message` event.
-3. Page to Lua: a POST to `https://<resource>/<name>`, handled by `RegisterNUICallback`. Always answer the callback, or the request hangs.
-4. Give the mouse and keyboard with `SetNuiFocus(true, true)`, and give them back when the page closes.
+1. Deklarera sidan med `ui_page` och lista varje fil den laddar i `files`. Filerna serveras från `https://cfx-nui-<resource>/`.
+2. Lua till sidan: `SendNUIMessage(table)`; sidan tar emot det i ett `message`-event.
+3. Sidan till Lua: en POST till `https://<resource>/<name>`, hanterad av `RegisterNUICallback`. Svara alltid på callbacken, annars hänger förfrågan.
+4. Ge musen och tangentbordet med `SetNuiFocus(true, true)`, och ge tillbaka dem när sidan stängs.
 
-- With `nui_callback_strict_mode 'true'` (default on Enhanced), only the resource's own page may call its callbacks.
-- Debug the page at `http://localhost:13172/` or with `nui_devTools` in F8.
+- Med `nui_callback_strict_mode 'true'` (standard på Enhanced) får bara resourcens egen sida anropa dess callbacks.
+- Felsök sidan på `http://localhost:13172/` eller med `nui_devTools` i F8.
 
 ## Exempel
 
@@ -52,7 +52,5 @@ function close() {
   });
 }
 ```
-
-<small>Tekniska beskrivningar är på engelska.</small>
 
 <small>Källor: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/nui-development/). Hämtad 2026-12-13.</small>

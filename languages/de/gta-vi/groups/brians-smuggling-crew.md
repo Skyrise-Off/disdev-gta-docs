@@ -1,5 +1,5 @@
 ---
-title: "Brian Heder's smuggling crew"
+title: "Brian Heders Schmugglercrew"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
@@ -12,11 +12,11 @@ nav_url: "/de/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Brian Heder's smuggling crew
+# Brian Heders Schmugglercrew
 
 <details class="dd-spoiler"><summary>Spoiler: Details der Handlung. Zum Anzeigen klicken.</summary>
 
-Old-school drug-running crew of the Keys that works out of Brian's Boat Works & Marina and flies and boats product with the help of Pilot Pete. Rivals: Kingfishers, IAA, Bureau of Liquor, Tobacco, and Firearms. Allies: Raul Bautista. Seen in: Gone Fishing, Hey Arnold!, Swamped, Don Gone, Meet the Heders, Company Property.
+Drogenschmuggler-Crew der alten Schule von den Keys, die von Brian's Boat Works & Marina aus arbeitet und Ware mit Hilfe von Pilot Pete per Flugzeug und Boot befördert. Rivalen: Kingfishers, IAA, Bureau of Liquor, Tobacco, and Firearms. Verbündete: Raul Bautista. Zu sehen in: Gone Fishing, Hey Arnold!, Swamped, Don Gone, Meet the Heders, Company Property.
 
 </details>
 
@@ -33,5 +33,3 @@ Old-school drug-running crew of the Keys that works out of Brian's Boat Works & 
 - <a href="https://gta.wiki/w/Brian's_Boat_Works_%26_Marina" target="_blank" rel="noopener">GTA Wiki: Brian's Boat Works &amp; Marina</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

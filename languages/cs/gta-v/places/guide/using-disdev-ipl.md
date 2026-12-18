@@ -4,7 +4,7 @@ parent: "Průvodce pro vývojáře"
 grand_parent: "Místa"
 nav_order: 7
 permalink: "/cs/gta-v/places/guide/using-disdev-ipl.html"
-description: "DisDev IPL is a standalone resource (no framework, no dependency) that loads GTA V and GTA Online interiors and map states from a catalogue, synchronises…"
+description: "DisDev IPL je samostatný resource (bez frameworku, bez závislostí), který načítá interiéry a stavy mapy GTA V a GTA Online z katalogu, synchronizuje volby…"
 lang: "cs"
 generated: true
 ---
@@ -13,47 +13,47 @@ generated: true
 
 # Použití DisDev IPL
 
-DisDev IPL is a standalone resource (no framework, no dependency) that loads GTA V and GTA Online interiors and map states from a catalogue, synchronises style choices from the server, and exposes a small set of exports. If you would rather not write the loading, ordering, conflict detection and sync described in pages 2 to 6 yourself, you can ask it to do the work. It is MIT licensed.
+DisDev IPL je samostatný resource (bez frameworku, bez závislostí), který načítá interiéry a stavy mapy GTA V a GTA Online z katalogu, synchronizuje volby stylů ze serveru a nabízí malou sadu exportů. Pokud nechceš sám psát načítání, řazení, detekci konfliktů a synchronizaci popsané na stránkách 2 až 6, můžeš ho o práci požádat. Je pod licencí MIT.
 
-This page is a quick reference. The full interior list and each interior's styles and coordinates are in the DisDev IPL repository documentation.
+Tato stránka je rychlý přehled. Úplný seznam interiérů a styly a souřadnice každého z nich jsou v dokumentaci repozitáře DisDev IPL.
 
 <!-- TODO: add the repository link here once the GitHub organisation rename is done -->
 
-It ships no game file: every IPL, interior and entity set is loaded by name from the player's own game. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+Nedodává žádný herní soubor: každé IPL, interiér a entity set se načítá podle názvu z vlastní hry hráče. Není spojen s Rockstar Games ani Take-Two Interactive ani jimi podporován.
 
-## Install
+## Instalace
 
-1. Put the `disdev-ipl` folder in `resources`.
-2. Add `ensure disdev-ipl` to `server.cfg`, **after stopping any other IPL loader** (page 5).
-3. Start the server. The console prints one line, for example `[disdev-ipl] 1.0.0 ready: 214 interiors on build 3889 (Legacy), 0 skipped, 0 conflicts.`
+1. Dej složku `disdev-ipl` do `resources`.
+2. Přidej `ensure disdev-ipl` do `server.cfg`, **až po zastavení jakéhokoli jiného loaderu IPL** (stránka 5).
+3. Spusť server. Konzole vypíše jeden řádek, například `[disdev-ipl] 1.0.0 ready: 214 interiors on build 3889 (Legacy), 0 skipped, 0 conflicts.`
 
-Nothing else is required. The optional `config.lua` has the groups to load (`world`, `online`, `northyankton`, `cayoperico`), per-interior choices, a list of interiors never touched, persistence and signs. A server console command, `ipl`, changes styles for everyone and keeps them after a restart (ACE `command.ipl`).
+Nic dalšího není potřeba. Volitelný `config.lua` obsahuje skupiny k načtení (`world`, `online`, `northyankton`, `cayoperico`), volby pro jednotlivé interiéry, seznam interiérů, kterých se nikdy nedotkne, persistenci a cedule. Příkaz serverové konzole `ipl` mění styly pro všechny a zachová je po restartu (ACE `command.ipl`).
 
-## Interior ids
+## ID interiérů
 
-Interiors are addressed by a string id from the catalogue, such as `executive.office.arcadius` or `biker.clubhouse.1`. List them from code:
+Interiéry se adresují řetězcovým id z katalogu, například `executive.office.arcadius` nebo `biker.clubhouse.1`. Vypiš je z kódu:
 
 ```lua
 local list = exports['disdev-ipl']:ListInteriors({ family = 'executive', available = true })
 for _, i in ipairs(list) do print(i.id, i.name, i.minBuild, i.enabled) end
 ```
 
-## Server exports
+## Exporty serveru
 
-| Export | Returns |
+| Export | Vrací |
 |---|---|
-| `SetStyle(id, choices, opts?)` | `true`, or `false, reason, detail` |
-| `GetStyle(id)` | effective choices, or `nil, reason` |
-| `ResetStyle(id)` | `true`, or `false, reason` |
-| `SetEnabled(id, state)` | `true`, or `false, reason, detail` |
-| `IsEnabled(id)` | `boolean`, or `nil, reason` |
-| `SetPlayerView(src, id, choices?)` | `true`, or `false, reason, detail` (nil `choices` clears the view) |
-| `ListInteriors(filter?)` | list of `{ id, name, family, dlc, minBuild, available, reason?, enabled }` |
-| `GetInterior(id)` | catalogue entry plus current state, or `nil, reason` |
+| `SetStyle(id, choices, opts?)` | `true`, nebo `false, reason, detail` |
+| `GetStyle(id)` | efektivní volby, nebo `nil, reason` |
+| `ResetStyle(id)` | `true`, nebo `false, reason` |
+| `SetEnabled(id, state)` | `true`, nebo `false, reason, detail` |
+| `IsEnabled(id)` | `boolean`, nebo `nil, reason` |
+| `SetPlayerView(src, id, choices?)` | `true`, nebo `false, reason, detail` (nil `choices` pohled zruší) |
+| `ListInteriors(filter?)` | seznam `{ id, name, family, dlc, minBuild, available, reason?, enabled }` |
+| `GetInterior(id)` | záznam katalogu plus aktuální stav, nebo `nil, reason` |
 
-`choices` accepts the fields `style`, `tint`, `tints`, `variants`, `options` and `sign` (any other field is refused). `options` is `{ name = boolean }` using the option names of the interior's catalogue entry (for the Arcadius office: `chairs`, `booze`, `cash_01` to `cash_24`, `swag_art`...). `sign` is plain text on interiors that have a sign. `opts.persist = false` keeps a change out of the saved state.
+`choices` přijímá pole `style`, `tint`, `tints`, `variants`, `options` a `sign` (jakékoli jiné pole je odmítnuto). `options` je `{ name = boolean }` s názvy voleb ze záznamu katalogu daného interiéru (pro kancelář Arcadius: `chairs`, `booze`, `cash_01` až `cash_24`, `swag_art`...). `sign` je prostý text u interiérů, které mají ceduli. `opts.persist = false` drží změnu mimo uložený stav.
 
-Reasons returned on failure: `unknown_interior`, `invalid_choice`, `needs_build` (the detail is the build needed), `enhanced_only`, `disabled`, `invalid_player`, `too_many_views`.
+Důvody vracené při selhání: `unknown_interior`, `invalid_choice`, `needs_build` (detail je potřebný build), `enhanced_only`, `disabled`, `invalid_player`, `too_many_views`.
 
 ```lua
 -- server: same style for every player, kept after a restart
@@ -63,28 +63,28 @@ exports['disdev-ipl']:SetStyle('executive.office.arcadius', { style = 'rich', op
 exports['disdev-ipl']:SetPlayerView(source, 'biker.clubhouse.1', { style = 'brick' })
 ```
 
-Behavior to know:
+Chování, které je dobré znát:
 
-- Every call is validated; an invalid one changes nothing.
-- A call made before the resource is ready is queued and returns `true, 'queued'` (the queue is bounded).
-- The local server event `disdev-ipl:ready` fires when the state is ready, after each start of the resource.
-- A call that changes nothing is ignored; real changes are published at most once every 250 ms.
-- **If a player can trigger one of your calls** (a button, a menu), limit it on your side, for example one call per player every few seconds. Each real change reaches every player.
-- A sign text is plain text: `~`, `<` and `>` (game formatting codes) are refused.
+- Každé volání je validováno; neplatné nic nezmění.
+- Volání provedené před tím, než je resource připraven, se zařadí do fronty a vrátí `true, 'queued'` (fronta je omezená).
+- Lokální serverový event `disdev-ipl:ready` se spustí, když je stav připraven, po každém startu resourcu.
+- Volání, které nic nemění, se ignoruje; skutečné změny se publikují nejvýše jednou za 250 ms.
+- **Pokud může hráč spustit některé tvé volání** (tlačítko, menu), omez ho na své straně, například jedním voláním na hráče za několik sekund. Každá skutečná změna dorazí ke každému hráči.
+- Text cedule je prostý text: `~`, `<` a `>` (formátovací kódy hry) jsou odmítnuty.
 
-## Client exports
+## Exporty klienta
 
-Local to the player.
+Lokální pro hráče.
 
 | Export | Role |
 |---|---|
-| `Preview(id, choices)` / `EndPreview(id)` | Local preview, removed when the player leaves the interior (at most 32 at once) |
-| `GetActive(id)` | Effective choices on this client, or `nil, reason` |
-| `IsReady(id)` | `true` once the interior is loaded and set |
-| `OnReady(id, cb)` | Calls `cb(interiorHandle)` once, when the interior is loaded and set |
-| `GetInteriorAt(coords)` | Catalogue id of the managed interior at these coordinates, or `nil` |
-| `LoadIpl(name)` / `UnloadIpl(name)` | Any IPL of the game by name, with the build check when the build is known |
-| `ListInteriors(filter?)` / `GetInterior(id)` | As on the server, availability checked against this client's game |
+| `Preview(id, choices)` / `EndPreview(id)` | Lokální náhled, zrušený, když hráč interiér opustí (nejvýše 32 najednou) |
+| `GetActive(id)` | Efektivní volby na tomto klientu, nebo `nil, reason` |
+| `IsReady(id)` | `true`, jakmile je interiér načten a nastaven |
+| `OnReady(id, cb)` | Jednou zavolá `cb(interiorHandle)`, když je interiér načten a nastaven |
+| `GetInteriorAt(coords)` | Id katalogu spravovaného interiéru na těchto souřadnicích, nebo `nil` |
+| `LoadIpl(name)` / `UnloadIpl(name)` | Libovolné IPL hry podle názvu, s kontrolou buildu, když je build znám |
+| `ListInteriors(filter?)` / `GetInterior(id)` | Jako na serveru, dostupnost se ověřuje proti hře tohoto klienta |
 
 ```lua
 -- client: place your own objects once the interior is loaded and set
@@ -100,22 +100,20 @@ AddEventHandler('disdev-ipl:applied', function(id, choices)
 end)
 ```
 
-The local client event `disdev-ipl:applied` (`id`, `choices`) fires on entry and after each real change, so scripts that place objects do not redo them for nothing.
+Lokální klientský event `disdev-ipl:applied` (`id`, `choices`) se spustí při vstupu a po každé skutečné změně, takže skripty, které umisťují objekty, je zbytečně neumisťují znovu.
 
-## When to use it, and when not to
+## Kdy ho použít a kdy ne
 
-Use it if you need styled, synchronised interiors without writing the loading logic. Write your own if you only need one IPL on one build and want zero extra dependency: pages 2 and 3 are enough. In both cases, run **one** IPL loader (page 5).
+Použij ho, pokud potřebuješ stylizované, synchronizované interiéry bez psaní logiky načítání. Napiš si vlastní, pokud potřebuješ jen jedno IPL na jednom buildu a chceš nulovou další závislost: stačí stránky 2 a 3. V obou případech provozuj **jeden** loader IPL (stránka 5).
 
-## Common mistakes
+## Časté chyby
 
-- **Running DisDev IPL together with another IPL loader.** It warns but does not stop the other one.
-- **Calling `SetStyle` in a loop** or from a client-triggered event with no limit on your side.
-- **Placing props before `OnReady`** (the interior may not be loaded yet).
-- **Assuming the interior exists on every build.** Check `available` / `reason` from `ListInteriors` or `GetInterior`.
-- **Hardcoding ids from another loader.** Use the catalogue ids.
+- **Provoz DisDev IPL spolu s jiným loaderem IPL.** Varuje, ale druhý nezastaví.
+- **Volání `SetStyle` ve smyčce** nebo z eventu spouštěného klientem bez omezení na tvé straně.
+- **Umisťování rekvizit před `OnReady`** (interiér ještě nemusí být načten).
+- **Předpoklad, že interiér existuje na každém buildu.** Zkontroluj `available` / `reason` z `ListInteriors` nebo `GetInterior`.
+- **Zapsání id z jiného loaderu napevno.** Použij id z katalogu.
 
-## Sources
+## Zdroje
 
-DisDev IPL source: `README.md`, `server/api.lua`, `client/api.lua`, `config.lua`, `server/conflicts.lua`.
-
-<small>Technické popisy jsou v angličtině.</small>
+Zdroj DisDev IPL: `README.md`, `server/api.lua`, `client/api.lua`, `config.lua`, `server/conflicts.lua`.

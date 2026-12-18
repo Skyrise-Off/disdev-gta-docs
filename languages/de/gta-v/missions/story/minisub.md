@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Los Santos, Teil II</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Daisy Lee, Terminal, Plaice Place, Port of Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 ## Goldmedaillen-Ziele
 
-- **Mission Time**: Under 08:30 in total.
-- **No Boarding**: Submersible taken without setting foot on the boat.
+- **Mission Time**: Insgesamt unter 08:30.
+- **No Boarding**: Das Tauchboot genommen, ohne den Fuß auf das Boot zu setzen.
 
 
 <small>Quellen: GTA Wiki ([Minisub](https://gta.fandom.com/wiki/Minisub)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

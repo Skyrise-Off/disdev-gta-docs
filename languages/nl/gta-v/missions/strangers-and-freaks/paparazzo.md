@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Smack Down**: Beverly gets his rival on the first try.
-- **Picture Perfect**: Help Beverly take and check 3 photos.
+- **Smack Down**: Beverly krijgt zijn rivaal in één keer te pakken.
+- **Picture Perfect**: Help Beverly 3 foto's te nemen en te controleren.
 
 
 <small>Bronnen: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

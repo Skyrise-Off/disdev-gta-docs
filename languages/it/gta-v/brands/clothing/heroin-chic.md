@@ -19,7 +19,7 @@ nav_url: "/it/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:HeroinChic-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Clothing store</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Negozio di abbigliamento</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">2002</span></dd></div>
@@ -37,5 +37,3 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Heroin Chic](https://gta.fandom.com/wiki/Heroin_Chic)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

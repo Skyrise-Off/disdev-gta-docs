@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea I</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Premium Deluxe Motorsport, Pillbox Hill, Downtown, Los Santos</span></dd></div>
@@ -35,18 +35,16 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Mission Time**: Under 06:30 in total.
-- **Trail Blazer**: Set the petrol trail alight with a shot.
-- **Headshots**: 6 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
+- **Mission Time**: Sub 06:30 în total.
+- **Trail Blazer**: Aprinzi dâra de benzină cu un foc de armă.
+- **Headshots**: 6 eliminări cu lovituri în cap.
+- **Accuracy**: Precizie de tragere: 70% sau mai mult.
 
 ## Conținut deblocat
 
-- Letter Scraps
-- New weapons in Ammu-Nation
+- Fragmente de scrisoare
+- Arme noi la Ammu-Nation
 - Director Mode: Simeon Yetarian
-- Lamar is available for friend activities
+- Lamar este disponibil pentru activități între prieteni
 
 <small>Surse: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

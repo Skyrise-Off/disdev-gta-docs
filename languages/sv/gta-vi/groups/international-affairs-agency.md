@@ -16,12 +16,12 @@ nav_url: "/sv/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klicka för att visa.</summary>
 
-Covert intelligence agency, still active in 2026; Cal Hampton asks Jason about IAA links and Pilot Pete believes it is hunting him. Rivals: Pilot Pete. Allies: Bureau of Liquor, Tobacco, and Firearms. Seen in: Company Property.
+Hemlig underrättelsetjänst, fortfarande aktiv 2026; Cal Hampton frågar Jason om kopplingar till IAA och Pilot Pete tror att den jagar honom. Rivaler: Pilot Pete. Allierade: Bureau of Liquor, Tobacco, and Firearms. Syns i: Company Property.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Typ av källa</dt><dd><span class="vval">Federal intelligence</span></dd></div>
+<div><dt>Typ av källa</dt><dd><span class="vval">Federal underrättelsetjänst</span></dd></div>
 <div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">federal</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ Covert intelligence agency, still active in 2026; Cal Hampton asks Jason about I
 - <a href="https://gta.wiki/w/International_Affairs_Agency" target="_blank" rel="noopener">GTA Wiki: International Affairs Agency</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

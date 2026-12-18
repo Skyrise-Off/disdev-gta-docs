@@ -1,21 +1,21 @@
 ---
-title: "Special Vehicle Work"
+title: "Különleges járművek munkái"
 parent: "A GTA Online munkái"
 grand_parent: "Foglalkozások"
 nav_order: 11
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/special-vehicle-work.html"
-description: "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused,…"
+description: "A SecuroServ által tervezett, módosított járművekkel végzett küldetések, amelyeket az iroda számítógépéről lehet indítani. Mindegyik további négy…"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Special Vehicle Work
+# Különleges járművek munkái
 
-Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused, and its vehicle then costs less at Warstock Cache and Carry.
+A SecuroServ által tervezett, módosított járművekkel végzett küldetések, amelyeket az iroda számítógépéről lehet indítani. Mindegyik további négy raktározott Vehicle Cargo autó után nyílik meg, és a hozzá tartozó jármű ezután olcsóbb a Warstock Cache and Carrynél.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -41,5 +41,3 @@ Missions planned by SecuroServ with modified vehicles, started from the office c
 - <a href="https://gta.fandom.com/wiki/Special_Vehicle_Work" target="_blank" rel="noopener">GTA Wiki: Special Vehicle Work</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

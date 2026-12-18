@@ -35,10 +35,8 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 ## Cele złotego medalu
 
-- **Dare Devil**: 8 s of free fall.
-- **Bullseye**: Land on the Flatbed.
+- **Dare Devil**: 8 s swobodnego spadania.
+- **Bullseye**: Wylądowanie na Flatbedzie.
 
 
 <small>Źródła: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

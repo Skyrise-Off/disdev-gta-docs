@@ -19,7 +19,7 @@ nav_url: "/pl/gta-v/companies/books.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Number2Comics-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj</dt><dd><span class="vval">Comic book publisher</span></dd></div>
+<div><dt>Rodzaj</dt><dd><span class="vval">Wydawca komiksów</span></dd></div>
 <div><dt>Gry</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia</dt><dd><span class="vval">Marvel Comics, DC Comics</span></dd></div>
 <div><dt>Założona</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Number 2 Comics](https://gta.fandom.com/wiki/Number_2_Comics)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

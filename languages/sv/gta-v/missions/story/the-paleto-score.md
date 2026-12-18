@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Blaine County, del II</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay, Cluckin' Bell factory, Paleto Bay, Marina Drive, Sandy Shores</span></dd></div>
@@ -37,12 +37,10 @@ Det här uppdraget är en kupp: [The Paleto Score](../../heists/the-paleto-score
 
 ## Guldmedaljmål
 
-- **Let it Rain**: More than 4,000 rounds fired.
-- **Accuracy**: Shooting accuracy: 50% or better.
-- **Mission Time**: Under 16:00 in total.
-- **Collateral Damage**: $1,000,000 of damage in Paleto Bay.
+- **Let it Rain**: Mer än 4 000 skott avfyrade.
+- **Accuracy**: Träffsäkerhet: 50 % eller bättre.
+- **Mission Time**: Under 16:00 totalt.
+- **Collateral Damage**: $1,000,000 i skador i Paleto Bay.
 
 
 <small>Källor: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 9
 permalink: "/ro/gta-vi/gameplay.html"
 icon: "device-gamepad-2"
-description: "Gameplay systems reported for GTA VI. Everything on this page comes from the community GTA Wiki and its vehicles article, or from the fan database GTABase…"
+description: "Sistemele de joc raportate pentru GTA VI. Tot ce se află pe această pagină provine din GTA Wiki al comunității și din articolul lui despre vehicule sau din…"
 lang: "ro"
 generated: true
 ---
@@ -13,108 +13,108 @@ generated: true
 
 # Gameplay
 
-Gameplay systems reported for GTA VI. Everything on this page comes from the community [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) and its [vehicles article](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI), or from the fan database [GTABase](https://www.gtabase.com/fr/gta-6/) (all read on 14 December 2026). None of it comes from Rockstar, so it is **not verified**; the "Source" column says where each fact comes from. The text is ours, and numbers that only one source gives are marked. Nothing here is usable by FiveM: these are game design facts, not scripting data.
+Sistemele de joc raportate pentru GTA VI. Tot ce se află pe această pagină provine din [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) al comunității și din [articolul lui despre vehicule](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) sau din baza de date de fani [GTABase](https://www.gtabase.com/fr/gta-6/) (toate citite pe 14 decembrie 2026). Nimic nu provine de la Rockstar, deci **nu este verificat**; coloana „Sursă" arată de unde vine fiecare fapt. Textul este al nostru, iar numerele pe care le dă o singură sursă sunt marcate. Nimic de aici nu poate fi folosit de FiveM: sunt fapte de game design, nu date de scripting.
 
-## Characters and partner
+## Personaje și partener
 
-| System | What the sources say | Source |
+| Sistem | Ce spun sursele | Sursă |
 |---|---|---|
-| Two protagonists | The player switches between Jason and Lucia. | GTA Wiki |
-| AI partner | The other protagonist follows a daily routine, can be called by phone and given simple orders (for example cover hostages, search rooms, carry bags, drive faster). | GTA Wiki |
-| Relationship System | The relationship between the two protagonists is tracked and has an effect on how the story ends. | GTA Wiki |
-| Camera | Third-person only at launch; first person appears only in a few short moments (phone while driving, scopes, looking around on foot). | GTA Wiki, GTABase |
+| Doi protagoniști | Jucătorul trece între Jason și Lucia. | GTA Wiki |
+| Partener controlat de AI | Celălalt protagonist urmează o rutină zilnică, poate fi sunat la telefon și i se pot da ordine simple (de exemplu: acoperă ostaticii, caută prin camere, cară genți, condu mai repede). | GTA Wiki |
+| Relationship System | Relația dintre cei doi protagoniști este urmărită și influențează finalul poveștii. | GTA Wiki |
+| Cameră | La lansare doar la persoana a treia; persoana întâi apare doar în câteva momente scurte (telefonul în timpul condusului, lunete, privitul în jur pe jos). | GTA Wiki, GTABase |
 
-## Police, heat and profile
+## Poliție, heat și profil
 
-| System | What the sources say | Source |
+| Sistem | Ce spun sursele | Sursă |
 |---|---|---|
-| Wanted level | Up to 6 stars. Police need a witness, an alarm or a camera to learn about a crime, and no longer appear out of thin air around the player. | GTA Wiki (not verified) |
-| Heat | Small icons under the stars show what the police currently know about the player. It cools down after leaving the area. | GTA Wiki (not verified) |
-| Criminal Profile | Each protagonist has a profile that tracks how they behave during crimes, for example going beyond what the job needs. | GTA Wiki (not verified) |
-| Focus | A mechanic that slows time to aim at weak points or spot police. | GTA Wiki (not verified) |
-| Combat | Grappling and melee: Jason uses a brawler style, Lucia a kickboxing or mixed-martial-arts style. | GTA Wiki (not verified) |
+| Nivel de căutare | Până la 6 stele. Poliția are nevoie de un martor, o alarmă sau o cameră ca să afle despre o infracțiune și nu mai apare din senin în jurul jucătorului. | GTA Wiki (neverificat) |
+| Heat | Mici pictograme sub stele arată ce știe poliția în prezent despre jucător. Scade după ce părăsești zona. | GTA Wiki (neverificat) |
+| Criminal Profile | Fiecare protagonist are un profil care urmărește cum se comportă în timpul infracțiunilor, de exemplu dacă merge dincolo de ce cere lucrarea. | GTA Wiki (neverificat) |
+| Focus | O mecanică ce încetinește timpul pentru a ținti puncte slabe sau a depista poliția. | GTA Wiki (neverificat) |
+| Luptă | Corp la corp și lupte: Jason folosește un stil de luptător de stradă, Lucia un stil de kickboxing sau arte marțiale mixte. | GTA Wiki (neverificat) |
 
-## Daily life and activities
+## Viața de zi cu zi și activități
 
-| System | What the sources say | Source |
+| Sistem | Ce spun sursele | Sursă |
 |---|---|---|
-| Hunger and fitness | Food and drink are tracked in the phone Fitness app and give temporary boosts. Eating, sleeping, showering and working out matter. | GTA Wiki (not verified) |
-| Activities | House upkeep and painting, basketball, scuba diving, weightlifting, kayaking, base jumping, strip clubs. | GTA Wiki (not verified) |
-| Safehouses and gyms | Places to rest and train; the wiki compares safehouses to the camps of Red Dead Redemption 2. | GTA Wiki (not verified) |
-| Shops | Most stores let the player buy items. | GTA Wiki (not verified) |
-| Cheats | Classic cheat codes return and disable saving. One source gives a number of codes and says they unlock after the story; we do not list it. | GTA Wiki, GTABase (not verified) |
+| Foame și fitness | Mâncarea și băutura sunt urmărite în aplicația Fitness din telefon și oferă bonusuri temporare. Contează mâncatul, somnul, dușul și antrenamentele. | GTA Wiki (neverificat) |
+| Activități | Întreținerea și zugrăvirea casei, baschet, scufundări, ridicare de greutăți, caiac, base jumping, cluburi de striptease. | GTA Wiki (neverificat) |
+| Ascunzători și săli de sport | Locuri unde te odihnești și te antrenezi; wiki-ul compară ascunzătorile cu taberele din Red Dead Redemption 2. | GTA Wiki (neverificat) |
+| Magazine | Majoritatea magazinelor îi permit jucătorului să cumpere obiecte. | GTA Wiki (neverificat) |
+| Coduri (cheats) | Codurile clasice revin și dezactivează salvarea. O sursă dă un număr de coduri și spune că se deblochează după poveste; nu îl listăm. | GTA Wiki, GTABase (neverificat) |
 
-## Vehicles
+## Vehicule
 
-| System | What the sources say | Source |
+| Sistem | Ce spun sursele | Sursă |
 |---|---|---|
-| Handling and damage | Heavier, more realistic handling; an overturned vehicle can be flipped back; more detailed crash damage. | GTABase (not verified) |
-| Fuel | Cars and motorbikes use fuel (low-fuel warning, fuel stations); electric vehicles recharge at charging stations. | GTABase (not verified) |
-| Vehicle security | A parked vehicle may be locked, alarmed, keyless or fitted with a tracker. The player scans it with the WAiNK app, can hotwire it, and needs a key cloner for keyless models. | GTA Wiki, GTABase (not verified) |
-| Trackers | Three kinds: none (the vehicle can be registered or sold); standard (blocks modification until it is registered, which is done at a Pay 'n' Spray once available); advanced (alerts the police when the vehicle slows or stops, and needs story progress before it can be registered or sold). | GTA Wiki (not verified) |
-| No dealerships | Vehicles are not bought; they are stolen, then registered (a paid service unlocked by the story). Stolen vehicles can also be sold to fences and buyers. | GTABase (not verified) |
-| Garages | The base game has 12 garages according to one source: 8 bought through a real-estate phone app from the second chapter, 4 given by the story. Each garage space registers one more vehicle. | GTABase (single source, not verified) |
-| Personal vehicles | Each protagonist has a personal vehicle that can always be recovered. A stolen vehicle that is not registered is lost for good if it is destroyed. | GTABase (single source, not verified) |
-| Trunk | Personal vehicle: weapons, outfits and items such as loot bags. A stolen vehicle: items only, lost if the player is arrested. | GTABase (single source, not verified) |
-| Tuning shops | Each shop specialises in one vehicle type and offers its own parts and complete "builds". Standout vehicles lose their unique parts if removed. | GTABase (not verified) |
-| Taxis | Hail one, call a taxi company, or use a phone ride app to travel quickly. | GTABase (not verified) |
-| Radio | In-vehicle radio on the d-pad; the right stick for lights and windows. | GTABase (not verified) |
+| Handling și avarii | Handling mai greu și mai realist; un vehicul răsturnat poate fi pus înapoi pe roți; avarii mai detaliate la accidente. | GTABase (neverificat) |
+| Combustibil | Mașinile și motocicletele folosesc combustibil (avertisment de rezervă, benzinării); vehiculele electrice se reîncarcă la stații de încărcare. | GTABase (neverificat) |
+| Securitatea vehiculelor | Un vehicul parcat poate fi încuiat, cu alarmă, keyless sau cu tracker. Jucătorul îl scanează cu aplicația WAiNK, îl poate porni prin scurtcircuitare și are nevoie de un clonator de chei pentru modelele keyless. | GTA Wiki, GTABase (neverificat) |
+| Trackere | Trei feluri: niciunul (vehiculul poate fi înmatriculat sau vândut); standard (blochează modificările până la înmatriculare, care se face la un Pay 'n' Spray, odată disponibil); avansat (alertează poliția când vehiculul încetinește sau se oprește și cere progres în poveste înainte de a putea fi înmatriculat sau vândut). | GTA Wiki (neverificat) |
+| Fără dealeri | Vehiculele nu se cumpără; se fură, apoi se înmatriculează (un serviciu plătit, deblocat de poveste). Vehiculele furate pot fi vândute și la fences și la cumpărători. | GTABase (neverificat) |
+| Garaje | Jocul de bază are 12 garaje, potrivit unei surse: 8 cumpărate printr-o aplicație imobiliară din telefon, de la al doilea capitol, 4 oferite de poveste. Fiecare loc de garaj înmatriculează încă un vehicul. | GTABase (o singură sursă, neverificat) |
+| Vehicule personale | Fiecare protagonist are un vehicul personal care poate fi mereu recuperat. Un vehicul furat și neînmatriculat este pierdut definitiv dacă este distrus. | GTABase (o singură sursă, neverificat) |
+| Portbagaj | Vehicul personal: arme, ținute și obiecte precum gențile cu pradă. Vehicul furat: doar obiecte, pierdute dacă jucătorul este arestat. | GTABase (o singură sursă, neverificat) |
+| Ateliere de tuning | Fiecare atelier este specializat pe un tip de vehicul și oferă propriile piese și „build-uri" complete. Vehiculele de excepție își pierd piesele unice dacă sunt demontate. | GTABase (neverificat) |
+| Taxiuri | Poți opri unul, suna o companie de taxi sau folosi o aplicație de ride din telefon pentru a te deplasa rapid. | GTABase (neverificat) |
+| Radio | Radio în vehicul pe D-pad; stick-ul drept pentru faruri și geamuri. | GTABase (neverificat) |
 
-## Editions
+## Ediții
 
-| Edition | What the sources say | Source |
+| Ediție | Ce spun sursele | Sursă |
 |---|---|---|
-| Ultimate Edition | Adds clothes, stores and extra vehicles, weapons and side missions. The official site only names the edition, see [Overview](overview.md). | GTA Wiki, GTABase (not verified) |
-| Bonus safehouse vehicles | Two bonus vehicles are named by a single source. We do not list them. | GTABase (single source, not verified) |
+| Ultimate Edition | Adaugă haine, magazine și vehicule, arme și misiuni secundare suplimentare. Site-ul oficial doar numește ediția, vezi [Prezentare generală](overview.md). | GTA Wiki, GTABase (neverificat) |
+| Vehicule bonus pentru ascunzători | Două vehicule bonus sunt menționate de o singură sursă. Nu le listăm. | GTABase (o singură sursă, neverificat) |
 
-## Not listed here
+## Nelistat aici
 
-Plot details, endings, prices, performance targets, numeric estimates (animation, dialogue and interior counts) and everything that comes from rumours or leaks.
-## Activities and systems
+Detalii ale intrigii, finaluri, prețuri, ținte de performanță, estimări numerice (numărul de animații, de replici și de interioare) și tot ce provine din zvonuri sau scurgeri de informații.
+## Activități și sisteme
 
-Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one source (most heists and strangers, the heat icons, the criminal profile) are left out for now.
+Doar fapte confirmate de două surse sau arătate de Rockstar. Faptele care se bazează pe o singură sursă (majoritatea jafurilor și a străinilor, pictogramele de căldură, profilul criminal) sunt omise deocamdată.
 
-### Heists and robberies
+### Jafuri și spargeri
 
-- **The Cartel Heist**: Bank robbery with a crew, prepared by scouting (Sinfrontera National Bank), a security expert, tower explosives (Hidden Charges) and two Fleeca bank jobs (Credit Check).
-- **Hit Kingpin Bowling**: Rob the compound and escape; a unique shotgun is among its valuables.
+- **The Cartel Heist**: Jaf de bancă cu o echipă, pregătit prin recunoaștere (Sinfrontera National Bank), un expert în securitate, explozibili pentru turnuri (Hidden Charges) și două lovituri la băncile Fleeca (Credit Check).
+- **Hit Kingpin Bowling**: Jefuiești complexul și scapi; printre obiectele de valoare se află o pușcă de vânătoare unică.
 
-### Strangers and freaks
+### Străini și ciudați
 
-- **Cal (fishing bet)**: Fishing challenges; the final catch opens a free garage (places.json).
-- **Kyle (McKittrick Farm)**: Choose whether to side with Kyle or the police; finishing the line gives an aircraft (vehicles-delta.json).
-- **Billy (dirt bike crew)**: Dirt bike crew jobs and a robbery line.
-- **Bret Vogel (hunting business)**: Jason-only hunting questline (a guide calls it Veteran Hunted, starting in Lummox County); rewards unique rifles.
-- **Yasmani (robbery jobs)**: Jewellery and vault jobs.
-- **Randy (wish list)**: Steal listed cars with a key cloner; completing it gives a supercar and a garage.
-- **Eddie Acosta (crypto)**: Party invitation and a crypto pitch; one guide advises to refuse the offer.
+- **Cal (pariu la pescuit)**: Provocări de pescuit; ultima captură deschide un garaj gratuit (places.json).
+- **Kyle (McKittrick Farm)**: Alegi dacă ții cu Kyle sau cu poliția; terminarea seriei oferă o aeronavă (vehicles-delta.json).
+- **Billy (echipa de dirt bike)**: Lucrări pentru echipa de dirt bike și o serie de jafuri.
+- **Bret Vogel (afacere de vânătoare)**: Serie de misiuni de vânătoare doar pentru Jason (un ghid o numește Veteran Hunted, cu început în Lummox County); recompense: puști unice.
+- **Yasmani (lucrări de jaf)**: Lucrări la bijuterii și la seifuri.
+- **Randy (lista de dorințe)**: Furi mașinile din listă cu un clonator de chei; terminarea oferă o mașină supersport și un garaj.
+- **Eddie Acosta (crypto)**: Invitație la o petrecere și o ofertă crypto; un ghid recomandă refuzarea ofertei.
 
-### Side activities
+### Activități secundare
 
-- **Shooting ranges**: Medals unlock weapons (a rifle) and cheats (ammo cheats need bronze/silver/gold medals).
-- **Pool**: In bars.
-- **Basketball**: Courts and a hoop at Jason's house.
-- **Video games**: Playable in the safehouse (the parody console also appears in a mission).
-- **Fishing**: Confirmed by Rockstar before launch; 35 fish entries in the Progress menu.
-- **Hunting**: Confirmed on Rockstar's website (Mount Kalaga National Park); 61 huntable animals, each with a location and a recommended weapon.
-- **Scuba diving**: Introduced in chapter 1 (Island Dreams); wrecks and sunken items hold unique weapons.
-- **Gyms and workouts**: 100 workouts unlock a cheat; Ajax Gym appears in a story mission.
+- **Poligoane**: Medaliile deblochează arme (o pușcă) și coduri (codurile de muniție cer medalii de bronz/argint/aur).
+- **Biliard**: În baruri.
+- **Baschet**: Terenuri și un coș la casa lui Jason.
+- **Jocuri video**: Se pot juca în ascunzătoare (consola parodie apare și într-o misiune).
+- **Pescuit**: Confirmat de Rockstar înainte de lansare; 35 de intrări de pește în meniul Progress.
+- **Vânătoare**: Confirmată pe site-ul Rockstar (Mount Kalaga National Park); 61 de animale de vânat, fiecare cu o locație și o armă recomandată.
+- **Scufundări**: Introduse în capitolul 1 (Island Dreams); epavele și obiectele scufundate ascund arme unice.
+- **Săli de sport și antrenamente**: 100 de antrenamente deblochează un cod; Ajax Gym apare într-o misiune din poveste.
 
-### Illegal operations
+### Operațiuni ilegale
 
-- **Illegal Operations (gang hideouts)**: Gang sites to raid; each holds a unique weapon or a standout vehicle. A trophy needs one operation per group.
-- **Kolt &amp; Associates sites**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, a stash house (all Port Gellhorn).
-- **Final Chapter sites**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
-- **San4San sites**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments, others.
-- **Guardia Brothers sites**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
+- **Illegal Operations (ascunzători de bande)**: Locații ale bandelor de atacat; fiecare ascunde o armă unică sau un vehicul de excepție. Un trofeu cere câte o operațiune pentru fiecare grup.
+- **Locații Kolt &amp; Associates**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, o casă de depozitare (toate în Port Gellhorn).
+- **Locații din Final Chapter**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
+- **Locații San4San**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments și altele.
+- **Locații Guardia Brothers**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
 
-### Game systems
+### Sisteme de joc
 
-- **Wanted level (stars)**: One to six stars (one more than GTA V). Police react to a witness report, an alarm or a tracker; unreported crimes show only hollow stars.
-- **Switching between Jason and Lucia**: Not free at the start: unlocked in chapter 2 (the mission Coffee Break); afterwards a partner menu lets the player take over the other character, and some missions fix or swap the character automatically.
-- **Garages and properties**: Only garages can be bought. 8 garages are bought in the 'Vice City Real Estate' phone app (unlocked after the chapter 2 mission Daily Driver), 4 more come free with the story, plus secret, reward and edition garages. Houses, apartments and businesses cannot be bought.
-- **Vehicle registration and delivery**: Vehicles are stolen, then registered (taught in chapter 2 by Moses, then at any Pay 'n' Spray) and stored in a garage; registered vehicles are delivered with the Scooter Bros phone app.
-- **Cheats**: 61 cheats (10 player, 11 combat, 21 vehicle spawns, 3 environment, 16 screen filters). Entered as a D-pad sequence on the phone (Up to open the phone, hold L1/LB, press R1/RB, then the sequence); no phone numbers exist. They unlock only after finishing the story, most also need a challenge; using one disables saving, trophies and achievements.
+- **Nivel de căutare (stele)**: De la una la șase stele (una în plus față de GTA V). Poliția reacționează la raportul unui martor, la o alarmă sau la un tracker; infracțiunile nesemnalate arată doar stele goale.
+- **Schimbarea între Jason și Lucia**: Nu este liberă de la început: se deblochează în capitolul 2 (misiunea Coffee Break); după aceea, un meniu de partener permite jucătorului să preia celălalt personaj, iar unele misiuni fixează sau schimbă personajul automat.
+- **Garaje și proprietăți**: Se pot cumpăra doar garaje. 8 garaje se cumpără din aplicația de telefon „Vice City Real Estate&quot; (deblocată după misiunea Daily Driver din capitolul 2), 4 vin gratuit odată cu povestea, plus garaje secrete, de recompensă și de ediție. Casele, apartamentele și afacerile nu se pot cumpăra.
+- **Înmatricularea și livrarea vehiculelor**: Vehiculele se fură, apoi se înmatriculează (explicat în capitolul 2 de Moses, apoi la orice Pay 'n' Spray) și se păstrează într-un garaj; vehiculele înmatriculate se livrează prin aplicația de telefon Scooter Bros.
+- **Coduri (cheats)**: 61 de coduri (10 pentru jucător, 11 de luptă, 21 de apariții de vehicule, 3 de mediu, 16 filtre de ecran). Se introduc ca o secvență pe D-pad în telefon (Sus pentru a deschide telefonul, ține L1/LB, apasă R1/RB, apoi secvența); nu există numere de telefon. Se deblochează doar după terminarea poveștii, iar majoritatea cer și o provocare; folosirea unuia dezactivează salvarea, trofeele și realizările.
 
 - <a href="https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/" target="_blank" rel="noopener">KeenGamer, GTA 6 walkthrough (story missions)</a>
 - <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (mission types, optional jobs)</a>
@@ -131,6 +131,3 @@ Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one
 - <a href="https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/" target="_blank" rel="noopener">KeenGamer, GTA 6 all garage locations and prices</a>
 - <a href="https://www.redbull.com/us-en/gta-6-cheat-codes" target="_blank" rel="noopener">Red Bull, GTA 6 cheat codes (published 21 Nov 2026)</a>
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion (MIT): 61 cheats, 91 missions</a>
-
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -35,9 +35,7 @@ nav_url: "/pt-br/gta-v/missions/side-missions.html"
 
 ## Objetivos de medalha de ouro
 
-- **Speedy Killer**: Targets killed as fast as possible.
+- **Speedy Killer**: Alvos mortos o mais rápido possível.
 
 
 <small>Fontes: GTA Wiki ([The Multi Target Assassination](https://gta.fandom.com/wiki/The_Multi_Target_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

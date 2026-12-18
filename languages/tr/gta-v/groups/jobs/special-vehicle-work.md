@@ -1,21 +1,21 @@
 ---
-title: "Special Vehicle Work"
+title: "Özel araç işleri"
 parent: "GTA Online işleri"
 grand_parent: "Meslekler"
 nav_order: 11
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/special-vehicle-work.html"
-description: "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused,…"
+description: "SecuroServ'ün planladığı, değiştirilmiş araçlı ve ofis bilgisayarından başlatılan görevler. Her biri, dört Vehicle Cargo aracı daha depolandıktan sonra…"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Special Vehicle Work
+# Özel araç işleri
 
-Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused, and its vehicle then costs less at Warstock Cache and Carry.
+SecuroServ'ün planladığı, değiştirilmiş araçlı ve ofis bilgisayarından başlatılan görevler. Her biri, dört Vehicle Cargo aracı daha depolandıktan sonra açılır ve aracı ardından Warstock Cache and Carry'de daha ucuza satılır.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -41,5 +41,3 @@ Missions planned by SecuroServ with modified vehicles, started from the office c
 - <a href="https://gta.fandom.com/wiki/Special_Vehicle_Work" target="_blank" rel="noopener">GTA Wiki: Special Vehicle Work</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

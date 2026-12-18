@@ -35,10 +35,8 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljmål
 
-- **Thick of It**: Keep near Poppy for the whole chase.
-- **DUI Diva**: Photo of Poppy once she is handcuffed.
+- **Thick of It**: Håll dig nära Poppy under hela jakten.
+- **DUI Diva**: Foto på Poppy när hon är fasthandklovad.
 
 
 <small>Källor: GTA Wiki ([Paparazzo - The Meltdown](https://gta.fandom.com/wiki/Paparazzo_-_The_Meltdown)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

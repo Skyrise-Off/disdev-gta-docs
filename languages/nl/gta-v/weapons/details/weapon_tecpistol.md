@@ -8,7 +8,7 @@ permalink: "/nl/gta-v/weapons/details/weapon_tecpistol.html"
 description: "Onderdelen en kleuren volgens de FiveM-documentatie."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/weapons/submachine-guns.html"
+nav_url: "/nl/gta-v/weapons/smgs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

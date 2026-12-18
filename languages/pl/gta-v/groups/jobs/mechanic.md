@@ -1,21 +1,21 @@
 ---
-title: "Mechanic"
+title: "Mechanik"
 parent: "Samochody i warsztaty"
 grand_parent: "Zawody roleplay"
 nav_order: 17
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/mechanic.html"
-description: "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one."
+description: "Warsztaty, które naprawiają i tuningują pojazdy. QBCore ma kilka prac warsztatowych (mechanic, mechanic2, mechanic3, beeker, bennys), a Qbox jedną."
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_url: "/pl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Mechanic
+# Mechanik
 
-Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one.
+Warsztaty, które naprawiają i tuningują pojazdy. QBCore ma kilka prac warsztatowych (mechanic, mechanic2, mechanic3, beeker, bennys), a Qbox jedną.
 
 <dl class="dd-facts">
 <div><dt>Tryb</dt><dd><span class="vval">Pomysł na roleplay</span></dd></div>
@@ -56,18 +56,16 @@ Ta strona to pomysł na roleplay, a nie coś, co pokazuje gra: z publicznego kod
 
 ## Pomysły na aktywności
 
-- Repairs and tuning
-- Painting and custom parts
-- Roadside repairs
+- Naprawy i tuning
+- Lakierowanie i części niestandardowe
+- Naprawy przy drodze
 
 ## Powiązane strony
 
-- <a href="ls-customs-mechanic.html">Los Santos Customs mechanic</a> (Tryb fabularny)
+- <a href="ls-customs-mechanic.html">Mechanik w Los Santos Customs</a> (Tryb fabularny)
 
 ## Źródła
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = prace i zajęcia pokazane przez grę; frameworks = domyślne prace i gangi odczytane w publicznym kodzie (podano commit i datę); ideas = pomysły DisDev na prace roleplay, a nie fakty z gry.
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/software.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA_V_BruteForce_Wordmark.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Password cracker</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Lösenordsknäckare</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([BruteForce](https://gta.fandom.com/wiki/BruteForce)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

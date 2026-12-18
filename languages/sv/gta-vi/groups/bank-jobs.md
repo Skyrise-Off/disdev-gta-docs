@@ -1,10 +1,10 @@
 ---
-title: "Bank jobs"
+title: "Bankjobb"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/bank-jobs.html"
-description: "22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery…"
+description: "22 banker: 14 små kontor med kassapersonal (tömma kassalådan och kassaskåpet) och 8 stora med valv som bara öppnas när en värdetransport levererar. Ett…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/sv/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bank jobs
+# Bankjobb
 
-22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery gives a four-star wanted level. Allies: Yasmani Cabrera (sells van-route tips). Seen in: Credit Check unlocks small banks, That's Where the Money Is unlocks vaults.
+22 banker: 14 små kontor med kassapersonal (tömma kassalådan och kassaskåpet) och 8 stora med valv som bara öppnas när en värdetransport levererar. Ett valvrån ger en efterlysning på fyra stjärnor. Allierade: Yasmani Cabrera (säljer tips om transportrutter). Syns i: Credit Check låser upp små banker, That's Where the Money Is låser upp valv.
 
 <dl class="dd-facts">
-<div><dt>Typ av källa</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Typ av källa</dt><dd><span class="vval">Aktivitet, brott</span></dd></div>
 <div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Vice City, Vice Beach, Ambrosia</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ nav_url: "/sv/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Bank_Jobs" target="_blank" rel="noopener">GTA Wiki: Bank Jobs</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -21,7 +21,7 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte II</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Burger Shot, San Andreas Avenue, Vespucci Canals</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalla de oro
 
-- **Mission Time**: Under 15:00 in total.
-- **Warrior**: Yoga pose 1 done with no mistake.
-- **Triangle**: Yoga pose 2 done with no mistake.
-- **Praise the Sun!**: Yoga pose 3 done with no mistake.
+- **Mission Time**: En menos de 15:00 en total.
+- **Warrior**: Postura de yoga 1 hecha sin errores.
+- **Triangle**: Postura de yoga 2 hecha sin errores.
+- **Praise the Sun!**: Postura de yoga 3 hecha sin errores.
 
 
 <small>Fuentes: GTA Wiki ([Did Somebody Say Yoga?](https://gta.fandom.com/wiki/Did_Somebody_Say_Yoga?)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

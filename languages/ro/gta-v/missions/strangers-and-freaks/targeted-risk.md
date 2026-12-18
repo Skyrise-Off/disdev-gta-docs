@@ -35,10 +35,8 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Dare Devil**: 8 s of free fall.
-- **Bullseye**: Land on the Flatbed.
+- **Dare Devil**: 8 s de cădere liberă.
+- **Bullseye**: Aterizezi pe Flatbed.
 
 
 <small>Surse: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Blaine County, II. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Trevor Philips, Michael De Santa</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Raton Canyon Bridge, Raton Canyon, Alamo Sea, East of Raton Canyon, North Chumash</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Time**: Under 11:30 in total.
-- **Fastest Speed**: Max out the speed of the Sanchez.
-- **Better than CJ**: Land on the train with the first jump.
+- **Time**: Összesen 11:30 alatt.
+- **Fastest Speed**: Érd el a Sanchez végsebességét.
+- **Better than CJ**: Szállj le a vonatra az első ugrással.
 
 
 <small>Források: GTA Wiki ([Derailed](https://gta.fandom.com/wiki/Derailed)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

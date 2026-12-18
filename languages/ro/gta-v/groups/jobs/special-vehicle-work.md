@@ -1,21 +1,21 @@
 ---
-title: "Special Vehicle Work"
+title: "Lucrări cu vehicule speciale"
 parent: "Joburi din GTA Online"
 grand_parent: "Meserii"
 nav_order: 11
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/special-vehicle-work.html"
-description: "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused,…"
+description: "Misiuni planificate de SecuroServ cu vehicule modificate, pornite de la computerul din birou. Fiecare se deblochează după încă patru mașini Vehicle Cargo…"
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Special Vehicle Work
+# Lucrări cu vehicule speciale
 
-Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused, and its vehicle then costs less at Warstock Cache and Carry.
+Misiuni planificate de SecuroServ cu vehicule modificate, pornite de la computerul din birou. Fiecare se deblochează după încă patru mașini Vehicle Cargo depozitate, iar vehiculul ei costă apoi mai puțin la Warstock Cache and Carry.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -41,5 +41,3 @@ Missions planned by SecuroServ with modified vehicles, started from the office c
 - <a href="https://gta.fandom.com/wiki/Special_Vehicle_Work" target="_blank" rel="noopener">GTA Wiki: Special Vehicle Work</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

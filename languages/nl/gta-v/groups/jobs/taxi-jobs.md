@@ -1,21 +1,21 @@
 ---
-title: "Taxi jobs"
+title: "Taxiklussen"
 parent: "Banen in de verhaalmodus"
 grand_parent: "Beroepen"
 nav_order: 1
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/taxi-jobs.html"
-description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
+description: "Stap in een Taxi en druk op de claxon om via de radiocentrale een rit aan te vragen. De ophaalpunten liggen vast en het dichtstbijzijnde wordt gekozen. De…"
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi jobs
+# Taxiklussen
 
-Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.
+Stap in een Taxi en druk op de claxon om via de radiocentrale een rit aan te vragen. De ophaalpunten liggen vast en het dichtstbijzijnde wordt gekozen. De fooi is ongeveer de helft van het basistarief en wordt lager als je traag bent of de auto beschadigt. Ritten kun je niet aanvragen zolang je gezocht wordt.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Verhaalmodus</span></dd></div>
@@ -30,12 +30,10 @@ Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-
 
 ## Gerelateerde pagina’s
 
-- <a href="taxi.html">Taxi driver</a> (Roleplay-idee)
+- <a href="taxi.html">Taxichauffeur</a> (Roleplay-idee)
 
 ## Bronnen
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V" target="_blank" rel="noopener">GTA Wiki: Taxi Jobs in GTA V</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

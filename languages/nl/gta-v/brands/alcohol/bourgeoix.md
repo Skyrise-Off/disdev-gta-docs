@@ -22,9 +22,9 @@ nav_url: "/nl/gta-v/brands/alcohol.html"
 <div><dt>Soort</dt><dd><span class="vval">Cognac</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Opgericht</dt><dd><span class="vval">Châtellerault, Nouvelle-Aquitaine, France</span></dd></div>
+<div><dt>Opgericht</dt><dd><span class="vval">Châtellerault, Nouvelle-Aquitaine, Frankrijk</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Actief</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>BourgeoixCognac-GTAOe-NewLogo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Bourgeoix](https://gta.fandom.com/wiki/Bourgeoix)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

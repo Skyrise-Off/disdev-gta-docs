@@ -1,10 +1,10 @@
 ---
-title: "Bank jobs"
+title: "Braquages de banques"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/bank-jobs.html"
-description: "22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery…"
+description: "22 banques : 14 petites agences avec guichet (piller le tiroir-caisse et le coffre) et 8 grandes avec des chambres fortes qui ne s'ouvrent que lorsqu'un…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/fr/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bank jobs
+# Braquages de banques
 
-22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery gives a four-star wanted level. Allies: Yasmani Cabrera (sells van-route tips). Seen in: Credit Check unlocks small banks, That's Where the Money Is unlocks vaults.
+22 banques : 14 petites agences avec guichet (piller le tiroir-caisse et le coffre) et 8 grandes avec des chambres fortes qui ne s'ouvrent que lorsqu'un fourgon de sécurité livre. Un braquage de chambre forte donne quatre étoiles de recherche. Alliés : Yasmani Cabrera (vend des tuyaux sur les itinéraires de fourgons). Vus dans : Credit Check débloque les petites banques, That's Where the Money Is débloque les chambres fortes.
 
 <dl class="dd-facts">
-<div><dt>Nature de la source</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Nature de la source</dt><dd><span class="vval">Activité criminelle</span></dd></div>
 <div><dt>Fiabilité</dt><dd><span class="vval">Une seule source</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Vice City, Vice Beach, Ambrosia</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ nav_url: "/fr/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Bank_Jobs" target="_blank" rel="noopener">GTA Wiki: Bank Jobs</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

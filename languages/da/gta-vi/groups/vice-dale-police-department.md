@@ -16,12 +16,12 @@ nav_url: "/da/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klik for at vise.</summary>
 
-County police of Vice-Dale County with a Tactical Response Unit (three stars), a Special Response Team for SWAT, and airport police. Livery: white and green; black ghost livery on the Landstalker XL. Seen in: The Cartel Heist (Forced Breakout).
+Countypoliti i Vice-Dale County med en Tactical Response Unit (tre stjerner), et Special Response Team til SWAT og lufthavnspoliti. Bemaling: hvid og grøn; sort ghost-bemaling på Landstalker XL. Set i: The Cartel Heist (Forced Breakout).
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">County police</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Countypoliti</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Vice-Dale County, Vice City International Airport</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ County police of Vice-Dale County with a Tactical Response Unit (three stars), a
 - <a href="https://gta.wiki/w/Vice-Dale_Police_Department" target="_blank" rel="noopener">GTA Wiki: Vice-Dale Police Department</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

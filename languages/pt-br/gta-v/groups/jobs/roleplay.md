@@ -39,7 +39,7 @@ permalink: "/pt-br/gta-v/groups/jobs/roleplay.html"
 description: "Estes trabalhos são ideias de roleplay, não algo que o jogo mostra: só os nomes e cargos vêm do código público dos frameworks."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

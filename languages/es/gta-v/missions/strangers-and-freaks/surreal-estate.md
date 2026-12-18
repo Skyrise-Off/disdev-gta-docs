@@ -35,10 +35,8 @@ nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
 
 ## Objetivos de medalla de oro
 
-- **Out of the Frying Pan**: No police attention.
-- **Pyromaniac**: Petrol trail poured in one clean go.
+- **Out of the Frying Pan**: Sin llamar la atención de la policía.
+- **Pyromaniac**: Rastro de gasolina vertido de una sola vez.
 
 
 <small>Fuentes: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

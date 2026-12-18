@@ -54,7 +54,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "4"
 permalink: "/cs/gta-vi/weapons.html"
-description: "The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our…"
+description: "66 standardních zbraní GTA VI (53 palných zbraní, 9 chladných a 4 výbušniny) seskupených podle kategorie. Nástavby a úpravy zbraní naše zdroje nepokrývají,…"
 lang: "cs"
 generated: true
 ---
@@ -63,12 +63,10 @@ generated: true
 
 # Zbraně
 
-The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our sources, so none are listed. Prices are not copied.
+66 standardních zbraní GTA VI (53 palných zbraní, 9 chladných a 4 výbušniny) seskupených podle kategorie. Nástavby a úpravy zbraní naše zdroje nepokrývají, proto nejsou uvedeny. Ceny se nepřebírají.
 
 Existuje asi 130 jedinečných variant (nalezených nebo prodávaných v jednom obchodě, bez doplňků). Zaznamenáváme jen jejich existenci.
 
 {% include cards.html items=page.cards %}
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

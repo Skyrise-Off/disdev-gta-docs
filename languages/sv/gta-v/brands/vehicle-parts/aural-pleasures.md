@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/vehicle-parts.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:AuralPleasures-GTAVe-Rancho.jpg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Car stereo specialist</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Specialist på bilstereo</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Aural Pleasures](https://gta.fandom.com/wiki/Aural_Pleasures)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

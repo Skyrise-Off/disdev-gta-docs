@@ -7,7 +7,7 @@ nav_exclude: true
 description: "Collecting the bins of the city with a garbage truck."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/jobs.html"
+nav_url: "/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -16,9 +16,9 @@ generated: true
 
 | Våben | Hvor man får det | Pålidelighed |
 |---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Én kilde |
+| **Flash Grenade** | Ammu-Nation <small>(lager af sprængstoffer, ubekræftet)</small> | Én kilde |
 | **Frag Grenade** | Ammu-Nation | Én kilde |
-| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Én kilde |
+| **Molotov** | Ammu-Nation <small>(lager af sprængstoffer, ubekræftet)</small> | Én kilde |
 | **Sticky Bomb** | Ammu-Nation | Én kilde |
 
 ## Kilder
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -21,7 +21,7 @@ nav_url: "/fr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jeu</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Partie</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Partie</dt><dd><span class="vval">Los Santos, partie II</span></dd></div>
 <div><dt>Donnée par</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
@@ -37,17 +37,15 @@ Cette mission est un braquage : [The Merryweather Heist](../../heists/the-merryw
 
 ## Objectifs de médaille d’or
 
-- **Headshots**: 12 headshot kills.
-- **Accuracy**: Shooting accuracy: 80% or better.
-- **Ninja**: 12 stealth kills.
-- **No Alarms**: Reach the inside of the ship unseen.
-- **Container Hunter**: Container located in under 60 s.
-- **Salvager**: Container located in under 02:00.
-- **Time**: Under 14:30 in total.
-- **Show no Mercenary**: Every Merryweather pursuer killed.
-- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
+- **Headshots**: 12 tués d'une balle dans la tête.
+- **Accuracy**: Précision de tir : 80 % ou plus.
+- **Ninja**: 12 éliminations discrètes.
+- **No Alarms**: Atteindre l'intérieur du navire sans être vu.
+- **Container Hunter**: Conteneur localisé en moins de 60 s.
+- **Salvager**: Conteneur localisé en moins de 02:00.
+- **Time**: Moins de 14:30 au total.
+- **Show no Mercenary**: Chaque poursuivant de Merryweather tué.
+- **Weathering the Storm**: Poursuivants de Merryweather semés en moins de 04:00.
 
 
 <small>Sources: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

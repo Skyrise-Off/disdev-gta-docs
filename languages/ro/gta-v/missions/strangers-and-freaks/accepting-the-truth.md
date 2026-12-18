@@ -25,7 +25,7 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Dată de</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Vinewood</span></dd></div>
-<div><dt>Deblocată de</dt><dd><span class="vval"><a href="../strangers-and-freaks/seeking-the-truth.html">Seeking the Truth</a>, $500 given to the Epsilon Program</span></dd></div>
+<div><dt>Deblocată de</dt><dd><span class="vval"><a href="../strangers-and-freaks/seeking-the-truth.html">Seeking the Truth</a>, $500 donați către Epsilon Program</span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval"><a href="../strangers-and-freaks/assuming-the-truth.html">Assuming the Truth</a></span></dd></div>
 <div><dt>Recompensă</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Wiki-ul nu listează obiective pentru medalia de aur.
 
 
 <small>Surse: GTA Wiki ([Accepting the Truth](https://gta.fandom.com/wiki/Accepting_the_Truth)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

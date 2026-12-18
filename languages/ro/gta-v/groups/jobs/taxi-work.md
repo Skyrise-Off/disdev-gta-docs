@@ -1,21 +1,21 @@
 ---
-title: "Taxi Work"
+title: "Muncă de taximetrist"
 parent: "Joburi din GTA Online"
 grand_parent: "Meserii"
 nav_order: 4
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/taxi-work.html"
-description: "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi.…"
+description: "O muncă din Free Mode din GTA Online: preia curse de la depoul Downtown Cab Co. de pe Tangerine Street și Mirror Park Boulevard din East Vinewood sau de la…"
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi Work
+# Muncă de taximetrist
 
-A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi. It cannot be started by a member of an Organization or a Motorcycle Club.
+O muncă din Free Mode din GTA Online: preia curse de la depoul Downtown Cab Co. de pe Tangerine Street și Mirror Park Boulevard din East Vinewood sau de la orice taxi. Nu poate fi pornită de un membru al unei Organizații sau al unui Motorcycle Club.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -32,12 +32,10 @@ A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tan
 
 ## Pagini asociate
 
-- <a href="taxi.html">Taxi driver</a> (Idee de roleplay)
+- <a href="taxi.html">Taximetrist</a> (Idee de roleplay)
 
 ## Surse
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Work" target="_blank" rel="noopener">GTA Wiki: Taxi Work</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

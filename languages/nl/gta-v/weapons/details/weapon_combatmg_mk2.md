@@ -8,7 +8,7 @@ permalink: "/nl/gta-v/weapons/details/weapon_combatmg_mk2.html"
 description: "Onderdelen en kleuren volgens de FiveM-documentatie."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/weapons/machine-guns.html"
+nav_url: "/nl/gta-v/weapons/machine-guns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

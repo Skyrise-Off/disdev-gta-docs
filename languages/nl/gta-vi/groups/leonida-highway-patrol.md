@@ -16,14 +16,14 @@ nav_url: "/nl/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: details van het verhaal. Klik om te tonen.</summary>
 
-Statewide highway police; station on US Route 628 in Lummox County. Livery: black and tan, black and gold plates. Allies: VCPD, VDPD. Seen in: The Cartel Heist (Forced Breakout).
+Snelwegpolitie van de hele staat; bureau aan US Route 628 in Lummox County. Livery: zwart en beige, zwarte en gouden kentekenplaten. Bondgenoten: VCPD, VDPD. Te zien in: The Cartel Heist (Forced Breakout).
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">State police</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">Staatspolitie</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div>
-<div><dt>Plaats</dt><dd><span class="vval">statewide highways, Lummox County (station)</span></dd></div>
+<div><dt>Plaats</dt><dd><span class="vval">snelwegen in de hele staat, Lummox County (bureau)</span></dd></div>
 </dl>
 
 ## Bronnen
@@ -31,5 +31,3 @@ Statewide highway police; station on US Route 628 in Lummox County. Livery: blac
 - <a href="https://gta.wiki/w/Leonida_Highway_Patrol" target="_blank" rel="noopener">GTA Wiki: Leonida Highway Patrol</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

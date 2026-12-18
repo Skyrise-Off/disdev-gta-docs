@@ -4,7 +4,7 @@ parent: "Frameworky"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/cs/fivem/frameworks/qbox.html"
-description: "A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts…"
+description: "Fork QBCore od bývalých přispěvatelů QBCore, zaměřený na výkon a bezpečnost a postavený na ox_lib a ox_inventory. Most zachovává funkčnost většiny skriptů…"
 lang: "cs"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # Qbox
 
-A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts working: `qbx_core` provides `qb-core`.
+Fork QBCore od bývalých přispěvatelů QBCore, zaměřený na výkon a bezpečnost a postavený na ox_lib a ox_inventory. Most zachovává funkčnost většiny skriptů QBCore: `qbx_core` poskytuje `qb-core`.
 
 <dl class="dd-facts">
 <div><dt>Licence</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A fork of QBCore by former QBCore contributors, focused on performance and secur
 
 ## Instalace
 
-Use the Qbox recipe of txAdmin. The server refuses to start without OneSync, a recent ox_lib and ox_inventory, and `setr inventory:framework "qbx"`. Start order: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
+Použij recept Qbox pro txAdmin. Server odmítne nastartovat bez OneSync, nedávného ox_lib a ox_inventory a bez `setr inventory:framework "qbx"`. Pořadí spuštění: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
 
 ```cfg
 setr inventory:framework "qbx"
@@ -53,8 +53,8 @@ ensure [qbx]
 | Serverový callback | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Zkopírováno" aria-label="Kopírovat lib.callback.register('res:name', function(source, ...) return true end)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Volání z klienta | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Zkopírováno" aria-label="Kopírovat lib.callback.await('res:name', false, ...)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Data hráče (klient) | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code><button type="button" class="vcopy" data-copy="exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" data-done="Zkopírováno" aria-label="Kopírovat exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Peněžní účty | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe |
-| Tabulky databáze | `players` (as QBCore), `player_vehicles` from qbx_vehicles (unique plate). |
+| Peněžní účty | `cash`, `bank`, `crypto` (jako QBCore); špinavé peníze jsou v receptu předmět ox_inventory `black_money` |
+| Tabulky databáze | `players` (jako QBCore), `player_vehicles` z qbx_vehicles (unikátní SPZ). |
 
 ## Eventy
 
@@ -70,9 +70,7 @@ ensure [qbx]
 
 ## Poznámky
 
-- Players can hold several jobs and gangs (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
-- The `qb-core` bridge can be turned off with `setr qbx:enableBridge "false"`.
-
-<small>Technické popisy jsou v angličtině.</small>
+- Hráči mohou mít několik prací a gangů (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
+- Most `qb-core` lze vypnout pomocí `setr qbx:enableBridge "false"`.
 
 <small>Verze: poslední vydání nebo verze z manifestu, ověřeno 2026-12-13. Zdroje: <a href="https://docs.qbox.re/" rel="noopener">Dokumentace</a>, <a href="https://github.com/Qbox-project/qbx_core" rel="noopener">GitHub</a>.</small>

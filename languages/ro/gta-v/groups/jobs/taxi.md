@@ -1,21 +1,21 @@
 ---
-title: "Taxi driver"
+title: "Taximetrist"
 parent: "Transport și livrări"
 grand_parent: "Meserii roleplay"
 nav_order: 18
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/taxi.html"
-description: "Drivers who carry players across the city for a fare."
+description: "Șoferi care duc jucătorii prin oraș contra unui tarif."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi driver
+# Taximetrist
 
-Drivers who carry players across the city for a fare.
+Șoferi care duc jucătorii prin oraș contra unui tarif.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -42,19 +42,17 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Fares from the street or the radio
-- Airport runs
-- Night shifts
+- Curse luate de pe stradă sau prin radio
+- Curse la aeroport
+- Ture de noapte
 
 ## Pagini asociate
 
-- <a href="taxi-jobs.html">Taxi jobs</a> (Modul poveste)
-- <a href="taxi-work.html">Taxi Work</a> (GTA Online)
+- <a href="taxi-jobs.html">Curse de taxi</a> (Modul poveste)
+- <a href="taxi-work.html">Muncă de taximetrist</a> (GTA Online)
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

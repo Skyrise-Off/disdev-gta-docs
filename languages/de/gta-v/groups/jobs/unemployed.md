@@ -1,21 +1,21 @@
 ---
-title: "Unemployed (starting job)"
+title: "Arbeitslos (Start-Job)"
 parent: "Landwirtschaft und Alltag"
 grand_parent: "Roleplay-Jobs"
 nav_order: 32
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/unemployed.html"
-description: "The starting job of every player in ESX Legacy, QBCore and Qbox."
+description: "Der Start-Job jedes Spielers in ESX Legacy, QBCore und Qbox."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Unemployed (starting job)
+# Arbeitslos (Start-Job)
 
-The starting job of every player in ESX Legacy, QBCore and Qbox.
+Der Start-Job jedes Spielers in ESX Legacy, QBCore und Qbox.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-Idee</span></dd></div>
@@ -34,14 +34,12 @@ Diese Seite ist eine Roleplay-Idee und nichts, was das Spiel zeigt: nur die Jobn
 
 ## Ideen für Aktivitäten
 
-- Starting point before a first job
-- Looking for work
-- Odd jobs
+- Ausgangspunkt vor dem ersten Job
+- Arbeit suchen
+- Gelegenheitsjobs
 
 ## Quellen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = vom Spiel gezeigte Jobs und Aktivitäten; frameworks = Standard-Jobs und -Gangs, gelesen im öffentlichen Code (Commit und Datum angegeben); ideas = Roleplay-Job-Ideen von DisDev, keine Fakten des Spiels.
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

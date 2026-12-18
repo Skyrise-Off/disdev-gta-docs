@@ -35,11 +35,9 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljmål
 
-- **2 for 1**: Two coyotes killed with one bullet.
-- **Pop! Pop!**: The 3 tyres shot with 75% accuracy or better.
-- **Bad Signal**: The 3 satellite dishes shot with no miss.
+- **2 for 1**: Två prärievargar dödade med en kula.
+- **Pop! Pop!**: De 3 däcken beskjutna med 75 % träffsäkerhet eller bättre.
+- **Bad Signal**: De 3 parabolantennerna beskjutna utan en miss.
 
 
 <small>Källor: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

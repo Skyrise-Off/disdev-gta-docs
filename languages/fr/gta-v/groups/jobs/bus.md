@@ -1,5 +1,5 @@
 ---
-title: "Bus driver"
+title: "Chauffeur de bus"
 parent: "Transport et livraison"
 grand_parent: "Métiers roleplay"
 nav_order: 20
@@ -8,14 +8,14 @@ permalink: "/fr/gta-v/groups/jobs/bus.html"
 description: "Cette page est une idée de roleplay, pas quelque chose que le jeu montre : seuls les noms et grades du métier viennent du code public des frameworks."
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bus driver
+# Chauffeur de bus
 
-Bus drivers on fixed routes.
+Chauffeurs de bus sur des lignes fixes.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">Idée de roleplay</span></dd></div>
@@ -50,14 +50,12 @@ Cette page est une idée de roleplay, pas quelque chose que le jeu montre : seul
 
 ## Idées d’activités
 
-- Scheduled routes
-- Tourist tours
-- Event shuttles
+- Lignes régulières
+- Circuits touristiques
+- Navettes pour évènements
 
 ## Sources
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = métiers et activités présentés par le jeu ; frameworks = métiers et gangs par défaut lus dans le code public (commit et date indiqués) ; ideas = idées de métiers roleplay de DisDev, pas des faits du jeu.
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

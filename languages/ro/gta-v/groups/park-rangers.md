@@ -5,23 +5,23 @@ grand_parent: "Facțiuni"
 nav_order: 23
 nav_exclude: true
 permalink: "/ro/gta-v/groups/park-rangers.html"
-description: "A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle."
+description: "O divizie a San Andreas Parks Commission care asigură ordinea în Los Santos County și Blaine County, cu propriul vehicul Park Ranger."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/factions.html"
+nav_url: "/ro/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # San Andreas State Park Rangers
 
-A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle.
+O divizie a San Andreas Parks Commission care asigură ordinea în Los Santos County și Blaine County, cu propriul vehicul Park Ranger.
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Park police</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Poliția parcurilor</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Grup de relații</dt><dd><span class="vval"><code>COP</code></span></dd></div>
-<div><dt>Meserie</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Park ranger</a></span></dd></div>
+<div><dt>Meserie</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Pădurar de parc</a></span></dd></div>
 </dl>
 
 Grupul de relații este numele pe care datele jocului îl dau pedurilor acestui grup: stabilește cum se poartă cu alte peduri.
@@ -46,8 +46,6 @@ Grupul de relații este numele pe care datele jocului îl dau pedurilor acestui 
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_State_Park_Rangers" target="_blank" rel="noopener">GTA Wiki: San Andreas State Park Rangers</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Listele de vehicule citite la 2026-12-17 din textele paginilor de vehicule ale GTA Wiki și din categoriile wiki Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News și Vehicles requested via SecuroServ. Official = livrea, marcaj sau vehicul al grupului. Also seen = folosit împreună cu grupul într-o misiune sau pe stradă.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -27,7 +27,7 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Miejsce</dt><dd><span class="vval">Vinewood Hills, Mount Chiliad</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../strangers-and-freaks/liquidity-risk.html">Liquidity Risk</a></span></dd></div>
-<div><dt>Nagroda</dt><dd><span class="vval">Unlocks Parachute Jumps</span></dd></div>
+<div><dt>Nagroda</dt><dd><span class="vval">Odblokowuje skoki ze spadochronem</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval">skrypty tej postaci: <code>extreme1</code>, <code>extreme2</code>, <code>extreme3</code>, <code>extreme4</code>, <code>launcher_extreme</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 ## Cele złotego medalu
 
-- **Free Faller**: 7 s of free fall before the parachute opens.
-- **Big Air**: 2 s airborne in the bike race.
-- **Downhill King**: Beat Dom on the bike.
+- **Free Faller**: 7 s swobodnego spadania przed otwarciem spadochronu.
+- **Big Air**: 2 s w powietrzu w wyścigu rowerowym.
+- **Downhill King**: Pokonaj Doma na rowerze.
 
 
 <small>Źródła: GTA Wiki ([Risk Assessment](https://gta.fandom.com/wiki/Risk_Assessment)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

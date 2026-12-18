@@ -17,7 +17,7 @@ generated: true
 | Zbraň | Kde ji získat | Spolehlivost |
 |---|---|---|
 | **Kozlov KZ-59**<br><small>Výrobce: Kozlov</small> | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Duke 556**<br><small>Výrobce: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Jeden zdroj |
+| **Duke 556**<br><small>Výrobce: Duke</small> | Ammu-Nation <small>(také lovecký obchod)</small> | Jeden zdroj |
 | **Kozlov Hind**<br><small>Výrobce: Kozlov</small> | Ammu-Nation | Jeden zdroj |
 | **Hillinger Heathen**<br><small>Výrobce: Hillinger</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
 | **ADB FRA**<br><small>Výrobce: ADB</small> | Ammu-Nation, po odemčení | Jeden zdroj |
@@ -29,5 +29,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -4,7 +4,7 @@ parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/final-chapter-mc.html"
-description: "Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the…"
+description: "Udlovsmotorcykelklub i Ambrosia, grundlagt i 1982, med offentlige velgørenhedsarrangementer og privat fremstilling af metamfetamin, afpresning og…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/da/gta-vi/groups/gangs.html"
 
 # Final Chapter MC
 
-Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the local police. Rivals: Donnie Carter, Billy's Thrillbillies. Allies: Ambrosia Police Department. Seen in: Clear Skies, Hometown Heroes, Strangers & Freaks.
+Udlovsmotorcykelklub i Ambrosia, grundlagt i 1982, med offentlige velgørenhedsarrangementer og privat fremstilling af metamfetamin, afpresning og organiseret kriminalitet. Alliereret med det lokale politi. Rivaler: Donnie Carter, Billy's Thrillbillies. Allierede: Ambrosia Police Department. Set i: Clear Skies, Hometown Heroes, Strangers & Freaks.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Motorcycle club</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Motorcykelklub</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Bekræftet af flere kilder</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Ambrosia, Kelly County, Lummox County</span></dd></div>
 </dl>
@@ -28,5 +28,3 @@ Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (Ambrosia, 4 operations)</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

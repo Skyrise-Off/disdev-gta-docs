@@ -21,7 +21,7 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gioco</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte I</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Premium Deluxe Motorsport, Pillbox Hill, Downtown, Los Santos</span></dd></div>
@@ -35,18 +35,16 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Mission Time**: Under 06:30 in total.
-- **Trail Blazer**: Set the petrol trail alight with a shot.
-- **Headshots**: 6 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
+- **Mission Time**: Meno di 06:30 in totale.
+- **Trail Blazer**: Dai fuoco alla scia di benzina con un colpo.
+- **Headshots**: 6 uccisioni con colpo alla testa.
+- **Accuracy**: Precisione di tiro: 70% o più.
 
 ## Contenuti sbloccati
 
-- Letter Scraps
-- New weapons in Ammu-Nation
+- Frammenti di lettera
+- Nuove armi da Ammu-Nation
 - Director Mode: Simeon Yetarian
-- Lamar is available for friend activities
+- Lamar è disponibile per le attività tra amici
 
 <small>Fonti: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

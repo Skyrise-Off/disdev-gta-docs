@@ -16,11 +16,11 @@ generated: true
 
 | Silah | Nereden alınır | Güvenilirlik |
 |---|---|---|
-| **Baseball Bat** | Dünyada bulunur <small>(beachfront deck, Key Lento)</small> | Tek kaynak |
+| **Baseball Bat** | Dünyada bulunur <small>(sahil terası, Key Lento)</small> | Tek kaynak |
 | **Brass Knuckles** | Ammu-Nation | Tek kaynak |
-| **Hammer** | Dünyada bulunur <small>(tool storage areas)</small> | Tek kaynak |
-| **Golf Club** | Dünyada bulunur <small>(under a porch, Key Lento)</small> | Tek kaynak |
-| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Tek kaynak |
+| **Hammer** | Dünyada bulunur <small>(alet depolama alanları)</small> | Tek kaynak |
+| **Golf Club** | Dünyada bulunur <small>(bir sundurmanın altında, Key Lento)</small> | Tek kaynak |
+| **Knife** | Ammu-Nation <small>(türler değişir) veya keşif</small> | Tek kaynak |
 | **Heavy-Duty Blade** | Kaynak belirtmiyor | Tek kaynak |
 | **Wrench** | Dünyada bulunur <small>(Key Lento)</small> | Tek kaynak |
 | **Pool Cue** | Kaynak belirtmiyor | Tek kaynak |
@@ -32,5 +32,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

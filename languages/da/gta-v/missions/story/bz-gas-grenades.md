@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del I</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Darnell Bros.</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Loose Cargo**: Shoot the rear doors so the cargo falls out.
+- **Loose Cargo**: Skyd på bagdørene, så lasten falder ud.
 
 
 <small>Kilder: GTA Wiki ([BZ Gas Grenades](https://gta.fandom.com/wiki/BZ_Gas_Grenades)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

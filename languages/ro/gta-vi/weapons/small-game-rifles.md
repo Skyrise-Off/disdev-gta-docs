@@ -16,7 +16,7 @@ generated: true
 
 | Armă | Unde se obține | Încredere |
 |---|---|---|
-| **Wortham W-22**<br><small>Producător: Wortham</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(hunting questline as Jason) or HUNT</small> | O singură sursă |
+| **Wortham W-22**<br><small>Producător: Wortham</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(seria de misiuni de vânătoare cu Jason) sau HUNT</small> | O singură sursă |
 
 ## Surse
 
@@ -24,5 +24,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

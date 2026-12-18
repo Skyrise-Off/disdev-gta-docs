@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część I</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Premium Deluxe Motorsport, Pillbox Hill, Downtown, Los Santos</span></dd></div>
@@ -35,18 +35,16 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 ## Cele złotego medalu
 
-- **Mission Time**: Under 06:30 in total.
-- **Trail Blazer**: Set the petrol trail alight with a shot.
-- **Headshots**: 6 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
+- **Mission Time**: W sumie poniżej 06:30.
+- **Trail Blazer**: Podpal ślad benzyny strzałem.
+- **Headshots**: 6 zabójstw strzałem w głowę.
+- **Accuracy**: Celność: 70% lub więcej.
 
 ## Odblokowana zawartość
 
-- Letter Scraps
-- New weapons in Ammu-Nation
+- Skrawki listu
+- Nowa broń w Ammu-Nation
 - Director Mode: Simeon Yetarian
-- Lamar is available for friend activities
+- Lamar dostępny do zajęć ze znajomymi
 
 <small>Źródła: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

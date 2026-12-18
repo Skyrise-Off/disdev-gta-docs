@@ -54,7 +54,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "4"
 permalink: "/da/gta-vi/weapons.html"
-description: "The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our…"
+description: "De 66 standardvåben i GTA VI (53 skydevåben, 9 nærkampsvåben og 4 sprængstoffer), grupperet efter kategori. Tilbehør og våbenmods er ikke dækket af vores…"
 lang: "da"
 generated: true
 ---
@@ -63,12 +63,10 @@ generated: true
 
 # Våben
 
-The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our sources, so none are listed. Prices are not copied.
+De 66 standardvåben i GTA VI (53 skydevåben, 9 nærkampsvåben og 4 sprængstoffer), grupperet efter kategori. Tilbehør og våbenmods er ikke dækket af vores kilder, så ingen er opført. Priser er ikke kopieret.
 
 Der findes omkring 130 unikke varianter (findes eller sælges i én bestemt butik, uden tilbehør). Vi noterer kun, at de findes.
 
 {% include cards.html items=page.cards %}
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

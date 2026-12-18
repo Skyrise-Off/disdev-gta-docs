@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The police of the city of Los Santos. Its black and white cruisers answer the wanted levels in the city. The department shares some stations with the…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

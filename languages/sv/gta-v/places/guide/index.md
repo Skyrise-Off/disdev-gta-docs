@@ -7,7 +7,7 @@ has_children: true
 has_toc: false
 permalink: "/sv/gta-v/places/guide/"
 icon: "book"
-description: "A practical guide for FiveM developers. Every page has a short intro, working snippets, a \"Common mistakes\" list and its sources. Unverified points are…"
+description: "En praktisk guide för FiveM-utvecklare. Varje sida har en kort inledning, fungerande kodavsnitt, en lista över \"Vanliga misstag\" och sina källor.…"
 lang: "sv"
 generated: true
 ---
@@ -16,16 +16,14 @@ generated: true
 
 # Utvecklarguide
 
-A practical guide for FiveM developers. Every page has a short intro, working snippets, a "Common mistakes" list and its sources. Unverified points are marked **not verified yet**, never guessed.
+En praktisk guide för FiveM-utvecklare. Varje sida har en kort inledning, fungerande kodavsnitt, en lista över "Vanliga misstag" och sina källor. Overifierade punkter markeras **inte verifierat än**, aldrig gissade.
 
-1. [Concepts](concepts.md): IPL, interior, room, entity set, MLO, ytyp, archetype; builds, Legacy and Enhanced.
-2. [Loading and removing IPLs](loading-ipls.md): the natives, ordering, remove lists, what the game scripts do.
-3. [Entity sets, tints and styles](entity-sets-and-styles.md): finding the interior, switching sets, tints, `RefreshInterior`, numbered sets.
-4. [Recipes](recipes.md): load a styled property, sync a style for everyone, detect "inside" cheaply, teleport in safely, organisation and club signs.
-5. [Troubleshooting](troubleshooting.md): symptom table, custom MLO conflicts, two IPL resources, old builds.
-6. [Performance and good practice](performance.md): zero idle cost, unloading, persistence.
-7. [Using DisDev IPL from your script](using-disdev-ipl.md): exports and events.
+1. [Begrepp](concepts.md): IPL, interiör, rum, entity set, MLO, ytyp, archetype; builds, Legacy och Enhanced.
+2. [Ladda och ta bort IPL:er](loading-ipls.md): natives, ordning, borttagningslistor, vad spelets skript gör.
+3. [Entity sets, nyanser och stilar](entity-sets-and-styles.md): hitta interiören, byta set, nyanser, `RefreshInterior`, numrerade set.
+4. [Recept](recipes.md): ladda en stilsatt fastighet, synka en stil för alla, känna av "inomhus" billigt, teleportera in säkert, skyltar för organisation och klubb.
+5. [Felsökning](troubleshooting.md): symptomtabell, konflikter med egna MLO:er, två IPL-resources, gamla builds.
+6. [Prestanda och god praxis](performance.md): noll kostnad i viloläge, avlastning, persistens.
+7. [Använda DisDev IPL från ditt skript](using-disdev-ipl.md): exports och events.
 
-Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. No game file is included.
-
-<small>Tekniska beskrivningar är på engelska.</small>
+Inte knutet till eller godkänt av Rockstar Games eller Take-Two Interactive. Ingen spelfil ingår.

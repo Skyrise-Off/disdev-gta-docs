@@ -16,14 +16,14 @@ nav_url: "/da/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klik for at vise.</summary>
 
-Statewide highway police; station on US Route 628 in Lummox County. Livery: black and tan, black and gold plates. Allies: VCPD, VDPD. Seen in: The Cartel Heist (Forced Breakout).
+Motorvejspoliti for hele delstaten; station på US Route 628 i Lummox County. Bemaling: sort og beige, sorte og guldfarvede skilte. Allierede: VCPD, VDPD. Set i: The Cartel Heist (Forced Breakout).
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">State police</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Statspoliti</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
-<div><dt>Sted</dt><dd><span class="vval">statewide highways, Lummox County (station)</span></dd></div>
+<div><dt>Sted</dt><dd><span class="vval">motorveje i hele delstaten, Lummox County (station)</span></dd></div>
 </dl>
 
 ## Kilder
@@ -31,5 +31,3 @@ Statewide highway police; station on US Route 628 in Lummox County. Livery: blac
 - <a href="https://gta.wiki/w/Leonida_Highway_Patrol" target="_blank" rel="noopener">GTA Wiki: Leonida Highway Patrol</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

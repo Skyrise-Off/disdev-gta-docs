@@ -1,21 +1,21 @@
 ---
-title: "Bounty hunter"
+title: "Chasseur de primes"
 parent: "Sécurité et primes"
 grand_parent: "Métiers roleplay"
 nav_order: 30
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/bounty-hunter.html"
-description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
+description: "Trouver et ramener des personnes recherchées par un bureau de caution. Ne fait pas partie des métiers par défaut des frameworks."
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bounty hunter
+# Chasseur de primes
 
-Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.
+Trouver et ramener des personnes recherchées par un bureau de caution. Ne fait pas partie des métiers par défaut des frameworks.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">Idée de roleplay</span></dd></div>
@@ -40,18 +40,16 @@ Cette page est une idée de roleplay, pas quelque chose que le jeu montre : seul
 
 ## Idées d’activités
 
-- Tracking a target
-- Bringing a person to a bail office
-- Teaming up with police
+- Pister une cible
+- Amener une personne à un bureau de caution
+- Collaborer avec la police
 
 ## Pages liées
 
-- <a href="bail-enforcement.html">Bail Office and bounties</a> (GTA Online)
+- <a href="bail-enforcement.html">Bureau de caution et primes</a> (GTA Online)
 
 ## Sources
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = métiers et activités présentés par le jeu ; frameworks = métiers et gangs par défaut lus dans le code public (commit et date indiqués) ; ideas = idées de métiers roleplay de DisDev, pas des faits du jeu.
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

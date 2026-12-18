@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/companies/tv-radio.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Weazel_Logo_GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Television network</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Televizyon kanalı</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA Vice City, GTA San Andreas, GTA Liberty City Stories, GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">Fox</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

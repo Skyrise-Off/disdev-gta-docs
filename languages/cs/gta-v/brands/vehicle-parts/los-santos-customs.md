@@ -19,12 +19,12 @@ nav_url: "/cs/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAV-LSCustoms-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Vehicle customization</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Úpravy vozidel</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">1987</span></dd></div>
 <div><dt>Burzovní symbol</dt><dd><span class="vval"><code>BAWSAQ: LSC</code></span></dd></div>
-<div><dt>Stav</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">Aktivní</span></dd></div>
 <div><dt>Soubor loga</dt><dd><span class="vval"><code>GTAV-LSCustoms-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Los Santos Customs](https://gta.fandom.com/wiki/Los_Santos_Customs)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

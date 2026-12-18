@@ -35,11 +35,9 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Under Par**: Golf club picked up in under 30 s.
-- **Hole in One**: Fostenburg killed with a headshot.
-- **Four!**: Fostenburg and his three guards killed.
+- **Under Par**: Golf sopası 30 sn'den kısa sürede alındı.
+- **Hole in One**: Fostenburg kafadan atışla öldürüldü.
+- **Four!**: Fostenburg ve üç muhafızı öldürüldü.
 
 
 <small>Kaynaklar: GTA Wiki ([Vinewood Souvenirs - Mark](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Mark)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

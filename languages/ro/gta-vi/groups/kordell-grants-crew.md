@@ -1,5 +1,5 @@
 ---
-title: "Kordell Grant's crew"
+title: "Echipa lui Kordell Grant"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
@@ -12,16 +12,16 @@ nav_url: "/ro/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Kordell Grant's crew
+# Echipa lui Kordell Grant
 
 <details class="dd-spoiler"><summary>Spoiler: detalii despre poveste. Apasă pentru a afișa.</summary>
 
-Bodybuilder robbery crew based at Ajax Gym in Vice Beach; former partners of Raul Bautista. Rivals: Raul Bautista, Jason Duval, Lucia Caminos. Seen in: Heavy Lifting, Making Gainz, Blood Sweat and Gear, Power Play, Team Building, VCIA Takedown.
+Echipă de jefuitori culturiști cu sediul la Ajax Gym din Vice Beach; foști parteneri ai lui Raul Bautista. Rivali: Raul Bautista, Jason Duval, Lucia Caminos. Văzut în: Heavy Lifting, Making Gainz, Blood Sweat and Gear, Power Play, Team Building, VCIA Takedown.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Crew</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Echipă</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Vice Beach (Ajax Gym)</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval"><a href="../characters.html">Kordell Grant, Nate Bozer, Francisco Delgado, Raina Koleva, Omar Dawoud</a></span></dd></div>
@@ -33,5 +33,3 @@ Bodybuilder robbery crew based at Ajax Gym in Vice Beach; former partners of Rau
 - <a href="https://gta.wiki/w/Francisco_Delgado" target="_blank" rel="noopener">GTA Wiki: Francisco Delgado</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

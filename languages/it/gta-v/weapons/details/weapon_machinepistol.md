@@ -8,7 +8,7 @@ permalink: "/it/gta-v/weapons/details/weapon_machinepistol.html"
 description: "Componenti e colorazioni secondo la documentazione di FiveM."
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/weapons/submachine-guns.html"
+nav_url: "/it/gta-v/weapons/smgs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

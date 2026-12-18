@@ -35,10 +35,8 @@ nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Weed Killer**: Stealth takedown on the gardener.
-- **Pilferer**: Clothes taken unseen.
+- **Weed Killer**: Eliminazione furtiva del giardiniere.
+- **Pilferer**: Vestiti presi senza farti vedere.
 
 
 <small>Fonti: GTA Wiki ([Vinewood Souvenirs - Tyler](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Tyler)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

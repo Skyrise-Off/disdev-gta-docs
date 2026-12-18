@@ -25,7 +25,7 @@ nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Affidata da</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Raton Canyon</span></dd></div>
-<div><dt>Sbloccata da</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Epsilon website test passed</span></dd></div>
+<div><dt>Sbloccata da</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, test del sito Epsilon superato</span></dd></div>
 <div><dt>Sblocca</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
 <div><dt>Ricompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Obiettivo</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Il wiki non elenca obiettivi della medaglia d’oro.
 
 
 <small>Fonti: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

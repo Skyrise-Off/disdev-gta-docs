@@ -19,12 +19,12 @@ nav_url: "/cs/gta-v/brands/alcohol.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AMBeer-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Alcohol brand</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Značka alkoholu</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Stav</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">Aktivní</span></dd></div>
 <div><dt>Soubor loga</dt><dd><span class="vval"><code>AMBeer-GTAIV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,9 +36,7 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 ## Produkty
 
-- Products
+- Produkty
 
 
 <small>Zdroje: GTA Wiki ([A.M. Beer](https://gta.fandom.com/wiki/A.M._Beer)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

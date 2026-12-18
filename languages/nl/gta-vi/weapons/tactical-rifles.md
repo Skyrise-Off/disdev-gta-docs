@@ -16,10 +16,10 @@ generated: true
 
 | Wapen | Waar te krijgen | Betrouwbaarheid |
 |---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Fabrikant: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Eén bron |
+| **Hawk &amp; Little Mediator**<br><small>Fabrikant: Hawk &amp; Little</small> | Ammu-Nation <small>(korting in Gear Up)</small> | Eén bron |
 | **Wortham W-14**<br><small>Fabrikant: Wortham</small> | Ammu-Nation | Eén bron |
-| **Hillinger M306**<br><small>Fabrikant: Hillinger</small> | Alleen uitgebreide Ammu-Nation <small>or HUNT (after unlock)</small> | Eén bron |
-| **Hillinger M306 TMR**<br><small>Fabrikant: Hillinger</small> | Beloning van een activiteit of questreeks <small>(gold medals at the shooting range)</small> | Eén bron |
+| **Hillinger M306**<br><small>Fabrikant: Hillinger</small> | Alleen uitgebreide Ammu-Nation <small>of HUNT (na het ontgrendelen)</small> | Eén bron |
+| **Hillinger M306 TMR**<br><small>Fabrikant: Hillinger</small> | Beloning van een activiteit of questreeks <small>(gouden medailles op de schietbaan)</small> | Eén bron |
 
 ## Bronnen
 
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

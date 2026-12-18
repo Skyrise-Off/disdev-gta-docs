@@ -24,7 +24,7 @@ nav_url: "/it/gta-v/brands/clothing.html"
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbolo di borsa</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Stato</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">Attiva</span></dd></div>
 <div><dt>File del logo</dt><dd><span class="vval"><code>Double-P-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,9 +36,7 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 ## Prodotti
 
-- Merchandise
+- Merchandising
 
 
 <small>Fonti: GTA Wiki ([Double-P](https://gta.fandom.com/wiki/Double-P)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Blaine County, część II</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Great Ocean Highway, North Chumash, Sandy Shores Airfield, Sandy Shores, Raton Canyon, Blaine County</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 ## Cele złotego medalu
 
-- **Time**: Under 9:00 in total.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Headshots**: 3 headshot kills.
-- **Thin the Herd**: No animal killed.
+- **Time**: W sumie poniżej 9:00.
+- **Accuracy**: Celność: 70% lub więcej.
+- **Headshots**: 3 zabójstwa strzałem w głowę.
+- **Thin the Herd**: Żadne zwierzę nie zostało zabite.
 
 
 <small>Źródła: GTA Wiki ([Predator (mission)](https://gta.fandom.com/wiki/Predator_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

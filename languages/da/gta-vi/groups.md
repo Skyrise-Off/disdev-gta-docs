@@ -29,16 +29,14 @@ generated: true
 # Bander, fraktioner og erhverv
 
 <span id="groups-and-crime"></span><span id="law-enforcement-and-services-seen"></span><span id="jobs-businesses-and-activities-shown"></span>
-Facts about the gangs, services and jobs of GTA VI, each with its source and a confidence level. Rockstar's own pages come first. The wiki gta.wiki and guides (read on 17 December 2026) add more, always with a link and a confidence level; entries that mention story outcomes are folded behind a spoiler warning.
+Fakta om bander, tjenester og jobs i GTA VI, hver med sin kilde og et tillidsniveau. Rockstars egne sider kommer først. Wikien gta.wiki og guides (læst den 17. december 2026) tilføjer mere, altid med et link og et tillidsniveau; poster, der nævner historiens udfald, er skjult bag en spoiler-advarsel.
 
 {% include cards.html items=page.cards %}
 
 ## Udeladt med vilje
 
-- Entries whose wiki page is flagged as partly built from pre-release leaks: not published, not mentioned.
-- Vehicle lists of gangs and companies: they rest on one source, so they are not published.
-- Any official job list: none is public. The jobs below are activities and side hustles described by the wiki, not a job system.
+- Poster, hvis wikiside er markeret som delvis bygget på lækager før udgivelsen: ikke udgivet, ikke nævnt.
+- Køretøjslister for bander og virksomheder: de hviler på én kilde, så de udgives ikke.
+- Enhver officiel jobliste: ingen er offentlig. Jobsene nedenfor er aktiviteter og småjobs beskrevet af wikien, ikke et jobsystem.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

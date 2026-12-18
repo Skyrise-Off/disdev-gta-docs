@@ -16,12 +16,12 @@ nav_url: "/nl/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: details van het verhaal. Klik om te tonen.</summary>
 
-Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes and Police Riots at four stars. Livery: green and white; SWAT Montagne dark blue and gold. Allies: VCPD (in one chase). Seen in: Discharge Time.
+Sheriff van Leonard County, groen en wit. SWAT reageert met Police Montagnes en Police Riots bij vier sterren. Livery: groen en wit; SWAT Montagne donkerblauw en goud. Bondgenoten: VCPD (in één achtervolging). Te zien in: Discharge Time.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">County sheriff</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">Sheriff van het county</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div>
 <div><dt>Plaats</dt><dd><span class="vval">Leonard County</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes a
 - <a href="https://gta.wiki/w/Leonard_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Leonard County Sheriff's Office</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

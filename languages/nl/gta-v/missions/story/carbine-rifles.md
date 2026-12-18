@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel I</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Los Santos</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Swift Getaway**: Wanted level shaken off in under 02:00.
+- **Swift Getaway**: Wanted level in minder dan 02:00 afgeschud.
 
 ## Ontgrendelde inhoud
 
 - FIB
 
 <small>Bronnen: GTA Wiki ([Carbine Rifles](https://gta.fandom.com/wiki/Carbine_Rifles)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Bail Office and bounties"
+title: "Borgenskontor och prisjakt"
 parent: "Jobb i GTA Online"
 grand_parent: "Yrken"
 nav_order: 6
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/bail-enforcement.html"
-description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
+description: "Bottom Dollar Bounties: köp ett Bail Office, ta över Maude Eccles verksamhet och arbeta med hennes dotter Jenette. Två bail enforcement-agenter kan…"
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bail Office and bounties
+# Borgenskontor och prisjakt
 
-Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.
+Bottom Dollar Bounties: köp ett Bail Office, ta över Maude Eccles verksamhet och arbeta med hennes dotter Jenette. Två bail enforcement-agenter kan anställas. Mål som tas in levande väntar i kontorets förvaringscell.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -30,12 +30,10 @@ Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccle
 
 ## Relaterade sidor
 
-- <a href="bounty-hunter.html">Bounty hunter</a> (Roleplay-idé)
+- <a href="bounty-hunter.html">Prisjägare</a> (Roleplay-idé)
 
 ## Källor
 
 - <a href="https://gta.fandom.com/wiki/Bail_Offices" target="_blank" rel="noopener">GTA Wiki: Bail Offices</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

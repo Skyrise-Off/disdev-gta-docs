@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część III</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Subtle, Vanilla Unicorn, Strawberry, De Santa Residence, Obvious, Vanilla Unicorn, Arcadius Business Center, McKenzie Field Hangar</span></dd></div>
@@ -37,15 +37,13 @@ Ta misja jest napadem: [The Big Score](../../heists/the-big-score.md).
 
 ## Cele złotego medalu
 
-- **Headshots**: 20 headshot kills.
-- **Signal Man**: Fewer than 10 traffic light switches.
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 20 headshot kills.
-- **Time**: Under 16:00 in total.
-- **Cha-Ching**: Gold dropped on the train in under 30 s.
-- **Accuracy**: Shooting accuracy: 60% or better.
+- **Headshots**: 20 zabójstw strzałem w głowę.
+- **Signal Man**: Mniej niż 10 przełączeń sygnalizacji świetlnej.
+- **Accuracy**: Celność: 60% lub więcej.
+- **Headshots**: 20 zabójstw strzałem w głowę.
+- **Time**: W sumie poniżej 16:00.
+- **Cha-Ching**: Złoto zrzucone na pociąg w mniej niż 30 s.
+- **Accuracy**: Celność: 60% lub więcej.
 
 
 <small>Źródła: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

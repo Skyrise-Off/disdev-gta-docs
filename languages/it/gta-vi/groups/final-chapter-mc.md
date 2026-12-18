@@ -4,7 +4,7 @@ parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/final-chapter-mc.html"
-description: "Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the…"
+description: "Motorcycle club fuorilegge di Ambrosia, fondato nel 1982, con eventi di beneficenza pubblici e, in privato, produzione di metanfetamina, estorsioni e…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/it/gta-vi/groups/gangs.html"
 
 # Final Chapter MC
 
-Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the local police. Rivals: Donnie Carter, Billy's Thrillbillies. Allies: Ambrosia Police Department. Seen in: Clear Skies, Hometown Heroes, Strangers & Freaks.
+Motorcycle club fuorilegge di Ambrosia, fondato nel 1982, con eventi di beneficenza pubblici e, in privato, produzione di metanfetamina, estorsioni e racket. Alleato con la polizia locale. Rivali: Donnie Carter, Billy's Thrillbillies. Alleati: Ambrosia Police Department. Visti in: Clear Skies, Hometown Heroes, Strangers & Freaks.
 
 <dl class="dd-facts">
-<div><dt>Tipo di fonte</dt><dd><span class="vval">Motorcycle club</span></dd></div>
+<div><dt>Tipo di fonte</dt><dd><span class="vval">Moto club</span></dd></div>
 <div><dt>Affidabilità</dt><dd><span class="vval">Confermato da più fonti</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Ambrosia, Kelly County, Lummox County</span></dd></div>
 </dl>
@@ -28,5 +28,3 @@ Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (Ambrosia, 4 operations)</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/brands/soft-drinks.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:E-Cola-logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Soft drink brand</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Gazlı içecek markası</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([ECola (HD Universe)](https://gta.fandom.com/wiki/ECola_%28HD_Universe%29)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

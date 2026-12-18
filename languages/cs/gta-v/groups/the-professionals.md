@@ -5,20 +5,20 @@ grand_parent: "Gangy"
 nav_order: 13
 nav_exclude: true
 permalink: "/cs/gta-v/groups/the-professionals.html"
-description: "A crime syndicate of GTA Online only, enemy of the Families and the Madrazo Cartel and allied with the FIB. The sources we use name no ped model for it."
+description: "Zločinecký syndikát pouze z GTA Online, nepřítel Families a Madrazo Cartel a spojenec FIB. Zdroje, které používáme, pro něj neuvádějí žádný model pedu."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/gangs.html"
+nav_url: "/cs/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # The Professionals
 
-A crime syndicate of GTA Online only, enemy of the Families and the Madrazo Cartel and allied with the FIB. The sources we use name no ped model for it.
+Zločinecký syndikát pouze z GTA Online, nepřítel Families a Madrazo Cartel a spojenec FIB. Zdroje, které používáme, pro něj neuvádějí žádný model pedu.
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Crime syndicate</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Zločinecký syndikát</span></dd></div>
 <div><dt>Barva</dt><dd><span class="vval"><span class="tint-swatch" style="background: #1f1f22" aria-hidden="true"></span>Černá</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA Online</span></dd></div>
 <div><dt>Skupina vztahů</dt><dd><span class="vval">—</span></dd></div>
@@ -76,8 +76,6 @@ GTA Online protagonist, <a href="../groups/the-families.html">The Families</a>, 
 
 - <a href="https://gta.fandom.com/wiki/The_Professionals" target="_blank" rel="noopener">GTA Wiki: The Professionals</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Seznamy vozidel načtené 2026-12-17 z textů stránek vozidel na GTA Wiki a z kategorií wiki Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News a Vehicles requested via SecuroServ. Official = polepy, označení nebo vozidlo skupiny. Also seen = používáno se skupinou v misi nebo na ulici.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

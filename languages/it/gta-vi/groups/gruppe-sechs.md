@@ -4,7 +4,7 @@ parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/gruppe-sechs.html"
-description: "Armoured-car company. The wiki lists only one vehicle for this game, the Stockade, shown being robbed in the trailer. No locations, uniforms or missions are…"
+description: "Società di furgoni blindati. Il wiki elenca per questo gioco un solo veicolo, lo Stockade, mostrato mentre viene rapinato nel trailer. Non sono documentati…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/it/gta-vi/groups/factions.html"
 
 # Gruppe Sechs
 
-Armoured-car company. The wiki lists only one vehicle for this game, the Stockade, shown being robbed in the trailer. No locations, uniforms or missions are documented, which confirms the gap the studio saw.
+Società di furgoni blindati. Il wiki elenca per questo gioco un solo veicolo, lo Stockade, mostrato mentre viene rapinato nel trailer. Non sono documentati luoghi, uniformi o missioni, il che conferma la lacuna notata dallo studio.
 
 <dl class="dd-facts">
-<div><dt>Tipo di fonte</dt><dd><span class="vval">Private security armored cars</span></dd></div>
+<div><dt>Tipo di fonte</dt><dd><span class="vval">Furgoni blindati di sicurezza privata</span></dd></div>
 <div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div>
 </dl>
 
@@ -26,5 +26,3 @@ Armoured-car company. The wiki lists only one vehicle for this game, the Stockad
 - <a href="https://gta.wiki/w/Gruppe_Sechs_(HD_Universe)" target="_blank" rel="noopener">GTA Wiki: Gruppe Sechs (HD Universe)</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

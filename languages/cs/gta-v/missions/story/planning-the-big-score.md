@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část III</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
@@ -39,5 +39,3 @@ Wiki neuvádí žádný cíl zlaté medaile.
 
 
 <small>Zdroje: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

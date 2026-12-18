@@ -39,5 +39,3 @@ Wiki nie podaje celów złotego medalu.
 
 
 <small>Źródła: GTA Wiki ([What Lies Beneath](https://gta.fandom.com/wiki/What_Lies_Beneath)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

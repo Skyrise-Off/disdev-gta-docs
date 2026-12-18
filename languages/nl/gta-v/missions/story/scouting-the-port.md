@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel II</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Floyd's Apartment, Vespucci Beach, Pier 400, Port of Los Santos, Los Santos Naval Port, Elysian Island</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Mission Time**: Under 20:00 in total.
-- **Employee of the Month**: No container damaged.
-- **Perfect Surveillance**: The 3 requested photos of the boat taken.
-- **An Honest Day's Work**: No trouble caused at the docks.
+- **Mission Time**: In totaal onder 20:00.
+- **Employee of the Month**: Geen enkele container beschadigd.
+- **Perfect Surveillance**: De 3 gevraagde foto's van de boot genomen.
+- **An Honest Day's Work**: Geen problemen veroorzaakt in de dokken.
 
 
 <small>Bronnen: GTA Wiki ([Scouting the Port](https://gta.fandom.com/wiki/Scouting_the_Port)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

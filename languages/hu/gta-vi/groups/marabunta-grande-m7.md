@@ -16,12 +16,12 @@ nav_url: "/hu/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: a történet részletei. Kattints a megjelenítéshez.</summary>
 
-Salvadoran street gang in Hamlet, led by Terro, known for violence, extortion and meth. It sells crystal meth for Final Chapter MC. Its colour is blue. Rivals: Mia Caminos, Lucia Caminos, Viper (internal coup). Allies: Final Chapter MC (above them in the chain). Seen in: Mami Knows Best, South Leonida Real Estate, Protective Custody (appearance).
+Salvadori utcai banda Hamletben, Terro vezetésével, erőszakról, zsarolásról és metről ismert. Kristálymetet árul a Final Chapter MC-nek. A színe a kék. Riválisok: Mia Caminos, Lucia Caminos, Viper (belső puccs). Szövetségesek: Final Chapter MC (a láncban fölöttük áll). Szerepel: Mami Knows Best, South Leonida Real Estate, Protective Custody (megjelenés).
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Gang</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Banda</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div>
 <div><dt>Hely</dt><dd><span class="vval">Hamlet, Vice-Dale County, Cicada Avenue, Bush Court</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval"><a href="../characters.html">Bones</a></span></dd></div>
@@ -33,5 +33,3 @@ Salvadoran street gang in Hamlet, led by Terro, known for violence, extortion an
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (M7, Hamlet, 2 operations)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

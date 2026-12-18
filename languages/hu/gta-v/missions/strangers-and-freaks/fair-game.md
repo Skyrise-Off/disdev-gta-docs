@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Egyetlen jávorszarvas sem vesz észre.
+- **Heart Hunter**: 3 jávorszarvas megölve szívlövéssel.
 
 
 <small>Források: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

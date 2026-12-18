@@ -19,12 +19,12 @@ nav_url: "/da/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Atomic-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Tires and automotive parts company</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Virksomhed inden for dæk og autodele</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA San Andreas, GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>Atomic-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Atomic](https://gta.fandom.com/wiki/Atomic)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

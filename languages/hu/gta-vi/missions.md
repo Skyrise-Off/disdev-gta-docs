@@ -26,7 +26,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "7"
 permalink: "/hu/gta-vi/missions.html"
-description: "The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come…"
+description: "A GTA VI 91 főküldetése: egy prológus és öt fejezet. A nevek, a fejezetek és a számok három forrásban egyeznek; a megbízók, a helyszínek és az összefoglalók…"
 lang: "hu"
 generated: true
 ---
@@ -35,10 +35,8 @@ generated: true
 
 # Küldetések
 
-The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come mostly from one detailed guide, so their confidence is lower. Summaries are our own words and are folded because they reveal the story.
+A GTA VI 91 főküldetése: egy prológus és öt fejezet. A nevek, a fejezetek és a számok három forrásban egyeznek; a megbízók, a helyszínek és az összefoglalók többnyire egyetlen részletes útmutatóból származnak, ezért megbízhatóságuk alacsonyabb. Az összefoglalók a saját szavaink, és összecsukottak, mert felfedik a történetet.
 
 {% include cards.html items=page.cards %}
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

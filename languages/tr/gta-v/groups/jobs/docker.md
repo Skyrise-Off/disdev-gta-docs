@@ -1,21 +1,21 @@
 ---
-title: "Dock worker"
+title: "Liman işçisi"
 parent: "Ulaşım ve teslimat"
 grand_parent: "Roleplay meslekleri"
 nav_order: 35
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/docker.html"
-description: "Loading and moving containers in the harbour."
+description: "Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızca iş adları ve dereceler framework’lerin herkese açık kodundan gelir."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Dock worker
+# Liman işçisi
 
-Loading and moving containers in the harbour.
+Limanda konteyner yüklemek ve taşımak.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -50,14 +50,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Container handling
-- Forklift work
-- Towing trailers
+- Konteyner elleçleme
+- Forklift işleri
+- Römork çekmek
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

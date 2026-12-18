@@ -4,7 +4,7 @@ parent: "Frameworkuri"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/ro/fivem/frameworks/esx.html"
-description: "The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is es_extended; jobs, society accounts, billing and the other…"
+description: "Cel mai vechi dintre marile framework-uri de roleplay, întreținut ca ESX Legacy. Resursa de bază este es_extended; joburile, conturile de societate,…"
 lang: "ro"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ESX Legacy
 
-The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is `es_extended`; jobs, society accounts, billing and the other features come as separate `esx_*` resources in the same monorepo.
+Cel mai vechi dintre marile framework-uri de roleplay, întreținut ca ESX Legacy. Resursa de bază este `es_extended`; joburile, conturile de societate, facturarea și celelalte funcții vin ca resurse `esx_*` separate, în același monorepo.
 
 <dl class="dd-facts">
 <div><dt>Licență</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core re
 
 ## Instalare
 
-Simplest path: the ESX Legacy recipe of txAdmin. By hand: import `es_extended.sql` (tables `users`, `items`, `jobs`, `job_grades`), then start `oxmysql`, `ox_lib`, `es_extended` and, with ox_inventory, `ox_inventory` right after the framework.
+Cea mai simplă cale: rețeta ESX Legacy din txAdmin. Manual: importă `es_extended.sql` (tabelele `users`, `items`, `jobs`, `job_grades`), apoi pornește `oxmysql`, `ox_lib`, `es_extended` și, cu ox_inventory, `ox_inventory` imediat după framework.
 
 ```cfg
 ensure oxmysql
@@ -52,7 +52,7 @@ ensure ox_inventory
 | Apel din client | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="ESX.TriggerServerCallback('res:name', function(result) end)" data-done="Copiat" aria-label="Copiază ESX.TriggerServerCallback('res:name', function(result) end)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Datele jucătorului (client) | <code>ESX.GetPlayerData()</code><button type="button" class="vcopy" data-copy="ESX.GetPlayerData()" data-done="Copiat" aria-label="Copiază ESX.GetPlayerData()" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Conturi de bani | `money`, `bank`, `black_money` |
-| Tabele din baza de date | `users` (key `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` comes from esx_vehicleshop. |
+| Tabele din baza de date | `users` (cheia `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` vine din esx_vehicleshop. |
 
 ## Evenimente
 
@@ -68,9 +68,7 @@ ensure ox_inventory
 
 ## Note
 
-- With ox_inventory, use its exports (`exports.ox_inventory:AddItem`, `Search`…) instead of the xPlayer item functions.
-- The job is also in the replicated state bag `Player(source).state.job`.
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- Cu ox_inventory, folosește exporturile lui (`exports.ox_inventory:AddItem`, `Search`…) în loc de funcțiile pentru obiecte ale xPlayer.
+- Jobul se află și în state bag-ul replicat `Player(source).state.job`.
 
 <small>Versiuni: ultima lansare sau versiunea din manifest, văzută pe 2026-12-13. Surse: <a href="https://documentation.esx-framework.org/" rel="noopener">Documentație</a>, <a href="https://github.com/esx-framework/esx_core" rel="noopener">GitHub</a>.</small>

@@ -1,5 +1,5 @@
 ---
-title: "Ride-hailing and taxis (player as passenger)"
+title: "Samkørsel og taxaer (spilleren som passager)"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
@@ -12,18 +12,18 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Ride-hailing and taxis (player as passenger)
+# Samkørsel og taxaer (spilleren som passager)
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klik for at vise.</summary>
 
-RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lucia drove for RydeMe before the story and her suspended account starts the prologue robbery.
+Appen RydeMe og taxaselskaber giver hurtig transport; hver hovedperson kan tilkalde en taxa. Lucia kørte for RydeMe før historien, og hendes suspenderede konto starter røveriet i prologen.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Service</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Tjeneste</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
-<div><dt>Sted</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Sted</dt><dd><span class="vval">hele delstaten</span></dd></div>
 </dl>
 
 ## Kilder
@@ -32,5 +32,3 @@ RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lu
 - <a href="https://gta.wiki/w/Paradise_Taxi" target="_blank" rel="noopener">GTA Wiki: Paradise Taxi</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

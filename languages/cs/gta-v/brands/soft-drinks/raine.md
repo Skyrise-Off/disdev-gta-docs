@@ -19,12 +19,12 @@ nav_url: "/cs/gta-v/brands/soft-drinks.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Rain%C3%A9-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Bottled water</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Balená voda</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Burzovní symbol</dt><dd><span class="vval"><code>LCN: RAI</code></span></dd></div>
-<div><dt>Stav</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">Aktivní</span></dd></div>
 <div><dt>Soubor loga</dt><dd><span class="vval"><code>Rainé-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Rainé](https://gta.fandom.com/wiki/Rain%C3%A9)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

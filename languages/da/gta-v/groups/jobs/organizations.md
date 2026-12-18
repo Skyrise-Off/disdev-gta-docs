@@ -1,21 +1,21 @@
 ---
-title: "Organizations (CEO and VIP)"
+title: "Organizations (CEO og VIP)"
 parent: "Job i GTA Online"
 grand_parent: "Erhverv"
 nav_order: 7
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/organizations.html"
-description: "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store…"
+description: "En CEO eller VIP driver en organisation gennem SecuroServ-netværket: ansæt medarbejdere og livvagter, køb et kontor, skaf biler til Vehicle Cargo, og…"
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Organizations (CEO and VIP)
+# Organizations (CEO og VIP)
 
-A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.
+En CEO eller VIP driver en organisation gennem SecuroServ-netværket: ansæt medarbejdere og livvagter, køb et kontor, skaf biler til Vehicle Cargo, og opbevar og sælg Special Cargo fra lagre. Vehicle Cargo-missioner låser Special Vehicle Work-missionerne op.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -48,12 +48,10 @@ A CEO or VIP runs an organization through the SecuroServ network: hire associate
 
 ## Relaterede sider
 
-- <a href="security.html">Security guard and convoy driver</a> (Roleplay-idé)
+- <a href="security.html">Vagt og chauffør i værditransport</a> (Roleplay-idé)
 
 ## Kilder
 
 - <a href="https://gta.fandom.com/wiki/Organizations" target="_blank" rel="noopener">GTA Wiki: Organizations</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

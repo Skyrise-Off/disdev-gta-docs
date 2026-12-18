@@ -16,12 +16,12 @@ nav_url: "/tr/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: hikâye ayrıntıları. Göstermek için tıklayın.</summary>
 
-Counterfeit ring selling fake watches around Vice Beach. Rivals: Dre'Quan Priest. Seen in: Watch It.
+Vice Beach çevresinde sahte saat satan sahtecilik şebekesi. Rakipler: Dre'Quan Priest. Görüldüğü yerler: Watch It.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Kaynak türü</dt><dd><span class="vval">Gang</span></dd></div>
+<div><dt>Kaynak türü</dt><dd><span class="vval">Çete</span></dd></div>
 <div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Vice Beach, Ocean Beach</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval"><a href="../characters.html">Crowex Dealer</a></span></dd></div>
@@ -32,5 +32,3 @@ Counterfeit ring selling fake watches around Vice Beach. Rivals: Dre'Quan Priest
 - <a href="https://gta.wiki/w/Leonida_Russian_Mafia" target="_blank" rel="noopener">GTA Wiki: Leonida Russian Mafia</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

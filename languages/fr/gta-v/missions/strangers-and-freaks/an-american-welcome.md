@@ -35,11 +35,9 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Downed**: First immigrant stopped in under 30 s.
-- **Double Downed**: Second immigrant group stopped in under 55 s.
-- **Shock and Awe**: Every immigrant stopped with the stun gun.
+- **Downed**: Premier immigrant arrêté en moins de 30 s.
+- **Double Downed**: Deuxième groupe d'immigrants arrêté en moins de 55 s.
+- **Shock and Awe**: Chaque immigrant arrêté au pistolet paralysant.
 
 
 <small>Sources: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

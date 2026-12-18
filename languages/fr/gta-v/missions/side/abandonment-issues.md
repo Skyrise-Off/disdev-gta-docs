@@ -27,7 +27,7 @@ nav_url: "/fr/gta-v/missions/side-missions.html"
 <div><dt>Lieu</dt><dd><span class="vval">Isiah Friedlander's Office, Pacific Bluffs</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/reuniting-the-family.html">Reuniting the Family</a>, <a href="../story/the-bureau-raid.html">The Bureau Raid</a></span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Récompense</dt><dd><span class="vval">$2005~$2300 (optional: can be picked up from Isiah Friedlander's body if he is killed)</span></dd></div>
+<div><dt>Récompense</dt><dd><span class="vval">$2005~$2300 (facultatif : à ramasser sur le corps d'Isiah Friedlander s'il est tué)</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval">Inconnu</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del II</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Ammu-Nation, Strawberry</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 ## Guldmedaljmål
 
-- **Quick Shopper**: All outfits bought in under 30 s.
-- **United Colors**: Each character gets a different colour.
+- **Quick Shopper**: Alla outfits köpta på under 30 s.
+- **United Colors**: Varje karaktär får en olika färg.
 
 
 <small>Källor: GTA Wiki ([Boiler Suits](https://gta.fandom.com/wiki/Boiler_Suits)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

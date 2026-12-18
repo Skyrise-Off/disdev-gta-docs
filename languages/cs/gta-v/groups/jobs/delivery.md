@@ -1,21 +1,21 @@
 ---
-title: "Delivery driver"
+title: "Kurýr"
 parent: "Doprava a rozvoz"
 grand_parent: "Roleplayová povolání"
 nav_order: 33
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/delivery.html"
-description: "Delivering parcels and goods in vans and small trucks."
+description: "Rozvoz balíků a zboží dodávkami a malými nákladními vozy."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Delivery driver
+# Kurýr
 
-Delivering parcels and goods in vans and small trucks.
+Rozvoz balíků a zboží dodávkami a malými nákladními vozy.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -55,14 +55,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Parcel rounds
-- Store deliveries
-- Express runs
+- Okruhy s balíky
+- Dodávky do obchodů
+- Expresní jízdy
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

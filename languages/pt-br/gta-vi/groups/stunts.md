@@ -1,10 +1,10 @@
 ---
-title: "Stunts"
+title: "Acrobacias"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/groups/stunts.html"
-description: "397 stunts in four kinds: 130 stunt jumps, 202 under-the-bridge flights, 40 knife flights (Vice-Dale County only) and 25 base jumps. Seen in: AudaCity Stunts."
+description: "397 acrobacias de quatro tipos: 130 saltos acrobáticos, 202 voos sob pontes, 40 voos de faca (só em Vice-Dale County) e 25 saltos de base jump. Visto em:…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"
@@ -12,14 +12,14 @@ nav_url: "/pt-br/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Stunts
+# Acrobacias
 
-397 stunts in four kinds: 130 stunt jumps, 202 under-the-bridge flights, 40 knife flights (Vice-Dale County only) and 25 base jumps. Seen in: AudaCity Stunts.
+397 acrobacias de quatro tipos: 130 saltos acrobáticos, 202 voos sob pontes, 40 voos de faca (só em Vice-Dale County) e 25 saltos de base jump. Visto em: AudaCity Stunts.
 
 <dl class="dd-facts">
-<div><dt>Tipo de fonte</dt><dd><span class="vval">Activity sport</span></dd></div>
+<div><dt>Tipo de fonte</dt><dd><span class="vval">Atividade esportiva</span></dd></div>
 <div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div>
-<div><dt>Local</dt><dd><span class="vval">statewide, Vice-Dale County (knife flights)</span></dd></div>
+<div><dt>Local</dt><dd><span class="vval">todo o estado, Vice-Dale County (voos de faca)</span></dd></div>
 </dl>
 
 ## Fontes
@@ -27,5 +27,3 @@ nav_url: "/pt-br/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Stunts_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki: Stunts in GTA VI</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

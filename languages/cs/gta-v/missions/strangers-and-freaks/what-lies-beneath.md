@@ -27,7 +27,7 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Místo</dt><dd><span class="vval">Sonar Collections Dock, Paleto Cove</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/death-at-sea.html">Death at Sea</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">$10</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">10 $</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>abigail1</code>, <code>abigail2</code>, <code>launcher_abigail</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki neuvádí žádný cíl zlaté medaile.
 
 
 <small>Zdroje: GTA Wiki ([What Lies Beneath](https://gta.fandom.com/wiki/What_Lies_Beneath)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

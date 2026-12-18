@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, III. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Darnell Bros., La Mesa</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Eagle Eye**: Every licence plate checked.
-- **He Missed a Spot**: Tail the janitor unseen.
-- **Time**: Under 09:00 in total.
+- **Eagle Eye**: Minden rendszám ellenőrizve.
+- **He Missed a Spot**: Kövesd a takarítót észrevétlenül.
+- **Time**: Összesen 09:00 alatt.
 
 
 <small>Források: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

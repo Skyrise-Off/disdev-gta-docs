@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Mariachi My Ride**: Stun the band, then take their Tornado.
-- **Stop the Music**: Band stopped in under 40 s.
+- **Mariachi My Ride**: Grubu sersemlet, sonra Tornado'larını al.
+- **Stop the Music**: Grup 40 sn'den kısa sürede durduruldu.
 
 
 <small>Kaynaklar: GTA Wiki ([The Civil Border Patrol](https://gta.fandom.com/wiki/The_Civil_Border_Patrol)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

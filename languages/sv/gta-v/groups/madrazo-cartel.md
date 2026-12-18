@@ -5,20 +5,20 @@ grand_parent: "Gäng"
 nav_order: 9
 nav_exclude: true
 permalink: "/sv/gta-v/groups/madrazo-cartel.html"
-description: "The cartel of Martin Madrazo, based at La Fuente Blanca. In GTA Online Martin Madrazo is one of the contacts who send job invitations."
+description: "Martin Madrazos kartell, baserad i La Fuente Blanca. I GTA Online är Martin Madrazo en av kontakterna som skickar jobbinbjudningar."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/gangs.html"
+nav_url: "/sv/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Madrazo Cartel
 
-The cartel of Martin Madrazo, based at La Fuente Blanca. In GTA Online Martin Madrazo is one of the contacts who send job invitations.
+Martin Madrazos kartell, baserad i La Fuente Blanca. I GTA Online är Martin Madrazo en av kontakterna som skickar jobbinbjudningar.
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Mexican-American drug cartel</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Mexikansk-amerikansk knarkkartell</span></dd></div>
 <div><dt>Färg</dt><dd><span class="vval">Olika</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Områden</dt><dd><span class="vval">La Fuente Blanca</span></dd></div>
@@ -74,8 +74,6 @@ Juan Strickler, Mr. Faber, Oscar Guzman, GTA Online protagonist, <a href="../gro
 
 - <a href="https://gta.fandom.com/wiki/Madrazo_Cartel" target="_blank" rel="noopener">GTA Wiki: Madrazo Cartel</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Fordonslistorna lästes den 2026-12-17 från texterna på GTA Wikis fordonssidor och wikikategorierna Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News samt Vehicles requested via SecuroServ. Official = gruppens egna lackering, märkning eller fordon. Also seen = används med gruppen i ett uppdrag eller på gatan.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

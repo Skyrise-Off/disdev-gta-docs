@@ -1,21 +1,21 @@
 ---
-title: "Dock worker"
+title: "Estivador"
 parent: "Transporte e entrega"
 grand_parent: "Trabalhos de roleplay"
 nav_order: 35
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/jobs/docker.html"
-description: "Loading and moving containers in the harbour."
+description: "Carregar e movimentar contêineres no porto."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Dock worker
+# Estivador
 
-Loading and moving containers in the harbour.
+Carregar e movimentar contêineres no porto.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">Ideia de roleplay</span></dd></div>
@@ -50,14 +50,12 @@ Esta página é uma ideia de roleplay, não algo que o jogo mostra: só os nomes
 
 ## Ideias de atividades
 
-- Container handling
-- Forklift work
-- Towing trailers
+- Manuseio de contêineres
+- Trabalho com empilhadeira
+- Reboque de carretas
 
 ## Fontes
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = empregos e atividades mostrados pelo jogo; frameworks = empregos e gangues padrão lidos no código público (commit e data indicados); ideas = ideias de empregos de roleplay da DisDev, não fatos do jogo.
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

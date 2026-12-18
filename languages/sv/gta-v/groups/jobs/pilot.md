@@ -5,17 +5,17 @@ grand_parent: "Roleplay-yrken"
 nav_order: 37
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/pilot.html"
-description: "Flying passengers and cargo from the airports."
+description: "Flyga passagerare och last från flygplatserna."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Pilot
 
-Flying passengers and cargo from the airports.
+Flyga passagerare och last från flygplatserna.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -55,14 +55,12 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Passenger flights
-- Cargo flights
-- Airport ground crew
+- Passagerarflyg
+- Cargoflyg
+- Markpersonal på flygplatsen
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

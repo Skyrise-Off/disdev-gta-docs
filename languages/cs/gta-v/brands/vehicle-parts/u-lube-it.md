@@ -19,7 +19,7 @@ nav_url: "/cs/gta-v/brands/vehicle-parts.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ULubeIt-Products-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Vehicle products</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Produkty pro vozidla</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 ## Produkty
 
-- Car care products
+- Produkty pro péči o auto
 
 
 <small>Zdroje: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

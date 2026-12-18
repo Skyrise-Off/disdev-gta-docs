@@ -1,21 +1,21 @@
 ---
-title: "Bail Office and bounties"
+title: "Bail Office și recompense"
 parent: "Joburi din GTA Online"
 grand_parent: "Meserii"
 nav_order: 6
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/bail-enforcement.html"
-description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
+description: "Bottom Dollar Bounties: cumperi un Bail Office, preiei afacerea lui Maude Eccles și lucrezi cu fiica ei, Jenette. Se pot angaja doi agenți de executare a…"
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bail Office and bounties
+# Bail Office și recompense
 
-Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.
+Bottom Dollar Bounties: cumperi un Bail Office, preiei afacerea lui Maude Eccles și lucrezi cu fiica ei, Jenette. Se pot angaja doi agenți de executare a cauțiunilor. Țintele aduse în viață așteaptă în celula de detenție a biroului.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -30,12 +30,10 @@ Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccle
 
 ## Pagini asociate
 
-- <a href="bounty-hunter.html">Bounty hunter</a> (Idee de roleplay)
+- <a href="bounty-hunter.html">Vânător de recompense</a> (Idee de roleplay)
 
 ## Surse
 
 - <a href="https://gta.fandom.com/wiki/Bail_Offices" target="_blank" rel="noopener">GTA Wiki: Bail Offices</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

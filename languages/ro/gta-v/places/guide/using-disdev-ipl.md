@@ -4,7 +4,7 @@ parent: "Ghid pentru dezvoltatori"
 grand_parent: "Locuri"
 nav_order: 7
 permalink: "/ro/gta-v/places/guide/using-disdev-ipl.html"
-description: "DisDev IPL is a standalone resource (no framework, no dependency) that loads GTA V and GTA Online interiors and map states from a catalogue, synchronises…"
+description: "DisDev IPL este o resursă independentă (fără framework, fără dependențe) care încarcă interioarele și stările de hartă din GTA V și GTA Online dintr-un…"
 lang: "ro"
 generated: true
 ---
@@ -13,47 +13,47 @@ generated: true
 
 # Folosirea DisDev IPL
 
-DisDev IPL is a standalone resource (no framework, no dependency) that loads GTA V and GTA Online interiors and map states from a catalogue, synchronises style choices from the server, and exposes a small set of exports. If you would rather not write the loading, ordering, conflict detection and sync described in pages 2 to 6 yourself, you can ask it to do the work. It is MIT licensed.
+DisDev IPL este o resursă independentă (fără framework, fără dependențe) care încarcă interioarele și stările de hartă din GTA V și GTA Online dintr-un catalog, sincronizează alegerile de stil de pe server și expune un mic set de exporturi. Dacă preferi să nu scrii singur încărcarea, ordinea, detectarea conflictelor și sincronizarea descrise în paginile 2-6, îi poți cere ei să facă munca. Are licență MIT.
 
-This page is a quick reference. The full interior list and each interior's styles and coordinates are in the DisDev IPL repository documentation.
+Această pagină este o referință rapidă. Lista completă a interioarelor și stilurile și coordonatele fiecăruia se află în documentația depozitului DisDev IPL.
 
 <!-- TODO: add the repository link here once the GitHub organisation rename is done -->
 
-It ships no game file: every IPL, interior and entity set is loaded by name from the player's own game. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+Nu livrează niciun fișier de joc: fiecare IPL, interior și entity set se încarcă după nume din jocul propriu al jucătorului. Nu este afiliat și nici susținut de Rockstar Games sau Take-Two Interactive.
 
-## Install
+## Instalare
 
-1. Put the `disdev-ipl` folder in `resources`.
-2. Add `ensure disdev-ipl` to `server.cfg`, **after stopping any other IPL loader** (page 5).
-3. Start the server. The console prints one line, for example `[disdev-ipl] 1.0.0 ready: 214 interiors on build 3889 (Legacy), 0 skipped, 0 conflicts.`
+1. Pune folderul `disdev-ipl` în `resources`.
+2. Adaugă `ensure disdev-ipl` în `server.cfg`, **după ce ai oprit orice alt loader de IPL-uri** (pagina 5).
+3. Pornește serverul. Consola afișează o singură linie, de exemplu `[disdev-ipl] 1.0.0 ready: 214 interiors on build 3889 (Legacy), 0 skipped, 0 conflicts.`
 
-Nothing else is required. The optional `config.lua` has the groups to load (`world`, `online`, `northyankton`, `cayoperico`), per-interior choices, a list of interiors never touched, persistence and signs. A server console command, `ipl`, changes styles for everyone and keeps them after a restart (ACE `command.ipl`).
+Nu este nevoie de nimic altceva. `config.lua` opțional conține grupurile de încărcat (`world`, `online`, `northyankton`, `cayoperico`), alegerile pe interior, o listă de interioare care nu sunt atinse niciodată, persistența și panourile. O comandă de consolă a serverului, `ipl`, schimbă stilurile pentru toți și le păstrează după un restart (ACE `command.ipl`).
 
-## Interior ids
+## Id-uri de interior
 
-Interiors are addressed by a string id from the catalogue, such as `executive.office.arcadius` or `biker.clubhouse.1`. List them from code:
+Interioarele se adresează printr-un id șir din catalog, precum `executive.office.arcadius` sau `biker.clubhouse.1`. Le listezi din cod:
 
 ```lua
 local list = exports['disdev-ipl']:ListInteriors({ family = 'executive', available = true })
 for _, i in ipairs(list) do print(i.id, i.name, i.minBuild, i.enabled) end
 ```
 
-## Server exports
+## Exporturi de server
 
-| Export | Returns |
+| Export | Returnează |
 |---|---|
-| `SetStyle(id, choices, opts?)` | `true`, or `false, reason, detail` |
-| `GetStyle(id)` | effective choices, or `nil, reason` |
-| `ResetStyle(id)` | `true`, or `false, reason` |
-| `SetEnabled(id, state)` | `true`, or `false, reason, detail` |
-| `IsEnabled(id)` | `boolean`, or `nil, reason` |
-| `SetPlayerView(src, id, choices?)` | `true`, or `false, reason, detail` (nil `choices` clears the view) |
-| `ListInteriors(filter?)` | list of `{ id, name, family, dlc, minBuild, available, reason?, enabled }` |
-| `GetInterior(id)` | catalogue entry plus current state, or `nil, reason` |
+| `SetStyle(id, choices, opts?)` | `true`, sau `false, reason, detail` |
+| `GetStyle(id)` | alegerile efective, sau `nil, reason` |
+| `ResetStyle(id)` | `true`, sau `false, reason` |
+| `SetEnabled(id, state)` | `true`, sau `false, reason, detail` |
+| `IsEnabled(id)` | `boolean`, sau `nil, reason` |
+| `SetPlayerView(src, id, choices?)` | `true`, sau `false, reason, detail` (`choices` nil șterge vederea) |
+| `ListInteriors(filter?)` | listă de `{ id, name, family, dlc, minBuild, available, reason?, enabled }` |
+| `GetInterior(id)` | intrarea din catalog plus starea curentă, sau `nil, reason` |
 
-`choices` accepts the fields `style`, `tint`, `tints`, `variants`, `options` and `sign` (any other field is refused). `options` is `{ name = boolean }` using the option names of the interior's catalogue entry (for the Arcadius office: `chairs`, `booze`, `cash_01` to `cash_24`, `swag_art`...). `sign` is plain text on interiors that have a sign. `opts.persist = false` keeps a change out of the saved state.
+`choices` acceptă câmpurile `style`, `tint`, `tints`, `variants`, `options` și `sign` (orice alt câmp este refuzat). `options` este `{ name = boolean }` folosind numele opțiunilor din intrarea de catalog a interiorului (pentru biroul Arcadius: `chairs`, `booze`, `cash_01` la `cash_24`, `swag_art`...). `sign` este text simplu pe interioarele care au un panou. `opts.persist = false` ține o schimbare în afara stării salvate.
 
-Reasons returned on failure: `unknown_interior`, `invalid_choice`, `needs_build` (the detail is the build needed), `enhanced_only`, `disabled`, `invalid_player`, `too_many_views`.
+Motive returnate la eșec: `unknown_interior`, `invalid_choice`, `needs_build` (detaliul este build-ul necesar), `enhanced_only`, `disabled`, `invalid_player`, `too_many_views`.
 
 ```lua
 -- server: same style for every player, kept after a restart
@@ -63,28 +63,28 @@ exports['disdev-ipl']:SetStyle('executive.office.arcadius', { style = 'rich', op
 exports['disdev-ipl']:SetPlayerView(source, 'biker.clubhouse.1', { style = 'brick' })
 ```
 
-Behavior to know:
+Comportament de știut:
 
-- Every call is validated; an invalid one changes nothing.
-- A call made before the resource is ready is queued and returns `true, 'queued'` (the queue is bounded).
-- The local server event `disdev-ipl:ready` fires when the state is ready, after each start of the resource.
-- A call that changes nothing is ignored; real changes are published at most once every 250 ms.
-- **If a player can trigger one of your calls** (a button, a menu), limit it on your side, for example one call per player every few seconds. Each real change reaches every player.
-- A sign text is plain text: `~`, `<` and `>` (game formatting codes) are refused.
+- Fiecare apel este validat; unul invalid nu schimbă nimic.
+- Un apel făcut înainte ca resursa să fie gata este pus în coadă și returnează `true, 'queued'` (coada este limitată).
+- Evenimentul local de server `disdev-ipl:ready` se declanșează când starea este gata, după fiecare pornire a resursei.
+- Un apel care nu schimbă nimic este ignorat; schimbările reale sunt publicate cel mult o dată la 250 ms.
+- **Dacă un jucător poate declanșa unul dintre apelurile tale** (un buton, un meniu), limitează-l la tine, de exemplu un apel pe jucător la câteva secunde. Fiecare schimbare reală ajunge la toți jucătorii.
+- Textul unui panou este text simplu: `~`, `<` și `>` (coduri de formatare ale jocului) sunt refuzate.
 
-## Client exports
+## Exporturi de client
 
-Local to the player.
+Locale jucătorului.
 
-| Export | Role |
+| Export | Rol |
 |---|---|
-| `Preview(id, choices)` / `EndPreview(id)` | Local preview, removed when the player leaves the interior (at most 32 at once) |
-| `GetActive(id)` | Effective choices on this client, or `nil, reason` |
-| `IsReady(id)` | `true` once the interior is loaded and set |
-| `OnReady(id, cb)` | Calls `cb(interiorHandle)` once, when the interior is loaded and set |
-| `GetInteriorAt(coords)` | Catalogue id of the managed interior at these coordinates, or `nil` |
-| `LoadIpl(name)` / `UnloadIpl(name)` | Any IPL of the game by name, with the build check when the build is known |
-| `ListInteriors(filter?)` / `GetInterior(id)` | As on the server, availability checked against this client's game |
+| `Preview(id, choices)` / `EndPreview(id)` | Previzualizare locală, eliminată când jucătorul părăsește interiorul (cel mult 32 simultan) |
+| `GetActive(id)` | Alegerile efective pe acest client, sau `nil, reason` |
+| `IsReady(id)` | `true` odată ce interiorul este încărcat și setat |
+| `OnReady(id, cb)` | Apelează `cb(interiorHandle)` o singură dată, când interiorul este încărcat și setat |
+| `GetInteriorAt(coords)` | Id-ul din catalog al interiorului gestionat la aceste coordonate, sau `nil` |
+| `LoadIpl(name)` / `UnloadIpl(name)` | Orice IPL al jocului după nume, cu verificarea build-ului când build-ul este cunoscut |
+| `ListInteriors(filter?)` / `GetInterior(id)` | Ca pe server, disponibilitatea verificată față de jocul acestui client |
 
 ```lua
 -- client: place your own objects once the interior is loaded and set
@@ -100,22 +100,20 @@ AddEventHandler('disdev-ipl:applied', function(id, choices)
 end)
 ```
 
-The local client event `disdev-ipl:applied` (`id`, `choices`) fires on entry and after each real change, so scripts that place objects do not redo them for nothing.
+Evenimentul local de client `disdev-ipl:applied` (`id`, `choices`) se declanșează la intrare și după fiecare schimbare reală, ca scripturile care plasează obiecte să nu le refacă degeaba.
 
-## When to use it, and when not to
+## Când să o folosești și când nu
 
-Use it if you need styled, synchronised interiors without writing the loading logic. Write your own if you only need one IPL on one build and want zero extra dependency: pages 2 and 3 are enough. In both cases, run **one** IPL loader (page 5).
+Folosește-o dacă ai nevoie de interioare stilizate și sincronizate fără să scrii logica de încărcare. Scrie-ți propria soluție dacă ai nevoie doar de un IPL pe un build și vrei zero dependențe în plus: paginile 2 și 3 sunt suficiente. În ambele cazuri, rulează **un singur** loader de IPL-uri (pagina 5).
 
-## Common mistakes
+## Greșeli frecvente
 
-- **Running DisDev IPL together with another IPL loader.** It warns but does not stop the other one.
-- **Calling `SetStyle` in a loop** or from a client-triggered event with no limit on your side.
-- **Placing props before `OnReady`** (the interior may not be loaded yet).
-- **Assuming the interior exists on every build.** Check `available` / `reason` from `ListInteriors` or `GetInterior`.
-- **Hardcoding ids from another loader.** Use the catalogue ids.
+- **Rularea DisDev IPL împreună cu un alt loader de IPL-uri.** Avertizează, dar nu îl oprește pe celălalt.
+- **Apelarea `SetStyle` într-o buclă** sau dintr-un eveniment declanșat de client, fără nicio limită din partea ta.
+- **Plasarea props-urilor înainte de `OnReady`** (interiorul poate să nu fie încă încărcat).
+- **Presupunerea că interiorul există pe orice build.** Verifică `available` / `reason` din `ListInteriors` sau `GetInterior`.
+- **Scrierea directă a id-urilor altui loader.** Folosește id-urile din catalog.
 
-## Sources
+## Surse
 
-DisDev IPL source: `README.md`, `server/api.lua`, `client/api.lua`, `config.lua`, `server/conflicts.lua`.
-
-<small>Descrierile tehnice sunt în engleză.</small>
+Sursa DisDev IPL: `README.md`, `server/api.lua`, `client/api.lua`, `config.lua`, `server/conflicts.lua`.

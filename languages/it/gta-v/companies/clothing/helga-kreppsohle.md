@@ -19,7 +19,7 @@ nav_url: "/it/gta-v/companies/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:HelgaKreppsohle-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Fashion retailer</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Rivenditore di moda</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">Sioux</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 ## Prodotti
 
-- Designer fashion
+- Moda d'autore
 
 
 <small>Fonti: GTA Wiki ([Helga Kreppsohle](https://gta.fandom.com/wiki/Helga_Kreppsohle)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

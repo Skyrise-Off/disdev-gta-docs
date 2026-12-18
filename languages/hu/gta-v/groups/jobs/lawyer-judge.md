@@ -1,21 +1,21 @@
 ---
-title: "Lawyer and judge"
+title: "Ügyvéd és bíró"
 parent: "Közszolgálatok"
 grand_parent: "Roleplay foglalkozások"
 nav_order: 29
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/lawyer-judge.html"
-description: "The legal side of a server: lawyers defend players, judges run hearings."
+description: "A szerver jogi oldala: az ügyvédek védik a játékosokat, a bírák tárgyalásokat vezetnek."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Lawyer and judge
+# Ügyvéd és bíró
 
-The legal side of a server: lawyers defend players, judges run hearings.
+A szerver jogi oldala: az ügyvédek védik a játékosokat, a bírák tárgyalásokat vezetnek.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">Roleplay-ötlet</span></dd></div>
@@ -36,14 +36,12 @@ Ez az oldal roleplay-ötlet, nem a játék mutatja: csak a munkák nevei és ran
 
 ## Tevékenységötletek
 
-- Hearings and sentences
-- Legal advice in an office
-- Contracts and permits
+- Tárgyalások és ítéletek
+- Jogi tanácsadás egy irodában
+- Szerződések és engedélyek
 
 ## Források
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = a játék által mutatott munkák és tevékenységek; frameworks = a nyilvános kódban olvasott alapértelmezett munkák és bandák (a commit és a dátum megadva); ideas = a DisDev roleplay munkaötletei, nem a játék tényei.
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

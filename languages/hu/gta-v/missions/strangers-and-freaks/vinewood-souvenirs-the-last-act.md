@@ -27,7 +27,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Helyszín</dt><dd><span class="vval">Power Street, Strawberry, Los Santos, Palmer-Taylor Power Station, RON Alternates Wind Farm, Senora Way, Los Santos County</span></dd></div>
 <div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html">Vinewood Souvenirs - Al Di Napoli</a></span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Jutalom</dt><dd><span class="vval">$3,000 (If he is released immediately), $10,000 (If he is released close to the train tracks)</span></dd></div>
+<div><dt>Jutalom</dt><dd><span class="vval">$3,000 (ha azonnal elengedik), $10,000 (ha a vasúti sínek közelében engedik el)</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval">a szereplő szkriptjei: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
 </dl>
@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Skin of your Teeth**: Jump out of the car right before the train hits.
-- **Locomotivation**: Al Di Napoli killed with the train.
+- **Skin of your Teeth**: Ugorj ki az autóból közvetlenül azelőtt, hogy a vonat eltalálja.
+- **Locomotivation**: Al Di Napoli megölve a vonattal.
 
 
 <small>Források: GTA Wiki ([Vinewood Souvenirs - The Last Act](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_The_Last_Act)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

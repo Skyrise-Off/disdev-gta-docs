@@ -17,8 +17,8 @@ generated: true
 | Silah | Nereden alınır | Güvenilirlik |
 |---|---|---|
 | **Hillinger Boomer**<br><small>Üretici: Hillinger</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Deever Tech GLR40**<br><small>Üretici: Deever Tech</small> | Yalnızca genişletilmiş Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Tek kaynak |
-| **Hauners H-AT**<br><small>Üretici: Hauners</small> | Yalnızca genişletilmiş Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Tek kaynak |
+| **Deever Tech GLR40**<br><small>Üretici: Deever Tech</small> | Yalnızca genişletilmiş Ammu-Nation <small>, veya Tequesta'daki bir motel garajında ücretsiz</small> | Tek kaynak |
+| **Hauners H-AT**<br><small>Üretici: Hauners</small> | Yalnızca genişletilmiş Ammu-Nation <small>, veya Balsero'daki bir atış poligonunun yakınındaki yeraltı cephaneliğinde sahipsiz bir kopya</small> | Tek kaynak |
 
 ## Kaynaklar
 
@@ -26,5 +26,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

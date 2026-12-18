@@ -16,12 +16,12 @@ nav_url: "/tr/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: hikâye ayrıntıları. Göstermek için tıklayın.</summary>
 
-Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes and Police Riots at four stars. Livery: green and white; SWAT Montagne dark blue and gold. Allies: VCPD (in one chase). Seen in: Discharge Time.
+Leonard County şerifi, yeşil ve beyaz. SWAT dört yıldızda Police Montagne ve Police Riot ile müdahale eder. Kaplama: yeşil ve beyaz; SWAT Montagne koyu mavi ve altın. Müttefikler: VCPD (bir kovalamacada). Görüldüğü yerler: Discharge Time.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Kaynak türü</dt><dd><span class="vval">County sheriff</span></dd></div>
+<div><dt>Kaynak türü</dt><dd><span class="vval">İlçe şerifi</span></dd></div>
 <div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Leonard County</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes a
 - <a href="https://gta.wiki/w/Leonard_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Leonard County Sheriff's Office</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

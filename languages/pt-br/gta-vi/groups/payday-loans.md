@@ -1,10 +1,10 @@
 ---
-title: "Payday loan robberies"
+title: "Assaltos a casas de empréstimo"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/groups/payday-loans.html"
-description: "Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lose the police. Allies: Yasmani Cabrera. Seen in: unlocked by Credit Check."
+description: "Sete lojas de empréstimo (MoneyShift): ameace o caixa, abra o cofre dos fundos, despiste a polícia. Aliados: Yasmani Cabrera. Visto em: desbloqueado por…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/pt-br/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Payday loan robberies
+# Assaltos a casas de empréstimo
 
-Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lose the police. Allies: Yasmani Cabrera. Seen in: unlocked by Credit Check.
+Sete lojas de empréstimo (MoneyShift): ameace o caixa, abra o cofre dos fundos, despiste a polícia. Aliados: Yasmani Cabrera. Visto em: desbloqueado por Credit Check.
 
 <dl class="dd-facts">
-<div><dt>Tipo de fonte</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Tipo de fonte</dt><dd><span class="vval">Atividade criminosa</span></dd></div>
 <div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Hamlet (2), Vice City (4), Port Gellhorn (1)</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lo
 - <a href="https://gta.wiki/w/Payday_Loans" target="_blank" rel="noopener">GTA Wiki: Payday Loans</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

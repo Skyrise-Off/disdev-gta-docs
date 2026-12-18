@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Blaine County, del II</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Trevor Philips, Michael De Santa</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Raton Canyon Bridge, Raton Canyon, Alamo Sea, East of Raton Canyon, North Chumash</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 ## Guldmedaljmål
 
-- **Time**: Under 11:30 in total.
-- **Fastest Speed**: Max out the speed of the Sanchez.
-- **Better than CJ**: Land on the train with the first jump.
+- **Time**: Under 11:30 totalt.
+- **Fastest Speed**: Maxa Sanchezens hastighet.
+- **Better than CJ**: Landa på tåget med första hoppet.
 
 
 <small>Källor: GTA Wiki ([Derailed](https://gta.fandom.com/wiki/Derailed)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

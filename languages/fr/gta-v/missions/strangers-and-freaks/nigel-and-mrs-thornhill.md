@@ -27,7 +27,7 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Lieu</dt><dd><span class="vval">North Sheldon Avenue, Vinewood Hills</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/friends-reunited.html">Friends Reunited</a></span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval"><a href="../strangers-and-freaks/vinewood-souvenirs-willie.html">Vinewood Souvenirs - Willie</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-tyler.html">Vinewood Souvenirs - Tyler</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-kerry.html">Vinewood Souvenirs - Kerry</a>, <a href="../strangers-and-freaks/vinewood-souvenirs-mark.html">Vinewood Souvenirs - Mark</a></span></dd></div>
-<div><dt>Récompense</dt><dd><span class="vval">Director Mode: Mrs. Thornhill</span></dd></div>
+<div><dt>Récompense</dt><dd><span class="vval">Mode Réalisateur : Mrs. Thornhill</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval">scripts de ce personnage: <code>nigel1</code>, <code>nigel1a</code>, <code>nigel1b</code>, <code>nigel1c</code>, <code>nigel1d</code>, <code>nigel2</code>, <code>nigel3</code>, <code>launcher_nigel</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([Vinewood Souvenirs - Nigel and Mrs. Thornhill](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Nigel_and_Mrs._Thornhill)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

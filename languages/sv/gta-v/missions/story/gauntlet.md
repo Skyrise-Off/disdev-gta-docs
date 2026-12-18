@@ -21,7 +21,7 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del III</span></dd></div>
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Pillbox Hill, Rockford Hills, Mission Row</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 ## Guldmedaljmål
 
-- **Mapped**: Bring the Gauntlet shown in the email.
-- **Not a Scratch**: The Gauntlet handed over without a scratch.
-- **Pimped Out**: $17,000 spent on Gauntlet upgrades.
+- **Mapped**: Ta med den Gauntlet som visas i mejlet.
+- **Not a Scratch**: Gauntleten lämnas över utan en repa.
+- **Pimped Out**: $17,000 spenderade på Gauntlet-uppgraderingar.
 
 
 <small>Källor: GTA Wiki ([Gauntlet (mission)](https://gta.fandom.com/wiki/Gauntlet_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -1,10 +1,10 @@
 ---
-title: "Police chase in the Grassrivers"
+title: "Biljagt i Grassrivers"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/police-grassrivers.html"
-description: "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the…"
+description: "Et skærmbillede fra Grassrivers viser en helikopter og to politibiler, der jagter en pickup gennem en sump med alligatorer, med en luftpropelbåd i baggrunden."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"
@@ -12,12 +12,12 @@ nav_url: "/da/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police chase in the Grassrivers
+# Biljagt i Grassrivers
 
-A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the background.
+Et skærmbillede fra Grassrivers viser en helikopter og to politibiler, der jagter en pickup gennem en sump med alligatorer, med en luftpropelbåd i baggrunden.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">screenshot</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">skærmbillede</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Officielt (Rockstar)</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Grassrivers</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ A screenshot of the Grassrivers shows a helicopter and two police cars chasing a
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/grassrivers" target="_blank" rel="noopener">Rockstar: Grassrivers</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

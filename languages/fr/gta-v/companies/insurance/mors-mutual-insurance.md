@@ -19,7 +19,7 @@ nav_url: "/fr/gta-v/companies/insurance.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:MorsMutual-Logo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Health and automotive insurance company</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Assureur santé et automobile</span></dd></div>
 <div><dt>Jeux</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Mors Mutual Insurance](https://gta.fandom.com/wiki/Mors_Mutual_Insurance)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

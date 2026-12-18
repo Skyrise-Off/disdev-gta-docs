@@ -16,7 +16,7 @@ generated: true
 
 | Våben | Hvor man får det | Pålidelighed |
 |---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Én kilde |
+| **Fortune &amp; Son Moreland 850**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation <small>(rabat i Gear Up)</small> | Én kilde |
 | **Fortune &amp; Son Gorse 425**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation | Én kilde |
 | **Shrewsbury Drifter**<br><small>Producent: Shrewsbury</small> | Ammu-Nation | Én kilde |
 | **Shrewsbury Hobo**<br><small>Producent: Shrewsbury</small> | Ammu-Nation | Én kilde |
@@ -34,5 +34,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

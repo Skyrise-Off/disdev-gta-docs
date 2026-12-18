@@ -19,7 +19,7 @@ nav_url: "/it/gta-v/companies/food-industry.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Biglogs-GTAO-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Cereal Manufacturer</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Produttore di cereali</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">GTA San Andreas, GTA Vice City Stories, GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">Kellogg's</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">1908 (HD Universe)</span></dd></div>
@@ -37,5 +37,3 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Biglogs Corp.](https://gta.fandom.com/wiki/Biglogs_Corp.)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

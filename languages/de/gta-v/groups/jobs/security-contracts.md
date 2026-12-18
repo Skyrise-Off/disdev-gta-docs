@@ -1,21 +1,21 @@
 ---
-title: "Security Contracts"
+title: "Sicherheitsaufträge"
 parent: "Jobs in GTA Online"
 grand_parent: "Berufe"
 nav_order: 9
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/security-contracts.html"
-description: "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are…"
+description: "Ab dem Update The Contract gibt Franklin Clinton in der Agency CEOs, VIPs und Club-Präsidenten kleinere Jobs vor dem großen Kunden. Am Agency-Computer…"
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security Contracts
+# Sicherheitsaufträge
 
-From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are offered at the Agency computer, with a short wait between two contracts.
+Ab dem Update The Contract gibt Franklin Clinton in der Agency CEOs, VIPs und Club-Präsidenten kleinere Jobs vor dem großen Kunden. Am Agency-Computer werden drei zufällige Verträge angeboten, zwischen zwei Verträgen gibt es eine kurze Wartezeit.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -39,12 +39,10 @@ From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and cl
 
 ## Verwandte Seiten
 
-- <a href="security.html">Security guard and convoy driver</a> (Roleplay-Idee)
+- <a href="security.html">Wachmann und Konvoifahrer</a> (Roleplay-Idee)
 
 ## Quellen
 
 - <a href="https://gta.fandom.com/wiki/Security_Contracts" target="_blank" rel="noopener">GTA Wiki: Security Contracts</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea II</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Burger Shot, San Andreas Avenue, Vespucci Canals</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Mission Time**: Under 15:00 in total.
-- **Warrior**: Yoga pose 1 done with no mistake.
-- **Triangle**: Yoga pose 2 done with no mistake.
-- **Praise the Sun!**: Yoga pose 3 done with no mistake.
+- **Mission Time**: Sub 15:00 în total.
+- **Warrior**: Poziția de yoga 1 făcută fără nicio greșeală.
+- **Triangle**: Poziția de yoga 2 făcută fără nicio greșeală.
+- **Praise the Sun!**: Poziția de yoga 3 făcută fără nicio greșeală.
 
 
 <small>Surse: GTA Wiki ([Did Somebody Say Yoga?](https://gta.fandom.com/wiki/Did_Somebody_Say_Yoga?)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

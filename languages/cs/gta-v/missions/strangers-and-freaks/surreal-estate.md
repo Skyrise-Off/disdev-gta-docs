@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Out of the Frying Pan**: No police attention.
-- **Pyromaniac**: Petrol trail poured in one clean go.
+- **Out of the Frying Pan**: Žádná pozornost policie.
+- **Pyromaniac**: Stopa z benzínu nalita jedním čistým tahem.
 
 
 <small>Zdroje: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

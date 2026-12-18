@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel III</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Los Santos International Airport</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Time**: Under 05:30 in total.
-- **Floor It**: Max out the speed of any car.
-- **Clean Escape**: Wanted level shaken off in under 02:00.
-- **News Hound**: Weazel News camera view kept for 15 s.
+- **Time**: In totaal onder 05:30.
+- **Floor It**: Haal de maximumsnelheid van een willekeurige auto.
+- **Clean Escape**: Wanted level in minder dan 02:00 afgeschud.
+- **News Hound**: Het camerabeeld van Weazel News 15 s lang gehouden.
 
 
 <small>Bronnen: GTA Wiki ([Legal Trouble](https://gta.fandom.com/wiki/Legal_Trouble)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

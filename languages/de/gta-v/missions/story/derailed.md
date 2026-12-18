@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Blaine County, Teil II</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Trevor Philips, Michael De Santa</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Raton Canyon Bridge, Raton Canyon, Alamo Sea, East of Raton Canyon, North Chumash</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 ## Goldmedaillen-Ziele
 
-- **Time**: Under 11:30 in total.
-- **Fastest Speed**: Max out the speed of the Sanchez.
-- **Better than CJ**: Land on the train with the first jump.
+- **Time**: Insgesamt unter 11:30.
+- **Fastest Speed**: Die Höchstgeschwindigkeit des Sanchez ausreizen.
+- **Better than CJ**: Mit dem ersten Sprung auf dem Zug landen.
 
 
 <small>Quellen: GTA Wiki ([Derailed](https://gta.fandom.com/wiki/Derailed)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

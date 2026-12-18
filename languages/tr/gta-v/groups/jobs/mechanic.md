@@ -1,21 +1,21 @@
 ---
-title: "Mechanic"
+title: "Tamirci"
 parent: "Araçlar ve atölyeler"
 grand_parent: "Roleplay meslekleri"
 nav_order: 17
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/mechanic.html"
-description: "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one."
+description: "Araçları onaran ve özelleştiren atölyeler. QBCore'da birkaç atölye mesleği (mechanic, mechanic2, mechanic3, beeker, bennys) vardır; Qbox'ta bir tane."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Mechanic
+# Tamirci
 
-Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one.
+Araçları onaran ve özelleştiren atölyeler. QBCore'da birkaç atölye mesleği (mechanic, mechanic2, mechanic3, beeker, bennys) vardır; Qbox'ta bir tane.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -56,18 +56,16 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Repairs and tuning
-- Painting and custom parts
-- Roadside repairs
+- Onarım ve tuning
+- Boya ve özel parçalar
+- Yol kenarı onarımları
 
 ## İlgili sayfalar
 
-- <a href="ls-customs-mechanic.html">Los Santos Customs mechanic</a> (Hikâye modu)
+- <a href="ls-customs-mechanic.html">Los Santos Customs tamircisi</a> (Hikâye modu)
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -25,9 +25,9 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Zadavatel</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Vinewood</span></dd></div>
-<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a>, $10,000 given to the Epsilon Program</span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a>, 10 000 $ darováno programu Epsilon</span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval"><a href="../strangers-and-freaks/delivering-the-truth.html">Delivering the Truth</a></span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">New contact for Michael: Cris Formage</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">Nový kontakt pro Michaela: Cris Formage</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki neuvádí žádný cíl zlaté medaile.
 
 
 <small>Zdroje: GTA Wiki ([Bearing the Truth](https://gta.fandom.com/wiki/Bearing_the_Truth)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

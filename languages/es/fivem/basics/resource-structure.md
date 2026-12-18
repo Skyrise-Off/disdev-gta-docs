@@ -4,7 +4,7 @@ parent: "Conceptos básicos de FiveM"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/es/fivem/basics/resource-structure.html"
-description: "A resource is a folder in resources/ with a fxmanifest.lua. The server can start, stop and restart it at any time. Folders named in brackets, like…"
+description: "Un recurso es una carpeta dentro de resources/ con un fxmanifest.lua. El servidor puede iniciarlo, detenerlo y reiniciarlo en cualquier momento. Las…"
 lang: "es"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # Estructura de un recurso
 
-A resource is a folder in `resources/` with a `fxmanifest.lua`. The server can start, stop and restart it at any time. Folders named in brackets, like `[gameplay]`, are categories: `ensure [gameplay]` starts everything inside.
+Un recurso es una carpeta dentro de `resources/` con un `fxmanifest.lua`. El servidor puede iniciarlo, detenerlo y reiniciarlo en cualquier momento. Las carpetas entre corchetes, como `[gameplay]`, son categorías: `ensure [gameplay]` inicia todo lo que contienen.
 
-- **Client scripts** run in each player's game: drawing, controls, NUI, natives that act on the local world.
-- **Server scripts** run once on the server: database, money, items, permissions. The server must check everything a client sends.
-- **Shared scripts** run on both sides: configuration, locales, constants.
+- **Scripts de cliente**: se ejecutan en el juego de cada jugador: dibujo, controles, NUI, natives que actúan sobre el mundo local.
+- **Scripts de servidor**: se ejecutan una sola vez en el servidor: base de datos, dinero, objetos, permisos. El servidor debe comprobar todo lo que envía un cliente.
+- **Scripts compartidos**: se ejecutan en ambos lados: configuración, idiomas, constantes.
 
-Client and server talk with events (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), with callbacks (ox_lib `lib.callback` or the framework's own), and share state with state bags. Resources call each other with exports.
+Cliente y servidor se comunican con eventos (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), con callbacks (`lib.callback` de ox_lib o los del propio framework) y comparten estado con los state bags. Los recursos se llaman entre sí con exports.
 
-Runtimes: **Lua** (CfxLua, Lua 5.4 with vectors, quaternions and backtick hashes like `` `adder` ``), **JavaScript** (ES2017 on the client; Node.js 16 on the server, or 22 with `node_version '22'`) and **C#**.
+Entornos de ejecución: **Lua** (CfxLua, Lua 5.4 con vectores, cuaterniones y hashes con comillas invertidas como `` `adder` ``), **JavaScript** (ES2017 en el cliente; Node.js 16 en el servidor, o 22 con `node_version '22'`) y **C#**.
 
 ```lua
 -- resource "bank", server side
@@ -30,7 +30,5 @@ exports('getBalance', function(source) return 0 end)
 -- any other server script
 local balance = exports.bank:getBalance(source)
 ```
-
-<small>Las descripciones técnicas están en inglés.</small>
 
 <small>Fuentes: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/). Consultado el 2026-12-13.</small>

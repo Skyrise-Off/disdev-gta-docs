@@ -48,9 +48,7 @@ Un framework dă serverului jucători cu personaj, job, bani și obiecte. Se ale
 
 | Nume | Ce este | Licență | Versiune | Depozit |
 |---|---|---|---|---|
-| ND Framework | Character framework; ox_inventory supports it (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Documentație</a> |
-| vRP | Older modular framework; the last release dates from 2018. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Documentație</a> |
-
-<small>Descrierile tehnice sunt în engleză.</small>
+| ND Framework | Framework de personaje; ox_inventory îl suportă (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Documentație</a> |
+| vRP | Framework modular mai vechi; ultima versiune datează din 2018. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Documentație</a> |
 
 <small>Versiuni: ultima lansare sau versiunea din manifest, văzută pe 2026-12-13. Surse: [Cfx documentation](https://docs.fivem.net/docs/server-manual/frameworks/), GitHub.</small>

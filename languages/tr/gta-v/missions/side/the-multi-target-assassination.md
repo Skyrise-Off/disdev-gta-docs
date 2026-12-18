@@ -27,7 +27,7 @@ nav_url: "/tr/gta-v/missions/side-missions.html"
 <div><dt>Yer</dt><dd><span class="vval">Limited Service filling station, Little Seoul</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/the-hotel-assassination.html">The Hotel Assassination</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../side/the-vice-assassination.html">The Vice Assassination</a></span></dd></div>
-<div><dt>Ödül</dt><dd><span class="vval">$7,000</span></dd></div>
+<div><dt>Ödül</dt><dd><span class="vval">$7.000</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval"><span class="dd-code"><code>assassin_multi</code><button type="button" class="vcopy" data-copy="assassin_multi" data-done="Kopyalandı" aria-label="Kopyala assassin_multi" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/assassin_multi.c">.c</a> <span class="muted">(M_ASS2)</span></span></dd></div>
 </dl>
@@ -35,9 +35,7 @@ nav_url: "/tr/gta-v/missions/side-missions.html"
 
 ## Altın madalya hedefleri
 
-- **Speedy Killer**: Targets killed as fast as possible.
+- **Speedy Killer**: Hedefler olabildiğince hızlı öldürüldü.
 
 
 <small>Kaynaklar: GTA Wiki ([The Multi Target Assassination](https://gta.fandom.com/wiki/The_Multi_Target_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

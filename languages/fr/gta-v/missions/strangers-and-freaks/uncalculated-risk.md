@@ -25,7 +25,7 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Donnée par</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Land Act Reservoir, Land Act Dam</span></dd></div>
-<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, the 13 parachute jumps done</span></dd></div>
+<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, les 13 sauts en parachute effectués</span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Leap of Faith**: Jump from the Land Act Dam too and land safely.
+- **Leap of Faith**: Sauter aussi du Land Act Dam et atterrir sans encombre.
 
 
 <small>Sources: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

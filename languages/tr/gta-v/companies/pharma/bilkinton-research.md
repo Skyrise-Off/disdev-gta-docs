@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/companies/pharma.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:BilkintonResearch-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Pharmaceuticals</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">İlaç</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Bilkinton Research](https://gta.fandom.com/wiki/Bilkinton_Research)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

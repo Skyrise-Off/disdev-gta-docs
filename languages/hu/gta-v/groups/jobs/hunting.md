@@ -1,21 +1,21 @@
 ---
-title: "Hunting"
+title: "Vadászat"
 parent: "Történetmód munkái"
 grand_parent: "Foglalkozások"
 nav_order: 2
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/hunting.html"
-description: "Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between 5:00 and 19:00, once he has met Cletus. Each kill is photographed and sent…"
+description: "Trevor vadászhat a Chiliad Mountain State Wildernessben (Blaine County) 5:00 és 19:00 között, miután megismerte Cletust. Minden elejtett állatról fotó…"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Hunting
+# Vadászat
 
-Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between 5:00 and 19:00, once he has met Cletus. Each kill is photographed and sent to Cletus, who pays according to the animal and the shot. A Blazer waits outside the trailer.
+Trevor vadászhat a Chiliad Mountain State Wildernessben (Blaine County) 5:00 és 19:00 között, miután megismerte Cletust. Minden elejtett állatról fotó készül, amelyet elküldenek Cletusnak, aki az állat és a lövés alapján fizet. Egy Blazer vár a lakókocsi előtt.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">Történetmód</span></dd></div>
@@ -39,5 +39,3 @@ Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between
 - <a href="https://gta.fandom.com/wiki/Hunting" target="_blank" rel="noopener">GTA Wiki: Hunting</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

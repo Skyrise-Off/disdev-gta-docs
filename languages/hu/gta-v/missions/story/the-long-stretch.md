@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, I. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Franklin's House, Strawberry, Rogers Salvage &amp; Scrap, La Puerta</span></dd></div>
@@ -35,15 +35,13 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 10 headshot kills.
-- **Unmarked**: Lose little health and armour.
-- **Mission Time**: Under 10:30 in total.
+- **Accuracy**: Lövési pontosság: 60% vagy jobb.
+- **Headshots**: 10 fejlövéses ölés.
+- **Unmarked**: Keveset veszíts az életerődből és a páncélodból.
+- **Mission Time**: Összesen 10:30 alatt.
 
 ## Feloldott tartalom
 
-- Director Mode: Lamar Davis and Stretch
+- Director Mode: Lamar Davis és Stretch
 
 <small>Források: GTA Wiki ([The Long Stretch](https://gta.fandom.com/wiki/The_Long_Stretch)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

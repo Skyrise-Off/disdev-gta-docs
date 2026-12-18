@@ -19,7 +19,7 @@ nav_url: "/da/gta-v/brands/food.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCherryPopperIceCreamCompany-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Food brand</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Fødevaremærke</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([The Cherry Popper Ice Cream Company (HD Universe)](https://gta.fandom.com/wiki/The_Cherry_Popper_Ice_Cream_Company_%28HD_Universe%29)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

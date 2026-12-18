@@ -35,9 +35,7 @@ nav_url: "/sv/gta-v/missions/side-missions.html"
 
 ## Guldmedaljmål
 
-- **No Fly Zone**: Target's helicopter shot down.
+- **No Fly Zone**: Målets helikopter nedskjuten.
 
 
 <small>Källor: GTA Wiki ([The Construction Assassination](https://gta.fandom.com/wiki/The_Construction_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

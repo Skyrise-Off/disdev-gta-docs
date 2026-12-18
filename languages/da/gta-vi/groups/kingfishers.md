@@ -16,12 +16,12 @@ nav_url: "/da/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klik for at vise.</summary>
 
-Gang of the Grassrivers swamp that moves drugs and contraband from the coast and runs a black market in exotic animals. Rivals of Brian Heder's crew. Rivals: Brian Heder, Jason Duval, Donnie Carter. Allies: Arnold. Seen in: Gone Fishing, Gear Up, Clean Up After Donnie, Swamped.
+Bande i Grassrivers-sumpen, der flytter narko og smuglergods fra kysten og driver et sort marked for eksotiske dyr. Rivaler til Brian Heders crew. Rivaler: Brian Heder, Jason Duval, Donnie Carter. Allierede: Arnold. Set i: Gone Fishing, Gear Up, Clean Up After Donnie, Swamped.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Gang</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Bande</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Bekræftet af flere kilder</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Grassrivers, Mariana County</span></dd></div>
 </dl>
@@ -32,5 +32,3 @@ Gang of the Grassrivers swamp that moves drugs and contraband from the coast and
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (3 operations, Grassrivers)</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

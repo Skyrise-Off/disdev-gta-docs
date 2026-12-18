@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Autómentés"
 parent: "A GTA Online munkái"
 grand_parent: "Foglalkozások"
 nav_order: 5
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Salvage Yard és Towtruck kell hozzá. Vedd el a teherautót, hozd el a megjelölt elhagyott autót, és vidd vissza a telepre, ahol alkatrészekre bontják. Csak a…"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Autómentés
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Salvage Yard és Towtruck kell hozzá. Vedd el a teherautót, hozd el a megjelölt elhagyott autót, és vidd vissza a telepre, ahol alkatrészekre bontják. Csak a megjelölt autót lehet vontatni.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Kapcsolódó oldalak
 
-- <a href="tow.html">Tow truck driver</a> (Roleplay-ötlet)
+- <a href="tow.html">Autómentő sofőr</a> (Roleplay-ötlet)
 
 ## Források
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

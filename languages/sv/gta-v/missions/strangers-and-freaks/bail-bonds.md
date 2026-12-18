@@ -27,7 +27,7 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Plats</dt><dd><span class="vval">Okänt</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a></span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Belöning</dt><dd><span class="vval">$10,000 per bail jumper (if brought alive), $5,000 per bail jumper (if killed)</span></dd></div>
+<div><dt>Belöning</dt><dd><span class="vval">$10,000 per borgensflykting (om han förs in levande), $5,000 per borgensflykting (om han dödas)</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval">den här karaktärens skript: <code>maude1</code>, <code>bailbond1</code>, <code>bailbond2</code>, <code>bailbond3</code>, <code>bailbond4</code>, <code>launcher_maude</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wikin listar inga guldmedaljmål.
 
 
 <small>Källor: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

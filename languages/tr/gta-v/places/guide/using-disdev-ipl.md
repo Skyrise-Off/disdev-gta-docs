@@ -4,7 +4,7 @@ parent: "Geliştirici rehberi"
 grand_parent: "Yerler"
 nav_order: 7
 permalink: "/tr/gta-v/places/guide/using-disdev-ipl.html"
-description: "DisDev IPL is a standalone resource (no framework, no dependency) that loads GTA V and GTA Online interiors and map states from a catalogue, synchronises…"
+description: "DisDev IPL, GTA V ve GTA Online interior'larını ve harita durumlarını bir katalogdan yükleyen, stil seçimlerini server'dan senkronize eden ve küçük bir…"
 lang: "tr"
 generated: true
 ---
@@ -13,47 +13,47 @@ generated: true
 
 # DisDev IPL kullanımı
 
-DisDev IPL is a standalone resource (no framework, no dependency) that loads GTA V and GTA Online interiors and map states from a catalogue, synchronises style choices from the server, and exposes a small set of exports. If you would rather not write the loading, ordering, conflict detection and sync described in pages 2 to 6 yourself, you can ask it to do the work. It is MIT licensed.
+DisDev IPL, GTA V ve GTA Online interior'larını ve harita durumlarını bir katalogdan yükleyen, stil seçimlerini server'dan senkronize eden ve küçük bir export kümesi sunan bağımsız bir resource'tur (framework yok, bağımlılık yok). 2 ila 6. sayfalarda anlatılan yükleme, sıralama, çakışma algılama ve senkronizasyonu kendin yazmak istemiyorsan, işi ondan isteyebilirsin. MIT lisanslıdır.
 
-This page is a quick reference. The full interior list and each interior's styles and coordinates are in the DisDev IPL repository documentation.
+Bu sayfa hızlı bir başvurudur. Tam interior listesi ve her interior'un stilleri ile koordinatları DisDev IPL deposunun dokümantasyonundadır.
 
 <!-- TODO: add the repository link here once the GitHub organisation rename is done -->
 
-It ships no game file: every IPL, interior and entity set is loaded by name from the player's own game. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
+Hiçbir oyun dosyası göndermez: her IPL, interior ve entity set, oyuncunun kendi oyunundan adla yüklenir. Rockstar Games veya Take-Two Interactive ile bağlantılı değildir ve onlar tarafından onaylanmamıştır.
 
-## Install
+## Kurulum
 
-1. Put the `disdev-ipl` folder in `resources`.
-2. Add `ensure disdev-ipl` to `server.cfg`, **after stopping any other IPL loader** (page 5).
-3. Start the server. The console prints one line, for example `[disdev-ipl] 1.0.0 ready: 214 interiors on build 3889 (Legacy), 0 skipped, 0 conflicts.`
+1. `disdev-ipl` klasörünü `resources` içine koy.
+2. `server.cfg` içine `ensure disdev-ipl` ekle, **diğer tüm IPL yükleyicilerini durdurduktan sonra** (sayfa 5).
+3. Server'ı başlat. Konsol bir satır yazdırır, örneğin `[disdev-ipl] 1.0.0 ready: 214 interiors on build 3889 (Legacy), 0 skipped, 0 conflicts.`
 
-Nothing else is required. The optional `config.lua` has the groups to load (`world`, `online`, `northyankton`, `cayoperico`), per-interior choices, a list of interiors never touched, persistence and signs. A server console command, `ipl`, changes styles for everyone and keeps them after a restart (ACE `command.ipl`).
+Başka hiçbir şey gerekmez. İsteğe bağlı `config.lua`, yüklenecek grupları (`world`, `online`, `northyankton`, `cayoperico`), interior başına seçimleri, asla dokunulmayacak interior'ların bir listesini, kalıcılığı ve tabelaları içerir. Bir server konsol komutu olan `ipl`, stilleri herkes için değiştirir ve yeniden başlatmadan sonra korur (ACE `command.ipl`).
 
-## Interior ids
+## Interior id'leri
 
-Interiors are addressed by a string id from the catalogue, such as `executive.office.arcadius` or `biker.clubhouse.1`. List them from code:
+Interior'lar, katalogdaki bir string id ile adreslenir; örneğin `executive.office.arcadius` veya `biker.clubhouse.1`. Bunları koddan listele:
 
 ```lua
 local list = exports['disdev-ipl']:ListInteriors({ family = 'executive', available = true })
 for _, i in ipairs(list) do print(i.id, i.name, i.minBuild, i.enabled) end
 ```
 
-## Server exports
+## Server export'ları
 
-| Export | Returns |
+| Export | Döndürür |
 |---|---|
-| `SetStyle(id, choices, opts?)` | `true`, or `false, reason, detail` |
-| `GetStyle(id)` | effective choices, or `nil, reason` |
-| `ResetStyle(id)` | `true`, or `false, reason` |
-| `SetEnabled(id, state)` | `true`, or `false, reason, detail` |
-| `IsEnabled(id)` | `boolean`, or `nil, reason` |
-| `SetPlayerView(src, id, choices?)` | `true`, or `false, reason, detail` (nil `choices` clears the view) |
-| `ListInteriors(filter?)` | list of `{ id, name, family, dlc, minBuild, available, reason?, enabled }` |
-| `GetInterior(id)` | catalogue entry plus current state, or `nil, reason` |
+| `SetStyle(id, choices, opts?)` | `true` veya `false, reason, detail` |
+| `GetStyle(id)` | etkin seçimler veya `nil, reason` |
+| `ResetStyle(id)` | `true` veya `false, reason` |
+| `SetEnabled(id, state)` | `true` veya `false, reason, detail` |
+| `IsEnabled(id)` | `boolean` veya `nil, reason` |
+| `SetPlayerView(src, id, choices?)` | `true` veya `false, reason, detail` (nil `choices` görünümü temizler) |
+| `ListInteriors(filter?)` | `{ id, name, family, dlc, minBuild, available, reason?, enabled }` listesi |
+| `GetInterior(id)` | katalog girdisi artı mevcut durum veya `nil, reason` |
 
-`choices` accepts the fields `style`, `tint`, `tints`, `variants`, `options` and `sign` (any other field is refused). `options` is `{ name = boolean }` using the option names of the interior's catalogue entry (for the Arcadius office: `chairs`, `booze`, `cash_01` to `cash_24`, `swag_art`...). `sign` is plain text on interiors that have a sign. `opts.persist = false` keeps a change out of the saved state.
+`choices`, `style`, `tint`, `tints`, `variants`, `options` ve `sign` alanlarını kabul eder (başka her alan reddedilir). `options`, interior'un katalog girdisindeki seçenek adlarını kullanan bir `{ name = boolean }` tablosudur (Arcadius ofisi için: `chairs`, `booze`, `cash_01`'den `cash_24`'e, `swag_art`...). `sign`, tabelası olan interior'larda düz metindir. `opts.persist = false`, bir değişikliği kaydedilen durumun dışında tutar.
 
-Reasons returned on failure: `unknown_interior`, `invalid_choice`, `needs_build` (the detail is the build needed), `enhanced_only`, `disabled`, `invalid_player`, `too_many_views`.
+Başarısızlıkta dönen nedenler: `unknown_interior`, `invalid_choice`, `needs_build` (ayrıntı gereken build'dir), `enhanced_only`, `disabled`, `invalid_player`, `too_many_views`.
 
 ```lua
 -- server: same style for every player, kept after a restart
@@ -63,28 +63,28 @@ exports['disdev-ipl']:SetStyle('executive.office.arcadius', { style = 'rich', op
 exports['disdev-ipl']:SetPlayerView(source, 'biker.clubhouse.1', { style = 'brick' })
 ```
 
-Behavior to know:
+Bilinmesi gereken davranışlar:
 
-- Every call is validated; an invalid one changes nothing.
-- A call made before the resource is ready is queued and returns `true, 'queued'` (the queue is bounded).
-- The local server event `disdev-ipl:ready` fires when the state is ready, after each start of the resource.
-- A call that changes nothing is ignored; real changes are published at most once every 250 ms.
-- **If a player can trigger one of your calls** (a button, a menu), limit it on your side, for example one call per player every few seconds. Each real change reaches every player.
-- A sign text is plain text: `~`, `<` and `>` (game formatting codes) are refused.
+- Her çağrı doğrulanır; geçersiz bir çağrı hiçbir şeyi değiştirmez.
+- Resource hazır olmadan yapılan bir çağrı kuyruğa alınır ve `true, 'queued'` döndürür (kuyruk sınırlıdır).
+- `disdev-ipl:ready` yerel server event'i, durum hazır olduğunda, resource'un her başlamasından sonra tetiklenir.
+- Hiçbir şeyi değiştirmeyen bir çağrı yok sayılır; gerçek değişiklikler en fazla her 250 ms'de bir yayımlanır.
+- **Bir oyuncu çağrılarından birini tetikleyebiliyorsa** (bir düğme, bir menü), bunu kendi tarafında sınırla; örneğin oyuncu başına birkaç saniyede bir çağrı. Her gerçek değişiklik her oyuncuya ulaşır.
+- Tabela metni düz metindir: `~`, `<` ve `>` (oyun biçimlendirme kodları) reddedilir.
 
-## Client exports
+## Client export'ları
 
-Local to the player.
+Oyuncuya yereldir.
 
-| Export | Role |
+| Export | Rol |
 |---|---|
-| `Preview(id, choices)` / `EndPreview(id)` | Local preview, removed when the player leaves the interior (at most 32 at once) |
-| `GetActive(id)` | Effective choices on this client, or `nil, reason` |
-| `IsReady(id)` | `true` once the interior is loaded and set |
-| `OnReady(id, cb)` | Calls `cb(interiorHandle)` once, when the interior is loaded and set |
-| `GetInteriorAt(coords)` | Catalogue id of the managed interior at these coordinates, or `nil` |
-| `LoadIpl(name)` / `UnloadIpl(name)` | Any IPL of the game by name, with the build check when the build is known |
-| `ListInteriors(filter?)` / `GetInterior(id)` | As on the server, availability checked against this client's game |
+| `Preview(id, choices)` / `EndPreview(id)` | Yerel önizleme, oyuncu interior'dan ayrıldığında kaldırılır (aynı anda en fazla 32) |
+| `GetActive(id)` | Bu client'taki etkin seçimler veya `nil, reason` |
+| `IsReady(id)` | Interior yüklenip ayarlandığında `true` |
+| `OnReady(id, cb)` | Interior yüklenip ayarlandığında bir kez `cb(interiorHandle)` çağırır |
+| `GetInteriorAt(coords)` | Bu koordinatlardaki yönetilen interior'un katalog id'si veya `nil` |
+| `LoadIpl(name)` / `UnloadIpl(name)` | Oyunun herhangi bir IPL'i adıyla, build biliniyorsa build kontrolüyle |
+| `ListInteriors(filter?)` / `GetInterior(id)` | Server'daki gibi, kullanılabilirlik bu client'ın oyununa göre kontrol edilir |
 
 ```lua
 -- client: place your own objects once the interior is loaded and set
@@ -100,22 +100,20 @@ AddEventHandler('disdev-ipl:applied', function(id, choices)
 end)
 ```
 
-The local client event `disdev-ipl:applied` (`id`, `choices`) fires on entry and after each real change, so scripts that place objects do not redo them for nothing.
+`disdev-ipl:applied` (`id`, `choices`) yerel client event'i girişte ve her gerçek değişiklikten sonra tetiklenir; böylece nesne yerleştiren script'ler bunları boşuna yeniden yapmaz.
 
-## When to use it, and when not to
+## Ne zaman kullanılır, ne zaman kullanılmaz
 
-Use it if you need styled, synchronised interiors without writing the loading logic. Write your own if you only need one IPL on one build and want zero extra dependency: pages 2 and 3 are enough. In both cases, run **one** IPL loader (page 5).
+Yükleme mantığını yazmadan stilli, senkronize interior'lara ihtiyacın varsa kullan. Yalnızca tek build'de tek bir IPL'e ihtiyacın varsa ve sıfır ek bağımlılık istiyorsan kendininkini yaz: 2. ve 3. sayfalar yeterlidir. Her iki durumda da **bir** IPL yükleyicisi çalıştır (sayfa 5).
 
-## Common mistakes
+## Sık yapılan hatalar
 
-- **Running DisDev IPL together with another IPL loader.** It warns but does not stop the other one.
-- **Calling `SetStyle` in a loop** or from a client-triggered event with no limit on your side.
-- **Placing props before `OnReady`** (the interior may not be loaded yet).
-- **Assuming the interior exists on every build.** Check `available` / `reason` from `ListInteriors` or `GetInterior`.
-- **Hardcoding ids from another loader.** Use the catalogue ids.
+- **DisDev IPL'i başka bir IPL yükleyicisiyle birlikte çalıştırmak.** Uyarır ama diğerini durdurmaz.
+- **`SetStyle`'ı bir döngüde** veya kendi tarafında sınır olmadan bir client tetikli event'ten çağırmak.
+- **Prop'ları `OnReady`'den önce yerleştirmek** (interior henüz yüklenmemiş olabilir).
+- **Interior'un her build'de var olduğunu varsaymak.** `ListInteriors` veya `GetInterior`'dan `available` / `reason` değerini kontrol et.
+- **Başka bir yükleyiciden id'leri koda gömmek.** Katalog id'lerini kullan.
 
-## Sources
+## Kaynaklar
 
-DisDev IPL source: `README.md`, `server/api.lua`, `client/api.lua`, `config.lua`, `server/conflicts.lua`.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+DisDev IPL kaynağı: `README.md`, `server/api.lua`, `client/api.lua`, `config.lua`, `server/conflicts.lua`.

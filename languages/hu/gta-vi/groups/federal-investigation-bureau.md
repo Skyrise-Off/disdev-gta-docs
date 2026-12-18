@@ -4,7 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/federal-investigation-bureau.html"
-description: "Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing…"
+description: "Szövetségi hivatal; ebben a játékban gyengén finanszírozott, a VCPD-vel együtt lefoglal illegális weboldalakat, és hirdetési felületet árul rajtuk.…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 # Federal Investigation Bureau (FIB)
 
-Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing (mentioned).
+Szövetségi hivatal; ebben a játékban gyengén finanszírozott, a VCPD-vel együtt lefoglal illegális weboldalakat, és hirdetési felületet árul rajtuk. Szövetségesek: VCPD. Szerepel: Gone Fishing (említve).
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Szövetségi hivatal</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
-<div><dt>Hely</dt><dd><span class="vval">federal (series-wide: Liberty City, Los Santos)</span></dd></div>
+<div><dt>Hely</dt><dd><span class="vval">szövetségi (az egész sorozatban: Liberty City, Los Santos)</span></dd></div>
 </dl>
 
 ## Források
@@ -27,5 +27,3 @@ Federal agency; in this game poorly funded, it seizes illegal websites with the 
 - <a href="https://gta.wiki/w/Federal_Investigation_Bureau" target="_blank" rel="noopener">GTA Wiki: Federal Investigation Bureau</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

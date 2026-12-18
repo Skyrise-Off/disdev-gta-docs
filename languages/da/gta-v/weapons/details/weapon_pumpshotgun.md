@@ -8,7 +8,7 @@ permalink: "/da/gta-v/weapons/details/weapon_pumpshotgun.html"
 description: "Komponenter og farver ifølge FiveM-dokumentationen."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/weapons/shotguns.html"
+nav_url: "/da/gta-v/weapons/shotguns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

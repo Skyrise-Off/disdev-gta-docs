@@ -16,14 +16,14 @@ nav_url: "/pl/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: szczegóły fabuły. Kliknij, aby pokazać.</summary>
 
-Defunct ring known only through the Vice Squad's old operations (Circuit Box, Blizzard); it worked from a hotel in Ocean Beach. Rivals: VCPD Vice Squad. Seen in: backstory only, not playable.
+Nieistniejąca już szajka znana tylko ze starych operacji Vice Squad (Circuit Box, Blizzard); działała z hotelu w Ocean Beach. Rywale: VCPD Vice Squad. Występuje w: tylko w przeszłości fabularnej, nie do zagrania.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">Crime syndicate</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Syndykat przestępczy</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div>
-<div><dt>Miejsce</dt><dd><span class="vval">Ocean Beach (formerly)</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">Ocean Beach (dawniej)</span></dd></div>
 </dl>
 
 ## Źródła
@@ -31,5 +31,3 @@ Defunct ring known only through the Vice Squad's old operations (Circuit Box, Bl
 - <a href="https://gta.wiki/w/Gonzales_Criminal_Ring" target="_blank" rel="noopener">GTA Wiki: Gonzales Criminal Ring</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

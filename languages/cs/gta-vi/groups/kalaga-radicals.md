@@ -1,10 +1,10 @@
 ---
-title: "Backwoods of Mount Kalaga"
+title: "Divočina Mount Kalaga"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/kalaga-radicals.html"
-description: "The woods around Mount Kalaga, a national landmark on the northern border of the state, are home to what Rockstar calls hillbilly mystics and paranoid…"
+description: "V lesích kolem Mount Kalaga, národní památky na severní hranici státu, žijí lidé, které Rockstar nazývá hillbilly mystiky a paranoidními radikály žijícími…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"
@@ -12,12 +12,12 @@ nav_url: "/cs/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Backwoods of Mount Kalaga
+# Divočina Mount Kalaga
 
-The woods around Mount Kalaga, a national landmark on the northern border of the state, are home to what Rockstar calls hillbilly mystics and paranoid radicals who live far from the government.
+V lesích kolem Mount Kalaga, národní památky na severní hranici státu, žijí lidé, které Rockstar nazývá hillbilly mystiky a paranoidními radikály žijícími daleko od vlády.
 
 <dl class="dd-facts">
-<div><dt>Druh zdroje</dt><dd><span class="vval">region text</span></dd></div>
+<div><dt>Druh zdroje</dt><dd><span class="vval">text o regionu</span></dd></div>
 <div><dt>Spolehlivost</dt><dd><span class="vval">Oficiální (Rockstar)</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Mount Kalaga</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ The woods around Mount Kalaga, a national landmark on the northern border of the
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/kalaga" target="_blank" rel="noopener">Rockstar: Mount Kalaga</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -26,7 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/da/gta-vi/vehicles/"
 icon: "car"
-description: "The vehicles known for GTA VI, from the GTA Wiki article Vehicles in GTA VI (read on 14 December 2026), and the vehicle brands the wiki lists for the game.…"
+description: "De køretøjer, der kendes til GTA VI, fra GTA Wiki-artiklen Vehicles in GTA VI (læst den 14. december 2026) og de køretøjsmærker, som wikien opfører for…"
 lang: "da"
 generated: true
 ---
@@ -35,26 +35,24 @@ generated: true
 
 # Køretøjer og mærker
 
-The vehicles known for GTA VI, from the GTA Wiki article [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) (read on 14 December 2026), and the vehicle brands the wiki lists for the game. Rockstar has not published a vehicle list, so every name here is a community-wiki fact: **not verified** against Rockstar. The wiki can change after our reading. The wiki text is licensed CC BY-SA; we list names only and write the rest in our own words.
+De køretøjer, der kendes til GTA VI, fra GTA Wiki-artiklen [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) (læst den 14. december 2026) og de køretøjsmærker, som wikien opfører for spillet. Rockstar har ikke udgivet en køretøjsliste, så hvert navn her er et faktum fra fællesskabets wiki: **ikke verificeret** mod Rockstar. Wikien kan ændre sig efter vores læsning. Wikiens tekst er licenseret under CC BY-SA; vi oplister kun navne og skriver resten med vores egne ord.
 
 {% include cards.html items=page.cards %}
 
-## How to read the catalogue
+## Sådan læser du kataloget
 
-- **Class**: the class used by the wiki, which follows the vehicle database of the game.
-- **New in GTA VI**: the badge shows when the wiki marks the vehicle as new in this game.
-- **'NN in a name** (for example '85): a model year the wiki uses to tell apart generations that share a name.
-- **Brand**: the first words of the name, shown when they are a known vehicle brand. Many names have no brand in the wiki. We did not check any of this in game.
-- **Pictures**: the picture of each vehicle in the wiki article, linked from the GTA Wiki and never copied. When the wiki has no picture yet, the card shows the icon of the class.
-- No model names (spawn names), hashes or handling data are public in our sources.
+- **Klasse**: den klasse, wikien bruger, som følger spillets køretøjsdatabase.
+- **Ny i GTA VI**: mærket vises, når wikien markerer køretøjet som nyt i dette spil.
+- **'NN i et navn** (for eksempel '85): et modelår, wikien bruger til at skelne generationer, der deler navn.
+- **Mærke**: de første ord i navnet, vist når de er et kendt køretøjsmærke. Mange navne har intet mærke i wikien. Vi har ikke kontrolleret noget af dette i spillet.
+- **Billeder**: billedet af hvert køretøj i wiki-artiklen, linket fra GTA Wiki og aldrig kopieret. Når wikien endnu ikke har et billede, viser kortet klassens ikon.
+- Ingen modelnavne (spawn-navne), hashes eller handling-data er offentlige i vores kilder.
 
-## Vehicle systems in short
+## Køretøjssystemer kort fortalt
 
-- Phone app **WAiNK** scans a vehicle: model, condition and security (locks, alarms, tracking devices). See [Gameplay](../gameplay.md).
-- Some stolen vehicles can be sold or registered; a tracker can block this until the vehicle is handled. Details on the [Gameplay](../gameplay.md) page.
+- Telefonappen **WAiNK** scanner et køretøj: model, stand og sikkerhed (låse, alarmer, sporingsudstyr). Se [Gameplay](../gameplay.md).
+- Nogle stjålne køretøjer kan sælges eller registreres; en tracker kan blokere dette, til køretøjet er håndteret. Detaljer på siden [Gameplay](../gameplay.md).
 
-## More information
+## Mere information
 
-The [GTABase vehicles page](https://www.gtabase.com/fr/gta-6/vehicules/) has its own vehicle database. It is protected by the site, so we took nothing from it and only link to it.
-
-<small>Tekniske beskrivelser er på engelsk.</small>
+[GTABase-siden om køretøjer](https://www.gtabase.com/fr/gta-6/vehicules/) har sin egen køretøjsdatabase. Den er beskyttet af webstedet, så vi har ikke taget noget derfra og linker kun til den.

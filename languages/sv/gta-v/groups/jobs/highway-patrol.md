@@ -1,21 +1,21 @@
 ---
-title: "Highway patrol"
+title: "Vägpatrull"
 parent: "Offentliga tjänster"
 grand_parent: "Roleplay-yrken"
 nav_order: 14
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/highway-patrol.html"
-description: "The state highway patrol, for the freeways and long roads."
+description: "Delstatens vägpatrull, för motorvägarna och de långa vägarna."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Highway patrol
+# Vägpatrull
 
-The state highway patrol, for the freeways and long roads.
+Delstatens vägpatrull, för motorvägarna och de långa vägarna.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -47,14 +47,12 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Speed checks and pursuits
-- Accident response
-- Escorting large vehicles
+- Hastighetskontroller och jakter
+- Olycksinsatser
+- Eskort av stora fordon
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

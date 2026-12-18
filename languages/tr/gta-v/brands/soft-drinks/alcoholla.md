@@ -19,12 +19,12 @@ nav_url: "/tr/gta-v/brands/soft-drinks.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AlcoHolla-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Alcoholic energy drink company</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Alkollü enerji içeceği şirketi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Aktif</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>AlcoHolla-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,9 +36,7 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 ## Ürünler
 
-- Products
+- Ürünler
 
 
 <small>Kaynaklar: GTA Wiki ([Alcoholla](https://gta.fandom.com/wiki/Alcoholla)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

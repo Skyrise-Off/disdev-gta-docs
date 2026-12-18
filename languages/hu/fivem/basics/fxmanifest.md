@@ -15,23 +15,23 @@ generated: true
 
 | Mező | Jelentés |
 |---|---|
-| `fx_version` | Manifest version: `cerulean` (current; NUI in a secure context, NUI callbacks over `https://`), `bodacious`, `adamant`. |
-| `game` | `gta5` (FiveM), `rdr3` (RedM) or `common` (CitizenFX APIs only). |
-| `author / description / version` | Free metadata; any other key can be added the same way. |
-| `client_script(s)` | Files run on the client. The extension picks the runtime: `.lua`, `.js`, `.net.dll`. Globs work (`client/*.lua`). |
-| `server_script(s)` | Files run on the server. |
-| `shared_script(s)` | Files run on both sides (config, locales, `@ox_lib/init.lua`). |
-| `file(s)` | Files sent to clients without running them: NUI files, JSON, data files. |
-| `ui_page` | HTML page of the NUI (the file must also be in `files`). |
-| `dependency / dependencies` | Resources that must start first, and constraints: `/server:<build>`, `/onesync`, `/gameBuild:<build>`, `/native:<hash>`, `/policy:<name>`. |
-| `provide` | This resource replaces another one (for example `provide 'mysql-async'`). |
-| `data_file` | Game data file of a given type: `data_file 'HANDLING_FILE' 'data/handling.meta'`. |
-| `this_is_a_map` | Marks a map resource (`this_is_a_map 'yes'`). |
-| `loadscreen` | HTML loading screen; `loadscreen_manual_shutdown 'yes'` keeps it until the script closes it. |
-| `escrow_ignore` | Files left readable when the resource goes through Asset Escrow. |
-| `server_only` | Clients download nothing from this resource. |
-| `node_version` | Node.js version of server JS: `16` by default, `22` available. |
-| `lua54` | Deprecated: every Lua script now runs on Lua 5.4. |
+| `fx_version` | A manifest verziója: `cerulean` (jelenlegi; NUI biztonságos kontextusban, NUI callbackek `https://`-en keresztül), `bodacious`, `adamant`. |
+| `game` | `gta5` (FiveM), `rdr3` (RedM) vagy `common` (csak CitizenFX API-k). |
+| `author / description / version` | Szabad metaadatok; bármilyen más kulcs ugyanígy hozzáadható. |
+| `client_script(s)` | A kliensen futtatott fájlok. A kiterjesztés dönti el a futtatókörnyezetet: `.lua`, `.js`, `.net.dll`. A glob minták működnek (`client/*.lua`). |
+| `server_script(s)` | A szerveren futtatott fájlok. |
+| `shared_script(s)` | Mindkét oldalon futtatott fájlok (konfiguráció, locale-ok, `@ox_lib/init.lua`). |
+| `file(s)` | A klienseknek elküldött, de nem futtatott fájlok: NUI-fájlok, JSON, adatfájlok. |
+| `ui_page` | A NUI HTML-oldala (a fájlnak a `files` között is szerepelnie kell). |
+| `dependency / dependencies` | Resource-ok, amelyeknek előbb el kell indulniuk, valamint megkötések: `/server:<build>`, `/onesync`, `/gameBuild:<build>`, `/native:<hash>`, `/policy:<name>`. |
+| `provide` | Ez a resource egy másikat helyettesít (például `provide 'mysql-async'`). |
+| `data_file` | Adott típusú játékadat-fájl: `data_file 'HANDLING_FILE' 'data/handling.meta'`. |
+| `this_is_a_map` | Térkép-resource jelölése (`this_is_a_map 'yes'`). |
+| `loadscreen` | HTML betöltőképernyő; a `loadscreen_manual_shutdown 'yes'` addig megtartja, amíg a script be nem zárja. |
+| `escrow_ignore` | Olvasható marad az a fájl, amely az Asset Escrow-n megy keresztül. |
+| `server_only` | A kliensek semmit sem töltenek le ebből a resource-ból. |
+| `node_version` | A szerveroldali JS Node.js-verziója: alapértelmezés szerint `16`, a `22` is elérhető. |
+| `lua54` | Elavult: minden Lua script már Lua 5.4-en fut. |
 
 ## Példa
 
@@ -52,7 +52,5 @@ files { 'web/index.html', 'web/assets/*' }
 
 dependencies { 'ox_lib', 'oxmysql', '/onesync' }
 ```
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 <small>Források: [Cfx documentation](https://docs.fivem.net/docs/scripting-reference/resource-manifest/resource-manifest/). Megtekintve: 2026-12-13.</small>

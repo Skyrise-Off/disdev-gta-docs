@@ -39,7 +39,7 @@ permalink: "/fr/gta-v/groups/jobs/roleplay.html"
 description: "Ces métiers sont des idées de roleplay, pas quelque chose que le jeu montre : seuls les noms et grades viennent du code public des frameworks."
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -19,12 +19,12 @@ nav_url: "/pl/gta-v/companies/nightlife.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:VanillaUnicorn-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj</dt><dd><span class="vval">Strip club</span></dd></div>
+<div><dt>Rodzaj</dt><dd><span class="vval">Klub ze striptizem</span></dd></div>
 <div><dt>Gry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Założona</dt><dd><span class="vval">1984</span></dd></div>
 <div><dt>Symbol giełdowy</dt><dd><span class="vval"><code>LCN: UNI</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktywna</span></dd></div>
 <div><dt>Plik logo</dt><dd><span class="vval"><code>VanillaUnicorn-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Vanilla Unicorn](https://gta.fandom.com/wiki/Vanilla_Unicorn)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

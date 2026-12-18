@@ -4,7 +4,7 @@ parent: "Noțiuni de bază FiveM"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/ro/fivem/basics/nui.html"
-description: "NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game."
+description: "NUI este interfața HTML/JS a unei resurse, afișată ca o pagină pe tot ecranul, deasupra jocului."
 lang: "ro"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # NUI
 
-NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game.
+NUI este interfața HTML/JS a unei resurse, afișată ca o pagină pe tot ecranul, deasupra jocului.
 
-1. Declare the page with `ui_page` and list every file it loads in `files`. Files are served from `https://cfx-nui-<resource>/`.
-2. Lua to page: `SendNUIMessage(table)`; the page receives it in a `message` event.
-3. Page to Lua: a POST to `https://<resource>/<name>`, handled by `RegisterNUICallback`. Always answer the callback, or the request hangs.
-4. Give the mouse and keyboard with `SetNuiFocus(true, true)`, and give them back when the page closes.
+1. Declară pagina cu `ui_page` și listează în `files` fiecare fișier pe care îl încarcă. Fișierele sunt servite de la `https://cfx-nui-<resource>/`.
+2. Din Lua spre pagină: `SendNUIMessage(table)`; pagina îl primește într-un eveniment `message`.
+3. Din pagină spre Lua: un POST la `https://<resource>/<name>`, tratat de `RegisterNUICallback`. Răspunde mereu la callback, altfel cererea rămâne agățată.
+4. Dă mouse-ul și tastatura cu `SetNuiFocus(true, true)` și redă-le când pagina se închide.
 
-- With `nui_callback_strict_mode 'true'` (default on Enhanced), only the resource's own page may call its callbacks.
-- Debug the page at `http://localhost:13172/` or with `nui_devTools` in F8.
+- Cu `nui_callback_strict_mode 'true'` (implicit pe Enhanced), doar pagina proprie a resursei îi poate apela callback-urile.
+- Depanează pagina la `http://localhost:13172/` sau cu `nui_devTools` în F8.
 
 ## Exemplu
 
@@ -52,7 +52,5 @@ function close() {
   });
 }
 ```
-
-<small>Descrierile tehnice sunt în engleză.</small>
 
 <small>Surse: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/nui-development/). Consultat la 2026-12-13.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Client Jobs"
+title: "Kundeopgaver"
 parent: "Job i GTA Online"
 grand_parent: "Erhverv"
 nav_order: 10
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/client-jobs.html"
-description: "Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving…"
+description: "Paige Harris giver seks jobs gennem Terrorbytes touchskærm (opdateringen After Hours), for eksempel at stjæle guld under et bankrøveri eller hente datadrev.…"
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Client Jobs
+# Kundeopgaver
 
-Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving data drives. Four can be played alone, two need two players.
+Paige Harris giver seks jobs gennem Terrorbytes touchskærm (opdateringen After Hours), for eksempel at stjæle guld under et bankrøveri eller hente datadrev. Fire kan spilles alene, to kræver to spillere.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -33,5 +33,3 @@ Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hou
 - <a href="https://gta.fandom.com/wiki/Client_Jobs" target="_blank" rel="noopener">GTA Wiki: Client Jobs</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

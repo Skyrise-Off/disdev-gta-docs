@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del III</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Escapee**: Police Transporter taken and away in under 02:00.
-- **Not a Scratch**: The Police Transporter handed over without a scratch.
+- **Escapee**: Police Transporter taget og væk på under 02:00.
+- **Not a Scratch**: Police Transporter afleveret uden en ridse.
 
 
 <small>Kilder: GTA Wiki ([Stingers](https://gta.fandom.com/wiki/Stingers)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

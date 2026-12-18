@@ -19,7 +19,7 @@ nav_url: "/hu/gta-v/companies/food-industry.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:Biglogs-GTAO-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Cereal Manufacturer</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Gabonapehely-gyártó</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA San Andreas, GTA Vice City Stories, GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">Kellogg's</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">1908 (HD Universe)</span></dd></div>
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Biglogs Corp.](https://gta.fandom.com/wiki/Biglogs_Corp.)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 3
 permalink: "/tr/gta-vi/characters.html"
 icon: "users"
-description: "The people Rockstar presents on its official character pages. The summaries are in our own words. Last check: 14 December 2026."
+description: "Rockstar'ın resmî karakter sayfalarında tanıttığı kişiler. Özetler bize aittir. Son kontrol: 14 Aralık 2026."
 lang: "tr"
 generated: true
 ---
@@ -13,36 +13,34 @@ generated: true
 
 # Karakterler
 
-The people Rockstar presents on its [official character pages](https://www.rockstargames.com/VI/lucia). The summaries are in our own words. Last check: 14 December 2026.
+Rockstar'ın [resmî karakter sayfalarında](https://www.rockstargames.com/VI/lucia) tanıttığı kişiler. Özetler bize aittir. Son kontrol: 14 Aralık 2026.
 
-## Protagonists
-
-<div class="vgrid">
-<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/ff/Jason_portrait_HD.png/revision/latest/scale-to-width-down/480" alt="Jason Duval" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Jason Duval">Jason Duval</span><a class="vsub" href="https://gta.fandom.com/wiki/Jason_Duval"><span>GTA Wiki</span></a><p class="vdesc">Grew up around con artists and criminals, served in the Army, then returned to the Florida Keys to work for local drug runners. He wants an easier life, and meeting Lucia complicates it.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/9f/Lucia_bike_portrait.png/revision/latest/scale-to-width-down/480" alt="Lucia Caminos" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Lucia Caminos">Lucia Caminos</span><a class="vsub" href="https://gta.fandom.com/wiki/Lucia_Caminos"><span>GTA Wiki</span></a><p class="vdesc">Trained to fight from childhood, jailed in Leonida Penitentiary after fighting for her family. Out of prison, she wants a better life, and Jason may be a way to it.</p></div></div>
-</div>
-
-## Supporting characters
+## Kahramanlar
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/17/CalHampton-GTAVye.png/revision/latest/scale-to-width-down/480" alt="Cal Hampton" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Cal Hampton">Cal Hampton</span><a class="vsub" href="https://gta.fandom.com/wiki/Cal_Hampton"><span>GTA Wiki</span></a><p class="vdesc">Jason's friend, an associate of Brian. Prefers to stay home, monitoring Coast Guard communications.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/68/BrianHeder-GTAVye.png/revision/latest/scale-to-width-down/480" alt="Brian Heder" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Brian Heder">Brian Heder</span><a class="vsub" href="https://gta.fandom.com/wiki/Brian_Heder"><span>GTA Wiki</span></a><p class="vdesc">An older smuggler from the Keys who still runs operations from his boat yard with his wife, Lori. Jason lives rent-free with him in exchange for help with local shakedowns.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/a7/RaulBautista-GTAVye.png/revision/latest/scale-to-width-down/480" alt="Raul Bautista" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Raul Bautista">Raul Bautista</span><a class="vsub" href="https://gta.fandom.com/wiki/Raul_Bautista"><span>GTA Wiki</span></a><p class="vdesc">An experienced bank robber who recruits talent for high-risk jobs.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/16/BoobieIke-GTAVI-Portrait.png/revision/latest/scale-to-width-down/480" alt="Boobie Ike" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Boobie Ike">Boobie Ike</span><a class="vsub" href="https://gta.fandom.com/wiki/Boobie_Ike"><span>GTA Wiki</span></a><p class="vdesc">A Vice City figure who turned street earnings into legitimate businesses (real estate, a strip club, a recording studio). Co-runs Only Raw Records with Dre'Quan.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/e6/DreQuanPriest-GTAVI-Portrait.png/revision/latest/scale-to-width-down/480" alt="Dre'Quan Priest" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Dre'Quan Priest">Dre'Quan Priest</span><a class="vsub" href="https://gta.fandom.com/wiki/Dre'Quan_Priest"><span>GTA Wiki</span></a><p class="vdesc">An aspiring music executive, a former small-time dealer. Co-runs Only Raw Records.</p></div></div>
-<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/RealDimez-GTAVI-Portrait.png/revision/latest/scale-to-width-down/480" alt="Real Dimez" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Real Dimez">Real Dimez</span><a class="vsub" href="https://gta.fandom.com/wiki/Real_Dimez"><span>GTA Wiki</span></a><p class="vdesc">A rap duo (Bae-Luxe and Roxy), friends since high school, signed to Only Raw Records after an early hit.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/ff/Jason_portrait_HD.png/revision/latest/scale-to-width-down/480" alt="Jason Duval" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Jason Duval">Jason Duval</span><a class="vsub" href="https://gta.fandom.com/wiki/Jason_Duval"><span>GTA Wiki</span></a><p class="vdesc">Dolandırıcılar ve suçluların arasında büyüdü, Ordu'da görev yaptı, sonra yerel uyuşturucu kaçakçıları için çalışmak üzere Florida Keys'e döndü. Daha kolay bir hayat istiyor ve Lucia ile tanışmak bunu karmaşıklaştırıyor.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/9/9f/Lucia_bike_portrait.png/revision/latest/scale-to-width-down/480" alt="Lucia Caminos" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Lucia Caminos">Lucia Caminos</span><a class="vsub" href="https://gta.fandom.com/wiki/Lucia_Caminos"><span>GTA Wiki</span></a><p class="vdesc">Çocukluğundan beri dövüşmek için yetiştirildi, ailesi için kavga ettikten sonra Leonida Penitentiary'ye hapsedildi. Cezaevinden çıktıktan sonra daha iyi bir hayat istiyor ve Jason buna giden bir yol olabilir.</p></div></div>
 </div>
 
-## Other names listed by the GTA Wiki (not verified)
+## Yan karakterler
 
-The [GTA Wiki article](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) (read 14 December 2026) names more characters. We give names only, because the roles come from a community source and we did not check them with Rockstar: Tomás, Donnie Carter, Katerina Rosselli, Mattia Tauro, Aldo Méndez (named as a police captain), Vicki, Dunk Porter, Mia Caminos, Abe Gonzalez, Kordell Grant, Giorgio Gallo. The wiki also names a gang, the Kingfishers.
+<div class="vgrid">
+<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/17/CalHampton-GTAVye.png/revision/latest/scale-to-width-down/480" alt="Cal Hampton" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Cal Hampton">Cal Hampton</span><a class="vsub" href="https://gta.fandom.com/wiki/Cal_Hampton"><span>GTA Wiki</span></a><p class="vdesc">Jason'ın arkadaşı, Brian'ın ortağı. Evde kalmayı ve Sahil Güvenlik haberleşmesini izlemeyi tercih ediyor.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/6/68/BrianHeder-GTAVye.png/revision/latest/scale-to-width-down/480" alt="Brian Heder" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Brian Heder">Brian Heder</span><a class="vsub" href="https://gta.fandom.com/wiki/Brian_Heder"><span>GTA Wiki</span></a><p class="vdesc">Keys'ten yaşlı bir kaçakçı; operasyonlarını hâlâ eşi Lori ile birlikte tekne yarddan yürütüyor. Jason, yerel haraç işlerinde yardım karşılığında onunla kira ödemeden yaşıyor.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/a7/RaulBautista-GTAVye.png/revision/latest/scale-to-width-down/480" alt="Raul Bautista" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Raul Bautista">Raul Bautista</span><a class="vsub" href="https://gta.fandom.com/wiki/Raul_Bautista"><span>GTA Wiki</span></a><p class="vdesc">Yüksek riskli işler için yetenek toplayan deneyimli bir banka soyguncusu.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/1/16/BoobieIke-GTAVI-Portrait.png/revision/latest/scale-to-width-down/480" alt="Boobie Ike" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Boobie Ike">Boobie Ike</span><a class="vsub" href="https://gta.fandom.com/wiki/Boobie_Ike"><span>GTA Wiki</span></a><p class="vdesc">Sokaktaki kazancını meşru işlere (gayrimenkul, bir striptiz kulübü, bir kayıt stüdyosu) çeviren bir Vice City figürü. Only Raw Records'u Dre'Quan ile birlikte yönetiyor.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/e/e6/DreQuanPriest-GTAVI-Portrait.png/revision/latest/scale-to-width-down/480" alt="Dre'Quan Priest" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Dre'Quan Priest">Dre'Quan Priest</span><a class="vsub" href="https://gta.fandom.com/wiki/Dre'Quan_Priest"><span>GTA Wiki</span></a><p class="vdesc">Müzik yöneticisi olmayı hedefleyen, eski küçük çaplı bir satıcı. Only Raw Records'u birlikte yönetiyor.</p></div></div>
+<div class="vcard"><span class="vpic vpic--cover vpic--portrait"><img src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/RealDimez-GTAVI-Portrait.png/revision/latest/scale-to-width-down/480" alt="Real Dimez" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><span class="vname" title="Real Dimez">Real Dimez</span><a class="vsub" href="https://gta.fandom.com/wiki/Real_Dimez"><span>GTA Wiki</span></a><p class="vdesc">Lise yıllarından arkadaş olan (Bae-Luxe ve Roxy) bir rap ikilisi; erken bir hitten sonra Only Raw Records ile anlaştı.</p></div></div>
+</div>
 
-Characters shown in the cards above are also named there: Jason Duval, Lucia Caminos, Brian Heder, Cal Hampton, Raul Bautista, Boobie Ike and Dre'Quan Priest.
+## GTA Wiki'nin listelediği diğer adlar (doğrulanmadı)
 
-## Not available yet
+[GTA Wiki makalesi](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) (14 Aralık 2026'da okundu) daha fazla karakterin adını verir. Yalnızca adları veriyoruz, çünkü roller bir topluluk kaynağından geliyor ve Rockstar ile karşılaştırıp doğrulamadık: Tomás, Donnie Carter, Katerina Rosselli, Mattia Tauro, Aldo Méndez (polis kaptanı olarak anılır), Vicki, Dunk Porter, Mia Caminos, Abe Gonzalez, Kordell Grant, Giorgio Gallo. Wiki ayrıca Kingfishers adlı bir çeteyi de anar.
 
-GTA VI ped models (model names, hashes, ped types) are not public in our sources. This page will list them when game data is available.
+Yukarıdaki kartlarda gösterilen karakterler orada da anılır: Jason Duval, Lucia Caminos, Brian Heder, Cal Hampton, Raul Bautista, Boobie Ike ve Dre'Quan Priest.
 
-Pictures: official Rockstar portraits hosted by the [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI), linked and never copied.
+## Henüz mevcut değil
 
-<small>Teknik açıklamalar İngilizcedir.</small>
+GTA VI ped modelleri (model adları, hash'ler, ped türleri) kaynaklarımızda herkese açık değildir. Oyun verisi erişilebilir olduğunda bu sayfa onları listeleyecektir.
+
+Resimler: [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) tarafından barındırılan resmî Rockstar portreleri; bağlantı olarak verilir, asla kopyalanmaz.

@@ -4,7 +4,7 @@ parent: "Ramverk"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/sv/fivem/frameworks/ox-core.html"
-description: "A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs…"
+description: "Ett ramverk från Overextended (ox_lib, ox_inventory), skrivet i TypeScript och utformat kring OneSync, state bags och entiteter på serversidan. Jobb och…"
 lang: "sv"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ox_core
 
-A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs are "groups"; money lives in bank accounts that characters and groups own.
+Ett ramverk från Overextended (ox_lib, ox_inventory), skrivet i TypeScript och utformat kring OneSync, state bags och entiteter på serversidan. Jobb och gäng är ”grupper”; pengar finns på bankkonton som karaktärer och grupper äger.
 
 <dl class="dd-facts">
 <div><dt>Licens</dt><dd><span class="vval">LGPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and de
 
 ## Installation
 
-Download a release (or build it with `bun i` and `bun run build`), or use the Overextended txAdmin recipe. Start `oxmysql`, `ox_lib`, `ox_core`, then `ox_target` and `ox_inventory`. Settings are convars (`ox:characterSlots`, `ox:spawnLocation`…).
+Ladda ner en release (eller bygg den med `bun i` och `bun run build`), eller använd Overextendeds txAdmin-recept. Starta `oxmysql`, `ox_lib`, `ox_core`, sedan `ox_target` och `ox_inventory`. Inställningarna är convars (`ox:characterSlots`, `ox:spawnLocation`…).
 
 ```cfg
 ensure oxmysql
@@ -52,8 +52,8 @@ ensure ox_inventory
 | Server-callback | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Kopierat" aria-label="Kopiera lib.callback.register('res:name', function(source, ...) return true end)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Anropa från klienten | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Kopierat" aria-label="Kopiera lib.callback.await('res:name', false, ...)" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Spelardata (klient) | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code><button type="button" class="vcopy" data-copy="-- client OxPlayer: userId, charId, stateId, get(), getGroup()" data-done="Kopierat" aria-label="Kopiera -- client OxPlayer: userId, charId, stateId, get(), getGroup()" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Pengakonton | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
-| Databastabeller | `users`, `characters`, `ox_groups`, `accounts`… (created by ox_core on start) |
+| Pengakonton | Bankkonton (OxAccount) som ägs av en karaktär eller en grupp; kontanter är ox_inventory-föremålet `money` |
+| Databastabeller | `users`, `characters`, `ox_groups`, `accounts`… (skapas av ox_core vid start) |
 
 ## Events
 
@@ -70,8 +70,6 @@ ensure ox_inventory
 ## Anteckningar
 
 - State bags: `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
-- JavaScript and TypeScript resources use the npm package `@overextended/ox_core`.
-
-<small>Tekniska beskrivningar är på engelska.</small>
+- JavaScript- och TypeScript-resources använder npm-paketet `@overextended/ox_core`.
 
 <small>Versioner: senaste release eller manifestversion, sedd 2026-12-13. Källor: <a href="https://coxdocs.dev/ox_core" rel="noopener">Dokumentation</a>, <a href="https://github.com/overextended/ox_core" rel="noopener">GitHub</a>.</small>

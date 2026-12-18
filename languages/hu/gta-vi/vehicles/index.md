@@ -26,7 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/hu/gta-vi/vehicles/"
 icon: "car"
-description: "The vehicles known for GTA VI, from the GTA Wiki article Vehicles in GTA VI (read on 14 December 2026), and the vehicle brands the wiki lists for the game.…"
+description: "A GTA VI-ból ismert járművek a GTA Wiki Vehicles in GTA VI cikkéből (2026. december 14-én olvasva), valamint a járműmárkák, amelyeket a wiki a játékhoz…"
 lang: "hu"
 generated: true
 ---
@@ -35,26 +35,24 @@ generated: true
 
 # Járművek és márkák
 
-The vehicles known for GTA VI, from the GTA Wiki article [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) (read on 14 December 2026), and the vehicle brands the wiki lists for the game. Rockstar has not published a vehicle list, so every name here is a community-wiki fact: **not verified** against Rockstar. The wiki can change after our reading. The wiki text is licensed CC BY-SA; we list names only and write the rest in our own words.
+A GTA VI-ból ismert járművek a GTA Wiki [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) cikkéből (2026. december 14-én olvasva), valamint a járműmárkák, amelyeket a wiki a játékhoz felsorol. A Rockstar nem tett közzé járműlistát, ezért itt minden név közösségi wiki-tény: a Rockstarral **nem ellenőrzött**. A wiki a mi olvasásunk után változhat. A wiki szövege CC BY-SA licencű; csak neveket sorolunk fel, a többit a saját szavainkkal írjuk.
 
 {% include cards.html items=page.cards %}
 
-## How to read the catalogue
+## Hogyan olvasd a katalógust
 
-- **Class**: the class used by the wiki, which follows the vehicle database of the game.
-- **New in GTA VI**: the badge shows when the wiki marks the vehicle as new in this game.
-- **'NN in a name** (for example '85): a model year the wiki uses to tell apart generations that share a name.
-- **Brand**: the first words of the name, shown when they are a known vehicle brand. Many names have no brand in the wiki. We did not check any of this in game.
-- **Pictures**: the picture of each vehicle in the wiki article, linked from the GTA Wiki and never copied. When the wiki has no picture yet, the card shows the icon of the class.
-- No model names (spawn names), hashes or handling data are public in our sources.
+- **Osztály**: a wiki által használt osztály, amely a játék járműadatbázisát követi.
+- **New in GTA VI**: a jelvény akkor jelenik meg, ha a wiki a járművet ebben a játékban újként jelöli.
+- **'NN egy névben** (például '85): a wiki által használt modellév, amely az azonos nevet viselő generációkat különbözteti meg.
+- **Márka**: a név első szavai, ha ismert járműmárkáról van szó. Sok névhez nincs márka a wikiben. Ezek egyikét sem ellenőriztük a játékban.
+- **Képek**: az egyes járművek képe a wikicikkből, a GTA Wikiről hivatkozva, soha nem másolva. Ha a wikiben még nincs kép, a kártya az osztály ikonját mutatja.
+- Modellnevek (spawn nevek), hashek vagy kormányozhatósági adatok forrásainkban nem nyilvánosak.
 
-## Vehicle systems in short
+## A járműrendszerek röviden
 
-- Phone app **WAiNK** scans a vehicle: model, condition and security (locks, alarms, tracking devices). See [Gameplay](../gameplay.md).
-- Some stolen vehicles can be sold or registered; a tracker can block this until the vehicle is handled. Details on the [Gameplay](../gameplay.md) page.
+- A **WAiNK** telefonalkalmazás beolvassa a járművet: modell, állapot és biztonság (zárak, riasztók, nyomkövető eszközök). Lásd: [Játékmenet](../gameplay.md).
+- Néhány ellopott jármű eladható vagy regisztrálható; egy nyomkövető blokkolhatja ezt, amíg a járművet el nem intézik. Részletek a [Játékmenet](../gameplay.md) oldalon.
 
-## More information
+## További információ
 
-The [GTABase vehicles page](https://www.gtabase.com/fr/gta-6/vehicules/) has its own vehicle database. It is protected by the site, so we took nothing from it and only link to it.
-
-<small>A műszaki leírások angol nyelvűek.</small>
+A [GTABase járműoldala](https://www.gtabase.com/fr/gta-6/vehicules/) saját járműadatbázissal rendelkezik. Az oldal védi, ezért semmit sem vettünk át belőle, csak hivatkozunk rá.

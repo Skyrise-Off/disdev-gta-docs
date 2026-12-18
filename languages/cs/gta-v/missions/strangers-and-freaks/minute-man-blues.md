@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **What Goes Around...**: Stun Joe and Josef before killing them.
-- **No Migration**: Joe and Josef killed before they leave the farm.
+- **What Goes Around...**: Omráči Joea a Josefa, než je zabiješ.
+- **No Migration**: Joe a Josef zabiti dřív, než opustí farmu.
 
 
 <small>Zdroje: GTA Wiki ([Minute Man Blues](https://gta.fandom.com/wiki/Minute_Man_Blues)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

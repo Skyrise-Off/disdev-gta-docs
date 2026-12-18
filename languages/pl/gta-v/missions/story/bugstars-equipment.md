@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część I</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Darnell Bros.</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 ## Cele złotego medalu
 
-- **Sneaky Pest**: Take the Bugstars van unseen.
+- **Sneaky Pest**: Zabierz furgonetkę Bugstars niezauważony.
 
 
 <small>Źródła: GTA Wiki ([Bugstars Equipment](https://gta.fandom.com/wiki/Bugstars_Equipment)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

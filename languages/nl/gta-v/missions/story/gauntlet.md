@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel III</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Pillbox Hill, Rockford Hills, Mission Row</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Mapped**: Bring the Gauntlet shown in the email.
-- **Not a Scratch**: The Gauntlet handed over without a scratch.
-- **Pimped Out**: $17,000 spent on Gauntlet upgrades.
+- **Mapped**: Breng de Gauntlet uit de e-mail.
+- **Not a Scratch**: De Gauntlet zonder kras afgeleverd.
+- **Pimped Out**: $17.000 uitgegeven aan upgrades voor de Gauntlet.
 
 
 <small>Bronnen: GTA Wiki ([Gauntlet (mission)](https://gta.fandom.com/wiki/Gauntlet_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

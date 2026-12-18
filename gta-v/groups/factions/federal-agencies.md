@@ -7,7 +7,7 @@ has_toc: false
 description: "Sources: GTA Wiki, gta-v-data-dumps. Consulted on 2026-12-17."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

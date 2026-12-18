@@ -39,8 +39,6 @@ Wiki neuvádí žádný cíl zlaté medaile.
 
 ## Odemčený obsah
 
-- Access to GTA Online
+- Přístup do GTA Online
 
 <small>Zdroje: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Farm and vineyard worker"
+title: "Landbrugs- og vinmarksarbejder"
 parent: "Landbrug og hverdag"
 grand_parent: "Roleplay-job"
 nav_order: 26
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/vineyard.html"
-description: "Picking grapes on a farm and turning them into wine."
+description: "At plukke druer på en gård og forvandle dem til vin."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Farm and vineyard worker
+# Landbrugs- og vinmarksarbejder
 
-Picking grapes on a farm and turning them into wine.
+At plukke druer på en gård og forvandle dem til vin.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -49,14 +49,12 @@ Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og gra
 
 ## Idéer til aktiviteter
 
-- Harvest rounds
-- Processing
-- Selling the wine
+- Høstruter
+- Forarbejdning
+- Salg af vinen
 
 ## Kilder
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs og aktiviteter vist af spillet; frameworks = standardjobs og -bander læst i den offentlige kode (commit og dato angivet); ideas = DisDevs ideer til roleplay-jobs, ikke fakta fra spillet.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

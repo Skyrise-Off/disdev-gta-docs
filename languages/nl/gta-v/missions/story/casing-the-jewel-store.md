@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel I</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Darnell Bros., La Mesa, East Los Santos, Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Mission Time**: Under 08:00 in total.
-- **Picture Perfect**: One photo showing the three security features.
+- **Mission Time**: In totaal onder 08:00.
+- **Picture Perfect**: Eén foto waarop de drie beveiligingsmaatregelen te zien zijn.
 
 
 <small>Bronnen: GTA Wiki ([Casing the Jewel Store](https://gta.fandom.com/wiki/Casing_the_Jewel_Store)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -16,10 +16,10 @@ generated: true
 
 | Zbraň | Kde ji získat | Spolehlivost |
 |---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Výrobce: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Jeden zdroj |
+| **Hawk &amp; Little Mediator**<br><small>Výrobce: Hawk &amp; Little</small> | Ammu-Nation <small>(sleva v Gear Up)</small> | Jeden zdroj |
 | **Wortham W-14**<br><small>Výrobce: Wortham</small> | Ammu-Nation | Jeden zdroj |
-| **Hillinger M306**<br><small>Výrobce: Hillinger</small> | Jen rozšířená Ammu-Nation <small>or HUNT (after unlock)</small> | Jeden zdroj |
-| **Hillinger M306 TMR**<br><small>Výrobce: Hillinger</small> | Odměna za aktivitu nebo úkol <small>(gold medals at the shooting range)</small> | Jeden zdroj |
+| **Hillinger M306**<br><small>Výrobce: Hillinger</small> | Jen rozšířená Ammu-Nation <small>nebo HUNT (po odemknutí)</small> | Jeden zdroj |
+| **Hillinger M306 TMR**<br><small>Výrobce: Hillinger</small> | Odměna za aktivitu nebo úkol <small>(zlaté medaile na střelnici)</small> | Jeden zdroj |
 
 ## Zdroje
 
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

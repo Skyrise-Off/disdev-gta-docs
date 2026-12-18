@@ -39,5 +39,3 @@ A wiki nem sorol fel aranyérem-célt.
 
 
 <small>Források: GTA Wiki ([What Lies Beneath](https://gta.fandom.com/wiki/What_Lies_Beneath)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -16,10 +16,10 @@ generated: true
 
 | Waffe | Bezugsquelle | Zuverlässigkeit |
 |---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Hersteller: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Eine Quelle |
+| **Hawk &amp; Little Mediator**<br><small>Hersteller: Hawk &amp; Little</small> | Ammu-Nation <small>(Rabatt bei Gear Up)</small> | Eine Quelle |
 | **Wortham W-14**<br><small>Hersteller: Wortham</small> | Ammu-Nation | Eine Quelle |
-| **Hillinger M306**<br><small>Hersteller: Hillinger</small> | Nur erweiterte Ammu-Nation <small>or HUNT (after unlock)</small> | Eine Quelle |
-| **Hillinger M306 TMR**<br><small>Hersteller: Hillinger</small> | Belohnung einer Aktivität oder Questreihe <small>(gold medals at the shooting range)</small> | Eine Quelle |
+| **Hillinger M306**<br><small>Hersteller: Hillinger</small> | Nur erweiterte Ammu-Nation <small>oder HUNT (nach Freischaltung)</small> | Eine Quelle |
+| **Hillinger M306 TMR**<br><small>Hersteller: Hillinger</small> | Belohnung einer Aktivität oder Questreihe <small>(Goldmedaillen auf dem Schießstand)</small> | Eine Quelle |
 
 ## Quellen
 
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

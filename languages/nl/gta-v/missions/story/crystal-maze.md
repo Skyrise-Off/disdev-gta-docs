@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Blaine County, Part I</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Blaine County, deel I</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Tao Cheng</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Yellow Jack Inn, Sandy Shores, O'Neil Ranch, Grapeseed</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Headshots**: 10 headshot kills.
-- **Unmarked**: Lose little health and armour.
-- **2 Birds 1 Stone**: Two kills with a single bullet.
-- **Accuracy**: Shooting accuracy: 80% or better.
+- **Headshots**: 10 kills met een headshot.
+- **Unmarked**: Verlies weinig gezondheid en kogelvrij vest.
+- **2 Birds 1 Stone**: Twee kills met één kogel.
+- **Accuracy**: Schietnauwkeurigheid: 80% of beter.
 
 
 <small>Bronnen: GTA Wiki ([Crystal Maze](https://gta.fandom.com/wiki/Crystal_Maze)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

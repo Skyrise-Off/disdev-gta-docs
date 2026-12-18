@@ -35,11 +35,9 @@ nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **2 for 1**: Two coyotes killed with one bullet.
-- **Pop! Pop!**: The 3 tyres shot with 75% accuracy or better.
-- **Bad Signal**: The 3 satellite dishes shot with no miss.
+- **2 for 1**: Due coyote uccisi con un solo proiettile.
+- **Pop! Pop!**: I 3 pneumatici colpiti con precisione del 75% o più.
+- **Bad Signal**: Le 3 parabole colpite senza sbagliare un colpo.
 
 
 <small>Fonti: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

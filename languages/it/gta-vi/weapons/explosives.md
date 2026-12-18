@@ -16,9 +16,9 @@ generated: true
 
 | Arma | Dove ottenerla | Affidabilità |
 |---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Una sola fonte |
+| **Flash Grenade** | Ammu-Nation <small>(scorta di esplosivi, non confermata)</small> | Una sola fonte |
 | **Frag Grenade** | Ammu-Nation | Una sola fonte |
-| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Una sola fonte |
+| **Molotov** | Ammu-Nation <small>(scorta di esplosivi, non confermata)</small> | Una sola fonte |
 | **Sticky Bomb** | Ammu-Nation | Una sola fonte |
 
 ## Fonti
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

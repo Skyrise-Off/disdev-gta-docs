@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Fist Fury**: Beat Willie without taking a hit.
-- **Entourage**: Speak with the entourage.
+- **Fist Fury**: Willie'yi hiç vurulmadan yen.
+- **Entourage**: Maiyetle konuş.
 
 
 <small>Kaynaklar: GTA Wiki ([Vinewood Souvenirs - Willie](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Willie)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

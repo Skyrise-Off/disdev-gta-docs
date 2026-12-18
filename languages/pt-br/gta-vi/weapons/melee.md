@@ -16,11 +16,11 @@ generated: true
 
 | Arma | Onde obter | Confiabilidade |
 |---|---|---|
-| **Baseball Bat** | Encontrada no mundo <small>(beachfront deck, Key Lento)</small> | Uma só fonte |
+| **Baseball Bat** | Encontrada no mundo <small>(deque de frente para a praia, Key Lento)</small> | Uma só fonte |
 | **Brass Knuckles** | Ammu-Nation | Uma só fonte |
-| **Hammer** | Encontrada no mundo <small>(tool storage areas)</small> | Uma só fonte |
-| **Golf Club** | Encontrada no mundo <small>(under a porch, Key Lento)</small> | Uma só fonte |
-| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | Uma só fonte |
+| **Hammer** | Encontrada no mundo <small>(depósitos de ferramentas)</small> | Uma só fonte |
+| **Golf Club** | Encontrada no mundo <small>(sob uma varanda, Key Lento)</small> | Uma só fonte |
+| **Knife** | Ammu-Nation <small>(os tipos variam) ou exploração</small> | Uma só fonte |
 | **Heavy-Duty Blade** | Não informado pela fonte | Uma só fonte |
 | **Wrench** | Encontrada no mundo <small>(Key Lento)</small> | Uma só fonte |
 | **Pool Cue** | Não informado pela fonte | Uma só fonte |
@@ -32,5 +32,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

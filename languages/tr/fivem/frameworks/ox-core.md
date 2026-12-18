@@ -4,7 +4,7 @@ parent: "Framework’ler"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/tr/fivem/frameworks/ox-core.html"
-description: "A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs…"
+description: "Overextended'ın (ox_lib, ox_inventory) TypeScript ile yazılmış, OneSync, state bag'ler ve server taraflı entity'ler etrafında tasarlanmış framework'ü.…"
 lang: "tr"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ox_core
 
-A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs are "groups"; money lives in bank accounts that characters and groups own.
+Overextended'ın (ox_lib, ox_inventory) TypeScript ile yazılmış, OneSync, state bag'ler ve server taraflı entity'ler etrafında tasarlanmış framework'ü. Meslekler ve çeteler "grup"tur; para, karakterlerin ve grupların sahip olduğu banka hesaplarında tutulur.
 
 <dl class="dd-facts">
 <div><dt>Lisans</dt><dd><span class="vval">LGPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and de
 
 ## Kurulum
 
-Download a release (or build it with `bun i` and `bun run build`), or use the Overextended txAdmin recipe. Start `oxmysql`, `ox_lib`, `ox_core`, then `ox_target` and `ox_inventory`. Settings are convars (`ox:characterSlots`, `ox:spawnLocation`…).
+Bir sürüm indir (veya `bun i` ve `bun run build` ile derle) ya da Overextended txAdmin recipe'sini kullan. Sırasıyla `oxmysql`, `ox_lib`, `ox_core`, ardından `ox_target` ve `ox_inventory` başlat. Ayarlar convar'dır (`ox:characterSlots`, `ox:spawnLocation`…).
 
 ```cfg
 ensure oxmysql
@@ -52,8 +52,8 @@ ensure ox_inventory
 | Sunucu callback’i | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Kopyalandı" aria-label="Kopyala lib.callback.register('res:name', function(source, ...) return true end)" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | İstemciden çağır | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Kopyalandı" aria-label="Kopyala lib.callback.await('res:name', false, ...)" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Oyuncu verisi (istemci) | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code><button type="button" class="vcopy" data-copy="-- client OxPlayer: userId, charId, stateId, get(), getGroup()" data-done="Kopyalandı" aria-label="Kopyala -- client OxPlayer: userId, charId, stateId, get(), getGroup()" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Para hesapları | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
-| Veritabanı tabloları | `users`, `characters`, `ox_groups`, `accounts`… (created by ox_core on start) |
+| Para hesapları | Bir karakterin veya grubun sahip olduğu banka hesapları (OxAccount); nakit, ox_inventory'nin `money` eşyasıdır |
+| Veritabanı tabloları | `users`, `characters`, `ox_groups`, `accounts`… (ox_core tarafından başlangıçta oluşturulur) |
 
 ## Event’ler
 
@@ -69,9 +69,7 @@ ensure ox_inventory
 
 ## Notlar
 
-- State bags: `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
-- JavaScript and TypeScript resources use the npm package `@overextended/ox_core`.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+- State bag'ler: `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
+- JavaScript ve TypeScript resource'ları npm paketi `@overextended/ox_core`'u kullanır.
 
 <small>Sürümler: 2026-12-13 tarihinde görülen son yayın veya manifest sürümü. Kaynaklar: <a href="https://coxdocs.dev/ox_core" rel="noopener">Belgeler</a>, <a href="https://github.com/overextended/ox_core" rel="noopener">GitHub</a>.</small>

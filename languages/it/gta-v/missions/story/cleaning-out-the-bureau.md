@@ -21,7 +21,7 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gioco</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte III</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Darnell Bros., La Mesa</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Eagle Eye**: Every licence plate checked.
-- **He Missed a Spot**: Tail the janitor unseen.
-- **Time**: Under 09:00 in total.
+- **Eagle Eye**: Ogni targa controllata.
+- **He Missed a Spot**: Pedina il custode senza farti vedere.
+- **Time**: Meno di 09:00 in totale.
 
 
 <small>Fonti: GTA Wiki ([Cleaning out the Bureau](https://gta.fandom.com/wiki/Cleaning_out_the_Bureau)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

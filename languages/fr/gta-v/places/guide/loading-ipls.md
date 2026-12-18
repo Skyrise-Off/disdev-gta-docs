@@ -4,7 +4,7 @@ parent: "Guide du développeur"
 grand_parent: "Lieux"
 nav_order: 2
 permalink: "/fr/gta-v/places/guide/loading-ipls.html"
-description: "An IPL is loaded by name, from the client, with three natives. The hard part is not the calls: it is knowing which IPLs go together, which ones you must…"
+description: "Un IPL se charge par son nom, côté client, avec trois natives. Le plus difficile n'est pas dans les appels : c'est de savoir quels IPL vont ensemble,…"
 lang: "fr"
 generated: true
 ---
@@ -13,17 +13,17 @@ generated: true
 
 # Charger et retirer des IPL
 
-An IPL is loaded by name, from the client, with three natives. The hard part is not the calls: it is knowing which IPLs go together, which ones you must remove, and how to keep several scripts from undoing each other. This page covers the natives, ordering, the "remove" IPLs that stop old buildings from showing through, and what the game's own scripts tell us.
+Un IPL se charge par son nom, côté client, avec trois natives. Le plus difficile n'est pas dans les appels : c'est de savoir quels IPL vont ensemble, lesquels il faut retirer, et comment éviter que plusieurs scripts s'annulent mutuellement. Cette page couvre les natives, l'ordre, les IPL de « retrait » qui empêchent les anciens bâtiments d'apparaître en transparence, et ce que nous apprennent les scripts du jeu.
 
-## The three natives
+## Les trois natives
 
-| Native | Signature | Side | File |
+| Native | Signature | Côté | Fichier |
 |---|---|---|---|
 | `RequestIpl` | `RequestIpl(iplName)` | client | [`RequestIpl`](https://docs.fivem.net/natives/?_0x41B4893843BBDB74) |
 | `RemoveIpl` | `RemoveIpl(iplName)` | client | [`RemoveIpl`](https://docs.fivem.net/natives/?_0xEE6C5AD3ECE0A82D) |
 | `IsIplActive` | `IsIplActive(iplName) -> boolean` | client | [`IsIplActive`](https://docs.fivem.net/natives/?_0x88A741E44A2B3495) |
 
-The side (client only) comes from the DisDev IPL research table of natives, checked against the native database (DisDev IPL design notes, §5; the native database). The pages in `natives-gta` give only the names and one example, so the behaviour below is what running loaders do.
+Le côté (client uniquement) vient du tableau des natives de la recherche DisDev IPL, vérifié dans la base de données des natives (notes de conception de DisDev IPL, §5 ; la base de données des natives). Les pages de `natives-gta` ne donnent que les noms et un exemple : le comportement décrit ci-dessous est donc celui des chargeurs en fonctionnement.
 
 ```lua
 -- client
@@ -33,27 +33,27 @@ if IsIplActive('ex_dt1_02_office_02b') then
 end
 ```
 
-The IPL name above is the "rich" style of the Arcadius office in DisDev IPL's `data/mpexecutive.json`.
+Le nom d'IPL ci-dessus est le style « riche » du bureau Arcadius dans `data/mpexecutive.json` de DisDev IPL.
 
-Things the natives do **not** do for you:
+Ce que les natives ne font **pas** :
 
-- The IPL list is not in the docs: you get names from data dumps. DisDev IPL ships 895 addressable IPL names (DisDev IPL design notes, §7.6) in its catalogue.
-- The IPL only exists if the player's game has the DLC. On an older build the request does nothing useful, so gate it by build (page 1).
-- Both loaders we read call `RequestIpl` for every needed IPL when the client starts, and let the game stream it by distance. DisDev IPL's comment: "requested for every enabled interior at start and after each change (the game streams them by distance)" (`client/apply.lua`).
+- La liste des IPL ne figure pas dans la documentation : les noms viennent d'exports de données. DisDev IPL fournit 895 noms d'IPL adressables (notes de conception de DisDev IPL, §7.6) dans son catalogue.
+- L'IPL n'existe que si le jeu du joueur a le DLC. Sur une version plus ancienne, la demande ne fait rien d'utile : il faut donc la conditionner à la version (page 1).
+- Les deux chargeurs que nous avons lus appellent `RequestIpl` pour chaque IPL nécessaire au démarrage du client, puis laissent le jeu les charger selon la distance. Le commentaire de DisDev IPL : « requested for every enabled interior at start and after each change (the game streams them by distance) » (`client/apply.lua`).
 
-## Ordering and dependencies
+## Ordre et dépendances
 
-The natives take one name at a time and have no ordering guarantee between interior placement and facade. What the code we read does:
+Les natives prennent un nom à la fois et n'offrent aucune garantie d'ordre entre le placement de l'intérieur et la façade. Ce que fait le code que nous avons lu :
 
-1. **Request every IPL of the wanted state in one pass** (a table of names), then let the game stream. No `Wait` between calls was needed by either loader.
-2. **Request a state, then touch the interior.** Entity sets and tints can only be set on an interior that exists and is ready. Check `IsInteriorReady(interior)` before applying them (page 3).
-3. **Remove first, then request the replacement** when two states exclude each other (see below), so the old placement is never visible with the new one.
+1. **Demander tous les IPL de l'état voulu en une seule passe** (une table de noms), puis laisser le jeu les charger. Aucun `Wait` entre les appels n'a été nécessaire dans l'un ou l'autre chargeur.
+2. **Demander un état, puis toucher à l'intérieur.** Les entity sets et les teintes ne peuvent être définis que sur un intérieur qui existe et qui est prêt. Vérifier `IsInteriorReady(interior)` avant de les appliquer (page 3).
+3. **Retirer d'abord, puis demander le remplaçant** quand deux états s'excluent (voir plus bas), pour que l'ancien placement ne soit jamais visible avec le nouveau.
 
-> **Not verified yet:** no source we have says whether `RequestIpl` followed immediately by an interior native in the same frame can fail. Both loaders avoid it by waiting for `IsInteriorReady`. Do the same.
+> **Pas encore vérifié :** aucune de nos sources ne dit si un `RequestIpl` suivi immédiatement d'une native d'intérieur dans la même frame peut échouer. Les deux chargeurs l'évitent en attendant `IsInteriorReady`. Faire de même.
 
-### Statelessness: track what you loaded
+### Sans état : suivre ce qui a été chargé
 
-`IsIplActive` is cheap, and the common helper is:
+`IsIplActive` est peu coûteuse, et l'utilitaire courant est :
 
 ```lua
 local function enableIpl(name, on)
@@ -65,62 +65,60 @@ local function enableIpl(name, on)
 end
 ```
 
-This is the helper of the loader used by most servers (`lib/common.lua`, function `EnableIpl`). DisDev IPL keeps its own table of what it requested and calls `RemoveIpl` only for names it requested, plus the explicit "remove" lists described next. Reason: if two resources share the world, "remove everything that looks like mine" breaks the other one.
+C'est l'utilitaire du chargeur utilisé par la plupart des serveurs (`lib/common.lua`, fonction `EnableIpl`). DisDev IPL garde sa propre table de ce qu'il a demandé et n'appelle `RemoveIpl` que pour les noms qu'il a demandés, plus les listes de « retrait » explicites décrites ci-après. Raison : si deux ressources se partagent le monde, « retirer tout ce qui ressemble à ce qui m'appartient » casse l'autre.
 
-> **Not verified yet:** whether repeated `RequestIpl` calls for an already loaded IPL are harmless is not documented. Avoid them.
+> **Pas encore vérifié :** on ne sait pas si des appels répétés à `RequestIpl` pour un IPL déjà chargé sont sans effet, ce n'est pas documenté. Les éviter.
 
-## Remove IPLs: old buildings, duplicates and holes
+## Les IPL de retrait : anciens bâtiments, doublons et trous
 
-Some map updates replace a building. The new state is one IPL and the old state is other IPLs that must be **removed**, or you get overlapping geometry (duplicates), flickering, or the old interior visible through the new one.
+Certaines mises à jour de la carte remplacent un bâtiment. Le nouvel état est un IPL et l'ancien état correspond à d'autres IPL qu'il faut **retirer**, sinon on obtient des géométries qui se chevauchent (doublons), du scintillement, ou l'ancien intérieur visible à travers le nouveau.
 
-A verified example from the DisDev catalogue (`data/basegame.json`, entry `world.fix.fibfountain`):
+Un exemple vérifié tiré du catalogue DisDev (`data/basegame.json`, entrée `world.fix.fibfountain`) :
 
 ```json
 "ipls": { "base": ["dt1_05_hc_remove"], "remove": ["dt1_05_hc_end", "dt1_05_hc_req"] }
 ```
 
-Meaning: request the "remove" placement and take away the two construction-site IPLs. A larger one (`data/mp2025_02.json`, entry `mansions.villa.vinewood`) requests the new villa and its LODs, and removes the original mansion, original props, original railings, shutters and original roads:
+Signification : demander le placement « remove » et enlever les deux IPL du chantier. Un cas plus grand (`data/mp2025_02.json`, entrée `mansions.villa.vinewood`) demande la nouvelle villa et ses LOD, et retire le manoir d'origine, les props d'origine, les balustrades d'origine, les volets et les routes d'origine :
 
 ```
 remove: apa_ch2_04_mansion_original, apa_ch2_04_props_original, apa_ch2_04_mansion_railings_m,
         apa_ch2_04_mansion_shutters, hei_ch1_roads_original
 ```
 
-The rules DisDev IPL applies (`client/apply.lua`, `Apply.iplPlan` and `Apply.syncIpls`):
+Les règles qu'applique DisDev IPL (`client/apply.lua`, `Apply.iplPlan` et `Apply.syncIpls`) :
 
-- an IPL wanted by any active state is never removed by another (wanted wins);
-- an IPL listed in `remove` is removed only while its interior is active, and **requested back** when the interior is switched off;
-- IPLs of the other exclusive states of the same place are removed if loaded (`exclusiveWith`), so a place never has two states at once.
+- un IPL voulu par un état actif n'est jamais retiré par un autre (le « voulu » l'emporte) ;
+- un IPL listé dans `remove` n'est retiré que tant que son intérieur est actif, et **redemandé** quand l'intérieur est désactivé ;
+- les IPL des autres états exclusifs du même lieu sont retirés s'ils sont chargés (`exclusiveWith`), pour qu'un lieu n'ait jamais deux états à la fois.
 
-### The "generic" IPL swap (LOD holes)
+### L'échange d'IPL « generic » (trous de LOD)
 
-Some villas have a "generic" IPL that must be removed while the player is close, otherwise LODs break. A loader removes it when the player is within 200 m and requests it back beyond that. This is a hand-written rule (`client/specials.lua`, tag `mansionGenericSwap`; the other loader has the same rule in `lib/observers/mansionCullHandler.lua`, polling every 1000 ms). It is checked only on a slow tick, not every frame.
+Certaines villas ont un IPL « generic » qu'il faut retirer quand le joueur est proche, sinon les LOD se cassent. Un chargeur le retire quand le joueur est à moins de 200 m et le redemande au-delà. C'est une règle écrite à la main (`client/specials.lua`, tag `mansionGenericSwap` ; l'autre chargeur a la même règle dans `lib/observers/mansionCullHandler.lua`, avec une interrogation toutes les 1000 ms). Elle n'est vérifiée que sur un tick lent, pas à chaque frame.
 
-## What the game's own scripts do
+## Ce que font les scripts du jeu
 
-We read decompiled game scripts only for facts (no code is copied). Verified facts relevant to loading:
+Nous avons lu des scripts décompilés du jeu uniquement pour les faits (aucun code n'est copié). Faits vérifiés qui concernent le chargement :
 
-- The game scripts that run interiors (for example `am_mp_biker_warehouse` for biker labs) switch **entity sets** on the interior and add room timecycles; the cannabis plant stages are **cumulative** (stage 1, then 1 and 2, then 1 to 3) (DisDev IPL design notes, §6.1, from the FiveM documentation).
-- The game draws the organisation and club names with scaleform movies on render targets (page 4), in scripts such as `am_mp_property_int` (`client/signage.lua` header).
+- Les scripts du jeu qui gèrent les intérieurs (par exemple `am_mp_biker_warehouse` pour les laboratoires de motards) activent des **entity sets** sur l'intérieur et ajoutent des timecycles de pièce ; les stades des plants de cannabis sont **cumulatifs** (stade 1, puis 1 et 2, puis 1 à 3) (notes de conception de DisDev IPL, §6.1, d'après la documentation de FiveM).
+- Le jeu dessine les noms d'organisation et de club avec des films scaleform sur des render targets (page 4), dans des scripts comme `am_mp_property_int` (en-tête de `client/signage.lua`).
 
-> **Not verified yet:** which IPLs the freemode script requests or removes at session start, and in what order. We did not extract that list from the decompiled scripts (the files are very large; see DisDev IPL research notes, §1 "Limite de cette session"). Do not rely on a claim about it until it is read.
+> **Pas encore vérifié :** quels IPL le script du mode libre demande ou retire au début de la session, et dans quel ordre. Nous n'avons pas extrait cette liste des scripts décompilés (les fichiers sont très volumineux ; voir les notes de recherche de DisDev IPL, §1 « Limite de cette session »). Ne pas s'appuyer sur une affirmation à ce sujet tant qu'elle n'a pas été lue.
 
-## Common mistakes
+## Erreurs courantes
 
-- **Two resources loading the same IPLs** (a classic loader plus your own). They fight: one removes what the other requests. Run one IPL resource (page 5).
-- **Removing an IPL you did not request**, which breaks another resource or the map's own fix IPLs.
-- **Forgetting the remove list of a replacement**, then seeing a double building or the original facade through the new one.
-- **Requesting an IPL on a build that lacks it**, then debugging an "empty" interior (page 5).
-- **Not giving an exclusive state back**: switching an office style by only requesting the new IPL leaves the old one loaded. Remove the old style's IPL first.
-- **Loading everything for every player**, including far scenes (North Yankton, the Cayo Perico island). DisDev IPL keeps those off by default (`config.lua`: `northyankton = false`, `cayoperico = false`).
+- **Deux ressources qui chargent les mêmes IPL** (un chargeur classique plus celui du script). Elles se battent : l'une retire ce que l'autre demande. Utiliser une seule ressource d'IPL (page 5).
+- **Retirer un IPL qu'on n'a pas demandé**, ce qui casse une autre ressource ou les IPL de correction propres à la carte.
+- **Oublier la liste de retrait d'un remplacement**, puis voir un bâtiment en double ou la façade d'origine à travers le nouveau.
+- **Demander un IPL sur une version qui ne l'a pas**, puis déboguer un intérieur « vide » (page 5).
+- **Ne pas rendre un état exclusif** : changer le style d'un bureau en ne demandant que le nouvel IPL laisse l'ancien chargé. Retirer d'abord l'IPL de l'ancien style.
+- **Tout charger pour tous les joueurs**, y compris les scènes lointaines (North Yankton, l'île de Cayo Perico). DisDev IPL les garde désactivées par défaut (`config.lua` : `northyankton = false`, `cayoperico = false`).
 
 ## Sources
 
 - [`RequestIpl`](https://docs.fivem.net/natives/?_0x41B4893843BBDB74), `RemoveIpl.md`, `IsIplActive.md`
 - [`IsInteriorReady`](https://docs.fivem.net/natives/?_0x6726BDCCC1932F0E)
-- DisDev IPL design notes, DisDev IPL design notes
-- DisDev IPL source: `client/apply.lua`, `client/specials.lua`, `data/basegame.json`, `data/mp2025_02.json`, the DisDev IPL catalogue format
-- `bob74_ipl` (MIT, read only): `lib/common.lua`, `lib/observers/mansionCullHandler.lua`
-- the FiveM documentation
-
-<small>Les descriptions techniques sont en anglais.</small>
+- Notes de conception de DisDev IPL
+- Source de DisDev IPL : `client/apply.lua`, `client/specials.lua`, `data/basegame.json`, `data/mp2025_02.json`, le format de catalogue de DisDev IPL
+- `bob74_ipl` (MIT, lecture seule) : `lib/common.lua`, `lib/observers/mansionCullHandler.lua`
+- la documentation de FiveM

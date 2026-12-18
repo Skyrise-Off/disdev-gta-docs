@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea I</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Franklin Clinton, Michael De Santa</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Premium Deluxe Motorsport, Pillbox Hill, De Santa Residence, Rockford Hills</span></dd></div>
@@ -35,20 +35,18 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Mission Time**: Under 05:00 in total.
-- **Can't Touch This**: Beat Simeon without taking a hit.
-- **Dirt Nap**: Stealth takedown on the gardener.
+- **Mission Time**: Sub 05:00 în total.
+- **Can't Touch This**: Îl învingi pe Simeon fără să fii lovit.
+- **Dirt Nap**: Eliminare stealth a grădinarului.
 
 ## Conținut deblocat
 
 - Golf
-- Tennis
+- Tenis
 - Ammu-Nation: Knuckle Dusters
 - Director Mode: Michael De Santa
-- Michael's safehouse
-- Michael's Tailgater
-- Michael playable
+- Ascunzătoarea lui Michael
+- Tailgater-ul lui Michael
+- Michael jucabil
 
 <small>Surse: GTA Wiki ([Complications](https://gta.fandom.com/wiki/Complications)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

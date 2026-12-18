@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea III</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Pillbox Hill, Rockford Hills, Mission Row</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Mapped**: Bring the Gauntlet shown in the email.
-- **Not a Scratch**: The Gauntlet handed over without a scratch.
-- **Pimped Out**: $17,000 spent on Gauntlet upgrades.
+- **Mapped**: Aduci Gauntlet-ul din e-mail.
+- **Not a Scratch**: Gauntlet predat fără o zgârietură.
+- **Pimped Out**: $17,000 cheltuiți pe îmbunătățiri pentru Gauntlet.
 
 
 <small>Surse: GTA Wiki ([Gauntlet (mission)](https://gta.fandom.com/wiki/Gauntlet_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -4,7 +4,7 @@ parent: "Handleidingen"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/nl/fivem/tutorials/install-windows.html"
-description: "Run a FiveM server (FXServer) on a Windows PC or a Windows server, with the txAdmin web panel that comes inside it. About 15 minutes."
+description: "Draai een FiveM-server (FXServer) op een Windows-pc of Windows-server, met het txAdmin-webpaneel dat erin zit. Ongeveer 15 minuten."
 lang: "nl"
 generated: true
 ---
@@ -13,30 +13,30 @@ generated: true
 
 # Een server installeren op Windows
 
-Run a FiveM server (FXServer) on a Windows PC or a Windows server, with the txAdmin web panel that comes inside it. About 15 minutes.
+Draai een FiveM-server (FXServer) op een Windows-pc of Windows-server, met het txAdmin-webpaneel dat erin zit. Ongeveer 15 minuten.
 
-## What you need
+## Wat je nodig hebt
 
-- Windows 10 or 11 (64-bit), or Windows Server.
-- A free Cfx account and a **license key** from the [Cfx Portal](https://portal.cfx.re/) (*Server Registration Keys*).
-- [7-Zip](https://www.7-zip.org/) or another tool that opens `.7z` files.
-- For a server open to others: a fixed public IP or a router you can configure (port forwarding).
+- Windows 10 of 11 (64-bit), of Windows Server.
+- Een gratis Cfx-account en een **licentiesleutel** van het [Cfx Portal](https://portal.cfx.re/) (*Server Registration Keys*).
+- [7-Zip](https://www.7-zip.org/) of een ander programma dat `.7z`-bestanden opent.
+- Voor een server die openstaat voor anderen: een vast openbaar IP-adres of een router die je kunt configureren (port forwarding).
 
 {: .warning }
-**Let op:** Your license key works like a password. Never post it in a screenshot, a Discord channel or a public Git repository. If it leaks, regenerate it on the Cfx Portal.
+**Let op:** Je licentiesleutel werkt als een wachtwoord. Post hem nooit in een screenshot, een Discord-kanaal of een openbare Git-repository. Als hij uitlekt, genereer je hem opnieuw op het Cfx Portal.
 
-## 1. Download the server files (artifacts)
+## 1. De serverbestanden downloaden (artifacts)
 
-1. Open the [Windows artifacts page](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) (also linked from the Cfx *Server Download* page).
-2. Pick **Latest Recommended**. *Latest Optional* is newer but less tested: keep it for a test server.
+1. Open de [pagina met Windows-artifacts](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) (ook gelinkt vanaf de Cfx-pagina *Server Download*).
+2. Kies **Latest Recommended**. *Latest Optional* is nieuwer maar minder getest: bewaar die voor een testserver.
 3. Download `server.7z`.
 
 {: .note }
-**Opmerking:** For a FiveM for GTAV Enhanced server, the archive is named `cfx-server_win_x64`, the program is `cfx-server.exe`, and the [Microsoft Visual C++ 2017 Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) must be installed first.
+**Opmerking:** Voor een server van FiveM voor GTAV Enhanced heet het archief `cfx-server_win_x64`, is het programma `cfx-server.exe` en moet eerst de [Microsoft Visual C++ 2017 Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) zijn geïnstalleerd.
 
-## 2. Lay out the folders
+## 2. De mappen indelen
 
-Keep the program and your server data apart, so an update never touches your files:
+Houd het programma en je servergegevens gescheiden, zodat een update nooit je bestanden raakt:
 
 ```text
 C:\FXServer\
@@ -44,59 +44,57 @@ C:\FXServer\
 ├── txData\         ← created by txAdmin: profiles, server data, resources, server.cfg
 ```
 
-1. Create `C:\FXServer\server`.
-2. Extract the content of `server.7z` into it. `FXServer.exe` must be directly inside `server\`.
+1. Maak `C:\FXServer\server` aan.
+2. Pak de inhoud van `server.7z` erin uit. `FXServer.exe` moet direct in `server\` staan.
 
 {: .tip }
-**Tip:** Avoid paths with spaces or accents, and do not put the server in `Program Files`, OneDrive or the Desktop: permissions and file sync cause odd errors.
+**Tip:** Vermijd paden met spaties of accenten en zet de server niet in `Program Files`, OneDrive of op het Bureaublad: rechten en bestandssynchronisatie veroorzaken vreemde fouten.
 
-## 3. First start with txAdmin
+## 3. Eerste start met txAdmin
 
-1. Double-click `FXServer.exe`. A console opens and shows a txAdmin address (port **40120**) and a 4-digit PIN.
-2. The browser opens txAdmin. Check the PIN and click **Link Account**, then log in with your Cfx account and allow access.
-3. Choose a password for the txAdmin admin account.
-4. Give your server a name.
-5. Choose a deployment: **Popular Recipes** → *CFX Default FiveM* for an empty server, or a framework recipe (ESX Legacy, QBCore, Qbox: see [Install a framework](framework.md)). Framework recipes need a database: do [Set up the database](database.md) first.
-6. Keep the suggested data folder, go to the **Recipe Deployer**, click **Next**.
-7. Paste your license key and click **Run Recipe**.
-8. Check the generated `server.cfg`, then **Save & Run Server**.
+1. Dubbelklik op `FXServer.exe`. Er opent een console die een txAdmin-adres (poort **40120**) en een pincode van 4 cijfers toont.
+2. De browser opent txAdmin. Controleer de pincode en klik op **Link Account**, log dan in met je Cfx-account en geef toegang.
+3. Kies een wachtwoord voor het txAdmin-beheeraccount.
+4. Geef je server een naam.
+5. Kies een deployment: **Popular Recipes** → *CFX Default FiveM* voor een lege server, of een frameworkrecept (ESX Legacy, QBCore, Qbox: zie [Een framework installeren](framework.md)). Frameworkrecepten hebben een database nodig: doe eerst [De database instellen](database.md).
+6. Houd de voorgestelde datamap aan, ga naar de **Recipe Deployer** en klik op **Next**.
+7. Plak je licentiesleutel en klik op **Run Recipe**.
+8. Controleer de gegenereerde `server.cfg` en klik dan op **Save & Run Server**.
 
-Next time, start the server again with `FXServer.exe` (or the `.bat` some guides create) and manage it from `http://localhost:40120`.
+Start de server de volgende keer weer met `FXServer.exe` (of het `.bat`-bestand dat sommige gidsen maken) en beheer hem via `http://localhost:40120`.
 
-## 4. Open the ports
+## 4. De poorten openen
 
-FiveM uses **30120** in **TCP and UDP**. In an administrator PowerShell:
+FiveM gebruikt **30120** op **TCP en UDP**. In een PowerShell als administrator:
 
 ```powershell
 New-NetFirewallRule -DisplayName "FiveM TCP 30120" -Direction Inbound -Protocol TCP -LocalPort 30120 -Action Allow
 New-NetFirewallRule -DisplayName "FiveM UDP 30120" -Direction Inbound -Protocol UDP -LocalPort 30120 -Action Allow
 ```
 
-At home, also forward 30120 TCP and UDP from your router to this PC.
+Thuis stuur je 30120 TCP en UDP ook door vanaf je router naar deze pc.
 
 {: .warning }
-**Let op:** Do not open port 40120 (txAdmin) to the internet unless you need remote access; if you do, use a long unique password.
+**Let op:** Open poort 40120 (txAdmin) niet naar het internet, tenzij je toegang op afstand nodig hebt; doe je dat wel, gebruik dan een lang uniek wachtwoord.
 
-## 5. Connect
+## 5. Verbinden
 
-1. Start FiveM, press **F8** and type `connect localhost:30120` (or your public IP from another network).
-2. The server also appears in the server list once it is public and its license key is valid.
+1. Start FiveM, druk op **F8** en typ `connect localhost:30120` (of je openbare IP vanaf een ander netwerk).
+2. De server verschijnt ook in de serverlijst zodra hij openbaar is en zijn licentiesleutel geldig is.
 
-## Troubleshooting
+## Problemen oplossen
 
-| Problem | Fix |
+| Probleem | Oplossing |
 |---|---|
-| "No license key was specified" | Add `sv_licenseKey "..."` to `server.cfg` (txAdmin does it from the recipe), and check the server starts with `+exec server.cfg` when you run it without txAdmin. |
-| No resources found, "Failed to start resource" | The server did not start from the folder that holds `resources/`: start it from txAdmin, or `cd` to the server data folder first. |
-| Friends cannot connect, you can | Firewall rules or router forwarding are missing for 30120 TCP **and** UDP. |
-| Very slow start on Windows | See the Cfx server issues FAQ (antivirus scanning the server folder is a frequent cause: add an exclusion). |
-| Players see an "end of support" or "end of life" warning | Your artifacts are outdated: [update the server](update.md). |
+| "No license key was specified" | Voeg `sv_licenseKey "..."` toe aan `server.cfg` (txAdmin doet dat vanuit het recept) en controleer of de server met `+exec server.cfg` start als je hem zonder txAdmin draait. |
+| Geen resources gevonden, "Failed to start resource" | De server is niet gestart vanuit de map met `resources/`: start hem vanuit txAdmin, of ga eerst met `cd` naar de servergegevensmap. |
+| Vrienden kunnen niet verbinden, jij wel | Firewallregels of routerforwarding ontbreken voor 30120 TCP **en** UDP. |
+| Heel trage start op Windows | Zie de FAQ van Cfx over serverproblemen (een antivirusprogramma dat de servermap scant is een veelvoorkomende oorzaak: voeg een uitzondering toe). |
+| Spelers zien een waarschuwing over "end of support" of "end of life" | Je artifacts zijn verouderd: [werk de server bij](update.md). |
 
-## Next steps
+## Volgende stappen
 
-- [Set up the database](database.md), then [install a framework](framework.md).
-- Read [Basic security](security.md) before you open the server to players.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
+- [Stel de database in](database.md) en [installeer daarna een framework](framework.md).
+- Lees [Basisbeveiliging](security.md) voordat je de server voor spelers opent.
 
 <small>Bronnen: [Cfx: setting up a server](https://docs.fivem.net/docs/server-manual/setting-up-a-server/), [Cfx: setting up a server using txAdmin](https://docs.fivem.net/docs/server-manual/setting-up-a-server-txadmin/), [Cfx: vanilla server](https://docs.fivem.net/docs/server-manual/setting-up-a-server-vanilla/), [Cfx: txAdmin](https://docs.fivem.net/docs/resources/txAdmin/), [Cfx: server commands](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx Portal](https://portal.cfx.re/). Geraadpleegd op 2026-12-13.</small>

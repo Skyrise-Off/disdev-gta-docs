@@ -5,10 +5,10 @@ grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 has_toc: false
 permalink: "/da/gta-v/groups/jobs/frameworks.html"
-description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
+description: "ESX Legacy opretter ét job, unemployed. Alle andre jobs er rækker i tabellerne jobs og job_grades, tilføjet af en resource eller af serverejeren."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -21,7 +21,7 @@ Standarderhverv og standardbander i frameworks
 
 <a href="https://github.com/esx-framework/esx_core/tree/03c3fc7" target="_blank" rel="noopener">esx-framework/esx_core @ 03c3fc7</a> (2026-10-18): <a href="https://github.com/esx-framework/esx_core/blob/03c3fc7/%5Bcore%5D/es_extended/es_extended.sql" target="_blank" rel="noopener">es_extended.sql</a>
 
-ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner.
+ESX Legacy opretter ét job, unemployed. Alle andre jobs er rækker i tabellerne jobs og job_grades, tilføjet af en resource eller af serverejeren.
 
 | Erhverv | Etiket | Grader |
 |---|---|---|
@@ -84,5 +84,3 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Bander:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Unemployed (starting job)"
+title: "İşsiz (başlangıç mesleği)"
 parent: "Tarım ve günlük yaşam"
 grand_parent: "Roleplay meslekleri"
 nav_order: 32
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/unemployed.html"
-description: "The starting job of every player in ESX Legacy, QBCore and Qbox."
+description: "ESX Legacy, QBCore ve Qbox'ta her oyuncunun başlangıç mesleği."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Unemployed (starting job)
+# İşsiz (başlangıç mesleği)
 
-The starting job of every player in ESX Legacy, QBCore and Qbox.
+ESX Legacy, QBCore ve Qbox'ta her oyuncunun başlangıç mesleği.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -34,14 +34,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Starting point before a first job
-- Looking for work
-- Odd jobs
+- İlk işten önceki başlangıç noktası
+- İş aramak
+- Part-time işler
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

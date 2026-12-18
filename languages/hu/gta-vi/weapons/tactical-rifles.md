@@ -16,10 +16,10 @@ generated: true
 
 | Fegyver | Hol szerezhető be | Megbízhatóság |
 |---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Gyártó: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Egy forrás |
+| **Hawk &amp; Little Mediator**<br><small>Gyártó: Hawk &amp; Little</small> | Ammu-Nation <small>(kedvezmény a Gear Upban)</small> | Egy forrás |
 | **Wortham W-14**<br><small>Gyártó: Wortham</small> | Ammu-Nation | Egy forrás |
-| **Hillinger M306**<br><small>Gyártó: Hillinger</small> | Csak a bővített Ammu-Nation <small>or HUNT (after unlock)</small> | Egy forrás |
-| **Hillinger M306 TMR**<br><small>Gyártó: Hillinger</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(gold medals at the shooting range)</small> | Egy forrás |
+| **Hillinger M306**<br><small>Gyártó: Hillinger</small> | Csak a bővített Ammu-Nation <small>vagy HUNT (feloldás után)</small> | Egy forrás |
+| **Hillinger M306 TMR**<br><small>Gyártó: Hillinger</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(aranyérmek a lőtéren)</small> | Egy forrás |
 
 ## Források
 
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -16,9 +16,9 @@ generated: true
 
 | Broń | Gdzie zdobyć | Wiarygodność |
 |---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Jedno źródło |
-| **Shrewsbury SM-69**<br><small>Producent: Shrewsbury</small> | Tylko rozszerzony Ammu-Nation <small>or HUNT (after unlock)</small> | Jedno źródło |
-| **Shrewsbury SMS-01**<br><small>Producent: Shrewsbury</small> | Nagroda za aktywność lub zadanie <small>(ninth hunting quest)</small> | Jedno źródło |
+| **Fortune &amp; Son Laird 350**<br><small>Producent: Fortune &amp; Son</small> | Ammu-Nation <small>(także sklepy myśliwskie)</small> | Jedno źródło |
+| **Shrewsbury SM-69**<br><small>Producent: Shrewsbury</small> | Tylko rozszerzony Ammu-Nation <small>lub HUNT (po odblokowaniu)</small> | Jedno źródło |
+| **Shrewsbury SMS-01**<br><small>Producent: Shrewsbury</small> | Nagroda za aktywność lub zadanie <small>(dziewiąte zadanie łowieckie)</small> | Jedno źródło |
 | **Fairview FF-SR**<br><small>Producent: Fairview</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
 | **Fairview FF-50**<br><small>Producent: Fairview</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
 
@@ -28,5 +28,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Blaine County, Part I</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Blaine County, Teil I</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Sandy Shores Airfield, McKenzie Field Hangar</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 ## Goldmedaillen-Ziele
 
-- **Headshots**: 5 headshot kills.
-- **Time**: Under 12:30 in total.
-- **Nervous Twitch**: Beat Ron in the race.
-- **6 Bridges, 1 Plane**: Pass under 6 bridges on the flight path.
-- **Death on a Wing**: Every biker shot from the plane wing.
+- **Headshots**: 5 Kopfschuss-Kills.
+- **Time**: Insgesamt unter 12:30.
+- **Nervous Twitch**: Ron im Rennen schlagen.
+- **6 Bridges, 1 Plane**: Auf der Flugroute unter 6 Brücken hindurchfliegen.
+- **Death on a Wing**: Jeden Biker vom Flugzeugflügel aus erschießen.
 
 
 <small>Quellen: GTA Wiki ([Nervous Ron](https://gta.fandom.com/wiki/Nervous_Ron)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

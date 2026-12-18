@@ -1,21 +1,21 @@
 ---
-title: "Highway patrol"
+title: "Dálniční policie"
 parent: "Veřejné služby"
 grand_parent: "Roleplayová povolání"
 nav_order: 14
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/highway-patrol.html"
-description: "The state highway patrol, for the freeways and long roads."
+description: "Státní dálniční policie pro dálnice a dlouhé silnice."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Highway patrol
+# Dálniční policie
 
-The state highway patrol, for the freeways and long roads.
+Státní dálniční policie pro dálnice a dlouhé silnice.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -47,14 +47,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Speed checks and pursuits
-- Accident response
-- Escorting large vehicles
+- Kontroly rychlosti a honičky
+- Zásahy u nehod
+- Doprovod nadměrných vozidel
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

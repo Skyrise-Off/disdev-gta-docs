@@ -25,7 +25,7 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Zadavatel</dt><dd><span class="vval">Peter Dreyfuss</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Vinewood Hills, Los Santos</span></dd></div>
-<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, all 50 letter scraps found</span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, nalezeno všech 50 útržků dopisů</span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">A Mystery, Solved</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Cut!**: Dreyfuss must die.
+- **Cut!**: Dreyfuss musí zemřít.
 
 
 <small>Zdroje: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

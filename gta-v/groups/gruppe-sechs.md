@@ -7,7 +7,7 @@ nav_exclude: true
 description: "A private security company that also offers riot control. The game has two Gruppe Sechs peds, an officer and a driver."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

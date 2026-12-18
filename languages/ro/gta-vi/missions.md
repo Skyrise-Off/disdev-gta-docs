@@ -26,7 +26,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "7"
 permalink: "/ro/gta-vi/missions.html"
-description: "The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come…"
+description: "Cele 91 de misiuni principale din GTA VI: un prolog și cinci capitole. Numele, capitolele și numărul concordă în trei surse; inițiatorii, locurile și…"
 lang: "ro"
 generated: true
 ---
@@ -35,10 +35,8 @@ generated: true
 
 # Misiuni
 
-The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come mostly from one detailed guide, so their confidence is lower. Summaries are our own words and are folded because they reveal the story.
+Cele 91 de misiuni principale din GTA VI: un prolog și cinci capitole. Numele, capitolele și numărul concordă în trei surse; inițiatorii, locurile și rezumatele provin mai ales dintr-un singur ghid detaliat, deci încrederea în ele este mai mică. Rezumatele sunt formulate de noi și sunt ascunse pentru că dezvăluie povestea.
 
 {% include cards.html items=page.cards %}
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Motorcycle Clubs"
+title: "Motosiklet kulüpleri"
 parent: "GTA Online işleri"
 grand_parent: "Meslekler"
 nav_order: 8
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/motorcycle-clubs.html"
-description: "Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as…"
+description: "Bir Clubhouse satın al, ardından Interaction Menu'den kendi kulübünün başkanı ol. Bir kulüpte başkan dahil en fazla 8 üye bulunur ve üyeler aday olarak…"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Motorcycle Clubs
+# Motosiklet kulüpleri
 
-Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as prospects. The president buys warehouses through The Open Road to earn money for the club.
+Bir Clubhouse satın al, ardından Interaction Menu'den kendi kulübünün başkanı ol. Bir kulüpte başkan dahil en fazla 8 üye bulunur ve üyeler aday olarak başlar. Başkan, kulüp için para kazanmak üzere The Open Road üzerinden depo satın alır.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -44,5 +44,3 @@ Buy a Clubhouse, then become the president of your own club from the Interaction
 - <a href="https://gta.fandom.com/wiki/Motorcycle_Clubs" target="_blank" rel="noopener">GTA Wiki: Motorcycle Clubs</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

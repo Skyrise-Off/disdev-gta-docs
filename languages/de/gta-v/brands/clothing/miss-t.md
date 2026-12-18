@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:MissT-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Clothing Company</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Bekleidungsunternehmen</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">Miss Sixty</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Miss T](https://gta.fandom.com/wiki/Miss_T)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

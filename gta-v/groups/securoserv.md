@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The network behind GTA Online organizations: the player starts an organization as a CEO or VIP through SecuroServ and gets security vehicles and agents. It…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

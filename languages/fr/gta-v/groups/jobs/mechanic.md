@@ -1,21 +1,21 @@
 ---
-title: "Mechanic"
+title: "Mécanicien"
 parent: "Voitures et garages"
 grand_parent: "Métiers roleplay"
 nav_order: 17
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/mechanic.html"
-description: "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one."
+description: "Ateliers qui réparent et personnalisent les véhicules. QBCore a plusieurs métiers d'atelier (mechanic, mechanic2, mechanic3, beeker, bennys) et Qbox un seul."
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Mechanic
+# Mécanicien
 
-Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one.
+Ateliers qui réparent et personnalisent les véhicules. QBCore a plusieurs métiers d'atelier (mechanic, mechanic2, mechanic3, beeker, bennys) et Qbox un seul.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">Idée de roleplay</span></dd></div>
@@ -56,18 +56,16 @@ Cette page est une idée de roleplay, pas quelque chose que le jeu montre : seul
 
 ## Idées d’activités
 
-- Repairs and tuning
-- Painting and custom parts
-- Roadside repairs
+- Réparations et tuning
+- Peinture et pièces personnalisées
+- Dépannage sur la route
 
 ## Pages liées
 
-- <a href="ls-customs-mechanic.html">Los Santos Customs mechanic</a> (Mode histoire)
+- <a href="ls-customs-mechanic.html">Mécanicien de Los Santos Customs</a> (Mode histoire)
 
 ## Sources
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = métiers et activités présentés par le jeu ; frameworks = métiers et gangs par défaut lus dans le code public (commit et date indiqués) ; ideas = idées de métiers roleplay de DisDev, pas des faits du jeu.
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

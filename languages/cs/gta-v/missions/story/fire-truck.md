@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část III</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **What is your Emergency?**: Dial 911 for the fire department.
-- **Not a Scratch**: The Fire Truck handed over without a scratch.
+- **What is your Emergency?**: Zavolej hasiče na čísle 911.
+- **Not a Scratch**: Fire Truck předán bez škrábnutí.
 
 
 <small>Zdroje: GTA Wiki ([Fire Truck (mission)](https://gta.fandom.com/wiki/Fire_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

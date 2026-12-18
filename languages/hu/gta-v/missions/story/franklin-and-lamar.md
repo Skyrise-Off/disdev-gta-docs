@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, I. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Bertolt Beach House, Pacific Bluffs, Los Santos</span></dd></div>
@@ -35,37 +35,35 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Not a Scratch**: The repossessed car handed over almost intact.
-- **Focused Driver**: Franklin's special ability on for 7 s.
-- **Winner**: Beat Lamar in the race.
-- **We Come in Peace**: Do not run over any alien in the film studio.
+- **Not a Scratch**: A visszaszerzett autó csaknem sértetlenül átadva.
+- **Focused Driver**: Franklin különleges képessége 7 másodpercig bekapcsolva.
+- **Winner**: Győzd le Lamart a versenyben.
+- **We Come in Peace**: Ne gázolj el egyetlen földönkívülit sem a filmstúdióban.
 
 ## Feloldott tartalom
 
-- Barber Shops
+- Fodrászatok
 - Atomic Blimp
-- Stunt Plane Time Trials
+- Műrepülő időfutamok
 - Ammu-Nation
-- Ammu-Nation Shooting Ranges
+- Ammu-Nation lőterek
 - Los Santos Customs
-- Car Washes
+- Autómosók
 - Beeker's Garage
-- Movie Theaters
+- Mozik
 - Strip Club
-- Cable Cars
-- Fairground Rides
-- Stunt Jumps
+- Felvonók
+- Vidámparki játékok
+- Stuntugratások
 - Soapboxers
-- Prostitutes
-- Taxi Fares
-- Stock Markets
-- Convenience Stores
+- Prostituáltak
+- Taxiutak
+- Tőzsdék
+- Kisboltok
 - Monkey Mosaics
-- Peyote Plants
-- Franklin's Safehouse
-- Franklin's Buffalo S
-- Franklin playable
+- Peyote-növények
+- Franklin rejtekhelye
+- Franklin Buffalo S-e
+- Franklin játszható
 
 <small>Források: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

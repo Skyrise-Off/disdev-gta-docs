@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The private army of San Andreas. It has a base at the Los Santos Naval Port on Elysian Island and is listed as an enemy of Michael, Franklin and Trevor. Its…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

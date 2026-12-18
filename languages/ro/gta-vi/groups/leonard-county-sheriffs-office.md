@@ -16,12 +16,12 @@ nav_url: "/ro/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detalii despre poveste. Apasă pentru a afișa.</summary>
 
-Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes and Police Riots at four stars. Livery: green and white; SWAT Montagne dark blue and gold. Allies: VCPD (in one chase). Seen in: Discharge Time.
+Șeriful din Leonard County, verde și alb. SWAT răspunde cu Police Montagnes și Police Riots la patru stele. Livrea: verde și alb; SWAT Montagne bleumarin și auriu. Aliați: VCPD (într-o urmărire). Văzut în: Discharge Time.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">County sheriff</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Șeriful comitatului</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Leonard County</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ Sheriff of Leonard County, green and white. SWAT answers with Police Montagnes a
 - <a href="https://gta.wiki/w/Leonard_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Leonard County Sheriff's Office</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

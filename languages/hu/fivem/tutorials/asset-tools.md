@@ -4,7 +4,7 @@ parent: "Útmutatók"
 grand_parent: "FiveM"
 nav_order: 10
 permalink: "/hu/fivem/tutorials/asset-tools.html"
-description: "The programs the community uses to open, edit and create GTA V assets, and what each one is for. More links in Developer tools."
+description: "Azok a programok, amelyekkel a közösség GTA V asseteket nyit meg, szerkeszt és hoz létre, és hogy melyik mire való. További linkek a Fejlesztői eszközök…"
 lang: "hu"
 generated: true
 ---
@@ -13,44 +13,42 @@ generated: true
 
 # Asset-eszközök
 
-The programs the community uses to open, edit and create GTA V assets, and what each one is for. More links in [Developer tools](../tools.md).
+Azok a programok, amelyekkel a közösség GTA V asseteket nyit meg, szerkeszt és hoz létre, és hogy melyik mire való. További linkek a [Fejlesztői eszközök](../tools.md) oldalon.
 
-| Tool | Use it for | Price, licence |
+| Eszköz | Mire használd | Ár, licenc |
 |---|---|---|
-| **CodeWalker** | Explore the game files (RPF Explorer), view and edit the map in 3D, place props, edit `.ymap`/`.ytyp`, view and edit textures, export and import XML | Free, open source (GitHub); releases and nametables on its Discord |
-| **OpenIV** | Browse and extract game archives, view models and textures, edit `.ytd` and meta files | Free download, closed source; last release 4.1 (January 2022) |
-| **Blender + Sollumz** | Create or modify models (vehicles, props, MLOs, clothing), collisions and LODs, and export them in GTA formats | Both free; Blender GPL, Sollumz is an open-source Blender add-on (GitHub) |
-| **Alchemist** (Cfx) | Convert Legacy assets for FiveM for GTAV Enhanced, and fix ("refine") old Legacy assets | Free, Windows 11, from the Cfx Portal |
-| **Catalyst** (Cfx) | Create particle effects (`.ypt`) as node graphs with a live preview, for Legacy and Enhanced | From Cfx |
-| **Cloth tools** (grzyClothTool, durty-cloth-tool) | Build add-on clothing packs and their `.ymt` | Community tools; read each licence |
+| **CodeWalker** | A játékfájlok böngészése (RPF Explorer), a térkép megtekintése és szerkesztése 3D-ben, propok elhelyezése, `.ymap`/`.ytyp` szerkesztése, textúrák megtekintése és szerkesztése, XML exportálása és importálása | Ingyenes, nyílt forráskódú (GitHub); a release-ek és a nametable-ök a Discordján |
+| **OpenIV** | Játékarchívumok böngészése és kibontása, modellek és textúrák megtekintése, `.ytd` és meta fájlok szerkesztése | Ingyenes letöltés, zárt forráskódú; utolsó kiadás 4.1 (2022. január) |
+| **Blender + Sollumz** | Modellek (járművek, propok, MLO-k, ruhák), ütközések és LOD-ok létrehozása vagy módosítása, és exportálásuk GTA formátumokba | Mindkettő ingyenes; a Blender GPL, a Sollumz nyílt forráskódú Blender-bővítmény (GitHub) |
+| **Alchemist** (Cfx) | Legacy assetek átalakítása a FiveM for GTAV Enhanced-hez, és régi Legacy assetek javítása („refine”) | Ingyenes, Windows 11, a Cfx Portalról |
+| **Catalyst** (Cfx) | Részecskeeffektek (`.ypt`) készítése node-gráfokként élő előnézettel, Legacy-hez és Enhanced-hez | A Cfx-től |
+| **Ruhaeszközök** (grzyClothTool, durty-cloth-tool) | Add-on ruhacsomagok és `.ymt` fájljaik összeállítása | Közösségi eszközök; olvasd el az egyes licenceket |
 
-## Set up a workspace (Cfx assets manual, part 1)
+## Munkakörnyezet felállítása (Cfx assets manual, 1. rész)
 
-1. **CodeWalker:** download the latest release from its Discord (`#releases`), extract it, start *CodeWalker RPF Explorer*, point it to your GTA V folder, and enable *Options → Start in Edit Mode*. Download the updated `nametables.rpf` it links, so asset names resolve.
-2. **Blender:** install the current release from [blender.org](https://www.blender.org/download/).
-3. **Sollumz:** download `Sollumz.zip` from the [releases](https://github.com/Sollumz/Sollumz/releases), then in Blender *Edit → Preferences → Get Extensions → Install from Disk*. Accept the optional native library when asked: it enables direct binary import and export.
+1. **CodeWalker:** töltsd le a legfrissebb release-t a Discordjáról (`#releases`), csomagold ki, indítsd el a *CodeWalker RPF Explorer*-t, mutass rá a GTA V mappádra, és kapcsold be az *Options → Start in Edit Mode* opciót. Töltsd le a hivatkozott frissített `nametables.rpf` fájlt, hogy az assetnevek feloldódjanak.
+2. **Blender:** telepítsd az aktuális kiadást a [blender.org](https://www.blender.org/download/) oldalról.
+3. **Sollumz:** töltsd le a `Sollumz.zip` fájlt a [release-ek](https://github.com/Sollumz/Sollumz/releases) közül, majd a Blenderben *Edit → Preferences → Get Extensions → Install from Disk*. Fogadd el az opcionális natív könyvtárat, ha kéri: lehetővé teszi a közvetlen bináris importot és exportot.
 
 {: .warning }
-**Figyelem:** Work on copies. Never edit the RPF archives of the GTA V installation you play FiveM with: FiveM streams your changes from resources, and a modified game install can break or get flagged. Export what you need, edit it, and put the result in a resource's `stream/` folder.
+**Figyelem:** Másolatokon dolgozz. Soha ne szerkeszd annak a GTA V telepítésnek az RPF-archívumait, amellyel a FiveM-et játszod: a FiveM a resource-okból streameli a változtatásaidat, és egy módosított játéktelepítés elromolhat vagy megjelölhetik. Exportáld, amire szükséged van, szerkeszd, és az eredményt tedd egy resource `stream/` mappájába.
 
 {: .note }
-**Megjegyzés:** OpenIV and CodeWalker read the game files for you; the assets you extract still belong to Rockstar Games. Share your own creations, not the game's files.
+**Megjegyzés:** Az OpenIV és a CodeWalker a játékfájlokat olvassák helyetted; a kinyert assetek továbbra is a Rockstar Games tulajdonában vannak. A saját alkotásaidat oszd meg, ne a játék fájljait.
 
-## Which tool for which job
+## Melyik eszköz melyik feladathoz
 
-| Job | Tool |
+| Feladat | Eszköz |
 |---|---|
-| Find a prop's name and position | CodeWalker (world view, selection) |
-| Shrink an oversized texture | CodeWalker or OpenIV texture editor (see [Streaming and asset limits](streaming.md)) |
-| Move or add objects on the map | CodeWalker (ymap edit), then save the `.ymap` into a resource |
-| Build an MLO or a new model | Blender + Sollumz, then CodeWalker to place it |
-| Make a clothing pack | Blender + Sollumz for the models, a cloth tool for the pack |
-| Run Legacy assets on Enhanced | Alchemist |
+| Egy prop nevének és pozíciójának megkeresése | CodeWalker (világnézet, kijelölés) |
+| Egy túlméretezett textúra kicsinyítése | CodeWalker vagy OpenIV textúraszerkesztő (lásd [Streaming és asset-korlátok](streaming.md)) |
+| Objektumok mozgatása vagy hozzáadása a térképen | CodeWalker (ymap szerkesztés), majd a `.ymap` mentése egy resource-ba |
+| Egy MLO vagy új modell építése | Blender + Sollumz, majd a CodeWalker az elhelyezéshez |
+| Ruhacsomag készítése | Blender + Sollumz a modellekhez, egy ruhaeszköz a csomaghoz |
+| Legacy assetek futtatása Enhanced-en | Alchemist |
 
-## Next steps
+## Következő lépések
 
-- [Add maps and MLOs](maps.md), [Add vehicles](vehicles.md), [Add clothing](clothing.md).
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- [Térképek és MLO-k hozzáadása](maps.md), [Járművek hozzáadása](vehicles.md), [Ruhák hozzáadása](clothing.md).
 
 <small>Források: [Cfx: assets manual, tooling and workspace setup](https://docs.fivem.net/docs/assets-manual/beginner-series/part-1/), [Cfx: Alchemist](https://docs.fivem.net/docs/alchemist/), [Cfx: Catalyst](https://docs.fivem.net/docs/catalyst/), [CodeWalker (GitHub)](https://github.com/dexyfex/CodeWalker), [OpenIV](https://openiv.com/), [Sollumz (GitHub)](https://github.com/Sollumz/Sollumz), [Blender](https://www.blender.org/download/). Megtekintve: 2026-12-13.</small>

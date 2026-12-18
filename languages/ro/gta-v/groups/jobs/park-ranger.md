@@ -1,21 +1,21 @@
 ---
-title: "Park ranger"
+title: "Pădurar de parc"
 parent: "Servicii publice"
 grand_parent: "Meserii roleplay"
 nav_order: 31
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/park-ranger.html"
-description: "Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks."
+description: "Pădurari care supraveghează parcurile și zonele rurale. Nu fac parte din joburile implicite ale framework-urilor."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Park ranger
+# Pădurar de parc
 
-Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks.
+Pădurari care supraveghează parcurile și zonele rurale. Nu fac parte din joburile implicite ale framework-urilor.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -48,14 +48,12 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Patrols of the hills and trails
-- Wildlife and hunting checks
-- Search and rescue of lost hikers
+- Patrule pe dealuri și poteci
+- Controale de faună și de vânătoare
+- Căutarea și salvarea excursioniștilor rătăciți
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

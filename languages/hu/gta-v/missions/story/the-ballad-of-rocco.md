@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, III. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Richards Majestic Productions, Backlot City</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Time**: Under 03:00 in total.
+- **Time**: Összesen 03:00 alatt.
 
 
 <small>Források: GTA Wiki ([The Ballad of Rocco](https://gta.fandom.com/wiki/The_Ballad_of_Rocco)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

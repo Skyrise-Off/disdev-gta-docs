@@ -16,7 +16,7 @@ generated: true
 
 | Wapen | Waar te krijgen | Betrouwbaarheid |
 |---|---|---|
-| **Wortham W-22**<br><small>Fabrikant: Wortham</small> | Beloning van een activiteit of questreeks <small>(hunting questline as Jason) or HUNT</small> | Eén bron |
+| **Wortham W-22**<br><small>Fabrikant: Wortham</small> | Beloning van een activiteit of questreeks <small>(jachtverhaallijn als Jason) of HUNT</small> | Eén bron |
 
 ## Bronnen
 
@@ -24,5 +24,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

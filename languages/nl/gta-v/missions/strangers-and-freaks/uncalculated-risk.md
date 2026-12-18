@@ -25,7 +25,7 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Land Act Reservoir, Land Act Dam</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, the 13 parachute jumps done</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, de 13 parachutesprongen gedaan</span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Leap of Faith**: Jump from the Land Act Dam too and land safely.
+- **Leap of Faith**: Spring ook van de Land Act Dam en land veilig.
 
 
 <small>Bronnen: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

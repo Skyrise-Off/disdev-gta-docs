@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del I</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Los Santos</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Not a Scratch**: The Bison kept almost intact.
-- **Mission Time**: Under 05:30 in total.
-- **Drive-by Killer**: 3 kills from a vehicle.
+- **Not a Scratch**: Bisonen holdt næsten ubeskadiget.
+- **Mission Time**: Under 05:30 i alt.
+- **Drive-by Killer**: 3 drab fra et køretøj.
 
 
 <small>Kilder: GTA Wiki ([Marriage Counseling](https://gta.fandom.com/wiki/Marriage_Counseling)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

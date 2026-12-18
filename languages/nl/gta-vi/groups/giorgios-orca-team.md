@@ -1,5 +1,5 @@
 ---
-title: "Giorgio Gallo's ORCA team"
+title: "Het ORCA-team van Giorgio Gallo"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
@@ -12,11 +12,11 @@ nav_url: "/nl/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Giorgio Gallo's ORCA team
+# Het ORCA-team van Giorgio Gallo
 
 <details class="dd-spoiler"><summary>Spoiler: details van het verhaal. Klik om te tonen.</summary>
 
-Former Navy ORCA operators hired by Giorgio Gallo for a coastal drug operation. Rivals: National Coast Guard, NOOSE agents. Allies: Giorgio Gallo. Seen in: Doggie Bag, Operation Savage Glory.
+Voormalige ORCA-operators van de marine, ingehuurd door Giorgio Gallo voor een drugsoperatie aan de kust. Rivalen: National Coast Guard, NOOSE-agenten. Bondgenoten: Giorgio Gallo. Te zien in: Doggie Bag, Operation Savage Glory.
 
 </details>
 
@@ -32,5 +32,3 @@ Former Navy ORCA operators hired by Giorgio Gallo for a coastal drug operation. 
 - <a href="https://gta.wiki/w/Vinny_Capsik" target="_blank" rel="noopener">GTA Wiki: Vinny Capsik</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

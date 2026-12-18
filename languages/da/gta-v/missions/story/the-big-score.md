@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del III</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Subtle, Vanilla Unicorn, Strawberry, De Santa Residence, Obvious, Vanilla Unicorn, Arcadius Business Center, McKenzie Field Hangar</span></dd></div>
@@ -37,15 +37,13 @@ Denne mission er et kup: [The Big Score](../../heists/the-big-score.md).
 
 ## Guldmedaljemål
 
-- **Headshots**: 20 headshot kills.
-- **Signal Man**: Fewer than 10 traffic light switches.
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 20 headshot kills.
-- **Time**: Under 16:00 in total.
-- **Cha-Ching**: Gold dropped on the train in under 30 s.
-- **Accuracy**: Shooting accuracy: 60% or better.
+- **Headshots**: 20 drab med hovedskud.
+- **Signal Man**: Færre end 10 skift af lyskryds.
+- **Accuracy**: Skydepræcision: 60 % eller bedre.
+- **Headshots**: 20 drab med hovedskud.
+- **Time**: Under 16:00 i alt.
+- **Cha-Ching**: Guld smidt ned på toget på under 30 s.
+- **Accuracy**: Skydepræcision: 60 % eller bedre.
 
 
 <small>Kilder: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

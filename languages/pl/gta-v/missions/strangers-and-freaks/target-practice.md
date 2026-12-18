@@ -35,11 +35,9 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 ## Cele złotego medalu
 
-- **2 for 1**: Two coyotes killed with one bullet.
-- **Pop! Pop!**: The 3 tyres shot with 75% accuracy or better.
-- **Bad Signal**: The 3 satellite dishes shot with no miss.
+- **2 for 1**: Dwa kojoty zabite jedną kulą.
+- **Pop! Pop!**: 3 opony trafione z celnością 75% lub lepszą.
+- **Bad Signal**: 3 anteny satelitarne trafione bez pudła.
 
 
 <small>Źródła: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

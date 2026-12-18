@@ -19,10 +19,10 @@ nav_url: "/cs/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Rimmers-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Fashion brand</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Módní značka</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Založeno</dt><dd><span class="vval">1974 (see logo)</span></dd></div>
+<div><dt>Založeno</dt><dd><span class="vval">1974 (viz logo)</span></dd></div>
 <div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Stav</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Soubor loga</dt><dd><span class="vval"><code>Rimmers-Logo.svg</code></span></dd></div>
@@ -38,5 +38,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Rimmers](https://gta.fandom.com/wiki/Rimmers)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

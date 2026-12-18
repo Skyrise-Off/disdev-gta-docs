@@ -19,7 +19,7 @@ nav_url: "/hu/gta-v/companies/tv-radio.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:Weazel_Logo_GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Television network</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Televíziós csatorna</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA Vice City, GTA San Andreas, GTA Liberty City Stories, GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">Fox</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

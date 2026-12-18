@@ -25,7 +25,7 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Auftraggeber</dt><dd><span class="vval">Omega</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">RON Alternates Wind Farm</span></dd></div>
-<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, all 50 spaceship parts found</span></dd></div>
+<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, alle 50 Raumschiffteile gefunden</span></dd></div>
 <div><dt>Schaltet frei</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belohnung</dt><dd><span class="vval">Space Docker</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">Achievement From Beyond the Stars</span></dd></div>
@@ -39,5 +39,3 @@ Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
 <small>Quellen: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

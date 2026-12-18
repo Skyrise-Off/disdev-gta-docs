@@ -4,7 +4,7 @@ parent: "Návody"
 grand_parent: "FiveM"
 nav_order: 12
 permalink: "/cs/fivem/tutorials/security.html"
-description: "A few settings and habits stop most attacks on a new FiveM server. Do them before you open the server to the public."
+description: "Několik nastavení a zvyků zastaví většinu útoků na nový server FiveM. Udělej je dřív, než server otevřeš veřejnosti."
 lang: "cs"
 generated: true
 ---
@@ -13,11 +13,11 @@ generated: true
 
 # Základní zabezpečení
 
-A few settings and habits stop most attacks on a new FiveM server. Do them before you open the server to the public.
+Několik nastavení a zvyků zastaví většinu útoků na nový server FiveM. Udělej je dřív, než server otevřeš veřejnosti.
 
-## 1. Keep the secrets secret
+## 1. Tajemství drž v tajnosti
 
-- Your **license key**, the database password and any API keys go in a separate file that you never share, for example `secrets.cfg`, loaded from `server.cfg`:
+- Svůj **licenční klíč**, heslo k databázi a případné klíče API dej do samostatného souboru, který nikdy nesdílíš, například `secrets.cfg`, načítaného ze `server.cfg`:
 
 ```cfg
 # server.cfg
@@ -30,36 +30,36 @@ sv_licenseKey "your-key-from-portal.cfx.re"
 set mysql_connection_string "mysql://fivem:password@localhost/fivem"
 ```
 
-- Use `set` for private values. `setr` sends a value to every client and `sets` publishes it in the server list.
+- Pro soukromé hodnoty používej `set`. `setr` pošle hodnotu každému klientovi a `sets` ji zveřejní v seznamu serverů.
 
-## 2. Remote console off
+## 2. Vzdálená konzole vypnutá
 
-RCON (remote console over UDP) is off as long as `rcon_password` is not set. Manage the server from txAdmin instead.
+RCON (vzdálená konzole přes UDP) je vypnutý, dokud není nastaveno `rcon_password`. Server raději spravuj z txAdmin.
 
 {: .warning }
-**Pozor:** If you really need RCON, use a long random password and never reuse it. Anyone with it controls the server.
+**Pozor:** Pokud RCON opravdu potřebuješ, použij dlouhé náhodné heslo a nikdy ho nepoužívej jinde. Kdokoli s ním ovládá server.
 
-## 3. Refuse Script Hook
+## 3. Odmítni Script Hook
 
 ```cfg
 sv_scriptHookAllowed 0
 ```
 
-`0` (false) is the default: keep it. Allowing Script Hook V lets players run local mod menus on your server.
+`0` (false) je výchozí hodnota: ponech ji. Povolení Script Hook V umožní hráčům spouštět na tvém serveru lokální mod menu.
 
-## 4. Steam identifiers (optional)
+## 4. Identifikátory Steam (volitelné)
 
-`steam_webApiKey` no longer works (since 2026-11-04). If your rules or scripts rely on `steam:` identifiers, require a linked Steam account instead:
+`steam_webApiKey` už nefunguje (od 2026-11-04). Pokud se tvá pravidla nebo skripty opírají o identifikátory `steam:`, vyžaduj místo toho propojený účet Steam:
 
 ```cfg
 set sv_enforceSteamAuth true
 ```
 
-Otherwise prefer the `license:` or `fivem:` identifiers, which every player has.
+Jinak dávej přednost identifikátorům `license:` nebo `fivem:`, které má každý hráč.
 
-## 5. Permissions with ACE
+## 5. Oprávnění pomocí ACE
 
-FiveM's built-in access control gives rights (**ACEs**) to **principals** (groups or players). Give admin rights to identifiers, never to names:
+Vestavěná správa přístupu FiveM uděluje práva (**ACE**) **principalům** (skupinám nebo hráčům). Admin práva dávej identifikátorům, nikdy jménům:
 
 ```cfg
 # rights of the admin group
@@ -71,39 +71,37 @@ add_principal identifier.fivem:1234567 group.admin
 ```
 
 {: .tip }
-**Tip:** Frameworks map their own groups to ACE (`group.admin`, `qbcore.god`…): follow your framework's guide. txAdmin has its own admin accounts and permissions, separate from in-game ACE.
+**Tip:** Frameworky mapují své vlastní skupiny na ACE (`group.admin`, `qbcore.god`…): řiď se návodem svého frameworku. txAdmin má vlastní účty správců a oprávnění, oddělené od ACE ve hře.
 
-## 6. Hide player IPs
+## 6. Skryj IP hráčů
 
 ```cfg
 set sv_endpointPrivacy true
 ```
 
-Player IP addresses are then hidden from public server reports.
+IP adresy hráčů jsou pak skryty ve veřejných hlášeních o serveru.
 
-## 7. Never run leaked scripts
+## 7. Nikdy nespouštěj uniklé skripty
 
-Leaked, "nulled" or cracked resources are a common way to plant **backdoors**: hidden code that gives a stranger admin rights, runs commands, steals your database or your license key, or calls a remote server. They also break the Cfx terms and the author's rights.
+Uniklé, „nulled“ nebo crackované resourcy jsou častým způsobem, jak podstrčit **backdoory**: skrytý kód, který cizinci dává práva správce, spouští příkazy, krade tvou databázi nebo licenční klíč, nebo volá vzdálený server. Porušují také podmínky Cfx a práva autora.
 
-- Download resources only from their author (GitHub releases, the author's store, Cfx Portal for escrowed assets).
-- Before installing a free script from an unknown source, search it for `PerformHttpRequest`, `load(`, `assert(load`, long encoded strings and obfuscated code.
-- Paid resources protected with Asset Escrow are delivered to your Cfx account: you never need a "free copy".
+- Resourcy stahuj jen od jejich autora (vydání na GitHubu, obchod autora, Cfx Portal pro assety pod escrow).
+- Než nainstaluješ bezplatný skript z neznámého zdroje, prohledej ho na `PerformHttpRequest`, `load(`, `assert(load`, dlouhé zakódované řetězce a obfuskovaný kód.
+- Placené resourcy chráněné Asset Escrow se doručují na tvůj účet Cfx: „bezplatnou kopii“ nikdy nepotřebuješ.
 
-## 8. Server-side checks in your own scripts
+## 8. Kontroly na serveru ve vlastních skriptech
 
-The client can be modified: never trust what it sends. The server must check permissions, distances, amounts and cooldowns for every event that gives money or items. Turn on `setr sv_stateBagStrictMode true` when your resources write state bags only from the server (see [State bags](../basics/state-bags.md)).
+Klienta lze upravit: nikdy nevěř tomu, co posílá. Server musí u každého eventu, který dává peníze nebo předměty, kontrolovat oprávnění, vzdálenosti, částky a cooldowny. Zapni `setr sv_stateBagStrictMode true`, když tvé resourcy zapisují state bagy jen ze serveru (viz [State bagy](../basics/state-bags.md)).
 
-## Checklist
+## Kontrolní seznam
 
-| Item | Done when |
+| Položka | Hotovo, když |
 |---|---|
-| License key and passwords | in `secrets.cfg`, not shared |
-| RCON | `rcon_password` not set |
+| Licenční klíč a hesla | v `secrets.cfg`, nesdíleno |
+| RCON | `rcon_password` nenastaveno |
 | Script Hook | `sv_scriptHookAllowed 0` |
-| Admins | ACE on identifiers, txAdmin accounts with strong passwords |
-| txAdmin port 40120 | closed to the internet or limited to your IP |
-| Resources | from their authors only, kept up to date ([Update the server](update.md)) |
-
-<small>Technické popisy jsou v angličtině.</small>
+| Správci | ACE na identifikátorech, účty txAdmin se silnými hesly |
+| Port txAdmin 40120 | uzavřen do internetu nebo omezen na tvou IP |
+| Resourcy | jen od autorů, udržované aktuální ([Aktualizace serveru](update.md)) |
 
 <small>Zdroje: [Cfx: server commands (rcon_password, sv_scriptHookAllowed, sv_enforceSteamAuth, add_ace)](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: built-in ACL security](https://docs.fivem.net/docs/cookbook/2021/07/17/quick-note-on-using-built-in-acl-security/), [Cfx: txAdmin permissions](https://docs.fivem.net/docs/resources/txAdmin/permissions/), [Cfx: what's changed in FiveM for GTAV Enhanced](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [Cfx: Asset Escrow](https://docs.fivem.net/docs/server-manual/asset-escrow/). Navštíveno 2026-12-13.</small>

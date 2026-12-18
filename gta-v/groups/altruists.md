@@ -7,7 +7,7 @@ nav_exclude: true
 description: "A religious cult with a camp in the Chiliad Mountain State Wilderness. Trevor is listed as a former affiliate. In the game data its peds use the group named…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/gangs.html"
+nav_url: "/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

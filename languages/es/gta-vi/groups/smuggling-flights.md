@@ -1,5 +1,5 @@
 ---
-title: "Smuggling flights and boat runs"
+title: "Vuelos de contrabando y viajes en barco"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
@@ -12,16 +12,16 @@ nav_url: "/es/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Smuggling flights and boat runs
+# Vuelos de contrabando y viajes en barco
 
 <details class="dd-spoiler"><summary>Spoiler: detalles de la historia. Haz clic para mostrar.</summary>
 
-Drug and weapon runs for Brian Heder's crew and Pilot Pete, including the five-part chain The Last Mile. Rivals: IAA, LTF agents. Seen in: Clear Skies, Company Property, Passing the Torch, Backseat Pilot, Hostile Takeover, Stormy Weather, Over and Out.
+Transportes de drogas y armas para el equipo de Brian Heder y Pilot Pete, incluida la cadena de cinco partes The Last Mile. Rivales: IAA, agentes de la LTF. Visto en: Clear Skies, Company Property, Passing the Torch, Backseat Pilot, Hostile Takeover, Stormy Weather, Over and Out.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipo de fuente</dt><dd><span class="vval">Job crime</span></dd></div>
+<div><dt>Tipo de fuente</dt><dd><span class="vval">Trabajo criminal</span></dd></div>
 <div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Key Lento, Capri</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval"><a href="../characters.html">Brian Heder, Donnie Carter</a></span></dd></div>
@@ -33,5 +33,3 @@ Drug and weapon runs for Brian Heder's crew and Pilot Pete, including the five-p
 - <a href="https://gta.wiki/w/Missions_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki: Missions in GTA VI</a>
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

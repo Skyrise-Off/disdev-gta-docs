@@ -1,21 +1,21 @@
 ---
-title: "Garbage collector"
+title: "Gunoier"
 parent: "Transport și livrări"
 grand_parent: "Meserii roleplay"
 nav_order: 22
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/garbage.html"
-description: "Collecting the bins of the city with a garbage truck."
+description: "Colectarea tomberoanelor din oraș cu un camion de gunoi."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Garbage collector
+# Gunoier
 
-Collecting the bins of the city with a garbage truck.
+Colectarea tomberoanelor din oraș cu un camion de gunoi.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -47,14 +47,12 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Collection rounds
-- Recycling points
-- Teamwork with a partner
+- Ture de colectare
+- Puncte de reciclare
+- Muncă în echipă cu un partener
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

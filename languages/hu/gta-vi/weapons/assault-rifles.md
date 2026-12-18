@@ -17,7 +17,7 @@ generated: true
 | Fegyver | Hol szerezhető be | Megbízhatóság |
 |---|---|---|
 | **Kozlov KZ-59**<br><small>Gyártó: Kozlov</small> | Ammu-Nation, feloldás után | Egy forrás |
-| **Duke 556**<br><small>Gyártó: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Egy forrás |
+| **Duke 556**<br><small>Gyártó: Duke</small> | Ammu-Nation <small>(vadászbolt is)</small> | Egy forrás |
 | **Kozlov Hind**<br><small>Gyártó: Kozlov</small> | Ammu-Nation | Egy forrás |
 | **Hillinger Heathen**<br><small>Gyártó: Hillinger</small> | Csak a bővített Ammu-Nation | Egy forrás |
 | **ADB FRA**<br><small>Gyártó: ADB</small> | Ammu-Nation, feloldás után | Egy forrás |
@@ -29,5 +29,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

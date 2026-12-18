@@ -16,7 +16,7 @@ nav_url: "/pl/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: szczegóły fabuły. Kliknij, aby pokazać.</summary>
 
-Salvadoran street gang in Hamlet, led by Terro, known for violence, extortion and meth. It sells crystal meth for Final Chapter MC. Its colour is blue. Rivals: Mia Caminos, Lucia Caminos, Viper (internal coup). Allies: Final Chapter MC (above them in the chain). Seen in: Mami Knows Best, South Leonida Real Estate, Protective Custody (appearance).
+Salwadorski gang uliczny w Hamlet, prowadzony przez Terro, znany z przemocy, wymuszeń i mety. Sprzedaje crystal meth dla Final Chapter MC. Jego kolor to niebieski. Rywale: Mia Caminos, Lucia Caminos, Viper (wewnętrzny przewrót). Sojusznicy: Final Chapter MC (wyżej w łańcuchu). Występuje w: Mami Knows Best, South Leonida Real Estate, Protective Custody (pojawienie się).
 
 </details>
 
@@ -33,5 +33,3 @@ Salvadoran street gang in Hamlet, led by Terro, known for violence, extortion an
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (M7, Hamlet, 2 operations)</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

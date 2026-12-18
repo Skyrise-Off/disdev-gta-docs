@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část I</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Lamar Davis</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Franklin's House, Strawberry, Rogers Salvage &amp; Scrap, La Puerta</span></dd></div>
@@ -35,15 +35,13 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 10 headshot kills.
-- **Unmarked**: Lose little health and armour.
-- **Mission Time**: Under 10:30 in total.
+- **Accuracy**: Přesnost střelby: 60 % nebo lepší.
+- **Headshots**: 10 zabití střelou do hlavy.
+- **Unmarked**: Ztrať málo zdraví a ochrany.
+- **Mission Time**: Celkem pod 10:30.
 
 ## Odemčený obsah
 
-- Director Mode: Lamar Davis and Stretch
+- Director Mode: Lamar Davis a Stretch
 
 <small>Zdroje: GTA Wiki ([The Long Stretch](https://gta.fandom.com/wiki/The_Long_Stretch)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

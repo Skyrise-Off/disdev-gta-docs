@@ -1,21 +1,21 @@
 ---
-title: "Construction worker"
+title: "Bauarbeiter"
 parent: "Landwirtschaft und Alltag"
 grand_parent: "Roleplay-Jobs"
 nav_order: 34
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/construction.html"
-description: "Building sites and road works with heavy machines."
+description: "Baustellen und Straßenarbeiten mit schweren Maschinen."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Construction worker
+# Bauarbeiter
 
-Building sites and road works with heavy machines.
+Baustellen und Straßenarbeiten mit schweren Maschinen.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-Idee</span></dd></div>
@@ -55,14 +55,12 @@ Diese Seite ist eine Roleplay-Idee und nichts, was das Spiel zeigt: nur die Jobn
 
 ## Ideen für Aktivitäten
 
-- Moving earth
-- Pouring concrete
-- Road works
+- Erde bewegen
+- Beton gießen
+- Straßenbau
 
 ## Quellen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = vom Spiel gezeigte Jobs und Aktivitäten; frameworks = Standard-Jobs und -Gangs, gelesen im öffentlichen Code (Commit und Datum angegeben); ideas = Roleplay-Job-Ideen von DisDev, keine Fakten des Spiels.
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

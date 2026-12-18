@@ -39,8 +39,6 @@ O wiki não lista objetivos de medalha de ouro.
 
 ## Conteúdo desbloqueado
 
-- Access to GTA Online
+- Acesso ao GTA Online
 
 <small>Fontes: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

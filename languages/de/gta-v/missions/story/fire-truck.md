@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Los Santos, Teil III</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 ## Goldmedaillen-Ziele
 
-- **What is your Emergency?**: Dial 911 for the fire department.
-- **Not a Scratch**: The Fire Truck handed over without a scratch.
+- **What is your Emergency?**: Die 911 für die Feuerwehr wählen.
+- **Not a Scratch**: Den Fire Truck ohne Kratzer übergeben.
 
 
 <small>Quellen: GTA Wiki ([Fire Truck (mission)](https://gta.fandom.com/wiki/Fire_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

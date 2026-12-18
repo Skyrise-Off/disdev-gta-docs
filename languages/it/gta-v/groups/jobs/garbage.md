@@ -1,21 +1,21 @@
 ---
-title: "Garbage collector"
+title: "Netturbino"
 parent: "Trasporti e consegne"
 grand_parent: "Lavori roleplay"
 nav_order: 22
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/garbage.html"
-description: "Collecting the bins of the city with a garbage truck."
+description: "Raccolta dei bidoni della città con un camion della spazzatura."
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/groups/jobs.html"
+nav_url: "/it/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Garbage collector
+# Netturbino
 
-Collecting the bins of the city with a garbage truck.
+Raccolta dei bidoni della città con un camion della spazzatura.
 
 <dl class="dd-facts">
 <div><dt>Modalità</dt><dd><span class="vval">Idea roleplay</span></dd></div>
@@ -47,14 +47,12 @@ Questa pagina è un’idea di roleplay, non qualcosa che il gioco mostra: solo i
 
 ## Idee di attività
 
-- Collection rounds
-- Recycling points
-- Teamwork with a partner
+- Giri di raccolta
+- Punti di riciclaggio
+- Lavoro di squadra con un collega
 
 ## Fonti
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = lavori e attività mostrati dal gioco; frameworks = lavori e gang predefiniti letti nel codice pubblico (con commit e data); ideas = idee di lavori roleplay di DisDev, non fatti del gioco.
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

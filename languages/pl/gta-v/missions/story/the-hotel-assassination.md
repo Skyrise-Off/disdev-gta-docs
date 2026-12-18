@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część II</span></dd></div>
 <div><dt>Seria</dt><dd><span class="vval">Lester's Assassinations</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
@@ -36,9 +36,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 ## Cele złotego medalu
 
-- **Sniper Boy**: Target killed with a sniper rifle.
+- **Sniper Boy**: Cel zabity z karabinu snajperskiego.
 
 
 <small>Źródła: GTA Wiki ([The Hotel Assassination](https://gta.fandom.com/wiki/The_Hotel_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

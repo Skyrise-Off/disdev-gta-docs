@@ -4,7 +4,7 @@ parent: "Vejledninger"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/da/fivem/tutorials/clothing.html"
-description: "Add-on clothing adds new pieces to the multiplayer characters (mp_m_freemode_01 for men, mp_f_freemode_01 for women) without replacing the game's own…"
+description: "Tilføjet tøj giver nye stykker til multiplayer-karaktererne (mp_m_freemode_01 til mænd, mp_f_freemode_01 til kvinder) uden at erstatte spillets eget tøj.…"
 lang: "da"
 generated: true
 ---
@@ -13,28 +13,28 @@ generated: true
 
 # Tilføj tøj
 
-Add-on clothing adds new pieces to the multiplayer characters (`mp_m_freemode_01` for men, `mp_f_freemode_01` for women) without replacing the game's own clothes. Packs of uniforms (often called EUP-style packs) work this way.
+Tilføjet tøj giver nye stykker til multiplayer-karaktererne (`mp_m_freemode_01` til mænd, `mp_f_freemode_01` til kvinder) uden at erstatte spillets eget tøj. Pakker med uniformer (ofte kaldt EUP-pakker) fungerer på denne måde.
 
 {: .warning }
-**Advarsel:** Use only packs you have the right to use. Many uniform packs are under their authors' terms; do not stream content ripped from paid or leaked packs.
+**Advarsel:** Brug kun pakker, du har ret til at bruge. Mange uniformspakker er under deres forfatteres vilkår; stream ikke indhold, der er revet ud af betalte eller lækkede pakker.
 
-## How an add-on pack is named
+## Sådan navngives en tilføjet pakke
 
-Every pack has a **collection name**, for example `mp_m_freemode_01_mypack`. Every file of the pack starts with it:
+Hver pakke har et **samlingsnavn** (collection name), for eksempel `mp_m_freemode_01_mypack`. Hver fil i pakken starter med det:
 
-| File | Role |
+| Fil | Rolle |
 |---|---|
-| `mp_m_freemode_01_mypack.ymt` | List of the pack's drawables and textures for the male model |
-| `mp_m_freemode_01_mypack^jbib_000_u.ydd` | Drawable 0 of component `jbib` (tops) |
-| `mp_m_freemode_01_mypack^jbib_diff_000_a_uni.ytd` | Texture `a` of that drawable |
-| `mp_m_freemode_01_p_mypack^p_head_000.ydd` | A prop (hats: `p_head`) |
-| `mp_m_freemode_01_mypack.meta` (optional) | Shop data (`SHOP_PED_APPAREL_META_FILE`) |
+| `mp_m_freemode_01_mypack.ymt` | Liste over pakkens drawables og teksturer til den mandlige model |
+| `mp_m_freemode_01_mypack^jbib_000_u.ydd` | Drawable 0 af komponenten `jbib` (overdele) |
+| `mp_m_freemode_01_mypack^jbib_diff_000_a_uni.ytd` | Tekstur `a` til den drawable |
+| `mp_m_freemode_01_p_mypack^p_head_000.ydd` | En prop (hatte: `p_head`) |
+| `mp_m_freemode_01_mypack.meta` (valgfri) | Butiksdata (`SHOP_PED_APPAREL_META_FILE`) |
 
-The same set exists with `mp_f_freemode_01` for the female model. Names are all lower case.
+Det samme sæt findes med `mp_f_freemode_01` til den kvindelige model. Navne er alle med små bogstaver.
 
-## 1. Build the resource
+## 1. Byg resourcen
 
-Tools such as grzyClothTool or durty-cloth-tool generate the whole resource from your models. A typical result:
+Værktøjer som grzyClothTool eller durty-cloth-tool genererer hele resourcen ud fra dine modeller. Et typisk resultat:
 
 ```text
 resources/[clothing]/mypack/
@@ -60,46 +60,44 @@ data_file 'SHOP_PED_APPAREL_META_FILE' 'mp_f_freemode_01_mypack.meta'
 ```
 
 {: .note }
-**Bemærk:** The `.meta` files are only needed for shop data (names, prices, outfits used by the game's own stores). Without them, the pieces are still streamed and selectable by index.
+**Bemærk:** `.meta`-filerne er kun nødvendige til butiksdata (navne, priser, outfits brugt af spillets egne butikker). Uden dem streames stykkerne stadig og kan vælges via indeks.
 
-## 2. Start it
+## 2. Start den
 
 ```cfg
 ensure mypack
 ```
 
-Start clothing packs before your clothing menu resource. Reconnect to load them.
+Start tøjpakker før din resource med tøjmenu. Opret forbindelse igen for at indlæse dem.
 
-## 3. Know the limits
+## 3. Kend grænserne
 
-| Limit | Value (community-tested, varies with the build) |
+| Grænse | Værdi (testet af fællesskabet, varierer med builden) |
 |---|---|
-| Drawables per component, per `.ymt` | 128 (`000` to `127`); split bigger sets into several packs |
-| Textures per drawable | 26 (`a` to `z`) |
-| `.ymt` files per gender | about 80 to 100 in total, game included; too many crash `SetPlayerModel` |
-| Props in the whole game, per gender | about 255 (game and add-ons together) |
+| Drawables pr. komponent, pr. `.ymt` | 128 (`000` til `127`); del større sæt op i flere pakker |
+| Teksturer pr. drawable | 26 (`a` til `z`) |
+| `.ymt`-filer pr. køn | cirka 80 til 100 i alt, spillet inkluderet; for mange får `SetPlayerModel` til at gå ned |
+| Props i hele spillet, pr. køn | cirka 255 (spillet og tilføjelser tilsammen) |
 
 {: .tip }
-**Tip:** Merge small packs into a few bigger ones with a cloth tool: the number of `.ymt` files is the limit servers reach first.
+**Tip:** Slå små pakker sammen til nogle få større med et tøjværktøj: antallet af `.ymt`-filer er den grænse, servere rammer først.
 
-## 4. Save clothes the right way in scripts
+## 4. Gem tøj på den rigtige måde i scripts
 
-Each game update adds official collections **before** the custom ones, so the global index of an add-on piece changes after a [build](../basics/sv-enforcegamebuild.md) change. Save a piece as **collection name + local index** with the collection natives (`GetPedDrawableVariationCollectionName`, `GetPedDrawableVariationCollectionLocalIndex`, `SetPedCollectionComponentVariation`), and outfits keep working after updates.
+Hver spilopdatering tilføjer officielle samlinger **før** de brugerdefinerede, så det globale indeks for et tilføjet stykke ændres efter et skift af [build](../basics/sv-enforcegamebuild.md). Gem et stykke som **samlingsnavn + lokalt indeks** med samlings-nativesene (`GetPedDrawableVariationCollectionName`, `GetPedDrawableVariationCollectionLocalIndex`, `SetPedCollectionComponentVariation`), så virker outfits stadig efter opdateringer.
 
-## Troubleshooting
+## Fejlfinding
 
-| Problem | Fix |
+| Problem | Løsning |
 |---|---|
-| Pieces do not appear in the menu | Pack not started, names not matching the `.ymt` collection name, or the menu caches old counts: restart it. |
-| Crash when changing the player model | Too many `.ymt` files per gender: merge packs. |
-| Invisible body parts or holes | The piece hides skin it should not, or a wrong `_u`/`_r` variant; fix in the cloth tool. |
-| Wrong pieces after a game build change | Global indexes shifted: use collection-based saving (step 4). |
-| Textures blurry or missing | Oversized `.ytd`: see [Streaming and asset limits](streaming.md). |
+| Stykker vises ikke i menuen | Pakken er ikke startet, navnene svarer ikke til `.ymt`-samlingsnavnet, eller menuen cacher gamle antal: genstart den. |
+| Nedbrud, når spillermodellen skiftes | For mange `.ymt`-filer pr. køn: slå pakker sammen. |
+| Usynlige kropsdele eller huller | Stykket skjuler hud, det ikke bør, eller en forkert `_u`/`_r`-variant; ret det i tøjværktøjet. |
+| Forkerte stykker efter et skift af spilbuild | Globale indeks er flyttet: brug samlingsbaseret lagring (trin 4). |
+| Teksturer slørede eller manglende | For stor `.ytd`: se [Streaming og assetgrænser](streaming.md). |
 
-## Next steps
+## Næste skridt
 
-- [Streaming and asset limits](streaming.md).
-
-<small>Tekniske beskrivelser er på engelsk.</small>
+- [Streaming og assetgrænser](streaming.md).
 
 <small>Kilder: [Cfx: data files (SHOP_PED_APPAREL_META_FILE)](https://docs.fivem.net/docs/game-references/data-files/), [Cfx: drawable components and props by collection](https://docs.fivem.net/docs/scripting-manual/using-new-game-features/collection-based-natives/), [Cfx forum: stream clothes and props as add-ons](https://forum.cfx.re/t/how-to-stream-clothes-and-props-as-addons-for-mp-freemode-models/3345474), [durty-cloth-tool wiki: YMT game limit](https://github.com/DurtyFree/durty-cloth-tool/wiki/YMT-Game-Limit-And-Crash-Issues). Set den 2026-12-13.</small>

@@ -4,7 +4,7 @@ parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/chelonia.html"
-description: "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions."
+description: "Secte religieuse mentionnée uniquement par des pin's émaillés dans un emballage de marque d'avoine. Ni lieu, ni membres, ni missions."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/fr/gta-vi/groups/gangs.html"
 
 # Chelonia
 
-Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions.
+Secte religieuse mentionnée uniquement par des pin's émaillés dans un emballage de marque d'avoine. Ni lieu, ni membres, ni missions.
 
 <dl class="dd-facts">
-<div><dt>Nature de la source</dt><dd><span class="vval">Cult</span></dd></div>
+<div><dt>Nature de la source</dt><dd><span class="vval">Secte</span></dd></div>
 <div><dt>Fiabilité</dt><dd><span class="vval">Une seule source</span></dd></div>
 </dl>
 
@@ -26,5 +26,3 @@ Religious cult only mentioned through enamel pins in oat-brand packaging. No pla
 - <a href="https://gta.wiki/w/Chelonia" target="_blank" rel="noopener">GTA Wiki: Chelonia</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

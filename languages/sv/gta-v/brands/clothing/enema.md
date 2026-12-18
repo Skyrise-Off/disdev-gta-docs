@@ -19,12 +19,12 @@ nav_url: "/sv/gta-v/brands/clothing.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Enema-GTAV-Logo-Texture.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Fashion brand</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Modemärke</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">1922</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>Enema-GTAV-Logo-Texture.png</code></span></dd></div>
 </dl>
 
@@ -39,5 +39,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Enema](https://gta.fandom.com/wiki/Enema)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

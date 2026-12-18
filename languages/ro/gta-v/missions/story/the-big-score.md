@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea III</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Subtle, Vanilla Unicorn, Strawberry, De Santa Residence, Obvious, Vanilla Unicorn, Arcadius Business Center, McKenzie Field Hangar</span></dd></div>
@@ -37,15 +37,13 @@ Această misiune este un jaf: [The Big Score](../../heists/the-big-score.md).
 
 ## Obiective pentru medalia de aur
 
-- **Headshots**: 20 headshot kills.
-- **Signal Man**: Fewer than 10 traffic light switches.
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 20 headshot kills.
-- **Time**: Under 16:00 in total.
-- **Cha-Ching**: Gold dropped on the train in under 30 s.
-- **Accuracy**: Shooting accuracy: 60% or better.
+- **Headshots**: 20 de eliminări cu lovituri în cap.
+- **Signal Man**: Mai puțin de 10 schimbări de semafor.
+- **Accuracy**: Precizie de tragere: 60% sau mai mult.
+- **Headshots**: 20 de eliminări cu lovituri în cap.
+- **Time**: Sub 16:00 în total.
+- **Cha-Ching**: Aurul lăsat pe tren în sub 30 s.
+- **Accuracy**: Precizie de tragere: 60% sau mai mult.
 
 
 <small>Surse: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The United States armed forces of the game, based at Fort Zancudo near Mount Josiah in Blaine County. The peds are named Army, Army Officer, Army Grunt and…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

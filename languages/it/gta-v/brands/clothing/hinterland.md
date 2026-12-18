@@ -19,7 +19,7 @@ nav_url: "/it/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Hinterland-GTASA-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Fashion brand</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Marchio di moda</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">GTA San Andreas, GTA IV, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">1869</span></dd></div>
@@ -37,5 +37,3 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Hinterland](https://gta.fandom.com/wiki/Hinterland)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

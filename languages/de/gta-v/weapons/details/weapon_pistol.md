@@ -8,7 +8,7 @@ permalink: "/de/gta-v/weapons/details/weapon_pistol.html"
 description: "Komponenten und Lackierungen laut FiveM-Dokumentation."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/weapons/pistols.html"
+nav_url: "/de/gta-v/weapons/pistols.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -29,16 +29,14 @@ generated: true
 # Gangy, frakce a povolání
 
 <span id="groups-and-crime"></span><span id="law-enforcement-and-services-seen"></span><span id="jobs-businesses-and-activities-shown"></span>
-Facts about the gangs, services and jobs of GTA VI, each with its source and a confidence level. Rockstar's own pages come first. The wiki gta.wiki and guides (read on 17 December 2026) add more, always with a link and a confidence level; entries that mention story outcomes are folded behind a spoiler warning.
+Fakta o gangech, službách a pracích v GTA VI, každé se zdrojem a úrovní jistoty. Na prvním místě jsou stránky samotného Rockstaru. Wiki gta.wiki a průvodci (čteno 17. prosince 2026) přidávají další, vždy s odkazem a úrovní jistoty; záznamy zmiňující vyústění příběhu jsou skryté za varováním před spoilery.
 
 {% include cards.html items=page.cards %}
 
 ## Záměrně vynecháno
 
-- Entries whose wiki page is flagged as partly built from pre-release leaks: not published, not mentioned.
-- Vehicle lists of gangs and companies: they rest on one source, so they are not published.
-- Any official job list: none is public. The jobs below are activities and side hustles described by the wiki, not a job system.
+- Záznamy, jejichž stránka na wiki je označena jako částečně vytvořená z předvýdejních úniků: nepublikují se a nezmiňují.
+- Seznamy vozidel gangů a firem: opírají se o jediný zdroj, proto se nepublikují.
+- Jakýkoli oficiální seznam prací: žádný není veřejný. Níže uvedené práce jsou aktivity a přivýdělky popsané wiki, nikoli systém prací.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -27,7 +27,7 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Miejsce</dt><dd><span class="vval">Nieznane</span></dd></div>
 <div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a></span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Nagroda</dt><dd><span class="vval">$10,000 per bail jumper (if brought alive), $5,000 per bail jumper (if killed)</span></dd></div>
+<div><dt>Nagroda</dt><dd><span class="vval">$10,000 za zbiega (jeśli doprowadzony żywy), $5,000 za zbiega (jeśli zabity)</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Skrypty gry</dt><dd><span class="vval">skrypty tej postaci: <code>maude1</code>, <code>bailbond1</code>, <code>bailbond2</code>, <code>bailbond3</code>, <code>bailbond4</code>, <code>launcher_maude</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki nie podaje celów złotego medalu.
 
 
 <small>Źródła: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

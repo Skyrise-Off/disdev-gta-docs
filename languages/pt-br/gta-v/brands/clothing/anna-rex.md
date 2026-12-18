@@ -19,7 +19,7 @@ nav_url: "/pt-br/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AnnaRex-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Fashion retail chain</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Rede de varejo de moda</span></dd></div>
 <div><dt>Jogos</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
@@ -40,5 +40,3 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 <small>Fontes: GTA Wiki ([Anna Rex](https://gta.fandom.com/wiki/Anna_Rex)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

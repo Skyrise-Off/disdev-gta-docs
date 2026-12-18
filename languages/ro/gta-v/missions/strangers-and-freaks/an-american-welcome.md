@@ -35,11 +35,9 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Downed**: First immigrant stopped in under 30 s.
-- **Double Downed**: Second immigrant group stopped in under 55 s.
-- **Shock and Awe**: Every immigrant stopped with the stun gun.
+- **Downed**: Primul imigrant oprit în sub 30 s.
+- **Double Downed**: Al doilea grup de imigranți oprit în sub 55 s.
+- **Shock and Awe**: Toți imigranții opriți cu pistolul paralizant.
 
 
 <small>Surse: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

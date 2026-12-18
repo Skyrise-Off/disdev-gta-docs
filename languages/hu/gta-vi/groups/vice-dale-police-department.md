@@ -16,12 +16,12 @@ nav_url: "/hu/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: a történet részletei. Kattints a megjelenítéshez.</summary>
 
-County police of Vice-Dale County with a Tactical Response Unit (three stars), a Special Response Team for SWAT, and airport police. Livery: white and green; black ghost livery on the Landstalker XL. Seen in: The Cartel Heist (Forced Breakout).
+Vice-Dale County megyei rendőrsége Tactical Response Unittal (három csillag), SWAT-ként működő Special Response Teammel és repülőtéri rendőrséggel. Festés: fehér és zöld; fekete szellemfestés a Landstalker XL-en. Szerepel: The Cartel Heist (Forced Breakout).
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>A forrás fajtája</dt><dd><span class="vval">County police</span></dd></div>
+<div><dt>A forrás fajtája</dt><dd><span class="vval">Megyei rendőrség</span></dd></div>
 <div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div>
 <div><dt>Hely</dt><dd><span class="vval">Vice-Dale County, Vice City International Airport</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ County police of Vice-Dale County with a Tactical Response Unit (three stars), a
 - <a href="https://gta.wiki/w/Vice-Dale_Police_Department" target="_blank" rel="noopener">GTA Wiki: Vice-Dale Police Department</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

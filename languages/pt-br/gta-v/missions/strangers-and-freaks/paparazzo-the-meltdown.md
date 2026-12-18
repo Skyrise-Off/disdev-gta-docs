@@ -35,10 +35,8 @@ nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
 
 ## Objetivos de medalha de ouro
 
-- **Thick of It**: Keep near Poppy for the whole chase.
-- **DUI Diva**: Photo of Poppy once she is handcuffed.
+- **Thick of It**: Fique perto de Poppy durante toda a perseguição.
+- **DUI Diva**: Foto de Poppy depois de ela ser algemada.
 
 
 <small>Fontes: GTA Wiki ([Paparazzo - The Meltdown](https://gta.fandom.com/wiki/Paparazzo_-_The_Meltdown)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

@@ -35,9 +35,7 @@ nav_url: "/pl/gta-v/missions/side-missions.html"
 
 ## Cele złotego medalu
 
-- **No Fly Zone**: Target's helicopter shot down.
+- **No Fly Zone**: Helikopter celu zestrzelony.
 
 
 <small>Źródła: GTA Wiki ([The Construction Assassination](https://gta.fandom.com/wiki/The_Construction_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

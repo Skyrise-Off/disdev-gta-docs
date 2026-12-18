@@ -19,12 +19,12 @@ nav_url: "/nl/gta-v/companies/fast-food.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:TacoBomb-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Fast-food Mexican restaurant</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Mexicaans fastfoodrestaurant</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">1970</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval"><code>LCN: TBO</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Actief</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>TacoBomb-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Taco Bomb](https://gta.fandom.com/wiki/Taco_Bomb)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -25,7 +25,7 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Peter Dreyfuss</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Vinewood Hills, Los Santos</span></dd></div>
-<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, all 50 letter scraps found</span></dd></div>
+<div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, alle 50 briefflarden gevonden</span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beloning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">A Mystery, Solved</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Cut!**: Dreyfuss must die.
+- **Cut!**: Dreyfuss moet sterven.
 
 
 <small>Bronnen: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/software.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Down&Out-GTAV-PosterLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">File storage software</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Programvara för fillagring</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Bounty hunter"
+title: "Kopfgeldjäger"
 parent: "Sicherheit und Kopfgeld"
 grand_parent: "Roleplay-Jobs"
 nav_order: 30
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/bounty-hunter.html"
-description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
+description: "Von einem Kautionsbüro gesuchte Personen aufspüren und stellen. Kein Standard-Job der Frameworks."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bounty hunter
+# Kopfgeldjäger
 
-Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.
+Von einem Kautionsbüro gesuchte Personen aufspüren und stellen. Kein Standard-Job der Frameworks.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-Idee</span></dd></div>
@@ -40,18 +40,16 @@ Diese Seite ist eine Roleplay-Idee und nichts, was das Spiel zeigt: nur die Jobn
 
 ## Ideen für Aktivitäten
 
-- Tracking a target
-- Bringing a person to a bail office
-- Teaming up with police
+- Ein Ziel verfolgen
+- Eine Person zu einem Kautionsbüro bringen
+- Zusammenarbeit mit der Polizei
 
 ## Verwandte Seiten
 
-- <a href="bail-enforcement.html">Bail Office and bounties</a> (GTA Online)
+- <a href="bail-enforcement.html">Kautionsbüro und Kopfgelder</a> (GTA Online)
 
 ## Quellen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = vom Spiel gezeigte Jobs und Aktivitäten; frameworks = Standard-Jobs und -Gangs, gelesen im öffentlichen Code (Commit und Datum angegeben); ideas = Roleplay-Job-Ideen von DisDev, keine Fakten des Spiels.
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

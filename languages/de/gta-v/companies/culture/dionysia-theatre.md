@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/companies/culture.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:DionysiaTheatre-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Movie theater</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Kino</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">Criterion Theater</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Dionysia Theatre](https://gta.fandom.com/wiki/Dionysia_Theatre)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

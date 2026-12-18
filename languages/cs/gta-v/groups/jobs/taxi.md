@@ -1,21 +1,21 @@
 ---
-title: "Taxi driver"
+title: "Taxikář"
 parent: "Doprava a rozvoz"
 grand_parent: "Roleplayová povolání"
 nav_order: 18
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/taxi.html"
-description: "Drivers who carry players across the city for a fare."
+description: "Řidiči, kteří vozí hráče po městě za jízdné."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi driver
+# Taxikář
 
-Drivers who carry players across the city for a fare.
+Řidiči, kteří vozí hráče po městě za jízdné.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -42,19 +42,17 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Fares from the street or the radio
-- Airport runs
-- Night shifts
+- Jízdy z ulice nebo přes vysílačku
+- Jízdy na letiště
+- Noční směny
 
 ## Související stránky
 
-- <a href="taxi-jobs.html">Taxi jobs</a> (Příběhový režim)
-- <a href="taxi-work.html">Taxi Work</a> (GTA Online)
+- <a href="taxi-jobs.html">Práce taxikáře</a> (Příběhový režim)
+- <a href="taxi-work.html">Práce taxikáře</a> (GTA Online)
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

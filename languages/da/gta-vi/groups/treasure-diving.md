@@ -1,5 +1,5 @@
 ---
-title: "Treasure diving (Island Dreams)"
+title: "Skattedykning (Island Dreams)"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
@@ -12,16 +12,16 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Treasure diving (Island Dreams)
+# Skattedykning (Island Dreams)
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klik for at vise.</summary>
 
-Kenton Rees sends the player to dive sites for finds that he fences; also boat charters and a bachelor-party mission. Rivals: Sir Todd Bancroft. Seen in: Island Dreams, Search the Dive Sites, Check in with Kenton, Maritime Disputes.
+Kenton Rees sender spilleren til dykkersteder efter fund, som han afsætter; også bådcharter og en mission med polterabend. Rivaler: Sir Todd Bancroft. Set i: Island Dreams, Search the Dive Sites, Check in with Kenton, Maritime Disputes.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Activity job</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Aktivitet (job)</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Key Lento</span></dd></div>
 <div><dt>Karakterer</dt><dd><span class="vval"><a href="../characters.html">Kenton Rees</a></span></dd></div>
@@ -33,5 +33,3 @@ Kenton Rees sends the player to dive sites for finds that he fences; also boat c
 - <a href="https://gta.wiki/w/Island_Dreams" target="_blank" rel="noopener">GTA Wiki: Island Dreams</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

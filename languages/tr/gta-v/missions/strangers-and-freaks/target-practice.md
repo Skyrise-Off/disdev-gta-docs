@@ -35,11 +35,9 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **2 for 1**: Two coyotes killed with one bullet.
-- **Pop! Pop!**: The 3 tyres shot with 75% accuracy or better.
-- **Bad Signal**: The 3 satellite dishes shot with no miss.
+- **2 for 1**: İki çakal tek mermiyle öldürüldü.
+- **Pop! Pop!**: 3 lastik %75 veya daha iyi isabetle vuruldu.
+- **Bad Signal**: 3 uydu çanağı hiç ıskalamadan vuruldu.
 
 
 <small>Kaynaklar: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

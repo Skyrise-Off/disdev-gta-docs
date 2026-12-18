@@ -4,7 +4,7 @@ parent: "Eğitimler"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/tr/fivem/tutorials/install-linux.html"
-description: "Run FXServer on a Debian or Ubuntu machine (VPS or dedicated server), keep it running in the background, and manage it with txAdmin."
+description: "Bir Debian veya Ubuntu makinesinde (VPS veya dedicated server) FXServer çalıştır, arka planda çalışır durumda tut ve txAdmin ile yönet."
 lang: "tr"
 generated: true
 ---
@@ -13,20 +13,20 @@ generated: true
 
 # Linux’ta sunucu kurulumu
 
-Run FXServer on a Debian or Ubuntu machine (VPS or dedicated server), keep it running in the background, and manage it with txAdmin.
+Bir Debian veya Ubuntu makinesinde (VPS veya dedicated server) FXServer çalıştır, arka planda çalışır durumda tut ve txAdmin ile yönet.
 
 {: .note }
-**Not:** Cfx provides the Linux server as a courtesy port: problems are more likely to be fixed on Windows. Many hosts still run Linux without trouble.
+**Not:** Cfx, Linux server'ını bir nezaket portu olarak sunar: sorunların Windows'ta düzeltilme olasılığı daha yüksektir. Birçok host yine de Linux'u sorunsuz çalıştırır.
 
-## What you need
+## Neye ihtiyacın var
 
-- Debian 12 or Ubuntu 22.04/24.04 (64-bit), with `sudo`.
-- A license key from the [Cfx Portal](https://portal.cfx.re/).
-- An SSH connection to the machine.
+- `sudo` yetkisi olan Debian 12 veya Ubuntu 22.04/24.04 (64 bit).
+- [Cfx Portal](https://portal.cfx.re/)'dan bir lisans anahtarı.
+- Makineye bir SSH bağlantısı.
 
-## 1. Install the dependencies and a user
+## 1. Bağımlılıkları ve bir kullanıcı kur
 
-Never run the server as `root`. Create a user for it:
+Server'ı asla `root` olarak çalıştırma. Onun için bir kullanıcı oluştur:
 
 ```bash
 sudo apt update && sudo apt install -y xz-utils git wget tar screen ca-certificates
@@ -34,10 +34,10 @@ sudo adduser --disabled-password --gecos "" fivem
 sudo -iu fivem
 ```
 
-## 2. Download and extract the artifacts
+## 2. Artifact'ları indir ve çıkar
 
-1. Open the [Linux artifacts page](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/) and copy the link of **Latest Recommended** (`fx.tar.xz`).
-2. Download and extract it into its own folder:
+1. [Linux artifact sayfasını](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/) aç ve **Latest Recommended** bağlantısını kopyala (`fx.tar.xz`).
+2. Kendi klasörüne indir ve çıkar:
 
 ```bash
 mkdir -p ~/FXServer/server && cd ~/FXServer/server
@@ -45,32 +45,32 @@ wget -O fx.tar.xz "PASTE-THE-ARTIFACT-LINK-HERE"
 tar xf fx.tar.xz && rm fx.tar.xz
 ```
 
-You now have `run.sh` and an `alpine/` folder.
+Artık `run.sh` ve bir `alpine/` klasörün var.
 
 {: .note }
-**Not:** On FiveM for GTAV Enhanced, the archive is named `cfx-server-linux_x64`.
+**Not:** GTAV Enhanced için FiveM'de arşivin adı `cfx-server-linux_x64`'tür.
 
-## 3. First start with txAdmin
+## 3. txAdmin ile ilk başlatma
 
 ```bash
 cd ~/FXServer/server
 bash run.sh
 ```
 
-Without `+exec`, the server starts txAdmin. The console prints an address on port **40120** and a PIN: open `http://YOUR-IP:40120` in a browser and follow the same steps as on Windows (link your Cfx account, password, recipe, license key). See [Install a server on Windows](install-windows.md), step 3.
+`+exec` olmadan server txAdmin'i başlatır. Konsol **40120** portunda bir adres ve bir PIN yazdırır: tarayıcıda `http://YOUR-IP:40120` adresini aç ve Windows'takiyle aynı adımları izle (Cfx hesabını bağla, parola, recipe, lisans anahtarı). Bkz. [Windows'ta server kur](install-windows.md), adım 3.
 
-## 4. Keep it running
+## 4. Çalışır durumda tut
 
-Pick one of the two ways.
+İki yoldan birini seç.
 
-**screen (quick):**
+**screen (hızlı):**
 
 ```bash
 screen -S fivem bash ~/FXServer/server/run.sh
 # leave the console: Ctrl+A then D     come back: screen -r fivem
 ```
 
-**systemd (starts with the machine, restarts on crash):** as an admin user, create `/etc/systemd/system/fivem.service`:
+**systemd (makineyle birlikte başlar, çökünce yeniden başlar):** bir yönetici kullanıcıyla `/etc/systemd/system/fivem.service` dosyasını oluştur:
 
 ```ini
 [Unit]
@@ -90,7 +90,7 @@ RestartSec=10
 WantedBy=multi-user.target
 ```
 
-Then:
+Sonra:
 
 ```bash
 sudo systemctl daemon-reload
@@ -99,9 +99,9 @@ sudo journalctl -u fivem -f      # follow the console output
 ```
 
 {: .tip }
-**İpucu:** With systemd you lose the interactive console; use the txAdmin *Live Console* page instead.
+**İpucu:** systemd ile etkileşimli konsolu kaybedersin; bunun yerine txAdmin *Live Console* sayfasını kullan.
 
-## 5. Open the ports
+## 5. Portları aç
 
 ```bash
 sudo ufw allow 30120/tcp
@@ -111,23 +111,21 @@ sudo ufw enable
 ```
 
 {: .warning }
-**Dikkat:** Port 40120 (txAdmin) is reachable by default. Either allow it only from your own IP (`sudo ufw allow from YOUR.IP to any port 40120 proto tcp`) or use an SSH tunnel (`ssh -L 40120:localhost:40120 user@server`).
+**Dikkat:** 40120 portu (txAdmin) varsayılan olarak erişilebilirdir. Ya yalnızca kendi IP'nden izin ver (`sudo ufw allow from YOUR.IP to any port 40120 proto tcp`) ya da bir SSH tüneli kullan (`ssh -L 40120:localhost:40120 user@server`).
 
-## Troubleshooting
+## Sorun giderme
 
-| Problem | Fix |
+| Sorun | Çözüm |
 |---|---|
-| `tar: xz: Cannot exec` | Install `xz-utils`. |
-| `Permission denied` on `run.sh` | Run it with `bash run.sh`, or `chmod +x run.sh`. |
-| txAdmin page does not open | Port 40120 blocked by ufw or by the host's firewall panel. |
-| Server stops when you close SSH | Start it in `screen` or as a systemd service. |
-| Database connection refused | MariaDB not installed or not started: see [Set up the database](database.md). |
+| `tar: xz: Cannot exec` | `xz-utils` kur. |
+| `run.sh` üzerinde `Permission denied` | `bash run.sh` ile çalıştır veya `chmod +x run.sh`. |
+| txAdmin sayfası açılmıyor | 40120 portu ufw veya host'un güvenlik duvarı paneli tarafından engelleniyor. |
+| SSH'ı kapatınca server duruyor | Onu `screen` içinde veya bir systemd servisi olarak başlat. |
+| Veri tabanı bağlantısı reddedildi | MariaDB kurulu değil veya başlatılmadı: bkz. [Veri tabanını kur](database.md). |
 
-## Next steps
+## Sonraki adımlar
 
-- [Set up the database](database.md) and [install a framework](framework.md).
-- [Basic security](security.md).
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+- [Veri tabanını kur](database.md) ve [bir framework kur](framework.md).
+- [Temel güvenlik](security.md).
 
 <small>Kaynaklar: [Cfx: vanilla server (Linux)](https://docs.fivem.net/docs/server-manual/setting-up-a-server-vanilla/#linux), [Cfx: txAdmin](https://docs.fivem.net/docs/resources/txAdmin/), [Linux artifacts](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/), [ESX: installation (Linux)](https://documentation.esx-framework.org/legacy/installation), [systemd.service manual](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html). Erişim tarihi: 2026-12-13.</small>

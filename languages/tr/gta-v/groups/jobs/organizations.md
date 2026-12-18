@@ -1,21 +1,21 @@
 ---
-title: "Organizations (CEO and VIP)"
+title: "Organizations (CEO ve VIP)"
 parent: "GTA Online işleri"
 grand_parent: "Meslekler"
 nav_order: 7
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/organizations.html"
-description: "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store…"
+description: "Bir CEO veya VIP, SecuroServ ağı üzerinden organizasyon yönetir: ortaklar ve koruma işe alır, ofis satın alır, Vehicle Cargo için araç bulur, depolardan…"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Organizations (CEO and VIP)
+# Organizations (CEO ve VIP)
 
-A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.
+Bir CEO veya VIP, SecuroServ ağı üzerinden organizasyon yönetir: ortaklar ve koruma işe alır, ofis satın alır, Vehicle Cargo için araç bulur, depolardan Special Cargo'yu depolar ve satar. Vehicle Cargo görevleri Special Vehicle Work görevlerinin kilidini açar.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -48,12 +48,10 @@ A CEO or VIP runs an organization through the SecuroServ network: hire associate
 
 ## İlgili sayfalar
 
-- <a href="security.html">Security guard and convoy driver</a> (Roleplay fikri)
+- <a href="security.html">Güvenlik görevlisi ve konvoy sürücüsü</a> (Roleplay fikri)
 
 ## Kaynaklar
 
 - <a href="https://gta.fandom.com/wiki/Organizations" target="_blank" rel="noopener">GTA Wiki: Organizations</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

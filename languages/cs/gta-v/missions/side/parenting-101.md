@@ -27,7 +27,7 @@ nav_url: "/cs/gta-v/missions/side-missions.html"
 <div><dt>Místo</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">Michael se zase může scházet s Jimmym</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">Neznámé</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki neuvádí žádný cíl zlaté medaile.
 
 
 <small>Zdroje: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

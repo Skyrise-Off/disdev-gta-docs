@@ -25,7 +25,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Megbízó</dt><dd><span class="vval">Peter Dreyfuss</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Vinewood Hills, Los Santos</span></dd></div>
-<div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, all 50 letter scraps found</span></dd></div>
+<div><dt>Feloldja</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, mind az 50 levéldarab megtalálva</span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">A Mystery, Solved</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Cut!**: Dreyfuss must die.
+- **Cut!**: Dreyfussnak meg kell halnia.
 
 
 <small>Források: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Los Santos, Teil III</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Vanilla Unicorn</span></dd></div>
@@ -39,5 +39,3 @@ Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
 <small>Quellen: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

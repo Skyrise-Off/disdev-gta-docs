@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 9
 permalink: "/hu/gta-vi/gameplay.html"
 icon: "device-gamepad-2"
-description: "Gameplay systems reported for GTA VI. Everything on this page comes from the community GTA Wiki and its vehicles article, or from the fan database GTABase…"
+description: "A GTA VI-hoz jelentett játékrendszerek. Az oldalon minden a közösségi GTA Wikiből és annak járműcikkéből, vagy a rajongói GTABase adatbázisból származik…"
 lang: "hu"
 generated: true
 ---
@@ -13,108 +13,108 @@ generated: true
 
 # Játékmenet
 
-Gameplay systems reported for GTA VI. Everything on this page comes from the community [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) and its [vehicles article](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI), or from the fan database [GTABase](https://www.gtabase.com/fr/gta-6/) (all read on 14 December 2026). None of it comes from Rockstar, so it is **not verified**; the "Source" column says where each fact comes from. The text is ours, and numbers that only one source gives are marked. Nothing here is usable by FiveM: these are game design facts, not scripting data.
+A GTA VI-hoz jelentett játékrendszerek. Az oldalon minden a közösségi [GTA Wikiből](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) és annak [járműcikkéből](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI), vagy a rajongói [GTABase](https://www.gtabase.com/fr/gta-6/) adatbázisból származik (mind 2026. december 14-én olvasva). Semmi sem a Rockstartól jön, ezért **nem ellenőrzött**; a „Forrás” oszlop megmondja, honnan származik az egyes tények. A szöveg a miénk, és az egyetlen forrás által megadott számokat jelöltük. Semmi sem használható itt a FiveM-hez: ezek játéktervezési tények, nem scripting adatok.
 
-## Characters and partner
+## Karakterek és társ
 
-| System | What the sources say | Source |
+| Rendszer | Mit mondanak a források | Forrás |
 |---|---|---|
-| Two protagonists | The player switches between Jason and Lucia. | GTA Wiki |
-| AI partner | The other protagonist follows a daily routine, can be called by phone and given simple orders (for example cover hostages, search rooms, carry bags, drive faster). | GTA Wiki |
-| Relationship System | The relationship between the two protagonists is tracked and has an effect on how the story ends. | GTA Wiki |
-| Camera | Third-person only at launch; first person appears only in a few short moments (phone while driving, scopes, looking around on foot). | GTA Wiki, GTABase |
+| Két főszereplő | A játékos Jason és Lucia között vált. | GTA Wiki |
+| MI-társ | A másik főszereplő napi rutint követ, telefonon hívható, és egyszerű parancsokat lehet neki adni (például túszok fedezése, szobák átkutatása, táskák cipelése, gyorsabb vezetés). | GTA Wiki |
+| Relationship System | A két főszereplő kapcsolatát követi a játék, és hatással van a történet végére. | GTA Wiki |
+| Kamera | Induláskor csak harmadik személyű; az első személyű nézet csak néhány rövid pillanatban jelenik meg (telefon vezetés közben, távcsövek, körbenézés gyalog). | GTA Wiki, GTABase |
 
-## Police, heat and profile
+## Rendőrség, hőszint és profil
 
-| System | What the sources say | Source |
+| Rendszer | Mit mondanak a források | Forrás |
 |---|---|---|
-| Wanted level | Up to 6 stars. Police need a witness, an alarm or a camera to learn about a crime, and no longer appear out of thin air around the player. | GTA Wiki (not verified) |
-| Heat | Small icons under the stars show what the police currently know about the player. It cools down after leaving the area. | GTA Wiki (not verified) |
-| Criminal Profile | Each protagonist has a profile that tracks how they behave during crimes, for example going beyond what the job needs. | GTA Wiki (not verified) |
-| Focus | A mechanic that slows time to aim at weak points or spot police. | GTA Wiki (not verified) |
-| Combat | Grappling and melee: Jason uses a brawler style, Lucia a kickboxing or mixed-martial-arts style. | GTA Wiki (not verified) |
+| Keresettségi szint | Legfeljebb 6 csillag. A rendőrségnek tanúra, riasztásra vagy kamerára van szüksége, hogy tudomást szerezzen egy bűncselekményről, és már nem a semmiből bukkan fel a játékos körül. | GTA Wiki (nem ellenőrzött) |
+| Hőszint | A csillagok alatti kis ikonok mutatják, mit tud éppen a rendőrség a játékosról. A terület elhagyása után lehűl. | GTA Wiki (nem ellenőrzött) |
+| Criminal Profile | Minden főszereplőnek van egy profilja, amely követi, hogyan viselkedik a bűncselekmények alatt, például ha túlmegy azon, amit a munka megkövetel. | GTA Wiki (nem ellenőrzött) |
+| Focus | Mechanika, amely lelassítja az időt, hogy gyenge pontokra célozhass, vagy észrevedd a rendőröket. | GTA Wiki (nem ellenőrzött) |
+| Harc | Birkózás és közelharc: Jason verekedős stílust használ, Lucia kickbox vagy vegyes harcművészeti stílust. | GTA Wiki (nem ellenőrzött) |
 
-## Daily life and activities
+## Mindennapi élet és tevékenységek
 
-| System | What the sources say | Source |
+| Rendszer | Mit mondanak a források | Forrás |
 |---|---|---|
-| Hunger and fitness | Food and drink are tracked in the phone Fitness app and give temporary boosts. Eating, sleeping, showering and working out matter. | GTA Wiki (not verified) |
-| Activities | House upkeep and painting, basketball, scuba diving, weightlifting, kayaking, base jumping, strip clubs. | GTA Wiki (not verified) |
-| Safehouses and gyms | Places to rest and train; the wiki compares safehouses to the camps of Red Dead Redemption 2. | GTA Wiki (not verified) |
-| Shops | Most stores let the player buy items. | GTA Wiki (not verified) |
-| Cheats | Classic cheat codes return and disable saving. One source gives a number of codes and says they unlock after the story; we do not list it. | GTA Wiki, GTABase (not verified) |
+| Éhség és kondíció | Az ételt és az italt a telefon Fitness alkalmazása követi, és ideiglenes erősítést adnak. Az evés, az alvás, a zuhanyzás és az edzés számít. | GTA Wiki (nem ellenőrzött) |
+| Tevékenységek | Házkarbantartás és festés, kosárlabda, búvárkodás, súlyemelés, kajakozás, base jump, sztriptízklubok. | GTA Wiki (nem ellenőrzött) |
+| Rejtekhelyek és edzőtermek | Pihenő- és edzőhelyek; a wiki a rejtekhelyeket a Red Dead Redemption 2 táboraihoz hasonlítja. | GTA Wiki (nem ellenőrzött) |
+| Boltok | A legtöbb boltban a játékos tárgyakat vásárolhat. | GTA Wiki (nem ellenőrzött) |
+| Csalások | A klasszikus csalókódok visszatérnek, és letiltják a mentést. Az egyik forrás megad egy kódszámot, és azt mondja, hogy a történet után nyílnak meg; ezt nem soroljuk fel. | GTA Wiki, GTABase (nem ellenőrzött) |
 
-## Vehicles
+## Járművek
 
-| System | What the sources say | Source |
+| Rendszer | Mit mondanak a források | Forrás |
 |---|---|---|
-| Handling and damage | Heavier, more realistic handling; an overturned vehicle can be flipped back; more detailed crash damage. | GTABase (not verified) |
-| Fuel | Cars and motorbikes use fuel (low-fuel warning, fuel stations); electric vehicles recharge at charging stations. | GTABase (not verified) |
-| Vehicle security | A parked vehicle may be locked, alarmed, keyless or fitted with a tracker. The player scans it with the WAiNK app, can hotwire it, and needs a key cloner for keyless models. | GTA Wiki, GTABase (not verified) |
-| Trackers | Three kinds: none (the vehicle can be registered or sold); standard (blocks modification until it is registered, which is done at a Pay 'n' Spray once available); advanced (alerts the police when the vehicle slows or stops, and needs story progress before it can be registered or sold). | GTA Wiki (not verified) |
-| No dealerships | Vehicles are not bought; they are stolen, then registered (a paid service unlocked by the story). Stolen vehicles can also be sold to fences and buyers. | GTABase (not verified) |
-| Garages | The base game has 12 garages according to one source: 8 bought through a real-estate phone app from the second chapter, 4 given by the story. Each garage space registers one more vehicle. | GTABase (single source, not verified) |
-| Personal vehicles | Each protagonist has a personal vehicle that can always be recovered. A stolen vehicle that is not registered is lost for good if it is destroyed. | GTABase (single source, not verified) |
-| Trunk | Personal vehicle: weapons, outfits and items such as loot bags. A stolen vehicle: items only, lost if the player is arrested. | GTABase (single source, not verified) |
-| Tuning shops | Each shop specialises in one vehicle type and offers its own parts and complete "builds". Standout vehicles lose their unique parts if removed. | GTABase (not verified) |
-| Taxis | Hail one, call a taxi company, or use a phone ride app to travel quickly. | GTABase (not verified) |
-| Radio | In-vehicle radio on the d-pad; the right stick for lights and windows. | GTABase (not verified) |
+| Kormányozhatóság és sérülés | Nehezebb, valósághűbb kormányozhatóság; a felfordult jármű visszabillenthető; részletesebb ütközési sérülések. | GTABase (nem ellenőrzött) |
+| Üzemanyag | Az autók és motorok üzemanyagot használnak (alacsony üzemanyag figyelmeztetés, benzinkutak); az elektromos járművek töltőállomásokon töltődnek. | GTABase (nem ellenőrzött) |
+| Járműbiztonság | Egy parkoló jármű lehet zárt, riasztós, kulcs nélküli vagy nyomkövetővel felszerelt. A játékos a WAiNK alkalmazással beolvassa, rövidre zárhatja, és a kulcs nélküli modellekhez kulcsklónozó kell. | GTA Wiki, GTABase (nem ellenőrzött) |
+| Nyomkövetők | Három fajta: nincs (a jármű regisztrálható vagy eladható); normál (tuningot blokkol, amíg nincs regisztrálva, ami egy Pay 'n' Sprayben végezhető, ha elérhető); fejlett (értesíti a rendőrséget, ha a jármű lassul vagy megáll, és a regisztrálásához vagy eladásához történetbeli előrehaladás kell). | GTA Wiki (nem ellenőrzött) |
+| Nincs autókereskedés | A járműveket nem vásárolják; ellopják, majd regisztrálják (fizetős szolgáltatás, amelyet a történet nyit meg). Az ellopott járművek orgazdáknak és vevőknek is eladhatók. | GTABase (nem ellenőrzött) |
+| Garázsok | Az alapjátékban egy forrás szerint 12 garázs van: 8-at a második fejezettől egy ingatlanos telefonalkalmazáson keresztül lehet venni, 4-et a történet ad. Minden garázshely egy további járművet regisztrál. | GTABase (egyetlen forrás, nem ellenőrzött) |
+| Személyes járművek | Minden főszereplőnek van egy személyes járműve, amely mindig visszaszerezhető. Az ellopott, nem regisztrált jármű végleg elvész, ha megsemmisül. | GTABase (egyetlen forrás, nem ellenőrzött) |
+| Csomagtartó | Személyes jármű: fegyverek, ruhák és tárgyak, például zsákmányos táskák. Ellopott jármű: csak tárgyak, amelyek elvesznek, ha a játékost letartóztatják. | GTABase (egyetlen forrás, nem ellenőrzött) |
+| Tuningműhelyek | Minden műhely egy járműtípusra specializálódott, és saját alkatrészeket és kész „buildeket” kínál. A kiemelkedő járművek elveszítik az egyedi alkatrészeiket, ha leszerelik őket. | GTABase (nem ellenőrzött) |
+| Taxik | Hívj le egyet, hívj taxitársaságot, vagy használj telefonos fuvarmegosztó alkalmazást a gyors utazáshoz. | GTABase (nem ellenőrzött) |
+| Rádió | A járműrádió a d-padon; a jobb kar a fényszóróhoz és az ablakokhoz. | GTABase (nem ellenőrzött) |
 
-## Editions
+## Kiadások
 
-| Edition | What the sources say | Source |
+| Kiadás | Mit mondanak a források | Forrás |
 |---|---|---|
-| Ultimate Edition | Adds clothes, stores and extra vehicles, weapons and side missions. The official site only names the edition, see [Overview](overview.md). | GTA Wiki, GTABase (not verified) |
-| Bonus safehouse vehicles | Two bonus vehicles are named by a single source. We do not list them. | GTABase (single source, not verified) |
+| Ultimate Edition | Ruhákat, boltokat, valamint további járműveket, fegyvereket és mellékküldetéseket ad hozzá. A hivatalos oldal csak a kiadást nevezi meg, lásd: [Áttekintés](overview.md). | GTA Wiki, GTABase (nem ellenőrzött) |
+| Bónusz rejtekhelyes járművek | Két bónuszjárművet egyetlen forrás nevez meg. Nem soroljuk fel őket. | GTABase (egyetlen forrás, nem ellenőrzött) |
 
-## Not listed here
+## Itt nem szereplő dolgok
 
-Plot details, endings, prices, performance targets, numeric estimates (animation, dialogue and interior counts) and everything that comes from rumours or leaks.
-## Activities and systems
+A cselekmény részletei, a befejezések, az árak, a teljesítménycélok, a számszerű becslések (animációk, párbeszédek és interiorok száma) és minden, ami pletykákból vagy kiszivárogtatásokból származik.
+## Tevékenységek és rendszerek
 
-Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one source (most heists and strangers, the heat icons, the criminal profile) are left out for now.
+Csak a két forrás által megerősített vagy a Rockstar által bemutatott tények. Az egyetlen forrásra épülő tényeket (a legtöbb rablás és idegen, a hőikonok, a bűnözői profil) egyelőre kihagyjuk.
 
-### Heists and robberies
+### Rablások és fosztogatások
 
-- **The Cartel Heist**: Bank robbery with a crew, prepared by scouting (Sinfrontera National Bank), a security expert, tower explosives (Hidden Charges) and two Fleeca bank jobs (Credit Check).
-- **Hit Kingpin Bowling**: Rob the compound and escape; a unique shotgun is among its valuables.
+- **The Cartel Heist**: Csapatos bankrablás, amelyet felderítéssel (Sinfrontera National Bank), egy biztonsági szakértővel, toronyrobbantással (Hidden Charges) és két Fleeca bankos munkával (Credit Check) készítenek elő.
+- **Hit Kingpin Bowling**: Rabold ki a telepet, és menekülj; az értékei között egy egyedi sörétes puska is van.
 
-### Strangers and freaks
+### Idegenek és különcök
 
-- **Cal (fishing bet)**: Fishing challenges; the final catch opens a free garage (places.json).
-- **Kyle (McKittrick Farm)**: Choose whether to side with Kyle or the police; finishing the line gives an aircraft (vehicles-delta.json).
-- **Billy (dirt bike crew)**: Dirt bike crew jobs and a robbery line.
-- **Bret Vogel (hunting business)**: Jason-only hunting questline (a guide calls it Veteran Hunted, starting in Lummox County); rewards unique rifles.
-- **Yasmani (robbery jobs)**: Jewellery and vault jobs.
-- **Randy (wish list)**: Steal listed cars with a key cloner; completing it gives a supercar and a garage.
-- **Eddie Acosta (crypto)**: Party invitation and a crypto pitch; one guide advises to refuse the offer.
+- **Cal (horgászfogadás)**: Horgászkihívások; az utolsó zsákmány egy ingyenes garázst nyit meg (places.json).
+- **Kyle (McKittrick Farm)**: Válaszd ki, hogy Kyle vagy a rendőrség oldalára állsz; a szál befejezése egy légijárművet ad (vehicles-delta.json).
+- **Billy (terepmotoros csapat)**: A terepmotoros csapat munkái és egy rablásszál.
+- **Bret Vogel (vadászüzlet)**: Csak Jasonnek szóló vadászati küldetésszál (az egyik útmutató Veteran Hunted néven említi, Lummox Countyban indul); egyedi puskákat ad jutalmul.
+- **Yasmani (rablómunkák)**: Ékszer- és trezormunkák.
+- **Randy (kívánságlista)**: Lopd el a listán szereplő autókat kulcsklónozóval; a teljesítése egy szuperautót és egy garázst ad.
+- **Eddie Acosta (kripto)**: Partimeghívás és egy kriptós ajánlat; az egyik útmutató azt tanácsolja, hogy utasítsd vissza.
 
-### Side activities
+### Mellékes tevékenységek
 
-- **Shooting ranges**: Medals unlock weapons (a rifle) and cheats (ammo cheats need bronze/silver/gold medals).
-- **Pool**: In bars.
-- **Basketball**: Courts and a hoop at Jason's house.
-- **Video games**: Playable in the safehouse (the parody console also appears in a mission).
-- **Fishing**: Confirmed by Rockstar before launch; 35 fish entries in the Progress menu.
-- **Hunting**: Confirmed on Rockstar's website (Mount Kalaga National Park); 61 huntable animals, each with a location and a recommended weapon.
-- **Scuba diving**: Introduced in chapter 1 (Island Dreams); wrecks and sunken items hold unique weapons.
-- **Gyms and workouts**: 100 workouts unlock a cheat; Ajax Gym appears in a story mission.
+- **Lőterek**: Az érmek fegyvereket (egy puskát) és csalásokat nyitnak meg (a lőszercsalásokhoz bronz/ezüst/arany érmek kellenek).
+- **Biliárd**: A bárokban.
+- **Kosárlabda**: Pályák és egy palánk Jason házánál.
+- **Videójátékok**: A rejtekhelyen játszhatók (a paródiakonzol egy küldetésben is feltűnik).
+- **Horgászat**: A Rockstar a megjelenés előtt megerősítette; 35 halbejegyzés a Progress menüben.
+- **Vadászat**: A Rockstar weboldalán megerősítve (Mount Kalaga National Park); 61 vadászható állat, mindegyikhez helyszínnel és ajánlott fegyverrel.
+- **Búvárkodás**: Az 1. fejezetben vezetik be (Island Dreams); a roncsok és az elsüllyedt tárgyak egyedi fegyvereket rejtenek.
+- **Edzőtermek és edzések**: 100 edzés nyit meg egy csalást; az Ajax Gym egy történetküldetésben is megjelenik.
 
-### Illegal operations
+### Illegális műveletek
 
-- **Illegal Operations (gang hideouts)**: Gang sites to raid; each holds a unique weapon or a standout vehicle. A trophy needs one operation per group.
-- **Kolt &amp; Associates sites**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, a stash house (all Port Gellhorn).
-- **Final Chapter sites**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
-- **San4San sites**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments, others.
-- **Guardia Brothers sites**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
+- **Illegal Operations (bandarejtekhelyek)**: Kirabolható bandahelyszínek; mindegyik egy egyedi fegyvert vagy egy kiemelkedő járművet rejt. Egy trófeához csoportonként egy művelet kell.
+- **Kolt &amp; Associates helyszínek**: Kingpin Bowling, June Warehouse, La Cascara Motel, Brooks Boatworks, egy rejtett raktár (mind Port Gellhornban).
+- **Final Chapter helyszínek**: Hog Stars Garage, Irons Building Supply, Farm Fix Meth Lab, Biker Hideout (The Thirsty Wolf).
+- **San4San helyszínek**: Sound4Sound Studio, JanJak's Garage, La Perle Trap House, Parlor Apartments és mások.
+- **Guardia Brothers helyszínek**: Casa Guardia, Saber Shipping Yard (Little Cuba), Saber Shipping Facility (Balsero).
 
-### Game systems
+### Játékrendszerek
 
-- **Wanted level (stars)**: One to six stars (one more than GTA V). Police react to a witness report, an alarm or a tracker; unreported crimes show only hollow stars.
-- **Switching between Jason and Lucia**: Not free at the start: unlocked in chapter 2 (the mission Coffee Break); afterwards a partner menu lets the player take over the other character, and some missions fix or swap the character automatically.
-- **Garages and properties**: Only garages can be bought. 8 garages are bought in the 'Vice City Real Estate' phone app (unlocked after the chapter 2 mission Daily Driver), 4 more come free with the story, plus secret, reward and edition garages. Houses, apartments and businesses cannot be bought.
-- **Vehicle registration and delivery**: Vehicles are stolen, then registered (taught in chapter 2 by Moses, then at any Pay 'n' Spray) and stored in a garage; registered vehicles are delivered with the Scooter Bros phone app.
-- **Cheats**: 61 cheats (10 player, 11 combat, 21 vehicle spawns, 3 environment, 16 screen filters). Entered as a D-pad sequence on the phone (Up to open the phone, hold L1/LB, press R1/RB, then the sequence); no phone numbers exist. They unlock only after finishing the story, most also need a challenge; using one disables saving, trophies and achievements.
+- **Keresettségi szint (csillagok)**: Egytől hat csillagig (eggyel több, mint a GTA V-ben). A rendőrség tanúbejelentésre, riasztásra vagy nyomkövetőre reagál; a be nem jelentett bűncselekmények csak üres csillagokat mutatnak.
+- **Váltás Jason és Lucia között**: Az elején nem szabad: a 2. fejezetben nyílik meg (a Coffee Break küldetés); utána egy partnermenü lehetővé teszi, hogy a játékos átvegye a másik karaktert, és néhány küldetés automatikusan rögzíti vagy cseréli a karaktert.
+- **Garázsok és ingatlanok**: Csak garázsokat lehet venni. 8 garázst a 'Vice City Real Estate' telefonalkalmazásban lehet megvenni (a 2. fejezet Daily Driver küldetése után nyílik meg), további 4 ingyen jár a történettel, valamint vannak titkos, jutalom- és kiadási garázsok. Házakat, lakásokat és vállalkozásokat nem lehet venni.
+- **Jármű-regisztráció és kiszállítás**: A járműveket ellopják, majd regisztrálják (a 2. fejezetben Moses tanítja, utána bármelyik Pay 'n' Sprayben), és garázsban tárolják; a regisztrált járműveket a Scooter Bros telefonalkalmazással szállíttatják ki.
+- **Csalások**: 61 csalás (10 játékos, 11 harc, 21 járműspawn, 3 környezet, 16 képernyőszűrő). D-pad sorozattal adhatók meg a telefonon (Fel a telefon megnyitásához, tartsd nyomva az L1/LB-t, nyomd meg az R1/RB-t, majd a sorozatot); telefonszámok nincsenek. Csak a történet befejezése után nyílnak meg, a legtöbbhöz egy kihívás is kell; egy használata letiltja a mentést, a trófeákat és a teljesítményeket.
 
 - <a href="https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/" target="_blank" rel="noopener">KeenGamer, GTA 6 walkthrough (story missions)</a>
 - <a href="https://readdork.com/gaming/gta-6-walkthrough" target="_blank" rel="noopener">Dork, GTA 6 walkthrough (mission types, optional jobs)</a>
@@ -131,6 +131,3 @@ Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one
 - <a href="https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/" target="_blank" rel="noopener">KeenGamer, GTA 6 all garage locations and prices</a>
 - <a href="https://www.redbull.com/us-en/gta-6-cheat-codes" target="_blank" rel="noopener">Red Bull, GTA 6 cheat codes (published 21 Nov 2026)</a>
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion (MIT): 61 cheats, 91 missions</a>
-
-
-<small>A műszaki leírások angol nyelvűek.</small>

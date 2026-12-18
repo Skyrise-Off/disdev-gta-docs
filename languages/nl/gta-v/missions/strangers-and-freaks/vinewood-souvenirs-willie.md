@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Fist Fury**: Beat Willie without taking a hit.
-- **Entourage**: Speak with the entourage.
+- **Fist Fury**: Versla Willie zonder geraakt te worden.
+- **Entourage**: Praat met het gevolg.
 
 
 <small>Bronnen: GTA Wiki ([Vinewood Souvenirs - Willie](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Willie)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

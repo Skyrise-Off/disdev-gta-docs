@@ -25,7 +25,7 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Auftraggeber</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Vinewood</span></dd></div>
-<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../strangers-and-freaks/seeking-the-truth.html">Seeking the Truth</a>, $500 given to the Epsilon Program</span></dd></div>
+<div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../strangers-and-freaks/seeking-the-truth.html">Seeking the Truth</a>, $500 an das Epsilon-Programm gespendet</span></dd></div>
 <div><dt>Schaltet frei</dt><dd><span class="vval"><a href="../strangers-and-freaks/assuming-the-truth.html">Assuming the Truth</a></span></dd></div>
 <div><dt>Belohnung</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
 <small>Quellen: GTA Wiki ([Accepting the Truth](https://gta.fandom.com/wiki/Accepting_the_Truth)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

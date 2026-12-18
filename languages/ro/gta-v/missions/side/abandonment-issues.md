@@ -27,7 +27,7 @@ nav_url: "/ro/gta-v/missions/side-missions.html"
 <div><dt>Loc</dt><dd><span class="vval">Isiah Friedlander's Office, Pacific Bluffs</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/reuniting-the-family.html">Reuniting the Family</a>, <a href="../story/the-bureau-raid.html">The Bureau Raid</a></span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Recompensă</dt><dd><span class="vval">$2005~$2300 (optional: can be picked up from Isiah Friedlander's body if he is killed)</span></dd></div>
+<div><dt>Recompensă</dt><dd><span class="vval">$2005~$2300 (opțional: pot fi luați de la cadavrul lui Isiah Friedlander dacă este ucis)</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">Necunoscut</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki-ul nu listează obiective pentru medalia de aur.
 
 
 <small>Surse: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

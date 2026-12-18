@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del II</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">East Vinewood, El Burro Heights</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Time**: Under 5:00 in total.
-- **Undented**: The Trashmaster handed over without a scratch.
-- **In The Dust**: Max out the speed of the Trashmaster.
+- **Time**: Under 5:00 i alt.
+- **Undented**: Trashmasteren afleveret uden en ridse.
+- **In The Dust**: Trashmasterens topfart nået.
 
 
 <small>Kilder: GTA Wiki ([Trash Truck](https://gta.fandom.com/wiki/Trash_Truck)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

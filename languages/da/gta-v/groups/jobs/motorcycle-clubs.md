@@ -1,21 +1,21 @@
 ---
-title: "Motorcycle Clubs"
+title: "Motorcykelklubber"
 parent: "Job i GTA Online"
 grand_parent: "Erhverv"
 nav_order: 8
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/motorcycle-clubs.html"
-description: "Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as…"
+description: "Køb et Clubhouse og bliv derefter præsident for din egen klub fra Interaction Menu. En klub har højst 8 medlemmer inklusive præsidenten, som starter som…"
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Motorcycle Clubs
+# Motorcykelklubber
 
-Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as prospects. The president buys warehouses through The Open Road to earn money for the club.
+Køb et Clubhouse og bliv derefter præsident for din egen klub fra Interaction Menu. En klub har højst 8 medlemmer inklusive præsidenten, som starter som prospects. Præsidenten køber lagre via The Open Road for at tjene penge til klubben.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -44,5 +44,3 @@ Buy a Clubhouse, then become the president of your own club from the Interaction
 - <a href="https://gta.fandom.com/wiki/Motorcycle_Clubs" target="_blank" rel="noopener">GTA Wiki: Motorcycle Clubs</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

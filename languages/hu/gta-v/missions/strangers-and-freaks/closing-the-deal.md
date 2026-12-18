@@ -25,7 +25,7 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Megbízó</dt><dd><span class="vval">Josh Bernstein</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Los Santos</span></dd></div>
-<div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/extra-commission.html">Extra Commission</a>, all 15 For Sale signs destroyed</span></dd></div>
+<div><dt>Feloldja</dt><dd><span class="vval"><a href="../strangers-and-freaks/extra-commission.html">Extra Commission</a>, mind a 15 For Sale tábla megsemmisítve</span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval"><a href="../strangers-and-freaks/surreal-estate.html">Surreal Estate</a></span></dd></div>
 <div><dt>Jutalom</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Pulverizer**: Beat Avery up with a melee weapon.
-- **Seized**: Avery's car stopped in under 40 s.
+- **Pulverizer**: Verd meg Averyt közelharci fegyverrel.
+- **Seized**: Avery autója megállítva 40 másodpercen belül.
 
 
 <small>Források: GTA Wiki ([Closing the Deal](https://gta.fandom.com/wiki/Closing_the_Deal)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -21,7 +21,7 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gioco</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte II</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Ammu-Nation, Strawberry</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Quick Shopper**: All outfits bought in under 30 s.
-- **United Colors**: Each character gets a different colour.
+- **Quick Shopper**: Tutti i completi comprati in meno di 30 s.
+- **United Colors**: Ogni personaggio ottiene un colore diverso.
 
 
 <small>Fonti: GTA Wiki ([Boiler Suits](https://gta.fandom.com/wiki/Boiler_Suits)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

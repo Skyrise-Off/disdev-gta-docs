@@ -19,12 +19,12 @@ nav_url: "/tr/gta-v/brands/jewelry-watches.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:FarshtunkenInternational-GTAV-Logo-Texture.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">High-end jewelry and accessories</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Üst segment mücevher ve aksesuar</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Aktif</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>FarshtunkenInternational-GTAV-Logo-Texture.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Farshtunken International](https://gta.fandom.com/wiki/Farshtunken_International)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

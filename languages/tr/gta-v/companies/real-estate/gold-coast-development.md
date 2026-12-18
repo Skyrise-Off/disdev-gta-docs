@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/companies/real-estate.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:GoldCoastDevelopment-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Real Estate Developer</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Gayrimenkul geliştiricisi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Gold Coast Development](https://gta.fandom.com/wiki/Gold_Coast_Development)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

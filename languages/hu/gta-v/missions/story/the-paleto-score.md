@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Blaine County, II. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Liquor Ace, Sandy Shores, Paleto Boulevard, Paleto Bay, Blaine County Savings Bank, Paleto Bay, Cluckin' Bell factory, Paleto Bay, Marina Drive, Sandy Shores</span></dd></div>
@@ -37,12 +37,10 @@ Ez a küldetés rablás: [The Paleto Score](../../heists/the-paleto-score.md).
 
 ## Aranyérem-célok
 
-- **Let it Rain**: More than 4,000 rounds fired.
-- **Accuracy**: Shooting accuracy: 50% or better.
-- **Mission Time**: Under 16:00 in total.
-- **Collateral Damage**: $1,000,000 of damage in Paleto Bay.
+- **Let it Rain**: Több mint 4000 lövés leadva.
+- **Accuracy**: Lövési pontosság: 50% vagy jobb.
+- **Mission Time**: Összesen 16:00 alatt.
+- **Collateral Damage**: $1,000,000 kár Paleto Bayben.
 
 
 <small>Források: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Bail Office and bounties"
+title: "Óvadékiroda és fejpénzek"
 parent: "A GTA Online munkái"
 grand_parent: "Foglalkozások"
 nav_order: 6
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/bail-enforcement.html"
-description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
+description: "Bottom Dollar Bounties: vegyél egy Bail Officet, vedd át Maude Eccles üzletét, és dolgozz együtt a lányával, Jenette-tel. Két óvadékbehajtó ügynök…"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bail Office and bounties
+# Óvadékiroda és fejpénzek
 
-Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.
+Bottom Dollar Bounties: vegyél egy Bail Officet, vedd át Maude Eccles üzletét, és dolgozz együtt a lányával, Jenette-tel. Két óvadékbehajtó ügynök alkalmazható. Az élve elfogott célpontok az iroda zárkájában várakoznak.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -30,12 +30,10 @@ Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccle
 
 ## Kapcsolódó oldalak
 
-- <a href="bounty-hunter.html">Bounty hunter</a> (Roleplay-ötlet)
+- <a href="bounty-hunter.html">Fejvadász</a> (Roleplay-ötlet)
 
 ## Források
 
 - <a href="https://gta.fandom.com/wiki/Bail_Offices" target="_blank" rel="noopener">GTA Wiki: Bail Offices</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

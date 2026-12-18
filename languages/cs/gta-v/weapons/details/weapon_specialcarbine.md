@@ -8,7 +8,7 @@ permalink: "/cs/gta-v/weapons/details/weapon_specialcarbine.html"
 description: "Součásti a barvy podle dokumentace FiveM."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/weapons/assault-rifles.html"
+nav_url: "/cs/gta-v/weapons/assault-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

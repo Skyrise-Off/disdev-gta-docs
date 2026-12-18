@@ -19,12 +19,12 @@ nav_url: "/ro/gta-v/companies/tv-radio.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:CNT-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Television network</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Rețea de televiziune</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">1974</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval"><code>BAWSAQ: CNTU</code></span></dd></div>
-<div><dt>Stare</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">Activă</span></dd></div>
 <div><dt>Fișierul logoului</dt><dd><span class="vval"><code>CNT-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -38,5 +38,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Conglomerated National Television](https://gta.fandom.com/wiki/Conglomerated_National_Television)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

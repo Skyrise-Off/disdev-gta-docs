@@ -7,7 +7,7 @@ has_children: true
 has_toc: false
 permalink: "/cs/gta-v/places/guide/"
 icon: "book"
-description: "A practical guide for FiveM developers. Every page has a short intro, working snippets, a \"Common mistakes\" list and its sources. Unverified points are…"
+description: "Praktická příručka pro vývojáře FiveM. Každá stránka má krátký úvod, funkční úryvky, seznam „Časté chyby“ a své zdroje. Neověřené body jsou označeny zatím…"
 lang: "cs"
 generated: true
 ---
@@ -16,16 +16,14 @@ generated: true
 
 # Průvodce pro vývojáře
 
-A practical guide for FiveM developers. Every page has a short intro, working snippets, a "Common mistakes" list and its sources. Unverified points are marked **not verified yet**, never guessed.
+Praktická příručka pro vývojáře FiveM. Každá stránka má krátký úvod, funkční úryvky, seznam „Časté chyby“ a své zdroje. Neověřené body jsou označeny **zatím neověřeno**, nikdy se nehádají.
 
-1. [Concepts](concepts.md): IPL, interior, room, entity set, MLO, ytyp, archetype; builds, Legacy and Enhanced.
-2. [Loading and removing IPLs](loading-ipls.md): the natives, ordering, remove lists, what the game scripts do.
-3. [Entity sets, tints and styles](entity-sets-and-styles.md): finding the interior, switching sets, tints, `RefreshInterior`, numbered sets.
-4. [Recipes](recipes.md): load a styled property, sync a style for everyone, detect "inside" cheaply, teleport in safely, organisation and club signs.
-5. [Troubleshooting](troubleshooting.md): symptom table, custom MLO conflicts, two IPL resources, old builds.
-6. [Performance and good practice](performance.md): zero idle cost, unloading, persistence.
-7. [Using DisDev IPL from your script](using-disdev-ipl.md): exports and events.
+1. [Pojmy](concepts.md): IPL, interiér, místnost, entity set, MLO, ytyp, archetyp; buildy, Legacy a Enhanced.
+2. [Načítání a odebírání IPL](loading-ipls.md): nativy, pořadí, seznamy k odebrání, co dělají herní skripty.
+3. [Entity sety, odstíny a styly](entity-sets-and-styles.md): nalezení interiéru, přepínání setů, odstíny, `RefreshInterior`, číslované sety.
+4. [Recepty](recipes.md): načtení stylizované nemovitosti, synchronizace stylu pro všechny, levná detekce „uvnitř“, bezpečný teleport dovnitř, ceduly organizací a klubů.
+5. [Řešení potíží](troubleshooting.md): tabulka příznaků, konflikty vlastních MLO, dva resourcy s IPL, staré buildy.
+6. [Výkon a dobrá praxe](performance.md): nulová zátěž v klidu, vyložení, persistence.
+7. [Použití DisDev IPL ve tvém skriptu](using-disdev-ipl.md): exporty a eventy.
 
-Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. No game file is included.
-
-<small>Technické popisy jsou v angličtině.</small>
+Není spojeno s Rockstar Games ani Take-Two Interactive ani jimi podporováno. Není přiložen žádný herní soubor.

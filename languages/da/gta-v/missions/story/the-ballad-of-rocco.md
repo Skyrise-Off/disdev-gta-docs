@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Los Santos, del III</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Richards Majestic Productions, Backlot City</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Time**: Under 03:00 in total.
+- **Time**: Under 03:00 i alt.
 
 
 <small>Kilder: GTA Wiki ([The Ballad of Rocco](https://gta.fandom.com/wiki/The_Ballad_of_Rocco)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

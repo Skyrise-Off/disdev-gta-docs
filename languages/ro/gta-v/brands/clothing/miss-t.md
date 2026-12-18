@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:MissT-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Clothing Company</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Companie de îmbrăcăminte</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">Miss Sixty</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Miss T](https://gta.fandom.com/wiki/Miss_T)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

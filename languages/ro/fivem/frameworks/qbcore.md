@@ -4,7 +4,7 @@ parent: "Frameworkuri"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/ro/fivem/frameworks/qbcore.html"
-description: "A roleplay framework built around qb-core and a set of qb-* resources (inventory, garages, banking, phone…). Players are characters identified by a…"
+description: "Un framework de roleplay construit în jurul qb-core și al unui set de resurse qb-* (inventar, garaje, bancă, telefon…). Jucătorii sunt personaje…"
 lang: "ro"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # QBCore
 
-A roleplay framework built around `qb-core` and a set of `qb-*` resources (inventory, garages, banking, phone…). Players are characters identified by a `citizenid`; jobs and gangs share the same structure.
+Un framework de roleplay construit în jurul `qb-core` și al unui set de resurse `qb-*` (inventar, garaje, bancă, telefon…). Jucătorii sunt personaje identificate printr-un `citizenid`; joburile și gang-urile au aceeași structură.
 
 <dl class="dd-facts">
 <div><dt>Licență</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A roleplay framework built around `qb-core` and a set of `qb-*` resources (inven
 
 ## Instalare
 
-Simplest path: the QBCore recipe of txAdmin (`qbcore-fivem/txAdminRecipe`, OneSync on). It imports the SQL (`players`, `player_vehicles`, `bans`…) and starts `qb-core` before the `[qb]` folder.
+Cea mai simplă cale: rețeta QBCore din txAdmin (`qbcore-fivem/txAdminRecipe`, OneSync activat). Importă SQL-ul (`players`, `player_vehicles`, `bans`…) și pornește `qb-core` înaintea folderului `[qb]`.
 
 ```cfg
 ensure oxmysql
@@ -50,8 +50,8 @@ ensure [qb]
 | Callback de server | <code>QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)</code><button type="button" class="vcopy" data-copy="QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)" data-done="Copiat" aria-label="Copiază QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Apel din client | <code>QBCore.Functions.TriggerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="QBCore.Functions.TriggerCallback('res:name', function(result) end)" data-done="Copiat" aria-label="Copiază QBCore.Functions.TriggerCallback('res:name', function(result) end)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Datele jucătorului (client) | <code>QBCore.Functions.GetPlayerData()</code><button type="button" class="vcopy" data-copy="QBCore.Functions.GetPlayerData()" data-done="Copiat" aria-label="Copiază QBCore.Functions.GetPlayerData()" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Conturi de bani | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) |
-| Tabele din baza de date | `players` (key `citizenid`), `player_vehicles`, `bans`, `playerskins`, `inventories`… |
+| Conturi de bani | `cash`, `bank`, `crypto` (banii murdari sunt obiectul `markedbills`) |
+| Tabele din baza de date | `players` (cheia `citizenid`), `player_vehicles`, `bans`, `playerskins`, `inventories`… |
 
 ## Evenimente
 
@@ -68,9 +68,7 @@ ensure [qb]
 
 ## Note
 
-- Every server function of `QBCore.Functions` is also an export: `exports['qb-core']:GetPlayer(source)`.
-- `QBCore:Server:OnPlayerLoaded` is a net event sent by the client: listen to `QBCore:Server:PlayerLoaded` on the server.
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- Orice funcție de server din `QBCore.Functions` este și un export: `exports['qb-core']:GetPlayer(source)`.
+- `QBCore:Server:OnPlayerLoaded` este un eveniment de rețea trimis de client: ascultă `QBCore:Server:PlayerLoaded` pe server.
 
 <small>Versiuni: ultima lansare sau versiunea din manifest, văzută pe 2026-12-13. Surse: <a href="https://docs.qbcore.org/" rel="noopener">Documentație</a>, <a href="https://github.com/qbcore-fivem/qb-core" rel="noopener">GitHub</a>.</small>

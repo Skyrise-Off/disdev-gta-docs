@@ -1,21 +1,21 @@
 ---
-title: "Security Contracts"
+title: "Contracte de securitate"
 parent: "Joburi din GTA Online"
 grand_parent: "Meserii"
 nav_order: 9
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/security-contracts.html"
-description: "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are…"
+description: "Începând cu actualizarea The Contract, la Agency, Franklin Clinton le dă CEO-ilor, VIP-urilor și președinților de cluburi lucrări mai mici înaintea marelui…"
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security Contracts
+# Contracte de securitate
 
-From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are offered at the Agency computer, with a short wait between two contracts.
+Începând cu actualizarea The Contract, la Agency, Franklin Clinton le dă CEO-ilor, VIP-urilor și președinților de cluburi lucrări mai mici înaintea marelui client. La computerul din Agency se oferă trei contracte aleatorii, cu o scurtă pauză între două contracte.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -39,12 +39,10 @@ From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and cl
 
 ## Pagini asociate
 
-- <a href="security.html">Security guard and convoy driver</a> (Idee de roleplay)
+- <a href="security.html">Agent de pază și șofer de convoi</a> (Idee de roleplay)
 
 ## Surse
 
 - <a href="https://gta.fandom.com/wiki/Security_Contracts" target="_blank" rel="noopener">GTA Wiki: Security Contracts</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

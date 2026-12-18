@@ -25,9 +25,9 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Auftraggeber</dt><dd><span class="vval">Sasquatch Hunter</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">Mount Chiliad, Blaine County, San Andreas</span></dd></div>
-<div><dt>Freigeschaltet durch</dt><dd><span class="vval">100% completion reached</span></dd></div>
+<div><dt>Freigeschaltet durch</dt><dd><span class="vval">100 % Spielfortschritt erreicht</span></dd></div>
 <div><dt>Schaltet frei</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Belohnung</dt><dd><span class="vval">Golden Peyote Plants will spawn if the player has collected all 27 Peyote Plants (enhanced version only)</span></dd></div>
+<div><dt>Belohnung</dt><dd><span class="vval">Goldene Peyote-Pflanzen erscheinen, wenn der Spieler alle 27 Peyote-Pflanzen gesammelt hat (nur Enhanced-Version)</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spielskripte</dt><dd><span class="vval">Skripte dieses Charakters: <code>thelastone</code>, <code>launcher_thelastone</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 
 ## Goldmedaillen-Ziele
 
-- **Wounded**: 3 shots on the Sasquatch before catching it.
-- **Hunter**: 4 animals killed during the Sasquatch chase.
-- **Mr Green**: Reach the scat site on foot.
+- **Wounded**: 3 Schüsse auf den Sasquatch, bevor man ihn fängt.
+- **Hunter**: 4 Tiere während der Sasquatch-Verfolgung getötet.
+- **Mr Green**: Die Fundstelle der Losung zu Fuß erreichen.
 
 
 <small>Quellen: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

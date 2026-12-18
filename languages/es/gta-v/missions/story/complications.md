@@ -21,7 +21,7 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte I</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Franklin Clinton, Michael De Santa</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Premium Deluxe Motorsport, Pillbox Hill, De Santa Residence, Rockford Hills</span></dd></div>
@@ -35,20 +35,18 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalla de oro
 
-- **Mission Time**: Under 05:00 in total.
-- **Can't Touch This**: Beat Simeon without taking a hit.
-- **Dirt Nap**: Stealth takedown on the gardener.
+- **Mission Time**: En menos de 05:00 en total.
+- **Can't Touch This**: Vence a Simeon sin recibir ningún golpe.
+- **Dirt Nap**: Eliminación sigilosa del jardinero.
 
 ## Contenido desbloqueado
 
 - Golf
-- Tennis
+- Tenis
 - Ammu-Nation: Knuckle Dusters
 - Director Mode: Michael De Santa
-- Michael's safehouse
-- Michael's Tailgater
-- Michael playable
+- Escondite de Michael
+- Tailgater de Michael
+- Michael jugable
 
 <small>Fuentes: GTA Wiki ([Complications](https://gta.fandom.com/wiki/Complications)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

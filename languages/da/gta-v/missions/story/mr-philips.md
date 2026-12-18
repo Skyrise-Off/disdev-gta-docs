@@ -21,13 +21,13 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Blaine County, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Blaine County, del I</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Michael's House, Rockford Hills, McKenzie Field, Grapeseed, Stab City, Calafia Road, Blaine County, Route 68, Blaine County, Zancudo Avenue, Sandy Shores</span></dd></div>
 <div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/the-jewel-store-job.html">The Jewel Store Job</a></span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval"><a href="../story/trevor-philips-industries.html">Trevor Philips Industries</a>, <a href="../story/nervous-ron.html">Nervous Ron</a>, Bail Bond</span></dd></div>
-<div><dt>Belønning</dt><dd><span class="vval">Trevor playable, Tattoo Parlors, Offroad Races, Ammu-Nation: Sawed-Off Shotgun</span></dd></div>
+<div><dt>Belønning</dt><dd><span class="vval">Trevor kan spilles, Tatoveringsstudier, Terrænløb, Ammu-Nation: Sawed-Off Shotgun</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spilscripts</dt><dd><span class="vval"><span class="dd-code"><code>trevor1</code><button type="button" class="vcopy" data-copy="trevor1" data-done="Kopieret" aria-label="Kopiér trevor1" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/trevor1.c">.c</a> <span class="muted">(M_MrPhilips)</span></span></dd></div>
 </dl>
@@ -35,13 +35,11 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **No Survivors**: No biker gets away.
-- **Headshots**: 12 headshot kills.
-- **Mission Time**: Under 12:00 in total.
-- **Trailer Trashed**: $5,000 of damage to Ortega's trailer.
-- **Lost and Damned**: Terry and Clay die in the chase.
+- **No Survivors**: Ingen rocker slipper væk.
+- **Headshots**: 12 drab med hovedskud.
+- **Mission Time**: Under 12:00 i alt.
+- **Trailer Trashed**: $5,000 i skader på Ortegas trailer.
+- **Lost and Damned**: Terry og Clay dør under forfølgelsen.
 
 
 <small>Kilder: GTA Wiki ([Mr. Philips](https://gta.fandom.com/wiki/Mr._Philips)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

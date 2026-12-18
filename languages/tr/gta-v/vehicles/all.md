@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 0
 permalink: "/tr/gta-v/vehicles/all.html"
 icon: "search"
+description: "GTA V ve GTA Online'ın 921 aracı tek sayfada. Ad, model veya markaya göre arayın ya da enerji, sınıf, marka ve güncellemeye göre filtreleyin; adres…"
 lang: "tr"
 generated: true
 ---

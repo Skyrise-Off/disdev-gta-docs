@@ -19,7 +19,7 @@ nav_url: "/tr/gta-v/companies/internet.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Eyefind.info-GTA4-logo.PNG) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Website, Search Engine</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Web sitesi, arama motoru</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">Google, Yahoo!, Microsoft Bing</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Eyefind.info](https://gta.fandom.com/wiki/Eyefind.info)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel I</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Los Santos</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Not a Scratch**: The Bison kept almost intact.
-- **Mission Time**: Under 05:30 in total.
-- **Drive-by Killer**: 3 kills from a vehicle.
+- **Not a Scratch**: De Bison bijna ongeschonden gehouden.
+- **Mission Time**: In totaal onder 05:30.
+- **Drive-by Killer**: 3 kills vanuit een voertuig.
 
 
 <small>Bronnen: GTA Wiki ([Marriage Counseling](https://gta.fandom.com/wiki/Marriage_Counseling)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

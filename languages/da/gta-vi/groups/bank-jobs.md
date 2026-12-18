@@ -1,10 +1,10 @@
 ---
-title: "Bank jobs"
+title: "Bankjobs"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/bank-jobs.html"
-description: "22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery…"
+description: "22 banker: 14 små filialer med kasseapparater (tøm kassen og pengeskabet) og 8 store med bankbokse, der kun åbner, når en værditransport leverer. Et røveri…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bank jobs
+# Bankjobs
 
-22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery gives a four-star wanted level. Allies: Yasmani Cabrera (sells van-route tips). Seen in: Credit Check unlocks small banks, That's Where the Money Is unlocks vaults.
+22 banker: 14 små filialer med kasseapparater (tøm kassen og pengeskabet) og 8 store med bankbokse, der kun åbner, når en værditransport leverer. Et røveri af en bankboks giver et eftersøgningsniveau på fire stjerner. Allierede: Yasmani Cabrera (sælger tips om værditransporters ruter). Set i: Credit Check låser små banker op, That's Where the Money Is låser bankbokse op.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Kriminel aktivitet</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Vice City, Vice Beach, Ambrosia</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Bank_Jobs" target="_blank" rel="noopener">GTA Wiki: Bank Jobs</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

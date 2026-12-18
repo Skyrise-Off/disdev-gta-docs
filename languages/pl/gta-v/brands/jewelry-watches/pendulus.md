@@ -19,7 +19,7 @@ nav_url: "/pl/gta-v/brands/jewelry-watches.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Pendulus-GTAV-Logo.PNG) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj</dt><dd><span class="vval">Watchmaker</span></dd></div>
+<div><dt>Rodzaj</dt><dd><span class="vval">Zegarmistrz</span></dd></div>
 <div><dt>Gry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodia</dt><dd><span class="vval">Tissot</span></dd></div>
 <div><dt>Założona</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Pendulus](https://gta.fandom.com/wiki/Pendulus)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

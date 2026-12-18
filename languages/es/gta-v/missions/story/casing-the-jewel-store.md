@@ -21,7 +21,7 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte I</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Darnell Bros., La Mesa, East Los Santos, Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalla de oro
 
-- **Mission Time**: Under 08:00 in total.
-- **Picture Perfect**: One photo showing the three security features.
+- **Mission Time**: En menos de 08:00 en total.
+- **Picture Perfect**: Una foto que muestre los tres sistemas de seguridad.
 
 
 <small>Fuentes: GTA Wiki ([Casing the Jewel Store](https://gta.fandom.com/wiki/Casing_the_Jewel_Store)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

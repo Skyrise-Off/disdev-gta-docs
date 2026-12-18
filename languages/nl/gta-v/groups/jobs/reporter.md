@@ -1,21 +1,21 @@
 ---
-title: "Reporter"
+title: "Verslaggever"
 parent: "Handel en media"
 grand_parent: "Roleplay-banen"
 nav_order: 23
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/reporter.html"
-description: "Journalists who report what happens in the city."
+description: "Journalisten die verslag doen van wat er in de stad gebeurt."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Reporter
+# Verslaggever
 
-Journalists who report what happens in the city.
+Journalisten die verslag doen van wat er in de stad gebeurt.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-idee</span></dd></div>
@@ -42,14 +42,12 @@ Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banenn
 
 ## Ideeën voor activiteiten
 
-- News articles and live reports
+- Nieuwsartikelen en liveverslagen
 - Interviews
-- Event coverage
+- Verslaggeving van evenementen
 
 ## Bronnen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs en activiteiten die de game toont; frameworks = standaardjobs en -gangs uit de openbare code (commit en datum vermeld); ideas = roleplay-jobideeën van DisDev, geen feiten uit de game.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

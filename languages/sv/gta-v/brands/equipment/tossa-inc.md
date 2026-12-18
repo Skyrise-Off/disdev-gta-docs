@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/equipment.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Tossa-Inc-Lifts-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Hydraulic Lift Manufacturer</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Tillverkare av hydrauliska lyftar</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Tossa Inc.](https://gta.fandom.com/wiki/Tossa_Inc.)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

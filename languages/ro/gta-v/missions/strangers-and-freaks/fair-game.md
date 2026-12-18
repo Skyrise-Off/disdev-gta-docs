@@ -35,10 +35,8 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Niciun elan nu te observă.
+- **Heart Hunter**: 3 elani uciși cu o lovitură în inimă.
 
 
 <small>Surse: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

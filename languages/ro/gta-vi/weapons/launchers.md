@@ -17,8 +17,8 @@ generated: true
 | Armă | Unde se obține | Încredere |
 |---|---|---|
 | **Hillinger Boomer**<br><small>Producător: Hillinger</small> | Doar Ammu-Nation extins | O singură sursă |
-| **Deever Tech GLR40**<br><small>Producător: Deever Tech</small> | Doar Ammu-Nation extins <small>, or free at a motel garage in Tequesta</small> | O singură sursă |
-| **Hauners H-AT**<br><small>Producător: Hauners</small> | Doar Ammu-Nation extins <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | O singură sursă |
+| **Deever Tech GLR40**<br><small>Producător: Deever Tech</small> | Doar Ammu-Nation extins <small>, sau gratis într-un garaj de motel din Tequesta</small> | O singură sursă |
+| **Hauners H-AT**<br><small>Producător: Hauners</small> | Doar Ammu-Nation extins <small>, sau un exemplar fără proprietar într-o armurărie subterană lângă un poligon din Balsero</small> | O singură sursă |
 
 ## Surse
 
@@ -26,5 +26,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

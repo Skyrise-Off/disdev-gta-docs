@@ -16,12 +16,12 @@ nav_url: "/pt-br/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detalhes da história. Clique para mostrar.</summary>
 
-Female-centred multi-level marketing group that looks like a wellness brand and sells Manifesticks vapes laced with crack. Pastel green identity; a $5,000 entry fee paid through BuckMe. Rivals: Lucia Caminos. Seen in: Climbing the Cellerichain, Pay the Cellerica Fee, Peach!, Read the Label, Puff Puff Pass.
+Grupo de marketing multinível voltado ao público feminino que parece uma marca de bem-estar e vende vapes Manifesticks misturados com crack. Identidade verde pastel; taxa de entrada de US$ 5.000 paga pelo BuckMe. Rivais: Lucia Caminos. Visto em: Climbing the Cellerichain, Pay the Cellerica Fee, Peach!, Read the Label, Puff Puff Pass.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipo de fonte</dt><dd><span class="vval">Cult mlm</span></dd></div>
+<div><dt>Tipo de fonte</dt><dd><span class="vval">Seita de marketing multinível</span></dd></div>
 <div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Belville, Leonard County (Cellerica Campus)</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval"><a href="../characters.html">Andy Lee-Scott, Felix the Ten</a></span></dd></div>
@@ -32,5 +32,3 @@ Female-centred multi-level marketing group that looks like a wellness brand and 
 - <a href="https://gta.wiki/w/Cellerica" target="_blank" rel="noopener">GTA Wiki: Cellerica</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

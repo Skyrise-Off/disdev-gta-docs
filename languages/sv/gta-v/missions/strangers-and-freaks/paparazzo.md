@@ -35,10 +35,8 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljmål
 
-- **Smack Down**: Beverly gets his rival on the first try.
-- **Picture Perfect**: Help Beverly take and check 3 photos.
+- **Smack Down**: Beverly får sin rival på första försöket.
+- **Picture Perfect**: Hjälp Beverly att ta och kontrollera 3 foton.
 
 
 <small>Källor: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -1,10 +1,10 @@
 ---
-title: "Independent criminals (catch-all)"
+title: "Bağımsız suçlular (genel başlık)"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/criminals-independents.html"
-description: "Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang."
+description: "Oyunun çete operasyonları listesinin, hiçbir adlandırılmış çeteye ait olmayan, eyalete yayılmış 13 küçük sığınak için kullandığı etiket."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"
@@ -12,14 +12,14 @@ nav_url: "/tr/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Independent criminals (catch-all)
+# Bağımsız suçlular (genel başlık)
 
-Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang.
+Oyunun çete operasyonları listesinin, hiçbir adlandırılmış çeteye ait olmayan, eyalete yayılmış 13 küçük sığınak için kullandığı etiket.
 
 <dl class="dd-facts">
-<div><dt>Kaynak türü</dt><dd><span class="vval">Gang group</span></dd></div>
+<div><dt>Kaynak türü</dt><dd><span class="vval">Çete grubu</span></dd></div>
 <div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div>
-<div><dt>Yer</dt><dd><span class="vval">Leonida (statewide)</span></dd></div>
+<div><dt>Yer</dt><dd><span class="vval">Leonida (eyalet geneli)</span></dd></div>
 </dl>
 
 ## Kaynaklar
@@ -27,5 +27,3 @@ Label used by the game's gang-operations list for 13 smaller hideouts spread ove
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

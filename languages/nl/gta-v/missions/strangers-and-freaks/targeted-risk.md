@@ -35,10 +35,8 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **Dare Devil**: 8 s of free fall.
-- **Bullseye**: Land on the Flatbed.
+- **Dare Devil**: 8 s vrije val.
+- **Bullseye**: Land op de Flatbed.
 
 
 <small>Bronnen: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

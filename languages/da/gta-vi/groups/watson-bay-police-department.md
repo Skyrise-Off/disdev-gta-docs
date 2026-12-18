@@ -4,7 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/watson-bay-police-department.html"
-description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
+description: "Dårligt finansieret politi i Watson Bay (grundlagt 1886), der deler bygning med rådhuset. Bemaling: hvid med sort og blå."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/da/gta-vi/groups/factions.html"
 
 # Watson Bay Police Department (WBPD)
 
-Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue.
+Dårligt finansieret politi i Watson Bay (grundlagt 1886), der deler bygning med rådhuset. Bemaling: hvid med sort og blå.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">City police</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Byens politi</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Watson Bay, Mariana County</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Poorly funded police of Watson Bay (founded 1886) sharing a building with city h
 - <a href="https://gta.wiki/w/Watson_Bay_Police_Department" target="_blank" rel="noopener">GTA Wiki: Watson Bay Police Department</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -35,10 +35,8 @@ nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
 
 ## Objetivos de medalha de ouro
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Nenhum alce percebe você.
+- **Heart Hunter**: 3 alces mortos com um tiro no coração.
 
 
 <small>Fontes: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

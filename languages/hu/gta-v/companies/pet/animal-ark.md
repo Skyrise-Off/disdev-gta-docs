@@ -19,7 +19,7 @@ nav_url: "/hu/gta-v/companies/pet.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:AnimalArk-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Pet food stores</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Állateledel-boltok</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">2010</span></dd></div>
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Animal Ark](https://gta.fandom.com/wiki/Animal_Ark)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

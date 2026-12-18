@@ -5,20 +5,20 @@ grand_parent: "Gangues"
 nav_order: 2
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/ballas.html"
-description: "The purple gang of Davis and Rancho. In GTA Online it is the secondary antagonist of the Lowriders missions and a main group of The Contract."
+description: "A gangue roxa de Davis e Rancho. No GTA Online, é o antagonista secundário das missões Lowriders e um dos principais grupos de The Contract."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/gangs.html"
+nav_url: "/pt-br/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Ballas
 
-The purple gang of Davis and Rancho. In GTA Online it is the secondary antagonist of the Lowriders missions and a main group of The Contract.
+A gangue roxa de Davis e Rancho. No GTA Online, é o antagonista secundário das missões Lowriders e um dos principais grupos de The Contract.
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">African-American street gang</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Gangue de rua afro-americana</span></dd></div>
 <div><dt>Cor</dt><dd><span class="vval"><span class="tint-swatch" style="background: #7d4bb3" aria-hidden="true"></span>Roxo</span></dd></div>
 <div><dt>Jogos</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Áreas</dt><dd><span class="vval"><a href="../places/zones.html#davis">Davis</a>, <a href="../places/zones.html#rancho">Rancho</a></span></dd></div>
@@ -89,8 +89,6 @@ Adric Howard, Stretch, Little Laita's Cousin, <a href="../groups/the-professiona
 
 - <a href="https://gta.fandom.com/wiki/Ballas_(HD_Universe)" target="_blank" rel="noopener">GTA Wiki: Ballas (HD Universe)</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Listas de veículos lidas em 17/12/2026 nos textos das páginas de veículos da GTA Wiki e nas categorias da wiki Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News e Vehicles requested via SecuroServ. Official = pintura, marcação ou veículo do grupo. Also seen = usado com o grupo em uma missão ou na rua.
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

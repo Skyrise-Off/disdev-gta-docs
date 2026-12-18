@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/companies/insurance.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AuguryInsurance-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Insurance</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Asigurări</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Augury Insurance](https://gta.fandom.com/wiki/Augury_Insurance)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

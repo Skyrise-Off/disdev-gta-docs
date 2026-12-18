@@ -17,7 +17,7 @@ generated: true
 | Armă | Unde se obține | Încredere |
 |---|---|---|
 | **Kozlov KZ-59**<br><small>Producător: Kozlov</small> | Ammu-Nation, după deblocare | O singură sursă |
-| **Duke 556**<br><small>Producător: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | O singură sursă |
+| **Duke 556**<br><small>Producător: Duke</small> | Ammu-Nation <small>(și magazin de vânătoare)</small> | O singură sursă |
 | **Kozlov Hind**<br><small>Producător: Kozlov</small> | Ammu-Nation | O singură sursă |
 | **Hillinger Heathen**<br><small>Producător: Hillinger</small> | Doar Ammu-Nation extins | O singură sursă |
 | **ADB FRA**<br><small>Producător: ADB</small> | Ammu-Nation, după deblocare | O singură sursă |
@@ -29,5 +29,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

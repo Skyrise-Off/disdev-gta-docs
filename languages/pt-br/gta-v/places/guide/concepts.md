@@ -4,7 +4,7 @@ parent: "Guia do desenvolvedor"
 grand_parent: "Lugares"
 nav_order: 1
 permalink: "/pt-br/gta-v/places/guide/concepts.html"
-description: "You will meet six words in every IPL or interior thread: IPL, interior, entity set, MLO, ytyp and archetype. Mixing them up is the first cause of \"it works…"
+description: "Você vai encontrar seis termos em toda discussão sobre IPL ou interior: IPL, interior, entity set, MLO, ytyp e archetype. Confundi-los é a primeira causa do…"
 lang: "pt-br"
 generated: true
 ---
@@ -13,24 +13,24 @@ generated: true
 
 # Conceitos
 
-You will meet six words in every IPL or interior thread: IPL, interior, entity set, MLO, ytyp and archetype. Mixing them up is the first cause of "it works on my server but not on yours". This page gives each word one precise meaning, shows how they connect, and ends with the game build rules that decide whether an interior exists at all.
+Você vai encontrar seis termos em toda discussão sobre IPL ou interior: IPL, interior, entity set, MLO, ytyp e archetype. Confundi-los é a primeira causa do "funciona no meu servidor, mas não no seu". Esta página dá a cada termo um significado preciso, mostra como eles se conectam e termina com as regras de build do jogo que decidem se um interior existe ou não.
 
-> Verified facts only. Anything we could not confirm in the game data, the FiveM docs or running code is marked **not verified yet**.
+> Apenas fatos verificados. Tudo o que não conseguimos confirmar nos dados do jogo, na documentação do FiveM ou em código em execução é marcado como **ainda não verificado**.
 
-## The vocabulary
+## O vocabulário
 
-| Word | What it is | How you touch it from Lua |
+| Termo | O que é | Como acessar pelo Lua |
 |---|---|---|
-| **IPL** | A named map file the game streams in. Loading it adds (or, for "remove" IPLs, takes away) map content: an interior placement, a facade, props, a LOD fix. | `RequestIpl(name)`, `RemoveIpl(name)`, `IsIplActive(name)` (client) |
-| **Interior** | A runtime object the game builds from a map interior definition. You refer to it with an integer **interior id** (a handle). `0` means "none / outside". | `GetInteriorAtCoords`, `GetInteriorFromEntity`, `IsValidInterior`, `IsInteriorReady` (client) |
-| **Room** | A subdivision of an interior (living room, bathroom). Rooms have an index and a name hash inside one interior. | `GetInteriorRoomIndexByHash`, `GetInteriorRoomName`, `GetInteriorRoomCount` |
-| **Entity set** | A named group of props, walls or furniture that belongs to one interior and can be switched on or off at runtime (`walls_01`, `cash_set_03`...). | `ActivateInteriorEntitySet`, `DeactivateInteriorEntitySet`, `IsInteriorEntitySetActive` |
-| **MLO** | "Map LOcation" interior: the file format of an interior that has rooms, portals and its own collision. Rockstar's interiors are MLOs; so are the ones you buy from map makers. | You do not call it; you stream it (resource `stream/` folder) |
-| **ytyp / archetype** | A `.ytyp` file declares **archetypes**: the definitions (name, model, flags) the game uses to build map objects, an MLO included. A map placement (`.ymap`, or an IPL) then points at an archetype by name. | `GetInteriorLocationAndNamehash` returns the archetype name hash of an interior |
+| **IPL** | Um arquivo de mapa com nome que o jogo carrega por streaming. Carregá-lo adiciona (ou, nos IPLs de "remoção", retira) conteúdo do mapa: a colocação de um interior, uma fachada, props, uma correção de LOD. | `RequestIpl(name)`, `RemoveIpl(name)`, `IsIplActive(name)` (client) |
+| **Interior** | Um objeto de runtime que o jogo constrói a partir da definição de um interior do mapa. Você o referencia por um **interior id** inteiro (um handle). `0` significa "nenhum / lado de fora". | `GetInteriorAtCoords`, `GetInteriorFromEntity`, `IsValidInterior`, `IsInteriorReady` (client) |
+| **Sala (Room)** | Uma subdivisão de um interior (sala de estar, banheiro). As salas têm um índice e um hash de nome dentro de um interior. | `GetInteriorRoomIndexByHash`, `GetInteriorRoomName`, `GetInteriorRoomCount` |
+| **Entity set** | Um grupo com nome de props, paredes ou móveis que pertence a um interior e pode ser ligado ou desligado em tempo de execução (`walls_01`, `cash_set_03`...). | `ActivateInteriorEntitySet`, `DeactivateInteriorEntitySet`, `IsInteriorEntitySetActive` |
+| **MLO** | Interior "Map LOcation": o formato de arquivo de um interior que tem salas, portais e colisão própria. Os interiores da Rockstar são MLOs; os que você compra de criadores de mapas também. | Você não o chama; você o coloca em streaming (pasta `stream/` do resource) |
+| **ytyp / archetype** | Um arquivo `.ytyp` declara **archetypes**: as definições (nome, modelo, flags) que o jogo usa para construir objetos de mapa, inclusive um MLO. Uma colocação no mapa (`.ymap` ou um IPL) aponta então para um archetype pelo nome. | `GetInteriorLocationAndNamehash` retorna o hash do nome do archetype de um interior |
 
-The FiveM asset manual describes the same ytyp and archetype relationship from the map maker side: a ytyp is created in the tool, archetypes are added to it, and placed entities choose an archetype by name ([docs.fivem.net/docs/assets-manual/beginner-series/part-3/](https://docs.fivem.net/docs/assets-manual/beginner-series/part-3/), `part-4.md`).
+O manual de assets do FiveM descreve a mesma relação entre ytyp e archetype do ponto de vista do criador de mapas: um ytyp é criado na ferramenta, archetypes são adicionados a ele e as entidades colocadas escolhem um archetype pelo nome ([docs.fivem.net/docs/assets-manual/beginner-series/part-3/](https://docs.fivem.net/docs/assets-manual/beginner-series/part-3/), `part-4.md`).
 
-### How they connect
+### Como eles se conectam
 
 ```
 IPL "bkr_biker_interior_placement_interior_0_biker_dlc_int_01_milo"   <- the placement file
@@ -45,11 +45,11 @@ interior id 246273 (example value, never hardcode it)                 <- the han
    +-- entity sets: "walls_01", "walls_02", "furnishings_01", ...    <- what you switch
 ```
 
-The pairing "IPL name + archetype name" above comes from the DisDev IPL catalogue entry `biker.clubhouse.1` (`mpbiker.json`: `ipls.base` and `archetype`), which was checked against the game. The IPL list data also carries the MLO name of each placement IPL (DisDev IPL design notes, §1, source D1).
+O par "nome do IPL + nome do archetype" acima vem da entrada `biker.clubhouse.1` do catálogo do DisDev IPL (`mpbiker.json`: `ipls.base` e `archetype`), conferida com o jogo. Os dados da lista de IPLs também trazem o nome do MLO de cada IPL de colocação (notas de design do DisDev IPL, §1, fonte D1).
 
-## Interior id versus room
+## Interior id versus sala
 
-The **interior id** identifies the whole interior. A **room** only exists relative to an interior:
+O **interior id** identifica o interior inteiro. Uma **sala** só existe em relação a um interior:
 
 ```lua
 local ped = PlayerPedId()
@@ -59,36 +59,36 @@ local room     = GetInteriorRoomIndexByHash(interior, roomHash)  -- -1 on failur
 if room ~= -1 then print(GetInteriorRoomName(interior, room)) end
 ```
 
-(Adapted from the example in [`GetInteriorRoomIndexByHash`](https://docs.fivem.net/natives/?_0xE0EE05F8) and `GetInteriorRoomName.md`.)
+(Adaptado do exemplo em [`GetInteriorRoomIndexByHash`](https://docs.fivem.net/natives/?_0xE0EE05F8) e `GetInteriorRoomName.md`.)
 
-Rooms matter for room-level effects such as a timecycle modifier: `SetInteriorRoomTimecycle(interior, roomIndex, timecycleHash)` then `RefreshInterior(interior)` ([`SetInteriorRoomTimecycle`](https://docs.fivem.net/natives/?_0x31C9A848)).
+As salas importam para efeitos no nível da sala, como um timecycle modifier: `SetInteriorRoomTimecycle(interior, roomIndex, timecycleHash)` e depois `RefreshInterior(interior)` ([`SetInteriorRoomTimecycle`](https://docs.fivem.net/natives/?_0x31C9A848)).
 
-**Never hardcode an interior id.** The DisDev IPL research read the code of the most used loader and found ids written as literals (`interiorId = 246273`). The ids depend on the build and on load order, and the loader's issue tracker has reports of broken interiors after new game builds (issues 183 and 186 of that project). The probable cause is those literals (DisDev IPL design notes, §2.6 item 1 and §2.7; "probable", not proven). Look the id up at runtime with `GetInteriorAtCoords(x, y, z)` and a coordinate that is inside the interior (see page 3).
+**Nunca fixe um interior id no código.** A pesquisa do DisDev IPL leu o código do loader mais usado e encontrou ids escritos como literais (`interiorId = 246273`). Os ids dependem da build e da ordem de carregamento, e o rastreador de issues do loader tem relatos de interiores quebrados depois de novas builds do jogo (issues 183 e 186 desse projeto). A causa provável são esses literais (notas de design do DisDev IPL, §2.6 item 1 e §2.7; "provável", não comprovado). Descubra o id em tempo de execução com `GetInteriorAtCoords(x, y, z)` e uma coordenada que esteja dentro do interior (veja a página 3).
 
-## Why some interiors exist without any IPL
+## Por que alguns interiores existem sem nenhum IPL
 
-Not every interior is switched on by an IPL. Two cases are verified:
+Nem todo interior é ligado por um IPL. Dois casos estão verificados:
 
-1. **Interiors that are part of the base map.** The three protagonists' homes, the garage of the first one, and others have no IPL to request. In the DisDev catalogue they are entries with an empty IPL list (`"ipls": { "base": [], "byStyle": {} }`) and only an archetype (`v_michael`, `v_franklinshouse`, `v_trevors`...) in `data/basegame.json`. They exist as soon as the world streams in; the entity sets inside them can still be switched.
-2. **Interiors added by a custom MLO resource.** A map resource that streams a `.ytyp` and `.ymap` creates its interior without any IPL (it is not in the game's IPL list). See page 5 for what happens when such an MLO sits where a game interior would be.
+1. **Interiores que fazem parte do mapa base.** As casas dos três protagonistas, a garagem do primeiro e outros não têm IPL para requisitar. No catálogo do DisDev, são entradas com uma lista de IPLs vazia (`"ipls": { "base": [], "byStyle": {} }`) e apenas um archetype (`v_michael`, `v_franklinshouse`, `v_trevors`...) em `data/basegame.json`. Eles existem assim que o mundo é carregado por streaming; os entity sets dentro deles ainda podem ser trocados.
+2. **Interiores adicionados por um resource de MLO personalizado.** Um resource de mapa que coloca em streaming um `.ytyp` e um `.ymap` cria seu interior sem nenhum IPL (ele não está na lista de IPLs do jogo). Veja a página 5 para saber o que acontece quando um MLO assim fica onde estaria um interior do jogo.
 
-Conversely, a catalogue entry can have **no entity set at all** and be only IPLs (a facade, a sign, a map fix). The DisDev code handles it by not asking for an interior handle in that case.
+Por outro lado, uma entrada do catálogo pode **não ter nenhum entity set** e ser apenas IPLs (uma fachada, uma placa, uma correção de mapa). O código do DisDev lida com isso não pedindo um handle de interior nesse caso.
 
-> **Not verified yet:** the exact internal rule that decides when the game instantiates an interior from a placement (distance, streaming priority). Not documented in our sources; observed behaviour is on page 2.
+> **Ainda não verificado:** a regra interna exata que decide quando o jogo instancia um interior a partir de uma colocação (distância, prioridade de streaming). Não documentada em nossas fontes; o comportamento observado está na página 2.
 
-## Build requirements: `minBuild`, Legacy and Enhanced
+## Requisitos de build: `minBuild`, Legacy e Enhanced
 
-Each DLC adds interiors. A FiveM server picks the game build the clients run with `sv_enforceGameBuild`, and "every build includes all content and changes from the builds before" ([docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/), `sv_enforceGameBuild`). So an interior introduced by a pack needs **at least** that pack's build:
+Cada DLC adiciona interiores. Um servidor FiveM escolhe a build do jogo com que os clients rodam por meio de `sv_enforceGameBuild`, e "cada build inclui todo o conteúdo e as mudanças das builds anteriores" ([docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/), `sv_enforceGameBuild`). Assim, um interior introduzido por um pacote exige **no mínimo** a build desse pacote:
 
-| `sv_enforceGameBuild` | Pack | Marketing name |
+| `sv_enforceGameBuild` | Pacote | Nome comercial |
 |---|---|---|
-| 1 | base | Base game without any DLC |
-| 1604 | mpchristmas2018 | Arena War (and every pack before) |
-| 2060 | mpsum | Summer Special (casino and casino heist content included) |
+| 1 | base | Jogo base sem nenhuma DLC |
+| 1604 | mpchristmas2018 | Arena War (e todos os pacotes anteriores) |
+| 2060 | mpsum | Summer Special (inclui o conteúdo do cassino e do assalto ao cassino) |
 | 2189 | mpheist4 | Cayo Perico Heist |
 | 2372 | mptuner | Los Santos Tuners |
 | 2545 | mpsecurity | The Contract |
-| 2612 | mpg9ec | (no name in the FiveM table) |
+| 2612 | mpg9ec | (sem nome na tabela do FiveM) |
 | 2699 | mpsum2 | The Criminal Enterprises |
 | 2802 | mpchristmas3 | Los Santos Drug Wars |
 | 2944 | mp2023_01 | San Andreas Mercenaries |
@@ -99,48 +99,46 @@ Each DLC adds interiors. A FiveM server picks the game build the clients run wit
 | 3751 | mp2025_02 | A Safehouse in the Hills |
 | 3889 | mp2026_01 | The Kortz Center Heist |
 
-Source: [docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/). `GetGameBuildNumber` also lists 3323 and 3788 among possible FiveM values ([`GetGameBuildNumber`](https://docs.fivem.net/natives/?_0x804B9F7B)) but they are not `sv_enforceGameBuild` choices in that table. The value 3717, seen in some data dumps and in a loader's manifest comment, is not a server option (DisDev IPL design notes, §3).
+Fonte: [docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/). `GetGameBuildNumber` também lista 3323 e 3788 entre os valores possíveis do FiveM ([`GetGameBuildNumber`](https://docs.fivem.net/natives/?_0x804B9F7B)), mas eles não são opções de `sv_enforceGameBuild` nessa tabela. O valor 3717, visto em alguns data dumps e em um comentário do manifest de um loader, não é uma opção de servidor (notas de design do DisDev IPL, §3).
 
-How to read the build in a script:
+Como ler a build em um script:
 
-| Side | Call | Result |
+| Lado | Chamada | Resultado |
 |---|---|---|
-| Client | `GetGameBuildNumber()` | The running build. Compare with `>=`: internal builds higher than the public ones exist (DisDev IPL research notes, §3). |
-| Server | `GetGameBuildNumber()` | Always `0` ([`GetGameBuildNumber`](https://docs.fivem.net/natives/?_0x804B9F7B)). Read the convar instead: `GetConvarInt('sv_enforceGameBuild', 0)`, where `0` or unset means FiveM's default build (1604 in DisDev IPL's `shared/build.lua`). |
+| Cliente | `GetGameBuildNumber()` | A build em execução. Compare com `>=`: existem builds internas mais altas que as públicas (notas de pesquisa do DisDev IPL, §3). |
+| Servidor | `GetGameBuildNumber()` | Sempre `0` ([`GetGameBuildNumber`](https://docs.fivem.net/natives/?_0x804B9F7B)). Leia a convar: `GetConvarInt('sv_enforceGameBuild', 0)`, em que `0` ou não definida significa a build padrão do FiveM (1604 no `shared/build.lua` do DisDev IPL). |
 
-`GetConvarInt` is documented in [`GetConvarInt`](https://docs.fivem.net/natives/?_0x935C0AB2).
+`GetConvarInt` está documentada em [`GetConvarInt`](https://docs.fivem.net/natives/?_0x935C0AB2).
 
 ### Legacy versus Enhanced
 
-FiveM for GTA V Enhanced supports only the latest build (The Kortz Center Heist at the time of writing); that build is loaded by default, and `sv_enforceGameBuild 1` loads the base game without DLC. Older builds in the table apply to Legacy only ([docs.fivem.net/docs/developers/legacy-vs-enhanced/](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), "Gamebuilds"; [docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/)).
+O FiveM para GTA V Enhanced suporta apenas a build mais recente (The Kortz Center Heist no momento em que escrevemos); essa build é carregada por padrão, e `sv_enforceGameBuild 1` carrega o jogo base sem DLC. As builds mais antigas da tabela valem somente para o Legacy ([docs.fivem.net/docs/developers/legacy-vs-enhanced/](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), "Gamebuilds"; [docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/)).
 
-For interiors this means: on Enhanced, every interior of the latest build is available, and a resource can ship Enhanced-only streamed files in a `stream_enhanced` folder that replaces `stream` on Enhanced clients (`legacy-vs-enhanced.md`, "stream_enhanced Folder").
+Para interiores, isso significa: no Enhanced, todo interior da build mais recente está disponível, e um resource pode incluir arquivos de streaming exclusivos do Enhanced em uma pasta `stream_enhanced` que substitui `stream` nos clients Enhanced (`legacy-vs-enhanced.md`, "stream_enhanced Folder").
 
-**There is no official "is this client Enhanced?" native in our sources.** DisDev IPL detects it on the client by asking whether a model that exists only in the Enhanced pack is in the game data:
+**Não há uma native oficial "este client é Enhanced?" em nossas fontes.** O DisDev IPL detecta isso no client perguntando se um modelo que existe só no pacote Enhanced está nos dados do jogo:
 
 ```lua
 local isEnhanced = IsModelInCdimage(GetHashKey('s95'))  -- model name used by DisDev IPL (shared/build.lua)
 ```
 
-`IsModelInCdimage` is documented in [`IsModelInCdimage`](https://docs.fivem.net/natives/?_0x35B9E0803292B641). The server cannot see client game files, so it assumes Legacy and lets each client skip what it cannot show.
+`IsModelInCdimage` está documentada em [`IsModelInCdimage`](https://docs.fivem.net/natives/?_0x35B9E0803292B641). O server não enxerga os arquivos do jogo do client, então assume Legacy e deixa cada client pular o que não consegue mostrar.
 
-> **Not verified yet:** confirm with a real Enhanced client that `s95` is still the best probe on the latest build; DisDev IPL has not yet reported an Enhanced-only interior (DisDev IPL research notes, §4).
+> **Ainda não verificado:** confirmar com um client Enhanced de verdade que `s95` continua sendo a melhor sonda na build mais recente; o DisDev IPL ainda não relatou nenhum interior exclusivo do Enhanced (notas de pesquisa do DisDev IPL, §4).
 
-## Common mistakes
+## Erros comuns
 
-- **Treating "interior" and "IPL" as the same thing.** An IPL can be only a facade or a fix; an interior can exist with no IPL.
-- **Hardcoding an interior id** copied from a coordinates list or another script. Look it up from coordinates at runtime.
-- **Asking for a DLC interior on a build that does not have it.** Check the build first. `GetInteriorAtCoords` returns `0` when there is no interior at the coordinates ([`GetInteriorAtCoords`](https://docs.fivem.net/natives/?_0xB0F7F8663821D9C3)); always test for `0` before using the handle.
-- **Calling `GetGameBuildNumber()` on the server** and concluding "build 0".
-- **Comparing the build with `==`.** Use `>=`.
-- **Assuming a custom MLO and the game interior can share a place.** They cannot; see page 5.
+- **Tratar "interior" e "IPL" como a mesma coisa.** Um IPL pode ser só uma fachada ou uma correção; um interior pode existir sem IPL.
+- **Fixar um interior id** copiado de uma lista de coordenadas ou de outro script. Descubra-o a partir de coordenadas em tempo de execução.
+- **Pedir um interior de DLC em uma build que não o tem.** Verifique a build primeiro. `GetInteriorAtCoords` retorna `0` quando não há interior nas coordenadas ([`GetInteriorAtCoords`](https://docs.fivem.net/natives/?_0xB0F7F8663821D9C3)); sempre teste `0` antes de usar o handle.
+- **Chamar `GetGameBuildNumber()` no server** e concluir "build 0".
+- **Comparar a build com `==`.** Use `>=`.
+- **Supor que um MLO personalizado e o interior do jogo podem dividir o mesmo lugar.** Não podem; veja a página 5.
 
-## Sources
+## Fontes
 
 - [`GetInteriorAtCoords`](https://docs.fivem.net/natives/?_0xB0F7F8663821D9C3), `GetInteriorFromEntity.md`, `IsValidInterior.md`, `IsInteriorReady.md`, `ActivateInteriorEntitySet.md`, `GetRoomKeyFromEntity.md`
 - [`RequestIpl`](https://docs.fivem.net/natives/?_0x41B4893843BBDB74), `RemoveIpl.md`, `IsIplActive.md`, `IsModelInCdimage.md`
 - [`GetInteriorRoomIndexByHash`](https://docs.fivem.net/natives/?_0xE0EE05F8), `GetInteriorRoomName.md`, `GetInteriorRoomCount.md`, `SetInteriorRoomTimecycle.md`, `GetGameBuildNumber.md`, `GetConvarInt.md`
 - [docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/), [docs.fivem.net/docs/developers/legacy-vs-enhanced/](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [docs.fivem.net/docs/assets-manual/beginner-series/](https://docs.fivem.net/docs/assets-manual/beginner-series/)
-- DisDev IPL source (`shared/build.lua`, `data/basegame.json`, `data/mpbiker.json`) and DisDev IPL design notes
-
-<small>As descrições técnicas estão em inglês.</small>
+- Código-fonte do DisDev IPL (`shared/build.lua`, `data/basegame.json`, `data/mpbiker.json`) e notas de design do DisDev IPL

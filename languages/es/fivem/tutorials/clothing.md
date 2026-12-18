@@ -4,7 +4,7 @@ parent: "Tutoriales"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/es/fivem/tutorials/clothing.html"
-description: "Add-on clothing adds new pieces to the multiplayer characters (mp_m_freemode_01 for men, mp_f_freemode_01 for women) without replacing the game's own…"
+description: "La ropa add-on añade piezas nuevas a los personajes multijugador (mp_m_freemode_01 para hombres, mp_f_freemode_01 para mujeres) sin reemplazar la ropa…"
 lang: "es"
 generated: true
 ---
@@ -13,28 +13,28 @@ generated: true
 
 # Añadir ropa
 
-Add-on clothing adds new pieces to the multiplayer characters (`mp_m_freemode_01` for men, `mp_f_freemode_01` for women) without replacing the game's own clothes. Packs of uniforms (often called EUP-style packs) work this way.
+La ropa add-on añade piezas nuevas a los personajes multijugador (`mp_m_freemode_01` para hombres, `mp_f_freemode_01` para mujeres) sin reemplazar la ropa propia del juego. Los packs de uniformes (a menudo llamados packs tipo EUP) funcionan así.
 
 {: .warning }
-**Atención:** Use only packs you have the right to use. Many uniform packs are under their authors' terms; do not stream content ripped from paid or leaked packs.
+**Atención:** Usa solo packs que tengas derecho a usar. Muchos packs de uniformes están bajo los términos de sus autores; no cargues en streaming contenido sacado de packs de pago o filtrados.
 
-## How an add-on pack is named
+## Cómo se nombra un pack add-on
 
-Every pack has a **collection name**, for example `mp_m_freemode_01_mypack`. Every file of the pack starts with it:
+Cada pack tiene un **nombre de colección**, por ejemplo `mp_m_freemode_01_mypack`. Todos los archivos del pack empiezan por él:
 
-| File | Role |
+| Archivo | Función |
 |---|---|
-| `mp_m_freemode_01_mypack.ymt` | List of the pack's drawables and textures for the male model |
-| `mp_m_freemode_01_mypack^jbib_000_u.ydd` | Drawable 0 of component `jbib` (tops) |
-| `mp_m_freemode_01_mypack^jbib_diff_000_a_uni.ytd` | Texture `a` of that drawable |
-| `mp_m_freemode_01_p_mypack^p_head_000.ydd` | A prop (hats: `p_head`) |
-| `mp_m_freemode_01_mypack.meta` (optional) | Shop data (`SHOP_PED_APPAREL_META_FILE`) |
+| `mp_m_freemode_01_mypack.ymt` | Lista de los drawables y texturas del pack para el modelo masculino |
+| `mp_m_freemode_01_mypack^jbib_000_u.ydd` | Drawable 0 del componente `jbib` (partes de arriba) |
+| `mp_m_freemode_01_mypack^jbib_diff_000_a_uni.ytd` | Textura `a` de ese drawable |
+| `mp_m_freemode_01_p_mypack^p_head_000.ydd` | Un prop (sombreros: `p_head`) |
+| `mp_m_freemode_01_mypack.meta` (opcional) | Datos de tienda (`SHOP_PED_APPAREL_META_FILE`) |
 
-The same set exists with `mp_f_freemode_01` for the female model. Names are all lower case.
+El mismo conjunto existe con `mp_f_freemode_01` para el modelo femenino. Todos los nombres van en minúsculas.
 
-## 1. Build the resource
+## 1. Crea el recurso
 
-Tools such as grzyClothTool or durty-cloth-tool generate the whole resource from your models. A typical result:
+Herramientas como grzyClothTool o durty-cloth-tool generan todo el recurso a partir de tus modelos. Un resultado típico:
 
 ```text
 resources/[clothing]/mypack/
@@ -60,46 +60,44 @@ data_file 'SHOP_PED_APPAREL_META_FILE' 'mp_f_freemode_01_mypack.meta'
 ```
 
 {: .note }
-**Nota:** The `.meta` files are only needed for shop data (names, prices, outfits used by the game's own stores). Without them, the pieces are still streamed and selectable by index.
+**Nota:** Los archivos `.meta` solo hacen falta para los datos de tienda (nombres, precios y conjuntos que usan las tiendas del propio juego). Sin ellos, las piezas se cargan igualmente en streaming y se pueden elegir por índice.
 
-## 2. Start it
+## 2. Arráncalo
 
 ```cfg
 ensure mypack
 ```
 
-Start clothing packs before your clothing menu resource. Reconnect to load them.
+Arranca los packs de ropa antes del recurso de tu menú de ropa. Vuelve a conectarte para cargarlos.
 
-## 3. Know the limits
+## 3. Conoce los límites
 
-| Limit | Value (community-tested, varies with the build) |
+| Límite | Valor (probado por la comunidad, varía con la build) |
 |---|---|
-| Drawables per component, per `.ymt` | 128 (`000` to `127`); split bigger sets into several packs |
-| Textures per drawable | 26 (`a` to `z`) |
-| `.ymt` files per gender | about 80 to 100 in total, game included; too many crash `SetPlayerModel` |
-| Props in the whole game, per gender | about 255 (game and add-ons together) |
+| Drawables por componente, por `.ymt` | 128 (`000` a `127`); divide los conjuntos más grandes en varios packs |
+| Texturas por drawable | 26 (`a` a `z`) |
+| Archivos `.ymt` por género | unos 80 a 100 en total, incluido el juego; demasiados hacen que `SetPlayerModel` se cuelgue |
+| Props en todo el juego, por género | unos 255 (juego y add-ons juntos) |
 
 {: .tip }
-**Consejo:** Merge small packs into a few bigger ones with a cloth tool: the number of `.ymt` files is the limit servers reach first.
+**Consejo:** Une los packs pequeños en unos pocos más grandes con una herramienta de ropa: el número de archivos `.ymt` es el límite al que primero llegan los servidores.
 
-## 4. Save clothes the right way in scripts
+## 4. Guarda la ropa de la forma correcta en los scripts
 
-Each game update adds official collections **before** the custom ones, so the global index of an add-on piece changes after a [build](../basics/sv-enforcegamebuild.md) change. Save a piece as **collection name + local index** with the collection natives (`GetPedDrawableVariationCollectionName`, `GetPedDrawableVariationCollectionLocalIndex`, `SetPedCollectionComponentVariation`), and outfits keep working after updates.
+Cada actualización del juego añade colecciones oficiales **antes** de las personalizadas, así que el índice global de una pieza add-on cambia tras un cambio de [build](../basics/sv-enforcegamebuild.md). Guarda una pieza como **nombre de colección + índice local** con los natives de colecciones (`GetPedDrawableVariationCollectionName`, `GetPedDrawableVariationCollectionLocalIndex`, `SetPedCollectionComponentVariation`), y los conjuntos seguirán funcionando tras las actualizaciones.
 
-## Troubleshooting
+## Resolución de problemas
 
-| Problem | Fix |
+| Problema | Solución |
 |---|---|
-| Pieces do not appear in the menu | Pack not started, names not matching the `.ymt` collection name, or the menu caches old counts: restart it. |
-| Crash when changing the player model | Too many `.ymt` files per gender: merge packs. |
-| Invisible body parts or holes | The piece hides skin it should not, or a wrong `_u`/`_r` variant; fix in the cloth tool. |
-| Wrong pieces after a game build change | Global indexes shifted: use collection-based saving (step 4). |
-| Textures blurry or missing | Oversized `.ytd`: see [Streaming and asset limits](streaming.md). |
+| Las piezas no aparecen en el menú | El pack no está arrancado, los nombres no coinciden con el nombre de colección del `.ymt`, o el menú guarda en caché los recuentos antiguos: reinícialo. |
+| Crash al cambiar el modelo del jugador | Demasiados archivos `.ymt` por género: une los packs. |
+| Partes del cuerpo invisibles o agujeros | La pieza oculta piel que no debería, o una variante `_u`/`_r` equivocada; corrígelo en la herramienta de ropa. |
+| Piezas equivocadas tras un cambio de build del juego | Los índices globales se desplazaron: usa el guardado basado en colecciones (paso 4). |
+| Texturas borrosas o ausentes | `.ytd` demasiado grande: ver [Streaming y límites de assets](streaming.md). |
 
-## Next steps
+## Siguientes pasos
 
-- [Streaming and asset limits](streaming.md).
-
-<small>Las descripciones técnicas están en inglés.</small>
+- [Streaming y límites de assets](streaming.md).
 
 <small>Fuentes: [Cfx: data files (SHOP_PED_APPAREL_META_FILE)](https://docs.fivem.net/docs/game-references/data-files/), [Cfx: drawable components and props by collection](https://docs.fivem.net/docs/scripting-manual/using-new-game-features/collection-based-natives/), [Cfx forum: stream clothes and props as add-ons](https://forum.cfx.re/t/how-to-stream-clothes-and-props-as-addons-for-mp-freemode-models/3345474), [durty-cloth-tool wiki: YMT game limit](https://github.com/DurtyFree/durty-cloth-tool/wiki/YMT-Game-Limit-And-Crash-Issues). Consultado el 2026-12-13.</small>

@@ -39,8 +39,6 @@ Wikin listar inga guldmedaljmål.
 
 ## Upplåst innehåll
 
-- Access to GTA Online
+- Tillgång till GTA Online
 
 <small>Källor: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

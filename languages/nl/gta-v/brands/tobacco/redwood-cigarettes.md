@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/brands/tobacco.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:RedwoodCigarettes-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Tobacco brand</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Tabaksmerk</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA San Andreas, GTA Liberty City Stories, GTA Vice City Stories, GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Redwood Cigarettes](https://gta.fandom.com/wiki/Redwood_Cigarettes)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

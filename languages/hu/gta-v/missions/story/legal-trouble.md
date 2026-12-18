@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, III. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Los Santos International Airport</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Time**: Under 05:30 in total.
-- **Floor It**: Max out the speed of any car.
-- **Clean Escape**: Wanted level shaken off in under 02:00.
-- **News Hound**: Weazel News camera view kept for 15 s.
+- **Time**: Összesen 05:30 alatt.
+- **Floor It**: Érd el bármelyik autó végsebességét.
+- **Clean Escape**: A keresettség lerázva 02:00 alatt.
+- **News Hound**: A Weazel News kameranézete 15 másodpercig megtartva.
 
 
 <small>Források: GTA Wiki ([Legal Trouble](https://gta.fandom.com/wiki/Legal_Trouble)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

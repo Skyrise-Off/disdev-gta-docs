@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **What Goes Around...**: Stun Joe and Josef before killing them.
-- **No Migration**: Joe and Josef killed before they leave the farm.
+- **What Goes Around...**: Kábítsd el Joe-t és Josefet, mielőtt megölöd őket.
+- **No Migration**: Joe és Josef megölve, mielőtt elhagyják a farmot.
 
 
 <small>Források: GTA Wiki ([Minute Man Blues](https://gta.fandom.com/wiki/Minute_Man_Blues)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -35,11 +35,9 @@ nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Under Par**: Golf club picked up in under 30 s.
-- **Hole in One**: Fostenburg killed with a headshot.
-- **Four!**: Fostenburg and his three guards killed.
+- **Under Par**: Mazza da golf raccolta in meno di 30 s.
+- **Hole in One**: Fostenburg ucciso con un colpo alla testa.
+- **Four!**: Fostenburg e le sue tre guardie uccisi.
 
 
 <small>Fonti: GTA Wiki ([Vinewood Souvenirs - Mark](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Mark)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

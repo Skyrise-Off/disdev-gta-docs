@@ -35,10 +35,8 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 
 ## Goldmedaillen-Ziele
 
-- **Mission Time**: Under 05:00 in total.
-- **Unhook Bonus**: Vehicle stays on the hook up to the drop-off.
+- **Mission Time**: Insgesamt unter 05:00.
+- **Unhook Bonus**: Das Fahrzeug bleibt bis zur Abgabe am Haken.
 
 
 <small>Quellen: GTA Wiki ([Pulling Favors](https://gta.fandom.com/wiki/Pulling_Favors)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

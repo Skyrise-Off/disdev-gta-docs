@@ -16,14 +16,14 @@ nav_url: "/cs/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: podrobnosti příběhu. Kliknutím zobrazíte.</summary>
 
-Defunct ring known only through the Vice Squad's old operations (Circuit Box, Blizzard); it worked from a hotel in Ocean Beach. Rivals: VCPD Vice Squad. Seen in: backstory only, not playable.
+Zaniklá skupina známá jen ze starých operací Vice Squad (Circuit Box, Blizzard); působila z hotelu v Ocean Beach. Rivalové: VCPD Vice Squad. Vyskytuje se v: pouze v pozadí příběhu, nehratelné.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Druh zdroje</dt><dd><span class="vval">Crime syndicate</span></dd></div>
+<div><dt>Druh zdroje</dt><dd><span class="vval">Zločinecký syndikát</span></dd></div>
 <div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">Ocean Beach (formerly)</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">Ocean Beach (dříve)</span></dd></div>
 </dl>
 
 ## Zdroje
@@ -31,5 +31,3 @@ Defunct ring known only through the Vice Squad's old operations (Circuit Box, Bl
 - <a href="https://gta.wiki/w/Gonzales_Criminal_Ring" target="_blank" rel="noopener">GTA Wiki: Gonzales Criminal Ring</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -16,7 +16,7 @@ generated: true
 
 | Vapen | Var man får det | Tillförlitlighet |
 |---|---|---|
-| **Wortham W-22**<br><small>Tillverkare: Wortham</small> | Belöning för en aktivitet eller uppdragskedja <small>(hunting questline as Jason) or HUNT</small> | En källa |
+| **Wortham W-22**<br><small>Tillverkare: Wortham</small> | Belöning för en aktivitet eller uppdragskedja <small>(jaktuppdragskedjan som Jason) eller HUNT</small> | En källa |
 
 ## Källor
 
@@ -24,5 +24,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

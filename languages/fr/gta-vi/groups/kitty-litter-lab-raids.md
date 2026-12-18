@@ -16,14 +16,14 @@ nav_url: "/fr/gta-vi/groups/jobs.html"
 
 <details class="dd-spoiler"><summary>Divulgâcheur : détails de l’histoire. Cliquez pour afficher.</summary>
 
-Side activity: destroy 20 drug labs hidden in trailers, condos and lockups (often marked by laundry vans), then face the manufacturer at the main lab in Lummox County. Rivals: Rocky Chavez. Seen in: Here, Kitty Kitty, Spin On This.
+Activité annexe : détruire 20 laboratoires de drogue cachés dans des caravanes, des appartements et des box (souvent repérés par des camionnettes de blanchisserie), puis affronter le fabricant dans le laboratoire principal du comté de Lummox. Rivaux : Rocky Chavez. Vus dans : Here, Kitty Kitty, Spin On This.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Nature de la source</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Nature de la source</dt><dd><span class="vval">Activité criminelle</span></dd></div>
 <div><dt>Fiabilité</dt><dd><span class="vval">Une seule source</span></dd></div>
-<div><dt>Lieu</dt><dd><span class="vval">Vice City (mostly), Lummox County</span></dd></div>
+<div><dt>Lieu</dt><dd><span class="vval">Vice City (surtout), Lummox County</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval"><a href="../characters.html">Tyrone Russo, Dook, Rocky Chavez</a></span></dd></div>
 </dl>
 
@@ -32,5 +32,3 @@ Side activity: destroy 20 drug labs hidden in trailers, condos and lockups (ofte
 - <a href="https://gta.wiki/w/Take_Out_Kitty_Litter" target="_blank" rel="noopener">GTA Wiki: Take Out Kitty Litter</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

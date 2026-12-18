@@ -19,7 +19,7 @@ nav_url: "/hu/gta-v/companies/clothing.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:Jonny_Tung_GTAV_Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Fashion (shoes) retailer</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Divatkereskedő (cipők)</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">Jimmy Choo</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 ## Termékek
 
-- Shoes
+- Cipők
 
 
 <small>Források: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

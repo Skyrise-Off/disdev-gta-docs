@@ -1,21 +1,21 @@
 ---
-title: "Trucker"
+title: "Camionagiu"
 parent: "Transport și livrări"
 grand_parent: "Meserii roleplay"
 nav_order: 21
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/trucker.html"
-description: "Long-distance delivery with trucks and trailers."
+description: "Livrări pe distanțe lungi cu camioane și remorci."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Trucker
+# Camionagiu
 
-Long-distance delivery with trucks and trailers.
+Livrări pe distanțe lungi cu camioane și remorci.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -62,14 +62,12 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Deliveries between companies
-- Cargo with a trailer
-- Night runs
+- Livrări între companii
+- Marfă cu remorcă
+- Curse de noapte
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

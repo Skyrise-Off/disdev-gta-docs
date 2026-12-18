@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/companies/salons.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Bmlogo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Hair &amp; Beauty Salon</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Salon de coafură și înfrumusețare</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 ## Produse
 
-- Beauty products
+- Produse de înfrumusețare
 
 
 <small>Surse: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

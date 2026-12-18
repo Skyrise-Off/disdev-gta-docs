@@ -1,21 +1,21 @@
 ---
-title: "Organizations (CEO and VIP)"
+title: "Organizace (CEO a VIP)"
 parent: "Práce v GTA Online"
 grand_parent: "Povolání"
 nav_order: 7
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/organizations.html"
-description: "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store…"
+description: "CEO nebo VIP vede organizaci přes síť SecuroServ: najímá společníky a bodyguardy, kupuje kancelář, shání auta pro Vehicle Cargo a skladuje a prodává Special…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Organizations (CEO and VIP)
+# Organizace (CEO a VIP)
 
-A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.
+CEO nebo VIP vede organizaci přes síť SecuroServ: najímá společníky a bodyguardy, kupuje kancelář, shání auta pro Vehicle Cargo a skladuje a prodává Special Cargo ze skladů. Mise Vehicle Cargo odemykají mise Special Vehicle Work.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -48,12 +48,10 @@ A CEO or VIP runs an organization through the SecuroServ network: hire associate
 
 ## Související stránky
 
-- <a href="security.html">Security guard and convoy driver</a> (Roleplayový nápad)
+- <a href="security.html">Ochranka a řidič konvoje</a> (Roleplayový nápad)
 
 ## Zdroje
 
 - <a href="https://gta.fandom.com/wiki/Organizations" target="_blank" rel="noopener">GTA Wiki: Organizations</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

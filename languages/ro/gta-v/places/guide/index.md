@@ -7,7 +7,7 @@ has_children: true
 has_toc: false
 permalink: "/ro/gta-v/places/guide/"
 icon: "book"
-description: "A practical guide for FiveM developers. Every page has a short intro, working snippets, a \"Common mistakes\" list and its sources. Unverified points are…"
+description: "Un ghid practic pentru dezvoltatorii FiveM. Fiecare pagină are o scurtă introducere, fragmente de cod funcționale, o listă „Greșeli frecvente\" și sursele…"
 lang: "ro"
 generated: true
 ---
@@ -16,16 +16,14 @@ generated: true
 
 # Ghid pentru dezvoltatori
 
-A practical guide for FiveM developers. Every page has a short intro, working snippets, a "Common mistakes" list and its sources. Unverified points are marked **not verified yet**, never guessed.
+Un ghid practic pentru dezvoltatorii FiveM. Fiecare pagină are o scurtă introducere, fragmente de cod funcționale, o listă „Greșeli frecvente" și sursele ei. Punctele neverificate sunt marcate **încă neverificat**, niciodată presupuse.
 
-1. [Concepts](concepts.md): IPL, interior, room, entity set, MLO, ytyp, archetype; builds, Legacy and Enhanced.
-2. [Loading and removing IPLs](loading-ipls.md): the natives, ordering, remove lists, what the game scripts do.
-3. [Entity sets, tints and styles](entity-sets-and-styles.md): finding the interior, switching sets, tints, `RefreshInterior`, numbered sets.
-4. [Recipes](recipes.md): load a styled property, sync a style for everyone, detect "inside" cheaply, teleport in safely, organisation and club signs.
-5. [Troubleshooting](troubleshooting.md): symptom table, custom MLO conflicts, two IPL resources, old builds.
-6. [Performance and good practice](performance.md): zero idle cost, unloading, persistence.
-7. [Using DisDev IPL from your script](using-disdev-ipl.md): exports and events.
+1. [Concepte](concepts.md): IPL, interior, cameră, entity set, MLO, ytyp, archetype; build-uri, Legacy și Enhanced.
+2. [Încărcarea și eliminarea IPL-urilor](loading-ipls.md): native-urile, ordinea, listele de eliminare, ce fac scripturile jocului.
+3. [Entity sets, nuanțe și stiluri](entity-sets-and-styles.md): găsirea interiorului, schimbarea seturilor, nuanțe, `RefreshInterior`, seturi numerotate.
+4. [Rețete](recipes.md): încarcă o proprietate stilizată, sincronizează un stil pentru toți, detectează ieftin „în interior", teleportează în siguranță, panouri de organizație și de club.
+5. [Depanare](troubleshooting.md): tabel de simptome, conflicte cu MLO-uri personalizate, două resurse IPL, build-uri vechi.
+6. [Performanță și bune practici](performance.md): cost zero în repaus, descărcare, persistență.
+7. [Folosirea DisDev IPL din scriptul tău](using-disdev-ipl.md): exporturi și evenimente.
 
-Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. No game file is included.
-
-<small>Descrierile tehnice sunt în engleză.</small>
+Fără afiliere sau susținere din partea Rockstar Games sau Take-Two Interactive. Nu este inclus niciun fișier din joc.

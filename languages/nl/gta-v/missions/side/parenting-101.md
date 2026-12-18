@@ -27,7 +27,7 @@ nav_url: "/nl/gta-v/missions/side-missions.html"
 <div><dt>Locatie</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Ontgrendeld door</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Ontgrendelt</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Beloning</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
+<div><dt>Beloning</dt><dd><span class="vval">Uitjes met Jimmy weer mogelijk voor Michael</span></dd></div>
 <div><dt>Prestatie</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelscripts</dt><dd><span class="vval">Onbekend</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ De wiki noemt geen gouden-medaille-doel.
 
 
 <small>Bronnen: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

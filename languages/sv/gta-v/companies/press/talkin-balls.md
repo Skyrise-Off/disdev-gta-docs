@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/companies/press.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:TalkinBalls-GTAV-NewsFeedLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Sports magazine</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Sporttidning</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">Sports Illustrated ESPN Magazine</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Talkin' Balls!](https://gta.fandom.com/wiki/Talkin'_Balls!)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

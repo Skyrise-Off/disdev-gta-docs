@@ -35,10 +35,8 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljmål
 
-- **Out of the Frying Pan**: No police attention.
-- **Pyromaniac**: Petrol trail poured in one clean go.
+- **Out of the Frying Pan**: Ingen polisuppmärksamhet.
+- **Pyromaniac**: Bensinspåret hällt i ett enda drag.
 
 
 <small>Källor: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

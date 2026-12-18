@@ -19,7 +19,7 @@ nav_url: "/fr/gta-v/brands/tobacco.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:PipeDreams-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Smokers supplier</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Fournisseur pour fumeurs</span></dd></div>
 <div><dt>Jeux</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Pipe Dreams](https://gta.fandom.com/wiki/Pipe_Dreams)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

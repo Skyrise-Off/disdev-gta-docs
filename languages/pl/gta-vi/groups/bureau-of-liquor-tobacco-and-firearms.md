@@ -16,14 +16,14 @@ nav_url: "/pl/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: szczegóły fabuły. Kliknij, aby pokazać.</summary>
 
-Federal agency for firearms, explosives and alcohol and tobacco trafficking, tied to the IAA. Black Police Montagnes. Livery: black. Rivals: Pilot Pete, Brian Heder's crew. Allies: International Affairs Agency. Seen in: Company Property.
+Agencja federalna do spraw broni palnej, materiałów wybuchowych oraz przemytu alkoholu i tytoniu, powiązana z IAA. Czarne Police Montagne. Malowanie: czarne. Rywale: Pilot Pete, ekipa Briana Hedera. Sojusznicy: International Affairs Agency. Występuje w: Company Property.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Agencja federalna</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div>
-<div><dt>Miejsce</dt><dd><span class="vval">federal</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">federalna</span></dd></div>
 </dl>
 
 ## Źródła
@@ -31,5 +31,3 @@ Federal agency for firearms, explosives and alcohol and tobacco trafficking, tie
 - <a href="https://gta.wiki/w/Bureau_of_Liquor,_Tobacco,_and_Firearms" target="_blank" rel="noopener">GTA Wiki: Bureau of Liquor, Tobacco, and Firearms</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

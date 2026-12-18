@@ -4,7 +4,7 @@ parent: "Tutorial"
 grand_parent: "FiveM"
 nav_order: 7
 permalink: "/it/fivem/tutorials/maps.html"
-description: "Maps change the world: new buildings, props, roads, or MLOs (custom interiors you can walk into). Like vehicles, they are resources with a stream folder."
+description: "Le mappe cambiano il mondo: nuovi edifici, prop, strade o MLO (interni personalizzati in cui si può entrare). Come i veicoli, sono resource con una cartella…"
 lang: "it"
 generated: true
 ---
@@ -13,23 +13,23 @@ generated: true
 
 # Aggiungere mappe e MLO
 
-Maps change the world: new buildings, props, roads, or **MLOs** (custom interiors you can walk into). Like vehicles, they are resources with a `stream` folder.
+Le mappe cambiano il mondo: nuovi edifici, prop, strade o **MLO** (interni personalizzati in cui si può entrare). Come i veicoli, sono resource con una cartella `stream`.
 
-## The files
+## I file
 
-| File | Role |
+| File | Ruolo |
 |---|---|
-| `.ymap` | Placement: which objects go where, entities, LOD distances, timecycle zones |
-| `.ytyp` | Archetypes: definitions of the objects, and of the interior (rooms, portals) for an MLO |
-| `.ydr` / `.ydd` / `.yft` | Models |
-| `.ytd` | Textures |
-| `.ybn` | Collisions (without them you fall through the floor) |
-| `.ymf` (optional) | Manifest of map dependencies, usually `_manifest.ymf` |
+| `.ymap` | Posizionamento: quali oggetti vanno dove, entità, distanze dei LOD, zone timecycle |
+| `.ytyp` | Archetype: definizioni degli oggetti e, per un MLO, dell'interno (stanze, portali) |
+| `.ydr` / `.ydd` / `.yft` | Modelli |
+| `.ytd` | Texture |
+| `.ybn` | Collisioni (senza di esse si cade attraverso il pavimento) |
+| `.ymf` (facoltativo) | Manifest delle dipendenze della mappa, di solito `_manifest.ymf` |
 
 {: .note }
-**Nota:** FiveM also reads `.ymap` and `.ytyp` files saved as raw XML, as long as the file is named `name.ymap` (no `.xml` at the end). The game's parser reads them, so behaviour can differ slightly from CodeWalker.
+**Nota:** FiveM legge anche i file `.ymap` e `.ytyp` salvati come XML grezzo, purché il file si chiami `name.ymap` (senza `.xml` alla fine). Li legge il parser del gioco, quindi il comportamento può differire leggermente da CodeWalker.
 
-## 1. Build the resource
+## 1. Costruisci la resource
 
 ```text
 resources/[maps]/mymap/
@@ -49,50 +49,48 @@ game 'gta5'
 this_is_a_map 'yes'
 ```
 
-Most maps need nothing more: `.ytyp` files in `stream/` are loaded automatically. Some packs ask for an explicit line such as `data_file 'DLC_ITYP_REQUEST' 'stream/mymap.ytyp'`: follow the author's manifest.
+La maggior parte delle mappe non richiede altro: i file `.ytyp` in `stream/` vengono caricati automaticamente. Alcuni pacchetti chiedono una riga esplicita come `data_file 'DLC_ITYP_REQUEST' 'stream/mymap.ytyp'`: segui il manifest dell'autore.
 
-## 2. Start it
+## 2. Avviala
 
 ```cfg
 ensure bob74_ipl     # if you use it (see below)
 ensure mymap
 ```
 
-Map resources only need to start; players must reconnect to see changes made while they were on the server.
+Le resource delle mappe devono solo essere avviate; i giocatori devono riconnettersi per vedere le modifiche fatte mentre erano sul server.
 
-## 3. IPLs and interiors of the game
+## 3. IPL e interni del gioco
 
-Many interiors of GTA V (apartments, offices, bunkers, nightclubs, North Yankton…) are not loaded by default. They are **IPLs**, loaded with `RequestIpl` (list and loader code in our [IPL pages](../../gta-v/places/ipls/index.md)).
+Molti interni di GTA V (appartamenti, uffici, bunker, nightclub, North Yankton…) non sono caricati di default. Sono **IPL**, caricati con `RequestIpl` (elenco e codice del loader nelle nostre [pagine sugli IPL](../../gta-v/places/ipls/index.md)).
 
-[bob74_ipl](https://github.com/Bob74/bob74_ipl) (MIT) loads the missing parts of the map and lets you style many story-mode and Online interiors from your own resources:
+[bob74_ipl](https://github.com/Bob74/bob74_ipl) (MIT) carica le parti mancanti della mappa e ti permette di dare uno stile a molti interni della modalità storia e di Online dalle tue resource:
 
-1. Download the latest release and copy the `bob74_ipl` folder into `resources/`.
-2. Add `ensure bob74_ipl` to `server.cfg`, before the maps that change the same places.
+1. Scarica l'ultima release e copia la cartella `bob74_ipl` in `resources/`.
+2. Aggiungi `ensure bob74_ipl` a `server.cfg`, prima delle mappe che modificano gli stessi luoghi.
 
 {: .warning }
-**Attenzione:** A custom MLO placed where a game interior or an IPL already stands gives holes, flickering or doubled walls. Read the MLO's README: it often says which IPL to disable (with `RemoveIpl`) or which bob74_ipl option to turn off.
+**Attenzione:** Un MLO personalizzato messo dove c'è già un interno del gioco o un IPL provoca buchi, sfarfallii o pareti doppie. Leggi il README dell'MLO: spesso indica quale IPL disattivare (con `RemoveIpl`) o quale opzione di bob74_ipl spegnere.
 
-## 4. Check in game
+## 4. Controlla in gioco
 
-1. Go to the place (`/tp x y z` with your admin tools, or a waypoint).
-2. Walk in: walls should be solid and lights and sounds coherent.
-3. Watch F8 for streaming warnings.
+1. Vai sul posto (`/tp x y z` con i tuoi strumenti admin, o un waypoint).
+2. Entra: le pareti devono essere solide e luci e suoni coerenti.
+3. Tieni d'occhio F8 per gli avvisi di streaming.
 
-## Troubleshooting
+## Risoluzione dei problemi
 
-| Problem | Fix |
+| Problema | Soluzione |
 |---|---|
-| Map not visible | Resource not started, files outside `stream/`, or `this_is_a_map` missing for a map that needs it. |
-| You fall through the floor | Collision `.ybn` missing or not loaded; download the full pack. |
-| Flickering or doubled buildings | Two maps edit the same place, or the original building is still there: remove one, or the conflicting IPL. |
-| Interior dark or empty | The game interior needs its IPL or entity sets: load them with bob74_ipl or `RequestIpl`. |
-| Textures blurry or missing near the map | Oversized textures: see [Streaming and asset limits](streaming.md). |
-| Map of a recent update is missing | The [game build](../basics/sv-enforcegamebuild.md) is too low. |
+| Mappa non visibile | Resource non avviata, file fuori da `stream/`, o `this_is_a_map` mancante per una mappa che ne ha bisogno. |
+| Cadi attraverso il pavimento | Collisione `.ybn` mancante o non caricata; scarica il pacchetto completo. |
+| Sfarfallii o edifici doppi | Due mappe modificano lo stesso luogo, o l'edificio originale è ancora lì: rimuovine una, oppure l'IPL in conflitto. |
+| Interno buio o vuoto | L'interno del gioco ha bisogno del suo IPL o dei suoi entity set: caricali con bob74_ipl o `RequestIpl`. |
+| Texture sfocate o mancanti vicino alla mappa | Texture sovradimensionate: vedi [Streaming e limiti degli asset](streaming.md). |
+| Manca la mappa di un aggiornamento recente | La [build del gioco](../basics/sv-enforcegamebuild.md) è troppo bassa. |
 
-## Next steps
+## Prossimi passi
 
-- [Asset tools](asset-tools.md) to edit or create maps (CodeWalker, Blender with Sollumz).
-
-<small>Le descrizioni tecniche sono in inglese.</small>
+- [Strumenti per gli asset](asset-tools.md) per modificare o creare mappe (CodeWalker, Blender con Sollumz).
 
 <small>Fonti: [Cfx: resource manifest (this_is_a_map)](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: raw .ymap and .ytyp files](https://docs.fivem.net/docs/cookbook/2021/04/09/fyi-fivem-and-redm-support-raw-ymap-ytyp-files/), [Cfx: assets manual (placing assets, map mods)](https://docs.fivem.net/docs/assets-manual/), [bob74_ipl](https://github.com/Bob74/bob74_ipl). Consultato il 2026-12-13.</small>

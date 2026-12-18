@@ -1,5 +1,5 @@
 ---
-title: "Kordell Grant's crew"
+title: "La crew di Kordell Grant"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
@@ -12,11 +12,11 @@ nav_url: "/it/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Kordell Grant's crew
+# La crew di Kordell Grant
 
 <details class="dd-spoiler"><summary>Spoiler: dettagli della storia. Fai clic per mostrare.</summary>
 
-Bodybuilder robbery crew based at Ajax Gym in Vice Beach; former partners of Raul Bautista. Rivals: Raul Bautista, Jason Duval, Lucia Caminos. Seen in: Heavy Lifting, Making Gainz, Blood Sweat and Gear, Power Play, Team Building, VCIA Takedown.
+Crew di rapinatori culturisti con base all'Ajax Gym di Vice Beach; ex soci di Raul Bautista. Rivali: Raul Bautista, Jason Duval, Lucia Caminos. Visti in: Heavy Lifting, Making Gainz, Blood Sweat and Gear, Power Play, Team Building, VCIA Takedown.
 
 </details>
 
@@ -33,5 +33,3 @@ Bodybuilder robbery crew based at Ajax Gym in Vice Beach; former partners of Rau
 - <a href="https://gta.wiki/w/Francisco_Delgado" target="_blank" rel="noopener">GTA Wiki: Francisco Delgado</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

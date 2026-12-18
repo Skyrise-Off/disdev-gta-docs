@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea II</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Autopia Parkway, La Puerta, Los Santos, El Burro Heights</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Time**: Under 3:00 in total.
-- **Not a Scratch**: The Tow Truck handed over without a scratch.
-- **Truckin**: Max out the speed of the Tow Truck.
+- **Time**: Sub 3:00 în total.
+- **Not a Scratch**: Tow Truck predat fără o zgârietură.
+- **Truckin**: Viteza maximă la Tow Truck.
 
 
 <small>Surse: GTA Wiki ([Tow Truck (mission)](https://gta.fandom.com/wiki/Tow_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

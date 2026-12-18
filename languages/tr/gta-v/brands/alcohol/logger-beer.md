@@ -19,12 +19,12 @@ nav_url: "/tr/gta-v/brands/alcohol.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:LoggerBeer-GTAO-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Beverage company</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">İçecek şirketi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA IV, SFLC, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Kuruluş</dt><dd><span class="vval">Unknown (), 1874 (HD Universe)</span></dd></div>
+<div><dt>Kuruluş</dt><dd><span class="vval">Bilinmiyor (), 1874 (HD Evreni)</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval"><code>LCN: LOG</code></span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Aktif</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>LoggerBeer-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Logger Beer](https://gta.fandom.com/wiki/Logger_Beer)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

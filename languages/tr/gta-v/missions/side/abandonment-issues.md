@@ -27,7 +27,7 @@ nav_url: "/tr/gta-v/missions/side-missions.html"
 <div><dt>Yer</dt><dd><span class="vval">Isiah Friedlander's Office, Pacific Bluffs</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/reuniting-the-family.html">Reuniting the Family</a>, <a href="../story/the-bureau-raid.html">The Bureau Raid</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Ödül</dt><dd><span class="vval">$2005~$2300 (optional: can be picked up from Isiah Friedlander's body if he is killed)</span></dd></div>
+<div><dt>Ödül</dt><dd><span class="vval">$2005~$2300 (isteğe bağlı: Isiah Friedlander öldürülürse cesedinden alınabilir)</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval">Bilinmiyor</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki altın madalya hedefi listelemiyor.
 
 
 <small>Kaynaklar: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

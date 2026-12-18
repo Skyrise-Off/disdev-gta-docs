@@ -1,21 +1,21 @@
 ---
-title: "Tow truck driver"
+title: "Motorista de guincho"
 parent: "Transporte e entrega"
 grand_parent: "Trabalhos de roleplay"
 nav_order: 19
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/jobs/tow.html"
-description: "Tow truck drivers who move broken or abandoned vehicles."
+description: "Motoristas de guincho que removem veículos quebrados ou abandonados."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow truck driver
+# Motorista de guincho
 
-Tow truck drivers who move broken or abandoned vehicles.
+Motoristas de guincho que removem veículos quebrados ou abandonados.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">Ideia de roleplay</span></dd></div>
@@ -44,18 +44,16 @@ Esta página é uma ideia de roleplay, não algo que o jogo mostra: só os nomes
 
 ## Ideias de atividades
 
-- Calls from players
-- Impound runs
-- Roadside help
+- Chamados de jogadores
+- Viagens ao depósito de veículos
+- Ajuda na estrada
 
 ## Páginas relacionadas
 
-- <a href="tow-truck-service.html">Tow Truck Service</a> (GTA Online)
+- <a href="tow-truck-service.html">Serviço de guincho</a> (GTA Online)
 
 ## Fontes
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = empregos e atividades mostrados pelo jogo; frameworks = empregos e gangues padrão lidos no código público (commit e data indicados); ideas = ideias de empregos de roleplay da DisDev, não fatos do jogo.
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

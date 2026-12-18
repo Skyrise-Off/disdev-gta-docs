@@ -1,10 +1,10 @@
 ---
-title: "Shakedowns"
+title: "Wymuszenia"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/shakedowns.html"
-description: "Brian lets Jason live rent-free as long as he helps with local shakedowns. The rap duo Real Dimez turned its time shaking down local dealers into money…"
+description: "Brian pozwala Jasonowi mieszkać za darmo, dopóki ten pomaga przy lokalnych wymuszeniach. Raperski duet Real Dimez zamienił czas spędzony na wymuszaniu…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/pl/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Shakedowns
+# Wymuszenia
 
-Brian lets Jason live rent-free as long as he helps with local shakedowns. The rap duo Real Dimez turned its time shaking down local dealers into money through rap tracks.
+Brian pozwala Jasonowi mieszkać za darmo, dopóki ten pomaga przy lokalnych wymuszeniach. Raperski duet Real Dimez zamienił czas spędzony na wymuszaniu pieniędzy od lokalnych dilerów w pieniądze z raperskich kawałków.
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">character biographies</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">biografie postaci</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Oficjalne (Rockstar)</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval"><a href="../characters.html">Brian Heder, Real Dimez, Jason</a></span></dd></div>
 </dl>
@@ -28,5 +28,3 @@ Brian lets Jason live rent-free as long as he helps with local shakedowns. The r
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/dimez" target="_blank" rel="noopener">Rockstar: Real Dimez</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

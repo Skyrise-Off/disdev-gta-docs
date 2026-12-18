@@ -4,7 +4,7 @@ parent: "FiveM temelleri"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/tr/fivem/basics/resource-structure.html"
-description: "A resource is a folder in resources/ with a fxmanifest.lua. The server can start, stop and restart it at any time. Folders named in brackets, like…"
+description: "Resource (kaynak), resources/ içinde fxmanifest.lua dosyası bulunan bir klasördür. Sunucu onu istediği zaman başlatabilir, durdurabilir ve yeniden…"
 lang: "tr"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # Kaynak yapısı
 
-A resource is a folder in `resources/` with a `fxmanifest.lua`. The server can start, stop and restart it at any time. Folders named in brackets, like `[gameplay]`, are categories: `ensure [gameplay]` starts everything inside.
+Resource (kaynak), `resources/` içinde `fxmanifest.lua` dosyası bulunan bir klasördür. Sunucu onu istediği zaman başlatabilir, durdurabilir ve yeniden başlatabilir. `[gameplay]` gibi köşeli parantezli klasörler kategoridir: `ensure [gameplay]` içindeki her şeyi başlatır.
 
-- **Client scripts** run in each player's game: drawing, controls, NUI, natives that act on the local world.
-- **Server scripts** run once on the server: database, money, items, permissions. The server must check everything a client sends.
-- **Shared scripts** run on both sides: configuration, locales, constants.
+- **Client script'ler** her oyuncunun oyununda çalışır: çizim, kontroller, NUI, yerel dünyayı etkileyen native'ler.
+- **Server script'ler** sunucuda bir kez çalışır: veritabanı, para, eşyalar, yetkiler. Sunucu, client'ın gönderdiği her şeyi doğrulamalıdır.
+- **Shared script'ler** iki tarafta da çalışır: yapılandırma, dil dosyaları, sabitler.
 
-Client and server talk with events (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), with callbacks (ox_lib `lib.callback` or the framework's own), and share state with state bags. Resources call each other with exports.
+Client ve server birbiriyle event'ler (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`) ve callback'ler (ox_lib `lib.callback` veya framework'ün kendisi) üzerinden konuşur; durumu state bag'lerle paylaşır. Resource'lar birbirini export'larla çağırır.
 
-Runtimes: **Lua** (CfxLua, Lua 5.4 with vectors, quaternions and backtick hashes like `` `adder` ``), **JavaScript** (ES2017 on the client; Node.js 16 on the server, or 22 with `node_version '22'`) and **C#**.
+Çalışma ortamları: **Lua** (CfxLua, vektörleri, quaternion'ları ve `` `adder` `` gibi ters tırnaklı hash'leri olan Lua 5.4), **JavaScript** (client'ta ES2017; server'da Node.js 16, ya da `node_version '22'` ile 22) ve **C#**.
 
 ```lua
 -- resource "bank", server side
@@ -30,7 +30,5 @@ exports('getBalance', function(source) return 0 end)
 -- any other server script
 local balance = exports.bank:getBalance(source)
 ```
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 <small>Kaynaklar: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/). Erişim tarihi: 2026-12-13.</small>

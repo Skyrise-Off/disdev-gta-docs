@@ -8,7 +8,7 @@ permalink: "/de/gta-v/weapons/details/weapon_smg.html"
 description: "Komponenten und Lackierungen laut FiveM-Dokumentation."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/weapons/submachine-guns.html"
+nav_url: "/de/gta-v/weapons/smgs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

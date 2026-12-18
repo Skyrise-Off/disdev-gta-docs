@@ -1,10 +1,10 @@
 ---
-title: "Smash 'n' Grabs (pawn shops and jewellers)"
+title: "Smash 'n' Grabs (pantelånere og juvelerer)"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/smash-n-grabs.html"
-description: "35 pawn shops and jewellery stores: smash the display, loot the back-room safe, sell the goods to fences. Allies: Yasmani Cabrera. Seen in: pawn shops after…"
+description: "35 pantelånere og smykkebutikker: smadr udstillingen, tøm pengeskabet i baglokalet, sælg varerne til hælere. Allierede: Yasmani Cabrera. Set i: pantelånere…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Smash 'n' Grabs (pawn shops and jewellers)
+# Smash 'n' Grabs (pantelånere og juvelerer)
 
-35 pawn shops and jewellery stores: smash the display, loot the back-room safe, sell the goods to fences. Allies: Yasmani Cabrera. Seen in: pawn shops after Coffee Break, jewellers after Yasmani's Jewelry Jobs.
+35 pantelånere og smykkebutikker: smadr udstillingen, tøm pengeskabet i baglokalet, sælg varerne til hælere. Allierede: Yasmani Cabrera. Set i: pantelånere efter Coffee Break, juvelerer efter Yasmanis Jewelry Jobs.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Kriminel aktivitet</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Vice City, Vice Beach, Hamlet</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Smash_'n'_Grabs" target="_blank" rel="noopener">GTA Wiki: Smash 'n' Grabs</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

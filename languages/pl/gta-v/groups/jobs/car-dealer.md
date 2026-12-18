@@ -1,21 +1,21 @@
 ---
-title: "Car dealer"
+title: "Dealer samochodowy"
 parent: "Samochody i warsztaty"
 grand_parent: "Zawody roleplay"
 nav_order: 25
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/car-dealer.html"
-description: "Selling vehicles to other players from a showroom."
+description: "Sprzedaż pojazdów innym graczom z salonu."
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_url: "/pl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Car dealer
+# Dealer samochodowy
 
-Selling vehicles to other players from a showroom.
+Sprzedaż pojazdów innym graczom z salonu.
 
 <dl class="dd-facts">
 <div><dt>Tryb</dt><dd><span class="vval">Pomysł na roleplay</span></dd></div>
@@ -34,14 +34,12 @@ Ta strona to pomysł na roleplay, a nie coś, co pokazuje gra: z publicznego kod
 
 ## Pomysły na aktywności
 
-- Test drives
-- Sales and financing
-- Showroom events
+- Jazdy próbne
+- Sprzedaż i finansowanie
+- Wydarzenia w salonie
 
 ## Źródła
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = prace i zajęcia pokazane przez grę; frameworks = domyślne prace i gangi odczytane w publicznym kodzie (podano commit i datę); ideas = pomysły DisDev na prace roleplay, a nie fakty z gry.
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

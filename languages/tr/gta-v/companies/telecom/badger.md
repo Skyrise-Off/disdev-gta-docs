@@ -19,12 +19,12 @@ nav_url: "/tr/gta-v/companies/telecom.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Badger-logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Phone company</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Telefon şirketi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval"><code>BAWSAQ: BDG</code></span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Aktif</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>Badger-logo.png</code></span></dd></div>
 </dl>
 
@@ -36,9 +36,7 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 ## Ürünler
 
-- Products
+- Ürünler
 
 
 <small>Kaynaklar: GTA Wiki ([Badger](https://gta.fandom.com/wiki/Badger)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

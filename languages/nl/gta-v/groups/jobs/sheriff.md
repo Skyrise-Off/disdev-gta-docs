@@ -1,21 +1,21 @@
 ---
-title: "Sheriff deputy"
+title: "Sheriff-hulpagent"
 parent: "Openbare diensten"
 grand_parent: "Roleplay-banen"
 nav_order: 13
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/sheriff.html"
-description: "The county sheriff, for the rural areas and the roads outside the city."
+description: "De sheriff van het county, voor het platteland en de wegen buiten de stad."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Sheriff deputy
+# Sheriff-hulpagent
 
-The county sheriff, for the rural areas and the roads outside the city.
+De sheriff van het county, voor het platteland en de wegen buiten de stad.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-idee</span></dd></div>
@@ -49,14 +49,12 @@ Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banenn
 
 ## Ideeën voor activiteiten
 
-- Rural patrols
-- Court and jail duty
-- Search missions in the countryside
+- Patrouilles op het platteland
+- Dienst bij de rechtbank en de gevangenis
+- Zoekmissies op het platteland
 
 ## Bronnen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs en activiteiten die de game toont; frameworks = standaardjobs en -gangs uit de openbare code (commit en datum vermeld); ideas = roleplay-jobideeën van DisDev, geen feiten uit de game.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

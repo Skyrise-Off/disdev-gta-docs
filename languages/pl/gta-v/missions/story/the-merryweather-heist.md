@@ -21,7 +21,7 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Część</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Część</dt><dd><span class="vval">Los Santos, część II</span></dd></div>
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
@@ -37,17 +37,15 @@ Ta misja jest napadem: [The Merryweather Heist](../../heists/the-merryweather-he
 
 ## Cele złotego medalu
 
-- **Headshots**: 12 headshot kills.
-- **Accuracy**: Shooting accuracy: 80% or better.
-- **Ninja**: 12 stealth kills.
-- **No Alarms**: Reach the inside of the ship unseen.
-- **Container Hunter**: Container located in under 60 s.
-- **Salvager**: Container located in under 02:00.
-- **Time**: Under 14:30 in total.
-- **Show no Mercenary**: Every Merryweather pursuer killed.
-- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
+- **Headshots**: 12 zabójstw strzałem w głowę.
+- **Accuracy**: Celność: 80% lub więcej.
+- **Ninja**: 12 cichych zabójstw.
+- **No Alarms**: Dostań się do wnętrza statku niezauważony.
+- **Container Hunter**: Kontener znaleziony w mniej niż 60 s.
+- **Salvager**: Kontener znaleziony w mniej niż 02:00.
+- **Time**: W sumie poniżej 14:30.
+- **Show no Mercenary**: Każdy goniący z Merryweather zabity.
+- **Weathering the Storm**: Pościg Merryweather zgubiony w mniej niż 04:00.
 
 
 <small>Źródła: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

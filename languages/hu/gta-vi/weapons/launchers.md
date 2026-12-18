@@ -17,8 +17,8 @@ generated: true
 | Fegyver | Hol szerezhető be | Megbízhatóság |
 |---|---|---|
 | **Hillinger Boomer**<br><small>Gyártó: Hillinger</small> | Csak a bővített Ammu-Nation | Egy forrás |
-| **Deever Tech GLR40**<br><small>Gyártó: Deever Tech</small> | Csak a bővített Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Egy forrás |
-| **Hauners H-AT**<br><small>Gyártó: Hauners</small> | Csak a bővített Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Egy forrás |
+| **Deever Tech GLR40**<br><small>Gyártó: Deever Tech</small> | Csak a bővített Ammu-Nation <small>, vagy ingyen egy tequestai motelgarázsban</small> | Egy forrás |
+| **Hauners H-AT**<br><small>Gyártó: Hauners</small> | Csak a bővített Ammu-Nation <small>, vagy egy gazdátlan példány egy földalatti fegyverraktárban, egy lőtér közelében Balseróban</small> | Egy forrás |
 
 ## Források
 
@@ -26,5 +26,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

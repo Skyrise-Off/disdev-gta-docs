@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 0
 permalink: "/pl/gta-v/vehicles/all.html"
 icon: "search"
+description: "Wszystkie pojazdy GTA V i GTA Online na jednej stronie (921). Szukaj po nazwie, modelu lub marce albo filtruj po napędzie, klasie, marce i aktualizacji;…"
 lang: "pl"
 generated: true
 ---

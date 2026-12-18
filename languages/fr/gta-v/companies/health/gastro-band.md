@@ -19,7 +19,7 @@ nav_url: "/fr/gta-v/companies/health.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:GastroBrand-StockMarket-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Weight Loss Program</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Programme de perte de poids</span></dd></div>
 <div><dt>Jeux</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Gastro Band](https://gta.fandom.com/wiki/Gastro_Band)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

@@ -26,7 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/sv/gta-vi/vehicles/"
 icon: "car"
-description: "The vehicles known for GTA VI, from the GTA Wiki article Vehicles in GTA VI (read on 14 December 2026), and the vehicle brands the wiki lists for the game.…"
+description: "Fordonen som är kända för GTA VI, från artikeln Vehicles in GTA VI på GTA Wiki (läst den 14 december 2026), och de fordonsmärken som wikin listar för…"
 lang: "sv"
 generated: true
 ---
@@ -35,26 +35,24 @@ generated: true
 
 # Fordon och märken
 
-The vehicles known for GTA VI, from the GTA Wiki article [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) (read on 14 December 2026), and the vehicle brands the wiki lists for the game. Rockstar has not published a vehicle list, so every name here is a community-wiki fact: **not verified** against Rockstar. The wiki can change after our reading. The wiki text is licensed CC BY-SA; we list names only and write the rest in our own words.
+Fordonen som är kända för GTA VI, från artikeln [Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI) på GTA Wiki (läst den 14 december 2026), och de fordonsmärken som wikin listar för spelet. Rockstar har inte publicerat någon fordonslista, så varje namn här är ett faktum från communityns wiki: **inte verifierat** mot Rockstar. Wikin kan ändras efter vår läsning. Wikins text är licensierad CC BY-SA; vi listar bara namn och skriver resten med egna ord.
 
 {% include cards.html items=page.cards %}
 
-## How to read the catalogue
+## Så läser du katalogen
 
-- **Class**: the class used by the wiki, which follows the vehicle database of the game.
-- **New in GTA VI**: the badge shows when the wiki marks the vehicle as new in this game.
-- **'NN in a name** (for example '85): a model year the wiki uses to tell apart generations that share a name.
-- **Brand**: the first words of the name, shown when they are a known vehicle brand. Many names have no brand in the wiki. We did not check any of this in game.
-- **Pictures**: the picture of each vehicle in the wiki article, linked from the GTA Wiki and never copied. When the wiki has no picture yet, the card shows the icon of the class.
-- No model names (spawn names), hashes or handling data are public in our sources.
+- **Klass**: klassen som wikin använder, som följer spelets fordonsdatabas.
+- **Ny i GTA VI**: märket visas när wikin markerar fordonet som nytt i det här spelet.
+- **'NN i ett namn** (till exempel '85): ett modellår som wikin använder för att skilja generationer åt som delar namn.
+- **Märke**: de första orden i namnet, visas när de är ett känt fordonsmärke. Många namn har inget märke i wikin. Vi har inte kontrollerat något av detta i spelet.
+- **Bilder**: bilden av varje fordon i wikiartikeln, länkad från GTA Wiki och aldrig kopierad. När wikin ännu inte har någon bild visar kortet klassens ikon.
+- Inga modellnamn (spawn-namn), hashar eller handlingsdata är publika i våra källor.
 
-## Vehicle systems in short
+## Fordonssystem i korthet
 
-- Phone app **WAiNK** scans a vehicle: model, condition and security (locks, alarms, tracking devices). See [Gameplay](../gameplay.md).
-- Some stolen vehicles can be sold or registered; a tracker can block this until the vehicle is handled. Details on the [Gameplay](../gameplay.md) page.
+- Telefonappen **WAiNK** skannar ett fordon: modell, skick och säkerhet (lås, larm, spårenheter). Se [Gameplay](../gameplay.md).
+- Vissa stulna fordon kan säljas eller registreras; en spårare kan blockera det tills fordonet har hanterats. Detaljer på sidan [Gameplay](../gameplay.md).
 
-## More information
+## Mer information
 
-The [GTABase vehicles page](https://www.gtabase.com/fr/gta-6/vehicules/) has its own vehicle database. It is protected by the site, so we took nothing from it and only link to it.
-
-<small>Tekniska beskrivningar är på engelska.</small>
+[Fordonssidan på GTABase](https://www.gtabase.com/fr/gta-6/vehicules/) har en egen fordonsdatabas. Den är skyddad av webbplatsen, så vi har inte tagit något därifrån och länkar bara till den.

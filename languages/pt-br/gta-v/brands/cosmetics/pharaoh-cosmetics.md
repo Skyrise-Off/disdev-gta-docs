@@ -19,12 +19,12 @@ nav_url: "/pt-br/gta-v/brands/cosmetics.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:PharaohCosmetics-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Cosmetics manufacturer and store</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Fabricante e loja de cosméticos</span></dd></div>
 <div><dt>Jogos</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Código na bolsa</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Situação</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">Ativa</span></dd></div>
 <div><dt>Arquivo do logo</dt><dd><span class="vval"><code>PharaohCosmetics-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,9 +37,7 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 ## Produtos
 
-- Products
+- Produtos
 
 
 <small>Fontes: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

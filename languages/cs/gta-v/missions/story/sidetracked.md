@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část III</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Davis Quartz, Grand Senora Desert</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Time**: Under 04:30 in total.
-- **Undetected**: Take the train unseen.
+- **Time**: Celkem pod 04:30.
+- **Undetected**: Vezmi vlak bez povšimnutí.
 
 
 <small>Zdroje: GTA Wiki ([Sidetracked](https://gta.fandom.com/wiki/Sidetracked)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

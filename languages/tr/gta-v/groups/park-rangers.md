@@ -5,23 +5,23 @@ grand_parent: "Gruplar"
 nav_order: 23
 nav_exclude: true
 permalink: "/tr/gta-v/groups/park-rangers.html"
-description: "A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle."
+description: "San Andreas Parks Commission'ın Los Santos County ve Blaine County'de polislik yapan, kendi Park Ranger aracı olan bir birimi."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/factions.html"
+nav_url: "/tr/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # San Andreas State Park Rangers
 
-A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle.
+San Andreas Parks Commission'ın Los Santos County ve Blaine County'de polislik yapan, kendi Park Ranger aracı olan bir birimi.
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Park police</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Park polisi</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>İlişki grubu</dt><dd><span class="vval"><code>COP</code></span></dd></div>
-<div><dt>Meslek</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Park ranger</a></span></dd></div>
+<div><dt>Meslek</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Park korucusu</a></span></dd></div>
 </dl>
 
 İlişki grubu, oyun verilerinin bu grubun pedlerine verdiği addır: diğer pedlere nasıl davranacaklarını belirler.
@@ -46,8 +46,6 @@ A division of the San Andreas Parks Commission that polices Los Santos County an
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_State_Park_Rangers" target="_blank" rel="noopener">GTA Wiki: San Andreas State Park Rangers</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Araç listeleri 2026-12-17 tarihinde GTA Wiki araç sayfalarının metinlerinden ve şu wiki kategorilerinden okundu: Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News ve Vehicles requested via SecuroServ. Resmi = grubun kaplaması, işareti veya aracı. Ayrıca görülen = bir görevde veya sokakta grupla birlikte kullanılan.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

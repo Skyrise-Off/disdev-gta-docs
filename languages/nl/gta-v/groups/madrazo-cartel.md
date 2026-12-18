@@ -5,20 +5,20 @@ grand_parent: "Bendes"
 nav_order: 9
 nav_exclude: true
 permalink: "/nl/gta-v/groups/madrazo-cartel.html"
-description: "The cartel of Martin Madrazo, based at La Fuente Blanca. In GTA Online Martin Madrazo is one of the contacts who send job invitations."
+description: "Het kartel van Martin Madrazo, gevestigd in La Fuente Blanca. In GTA Online is Martin Madrazo een van de contacten die uitnodigingen voor klussen sturen."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/gangs.html"
+nav_url: "/nl/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Madrazo Cartel
 
-The cartel of Martin Madrazo, based at La Fuente Blanca. In GTA Online Martin Madrazo is one of the contacts who send job invitations.
+Het kartel van Martin Madrazo, gevestigd in La Fuente Blanca. In GTA Online is Martin Madrazo een van de contacten die uitnodigingen voor klussen sturen.
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Mexican-American drug cartel</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Mexicaans-Amerikaans drugskartel</span></dd></div>
 <div><dt>Kleur</dt><dd><span class="vval">Diverse</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Gebieden</dt><dd><span class="vval">La Fuente Blanca</span></dd></div>
@@ -74,8 +74,6 @@ Juan Strickler, Mr. Faber, Oscar Guzman, GTA Online protagonist, <a href="../gro
 
 - <a href="https://gta.fandom.com/wiki/Madrazo_Cartel" target="_blank" rel="noopener">GTA Wiki: Madrazo Cartel</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Voertuiglijsten gelezen op 2026-12-17 uit de teksten van de voertuigpagina's van de GTA Wiki en uit de wikicategorieën Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, en Vehicles requested via SecuroServ. Official = livery, markering of voertuig van de groep. Also seen = met de groep gebruikt in een missie of op straat.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

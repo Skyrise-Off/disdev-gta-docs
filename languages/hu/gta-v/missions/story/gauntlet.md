@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, III. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Pillbox Hill, Rockford Hills, Mission Row</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Mapped**: Bring the Gauntlet shown in the email.
-- **Not a Scratch**: The Gauntlet handed over without a scratch.
-- **Pimped Out**: $17,000 spent on Gauntlet upgrades.
+- **Mapped**: Hozd el az e-mailben látható Gauntletet.
+- **Not a Scratch**: A Gauntlet karc nélkül átadva.
+- **Pimped Out**: $17,000 elköltve Gauntlet-fejlesztésekre.
 
 
 <small>Források: GTA Wiki ([Gauntlet (mission)](https://gta.fandom.com/wiki/Gauntlet_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

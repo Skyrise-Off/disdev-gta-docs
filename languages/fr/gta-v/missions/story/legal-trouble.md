@@ -21,7 +21,7 @@ nav_url: "/fr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jeu</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Partie</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Partie</dt><dd><span class="vval">Los Santos, partie III</span></dd></div>
 <div><dt>Donnée par</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">Richards Majestic Productions, Backlot City, Los Santos International Airport</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/fr/gta-v/missions/story-mode.html"
 
 ## Objectifs de médaille d’or
 
-- **Time**: Under 05:30 in total.
-- **Floor It**: Max out the speed of any car.
-- **Clean Escape**: Wanted level shaken off in under 02:00.
-- **News Hound**: Weazel News camera view kept for 15 s.
+- **Time**: Moins de 05:30 au total.
+- **Floor It**: Atteindre la vitesse maximale d'une voiture quelconque.
+- **Clean Escape**: Niveau de recherche semé en moins de 02:00.
+- **News Hound**: Vue de la caméra de Weazel News gardée pendant 15 s.
 
 
 <small>Sources: GTA Wiki ([Legal Trouble](https://gta.fandom.com/wiki/Legal_Trouble)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

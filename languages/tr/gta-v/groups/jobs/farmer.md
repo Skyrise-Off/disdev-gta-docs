@@ -1,21 +1,21 @@
 ---
-title: "Farmer"
+title: "Çiftçi"
 parent: "Tarım ve günlük yaşam"
 grand_parent: "Roleplay meslekleri"
 nav_order: 36
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/farmer.html"
-description: "Working fields with tractors and trailers."
+description: "Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızca iş adları ve dereceler framework’lerin herkese açık kodundan gelir."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Farmer
+# Çiftçi
 
-Working fields with tractors and trailers.
+Traktör ve römorklarla tarlada çalışmak.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -51,14 +51,12 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Ploughing and harvest
-- Hauling grain
-- Selling produce
+- Sürme ve hasat
+- Tahıl taşımak
+- Ürün satmak
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

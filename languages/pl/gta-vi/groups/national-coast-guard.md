@@ -16,12 +16,12 @@ nav_url: "/pl/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: szczegóły fabuły. Kliknij, aby pokazać.</summary>
 
-Division of the National Office of Security Enforcement. Chases on the water at high wanted levels; stations at Vice Beach and the Leonida Keys; tactical teams at Mile Zero Air Station. Livery: white (Rhode with blue and orange stripe; Garda orange). Rivals: Giorgio Gallo's ORCA team. Seen in: Operation Savage Glory.
+Wydział National Office of Security Enforcement. Ściga na wodzie przy wysokich poziomach poszukiwania; posterunki na Vice Beach i Leonida Keys; zespoły taktyczne w Mile Zero Air Station. Malowanie: białe (Rhode z niebiesko-pomarańczowym pasem; Garda pomarańczowa). Rywale: zespół ORCA Giorgia Gallo. Występuje w: Operation Savage Glory.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">Federal maritime</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Federalna służba morska</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Mile Zero Air Station, Vice Beach Coast Guard Station, Leonida Keys Coast Guard Station</span></dd></div>
 </dl>
@@ -31,5 +31,3 @@ Division of the National Office of Security Enforcement. Chases on the water at 
 - <a href="https://gta.wiki/w/National_Coast_Guard" target="_blank" rel="noopener">GTA Wiki: National Coast Guard</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

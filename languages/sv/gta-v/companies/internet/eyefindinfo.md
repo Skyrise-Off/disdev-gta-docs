@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/companies/internet.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Eyefind.info-GTA4-logo.PNG) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Website, Search Engine</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Webbplats, sökmotor</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">Google, Yahoo!, Microsoft Bing</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Eyefind.info](https://gta.fandom.com/wiki/Eyefind.info)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

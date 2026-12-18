@@ -4,7 +4,7 @@ parent: "Tutorial"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/it/fivem/tutorials/framework.html"
-description: "A framework gives your server characters, jobs, money and items. Pick one per server: ESX Legacy, QBCore or Qbox (compared in Framework comparison). The…"
+description: "Un framework dà al tuo server personaggi, lavori, denaro e oggetti. Scegline uno per server: ESX Legacy, QBCore o Qbox (messi a confronto in Confronto tra…"
 lang: "it"
 generated: true
 ---
@@ -13,32 +13,32 @@ generated: true
 
 # Installare un framework
 
-A framework gives your server characters, jobs, money and items. Pick **one** per server: [ESX Legacy](../frameworks/esx.md), [QBCore](../frameworks/qbcore.md) or [Qbox](../frameworks/qbox.md) (compared in [Framework comparison](../frameworks/comparison.md)). The quickest and safest way is a txAdmin recipe.
+Un framework dà al tuo server personaggi, lavori, denaro e oggetti. Scegline **uno** per server: [ESX Legacy](../frameworks/esx.md), [QBCore](../frameworks/qbcore.md) o [Qbox](../frameworks/qbox.md) (messi a confronto in [Confronto tra framework](../frameworks/comparison.md)). Il modo più rapido e sicuro è una recipe di txAdmin.
 
-## Before you start
+## Prima di iniziare
 
-- A server with txAdmin ([Windows](install-windows.md) or [Linux](install-linux.md)).
-- A MariaDB database and user ([Set up the database](database.md)).
-- Your license key from the [Cfx Portal](https://portal.cfx.re/).
+- Un server con txAdmin ([Windows](install-windows.md) o [Linux](install-linux.md)).
+- Un database MariaDB e un utente ([Configurare il database](database.md)).
+- La tua chiave di licenza dal [Cfx Portal](https://portal.cfx.re/).
 
-## 1. With a txAdmin recipe (recommended)
+## 1. Con una recipe di txAdmin (consigliato)
 
-1. Start a new server profile in txAdmin (first start, or *Settings* → *Master Actions* → reset, on a fresh install).
-2. Choose **Popular Recipes** and the framework: *ESX Legacy*, *QBCore Framework* or *QBox Framework*.
-3. Keep the suggested data folder and open the **Recipe Deployer**.
-4. Paste the license key. Open the database options: host `localhost`, port `3306`, your database user, password and database name.
-5. Click **Run Recipe**. The recipe downloads the resources, imports the SQL and writes `server.cfg`.
-6. Read the generated `server.cfg`, keep a copy, then **Save & Run Server**.
-7. On QBCore, let the first start finish: it installs Node packages (yarn) once.
+1. Avvia un nuovo profilo del server in txAdmin (primo avvio, oppure *Settings* → *Master Actions* → reset, su un'installazione nuova).
+2. Scegli **Popular Recipes** e il framework: *ESX Legacy*, *QBCore Framework* o *QBox Framework*.
+3. Mantieni la cartella dei dati suggerita e apri il **Recipe Deployer**.
+4. Incolla la chiave di licenza. Apri le opzioni del database: host `localhost`, porta `3306`, il tuo utente del database, password e nome del database.
+5. Clicca **Run Recipe**. La recipe scarica le resource, importa l'SQL e scrive `server.cfg`.
+6. Leggi il `server.cfg` generato, tienine una copia, poi **Save & Run Server**.
+7. Su QBCore, lascia finire il primo avvio: installa i pacchetti Node (yarn) una volta sola.
 
 {: .tip }
-**Consiglio:** A recipe gives a coherent set of versions that start in the right order. Rebuilding the same thing by hand is the main source of "it does not start" questions.
+**Consiglio:** Una recipe dà un insieme coerente di versioni che partono nell'ordine giusto. Ricostruire la stessa cosa a mano è la fonte principale delle domande "non parte".
 
-## 2. By hand
+## 2. A mano
 
-Download the latest releases from GitHub (not the green *Code* button when a release exists), put them in `resources/`, import the SQL files, then start them in this order.
+Scarica le ultime release da GitHub (non il pulsante verde *Code* quando esiste una release), mettile in `resources/`, importa i file SQL, poi avviale in quest'ordine.
 
-**ESX Legacy** (import `es_extended.sql`, then the SQL of each addon):
+**ESX Legacy** (importa `es_extended.sql`, poi l'SQL di ogni addon):
 
 ```cfg
 ensure oxmysql
@@ -48,7 +48,7 @@ ensure ox_inventory
 # then the [esx_addons] folder and your other resources
 ```
 
-**QBCore** (import `qbcore.sql`):
+**QBCore** (importa `qbcore.sql`):
 
 ```cfg
 ensure oxmysql
@@ -56,7 +56,7 @@ ensure qb-core
 ensure [qb]
 ```
 
-**Qbox** (OneSync and recent ox_lib and ox_inventory are required):
+**Qbox** (servono OneSync e versioni recenti di ox_lib e ox_inventory):
 
 ```cfg
 setr inventory:framework "qbx"
@@ -68,39 +68,37 @@ ensure [qbx]
 ```
 
 {: .warning }
-**Attenzione:** The framework must start before every resource that uses it, and oxmysql before the framework. A resource started too early fails with errors such as `attempt to index a nil value (global 'ESX')`.
+**Attenzione:** Il framework deve partire prima di ogni resource che lo usa, e oxmysql prima del framework. Una resource avviata troppo presto fallisce con errori come `attempt to index a nil value (global 'ESX')`.
 
-## 3. The ox resources
+## 3. Le resource ox
 
-Most modern scripts rely on the Overextended resources, whatever the framework (details in [Resources](../resources.md) and [Libraries](../libraries.md)):
+La maggior parte degli script moderni si appoggia alle resource Overextended, qualunque sia il framework (dettagli in [Resource](../resources.md) e [Librerie](../libraries.md)):
 
-| Resource | What it does | Note |
+| Resource | Cosa fa | Nota |
 |---|---|---|
-| `ox_lib` | Shared UI and utility library (menus, notifications, callbacks, zones) | Load it in a manifest with `shared_script '@ox_lib/init.lua'` |
-| `oxmysql` | Database access | Starts first, needs `mysql_connection_string` |
-| `ox_inventory` | Slot inventory, items, shops, stashes | Items in `ox_inventory/data/items.lua`; starts right after the framework |
-| `ox_target` | "Third eye" interaction targeting | Starts before the scripts that add targets |
+| `ox_lib` | Libreria condivisa di UI e utilità (menu, notifiche, callback, zone) | Caricala in un manifest con `shared_script '@ox_lib/init.lua'` |
+| `oxmysql` | Accesso al database | Parte per prima, richiede `mysql_connection_string` |
+| `ox_inventory` | Inventario a slot, oggetti, negozi, stash | Oggetti in `ox_inventory/data/items.lua`; parte subito dopo il framework |
+| `ox_target` | Interazione con il "terzo occhio" | Parte prima degli script che aggiungono target |
 
-## 4. Check
+## 4. Controlla
 
-1. Watch the console during start: every resource line should end without red errors.
-2. Connect, create a character, open the inventory.
-3. Give yourself admin rights with ACE (see [Basic security](security.md)).
+1. Osserva la console durante l'avvio: ogni riga di resource dovrebbe finire senza errori rossi.
+2. Connettiti, crea un personaggio, apri l'inventario.
+3. Dai a te stesso i diritti di admin con ACE (vedi [Sicurezza di base](security.md)).
 
-## Troubleshooting
+## Risoluzione dei problemi
 
-| Problem | Fix |
+| Problema | Soluzione |
 |---|---|
-| Recipe fails while downloading | GitHub rate limit or network issue: run it again a bit later. |
-| `Table 'fivem.users' doesn't exist` (ESX) or `players` (QBCore) | The framework SQL was not imported into the right database. |
-| Qbox refuses to start | OneSync off, `inventory:framework` not set, or ox_lib/ox_inventory too old. |
-| Inventory is empty or items missing | ox_inventory started before the framework, or the item is not defined in `items.lua`. |
-| Black screen on character creation | A skin or multicharacter resource of another framework is mixed in: use the recipe's set. |
+| La recipe fallisce durante il download | Limite di richieste di GitHub o problema di rete: riesegui un po' più tardi. |
+| `Table 'fivem.users' doesn't exist` (ESX) o `players` (QBCore) | L'SQL del framework non è stato importato nel database giusto. |
+| Qbox rifiuta di partire | OneSync disattivato, `inventory:framework` non impostato, o ox_lib/ox_inventory troppo vecchi. |
+| L'inventario è vuoto o mancano oggetti | ox_inventory è partito prima del framework, oppure l'oggetto non è definito in `items.lua`. |
+| Schermata nera alla creazione del personaggio | È mescolata una resource skin o multicharacter di un altro framework: usa l'insieme della recipe. |
 
-## Next steps
+## Prossimi passi
 
-- [Install a resource](resource.md).
-
-<small>Le descrizioni tecniche sono in inglese.</small>
+- [Installa una resource](resource.md).
 
 <small>Fonti: [Cfx: frameworks](https://docs.fivem.net/docs/server-manual/frameworks/), [ESX: installation](https://documentation.esx-framework.org/legacy/installation), [QBCore: Windows installation](https://qbcore.org/docs/guides/windows-installation), [Qbox: installation](https://docs.qbox.re/installation), [Overextended documentation (ox_lib, ox_inventory, ox_target)](https://overextended.dev/). Consultato il 2026-12-13.</small>

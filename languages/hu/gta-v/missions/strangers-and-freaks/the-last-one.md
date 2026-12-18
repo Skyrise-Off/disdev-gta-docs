@@ -25,9 +25,9 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Megbízó</dt><dd><span class="vval">Sasquatch Hunter</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Mount Chiliad, Blaine County, San Andreas</span></dd></div>
-<div><dt>Feloldja</dt><dd><span class="vval">100% completion reached</span></dd></div>
+<div><dt>Feloldja</dt><dd><span class="vval">100%-os teljesítés elérve</span></dd></div>
 <div><dt>Felold</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Jutalom</dt><dd><span class="vval">Golden Peyote Plants will spawn if the player has collected all 27 Peyote Plants (enhanced version only)</span></dd></div>
+<div><dt>Jutalom</dt><dd><span class="vval">Arany peyote növények jelennek meg, ha a játékos mind a 27 peyote növényt összegyűjtötte (csak az Enhanced verzióban)</span></dd></div>
 <div><dt>Teljesítmény</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Játékszkriptek</dt><dd><span class="vval">a szereplő szkriptjei: <code>thelastone</code>, <code>launcher_thelastone</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Wounded**: 3 shots on the Sasquatch before catching it.
-- **Hunter**: 4 animals killed during the Sasquatch chase.
-- **Mr Green**: Reach the scat site on foot.
+- **Wounded**: 3 lövés a Sasquatchra az elfogása előtt.
+- **Hunter**: 4 állat megölve a Sasquatch-üldözés közben.
+- **Mr Green**: Érd el gyalog az ürüléknyomok helyét.
 
 
 <small>Források: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

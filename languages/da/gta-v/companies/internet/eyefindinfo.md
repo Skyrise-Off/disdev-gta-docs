@@ -19,7 +19,7 @@ nav_url: "/da/gta-v/companies/internet.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Eyefind.info-GTA4-logo.PNG) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Website, Search Engine</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Websted, søgemaskine</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">Google, Yahoo!, Microsoft Bing</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Eyefind.info](https://gta.fandom.com/wiki/Eyefind.info)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

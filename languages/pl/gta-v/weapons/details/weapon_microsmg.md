@@ -8,7 +8,7 @@ permalink: "/pl/gta-v/weapons/details/weapon_microsmg.html"
 description: "Komponenty i malowania według dokumentacji FiveM."
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/weapons/submachine-guns.html"
+nav_url: "/pl/gta-v/weapons/smgs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

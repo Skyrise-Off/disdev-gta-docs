@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Bjærgningstjeneste"
 parent: "Job i GTA Online"
 grand_parent: "Erhverv"
 nav_order: 5
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Kræver en Salvage Yard med en Towtruck. Tag lastbilen, hent den markerede efterladte bil og kør den tilbage til værkstedet, hvor den skilles ad til dele.…"
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Bjærgningstjeneste
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Kræver en Salvage Yard med en Towtruck. Tag lastbilen, hent den markerede efterladte bil og kør den tilbage til værkstedet, hvor den skilles ad til dele. Kun den markerede bil kan bugseres.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Relaterede sider
 
-- <a href="tow.html">Tow truck driver</a> (Roleplay-idé)
+- <a href="tow.html">Bjergningsbilschauffør</a> (Roleplay-idé)
 
 ## Kilder
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

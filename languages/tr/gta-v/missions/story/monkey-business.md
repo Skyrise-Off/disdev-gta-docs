@@ -21,13 +21,13 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Blaine County, Bölüm II</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Federal Investigation Bureau / Steve Haines</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Cape Catfish, Blaine County, Humane Labs and Research, San Chianski Mountain Range, Sandy Shores Airfield, La Fuente Blanca, Senora Road</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/derailed.html">Derailed</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../story/hang-ten.html">Hang Ten</a></span></dd></div>
-<div><dt>Ödül</dt><dd><span class="vval">Michael has his Tailgater returned (with modifications), Michael and Trevor can freely re-enter Los Santos, Pistol .50 and Heavy Shotgun available in Ammu-Nation, Stun Gun available in Ammu-Nation (If The Civil Border Patrol has not been completed yet)</span></dd></div>
+<div><dt>Ödül</dt><dd><span class="vval">Michael'ın Tailgater'ı (modifiyeli olarak) iade edilir, Michael ve Trevor Los Santos'a serbestçe girebilir, Pistol .50 ve Heavy Shotgun Ammu-Nation'da mevcut, Stun Gun Ammu-Nation'da mevcut (The Civil Border Patrol henüz tamamlanmadıysa)</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval"><span class="dd-code"><code>fbi5a</code><button type="button" class="vcopy" data-copy="fbi5a" data-done="Kopyalandı" aria-label="Kopyala fbi5a" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/fbi5a.c">.c</a> <span class="muted">(M_MonkeyBusiness)</span></span></dd></div>
 </dl>
@@ -35,12 +35,10 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Stunner**: 8 enemies stunned with the stun gun.
-- **Headshots**: 15 headshot kills.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Mission Time**: Under 13:30 in total.
+- **Stunner**: 8 düşman şok tabancasıyla sersemletildi.
+- **Headshots**: 15 kafadan vurma.
+- **Accuracy**: Atış isabeti: %70 veya üstü.
+- **Mission Time**: Toplamda 13:30'un altında.
 
 
 <small>Kaynaklar: GTA Wiki ([Monkey Business](https://gta.fandom.com/wiki/Monkey_Business)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

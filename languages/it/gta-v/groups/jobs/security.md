@@ -1,21 +1,21 @@
 ---
-title: "Security guard and convoy driver"
+title: "Guardia giurata e autista di convogli"
 parent: "Sicurezza e taglie"
 grand_parent: "Lavori roleplay"
 nav_order: 28
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/security.html"
-description: "Private guards for buildings, convoys and events."
+description: "Guardie private per edifici, convogli ed eventi."
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/groups/jobs.html"
+nav_url: "/it/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security guard and convoy driver
+# Guardia giurata e autista di convogli
 
-Private guards for buildings, convoys and events.
+Guardie private per edifici, convogli ed eventi.
 
 <dl class="dd-facts">
 <div><dt>Modalità</dt><dd><span class="vval">Idea roleplay</span></dd></div>
@@ -51,19 +51,17 @@ Questa pagina è un’idea di roleplay, non qualcosa che il gioco mostra: solo i
 
 ## Idee di attività
 
-- Guarding a site
-- Escorting cash or people
-- Event security
+- Sorveglianza di un sito
+- Scorta di contanti o persone
+- Sicurezza agli eventi
 
 ## Pagine correlate
 
-- <a href="organizations.html">Organizations (CEO and VIP)</a> (GTA Online)
-- <a href="security-contracts.html">Security Contracts</a> (GTA Online)
+- <a href="organizations.html">Organizzazioni (CEO e VIP)</a> (GTA Online)
+- <a href="security-contracts.html">Contratti di sicurezza</a> (GTA Online)
 
 ## Fonti
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = lavori e attività mostrati dal gioco; frameworks = lavori e gang predefiniti letti nel codice pubblico (con commit e data); ideas = idee di lavori roleplay di DisDev, non fatti del gioco.
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

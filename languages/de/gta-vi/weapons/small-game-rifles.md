@@ -16,7 +16,7 @@ generated: true
 
 | Waffe | Bezugsquelle | Zuverlässigkeit |
 |---|---|---|
-| **Wortham W-22**<br><small>Hersteller: Wortham</small> | Belohnung einer Aktivität oder Questreihe <small>(hunting questline as Jason) or HUNT</small> | Eine Quelle |
+| **Wortham W-22**<br><small>Hersteller: Wortham</small> | Belohnung einer Aktivität oder Questreihe <small>(Jagd-Questreihe als Jason) oder HUNT</small> | Eine Quelle |
 
 ## Quellen
 
@@ -24,5 +24,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -4,7 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/ambrosia-police-department.html"
-description: "Police of Ambrosia described as corrupt: it ignores the Final Chapter MC's crimes. Shown behind Jason at a gas station in official art. Livery: white, black…"
+description: "Politie van Ambrosia die als corrupt wordt beschreven: ze negeert de misdaden van Final Chapter MC. In officieel artwork achter Jason bij een tankstation te…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/nl/gta-vi/groups/factions.html"
 
 # Ambrosia Police Department (APD)
 
-Police of Ambrosia described as corrupt: it ignores the Final Chapter MC's crimes. Shown behind Jason at a gas station in official art. Livery: white, black and yellow. Rivals: Billy's Thrillbillies. Allies: Final Chapter MC.
+Politie van Ambrosia die als corrupt wordt beschreven: ze negeert de misdaden van Final Chapter MC. In officieel artwork achter Jason bij een tankstation te zien. Livery: wit, zwart en geel. Rivalen: Billy's Thrillbillies. Bondgenoten: Final Chapter MC.
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">City police</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">Stadspolitie</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div>
 <div><dt>Plaats</dt><dd><span class="vval">Ambrosia</span></dd></div>
 </dl>
@@ -28,5 +28,3 @@ Police of Ambrosia described as corrupt: it ignores the Final Chapter MC's crime
 - <a href="https://gta.wiki/w/Ambrosia_County_Sheriff" target="_blank" rel="noopener">GTA Wiki: Ambrosia County Sheriff</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

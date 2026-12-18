@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Partea II</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
@@ -37,17 +37,15 @@ Această misiune este un jaf: [The Merryweather Heist](../../heists/the-merrywea
 
 ## Obiective pentru medalia de aur
 
-- **Headshots**: 12 headshot kills.
-- **Accuracy**: Shooting accuracy: 80% or better.
-- **Ninja**: 12 stealth kills.
-- **No Alarms**: Reach the inside of the ship unseen.
-- **Container Hunter**: Container located in under 60 s.
-- **Salvager**: Container located in under 02:00.
-- **Time**: Under 14:30 in total.
-- **Show no Mercenary**: Every Merryweather pursuer killed.
-- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
+- **Headshots**: 12 eliminări cu lovituri în cap.
+- **Accuracy**: Precizie de tragere: 80% sau mai mult.
+- **Ninja**: 12 eliminări stealth.
+- **No Alarms**: Ajungi în interiorul navei nevăzut.
+- **Container Hunter**: Containerul localizat în sub 60 s.
+- **Salvager**: Containerul localizat în sub 02:00.
+- **Time**: Sub 14:30 în total.
+- **Show no Mercenary**: Toți urmăritorii Merryweather eliminați.
+- **Weathering the Storm**: Urmăritorii Merryweather pierduți în sub 04:00.
 
 
 <small>Surse: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

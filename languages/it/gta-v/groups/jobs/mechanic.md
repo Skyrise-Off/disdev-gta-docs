@@ -1,21 +1,21 @@
 ---
-title: "Mechanic"
+title: "Meccanico"
 parent: "Auto e officine"
 grand_parent: "Lavori roleplay"
 nav_order: 17
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/mechanic.html"
-description: "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one."
+description: "Officine che riparano e personalizzano i veicoli. QBCore ha diversi lavori da officina (mechanic, mechanic2, mechanic3, beeker, bennys) e Qbox uno."
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/groups/jobs.html"
+nav_url: "/it/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Mechanic
+# Meccanico
 
-Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one.
+Officine che riparano e personalizzano i veicoli. QBCore ha diversi lavori da officina (mechanic, mechanic2, mechanic3, beeker, bennys) e Qbox uno.
 
 <dl class="dd-facts">
 <div><dt>Modalità</dt><dd><span class="vval">Idea roleplay</span></dd></div>
@@ -56,18 +56,16 @@ Questa pagina è un’idea di roleplay, non qualcosa che il gioco mostra: solo i
 
 ## Idee di attività
 
-- Repairs and tuning
-- Painting and custom parts
-- Roadside repairs
+- Riparazioni e tuning
+- Verniciatura e parti personalizzate
+- Riparazioni su strada
 
 ## Pagine correlate
 
-- <a href="ls-customs-mechanic.html">Los Santos Customs mechanic</a> (Modalità storia)
+- <a href="ls-customs-mechanic.html">Meccanico di Los Santos Customs</a> (Modalità storia)
 
 ## Fonti
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = lavori e attività mostrati dal gioco; frameworks = lavori e gang predefiniti letti nel codice pubblico (con commit e data); ideas = idee di lavori roleplay di DisDev, non fatti del gioco.
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

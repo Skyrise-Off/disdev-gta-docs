@@ -8,7 +8,7 @@ permalink: "/ro/gta-v/weapons/details/weapon_mg.html"
 description: "Componente și vopsele conform documentației FiveM."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/weapons/machine-guns.html"
+nav_url: "/ro/gta-v/weapons/machine-guns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

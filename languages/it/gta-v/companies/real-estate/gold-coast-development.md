@@ -19,7 +19,7 @@ nav_url: "/it/gta-v/companies/real-estate.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:GoldCoastDevelopment-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Real Estate Developer</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Sviluppatore immobiliare</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Gold Coast Development](https://gta.fandom.com/wiki/Gold_Coast_Development)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

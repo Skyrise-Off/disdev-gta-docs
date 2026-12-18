@@ -21,7 +21,7 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gioco</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte III</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Solomon Richards</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Richards Majestic Productions, Backlot City</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **Time**: Under 03:00 in total.
+- **Time**: Meno di 03:00 in totale.
 
 
 <small>Fonti: GTA Wiki ([The Ballad of Rocco](https://gta.fandom.com/wiki/The_Ballad_of_Rocco)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

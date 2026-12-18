@@ -4,7 +4,7 @@ parent: "FiveM-Grundlagen"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/de/fivem/basics/nui.html"
-description: "NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game."
+description: "NUI ist die HTML/JS-Oberfläche einer Resource, als Vollbildseite über dem Spiel angezeigt."
 lang: "de"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # NUI
 
-NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game.
+NUI ist die HTML/JS-Oberfläche einer Resource, als Vollbildseite über dem Spiel angezeigt.
 
-1. Declare the page with `ui_page` and list every file it loads in `files`. Files are served from `https://cfx-nui-<resource>/`.
-2. Lua to page: `SendNUIMessage(table)`; the page receives it in a `message` event.
-3. Page to Lua: a POST to `https://<resource>/<name>`, handled by `RegisterNUICallback`. Always answer the callback, or the request hangs.
-4. Give the mouse and keyboard with `SetNuiFocus(true, true)`, and give them back when the page closes.
+1. Deklariere die Seite mit `ui_page` und liste jede Datei, die sie lädt, in `files` auf. Die Dateien werden unter `https://cfx-nui-<resource>/` ausgeliefert.
+2. Lua an Seite: `SendNUIMessage(table)`; die Seite empfängt es in einem `message`-Event.
+3. Seite an Lua: ein POST an `https://<resource>/<name>`, verarbeitet von `RegisterNUICallback`. Beantworte den Callback immer, sonst hängt die Anfrage.
+4. Maus und Tastatur gibst du mit `SetNuiFocus(true, true)`, und du gibst sie zurück, wenn die Seite schließt.
 
-- With `nui_callback_strict_mode 'true'` (default on Enhanced), only the resource's own page may call its callbacks.
-- Debug the page at `http://localhost:13172/` or with `nui_devTools` in F8.
+- Mit `nui_callback_strict_mode 'true'` (auf Enhanced Standard) darf nur die eigene Seite der Resource ihre Callbacks aufrufen.
+- Debugge die Seite unter `http://localhost:13172/` oder mit `nui_devTools` in F8.
 
 ## Beispiel
 
@@ -52,7 +52,5 @@ function close() {
   });
 }
 ```
-
-<small>Technische Beschreibungen sind auf Englisch.</small>
 
 <small>Quellen: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/nui-development/). Abgerufen am 2026-12-13.</small>

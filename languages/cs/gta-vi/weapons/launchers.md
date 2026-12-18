@@ -17,8 +17,8 @@ generated: true
 | Zbraň | Kde ji získat | Spolehlivost |
 |---|---|---|
 | **Hillinger Boomer**<br><small>Výrobce: Hillinger</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Deever Tech GLR40**<br><small>Výrobce: Deever Tech</small> | Jen rozšířená Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Jeden zdroj |
-| **Hauners H-AT**<br><small>Výrobce: Hauners</small> | Jen rozšířená Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Jeden zdroj |
+| **Deever Tech GLR40**<br><small>Výrobce: Deever Tech</small> | Jen rozšířená Ammu-Nation <small>, nebo zdarma v motelové garáži v Tequestě</small> | Jeden zdroj |
+| **Hauners H-AT**<br><small>Výrobce: Hauners</small> | Jen rozšířená Ammu-Nation <small>, nebo nevlastněný kus v podzemní zbrojnici poblíž střelnice v Balseru</small> | Jeden zdroj |
 
 ## Zdroje
 
@@ -26,5 +26,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

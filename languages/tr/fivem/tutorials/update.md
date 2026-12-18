@@ -4,7 +4,7 @@ parent: "Eğitimler"
 grand_parent: "FiveM"
 nav_order: 11
 permalink: "/tr/fivem/tutorials/update.html"
-description: "Keeping a server up to date means three things: the server program (artifacts, with txAdmin inside), your resources, and the game build players load."
+description: "Bir server'ı güncel tutmak üç şey demektir: server programı (içinde txAdmin olan artifact'lar), resource'ların ve oyuncuların yüklediği oyun build'i."
 lang: "tr"
 generated: true
 ---
@@ -13,64 +13,62 @@ generated: true
 
 # Sunucuyu güncelleme
 
-Keeping a server up to date means three things: the server program (artifacts, with txAdmin inside), your resources, and the game build players load.
+Bir server'ı güncel tutmak üç şey demektir: server programı (içinde txAdmin olan artifact'lar), resource'ların ve oyuncuların yüklediği oyun build'i.
 
-## Why it matters
+## Neden önemli
 
-- Cfx supports a **recommended** artifact until six weeks after the next one, a **latest** one until two weeks after the next one.
-- Outdated servers show players an end-of-support (grey) or end-of-life (red) warning. Unsupported artifacts older than three months are no longer joinable from the server browser.
+- Cfx, bir **recommended** artifact'ı bir sonrakinden altı hafta sonrasına kadar, bir **latest** olanı bir sonrakinden iki hafta sonrasına kadar destekler.
+- Güncel olmayan server'lar oyunculara bir destek sonu (gri) veya ömür sonu (kırmızı) uyarısı gösterir. Üç aydan eski desteklenmeyen artifact'lar artık server tarayıcısından katılınamaz.
 
-## 1. Update the artifacts (and txAdmin)
+## 1. Artifact'ları (ve txAdmin'i) güncelle
 
-txAdmin ships inside FXServer: updating the artifacts updates txAdmin too.
+txAdmin, FXServer'ın içinde gelir: artifact'ları güncellemek txAdmin'i de günceller.
 
-1. Announce a restart and stop the server (txAdmin → *Stop*).
-2. **Back up** the artifacts folder (`server/`), your `txData/` and your database.
-3. Download the new **Latest Recommended** build ([Windows](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) or [Linux](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/)).
-4. Delete the **content** of `server/` and extract the new build into it. On Linux: `rm -rf alpine run.sh` in that folder, then `tar xf fx.tar.xz`.
-5. Start the server as before and check the console and the version shown by txAdmin.
+1. Bir yeniden başlatma duyur ve server'ı durdur (txAdmin → *Stop*).
+2. Artifact klasörünü (`server/`), `txData/` klasörünü ve veri tabanını **yedekle**.
+3. Yeni **Latest Recommended** build'i indir ([Windows](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) veya [Linux](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/)).
+4. `server/` klasörünün **içeriğini** sil ve yeni build'i içine çıkar. Linux'ta: o klasörde `rm -rf alpine run.sh`, sonra `tar xf fx.tar.xz`.
+5. Server'ı eskisi gibi başlat ve konsolu ve txAdmin'in gösterdiği sürümü kontrol et.
 
 {: .warning }
-**Dikkat:** Only replace the artifacts folder. Your resources, `server.cfg` and txAdmin data live in `txData/` (or your server-data folder) and must not be deleted.
+**Dikkat:** Yalnızca artifact klasörünü değiştir. Resource'ların, `server.cfg` ve txAdmin verileri `txData/` içinde (veya server-data klasöründe) durur ve silinmemelidir.
 
 {: .tip }
-**İpucu:** Try a new artifact on a test copy first, especially a *Latest Optional* one. If something breaks, put the backup of `server/` back: going back is just swapping folders.
+**İpucu:** Yeni bir artifact'ı, özellikle bir *Latest Optional* olanı, önce bir test kopyasında dene. Bir şey bozulursa `server/` yedeğini geri koy: geri dönmek yalnızca klasör değiştirmektir.
 
-## 2. Update your resources
+## 2. Resource'larını güncelle
 
-1. Read the changelog or release notes of each resource before updating: look for **breaking changes**, new dependencies and SQL migrations.
-2. Keep your own changes out of the original files when you can (config files, `editable` files), so an update does not overwrite them.
-3. Replace the folder with the new release, keep your config, run the SQL migration if there is one.
-4. Update the core first, in order: oxmysql → ox_lib → framework → ox_inventory/ox_target → the rest.
-5. Restart the server and read the console.
+1. Güncellemeden önce her resource'un changelog'unu veya sürüm notlarını oku: **kırıcı değişiklikleri**, yeni bağımlılıkları ve SQL migration'larını ara.
+2. Mümkün olduğunda kendi değişikliklerini özgün dosyaların dışında tut (config dosyaları, `editable` dosyalar); böylece bir güncelleme onların üzerine yazmaz.
+3. Klasörü yeni release ile değiştir, config'ini koru, varsa SQL migration'ını çalıştır.
+4. Önce çekirdeği sırayla güncelle: oxmysql → ox_lib → framework → ox_inventory/ox_target → gerisi.
+5. Server'ı yeniden başlat ve konsolu oku.
 
 {: .note }
-**Not:** Resources installed with Git can be updated with `git pull` in their folder; check for conflicts with your local edits first.
+**Not:** Git ile kurulan resource'lar, klasörlerinde `git pull` ile güncellenebilir; önce yerel düzenlemelerinle çakışma olup olmadığını kontrol et.
 
-## 3. Choose the game build
+## 3. Oyun build'ini seç
 
-The game build decides which DLC content (vehicles, clothing, interiors) exists on your server. It is read at startup only:
+Oyun build'i, server'ında hangi DLC içeriğinin (araçlar, kıyafetler, interior'lar) var olduğuna karar verir. Yalnızca başlangıçta okunur:
 
 ```cfg
 sv_enforceGameBuild 3889
 ```
 
-1. Check that your resources support the build you want (maps and clothing packs often name a minimum).
-2. Change the line, restart the whole server, connect once: players switch build automatically.
-3. After a build change, check add-on clothing and anything that stores clothing indexes.
+1. Resource'larının istediğin build'i desteklediğini kontrol et (haritalar ve kıyafet paketleri genellikle bir asgari build belirtir).
+2. Satırı değiştir, tüm server'ı yeniden başlat, bir kez bağlan: oyuncular build'i otomatik değiştirir.
+3. Bir build değişikliğinden sonra add-on kıyafetleri ve kıyafet indekslerini saklayan her şeyi kontrol et.
 
-All builds, aliases and what each one adds: [sv_enforceGameBuild](../basics/sv-enforcegamebuild.md).
+Tüm build'ler, takma adlar ve her birinin eklediği şeyler: [sv_enforceGameBuild](../basics/sv-enforcegamebuild.md).
 
-## Troubleshooting
+## Sorun giderme
 
-| Problem | Fix |
+| Sorun | Çözüm |
 |---|---|
-| Server does not start after an update | Restore the previous `server/` folder, then update the resource that fails (often an old one using a removed feature). |
-| txAdmin asks to set up again | You deleted `txData/` or changed its location: restore it or start with the same `txDataPath`. |
-| SQL errors after a resource update | A migration was not run: apply the resource's SQL update. |
-| New DLC vehicles do not spawn | The game build is too low: raise `sv_enforceGameBuild`. |
-| Players see an end-of-life warning | The artifacts are too old: update them (step 1). |
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+| Server bir güncellemeden sonra başlamıyor | Önceki `server/` klasörünü geri yükle, sonra başarısız olan resource'u güncelle (çoğunlukla kaldırılmış bir özelliği kullanan eski bir resource). |
+| txAdmin yeniden kurulum istiyor | `txData/` klasörünü sildin veya konumunu değiştirdin: geri yükle veya aynı `txDataPath` ile başlat. |
+| Bir resource güncellemesinden sonra SQL hataları | Bir migration çalıştırılmadı: resource'un SQL güncellemesini uygula. |
+| Yeni DLC araçları spawn olmuyor | Oyun build'i çok düşük: `sv_enforceGameBuild` değerini yükselt. |
+| Oyuncular bir ömür sonu uyarısı görüyor | Artifact'lar çok eski: güncelle (adım 1). |
 
 <small>Kaynaklar: [Cfx: txAdmin (updates come with FXServer)](https://docs.fivem.net/docs/resources/txAdmin/), [Cfx: server download](https://docs.fivem.net/docs/server-download/), [Cfx: end of support and end of life of server builds](https://docs.fivem.net/docs/server-manual/end-of-support-end-of-life/), [Cfx: server commands (sv_enforceGameBuild)](https://docs.fivem.net/docs/server-manual/server-commands/), [ESX: updating](https://documentation.esx-framework.org/legacy/updating). Erişim tarihi: 2026-12-13.</small>

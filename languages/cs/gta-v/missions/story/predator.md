@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Blaine County, část II</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Great Ocean Highway, North Chumash, Sandy Shores Airfield, Sandy Shores, Raton Canyon, Blaine County</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Time**: Under 9:00 in total.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Headshots**: 3 headshot kills.
-- **Thin the Herd**: No animal killed.
+- **Time**: Celkem pod 9:00.
+- **Accuracy**: Přesnost střelby: 70 % nebo lepší.
+- **Headshots**: 3 zabití střelou do hlavy.
+- **Thin the Herd**: Žádné zvíře nezabito.
 
 
 <small>Zdroje: GTA Wiki ([Predator (mission)](https://gta.fandom.com/wiki/Predator_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -1,10 +1,10 @@
 ---
-title: "News helicopter"
+title: "Elicottero delle news"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/news-helicopter.html"
-description: "A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park."
+description: "Uno screenshot mostra un elicottero delle news che sorvola una cresta boscosa del Mount Kalaga National Park."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"
@@ -12,9 +12,9 @@ nav_url: "/it/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# News helicopter
+# Elicottero delle news
 
-A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park.
+Uno screenshot mostra un elicottero delle news che sorvola una cresta boscosa del Mount Kalaga National Park.
 
 <dl class="dd-facts">
 <div><dt>Tipo di fonte</dt><dd><span class="vval">screenshot</span></dd></div>
@@ -27,5 +27,3 @@ A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga 
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/kalaga" target="_blank" rel="noopener">Rockstar: Mount Kalaga</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

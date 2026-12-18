@@ -16,7 +16,7 @@ generated: true
 
 | Vapen | Var man får det | Tillförlitlighet |
 |---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Tillverkare: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | En källa |
+| **Fortune &amp; Son Moreland 850**<br><small>Tillverkare: Fortune &amp; Son</small> | Ammu-Nation <small>(rabatt i Gear Up)</small> | En källa |
 | **Fortune &amp; Son Gorse 425**<br><small>Tillverkare: Fortune &amp; Son</small> | Ammu-Nation | En källa |
 | **Shrewsbury Drifter**<br><small>Tillverkare: Shrewsbury</small> | Ammu-Nation | En källa |
 | **Shrewsbury Hobo**<br><small>Tillverkare: Shrewsbury</small> | Ammu-Nation | En källa |
@@ -34,5 +34,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

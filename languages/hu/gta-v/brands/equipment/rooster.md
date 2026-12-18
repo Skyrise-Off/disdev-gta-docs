@@ -19,12 +19,12 @@ nav_url: "/hu/gta-v/brands/equipment.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:Rooster-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Basketball manufacturer</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Kosárlabda-gyártó</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Aktív</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>Rooster-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Rooster](https://gta.fandom.com/wiki/Rooster)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

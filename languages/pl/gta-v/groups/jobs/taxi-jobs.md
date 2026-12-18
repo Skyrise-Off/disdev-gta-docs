@@ -1,21 +1,21 @@
 ---
-title: "Taxi jobs"
+title: "Zlecenia taksówkarskie"
 parent: "Prace w trybie fabularnym"
 grand_parent: "Zawody"
 nav_order: 1
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/taxi-jobs.html"
-description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
+description: "Usiądź w Taxi i naciśnij klakson, by poprosić dyspozytora przez radio o kurs. Punkty odbioru są stałe, a wybierany jest najbliższy. Napiwek to około połowy…"
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_url: "/pl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi jobs
+# Zlecenia taksówkarskie
 
-Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.
+Usiądź w Taxi i naciśnij klakson, by poprosić dyspozytora przez radio o kurs. Punkty odbioru są stałe, a wybierany jest najbliższy. Napiwek to około połowy stawki podstawowej i maleje, jeśli jedziesz wolno lub uszkodzisz auto. Kursów nie można zamawiać, gdy jesteś poszukiwany.
 
 <dl class="dd-facts">
 <div><dt>Tryb</dt><dd><span class="vval">Tryb fabularny</span></dd></div>
@@ -30,12 +30,10 @@ Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-
 
 ## Powiązane strony
 
-- <a href="taxi.html">Taxi driver</a> (Pomysł na roleplay)
+- <a href="taxi.html">Taksówkarz</a> (Pomysł na roleplay)
 
 ## Źródła
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V" target="_blank" rel="noopener">GTA Wiki: Taxi Jobs in GTA V</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

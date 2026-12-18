@@ -1,21 +1,21 @@
 ---
-title: "Police officer"
+title: "Policjant"
 parent: "Służby publiczne"
 grand_parent: "Zawody roleplay"
 nav_order: 12
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/police.html"
-description: "The city police of a roleplay server: patrol, traffic stops, investigations and arrests."
+description: "Policja miejska serwera roleplay: patrole, kontrole drogowe, śledztwa i aresztowania."
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_url: "/pl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police officer
+# Policjant
 
-The city police of a roleplay server: patrol, traffic stops, investigations and arrests.
+Policja miejska serwera roleplay: patrole, kontrole drogowe, śledztwa i aresztowania.
 
 <dl class="dd-facts">
 <div><dt>Tryb</dt><dd><span class="vval">Pomysł na roleplay</span></dd></div>
@@ -58,14 +58,12 @@ Ta strona to pomysł na roleplay, a nie coś, co pokazuje gra: z publicznego kod
 
 ## Pomysły na aktywności
 
-- Patrol shifts with a partner
-- Traffic stops and fines
-- Crime scenes and evidence
+- Patrole z partnerem
+- Kontrole drogowe i mandaty
+- Miejsca zbrodni i dowody
 
 ## Źródła
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = prace i zajęcia pokazane przez grę; frameworks = domyślne prace i gangi odczytane w publicznym kodzie (podano commit i datę); ideas = pomysły DisDev na prace roleplay, a nie fakty z gry.
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

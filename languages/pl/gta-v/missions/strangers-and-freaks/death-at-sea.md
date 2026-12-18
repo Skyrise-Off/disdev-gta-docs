@@ -25,7 +25,7 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Abigail Mathers</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Sonar Collections Dock, Paleto Cove</span></dd></div>
-<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, Sonar Collections Dock bought</span></dd></div>
+<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/blitz-play.html">Blitz Play</a>, kupiony Sonar Collections Dock</span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../strangers-and-freaks/what-lies-beneath.html">What Lies Beneath</a></span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Wiki nie podaje celów złotego medalu.
 
 
 <small>Źródła: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

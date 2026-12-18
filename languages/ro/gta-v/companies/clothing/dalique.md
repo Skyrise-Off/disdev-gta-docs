@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/companies/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Dalique-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Fashion retailer</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Magazin de modă</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">Lalique</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 ## Produse
 
-- Designer fashion
+- Modă de designer
 
 
 <small>Surse: GTA Wiki ([Dalique](https://gta.fandom.com/wiki/Dalique)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

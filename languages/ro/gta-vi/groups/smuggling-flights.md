@@ -1,5 +1,5 @@
 ---
-title: "Smuggling flights and boat runs"
+title: "Zboruri și curse cu barca de contrabandă"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
@@ -12,16 +12,16 @@ nav_url: "/ro/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Smuggling flights and boat runs
+# Zboruri și curse cu barca de contrabandă
 
 <details class="dd-spoiler"><summary>Spoiler: detalii despre poveste. Apasă pentru a afișa.</summary>
 
-Drug and weapon runs for Brian Heder's crew and Pilot Pete, including the five-part chain The Last Mile. Rivals: IAA, LTF agents. Seen in: Clear Skies, Company Property, Passing the Torch, Backseat Pilot, Hostile Takeover, Stormy Weather, Over and Out.
+Transporturi de droguri și arme pentru echipa lui Brian Heder și pentru Pilot Pete, inclusiv lanțul în cinci părți The Last Mile. Rivali: IAA, agenți LTF. Văzut în: Clear Skies, Company Property, Passing the Torch, Backseat Pilot, Hostile Takeover, Stormy Weather, Over and Out.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Job crime</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Job infracțional</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Key Lento, Capri</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval"><a href="../characters.html">Brian Heder, Donnie Carter</a></span></dd></div>
@@ -33,5 +33,3 @@ Drug and weapon runs for Brian Heder's crew and Pilot Pete, including the five-p
 - <a href="https://gta.wiki/w/Missions_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki: Missions in GTA VI</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

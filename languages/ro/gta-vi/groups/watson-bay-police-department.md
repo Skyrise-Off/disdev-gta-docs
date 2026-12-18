@@ -4,7 +4,7 @@ parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/watson-bay-police-department.html"
-description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
+description: "Poliția subfinanțată din Watson Bay (fondată în 1886), care împarte o clădire cu primăria. Livrea: alb cu negru și albastru."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/ro/gta-vi/groups/factions.html"
 
 # Watson Bay Police Department (WBPD)
 
-Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue.
+Poliția subfinanțată din Watson Bay (fondată în 1886), care împarte o clădire cu primăria. Livrea: alb cu negru și albastru.
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">City police</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Poliția orașului</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Watson Bay, Mariana County</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Poorly funded police of Watson Bay (founded 1886) sharing a building with city h
 - <a href="https://gta.wiki/w/Watson_Bay_Police_Department" target="_blank" rel="noopener">GTA Wiki: Watson Bay Police Department</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

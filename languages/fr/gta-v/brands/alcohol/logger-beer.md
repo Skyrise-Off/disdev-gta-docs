@@ -19,10 +19,10 @@ nav_url: "/fr/gta-v/brands/alcohol.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:LoggerBeer-GTAO-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Beverage company</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Société de boissons</span></dd></div>
 <div><dt>Jeux</dt><dd><span class="vval">GTA IV, SFLC, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Fondée</dt><dd><span class="vval">Unknown (), 1874 (HD Universe)</span></dd></div>
+<div><dt>Fondée</dt><dd><span class="vval">Inconnu (), 1874 (univers HD)</span></dd></div>
 <div><dt>Code boursier</dt><dd><span class="vval"><code>LCN: LOG</code></span></dd></div>
 <div><dt>Statut</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fichier du logo</dt><dd><span class="vval"><code>LoggerBeer-GTAO-Logo.png</code></span></dd></div>
@@ -37,5 +37,3 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Logger Beer](https://gta.fandom.com/wiki/Logger_Beer)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

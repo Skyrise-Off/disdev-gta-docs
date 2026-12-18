@@ -16,7 +16,7 @@ generated: true
 
 | Zbraň | Kde ji získat | Spolehlivost |
 |---|---|---|
-| **Wortham W-22**<br><small>Výrobce: Wortham</small> | Odměna za aktivitu nebo úkol <small>(hunting questline as Jason) or HUNT</small> | Jeden zdroj |
+| **Wortham W-22**<br><small>Výrobce: Wortham</small> | Odměna za aktivitu nebo úkol <small>(lovecká dějová linie za Jasona) nebo HUNT</small> | Jeden zdroj |
 
 ## Zdroje
 
@@ -24,5 +24,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Reporter"
+title: "Reportero"
 parent: "Comercio y medios"
 grand_parent: "Trabajos de rol"
 nav_order: 23
 nav_exclude: true
 permalink: "/es/gta-v/groups/jobs/reporter.html"
-description: "Journalists who report what happens in the city."
+description: "Periodistas que informan de lo que pasa en la ciudad."
 lang: "es"
 generated: true
-nav_url: "/es/gta-vi/groups/jobs.html"
+nav_url: "/es/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Reporter
+# Reportero
 
-Journalists who report what happens in the city.
+Periodistas que informan de lo que pasa en la ciudad.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">Idea de rol</span></dd></div>
@@ -42,14 +42,12 @@ Esta página es una idea de rol, no algo que muestre el juego: solo los nombres 
 
 ## Ideas de actividades
 
-- News articles and live reports
-- Interviews
-- Event coverage
+- Artículos de noticias y reportajes en directo
+- Entrevistas
+- Cobertura de eventos
 
 ## Fuentes
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = trabajos y actividades que muestra el juego; frameworks = trabajos y bandas por defecto leídos en el código público (con commit y fecha); ideas = ideas de trabajos de rol de DisDev, no hechos del juego.
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

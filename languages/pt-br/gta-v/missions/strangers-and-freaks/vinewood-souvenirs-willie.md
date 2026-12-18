@@ -35,10 +35,8 @@ nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
 
 ## Objetivos de medalha de ouro
 
-- **Fist Fury**: Beat Willie without taking a hit.
-- **Entourage**: Speak with the entourage.
+- **Fist Fury**: Vença Willie sem levar nenhum golpe.
+- **Entourage**: Fale com o séquito.
 
 
 <small>Fontes: GTA Wiki ([Vinewood Souvenirs - Willie](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Willie)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

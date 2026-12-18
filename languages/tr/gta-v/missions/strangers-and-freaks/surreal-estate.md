@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Out of the Frying Pan**: No police attention.
-- **Pyromaniac**: Petrol trail poured in one clean go.
+- **Out of the Frying Pan**: Polisin dikkatini çekme.
+- **Pyromaniac**: Benzin izi tek seferde temizce döküldü.
 
 
 <small>Kaynaklar: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

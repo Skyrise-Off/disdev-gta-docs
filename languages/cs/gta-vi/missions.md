@@ -26,7 +26,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "7"
 permalink: "/cs/gta-vi/missions.html"
-description: "The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come…"
+description: "91 hlavních misí GTA VI: prolog a pět kapitol. Názvy, kapitoly i počty se shodují ve třech zdrojích; zadavatelé, místa a shrnutí pocházejí většinou z…"
 lang: "cs"
 generated: true
 ---
@@ -35,10 +35,8 @@ generated: true
 
 # Mise
 
-The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come mostly from one detailed guide, so their confidence is lower. Summaries are our own words and are folded because they reveal the story.
+91 hlavních misí GTA VI: prolog a pět kapitol. Názvy, kapitoly i počty se shodují ve třech zdrojích; zadavatelé, místa a shrnutí pocházejí většinou z jednoho podrobného průvodce, proto je jejich jistota nižší. Shrnutí jsou našimi slovy a jsou sbalená, protože prozrazují příběh.
 
 {% include cards.html items=page.cards %}
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -1,5 +1,5 @@
 ---
-title: "Giorgio Gallo's ORCA team"
+title: "Giorgio Gallos ORCA-hold"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
@@ -12,11 +12,11 @@ nav_url: "/da/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Giorgio Gallo's ORCA team
+# Giorgio Gallos ORCA-hold
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klik for at vise.</summary>
 
-Former Navy ORCA operators hired by Giorgio Gallo for a coastal drug operation. Rivals: National Coast Guard, NOOSE agents. Allies: Giorgio Gallo. Seen in: Doggie Bag, Operation Savage Glory.
+Tidligere ORCA-operatører fra flåden, hyret af Giorgio Gallo til en narkooperation langs kysten. Rivaler: National Coast Guard, NOOSE-agenter. Allierede: Giorgio Gallo. Set i: Doggie Bag, Operation Savage Glory.
 
 </details>
 
@@ -32,5 +32,3 @@ Former Navy ORCA operators hired by Giorgio Gallo for a coastal drug operation. 
 - <a href="https://gta.wiki/w/Vinny_Capsik" target="_blank" rel="noopener">GTA Wiki: Vinny Capsik</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

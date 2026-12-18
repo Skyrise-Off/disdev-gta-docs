@@ -29,16 +29,14 @@ generated: true
 # Găști, facțiuni și meserii
 
 <span id="groups-and-crime"></span><span id="law-enforcement-and-services-seen"></span><span id="jobs-businesses-and-activities-shown"></span>
-Facts about the gangs, services and jobs of GTA VI, each with its source and a confidence level. Rockstar's own pages come first. The wiki gta.wiki and guides (read on 17 December 2026) add more, always with a link and a confidence level; entries that mention story outcomes are folded behind a spoiler warning.
+Fapte despre bandele, serviciile și joburile din GTA VI, fiecare cu sursa și un nivel de încredere. Paginile Rockstar au prioritate. Wiki-ul gta.wiki și ghidurile (citite pe 17 decembrie 2026) completează, mereu cu un link și un nivel de încredere; intrările care menționează finaluri ale poveștii sunt ascunse în spatele unui avertisment de spoiler.
 
 {% include cards.html items=page.cards %}
 
 ## Omis intenționat
 
-- Entries whose wiki page is flagged as partly built from pre-release leaks: not published, not mentioned.
-- Vehicle lists of gangs and companies: they rest on one source, so they are not published.
-- Any official job list: none is public. The jobs below are activities and side hustles described by the wiki, not a job system.
+- Intrările a căror pagină wiki este marcată ca fiind construită parțial pe scurgeri de informații dinaintea lansării: nepublicate, nementionate.
+- Listele de vehicule ale bandelor și companiilor: se bazează pe o singură sursă, deci nu sunt publicate.
+- Orice listă oficială de joburi: nu există niciuna publică. Joburile de mai jos sunt activități și surse de venit descrise de wiki, nu un sistem de joburi.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

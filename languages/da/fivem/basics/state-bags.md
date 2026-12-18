@@ -4,7 +4,7 @@ parent: "Grundlæggende FiveM"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/da/fivem/basics/state-bags.html"
-description: "State bags are key/value pairs attached to an entity, a player or the whole server, synced by OneSync. They replace bursts of events for shared state."
+description: "State bags er nøgle/værdi-par knyttet til en entity, en spiller eller hele serveren og synkroniseret af OneSync. De erstatter byger af events til delt tilstand."
 lang: "da"
 generated: true
 ---
@@ -13,17 +13,17 @@ generated: true
 
 # State bags
 
-State bags are key/value pairs attached to an entity, a player or the whole server, synced by OneSync. They replace bursts of events for shared state.
+State bags er nøgle/værdi-par knyttet til en entity, en spiller eller hele serveren og synkroniseret af OneSync. De erstatter byger af events til delt tilstand.
 
-| Bag | Code | Who can write (default) |
+| Bag | Kode | Hvem kan skrive (standard) |
 |---|---|---|
-| Entity | `Entity(vehicle).state.fuel` | the server and the entity's owner |
-| Player | `Player(source).state.job` (server), `LocalPlayer.state.job` (client) | the server and that player |
-| Global | `GlobalState.weather` | the server only |
+| Entity | `Entity(vehicle).state.fuel` | serveren og entityens ejer |
+| Spiller | `Player(source).state.job` (server), `LocalPlayer.state.job` (client) | serveren og den spiller |
+| Global | `GlobalState.weather` | kun serveren |
 
-- State set by the server is replicated; state set by a client is not, unless it uses `state:set(key, value, true)`.
-- Only the top-level key replicates: `state.x.y = 1` is not sent. Use flat keys such as `state['x:y']`.
-- `setr sv_stateBagStrictMode true` (server 12739+) lets only the server write. Never trust a value a client could write: check permissions in server memory.
+- Tilstand sat af serveren replikeres; tilstand sat af en client replikeres ikke, medmindre den bruger `state:set(key, value, true)`.
+- Kun nøglen på øverste niveau replikeres: `state.x.y = 1` sendes ikke. Brug flade nøgler som `state['x:y']`.
+- `setr sv_stateBagStrictMode true` (server 12739+) lader kun serveren skrive. Stol aldrig på en værdi, en client kunne have skrevet: kontrollér rettigheder i serverens hukommelse.
 
 ## Eksempel
 
@@ -38,7 +38,5 @@ AddStateBagChangeHandler('locked', nil, function(bagName, key, value)
   -- the old value is still in the bag here; the handler cannot refuse the change
 end)
 ```
-
-<small>Tekniske beskrivelser er på engelsk.</small>
 
 <small>Kilder: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/networking/state-bags/). Set den 2026-12-13.</small>

@@ -27,7 +27,7 @@ nav_url: "/sv/gta-v/missions/side-missions.html"
 <div><dt>Plats</dt><dd><span class="vval">Isiah Friedlander's Office, Pacific Bluffs</span></dd></div>
 <div><dt>Låses upp av</dt><dd><span class="vval"><a href="../story/reuniting-the-family.html">Reuniting the Family</a>, <a href="../story/the-bureau-raid.html">The Bureau Raid</a></span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Belöning</dt><dd><span class="vval">$2005~$2300 (optional: can be picked up from Isiah Friedlander's body if he is killed)</span></dd></div>
+<div><dt>Belöning</dt><dd><span class="vval">$2005~$2300 (valfritt: kan plockas från Isiah Friedlanders kropp om han dödas)</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spelskript</dt><dd><span class="vval">Okänt</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wikin listar inga guldmedaljmål.
 
 
 <small>Källor: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

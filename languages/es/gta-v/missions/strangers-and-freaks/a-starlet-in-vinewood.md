@@ -25,7 +25,7 @@ nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Encargada por</dt><dd><span class="vval">Peter Dreyfuss</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Vinewood Hills, Los Santos</span></dd></div>
-<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, all 50 letter scraps found</span></dd></div>
+<div><dt>Desbloqueada por</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, los 50 trozos de carta encontrados</span></dd></div>
 <div><dt>Desbloquea</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Recompensa</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Logro</dt><dd><span class="vval">A Mystery, Solved</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
 
 ## Objetivos de medalla de oro
 
-- **Cut!**: Dreyfuss must die.
+- **Cut!**: Dreyfuss debe morir.
 
 
 <small>Fuentes: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

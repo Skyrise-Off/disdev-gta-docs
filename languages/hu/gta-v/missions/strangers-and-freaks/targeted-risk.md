@@ -35,10 +35,8 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Dare Devil**: 8 s of free fall.
-- **Bullseye**: Land on the Flatbed.
+- **Dare Devil**: 8 másodperc szabadesés.
+- **Bullseye**: Szállj le a Flatbedre.
 
 
 <small>Források: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

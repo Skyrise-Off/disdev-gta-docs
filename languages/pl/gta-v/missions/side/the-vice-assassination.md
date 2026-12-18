@@ -35,9 +35,7 @@ nav_url: "/pl/gta-v/missions/side-missions.html"
 
 ## Cele złotego medalu
 
-- **Clean Escape**: No police attention.
+- **Clean Escape**: Bez zainteresowania policji.
 
 
 <small>Źródła: GTA Wiki ([The Vice Assassination](https://gta.fandom.com/wiki/The_Vice_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

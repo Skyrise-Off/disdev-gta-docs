@@ -4,7 +4,7 @@ parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/bobcat-security.html"
-description: "Security-camera brand logo seen across the state; no vehicles or role documented."
+description: "Logo d'une marque de caméras de sécurité vu partout dans l'État ; aucun véhicule ni rôle documenté."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/fr/gta-vi/groups/factions.html"
 
 # Bobcat Security
 
-Security-camera brand logo seen across the state; no vehicles or role documented.
+Logo d'une marque de caméras de sécurité vu partout dans l'État ; aucun véhicule ni rôle documenté.
 
 <dl class="dd-facts">
-<div><dt>Nature de la source</dt><dd><span class="vval">Private security</span></dd></div>
+<div><dt>Nature de la source</dt><dd><span class="vval">Sécurité privée</span></dd></div>
 <div><dt>Fiabilité</dt><dd><span class="vval">Une seule source</span></dd></div>
-<div><dt>Lieu</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Lieu</dt><dd><span class="vval">tout l'État</span></dd></div>
 </dl>
 
 ## Sources
@@ -27,5 +27,3 @@ Security-camera brand logo seen across the state; no vehicles or role documented
 - <a href="https://gta.wiki/w/Bobcat_Security" target="_blank" rel="noopener">GTA Wiki: Bobcat Security</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

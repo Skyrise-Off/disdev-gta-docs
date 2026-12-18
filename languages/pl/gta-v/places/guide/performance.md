@@ -4,7 +4,7 @@ parent: "Poradnik dla deweloperów"
 grand_parent: "Miejsca"
 nav_order: 6
 permalink: "/pl/gta-v/places/guide/performance.html"
-description: "An interior script should cost nothing when nobody is near an interior, little when someone is, and leave the world as it found it when it stops. This page…"
+description: "Skrypt interiorów nie powinien nic kosztować, gdy nikt nie jest blisko żadnego interioru, powinien kosztować niewiele, gdy ktoś jest, a po zatrzymaniu…"
 lang: "pl"
 generated: true
 ---
@@ -13,22 +13,22 @@ generated: true
 
 # Wydajność i dobre praktyki
 
-An interior script should cost nothing when nobody is near an interior, little when someone is, and leave the world as it found it when it stops. This page lists the rules, each with the code pattern that follows it.
+Skrypt interiorów nie powinien nic kosztować, gdy nikt nie jest blisko żadnego interioru, powinien kosztować niewiele, gdy ktoś jest, a po zatrzymaniu zostawić świat tak, jak go zastał. Ta strona wymienia zasady, każdą z wzorcem kodu, który ją realizuje.
 
-> Numbers below come from DisDev IPL's own design targets and an offline benchmark of its watcher tick, not from a published in-game measurement. The in-game `resmon` figures are still to be taken (**not verified yet**, listed in DisDev IPL design notes). Use `resmon` on your own server to confirm.
+> Liczby poniżej pochodzą z własnych założeń projektowych DisDev IPL i z offline'owego benchmarku taktu jego obserwatora, a nie z opublikowanego pomiaru w grze. Wartości `resmon` z gry nadal trzeba zebrać (**jeszcze niezweryfikowane**, wymienione w notatkach projektowych DisDev IPL). Potwierdź je przez `resmon` na własnym serwerze.
 
-## The rules
+## Zasady
 
-### 1. Zero cost when idle
+### 1. Zerowy koszt w bezczynności
 
-The default state of an interior script is asleep. A loop that wakes every frame to ask "am I near something?" is the usual cause of a costly resource.
+Domyślny stan skryptu interiorów to uśpienie. Pętla budząca się w każdej klatce, by zapytać "czy jestem blisko czegoś?", to typowa przyczyna kosztownego resource'a.
 
-- **No `Wait(0)` unless something is drawn that frame.** Drawing a sign, culling a facade and similar per-frame natives are legitimate; position checks are not.
-- **Sleep long when far.** DisDev IPL sleeps 1500 ms when no interior is within the 9 grid cells (256 m each) around the player, and reads only those cells (`client/watcher.lua`). An offline benchmark of that tick measured about 0.006 ms per tick, i.e. about 0.00 ms in `resmon` (`AUDIT-PERF.md`).
-- **Sleep shorter only while something is loading**: 250 ms near an interior the game has not finished loading, for at most 20 s, then back to idle.
-- **No loop at all when nothing is configured.** A sign thread starts only if a sign text is set; the culling thread exists only for entries that need it.
+- **Żadnego `Wait(0)`, chyba że w tej klatce coś się rysuje.** Rysowanie szyldu, wycinanie fasady i podobne natywki w każdej klatce są uzasadnione; sprawdzanie pozycji nie.
+- **Śpij długo, gdy jesteś daleko.** DisDev IPL śpi 1500 ms, gdy żaden interior nie leży w 9 komórkach siatki (po 256 m) wokół gracza, i czyta tylko te komórki (`client/watcher.lua`). Offline'owy benchmark tego taktu zmierzył ok. 0,006 ms na takt, czyli ok. 0,00 ms w `resmon` (`AUDIT-PERF.md`).
+- **Śpij krócej tylko wtedy, gdy coś się ładuje**: 250 ms przy interiorze, którego gra nie skończyła ładować, przez najwyżej 20 s, a potem z powrotem w bezczynność.
+- **Żadnej pętli, gdy nic nie jest skonfigurowane.** Wątek szyldu startuje tylko wtedy, gdy ustawiono tekst szyldu; wątek wycinania istnieje tylko dla wpisów, które go potrzebują.
 
-### 2. Per-frame work only when inside
+### 2. Praca w każdej klatce tylko w środku
 
 ```lua
 -- check "inside" every 500 ms, work every frame only while inside, sleep otherwise
@@ -42,80 +42,78 @@ while not state.stop do
 end
 ```
 
-Without that check a loop gated only by distance keeps drawing while the player stands in the street within the radius (page 4, recipe 3; `client/apply.lua`, `Apply.whileInside`).
+Bez tego sprawdzenia pętla bramkowana samą odległością dalej rysuje, gdy gracz stoi na ulicy w promieniu (strona 4, przepis 3; `client/apply.lua`, `Apply.whileInside`).
 
-### 3. Apply the difference, refresh once
+### 3. Stosuj różnicę, odświeżaj raz
 
-- Compare the target state with `IsInteriorEntitySetActive` and change only what differs (page 3).
-- One `RefreshInterior(interior)` per batch, and none when nothing changed.
-- Group server writes: one state bag write per tick or per 250 ms at most, however many changes happened (page 4, recipe 2).
-- A call that changes nothing should return immediately and publish nothing (DisDev IPL's API ignores a call that changes nothing; README).
+- Porównuj stan docelowy z `IsInteriorEntitySetActive` i zmieniaj tylko to, co się różni (strona 3).
+- Jedno `RefreshInterior(interior)` na serię i żadnego, gdy nic się nie zmieniło.
+- Grupuj zapisy serwera: jeden zapis state bagu na takt lub co najwyżej na 250 ms, niezależnie od liczby zmian (strona 4, przepis 2).
+- Wywołanie, które nic nie zmienia, powinno wrócić natychmiast i niczego nie publikować (API DisDev IPL ignoruje wywołanie, które nic nie zmienia; README).
 
-### 4. Do not load what the player cannot see
+### 4. Nie ładuj tego, czego gracz nie widzi
 
-- Keep far scenes off by default (North Yankton, the Cayo Perico island: `northyankton = false`, `cayoperico = false` in `config.lua`).
-- Ask for entity sets, tints and timecycles **only when the player is near** (the IPLs themselves are requested early and streamed by the game by distance; sets are applied on approach). This is the design of `client/watcher.lua` and `client/apply.lua`.
-- Skip interiors the build cannot show (page 1). Never ask for a missing pack.
+- Trzymaj odległe sceny wyłączone domyślnie (North Yankton, wyspa Cayo Perico: `northyankton = false`, `cayoperico = false` w `config.lua`).
+- Żądaj entity setów, odcieni i timecycle **tylko wtedy, gdy gracz jest blisko** (same IPL-e są żądane wcześnie i strumieniowane przez grę według odległości; sety stosuje się przy zbliżaniu). Taki jest projekt `client/watcher.lua` i `client/apply.lua`.
+- Pomijaj interiory, których build nie może pokazać (strona 1). Nigdy nie żądaj brakującego pakietu.
 
-### 5. Unload and give things back
+### 5. Wyładowuj i oddawaj
 
-Everything you register must be given back on exit or on resource stop.
+Wszystko, co zarejestrujesz, trzeba oddać przy wyjściu lub zatrzymaniu resource'a.
 
-| You took | Give back with |
+| Co wziąłeś | Czym oddać |
 |---|---|
-| A render target | `ReleaseNamedRendertarget(name)`, only if you registered it, and when its last user stops (page 4) |
-| A scaleform movie | `SetScaleformMovieAsNoLongerNeeded(movie)` |
-| A model you requested | `SetModelAsNoLongerNeeded(hash)` |
-| An object you created | `DeleteObject` / delete in `onResourceStop` |
-| An IPL you removed (an "old state") | `RequestIpl(name)` again when your state is switched off (`client/apply.lua`: `removedIpls`) |
-| An IPL you requested | `RemoveIpl(name)` when it is no longer wanted, and only names you requested |
-| A thread | A `stop` flag the thread reads; set it on exit |
-| A world flag set for a place | The inverse flag (DisDev IPL's island and prologue minimap are enabled only while the player is near and switched off afterwards, `client/specials.lua`) |
+| Render target | `ReleaseNamedRendertarget(name)`, tylko jeśli go zarejestrowałeś i gdy przestanie go używać ostatni użytkownik (strona 4) |
+| Film scaleform | `SetScaleformMovieAsNoLongerNeeded(movie)` |
+| Model, który zażądałeś | `SetModelAsNoLongerNeeded(hash)` |
+| Obiekt, który stworzyłeś | `DeleteObject` / usunięcie w `onResourceStop` |
+| IPL, który usunąłeś ("stary stan") | Ponowne `RequestIpl(name)`, gdy twój stan zostanie wyłączony (`client/apply.lua`: `removedIpls`) |
+| IPL, który zażądałeś | `RemoveIpl(name)`, gdy nie jest już potrzebny, i tylko nazwy, które zażądałeś |
+| Wątek | Flaga `stop`, którą wątek czyta; ustaw ją przy wyjściu |
+| Flaga świata ustawiona dla miejsca | Flaga odwrotna (minimapa wyspy i prologu w DisDev IPL jest włączana tylko wtedy, gdy gracz jest blisko, a potem wyłączana, `client/specials.lua`) |
 
-On resource stop, undo your changes (`onResourceStop`): DisDev IPL stops its signs and gives back what it changed (`Watcher.stop`, `Signage.stopAll`).
+Przy zatrzymaniu resource'a cofnij swoje zmiany (`onResourceStop`): DisDev IPL zatrzymuje swoje szyldy i oddaje to, co zmienił (`Watcher.stop`, `Signage.stopAll`).
 
-> **Not verified yet:** whether the game itself unloads and reloads an interior when the player leaves is not documented in our sources. DisDev IPL assumes it may ("the game may unload it") and re-applies on return. Do the same, and do not cache entity set state across a visit.
+> **Jeszcze niezweryfikowane:** czy sama gra wyładowuje i ładuje interior ponownie, gdy gracz odchodzi, nie jest udokumentowane w naszych źródłach. DisDev IPL zakłada, że może ("the game may unload it"), i stosuje ponownie po powrocie. Rób tak samo i nie buforuj stanu entity setów między wizytami.
 
-### 6. Persistence
+### 6. Trwałość
 
-The **server** owns the chosen state, the **client** only displays it.
+**Serwer** jest właścicielem wybranego stanu, a **klient** tylko go wyświetla.
 
-- Store the choice server side: DisDev IPL uses the resource key-value store, one key per changed interior, bounded in size (`server/persist.lua`: `SetResourceKvp`, `GetResourceKvpString`, `DeleteResourceKvp`, `StartFindKvp`). No SQL needed for a small state; use your database if the state belongs to a player or a property.
-- Validate what you read back: unknown ids and invalid values are ignored, bad keys deleted (`Persist.readAll`).
-- Do **not** save on every change in a burst. Debounce, or save only keys that differ from the default.
-- A client never decides the saved state.
+- Przechowuj wybór po stronie serwera: DisDev IPL używa magazynu klucz-wartość resource'a, jeden klucz na zmieniony interior, o ograniczonym rozmiarze (`server/persist.lua`: `SetResourceKvp`, `GetResourceKvpString`, `DeleteResourceKvp`, `StartFindKvp`). Do małego stanu nie potrzeba SQL; użyj bazy danych, jeśli stan należy do gracza lub nieruchomości.
+- Waliduj to, co odczytujesz z powrotem: nieznane identyfikatory i nieprawidłowe wartości są ignorowane, złe klucze usuwane (`Persist.readAll`).
+- **Nie** zapisuj przy każdej zmianie w serii. Opóźniaj zapis (debounce) albo zapisuj tylko klucze różniące się od domyślnych.
+- Klient nigdy nie decyduje o zapisanym stanie.
 
-### 7. Be a good neighbour
+### 7. Bądź dobrym sąsiadem
 
-- **One IPL loader per server** (page 5).
-- **Do not touch IPLs you did not request.** Track your own set.
-- **No game files in your resource.** DisDev IPL ships no Rockstar file: IPLs, interiors and entity sets are loaded by name from the player's own game.
-- **Do not make tests part of the shipped client**; keep the debug tool off by default and costless when off (DisDev IPL: no thread runs when `disdev_ipl_debug` is off).
-- **Document each name you use** (IPL, set, archetype) with the build it needs, so the next developer does not guess.
+- **Jeden loader IPL na serwer** (strona 5).
+- **Nie dotykaj IPL-i, których nie zażądałeś.** Śledź własny zbiór.
+- **Żadnych plików gry w twoim resource'ie.** DisDev IPL nie dostarcza żadnego pliku Rockstar: IPL-e, interiory i entity sety są ładowane po nazwie z własnej gry gracza.
+- **Nie rób z testów części dostarczanego klienta**; trzymaj narzędzie debugowania domyślnie wyłączone i bezkosztowe, gdy jest wyłączone (DisDev IPL: żaden wątek nie działa, gdy `disdev_ipl_debug` jest wyłączone).
+- **Opisz każdą używaną nazwę** (IPL, set, archetyp) razem z buildem, którego wymaga, żeby następny deweloper nie zgadywał.
 
-## Measuring
+## Pomiary
 
-- `resmon true` in the F8 console opens the resource monitor (usage `resmon <true|false>`, [docs.fivem.net/docs/client-manual/console-commands/](https://docs.fivem.net/docs/client-manual/console-commands/); it needs the client in developer mode). Look at the CPU column of your resource standing in the street, at the door, and inside.
-- Test a burst (40 style changes in a row) to see what the changes cost, not just the steady state. This is the plan DisDev IPL's performance audit prescribes.
+- `resmon true` w konsoli F8 otwiera monitor resource'ów (użycie `resmon <true|false>`, [docs.fivem.net/docs/client-manual/console-commands/](https://docs.fivem.net/docs/client-manual/console-commands/); wymaga klienta w trybie developerskim). Patrz na kolumnę CPU twojego resource'a, gdy stoisz na ulicy, przy drzwiach i w środku.
+- Przetestuj serię (40 zmian stylu pod rząd), żeby zobaczyć koszt zmian, a nie tylko stan ustalony. Taki plan przewiduje audyt wydajności DisDev IPL.
 
-> **Not verified yet:** the audit plan also uses the `profiler` command for a function-level view. That command is not in our local FiveM docs, so it is not described here; check the official docs before adding it.
+> **Jeszcze niezweryfikowane:** plan audytu używa też komendy `profiler` do widoku na poziomie funkcji. Tej komendy nie ma w naszej lokalnej dokumentacji FiveM, więc nie jest tu opisana; sprawdź oficjalną dokumentację, zanim ją dodasz.
 
-## Common mistakes
+## Częste błędy
 
-- **`Wait(0)` to detect position.** Poll slowly and gate per-frame work.
-- **Checking every interior of the catalogue each tick** instead of the cells around the player.
-- **A refresh per set** instead of per batch.
-- **Reloading the full state every time the player moves.** Apply the difference.
-- **Leaking a render target, a movie, a model or a thread** when the player leaves or the resource stops.
-- **Removing IPLs you did not request** to "clean up".
-- **Writing the saved state from the client** or saving on every keystroke.
-- **Persisting runtime-only values** (handles, thread ids). Persist names and choices only.
+- **`Wait(0)` do wykrywania pozycji.** Odpytuj wolno i bramkuj pracę w każdej klatce.
+- **Sprawdzanie każdego interioru katalogu w każdym takcie** zamiast komórek wokół gracza.
+- **Odświeżanie na każdy set** zamiast na serię.
+- **Przeładowywanie pełnego stanu za każdym razem, gdy gracz się rusza.** Stosuj różnicę.
+- **Wyciek render targetu, filmu, modelu lub wątku**, gdy gracz odchodzi lub resource się zatrzymuje.
+- **Usuwanie IPL-i, których nie zażądałeś**, żeby "posprzątać".
+- **Zapisywanie zapisanego stanu z klienta** lub zapis przy każdym naciśnięciu klawisza.
+- **Trwałe zapisywanie wartości tylko z czasu działania** (uchwyty, identyfikatory wątków). Zapisuj tylko nazwy i wybory.
 
-## Sources
+## Źródła
 
-- DisDev IPL source: `client/watcher.lua`, `client/apply.lua`, `client/signage.lua`, `client/specials.lua`, `server/state.lua`, `server/persist.lua`, `config.lua`
-- DisDev IPL design notes, DisDev IPL design notes (§7.3)
+- Źródło DisDev IPL: `client/watcher.lua`, `client/apply.lua`, `client/signage.lua`, `client/specials.lua`, `server/state.lua`, `server/persist.lua`, `config.lua`
+- Notatki projektowe DisDev IPL (§7.3)
 - [`SetResourceKvp`](https://docs.fivem.net/natives/?_0x21C7A35B), `GetResourceKvpString.md`
 - [`ReleaseNamedRendertarget`](https://docs.fivem.net/natives/?_0xE9F6FFE837354DD4), [`SetScaleformMovieAsNoLongerNeeded`](https://docs.fivem.net/natives/?_0x1D132D614DD86811)
-
-<small>Opisy techniczne są po angielsku.</small>

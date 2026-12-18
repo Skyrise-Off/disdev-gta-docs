@@ -4,7 +4,7 @@ parent: "Handleidingen"
 grand_parent: "FiveM"
 nav_order: 7
 permalink: "/nl/fivem/tutorials/maps.html"
-description: "Maps change the world: new buildings, props, roads, or MLOs (custom interiors you can walk into). Like vehicles, they are resources with a stream folder."
+description: "Kaarten veranderen de wereld: nieuwe gebouwen, props, wegen of MLO's (eigen interieurs waar je naar binnen kunt lopen). Net als voertuigen zijn het…"
 lang: "nl"
 generated: true
 ---
@@ -13,23 +13,23 @@ generated: true
 
 # Kaarten en MLO's toevoegen
 
-Maps change the world: new buildings, props, roads, or **MLOs** (custom interiors you can walk into). Like vehicles, they are resources with a `stream` folder.
+Kaarten veranderen de wereld: nieuwe gebouwen, props, wegen of **MLO's** (eigen interieurs waar je naar binnen kunt lopen). Net als voertuigen zijn het resources met een map `stream`.
 
-## The files
+## De bestanden
 
-| File | Role |
+| Bestand | Rol |
 |---|---|
-| `.ymap` | Placement: which objects go where, entities, LOD distances, timecycle zones |
-| `.ytyp` | Archetypes: definitions of the objects, and of the interior (rooms, portals) for an MLO |
-| `.ydr` / `.ydd` / `.yft` | Models |
-| `.ytd` | Textures |
-| `.ybn` | Collisions (without them you fall through the floor) |
-| `.ymf` (optional) | Manifest of map dependencies, usually `_manifest.ymf` |
+| `.ymap` | Plaatsing: welke objecten waar komen, entiteiten, LOD-afstanden, timecyclezones |
+| `.ytyp` | Archetypes: definities van de objecten en, bij een MLO, van het interieur (kamers, portalen) |
+| `.ydr` / `.ydd` / `.yft` | Modellen |
+| `.ytd` | Texturen |
+| `.ybn` | Collisions (zonder die val je door de vloer) |
+| `.ymf` (optioneel) | Manifest van kaartafhankelijkheden, meestal `_manifest.ymf` |
 
 {: .note }
-**Opmerking:** FiveM also reads `.ymap` and `.ytyp` files saved as raw XML, as long as the file is named `name.ymap` (no `.xml` at the end). The game's parser reads them, so behaviour can differ slightly from CodeWalker.
+**Opmerking:** FiveM leest ook `.ymap`- en `.ytyp`-bestanden die als ruwe XML zijn opgeslagen, zolang het bestand `name.ymap` heet (geen `.xml` aan het eind). De parser van de game leest ze, dus het gedrag kan iets afwijken van CodeWalker.
 
-## 1. Build the resource
+## 1. De resource bouwen
 
 ```text
 resources/[maps]/mymap/
@@ -49,50 +49,48 @@ game 'gta5'
 this_is_a_map 'yes'
 ```
 
-Most maps need nothing more: `.ytyp` files in `stream/` are loaded automatically. Some packs ask for an explicit line such as `data_file 'DLC_ITYP_REQUEST' 'stream/mymap.ytyp'`: follow the author's manifest.
+De meeste kaarten hebben niets meer nodig: `.ytyp`-bestanden in `stream/` worden automatisch geladen. Sommige packs vragen om een expliciete regel zoals `data_file 'DLC_ITYP_REQUEST' 'stream/mymap.ytyp'`: volg het manifest van de auteur.
 
-## 2. Start it
+## 2. Hem starten
 
 ```cfg
 ensure bob74_ipl     # if you use it (see below)
 ensure mymap
 ```
 
-Map resources only need to start; players must reconnect to see changes made while they were on the server.
+Kaartresources hoeven alleen te starten; spelers moeten opnieuw verbinden om wijzigingen te zien die zijn gemaakt terwijl ze op de server waren.
 
-## 3. IPLs and interiors of the game
+## 3. IPL's en interieurs van de game
 
-Many interiors of GTA V (apartments, offices, bunkers, nightclubs, North Yankton…) are not loaded by default. They are **IPLs**, loaded with `RequestIpl` (list and loader code in our [IPL pages](../../gta-v/places/ipls/index.md)).
+Veel interieurs van GTA V (appartementen, kantoren, bunkers, nachtclubs, North Yankton…) worden standaard niet geladen. Het zijn **IPL's**, geladen met `RequestIpl` (lijst en loadercode in onze [IPL-pagina's](../../gta-v/places/ipls/index.md)).
 
-[bob74_ipl](https://github.com/Bob74/bob74_ipl) (MIT) loads the missing parts of the map and lets you style many story-mode and Online interiors from your own resources:
+[bob74_ipl](https://github.com/Bob74/bob74_ipl) (MIT) laadt de ontbrekende delen van de kaart en laat je veel interieurs van de verhaalmodus en van Online vanuit je eigen resources stileren:
 
-1. Download the latest release and copy the `bob74_ipl` folder into `resources/`.
-2. Add `ensure bob74_ipl` to `server.cfg`, before the maps that change the same places.
+1. Download de nieuwste release en kopieer de map `bob74_ipl` naar `resources/`.
+2. Voeg `ensure bob74_ipl` toe aan `server.cfg`, vóór de kaarten die dezelfde plekken veranderen.
 
 {: .warning }
-**Let op:** A custom MLO placed where a game interior or an IPL already stands gives holes, flickering or doubled walls. Read the MLO's README: it often says which IPL to disable (with `RemoveIpl`) or which bob74_ipl option to turn off.
+**Let op:** Een eigen MLO die is geplaatst waar al een gameinterieur of een IPL staat, geeft gaten, geflikker of dubbele muren. Lees de README van de MLO: die zegt vaak welke IPL je moet uitschakelen (met `RemoveIpl`) of welke optie van bob74_ipl je moet uitzetten.
 
-## 4. Check in game
+## 4. In de game controleren
 
-1. Go to the place (`/tp x y z` with your admin tools, or a waypoint).
-2. Walk in: walls should be solid and lights and sounds coherent.
-3. Watch F8 for streaming warnings.
+1. Ga naar de plek (`/tp x y z` met je admintools, of een waypoint).
+2. Loop naar binnen: muren moeten solide zijn en lichten en geluiden samenhangend.
+3. Houd F8 in de gaten voor streamingwaarschuwingen.
 
-## Troubleshooting
+## Problemen oplossen
 
-| Problem | Fix |
+| Probleem | Oplossing |
 |---|---|
-| Map not visible | Resource not started, files outside `stream/`, or `this_is_a_map` missing for a map that needs it. |
-| You fall through the floor | Collision `.ybn` missing or not loaded; download the full pack. |
-| Flickering or doubled buildings | Two maps edit the same place, or the original building is still there: remove one, or the conflicting IPL. |
-| Interior dark or empty | The game interior needs its IPL or entity sets: load them with bob74_ipl or `RequestIpl`. |
-| Textures blurry or missing near the map | Oversized textures: see [Streaming and asset limits](streaming.md). |
-| Map of a recent update is missing | The [game build](../basics/sv-enforcegamebuild.md) is too low. |
+| Kaart niet zichtbaar | Resource niet gestart, bestanden buiten `stream/`, of `this_is_a_map` ontbreekt bij een kaart die het nodig heeft. |
+| Je valt door de vloer | Collision `.ybn` ontbreekt of is niet geladen; download het volledige pack. |
+| Geflikker of dubbele gebouwen | Twee kaarten bewerken dezelfde plek, of het oorspronkelijke gebouw staat er nog: verwijder er één, of de conflicterende IPL. |
+| Interieur donker of leeg | Het gameinterieur heeft zijn IPL of entity sets nodig: laad ze met bob74_ipl of `RequestIpl`. |
+| Texturen wazig of ontbrekend bij de kaart | Te grote texturen: zie [Streaming en assetlimieten](streaming.md). |
+| Kaart van een recente update ontbreekt | De [gamebuild](../basics/sv-enforcegamebuild.md) is te laag. |
 
-## Next steps
+## Volgende stappen
 
-- [Asset tools](asset-tools.md) to edit or create maps (CodeWalker, Blender with Sollumz).
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
+- [Assettools](asset-tools.md) om kaarten te bewerken of te maken (CodeWalker, Blender met Sollumz).
 
 <small>Bronnen: [Cfx: resource manifest (this_is_a_map)](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: raw .ymap and .ytyp files](https://docs.fivem.net/docs/cookbook/2021/04/09/fyi-fivem-and-redm-support-raw-ymap-ytyp-files/), [Cfx: assets manual (placing assets, map mods)](https://docs.fivem.net/docs/assets-manual/), [bob74_ipl](https://github.com/Bob74/bob74_ipl). Geraadpleegd op 2026-12-13.</small>

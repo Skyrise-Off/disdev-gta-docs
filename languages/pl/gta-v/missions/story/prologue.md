@@ -39,8 +39,6 @@ Wiki nie podaje celów złotego medalu.
 
 ## Odblokowana zawartość
 
-- Access to GTA Online
+- Dostęp do GTA Online
 
 <small>Źródła: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

@@ -4,7 +4,7 @@ parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/dodos-rising.html"
-description: "Animal-rights activist group (a parody) south of Vice City International Airport with its own mission chain. Seen in: Sisters of the Sea, Bring Out the…"
+description: "Gruppo di attivisti per i diritti degli animali (una parodia) a sud del Vice City International Airport, con una propria catena di missioni. Visti in:…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"
@@ -14,12 +14,12 @@ nav_url: "/it/gta-vi/groups/gangs.html"
 
 # Dodos Rising
 
-Animal-rights activist group (a parody) south of Vice City International Airport with its own mission chain. Seen in: Sisters of the Sea, Bring Out the Chimp, Twin Flames, Dodo, Rise!.
+Gruppo di attivisti per i diritti degli animali (una parodia) a sud del Vice City International Airport, con una propria catena di missioni. Visti in: Sisters of the Sea, Bring Out the Chimp, Twin Flames, Dodo, Rise!.
 
 <dl class="dd-facts">
-<div><dt>Tipo di fonte</dt><dd><span class="vval">Activist group</span></dd></div>
+<div><dt>Tipo di fonte</dt><dd><span class="vval">Gruppo di attivisti</span></dd></div>
 <div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div>
-<div><dt>Luogo</dt><dd><span class="vval">south of Vice City International Airport</span></dd></div>
+<div><dt>Luogo</dt><dd><span class="vval">a sud del Vice City International Airport</span></dd></div>
 </dl>
 
 ## Fonti
@@ -27,5 +27,3 @@ Animal-rights activist group (a parody) south of Vice City International Airport
 - <a href="https://gta.wiki/w/Dodos_Rising" target="_blank" rel="noopener">GTA Wiki: Dodos Rising</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

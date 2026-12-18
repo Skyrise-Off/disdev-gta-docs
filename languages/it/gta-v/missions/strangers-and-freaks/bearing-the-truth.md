@@ -25,9 +25,9 @@ nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Affidata da</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Vinewood</span></dd></div>
-<div><dt>Sbloccata da</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a>, $10,000 given to the Epsilon Program</span></dd></div>
+<div><dt>Sbloccata da</dt><dd><span class="vval"><a href="../strangers-and-freaks/chasing-the-truth.html">Chasing the Truth</a>, $10,000 donati al Programma Epsilon</span></dd></div>
 <div><dt>Sblocca</dt><dd><span class="vval"><a href="../strangers-and-freaks/delivering-the-truth.html">Delivering the Truth</a></span></dd></div>
-<div><dt>Ricompensa</dt><dd><span class="vval">New contact for Michael: Cris Formage</span></dd></div>
+<div><dt>Ricompensa</dt><dd><span class="vval">Nuovo contatto per Michael: Cris Formage</span></dd></div>
 <div><dt>Obiettivo</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Script di gioco</dt><dd><span class="vval">script di questo personaggio: <code>epsilon1</code>, <code>epsilon2</code>, <code>epsilon3</code>, <code>epsilon4</code>, <code>epsilon5</code>, <code>epsilon6</code>, <code>epsilon7</code>, <code>epsilon8</code>, <code>epsilontract</code>, <code>launcher_epsilon</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Il wiki non elenca obiettivi della medaglia d’oro.
 
 
 <small>Fonti: GTA Wiki ([Bearing the Truth](https://gta.fandom.com/wiki/Bearing_the_Truth)). Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

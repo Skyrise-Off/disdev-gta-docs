@@ -21,7 +21,7 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spil</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Del</dt><dd><span class="vval">Blaine County, Part I</span></dd></div>
+<div><dt>Del</dt><dd><span class="vval">Blaine County, del I</span></dd></div>
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Sandy Shores Airfield, McKenzie Field Hangar</span></dd></div>
@@ -35,13 +35,11 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 ## Guldmedaljemål
 
-- **Headshots**: 5 headshot kills.
-- **Time**: Under 12:30 in total.
-- **Nervous Twitch**: Beat Ron in the race.
-- **6 Bridges, 1 Plane**: Pass under 6 bridges on the flight path.
-- **Death on a Wing**: Every biker shot from the plane wing.
+- **Headshots**: 5 drab med hovedskud.
+- **Time**: Under 12:30 i alt.
+- **Nervous Twitch**: Slå Ron i løbet.
+- **6 Bridges, 1 Plane**: Flyv under 6 broer på flyveruten.
+- **Death on a Wing**: Alle rockere skudt fra flyets vinge.
 
 
 <small>Kilder: GTA Wiki ([Nervous Ron](https://gta.fandom.com/wiki/Nervous_Ron)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

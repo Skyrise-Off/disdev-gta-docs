@@ -35,11 +35,9 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Downed**: First immigrant stopped in under 30 s.
-- **Double Downed**: Second immigrant group stopped in under 55 s.
-- **Shock and Awe**: Every immigrant stopped with the stun gun.
+- **Downed**: İlk göçmen 30 sn'den kısa sürede durduruldu.
+- **Double Downed**: İkinci göçmen grubu 55 sn'den kısa sürede durduruldu.
+- **Shock and Awe**: Her göçmen şok tabancasıyla durduruldu.
 
 
 <small>Kaynaklar: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

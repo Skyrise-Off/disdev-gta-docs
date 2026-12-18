@@ -1,21 +1,21 @@
 ---
-title: "Bail Office and bounties"
+title: "Bureau de caution et primes"
 parent: "Métiers de GTA Online"
 grand_parent: "Métiers"
 nav_order: 6
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/bail-enforcement.html"
-description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
+description: "Bottom Dollar Bounties : acheter un Bail Office, reprendre l'activité de Maude Eccles et travailler avec sa fille Jenette. Deux agents de recouvrement de…"
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bail Office and bounties
+# Bureau de caution et primes
 
-Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.
+Bottom Dollar Bounties : acheter un Bail Office, reprendre l'activité de Maude Eccles et travailler avec sa fille Jenette. Deux agents de recouvrement de caution peuvent être recrutés. Les cibles ramenées vivantes attendent dans la cellule du bureau.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -30,12 +30,10 @@ Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccle
 
 ## Pages liées
 
-- <a href="bounty-hunter.html">Bounty hunter</a> (Idée de roleplay)
+- <a href="bounty-hunter.html">Chasseur de primes</a> (Idée de roleplay)
 
 ## Sources
 
 - <a href="https://gta.fandom.com/wiki/Bail_Offices" target="_blank" rel="noopener">GTA Wiki: Bail Offices</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

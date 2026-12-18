@@ -7,7 +7,7 @@ nav_exclude: true
 description: "An intelligence agency. Its headquarters is in Pillbox Hill, Downtown Los Santos, and it keeps a satellite relay station in the Grand Senora Desert. Lester…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

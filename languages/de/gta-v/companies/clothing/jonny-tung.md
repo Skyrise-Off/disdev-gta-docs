@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/companies/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Jonny_Tung_GTAV_Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Fashion (shoes) retailer</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Mode (Schuhe), Händler</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">Jimmy Choo</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 ## Produkte
 
-- Shoes
+- Schuhe
 
 
 <small>Quellen: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

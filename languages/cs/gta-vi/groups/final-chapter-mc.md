@@ -4,7 +4,7 @@ parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/final-chapter-mc.html"
-description: "Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the…"
+description: "Motorkářský klub psanců z Ambrosie, založený 1982, s veřejnými charitativními akcemi a soukromou výrobou pervitinu, vydíráním a organizovaným zločinem.…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/cs/gta-vi/groups/gangs.html"
 
 # Final Chapter MC
 
-Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the local police. Rivals: Donnie Carter, Billy's Thrillbillies. Allies: Ambrosia Police Department. Seen in: Clear Skies, Hometown Heroes, Strangers & Freaks.
+Motorkářský klub psanců z Ambrosie, založený 1982, s veřejnými charitativními akcemi a soukromou výrobou pervitinu, vydíráním a organizovaným zločinem. Spojený s místní policií. Rivalové: Donnie Carter, Billy's Thrillbillies. Spojenci: Ambrosia Police Department. Vyskytuje se v: Clear Skies, Hometown Heroes, Strangers & Freaks.
 
 <dl class="dd-facts">
-<div><dt>Druh zdroje</dt><dd><span class="vval">Motorcycle club</span></dd></div>
+<div><dt>Druh zdroje</dt><dd><span class="vval">Motorkářský klub</span></dd></div>
 <div><dt>Spolehlivost</dt><dd><span class="vval">Potvrzeno více zdroji</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Ambrosia, Kelly County, Lummox County</span></dd></div>
 </dl>
@@ -28,5 +28,3 @@ Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (Ambrosia, 4 operations)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

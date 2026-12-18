@@ -39,7 +39,7 @@ permalink: "/ro/gta-v/groups/jobs/roleplay.html"
 description: "Aceste joburi sunt idei de roleplay, nu ceva ce arată jocul: doar numele și gradele provin din codul public al framework-urilor."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -4,7 +4,7 @@ parent: "Poradniki"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/pl/fivem/tutorials/install-windows.html"
-description: "Run a FiveM server (FXServer) on a Windows PC or a Windows server, with the txAdmin web panel that comes inside it. About 15 minutes."
+description: "Uruchom serwer FiveM (FXServer) na komputerze z Windows lub na serwerze Windows, z panelem webowym txAdmin, który jest w zestawie. Około 15 minut."
 lang: "pl"
 generated: true
 ---
@@ -13,30 +13,30 @@ generated: true
 
 # Instalacja serwera na Windows
 
-Run a FiveM server (FXServer) on a Windows PC or a Windows server, with the txAdmin web panel that comes inside it. About 15 minutes.
+Uruchom serwer FiveM (FXServer) na komputerze z Windows lub na serwerze Windows, z panelem webowym txAdmin, który jest w zestawie. Około 15 minut.
 
-## What you need
+## Czego potrzebujesz
 
-- Windows 10 or 11 (64-bit), or Windows Server.
-- A free Cfx account and a **license key** from the [Cfx Portal](https://portal.cfx.re/) (*Server Registration Keys*).
-- [7-Zip](https://www.7-zip.org/) or another tool that opens `.7z` files.
-- For a server open to others: a fixed public IP or a router you can configure (port forwarding).
+- Windows 10 lub 11 (64-bit) albo Windows Server.
+- Darmowe konto Cfx i **klucz licencyjny** z [Cfx Portal](https://portal.cfx.re/) (*Server Registration Keys*).
+- [7-Zip](https://www.7-zip.org/) lub inne narzędzie otwierające pliki `.7z`.
+- Dla serwera otwartego dla innych: stały publiczny adres IP albo router, który możesz skonfigurować (przekierowanie portów).
 
 {: .warning }
-**Uwaga:** Your license key works like a password. Never post it in a screenshot, a Discord channel or a public Git repository. If it leaks, regenerate it on the Cfx Portal.
+**Uwaga:** Twój klucz licencyjny działa jak hasło. Nigdy nie publikuj go na zrzucie ekranu, kanale Discord ani w publicznym repozytorium Git. Jeśli wycieknie, wygeneruj go ponownie w Cfx Portal.
 
-## 1. Download the server files (artifacts)
+## 1. Pobierz pliki serwera (artifacts)
 
-1. Open the [Windows artifacts page](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) (also linked from the Cfx *Server Download* page).
-2. Pick **Latest Recommended**. *Latest Optional* is newer but less tested: keep it for a test server.
-3. Download `server.7z`.
+1. Otwórz [stronę artifacts dla Windows](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) (link jest też na stronie Cfx *Server Download*).
+2. Wybierz **Latest Recommended**. *Latest Optional* jest nowszy, ale mniej testowany: zostaw go na serwer testowy.
+3. Pobierz `server.7z`.
 
 {: .note }
-**Informacja:** For a FiveM for GTAV Enhanced server, the archive is named `cfx-server_win_x64`, the program is `cfx-server.exe`, and the [Microsoft Visual C++ 2017 Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) must be installed first.
+**Informacja:** Dla serwera FiveM for GTAV Enhanced archiwum nazywa się `cfx-server_win_x64`, program to `cfx-server.exe`, a wcześniej trzeba zainstalować [Microsoft Visual C++ 2017 Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
-## 2. Lay out the folders
+## 2. Przygotuj foldery
 
-Keep the program and your server data apart, so an update never touches your files:
+Trzymaj program i dane serwera osobno, żeby aktualizacja nigdy nie dotykała twoich plików:
 
 ```text
 C:\FXServer\
@@ -44,59 +44,57 @@ C:\FXServer\
 ├── txData\         ← created by txAdmin: profiles, server data, resources, server.cfg
 ```
 
-1. Create `C:\FXServer\server`.
-2. Extract the content of `server.7z` into it. `FXServer.exe` must be directly inside `server\`.
+1. Utwórz `C:\FXServer\server`.
+2. Wypakuj do niego zawartość `server.7z`. `FXServer.exe` musi leżeć bezpośrednio w `server\`.
 
 {: .tip }
-**Wskazówka:** Avoid paths with spaces or accents, and do not put the server in `Program Files`, OneDrive or the Desktop: permissions and file sync cause odd errors.
+**Wskazówka:** Unikaj ścieżek ze spacjami lub polskimi znakami i nie umieszczaj serwera w `Program Files`, OneDrive ani na Pulpicie: uprawnienia i synchronizacja plików powodują dziwne błędy.
 
-## 3. First start with txAdmin
+## 3. Pierwsze uruchomienie z txAdmin
 
-1. Double-click `FXServer.exe`. A console opens and shows a txAdmin address (port **40120**) and a 4-digit PIN.
-2. The browser opens txAdmin. Check the PIN and click **Link Account**, then log in with your Cfx account and allow access.
-3. Choose a password for the txAdmin admin account.
-4. Give your server a name.
-5. Choose a deployment: **Popular Recipes** → *CFX Default FiveM* for an empty server, or a framework recipe (ESX Legacy, QBCore, Qbox: see [Install a framework](framework.md)). Framework recipes need a database: do [Set up the database](database.md) first.
-6. Keep the suggested data folder, go to the **Recipe Deployer**, click **Next**.
-7. Paste your license key and click **Run Recipe**.
-8. Check the generated `server.cfg`, then **Save & Run Server**.
+1. Kliknij dwukrotnie `FXServer.exe`. Otworzy się konsola z adresem txAdmin (port **40120**) i 4-cyfrowym PIN-em.
+2. Przeglądarka otworzy txAdmin. Sprawdź PIN i kliknij **Link Account**, potem zaloguj się kontem Cfx i zezwól na dostęp.
+3. Wybierz hasło dla konta administratora txAdmin.
+4. Nadaj serwerowi nazwę.
+5. Wybierz wdrożenie: **Popular Recipes** → *CFX Default FiveM* dla pustego serwera albo recepta frameworka (ESX Legacy, QBCore, Qbox: zob. [Instalacja frameworka](framework.md)). Recepty frameworków wymagają bazy danych: najpierw wykonaj [Konfigurację bazy danych](database.md).
+6. Zostaw proponowany folder danych, przejdź do **Recipe Deployer**, kliknij **Next**.
+7. Wklej klucz licencyjny i kliknij **Run Recipe**.
+8. Sprawdź wygenerowany `server.cfg`, potem **Save & Run Server**.
 
-Next time, start the server again with `FXServer.exe` (or the `.bat` some guides create) and manage it from `http://localhost:40120`.
+Następnym razem uruchom serwer ponownie przez `FXServer.exe` (lub plik `.bat`, który tworzą niektóre poradniki) i zarządzaj nim pod adresem `http://localhost:40120`.
 
-## 4. Open the ports
+## 4. Otwórz porty
 
-FiveM uses **30120** in **TCP and UDP**. In an administrator PowerShell:
+FiveM używa portu **30120** w **TCP i UDP**. W PowerShell uruchomionym jako administrator:
 
 ```powershell
 New-NetFirewallRule -DisplayName "FiveM TCP 30120" -Direction Inbound -Protocol TCP -LocalPort 30120 -Action Allow
 New-NetFirewallRule -DisplayName "FiveM UDP 30120" -Direction Inbound -Protocol UDP -LocalPort 30120 -Action Allow
 ```
 
-At home, also forward 30120 TCP and UDP from your router to this PC.
+W domu przekieruj też 30120 TCP i UDP z routera na ten komputer.
 
 {: .warning }
-**Uwaga:** Do not open port 40120 (txAdmin) to the internet unless you need remote access; if you do, use a long unique password.
+**Uwaga:** Nie otwieraj portu 40120 (txAdmin) na internet, chyba że potrzebujesz zdalnego dostępu; jeśli to robisz, użyj długiego, unikalnego hasła.
 
-## 5. Connect
+## 5. Połącz się
 
-1. Start FiveM, press **F8** and type `connect localhost:30120` (or your public IP from another network).
-2. The server also appears in the server list once it is public and its license key is valid.
+1. Uruchom FiveM, naciśnij **F8** i wpisz `connect localhost:30120` (lub swój publiczny IP z innej sieci).
+2. Serwer pojawi się też na liście serwerów, gdy będzie publiczny, a jego klucz licencyjny prawidłowy.
 
-## Troubleshooting
+## Rozwiązywanie problemów
 
-| Problem | Fix |
+| Problem | Rozwiązanie |
 |---|---|
-| "No license key was specified" | Add `sv_licenseKey "..."` to `server.cfg` (txAdmin does it from the recipe), and check the server starts with `+exec server.cfg` when you run it without txAdmin. |
-| No resources found, "Failed to start resource" | The server did not start from the folder that holds `resources/`: start it from txAdmin, or `cd` to the server data folder first. |
-| Friends cannot connect, you can | Firewall rules or router forwarding are missing for 30120 TCP **and** UDP. |
-| Very slow start on Windows | See the Cfx server issues FAQ (antivirus scanning the server folder is a frequent cause: add an exclusion). |
-| Players see an "end of support" or "end of life" warning | Your artifacts are outdated: [update the server](update.md). |
+| "No license key was specified" | Dodaj `sv_licenseKey "..."` do `server.cfg` (txAdmin robi to z recepty) i sprawdź, czy serwer startuje z `+exec server.cfg`, gdy uruchamiasz go bez txAdmin. |
+| Nie znaleziono resource'ów, "Failed to start resource" | Serwer nie wystartował z folderu zawierającego `resources/`: uruchom go z txAdmin albo najpierw przejdź (`cd`) do folderu danych serwera. |
+| Znajomi nie mogą się połączyć, ty możesz | Brakuje reguł zapory lub przekierowania na routerze dla 30120 TCP **i** UDP. |
+| Bardzo wolny start na Windows | Zobacz FAQ problemów serwera Cfx (częsta przyczyna to antywirus skanujący folder serwera: dodaj wyjątek). |
+| Gracze widzą ostrzeżenie "end of support" lub "end of life" | Twoje artifacts są nieaktualne: [zaktualizuj serwer](update.md). |
 
-## Next steps
+## Następne kroki
 
-- [Set up the database](database.md), then [install a framework](framework.md).
-- Read [Basic security](security.md) before you open the server to players.
-
-<small>Opisy techniczne są po angielsku.</small>
+- [Skonfiguruj bazę danych](database.md), potem [zainstaluj framework](framework.md).
+- Przeczytaj [Podstawy bezpieczeństwa](security.md), zanim otworzysz serwer dla graczy.
 
 <small>Źródła: [Cfx: setting up a server](https://docs.fivem.net/docs/server-manual/setting-up-a-server/), [Cfx: setting up a server using txAdmin](https://docs.fivem.net/docs/server-manual/setting-up-a-server-txadmin/), [Cfx: vanilla server](https://docs.fivem.net/docs/server-manual/setting-up-a-server-vanilla/), [Cfx: txAdmin](https://docs.fivem.net/docs/resources/txAdmin/), [Cfx: server commands](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx Portal](https://portal.cfx.re/). Sprawdzono 2026-12-13.</small>

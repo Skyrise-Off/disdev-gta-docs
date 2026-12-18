@@ -19,12 +19,12 @@ nav_url: "/sv/gta-v/companies/fast-food.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:BurgerShot-HDLogo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Fast-food burger restaurant</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Hamburgerrestaurang med snabbmat</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>LCN: BGR</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>BurgerShot-HDLogo.svg</code></span></dd></div>
 </dl>
 
@@ -40,5 +40,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Burger Shot (HD Universe)](https://gta.fandom.com/wiki/Burger_Shot_%28HD_Universe%29)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

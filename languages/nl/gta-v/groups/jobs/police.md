@@ -1,21 +1,21 @@
 ---
-title: "Police officer"
+title: "Politieagent"
 parent: "Openbare diensten"
 grand_parent: "Roleplay-banen"
 nav_order: 12
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/police.html"
-description: "The city police of a roleplay server: patrol, traffic stops, investigations and arrests."
+description: "De stadspolitie van een roleplayserver: patrouille, verkeerscontroles, onderzoeken en arrestaties."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police officer
+# Politieagent
 
-The city police of a roleplay server: patrol, traffic stops, investigations and arrests.
+De stadspolitie van een roleplayserver: patrouille, verkeerscontroles, onderzoeken en arrestaties.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-idee</span></dd></div>
@@ -58,14 +58,12 @@ Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banenn
 
 ## Ideeën voor activiteiten
 
-- Patrol shifts with a partner
-- Traffic stops and fines
-- Crime scenes and evidence
+- Patrouilleshifts met een partner
+- Verkeerscontroles en boetes
+- Plaatsen delict en bewijsmateriaal
 
 ## Bronnen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs en activiteiten die de game toont; frameworks = standaardjobs en -gangs uit de openbare code (commit en datum vermeld); ideas = roleplay-jobideeën van DisDev, geen feiten uit de game.
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

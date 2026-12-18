@@ -21,7 +21,7 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Oyun</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Bölüm</dt><dd><span class="vval">Blaine County, Part II</span></dd></div>
+<div><dt>Bölüm</dt><dd><span class="vval">Blaine County, Bölüm II</span></dd></div>
 <div><dt>Görevi veren</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Trevor's Trailer, Sandy Shores, Great Ocean Highway, North Chumash, Sandy Shores Airfield, Sandy Shores, Raton Canyon, Blaine County</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 ## Altın madalya hedefleri
 
-- **Time**: Under 9:00 in total.
-- **Accuracy**: Shooting accuracy: 70% or better.
-- **Headshots**: 3 headshot kills.
-- **Thin the Herd**: No animal killed.
+- **Time**: Toplamda 9:00'un altında.
+- **Accuracy**: Atış isabeti: %70 veya üstü.
+- **Headshots**: 3 kafadan vurma.
+- **Thin the Herd**: Hiçbir hayvan öldürülmedi.
 
 
 <small>Kaynaklar: GTA Wiki ([Predator (mission)](https://gta.fandom.com/wiki/Predator_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

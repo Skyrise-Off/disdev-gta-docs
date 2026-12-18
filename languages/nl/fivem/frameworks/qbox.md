@@ -4,7 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/nl/fivem/frameworks/qbox.html"
-description: "A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts…"
+description: "Een fork van QBCore door voormalige QBCore-bijdragers, gericht op prestaties en veiligheid en gebouwd op ox_lib en ox_inventory. Een bridge houdt de meeste…"
 lang: "nl"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # Qbox
 
-A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts working: `qbx_core` provides `qb-core`.
+Een fork van QBCore door voormalige QBCore-bijdragers, gericht op prestaties en veiligheid en gebouwd op ox_lib en ox_inventory. Een bridge houdt de meeste QBCore-scripts werkend: `qbx_core` levert `qb-core`.
 
 <dl class="dd-facts">
 <div><dt>Licentie</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A fork of QBCore by former QBCore contributors, focused on performance and secur
 
 ## Installatie
 
-Use the Qbox recipe of txAdmin. The server refuses to start without OneSync, a recent ox_lib and ox_inventory, and `setr inventory:framework "qbx"`. Start order: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
+Gebruik het Qbox-recept van txAdmin. De server weigert te starten zonder OneSync, een recente ox_lib en ox_inventory, en `setr inventory:framework "qbx"`. Startvolgorde: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
 
 ```cfg
 setr inventory:framework "qbx"
@@ -53,8 +53,8 @@ ensure [qbx]
 | Server-callback | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Gekopieerd" aria-label="Kopiëren lib.callback.register('res:name', function(source, ...) return true end)" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Aanroepen vanaf de client | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Gekopieerd" aria-label="Kopiëren lib.callback.await('res:name', false, ...)" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Spelergegevens (client) | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code><button type="button" class="vcopy" data-copy="exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" data-done="Gekopieerd" aria-label="Kopiëren exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Geldrekeningen | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe |
-| Databasetabellen | `players` (as QBCore), `player_vehicles` from qbx_vehicles (unique plate). |
+| Geldrekeningen | `cash`, `bank`, `crypto` (zoals QBCore); zwart geld is in het recept het ox_inventory-item `black_money` |
+| Databasetabellen | `players` (zoals QBCore), `player_vehicles` van qbx_vehicles (unieke kentekenplaat). |
 
 ## Events
 
@@ -70,9 +70,7 @@ ensure [qbx]
 
 ## Opmerkingen
 
-- Players can hold several jobs and gangs (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
-- The `qb-core` bridge can be turned off with `setr qbx:enableBridge "false"`.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
+- Spelers kunnen meerdere jobs en gangs hebben (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
+- De `qb-core`-bridge kan worden uitgezet met `setr qbx:enableBridge "false"`.
 
 <small>Versies: laatste release of manifestversie, gezien op 2026-12-13. Bronnen: <a href="https://docs.qbox.re/" rel="noopener">Documentatie</a>, <a href="https://github.com/Qbox-project/qbx_core" rel="noopener">GitHub</a>.</small>

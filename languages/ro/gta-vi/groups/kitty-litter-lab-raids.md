@@ -16,14 +16,14 @@ nav_url: "/ro/gta-vi/groups/jobs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detalii despre poveste. Apasă pentru a afișa.</summary>
 
-Side activity: destroy 20 drug labs hidden in trailers, condos and lockups (often marked by laundry vans), then face the manufacturer at the main lab in Lummox County. Rivals: Rocky Chavez. Seen in: Here, Kitty Kitty, Spin On This.
+Activitate secundară: distrugi 20 de laboratoare de droguri ascunse în rulote, apartamente și boxe (adesea marcate de dube de spălătorie), apoi îl înfrunți pe producător la laboratorul principal din Lummox County. Rivali: Rocky Chavez. Văzut în: Here, Kitty Kitty, Spin On This.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Activitate infracțională</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
-<div><dt>Loc</dt><dd><span class="vval">Vice City (mostly), Lummox County</span></dd></div>
+<div><dt>Loc</dt><dd><span class="vval">Vice City (în mare parte), Lummox County</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval"><a href="../characters.html">Tyrone Russo, Dook, Rocky Chavez</a></span></dd></div>
 </dl>
 
@@ -32,5 +32,3 @@ Side activity: destroy 20 drug labs hidden in trailers, condos and lockups (ofte
 - <a href="https://gta.wiki/w/Take_Out_Kitty_Litter" target="_blank" rel="noopener">GTA Wiki: Take Out Kitty Litter</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

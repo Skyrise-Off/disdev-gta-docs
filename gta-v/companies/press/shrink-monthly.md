@@ -18,7 +18,7 @@ nav_url: "/gta-v/companies/press.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ShrinkMonthly-GTAVe-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Psyhcology magazine</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Psychology magazine</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parody of</dt><dd><span class="vval">Psychology Today</span></dd></div>
 <div><dt>Founded</dt><dd><span class="vval">—</span></dd></div>

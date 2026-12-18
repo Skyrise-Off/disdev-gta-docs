@@ -19,7 +19,7 @@ nav_url: "/da/gta-v/brands/food.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:BitchNDogFood-GTAV-Logo2013.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Pet food brand</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Mærke for kæledyrsfoder</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Bitch'n' Dog Food (HD Universe)](https://gta.fandom.com/wiki/Bitch'n'_Dog_Food_%28HD_Universe%29)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -19,7 +19,7 @@ nav_url: "/es/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Broker-GTAV-Logo.PNG) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Clothing</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Ropa</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia de</dt><dd><span class="vval">Brooklyn Industries</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Broker (brand)](https://gta.fandom.com/wiki/Broker_%28brand%29)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

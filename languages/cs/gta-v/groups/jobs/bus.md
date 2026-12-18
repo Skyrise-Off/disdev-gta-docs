@@ -1,5 +1,5 @@
 ---
-title: "Bus driver"
+title: "Řidič autobusu"
 parent: "Doprava a rozvoz"
 grand_parent: "Roleplayová povolání"
 nav_order: 20
@@ -8,14 +8,14 @@ permalink: "/cs/gta-v/groups/jobs/bus.html"
 description: "Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného kódu frameworků pocházejí jen názvy a hodnosti."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bus driver
+# Řidič autobusu
 
-Bus drivers on fixed routes.
+Řidiči autobusů na pevných linkách.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -50,14 +50,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Scheduled routes
-- Tourist tours
-- Event shuttles
+- Linky podle jízdního řádu
+- Turistické okruhy
+- Kyvadlová doprava na akce
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -27,7 +27,7 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Sted</dt><dd><span class="vval">Ukendt</span></dd></div>
 <div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a></span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Belønning</dt><dd><span class="vval">$10,000 per bail jumper (if brought alive), $5,000 per bail jumper (if killed)</span></dd></div>
+<div><dt>Belønning</dt><dd><span class="vval">$10,000 pr. kautionsflygtning (hvis bragt ind i live), $5,000 pr. kautionsflygtning (hvis dræbt)</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spilscripts</dt><dd><span class="vval">denne persons scripts: <code>maude1</code>, <code>bailbond1</code>, <code>bailbond2</code>, <code>bailbond3</code>, <code>bailbond4</code>, <code>launcher_maude</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wikien angiver ingen guldmedaljemål.
 
 
 <small>Kilder: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

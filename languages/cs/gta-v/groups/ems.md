@@ -5,23 +5,23 @@ grand_parent: "Frakce"
 nav_order: 27
 nav_exclude: true
 permalink: "/cs/gta-v/groups/ems.html"
-description: "Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own…"
+description: "Záchranáři jsou chodci, kteří reagují na zraněné v Ambulance, jako v každé hře série. Ped se jmenuje Paramedic a má vlastní vztahovou skupinu MEDIC."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/factions.html"
+nav_url: "/cs/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Paramedics (EMS)
 
-Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own relationship group, MEDIC.
+Záchranáři jsou chodci, kteří reagují na zraněné v Ambulance, jako v každé hře série. Ped se jmenuje Paramedic a má vlastní vztahovou skupinu MEDIC.
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Emergency medical service</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Zdravotnická záchranná služba</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Skupina vztahů</dt><dd><span class="vval"><code>MEDIC</code></span></dd></div>
-<div><dt>Povolání</dt><dd><span class="vval"><a href="jobs/ems.html">Paramedic and doctor</a></span></dd></div>
+<div><dt>Povolání</dt><dd><span class="vval"><a href="jobs/ems.html">Záchranář a lékař</a></span></dd></div>
 </dl>
 
 Skupina vztahů je název, který data hry dávají pedům této skupiny: určuje, jak se chovají k ostatním pedům.
@@ -52,8 +52,6 @@ Skupina vztahů je název, který data hry dávají pedům této skupiny: určuj
 
 - <a href="https://gta.fandom.com/wiki/Paramedics" target="_blank" rel="noopener">GTA Wiki: Paramedics</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Seznamy vozidel načtené 2026-12-17 z textů stránek vozidel na GTA Wiki a z kategorií wiki Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News a Vehicles requested via SecuroServ. Official = polepy, označení nebo vozidlo skupiny. Also seen = používáno se skupinou v misi nebo na ulici.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

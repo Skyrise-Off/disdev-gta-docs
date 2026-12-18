@@ -19,12 +19,12 @@ nav_url: "/nl/gta-v/companies/finance.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Fleeca-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Banking and Credit Card Company</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Bank- en creditcardbedrijf</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">1899/1913</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval"><code>LCN: FLC</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Actief</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>Fleeca-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -39,5 +39,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Fleeca](https://gta.fandom.com/wiki/Fleeca)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

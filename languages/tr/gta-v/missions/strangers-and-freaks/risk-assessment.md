@@ -27,7 +27,7 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Yer</dt><dd><span class="vval">Vinewood Hills, Mount Chiliad</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../strangers-and-freaks/liquidity-risk.html">Liquidity Risk</a></span></dd></div>
-<div><dt>Ödül</dt><dd><span class="vval">Unlocks Parachute Jumps</span></dd></div>
+<div><dt>Ödül</dt><dd><span class="vval">Paraşüt Atlayışlarının kilidini açar</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval">bu karakterin betikleri: <code>extreme1</code>, <code>extreme2</code>, <code>extreme3</code>, <code>extreme4</code>, <code>launcher_extreme</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Free Faller**: 7 s of free fall before the parachute opens.
-- **Big Air**: 2 s airborne in the bike race.
-- **Downhill King**: Beat Dom on the bike.
+- **Free Faller**: Paraşüt açılmadan önce 7 sn serbest düşüş.
+- **Big Air**: Motosiklet yarışında 2 sn havada kalış.
+- **Downhill King**: Motosikletle Dom'u geç.
 
 
 <small>Kaynaklar: GTA Wiki ([Risk Assessment](https://gta.fandom.com/wiki/Risk_Assessment)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Golf club staff"
+title: "Obsługa klubu golfowego"
 parent: "Rolnictwo i życie codzienne"
 grand_parent: "Zawody roleplay"
 nav_order: 38
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/golf.html"
-description: "Running a golf club: carts, mowing and service."
+description: "Prowadzenie klubu golfowego: melexy, koszenie i obsługa."
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_url: "/pl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Golf club staff
+# Obsługa klubu golfowego
 
-Running a golf club: carts, mowing and service.
+Prowadzenie klubu golfowego: melexy, koszenie i obsługa.
 
 <dl class="dd-facts">
 <div><dt>Tryb</dt><dd><span class="vval">Pomysł na roleplay</span></dd></div>
@@ -50,14 +50,12 @@ Ta strona to pomysł na roleplay, a nie coś, co pokazuje gra: z publicznego kod
 
 ## Pomysły na aktywności
 
-- Caddy service
-- Mowing the course
-- Club bar
+- Obsługa caddie
+- Koszenie pola
+- Bar klubowy
 
 ## Źródła
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = prace i zajęcia pokazane przez grę; frameworks = domyślne prace i gangi odczytane w publicznym kodzie (podano commit i datę); ideas = pomysły DisDev na prace roleplay, a nie fakty z gry.
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

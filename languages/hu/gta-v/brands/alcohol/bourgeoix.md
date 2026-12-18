@@ -19,12 +19,12 @@ nav_url: "/hu/gta-v/brands/alcohol.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:BourgeoixCognac-GTAOe-NewLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Cognac</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Konyak</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Alapítva</dt><dd><span class="vval">Châtellerault, Nouvelle-Aquitaine, France</span></dd></div>
+<div><dt>Alapítva</dt><dd><span class="vval">Châtellerault, Nouvelle-Aquitaine, Franciaország</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Aktív</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>BourgeoixCognac-GTAOe-NewLogo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Bourgeoix](https://gta.fandom.com/wiki/Bourgeoix)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

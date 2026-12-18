@@ -19,7 +19,7 @@ nav_url: "/hu/gta-v/brands/tobacco.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:RedwoodCigarettes-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Tobacco brand</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Dohánymárka</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA San Andreas, GTA Liberty City Stories, GTA Vice City Stories, GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Redwood Cigarettes](https://gta.fandom.com/wiki/Redwood_Cigarettes)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

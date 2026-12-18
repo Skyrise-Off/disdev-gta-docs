@@ -16,9 +16,9 @@ generated: true
 
 | Vapen | Var man får det | Tillförlitlighet |
 |---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | En källa |
+| **Flash Grenade** | Ammu-Nation <small>(sprängmedelslager, obekräftat)</small> | En källa |
 | **Frag Grenade** | Ammu-Nation | En källa |
-| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | En källa |
+| **Molotov** | Ammu-Nation <small>(sprängmedelslager, obekräftat)</small> | En källa |
 | **Sticky Bomb** | Ammu-Nation | En källa |
 
 ## Källor
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

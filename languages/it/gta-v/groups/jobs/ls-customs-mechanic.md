@@ -1,21 +1,21 @@
 ---
-title: "Los Santos Customs mechanic"
+title: "Meccanico di Los Santos Customs"
 parent: "Lavori della modalità storia"
 grand_parent: "Mestieri"
 nav_order: 3
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/ls-customs-mechanic.html"
-description: "A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two…"
+description: "Un meccanico lavora in ogni sede di Los Santos Customs tranne quella vicino all'aeroporto, gestita da Hao, e anche al Beeker's Garage. Il gioco ha due ped…"
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/groups/jobs.html"
+nav_url: "/it/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Los Santos Customs mechanic
+# Meccanico di Los Santos Customs
 
-A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two mechanic peds, one of them named LS Customs.
+Un meccanico lavora in ogni sede di Los Santos Customs tranne quella vicino all'aeroporto, gestita da Hao, e anche al Beeker's Garage. Il gioco ha due ped meccanici, uno dei quali si chiama LS Customs.
 
 <dl class="dd-facts">
 <div><dt>Modalità</dt><dd><span class="vval">Modalità storia</span></dd></div>
@@ -32,12 +32,10 @@ A mechanic works in every Los Santos Customs branch except the one near the airp
 
 ## Pagine correlate
 
-- <a href="mechanic.html">Mechanic</a> (Idea roleplay)
+- <a href="mechanic.html">Meccanico</a> (Idea roleplay)
 
 ## Fonti
 
 - <a href="https://gta.fandom.com/wiki/Los_Santos_Customs_Mechanic" target="_blank" rel="noopener">GTA Wiki: Los Santos Customs Mechanic</a>
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

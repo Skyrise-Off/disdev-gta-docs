@@ -4,7 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/drug-observation-agency.html"
-description: "Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA."
+description: "Federale antidrugsdienst die alleen te zien is via een toeristenwaarschuwing over valse DOA-agenten en posters; een nieuwsverslaggever noemt LTF-agenten ten…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/nl/gta-vi/groups/factions.html"
 
 # Drug Observation Agency (DOA)
 
-Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA.
+Federale antidrugsdienst die alleen te zien is via een toeristenwaarschuwing over valse DOA-agenten en posters; een nieuwsverslaggever noemt LTF-agenten ten onrechte DOA.
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">Federale dienst</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div>
-<div><dt>Plaats</dt><dd><span class="vval">federal</span></dd></div>
+<div><dt>Plaats</dt><dd><span class="vval">federaal</span></dd></div>
 </dl>
 
 ## Bronnen
@@ -27,5 +27,3 @@ Federal anti-drug agency seen only through a tourist warning about fake DOA agen
 - <a href="https://gta.wiki/w/Drug_Observation_Agency" target="_blank" rel="noopener">GTA Wiki: Drug Observation Agency</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

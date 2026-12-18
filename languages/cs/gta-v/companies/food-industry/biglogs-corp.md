@@ -19,7 +19,7 @@ nav_url: "/cs/gta-v/companies/food-industry.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Biglogs-GTAO-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Cereal Manufacturer</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Výrobce obilných cereálií</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA San Andreas, GTA Vice City Stories, GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">Kellogg's</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">1908 (HD Universe)</span></dd></div>
@@ -37,5 +37,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Biglogs Corp.](https://gta.fandom.com/wiki/Biglogs_Corp.)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

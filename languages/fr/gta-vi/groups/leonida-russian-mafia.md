@@ -16,7 +16,7 @@ nav_url: "/fr/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Divulgâcheur : détails de l’histoire. Cliquez pour afficher.</summary>
 
-Counterfeit ring selling fake watches around Vice Beach. Rivals: Dre'Quan Priest. Seen in: Watch It.
+Réseau de contrefaçon qui vend de fausses montres autour de Vice Beach. Rivaux : Dre'Quan Priest. Vus dans : Watch It.
 
 </details>
 
@@ -32,5 +32,3 @@ Counterfeit ring selling fake watches around Vice Beach. Rivals: Dre'Quan Priest
 - <a href="https://gta.wiki/w/Leonida_Russian_Mafia" target="_blank" rel="noopener">GTA Wiki: Leonida Russian Mafia</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

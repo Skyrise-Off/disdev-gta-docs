@@ -1,21 +1,21 @@
 ---
-title: "Motorcycle Clubs"
+title: "Clubes de Motociclistas"
 parent: "Trabalhos do GTA Online"
 grand_parent: "Profissões"
 nav_order: 8
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/jobs/motorcycle-clubs.html"
-description: "Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as…"
+description: "Compre uma Clubhouse e depois torne-se presidente do seu próprio clube pelo Menu de Interação. Um clube tem no máximo 8 membros, incluindo o presidente, e…"
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Motorcycle Clubs
+# Clubes de Motociclistas
 
-Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as prospects. The president buys warehouses through The Open Road to earn money for the club.
+Compre uma Clubhouse e depois torne-se presidente do seu próprio clube pelo Menu de Interação. Um clube tem no máximo 8 membros, incluindo o presidente, e todos começam como prospects. O presidente compra armazéns pela The Open Road para ganhar dinheiro para o clube.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -44,5 +44,3 @@ Buy a Clubhouse, then become the president of your own club from the Interaction
 - <a href="https://gta.fandom.com/wiki/Motorcycle_Clubs" target="_blank" rel="noopener">GTA Wiki: Motorcycle Clubs</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

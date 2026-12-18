@@ -35,10 +35,8 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Dare Devil**: 8 s of free fall.
-- **Bullseye**: Land on the Flatbed.
+- **Dare Devil**: 8 sn serbest düşüş.
+- **Bullseye**: Flatbed'in üzerine in.
 
 
 <small>Kaynaklar: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

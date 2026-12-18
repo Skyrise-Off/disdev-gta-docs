@@ -1,21 +1,21 @@
 ---
-title: "Taxi Work"
+title: "Práce taxikáře"
 parent: "Práce v GTA Online"
 grand_parent: "Povolání"
 nav_order: 4
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/taxi-work.html"
-description: "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi.…"
+description: "Práce Free Mode v GTA Online: přijímej jízdy z depa Downtown Cab Co. na Tangerine Street a Mirror Park Boulevard ve East Vinewood, nebo z jakéhokoli taxi.…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi Work
+# Práce taxikáře
 
-A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi. It cannot be started by a member of an Organization or a Motorcycle Club.
+Práce Free Mode v GTA Online: přijímej jízdy z depa Downtown Cab Co. na Tangerine Street a Mirror Park Boulevard ve East Vinewood, nebo z jakéhokoli taxi. Nemůže ji zahájit člen Organization ani Motorcycle Club.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -32,12 +32,10 @@ A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tan
 
 ## Související stránky
 
-- <a href="taxi.html">Taxi driver</a> (Roleplayový nápad)
+- <a href="taxi.html">Taxikář</a> (Roleplayový nápad)
 
 ## Zdroje
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Work" target="_blank" rel="noopener">GTA Wiki: Taxi Work</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

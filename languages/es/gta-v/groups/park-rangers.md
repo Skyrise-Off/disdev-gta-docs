@@ -5,23 +5,23 @@ grand_parent: "Facciones"
 nav_order: 23
 nav_exclude: true
 permalink: "/es/gta-v/groups/park-rangers.html"
-description: "A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle."
+description: "Una división de la San Andreas Parks Commission que vigila Los Santos County y Blaine County, con su propio vehículo Park Ranger."
 lang: "es"
 generated: true
-nav_url: "/es/gta-vi/groups/factions.html"
+nav_url: "/es/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # San Andreas State Park Rangers
 
-A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle.
+Una división de la San Andreas Parks Commission que vigila Los Santos County y Blaine County, con su propio vehículo Park Ranger.
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Park police</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Policía de parques</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Grupo de relaciones</dt><dd><span class="vval"><code>COP</code></span></dd></div>
-<div><dt>Oficio</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Park ranger</a></span></dd></div>
+<div><dt>Oficio</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Guardabosques</a></span></dd></div>
 </dl>
 
 El grupo de relaciones es el nombre que los datos del juego dan a los peds de este grupo: define cómo tratan a otros peds.
@@ -46,8 +46,6 @@ El grupo de relaciones es el nombre que los datos del juego dan a los peds de es
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_State_Park_Rangers" target="_blank" rel="noopener">GTA Wiki: San Andreas State Park Rangers</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Listas de vehículos leídas el 17/12/2026 en los textos de las páginas de vehículos de GTA Wiki y en las categorías del wiki Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, y Vehicles requested via SecuroServ. Oficial = librea, marca o vehículo del grupo. También visto = usado con el grupo en una misión o en la calle.
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Los Santos Customs mechanic"
+title: "Mechanik Los Santos Customs"
 parent: "Práce v příběhovém režimu"
 grand_parent: "Povolání"
 nav_order: 3
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/ls-customs-mechanic.html"
-description: "A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two…"
+description: "Mechanik pracuje v každé pobočce Los Santos Customs kromě té u letiště, kterou vede Hao, a také v Beeker's Garage. Hra má dva pedy mechaniků, jeden z nich…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Los Santos Customs mechanic
+# Mechanik Los Santos Customs
 
-A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two mechanic peds, one of them named LS Customs.
+Mechanik pracuje v každé pobočce Los Santos Customs kromě té u letiště, kterou vede Hao, a také v Beeker's Garage. Hra má dva pedy mechaniků, jeden z nich se jmenuje LS Customs.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Příběhový režim</span></dd></div>
@@ -32,12 +32,10 @@ A mechanic works in every Los Santos Customs branch except the one near the airp
 
 ## Související stránky
 
-- <a href="mechanic.html">Mechanic</a> (Roleplayový nápad)
+- <a href="mechanic.html">Mechanik</a> (Roleplayový nápad)
 
 ## Zdroje
 
 - <a href="https://gta.fandom.com/wiki/Los_Santos_Customs_Mechanic" target="_blank" rel="noopener">GTA Wiki: Los Santos Customs Mechanic</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Taxi jobs"
+title: "Taxi-Jobs"
 parent: "Jobs im Story-Modus"
 grand_parent: "Berufe"
 nav_order: 1
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/taxi-jobs.html"
-description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
+description: "Setz dich in ein Taxi und drück die Hupe, um beim Funkdienst eine Fahrt anzufordern. Die Abholpunkte sind fest, der nächstgelegene wird gewählt. Das…"
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi jobs
+# Taxi-Jobs
 
-Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.
+Setz dich in ein Taxi und drück die Hupe, um beim Funkdienst eine Fahrt anzufordern. Die Abholpunkte sind fest, der nächstgelegene wird gewählt. Das Trinkgeld beträgt etwa die Hälfte des Grundpreises und sinkt, wenn du langsam bist oder das Auto beschädigst. Fahrten lassen sich nicht anfordern, solange du gesucht wirst.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Story-Modus</span></dd></div>
@@ -30,12 +30,10 @@ Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-
 
 ## Verwandte Seiten
 
-- <a href="taxi.html">Taxi driver</a> (Roleplay-Idee)
+- <a href="taxi.html">Taxifahrer</a> (Roleplay-Idee)
 
 ## Quellen
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V" target="_blank" rel="noopener">GTA Wiki: Taxi Jobs in GTA V</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

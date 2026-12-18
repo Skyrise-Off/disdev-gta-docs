@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/brands/soft-drinks.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:E-Cola-logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Soft drink brand</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Frisdrankmerk</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([ECola (HD Universe)](https://gta.fandom.com/wiki/ECola_%28HD_Universe%29)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

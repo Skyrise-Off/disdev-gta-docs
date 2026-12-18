@@ -17,7 +17,7 @@ generated: true
 | Arma | Dónde conseguirla | Fiabilidad |
 |---|---|---|
 | **Kozlov KZ-59**<br><small>Fabricante: Kozlov</small> | Ammu-Nation, tras un desbloqueo | Una sola fuente |
-| **Duke 556**<br><small>Fabricante: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Una sola fuente |
+| **Duke 556**<br><small>Fabricante: Duke</small> | Ammu-Nation <small>(también una tienda de caza)</small> | Una sola fuente |
 | **Kozlov Hind**<br><small>Fabricante: Kozlov</small> | Ammu-Nation | Una sola fuente |
 | **Hillinger Heathen**<br><small>Fabricante: Hillinger</small> | Solo Ammu-Nation ampliada | Una sola fuente |
 | **ADB FRA**<br><small>Fabricante: ADB</small> | Ammu-Nation, tras un desbloqueo | Una sola fuente |
@@ -29,5 +29,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

@@ -5,10 +5,10 @@ grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 has_toc: false
 permalink: "/pt-br/gta-v/groups/jobs/frameworks.html"
-description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
+description: "O ESX Legacy cria um único emprego, unemployed. Todos os outros são linhas das tabelas jobs e job_grades, adicionadas por um resource ou pelo dono do servidor."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -21,7 +21,7 @@ Profissões e gangues padrão dos frameworks
 
 <a href="https://github.com/esx-framework/esx_core/tree/03c3fc7" target="_blank" rel="noopener">esx-framework/esx_core @ 03c3fc7</a> (2026-10-18): <a href="https://github.com/esx-framework/esx_core/blob/03c3fc7/%5Bcore%5D/es_extended/es_extended.sql" target="_blank" rel="noopener">es_extended.sql</a>
 
-ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner.
+O ESX Legacy cria um único emprego, unemployed. Todos os outros são linhas das tabelas jobs e job_grades, adicionadas por um resource ou pelo dono do servidor.
 
 | Profissão | Rótulo | Cargos |
 |---|---|---|
@@ -84,5 +84,3 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Gangues:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

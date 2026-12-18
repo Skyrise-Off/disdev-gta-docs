@@ -21,7 +21,7 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Juego</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte II</span></dd></div>
 <div><dt>Encargada por</dt><dd><span class="vval">Trevor Philips</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Fort Zancudo</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/es/gta-v/missions/story-mode.html"
 
 ## Objetivos de medalla de oro
 
-- **Mission Time**: Under 05:30 in total.
+- **Mission Time**: En menos de 05:30 en total.
 
 
 <small>Fuentes: GTA Wiki ([Cargobob (mission)](https://gta.fandom.com/wiki/Cargobob_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

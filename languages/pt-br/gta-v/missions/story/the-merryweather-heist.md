@@ -21,7 +21,7 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jogo</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte II</span></dd></div>
 <div><dt>Passada por</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
@@ -37,17 +37,15 @@ Esta missão é um golpe: [The Merryweather Heist](../../heists/the-merryweather
 
 ## Objetivos de medalha de ouro
 
-- **Headshots**: 12 headshot kills.
-- **Accuracy**: Shooting accuracy: 80% or better.
-- **Ninja**: 12 stealth kills.
-- **No Alarms**: Reach the inside of the ship unseen.
-- **Container Hunter**: Container located in under 60 s.
-- **Salvager**: Container located in under 02:00.
-- **Time**: Under 14:30 in total.
-- **Show no Mercenary**: Every Merryweather pursuer killed.
-- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
+- **Headshots**: 12 mortes com tiro na cabeça.
+- **Accuracy**: Precisão de tiro: 80% ou mais.
+- **Ninja**: 12 mortes furtivas.
+- **No Alarms**: Chegue ao interior do navio sem ser visto.
+- **Container Hunter**: Contêiner localizado em menos de 60 s.
+- **Salvager**: Contêiner localizado em menos de 02:00.
+- **Time**: Menos de 14:30 no total.
+- **Show no Mercenary**: Todos os perseguidores da Merryweather mortos.
+- **Weathering the Storm**: Perseguidores da Merryweather despistados em menos de 04:00.
 
 
 <small>Fontes: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

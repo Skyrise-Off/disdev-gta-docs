@@ -5,20 +5,20 @@ grand_parent: "Bandas"
 nav_order: 13
 nav_exclude: true
 permalink: "/es/gta-v/groups/the-professionals.html"
-description: "A crime syndicate of GTA Online only, enemy of the Families and the Madrazo Cartel and allied with the FIB. The sources we use name no ped model for it."
+description: "Un sindicato criminal exclusivo de GTA Online, enemigo de los Families y del Cártel Madrazo y aliado del FIB. Las fuentes que usamos no nombran ningún…"
 lang: "es"
 generated: true
-nav_url: "/es/gta-vi/groups/gangs.html"
+nav_url: "/es/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # The Professionals
 
-A crime syndicate of GTA Online only, enemy of the Families and the Madrazo Cartel and allied with the FIB. The sources we use name no ped model for it.
+Un sindicato criminal exclusivo de GTA Online, enemigo de los Families y del Cártel Madrazo y aliado del FIB. Las fuentes que usamos no nombran ningún modelo de ped para él.
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Crime syndicate</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Sindicato criminal</span></dd></div>
 <div><dt>Color</dt><dd><span class="vval"><span class="tint-swatch" style="background: #1f1f22" aria-hidden="true"></span>Negro</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">GTA Online</span></dd></div>
 <div><dt>Grupo de relaciones</dt><dd><span class="vval">—</span></dd></div>
@@ -61,7 +61,7 @@ En nuestras fuentes no se conoce ningún modelo de ped para este grupo.
 ### Vistos en misiones
 
 <div class="vgrid">
-<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/kamacho.webp" alt="Kamacho" width="160" height="90" loading="lazy" decoding="async"><span class="vbadge vbadge--petrol" role="img" aria-label="Gasolina" title="Gasolina. Eléctrico: flag FLAG_IS_ELECTRIC de los datos del juego. Sin motor: bicicletas, remolques y vagones. Gasolina: todos los demás vehículos.">{% include icon.html name="gas-station" %}</span></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/off-road.html#kamacho" title="Kamacho">Kamacho</a><a class="vsub" href="../vehicles/brands/canis.html"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/ad/Canis-GTAO-Logo.png/revision/latest?cb=20180728205935" alt="" loading="lazy" decoding="async"><span>Canis</span></a><dl class="vfields"><div><dt>Model</dt><dd title="kamacho"><code>kamacho</code><button type="button" class="vcopy" data-copy="kamacho" data-done="Copiado" aria-label="Copiar kamacho" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="4173521127"><code>4173521127</code><button type="button" class="vcopy" data-copy="4173521127" data-done="Copiado" aria-label="Copiar 4173521127" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="The Doomsday Heist"><span class="vval">The Doomsday Heist</span></dd></div><div><dt>Clase</dt><dd><span class="vval"><a href="../vehicles/catalogue/off-road.html">Off-road</a></span></dd></div><div class="vfuel-row"><dt>Energía</dt><dd title="Gasolina. Eléctrico: flag FLAG_IS_ELECTRIC de los datos del juego. Sin motor: bicicletas, remolques y vagones. Gasolina: todos los demás vehículos."><span class="vval"><span class="vfuel vfuel--petrol">{% include icon.html name="gas-station" %}Gasolina</span></span></dd></div><div><dt>Maletero</dt><dd title="Detrás (Fuente: medición en el juego (build 3889))"><span class="vval">Detrás</span></dd></div><div class="vused-row"><dt>Usado por</dt><dd title="The Professionals"><span class="vval"><a href="the-professionals.html">The Professionals</a></span></dd></div><div class="vnote"><dt>Nota</dt><dd><span class="vval">Casino Story Missions</span></dd></div></dl></div></div>
+<div class="vcard"><span class="vpic"><img src="https://docs.fivem.net/vehicles/kamacho.webp" alt="Kamacho" width="160" height="90" loading="lazy" decoding="async"><span class="vbadge vbadge--petrol" role="img" aria-label="Gasolina" title="Gasolina. Eléctrico: flag FLAG_IS_ELECTRIC de los datos del juego. Sin motor: bicicletas, remolques y vagones. Gasolina: todos los demás vehículos.">{% include icon.html name="gas-station" %}</span></span><div class="vbody"><a class="vname" href="../vehicles/catalogue/off-road.html#kamacho" title="Kamacho">Kamacho</a><a class="vsub" href="../vehicles/brands/canis.html"><img src="https://static.wikia.nocookie.net/gtawiki/images/a/ad/Canis-GTAO-Logo.png/revision/latest?cb=20180728205935" alt="" loading="lazy" decoding="async"><span>Canis</span></a><dl class="vfields"><div><dt>Model</dt><dd title="kamacho"><code>kamacho</code><button type="button" class="vcopy" data-copy="kamacho" data-done="Copiado" aria-label="Copiar kamacho" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>Hash</dt><dd title="4173521127"><code>4173521127</code><button type="button" class="vcopy" data-copy="4173521127" data-done="Copiado" aria-label="Copiar 4173521127" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div><div><dt>DLC</dt><dd title="The Doomsday Heist"><span class="vval">The Doomsday Heist</span></dd></div><div><dt>Clase</dt><dd><span class="vval"><a href="../vehicles/catalogue/off-road.html">Off-road</a></span></dd></div><div class="vfuel-row"><dt>Energía</dt><dd title="Gasolina. Eléctrico: flag FLAG_IS_ELECTRIC de los datos del juego. Sin motor: bicicletas, remolques y vagones. Gasolina: todos los demás vehículos."><span class="vval"><span class="vfuel vfuel--petrol">{% include icon.html name="gas-station" %}Gasolina</span></span></dd></div><div><dt>Maletero</dt><dd title="Detrás (Fuente: medición en el juego (build 3889))"><span class="vval">Detrás</span></dd></div><div class="vused-row"><dt>Usado por</dt><dd title="The Professionals"><span class="vval"><a href="the-professionals.html">The Professionals</a></span></dd></div><div class="vnote"><dt>Nota</dt><dd><span class="vval">Misiones de la historia del casino</span></dd></div></dl></div></div>
 </div>
 
 ## Enemigos
@@ -76,8 +76,6 @@ GTA Online protagonist, <a href="../groups/the-families.html">The Families</a>, 
 
 - <a href="https://gta.fandom.com/wiki/The_Professionals" target="_blank" rel="noopener">GTA Wiki: The Professionals</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Listas de vehículos leídas el 17/12/2026 en los textos de las páginas de vehículos de GTA Wiki y en las categorías del wiki Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, y Vehicles requested via SecuroServ. Oficial = librea, marca o vehículo del grupo. También visto = usado con el grupo en una misión o en la calle.
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

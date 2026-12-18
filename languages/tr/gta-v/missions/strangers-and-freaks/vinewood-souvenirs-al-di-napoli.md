@@ -35,11 +35,9 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Stalker**: Keep near Di Napoli.
-- **Accident and Emergency**: Hit nobody inside the hospital.
-- **Not a Scratch**: Nigel's car kept almost intact.
+- **Stalker**: Di Napoli'nin yakınında kal.
+- **Accident and Emergency**: Hastanede hiç kimseye çarpma.
+- **Not a Scratch**: Nigel'ın aracı neredeyse hasarsız tutuldu.
 
 
 <small>Kaynaklar: GTA Wiki ([Vinewood Souvenirs - Al Di Napoli](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Al_Di_Napoli)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

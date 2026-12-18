@@ -4,7 +4,7 @@ parent: "Frameworky"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/cs/fivem/frameworks/esx.html"
-description: "The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is es_extended; jobs, society accounts, billing and the other…"
+description: "Nejstarší z velkých roleplay frameworků, udržovaný jako ESX Legacy. Jádrem je resource es_extended; práce, firemní účty, fakturace a další funkce přicházejí…"
 lang: "cs"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ESX Legacy
 
-The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is `es_extended`; jobs, society accounts, billing and the other features come as separate `esx_*` resources in the same monorepo.
+Nejstarší z velkých roleplay frameworků, udržovaný jako ESX Legacy. Jádrem je resource `es_extended`; práce, firemní účty, fakturace a další funkce přicházejí jako samostatné resourcy `esx_*` ve stejném monorepu.
 
 <dl class="dd-facts">
 <div><dt>Licence</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core re
 
 ## Instalace
 
-Simplest path: the ESX Legacy recipe of txAdmin. By hand: import `es_extended.sql` (tables `users`, `items`, `jobs`, `job_grades`), then start `oxmysql`, `ox_lib`, `es_extended` and, with ox_inventory, `ox_inventory` right after the framework.
+Nejjednodušší cesta: recept ESX Legacy pro txAdmin. Ručně: importuj `es_extended.sql` (tabulky `users`, `items`, `jobs`, `job_grades`), pak spusť `oxmysql`, `ox_lib`, `es_extended` a s ox_inventory hned po frameworku `ox_inventory`.
 
 ```cfg
 ensure oxmysql
@@ -52,7 +52,7 @@ ensure ox_inventory
 | Volání z klienta | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="ESX.TriggerServerCallback('res:name', function(result) end)" data-done="Zkopírováno" aria-label="Kopírovat ESX.TriggerServerCallback('res:name', function(result) end)" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Data hráče (klient) | <code>ESX.GetPlayerData()</code><button type="button" class="vcopy" data-copy="ESX.GetPlayerData()" data-done="Zkopírováno" aria-label="Kopírovat ESX.GetPlayerData()" title="Kopírovat"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Peněžní účty | `money`, `bank`, `black_money` |
-| Tabulky databáze | `users` (key `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` comes from esx_vehicleshop. |
+| Tabulky databáze | `users` (klíč `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` pochází z esx_vehicleshop. |
 
 ## Eventy
 
@@ -68,9 +68,7 @@ ensure ox_inventory
 
 ## Poznámky
 
-- With ox_inventory, use its exports (`exports.ox_inventory:AddItem`, `Search`…) instead of the xPlayer item functions.
-- The job is also in the replicated state bag `Player(source).state.job`.
-
-<small>Technické popisy jsou v angličtině.</small>
+- S ox_inventory používej jeho exporty (`exports.ox_inventory:AddItem`, `Search`…) místo funkcí xPlayer pro předměty.
+- Práce je také v replikovaném state bagu `Player(source).state.job`.
 
 <small>Verze: poslední vydání nebo verze z manifestu, ověřeno 2026-12-13. Zdroje: <a href="https://documentation.esx-framework.org/" rel="noopener">Dokumentace</a>, <a href="https://github.com/esx-framework/esx_core" rel="noopener">GitHub</a>.</small>

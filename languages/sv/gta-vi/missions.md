@@ -26,7 +26,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "7"
 permalink: "/sv/gta-vi/missions.html"
-description: "The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come…"
+description: "De 91 huvuduppdragen i GTA VI: en prolog och fem kapitel. Namn, kapitel och antal stämmer överens i tre källor; uppdragsgivare, platser och sammanfattningar…"
 lang: "sv"
 generated: true
 ---
@@ -35,10 +35,8 @@ generated: true
 
 # Uppdrag
 
-The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come mostly from one detailed guide, so their confidence is lower. Summaries are our own words and are folded because they reveal the story.
+De 91 huvuduppdragen i GTA VI: en prolog och fem kapitel. Namn, kapitel och antal stämmer överens i tre källor; uppdragsgivare, platser och sammanfattningar kommer mest från en detaljerad guide, så deras tillförlitlighet är lägre. Sammanfattningarna är våra egna ord och är dolda eftersom de avslöjar storyn.
 
 {% include cards.html items=page.cards %}
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

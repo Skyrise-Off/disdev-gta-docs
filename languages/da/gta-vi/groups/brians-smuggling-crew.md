@@ -1,5 +1,5 @@
 ---
-title: "Brian Heder's smuggling crew"
+title: "Brian Heders smuglercrew"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
@@ -12,11 +12,11 @@ nav_url: "/da/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Brian Heder's smuggling crew
+# Brian Heders smuglercrew
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klik for at vise.</summary>
 
-Old-school drug-running crew of the Keys that works out of Brian's Boat Works & Marina and flies and boats product with the help of Pilot Pete. Rivals: Kingfishers, IAA, Bureau of Liquor, Tobacco, and Firearms. Allies: Raul Bautista. Seen in: Gone Fishing, Hey Arnold!, Swamped, Don Gone, Meet the Heders, Company Property.
+Gammeldags narkosmuglercrew fra Keys, der arbejder ud fra Brian's Boat Works & Marina og flyver og sejler varer ud med hjælp fra Pilot Pete. Rivaler: Kingfishers, IAA, Bureau of Liquor, Tobacco, and Firearms. Allierede: Raul Bautista. Set i: Gone Fishing, Hey Arnold!, Swamped, Don Gone, Meet the Heders, Company Property.
 
 </details>
 
@@ -33,5 +33,3 @@ Old-school drug-running crew of the Keys that works out of Brian's Boat Works & 
 - <a href="https://gta.wiki/w/Brian's_Boat_Works_%26_Marina" target="_blank" rel="noopener">GTA Wiki: Brian's Boat Works &amp; Marina</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

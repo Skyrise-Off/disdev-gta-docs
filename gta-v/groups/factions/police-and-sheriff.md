@@ -7,7 +7,7 @@ has_toc: false
 description: "The source calls these law enforcement vehicles but does not say which agency uses them, so no sheet claims them. The note gives the update that added each one."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

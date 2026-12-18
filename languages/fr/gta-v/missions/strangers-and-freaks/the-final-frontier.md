@@ -25,7 +25,7 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Donnée par</dt><dd><span class="vval">Omega</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">RON Alternates Wind Farm</span></dd></div>
-<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, all 50 spaceship parts found</span></dd></div>
+<div><dt>Débloquée par</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, les 50 pièces de vaisseau spatial trouvées</span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Récompense</dt><dd><span class="vval">Space Docker</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">Achievement From Beyond the Stars</span></dd></div>
@@ -39,5 +39,3 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

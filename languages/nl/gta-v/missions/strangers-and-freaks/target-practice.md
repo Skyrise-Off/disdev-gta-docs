@@ -35,11 +35,9 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 ## Gouden-medaille-doelen
 
-- **2 for 1**: Two coyotes killed with one bullet.
-- **Pop! Pop!**: The 3 tyres shot with 75% accuracy or better.
-- **Bad Signal**: The 3 satellite dishes shot with no miss.
+- **2 for 1**: Twee coyotes gedood met één kogel.
+- **Pop! Pop!**: De 3 banden geraakt met 75% nauwkeurigheid of beter.
+- **Bad Signal**: De 3 schotelantennes geraakt zonder te missen.
 
 
 <small>Bronnen: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

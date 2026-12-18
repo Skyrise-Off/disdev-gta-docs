@@ -35,10 +35,8 @@ nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
 
 ## Objectifs de médaille d’or
 
-- **Downwind**: No elk notices you.
-- **Heart Hunter**: 3 elk killed with a shot to the heart.
+- **Downwind**: Aucun wapiti ne remarque le joueur.
+- **Heart Hunter**: 3 wapitis tués d'un tir au cœur.
 
 
 <small>Sources: GTA Wiki ([Fair Game](https://gta.fandom.com/wiki/Fair_Game)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

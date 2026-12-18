@@ -27,7 +27,7 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Yer</dt><dd><span class="vval">Bilinmiyor</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Ödül</dt><dd><span class="vval">$10,000 per bail jumper (if brought alive), $5,000 per bail jumper (if killed)</span></dd></div>
+<div><dt>Ödül</dt><dd><span class="vval">Kaçak başına $10.000 (canlı getirilirse), Kaçak başına $5.000 (öldürülürse)</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval">bu karakterin betikleri: <code>maude1</code>, <code>bailbond1</code>, <code>bailbond2</code>, <code>bailbond3</code>, <code>bailbond4</code>, <code>launcher_maude</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki altın madalya hedefi listelemiyor.
 
 
 <small>Kaynaklar: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

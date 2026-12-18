@@ -1,5 +1,5 @@
 ---
-title: "Ride-hailing and taxis (player as passenger)"
+title: "Ritdiensten en taxi's (speler als passagier)"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
@@ -12,18 +12,18 @@ nav_url: "/nl/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Ride-hailing and taxis (player as passenger)
+# Ritdiensten en taxi's (speler als passagier)
 
 <details class="dd-spoiler"><summary>Spoiler: details van het verhaal. Klik om te tonen.</summary>
 
-RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lucia drove for RydeMe before the story and her suspended account starts the prologue robbery.
+De app RydeMe en taxibedrijven zorgen voor snel vervoer; elke hoofdpersoon kan een taxi bellen. Lucia reed vóór het verhaal voor RydeMe en haar geschorste account zet de overval in de proloog in gang.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">Service</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">Dienst</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div>
-<div><dt>Plaats</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Plaats</dt><dd><span class="vval">in de hele staat</span></dd></div>
 </dl>
 
 ## Bronnen
@@ -32,5 +32,3 @@ RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lu
 - <a href="https://gta.wiki/w/Paradise_Taxi" target="_blank" rel="noopener">GTA Wiki: Paradise Taxi</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

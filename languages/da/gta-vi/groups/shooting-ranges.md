@@ -1,10 +1,10 @@
 ---
-title: "Shooting ranges"
+title: "Skydebaner"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/shooting-ranges.html"
-description: "42 shooting challenges at the Rodgers Ranch ranges in Port Gellhorn and the Griffin ranges, mostly in Vice City."
+description: "42 skydeudfordringer på Rodgers Ranch-banerne i Port Gellhorn og Griffin-banerne, for det meste i Vice City."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Shooting ranges
+# Skydebaner
 
-42 shooting challenges at the Rodgers Ranch ranges in Port Gellhorn and the Griffin ranges, mostly in Vice City.
+42 skydeudfordringer på Rodgers Ranch-banerne i Port Gellhorn og Griffin-banerne, for det meste i Vice City.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">Activity sport</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">Sportsaktivitet</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Port Gellhorn, Vice City</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Shooting_Ranges_in_GTA_VI" target="_blank" rel="noopener">GTA Wiki: Shooting Ranges in GTA VI</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

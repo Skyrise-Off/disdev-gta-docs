@@ -1,21 +1,21 @@
 ---
-title: "Lawyer and judge"
+title: "Právník a soudce"
 parent: "Veřejné služby"
 grand_parent: "Roleplayová povolání"
 nav_order: 29
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/lawyer-judge.html"
-description: "The legal side of a server: lawyers defend players, judges run hearings."
+description: "Právní stránka serveru: právníci hájí hráče, soudci vedou líčení."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Lawyer and judge
+# Právník a soudce
 
-The legal side of a server: lawyers defend players, judges run hearings.
+Právní stránka serveru: právníci hájí hráče, soudci vedou líčení.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -36,14 +36,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Hearings and sentences
-- Legal advice in an office
-- Contracts and permits
+- Líčení a rozsudky
+- Právní poradenství v kanceláři
+- Smlouvy a povolení
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

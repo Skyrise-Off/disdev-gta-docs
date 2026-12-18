@@ -1,21 +1,21 @@
 ---
-title: "Taxi Work"
+title: "Taxiwerk"
 parent: "Banen in GTA Online"
 grand_parent: "Beroepen"
 nav_order: 4
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/taxi-work.html"
-description: "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi.…"
+description: "Een Free Mode-job uit GTA Online: neem ritten aan bij het depot van Downtown Cab Co. op Tangerine Street en Mirror Park Boulevard in East Vinewood, of bij…"
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi Work
+# Taxiwerk
 
-A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi. It cannot be started by a member of an Organization or a Motorcycle Club.
+Een Free Mode-job uit GTA Online: neem ritten aan bij het depot van Downtown Cab Co. op Tangerine Street en Mirror Park Boulevard in East Vinewood, of bij een willekeurige taxi. Een lid van een Organization of Motorcycle Club kan hem niet starten.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -32,12 +32,10 @@ A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tan
 
 ## Gerelateerde pagina’s
 
-- <a href="taxi.html">Taxi driver</a> (Roleplay-idee)
+- <a href="taxi.html">Taxichauffeur</a> (Roleplay-idee)
 
 ## Bronnen
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Work" target="_blank" rel="noopener">GTA Wiki: Taxi Work</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

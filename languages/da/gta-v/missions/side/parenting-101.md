@@ -27,7 +27,7 @@ nav_url: "/da/gta-v/missions/side-missions.html"
 <div><dt>Sted</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Belønning</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
+<div><dt>Belønning</dt><dd><span class="vval">Fællesaktiviteter med Jimmy tilbage for Michael</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spilscripts</dt><dd><span class="vval">Ukendt</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wikien angiver ingen guldmedaljemål.
 
 
 <small>Kilder: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Serviço de guincho"
 parent: "Trabalhos do GTA Online"
 grand_parent: "Profissões"
 nav_order: 5
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Exige um Salvage Yard com um Towtruck. Pegue o caminhão, busque o carro abandonado marcado e leve-o de volta ao pátio, onde é desmontado para aproveitar as…"
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Serviço de guincho
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Exige um Salvage Yard com um Towtruck. Pegue o caminhão, busque o carro abandonado marcado e leve-o de volta ao pátio, onde é desmontado para aproveitar as peças. Só o carro marcado pode ser rebocado.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Páginas relacionadas
 
-- <a href="tow.html">Tow truck driver</a> (Ideia de roleplay)
+- <a href="tow.html">Motorista de guincho</a> (Ideia de roleplay)
 
 ## Fontes
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

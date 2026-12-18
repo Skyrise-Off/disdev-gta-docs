@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část II</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Federal Investigation Bureau / Heist Setups</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Autopia Parkway, La Puerta, Los Santos, El Burro Heights</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Time**: Under 3:00 in total.
-- **Not a Scratch**: The Tow Truck handed over without a scratch.
-- **Truckin**: Max out the speed of the Tow Truck.
+- **Time**: Celkem pod 3:00.
+- **Not a Scratch**: Tow Truck předán bez škrábnutí.
+- **Truckin**: Vyžeň Tow Truck na maximální rychlost.
 
 
 <small>Zdroje: GTA Wiki ([Tow Truck (mission)](https://gta.fandom.com/wiki/Tow_Truck_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

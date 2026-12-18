@@ -19,12 +19,12 @@ nav_url: "/nl/gta-v/companies/security.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Gruppe_Sechs_Logo_2008.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Security</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Beveiliging</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval"><code>LCN: GRU</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Actief</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>Gruppe Sechs Logo 2008.png</code></span></dd></div>
 </dl>
 
@@ -40,5 +40,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Gruppe Sechs (HD Universe)](https://gta.fandom.com/wiki/Gruppe_Sechs_%28HD_Universe%29)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

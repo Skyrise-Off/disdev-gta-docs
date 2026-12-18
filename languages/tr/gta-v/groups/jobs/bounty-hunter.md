@@ -1,21 +1,21 @@
 ---
-title: "Bounty hunter"
+title: "Ödül avcısı"
 parent: "Güvenlik ve ödül avcılığı"
 grand_parent: "Roleplay meslekleri"
 nav_order: 30
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/bounty-hunter.html"
-description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
+description: "Bir kefalet bürosunun aradığı kişileri bulup getirmek. Framework'lerin varsayılan mesleklerinde yer almaz."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bounty hunter
+# Ödül avcısı
 
-Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks.
+Bir kefalet bürosunun aradığı kişileri bulup getirmek. Framework'lerin varsayılan mesleklerinde yer almaz.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -40,18 +40,16 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Tracking a target
-- Bringing a person to a bail office
-- Teaming up with police
+- Hedefi izlemek
+- Bir kişiyi kefalet bürosuna getirmek
+- Polisle iş birliği
 
 ## İlgili sayfalar
 
-- <a href="bail-enforcement.html">Bail Office and bounties</a> (GTA Online)
+- <a href="bail-enforcement.html">Bail Office ve ödüller</a> (GTA Online)
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

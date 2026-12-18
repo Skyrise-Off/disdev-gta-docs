@@ -19,12 +19,12 @@ nav_url: "/es/gta-v/brands/alcohol.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:PatriotBeer-GTAV-Sign.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Beer</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Cerveza</span></dd></div>
 <div><dt>Juegos</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">1776</span></dd></div>
 <div><dt>Símbolo bursátil</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Estado</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Estado</dt><dd><span class="vval">Activa</span></dd></div>
 <div><dt>Archivo del logo</dt><dd><span class="vval"><code>PatriotBeer-GTAV-Sign.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Patriot Beer](https://gta.fandom.com/wiki/Patriot_Beer)). Consultado el 2026-12-13.</small>
-
-<small>Las descripciones técnicas están en inglés.</small>

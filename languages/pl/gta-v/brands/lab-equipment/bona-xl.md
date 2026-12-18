@@ -19,7 +19,7 @@ nav_url: "/pl/gta-v/brands/lab-equipment.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:BonaXL-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj</dt><dd><span class="vval">Medical and chemical processing device manufacturer</span></dd></div>
+<div><dt>Rodzaj</dt><dd><span class="vval">Producent urządzeń medycznych i do obróbki chemicznej</span></dd></div>
 <div><dt>Gry</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Założona</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Bona XL](https://gta.fandom.com/wiki/Bona_XL)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

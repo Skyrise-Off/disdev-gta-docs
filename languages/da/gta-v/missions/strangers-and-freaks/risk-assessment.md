@@ -27,7 +27,7 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Sted</dt><dd><span class="vval">Vinewood Hills, Mount Chiliad</span></dd></div>
 <div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval"><a href="../strangers-and-freaks/liquidity-risk.html">Liquidity Risk</a></span></dd></div>
-<div><dt>Belønning</dt><dd><span class="vval">Unlocks Parachute Jumps</span></dd></div>
+<div><dt>Belønning</dt><dd><span class="vval">Låser Parachute Jumps op</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spilscripts</dt><dd><span class="vval">denne persons scripts: <code>extreme1</code>, <code>extreme2</code>, <code>extreme3</code>, <code>extreme4</code>, <code>launcher_extreme</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljemål
 
-- **Free Faller**: 7 s of free fall before the parachute opens.
-- **Big Air**: 2 s airborne in the bike race.
-- **Downhill King**: Beat Dom on the bike.
+- **Free Faller**: 7 s frit fald, før faldskærmen åbner.
+- **Big Air**: 2 s i luften i cykelløbet.
+- **Downhill King**: Slå Dom på cyklen.
 
 
 <small>Kilder: GTA Wiki ([Risk Assessment](https://gta.fandom.com/wiki/Risk_Assessment)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

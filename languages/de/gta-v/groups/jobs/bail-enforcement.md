@@ -1,21 +1,21 @@
 ---
-title: "Bail Office and bounties"
+title: "Kautionsbüro und Kopfgelder"
 parent: "Jobs in GTA Online"
 grand_parent: "Berufe"
 nav_order: 6
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/bail-enforcement.html"
-description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
+description: "Bottom Dollar Bounties: Kaufe ein Bail Office, übernimm das Geschäft von Maude Eccles und arbeite mit ihrer Tochter Jenette. Zwei Kautionsagenten können…"
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bail Office and bounties
+# Kautionsbüro und Kopfgelder
 
-Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be hired. Targets brought in alive wait in the holding cell of the office.
+Bottom Dollar Bounties: Kaufe ein Bail Office, übernimm das Geschäft von Maude Eccles und arbeite mit ihrer Tochter Jenette. Zwei Kautionsagenten können angeheuert werden. Lebend gestellte Ziele warten in der Zelle des Büros.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -30,12 +30,10 @@ Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccle
 
 ## Verwandte Seiten
 
-- <a href="bounty-hunter.html">Bounty hunter</a> (Roleplay-Idee)
+- <a href="bounty-hunter.html">Kopfgeldjäger</a> (Roleplay-Idee)
 
 ## Quellen
 
 - <a href="https://gta.fandom.com/wiki/Bail_Offices" target="_blank" rel="noopener">GTA Wiki: Bail Offices</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

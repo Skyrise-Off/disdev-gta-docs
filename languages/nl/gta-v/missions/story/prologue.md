@@ -39,8 +39,6 @@ De wiki noemt geen gouden-medaille-doel.
 
 ## Ontgrendelde inhoud
 
-- Access to GTA Online
+- Toegang tot GTA Online
 
 <small>Bronnen: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

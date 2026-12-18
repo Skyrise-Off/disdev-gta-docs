@@ -4,7 +4,7 @@ parent: "Frameworkuri"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/ro/fivem/frameworks/ox-core.html"
-description: "A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs…"
+description: "Un framework de la Overextended (ox_lib, ox_inventory), scris în TypeScript și proiectat în jurul OneSync, al state bags și al entităților de pe server.…"
 lang: "ro"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ox_core
 
-A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs are "groups"; money lives in bank accounts that characters and groups own.
+Un framework de la Overextended (ox_lib, ox_inventory), scris în TypeScript și proiectat în jurul OneSync, al state bags și al entităților de pe server. Joburile și gang-urile sunt "grupuri"; banii se află în conturi bancare deținute de personaje și de grupuri.
 
 <dl class="dd-facts">
 <div><dt>Licență</dt><dd><span class="vval">LGPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and de
 
 ## Instalare
 
-Download a release (or build it with `bun i` and `bun run build`), or use the Overextended txAdmin recipe. Start `oxmysql`, `ox_lib`, `ox_core`, then `ox_target` and `ox_inventory`. Settings are convars (`ox:characterSlots`, `ox:spawnLocation`…).
+Descarcă o versiune (sau construiește-o cu `bun i` și `bun run build`) sau folosește rețeta txAdmin Overextended. Pornește `oxmysql`, `ox_lib`, `ox_core`, apoi `ox_target` și `ox_inventory`. Setările sunt convar-uri (`ox:characterSlots`, `ox:spawnLocation`…).
 
 ```cfg
 ensure oxmysql
@@ -52,8 +52,8 @@ ensure ox_inventory
 | Callback de server | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Copiat" aria-label="Copiază lib.callback.register('res:name', function(source, ...) return true end)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Apel din client | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Copiat" aria-label="Copiază lib.callback.await('res:name', false, ...)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Datele jucătorului (client) | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code><button type="button" class="vcopy" data-copy="-- client OxPlayer: userId, charId, stateId, get(), getGroup()" data-done="Copiat" aria-label="Copiază -- client OxPlayer: userId, charId, stateId, get(), getGroup()" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Conturi de bani | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
-| Tabele din baza de date | `users`, `characters`, `ox_groups`, `accounts`… (created by ox_core on start) |
+| Conturi de bani | Conturi bancare (OxAccount) deținute de un personaj sau de un grup; banii lichizi sunt obiectul `money` din ox_inventory |
+| Tabele din baza de date | `users`, `characters`, `ox_groups`, `accounts`… (create de ox_core la pornire) |
 
 ## Evenimente
 
@@ -70,8 +70,6 @@ ensure ox_inventory
 ## Note
 
 - State bags: `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
-- JavaScript and TypeScript resources use the npm package `@overextended/ox_core`.
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- Resursele JavaScript și TypeScript folosesc pachetul npm `@overextended/ox_core`.
 
 <small>Versiuni: ultima lansare sau versiunea din manifest, văzută pe 2026-12-13. Surse: <a href="https://coxdocs.dev/ox_core" rel="noopener">Documentație</a>, <a href="https://github.com/overextended/ox_core" rel="noopener">GitHub</a>.</small>

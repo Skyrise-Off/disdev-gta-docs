@@ -1,21 +1,21 @@
 ---
-title: "Farm and vineyard worker"
+title: "Farm- und Weinbergarbeiter"
 parent: "Landwirtschaft und Alltag"
 grand_parent: "Roleplay-Jobs"
 nav_order: 26
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/vineyard.html"
-description: "Picking grapes on a farm and turning them into wine."
+description: "Auf einer Farm Trauben pflücken und zu Wein verarbeiten."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Farm and vineyard worker
+# Farm- und Weinbergarbeiter
 
-Picking grapes on a farm and turning them into wine.
+Auf einer Farm Trauben pflücken und zu Wein verarbeiten.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-Idee</span></dd></div>
@@ -49,14 +49,12 @@ Diese Seite ist eine Roleplay-Idee und nichts, was das Spiel zeigt: nur die Jobn
 
 ## Ideen für Aktivitäten
 
-- Harvest rounds
-- Processing
-- Selling the wine
+- Erntegänge
+- Verarbeitung
+- Wein verkaufen
 
 ## Quellen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = vom Spiel gezeigte Jobs und Aktivitäten; frameworks = Standard-Jobs und -Gangs, gelesen im öffentlichen Code (Commit und Datum angegeben); ideas = Roleplay-Job-Ideen von DisDev, keine Fakten des Spiels.
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

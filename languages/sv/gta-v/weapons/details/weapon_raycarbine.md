@@ -8,7 +8,7 @@ permalink: "/sv/gta-v/weapons/details/weapon_raycarbine.html"
 description: "Komponenter och färger enligt FiveM-dokumentationen."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/weapons/machine-guns.html"
+nav_url: "/sv/gta-v/weapons/machine-guns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

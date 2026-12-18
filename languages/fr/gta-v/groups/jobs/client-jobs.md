@@ -1,21 +1,21 @@
 ---
-title: "Client Jobs"
+title: "Missions client"
 parent: "Métiers de GTA Online"
 grand_parent: "Métiers"
 nav_order: 10
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/client-jobs.html"
-description: "Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving…"
+description: "Paige Harris confie six missions via l'écran tactile du Terrorbyte (mise à jour After Hours), par exemple voler de l'or pendant un braquage de banque ou…"
 lang: "fr"
 generated: true
-nav_url: "/fr/gta-vi/groups/jobs.html"
+nav_url: "/fr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Client Jobs
+# Missions client
 
-Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving data drives. Four can be played alone, two need two players.
+Paige Harris confie six missions via l'écran tactile du Terrorbyte (mise à jour After Hours), par exemple voler de l'or pendant un braquage de banque ou récupérer des disques de données. Quatre se jouent seul, deux demandent deux joueurs.
 
 <dl class="dd-facts">
 <div><dt>Mode</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -33,5 +33,3 @@ Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hou
 - <a href="https://gta.fandom.com/wiki/Client_Jobs" target="_blank" rel="noopener">GTA Wiki: Client Jobs</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

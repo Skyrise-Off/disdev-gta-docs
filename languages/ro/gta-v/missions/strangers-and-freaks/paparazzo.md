@@ -35,10 +35,8 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **Smack Down**: Beverly gets his rival on the first try.
-- **Picture Perfect**: Help Beverly take and check 3 photos.
+- **Smack Down**: Beverly îl prinde pe rivalul lui din prima încercare.
+- **Picture Perfect**: Îl ajuți pe Beverly să facă și să verifice 3 fotografii.
 
 
 <small>Surse: GTA Wiki ([Paparazzo](https://gta.fandom.com/wiki/Paparazzo)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

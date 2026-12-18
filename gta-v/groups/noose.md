@@ -7,7 +7,7 @@ nav_exclude: true
 description: "A federal department with a Tactical Response Unit. Its headquarters is in Palomino Highlands and it has a branch at Los Santos International Airport. The…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

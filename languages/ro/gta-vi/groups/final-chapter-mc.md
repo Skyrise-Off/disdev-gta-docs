@@ -4,7 +4,7 @@ parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/final-chapter-mc.html"
-description: "Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the…"
+description: "Club de motocicliști în afara legii din Ambrosia, fondat în 1982, cu evenimente caritabile publice și, în privat, producție de metamfetamină, șantaj și…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"
@@ -14,10 +14,10 @@ nav_url: "/ro/gta-vi/groups/gangs.html"
 
 # Final Chapter MC
 
-Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the local police. Rivals: Donnie Carter, Billy's Thrillbillies. Allies: Ambrosia Police Department. Seen in: Clear Skies, Hometown Heroes, Strangers & Freaks.
+Club de motocicliști în afara legii din Ambrosia, fondat în 1982, cu evenimente caritabile publice și, în privat, producție de metamfetamină, șantaj și rackete. Aliat cu poliția locală. Rivali: Donnie Carter, Billy's Thrillbillies. Aliați: Ambrosia Police Department. Văzut în: Clear Skies, Hometown Heroes, Strangers & Freaks.
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Motorcycle club</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Club de motocicliști</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">Confirmat de mai multe surse</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Ambrosia, Kelly County, Lummox County</span></dd></div>
 </dl>
@@ -28,5 +28,3 @@ Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list (Ambrosia, 4 operations)</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

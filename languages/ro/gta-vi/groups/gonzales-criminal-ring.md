@@ -16,14 +16,14 @@ nav_url: "/ro/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detalii despre poveste. Apasă pentru a afișa.</summary>
 
-Defunct ring known only through the Vice Squad's old operations (Circuit Box, Blizzard); it worked from a hotel in Ocean Beach. Rivals: VCPD Vice Squad. Seen in: backstory only, not playable.
+Rețea dispărută, cunoscută doar prin vechile operațiuni ale Vice Squad (Circuit Box, Blizzard); lucra dintr-un hotel din Ocean Beach. Rivali: VCPD Vice Squad. Văzut în: doar în trecutul poveștii, nu se joacă.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Crime syndicate</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Sindicat criminal</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
-<div><dt>Loc</dt><dd><span class="vval">Ocean Beach (formerly)</span></dd></div>
+<div><dt>Loc</dt><dd><span class="vval">Ocean Beach (în trecut)</span></dd></div>
 </dl>
 
 ## Surse
@@ -31,5 +31,3 @@ Defunct ring known only through the Vice Squad's old operations (Circuit Box, Bl
 - <a href="https://gta.wiki/w/Gonzales_Criminal_Ring" target="_blank" rel="noopener">GTA Wiki: Gonzales Criminal Ring</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

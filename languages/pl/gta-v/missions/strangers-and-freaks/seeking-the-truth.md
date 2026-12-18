@@ -25,7 +25,7 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Zleceniodawca</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Raton Canyon</span></dd></div>
-<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Epsilon website test passed</span></dd></div>
+<div><dt>Odblokowana przez</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, zaliczony test na stronie Epsilon</span></dd></div>
 <div><dt>Odblokowuje</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
 <div><dt>Nagroda</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Osiągnięcie</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Wiki nie podaje celów złotego medalu.
 
 
 <small>Źródła: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

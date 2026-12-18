@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/tobacco.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Debonaire-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Tobacco Company</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Tobaksbolag</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Debonaire](https://gta.fandom.com/wiki/Debonaire)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -4,7 +4,7 @@ parent: "FiveM alapok"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/hu/fivem/basics/resource-structure.html"
-description: "A resource is a folder in resources/ with a fxmanifest.lua. The server can start, stop and restart it at any time. Folders named in brackets, like…"
+description: "A resource a resources/ mappában lévő mappa, benne egy fxmanifest.lua fájllal. A szerver bármikor elindíthatja, leállíthatja és újraindíthatja. A szögletes…"
 lang: "hu"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # Erőforrás felépítése
 
-A resource is a folder in `resources/` with a `fxmanifest.lua`. The server can start, stop and restart it at any time. Folders named in brackets, like `[gameplay]`, are categories: `ensure [gameplay]` starts everything inside.
+A resource a `resources/` mappában lévő mappa, benne egy `fxmanifest.lua` fájllal. A szerver bármikor elindíthatja, leállíthatja és újraindíthatja. A szögletes zárójelben megadott nevű mappák, például a `[gameplay]`, kategóriák: az `ensure [gameplay]` mindent elindít, ami bennük van.
 
-- **Client scripts** run in each player's game: drawing, controls, NUI, natives that act on the local world.
-- **Server scripts** run once on the server: database, money, items, permissions. The server must check everything a client sends.
-- **Shared scripts** run on both sides: configuration, locales, constants.
+- A **client scriptek** minden játékos játékában futnak: rajzolás, irányítás, NUI, a helyi világra ható native-ok.
+- A **server scriptek** egyszer futnak a szerveren: adatbázis, pénz, tárgyak, jogosultságok. A szervernek mindent ellenőriznie kell, amit a kliens küld.
+- A **shared scriptek** mindkét oldalon futnak: konfiguráció, locale-ok, konstansok.
 
-Client and server talk with events (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), with callbacks (ox_lib `lib.callback` or the framework's own), and share state with state bags. Resources call each other with exports.
+A kliens és a szerver eseményekkel (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), callbackekkel (az ox_lib `lib.callback`-je vagy a framework sajátja) kommunikál, az állapotot pedig state bagekkel osztja meg. A resource-ok exportokkal hívják egymást.
 
-Runtimes: **Lua** (CfxLua, Lua 5.4 with vectors, quaternions and backtick hashes like `` `adder` ``), **JavaScript** (ES2017 on the client; Node.js 16 on the server, or 22 with `node_version '22'`) and **C#**.
+Futtatókörnyezetek: **Lua** (CfxLua, Lua 5.4 vektorokkal, quaternionokkal és backtickes hashekkel, például `` `adder` ``), **JavaScript** (ES2017 a kliensen; Node.js 16 a szerveren, vagy 22 a `node_version '22'` megadásával) és **C#**.
 
 ```lua
 -- resource "bank", server side
@@ -30,7 +30,5 @@ exports('getBalance', function(source) return 0 end)
 -- any other server script
 local balance = exports.bank:getBalance(source)
 ```
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 <small>Források: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/). Megtekintve: 2026-12-13.</small>

@@ -25,7 +25,7 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Görevi veren</dt><dd><span class="vval">Peter Dreyfuss</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Vinewood Hills, Los Santos</span></dd></div>
-<div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, all 50 letter scraps found</span></dd></div>
+<div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, 50 mektup parçasının tamamı bulundu</span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">A Mystery, Solved</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 ## Altın madalya hedefleri
 
-- **Cut!**: Dreyfuss must die.
+- **Cut!**: Dreyfuss ölmeli.
 
 
 <small>Kaynaklar: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

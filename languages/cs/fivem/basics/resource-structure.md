@@ -4,7 +4,7 @@ parent: "Základy FiveM"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/cs/fivem/basics/resource-structure.html"
-description: "A resource is a folder in resources/ with a fxmanifest.lua. The server can start, stop and restart it at any time. Folders named in brackets, like…"
+description: "Resource je složka v resources/ s fxmanifest.lua. Server ji může kdykoli spustit, zastavit a restartovat. Složky v hranatých závorkách, například…"
 lang: "cs"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # Stavba zdroje
 
-A resource is a folder in `resources/` with a `fxmanifest.lua`. The server can start, stop and restart it at any time. Folders named in brackets, like `[gameplay]`, are categories: `ensure [gameplay]` starts everything inside.
+Resource je složka v `resources/` s `fxmanifest.lua`. Server ji může kdykoli spustit, zastavit a restartovat. Složky v hranatých závorkách, například `[gameplay]`, jsou kategorie: `ensure [gameplay]` spustí vše uvnitř.
 
-- **Client scripts** run in each player's game: drawing, controls, NUI, natives that act on the local world.
-- **Server scripts** run once on the server: database, money, items, permissions. The server must check everything a client sends.
-- **Shared scripts** run on both sides: configuration, locales, constants.
+- **Klientské skripty** běží ve hře každého hráče: vykreslování, ovládání, NUI, nativy působící na lokální svět.
+- **Serverové skripty** běží jednou na serveru: databáze, peníze, předměty, oprávnění. Server musí zkontrolovat vše, co pošle klient.
+- **Sdílené skripty** běží na obou stranách: konfigurace, lokalizace, konstanty.
 
-Client and server talk with events (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), with callbacks (ox_lib `lib.callback` or the framework's own), and share state with state bags. Resources call each other with exports.
+Klient a server komunikují pomocí eventů (`TriggerServerEvent`, `TriggerClientEvent`, `RegisterNetEvent`), callbacků (`lib.callback` z ox_lib nebo vlastní callbacky frameworku) a sdílejí stav pomocí state bagů. Resourcy se volají navzájem přes exporty.
 
-Runtimes: **Lua** (CfxLua, Lua 5.4 with vectors, quaternions and backtick hashes like `` `adder` ``), **JavaScript** (ES2017 on the client; Node.js 16 on the server, or 22 with `node_version '22'`) and **C#**.
+Runtime: **Lua** (CfxLua, Lua 5.4 s vektory, kvaterniony a hashi v zpětných apostrofech jako `` `adder` ``), **JavaScript** (ES2017 na klientu; Node.js 16 na serveru, nebo 22 s `node_version '22'`) a **C#**.
 
 ```lua
 -- resource "bank", server side
@@ -30,7 +30,5 @@ exports('getBalance', function(source) return 0 end)
 -- any other server script
 local balance = exports.bank:getBalance(source)
 ```
-
-<small>Technické popisy jsou v angličtině.</small>
 
 <small>Zdroje: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/). Navštíveno 2026-12-13.</small>

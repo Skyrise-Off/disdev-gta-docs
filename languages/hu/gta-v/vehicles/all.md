@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 0
 permalink: "/hu/gta-v/vehicles/all.html"
 icon: "search"
+description: "A GTA V és a GTA Online 921 járműve egy oldalon. Keress név, modell vagy márka szerint, vagy szűrj energia, osztály, márka és frissítés szerint; a cím…"
 lang: "hu"
 generated: true
 ---

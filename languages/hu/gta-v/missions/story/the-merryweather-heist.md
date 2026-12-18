@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Los Santos, II. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
@@ -37,17 +37,15 @@ Ez a küldetés rablás: [The Merryweather Heist](../../heists/the-merryweather-
 
 ## Aranyérem-célok
 
-- **Headshots**: 12 headshot kills.
-- **Accuracy**: Shooting accuracy: 80% or better.
-- **Ninja**: 12 stealth kills.
-- **No Alarms**: Reach the inside of the ship unseen.
-- **Container Hunter**: Container located in under 60 s.
-- **Salvager**: Container located in under 02:00.
-- **Time**: Under 14:30 in total.
-- **Show no Mercenary**: Every Merryweather pursuer killed.
-- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
+- **Headshots**: 12 fejlövéses ölés.
+- **Accuracy**: Lövési pontosság: 80% vagy jobb.
+- **Ninja**: 12 csendes ölés.
+- **No Alarms**: Jutás a hajó belsejébe észrevétlenül.
+- **Container Hunter**: A konténer megtalálva 60 másodpercen belül.
+- **Salvager**: A konténer megtalálva 02:00 alatt.
+- **Time**: Összesen 14:30 alatt.
+- **Show no Mercenary**: Minden Merryweather üldöző megölve.
+- **Weathering the Storm**: A Merryweather üldözők lerázva 04:00 alatt.
 
 
 <small>Források: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

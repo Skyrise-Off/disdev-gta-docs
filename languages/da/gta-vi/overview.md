@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 1
 permalink: "/da/gta-vi/overview.html"
 icon: "rocket"
-description: "Grand Theft Auto VI is the latest main game of the Grand Theft Auto series, released on 19 November 2026, developed and published by Rockstar Games. This…"
+description: "Grand Theft Auto VI er det seneste hovedspil i Grand Theft Auto-serien, udgivet den 19. november 2026 og udviklet og udgivet af Rockstar Games. Denne side…"
 lang: "da"
 generated: true
 ---
@@ -13,65 +13,63 @@ generated: true
 
 # Overblik og udgivelse
 
-Grand Theft Auto VI is the latest main game of the Grand Theft Auto series, released on 19 November 2026, developed and published by Rockstar Games. This page keeps only facts that Rockstar states itself or that serious sources report, each with a link. Rumours are not listed. Last check: 14 December 2026.
+Grand Theft Auto VI er det seneste hovedspil i Grand Theft Auto-serien, udgivet den 19. november 2026 og udviklet og udgivet af Rockstar Games. Denne side indeholder kun fakta, som Rockstar selv oplyser, eller som troværdige kilder rapporterer, hver med et link. Rygter er ikke medtaget. Sidst kontrolleret: 14. december 2026.
 
-## Release (official)
+## Udgivelse (officiel)
 
-| Fact | Value | Source |
+| Fakta | Værdi | Kilde |
 |---|---|---|
-| Release date | 19 November 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [official site](https://www.rockstargames.com/VI) ("Now Available") |
-| Platforms | PlayStation 5 (PS5 Pro Enhanced) and Xbox Series X\|S | [Official site](https://www.rockstargames.com/VI), [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| PlayStation 4 | Not available | [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| PC | No release announced by Rockstar (its official page lists PS5 and Xbox Series X\|S only) | [Official site](https://www.rockstargames.com/VI) |
-| Mode | Single-player | [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| Setting | Vice City and the state of Leonida, USA | [Official site](https://www.rockstargames.com/VI), see [Locations](locations.md) |
-| Main characters | Jason and Lucia, see [Characters](characters.md) | [Official site](https://www.rockstargames.com/VI/lucia) |
-| Age rating | ESRB Mature | [Official site](https://www.rockstargames.com/VI) (footer) |
+| Udgivelsesdato | 19. november 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [officielt websted](https://www.rockstargames.com/VI) ("Now Available") |
+| Platforme | PlayStation 5 (PS5 Pro Enhanced) og Xbox Series X\|S | [Officielt websted](https://www.rockstargames.com/VI), [side i PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| PlayStation 4 | Ikke tilgængelig | [Side i PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| PC | Ingen udgivelse annonceret af Rockstar (dets officielle side nævner kun PS5 og Xbox Series X\|S) | [Officielt websted](https://www.rockstargames.com/VI) |
+| Tilstand | Singleplayer | [Side i PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| Univers | Vice City og delstaten Leonida, USA | [Officielt websted](https://www.rockstargames.com/VI), se [Steder](locations.md) |
+| Hovedpersoner | Jason og Lucia, se [Karakterer](characters.md) | [Officielt websted](https://www.rockstargames.com/VI/lucia) |
+| Aldersgrænse | ESRB Mature | [Officielt websted](https://www.rockstargames.com/VI) (sidefod) |
 
-## Release history
+## Udgivelseshistorik
 
-| Date | Event | Source |
+| Dato | Begivenhed | Kilde |
 |---|---|---|
-| December 2023 | First trailer | [Wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) (secondary source) |
-| 2 May 2025 | Rockstar moves the release to 26 May 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026), [Rockstar on X](https://x.com/RockstarGames/status/1918265468076605706) |
-| 6 May 2025 | Rockstar shows six regions of Leonida | [Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi) |
-| 6 November 2025 | Rockstar moves the release to 19 November 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [Rockstar on X](https://x.com/RockstarGames/status/1986540361011880167) |
-| 19 November 2026 | Release on PlayStation 5 and Xbox Series X\|S | [Official site](https://www.rockstargames.com/VI) |
+| December 2023 | Første trailer | [Wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) (sekundær kilde) |
+| 2. maj 2025 | Rockstar flytter udgivelsen til 26. maj 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026), [Rockstar på X](https://x.com/RockstarGames/status/1918265468076605706) |
+| 6. maj 2025 | Rockstar viser seks regioner i Leonida | [Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi) |
+| 6. november 2025 | Rockstar flytter udgivelsen til 19. november 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [Rockstar på X](https://x.com/RockstarGames/status/1986540361011880167) |
+| 19. november 2026 | Udgivelse til PlayStation 5 og Xbox Series X\|S | [Officielt websted](https://www.rockstargames.com/VI) |
 
-The announcement dates (2 May and 6 November 2025) are the publication dates of Rockstar's posts on X, linked in the table.
+Annonceringsdatoerne (2. maj og 6. november 2025) er udgivelsesdatoerne for Rockstars opslag på X, som er linket i tabellen.
 
-## Editions and extras named on the official site
+## Udgaver og ekstraindhold nævnt på det officielle websted
 
-Names only, no prices: GTA+ (member benefits for console), Ultimate Edition, Vintage Vice City Pack (digital add-on), The Vice City Collection (collector's box). Source: [official site](https://www.rockstargames.com/VI).
+Kun navne, ingen priser: GTA+ (medlemsfordele til konsol), Ultimate Edition, Vintage Vice City Pack (digitalt tilføjelsesindhold), The Vice City Collection (samlerboks). Kilde: [officielt websted](https://www.rockstargames.com/VI).
 
-## FiveM, Cfx.re and modding
+## FiveM, Cfx.re og modding
 
-- **GTA VI on FiveM or RedM: no announcement.** As of 14 December 2026 we found no statement from Cfx.re or Rockstar that FiveM works with GTA VI, and Rockstar announced no PC version. FiveM still runs on GTA V.
-- Context that is not about GTA VI itself:
-  - August 2023: Rockstar acquired Cfx.re, the team behind FiveM and RedM ([GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/)). Cfx.re then said the partnership concerned FiveM and RedM, not Rockstar's other projects ([Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/)).
-  - March 2026: Cfx.re announced FiveM for GTA V Enhanced, reported by [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/) (we did not read the Cfx.re post itself).
-  - 10 September 2026: Rockstar published its Mod Guidelines ahead of GTA VI. Per [Game Developer](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down) (22 September 2026), they apply to GTA V and Red Dead Redemption 2, and multiplayer modding is limited to Rockstar's licensed Creator Platform. The article does not name FiveM, Cfx.re or roleplay servers.
-- For a FiveM developer today: nothing in GTA VI can be scripted with FiveM natives, and no GTA VI data (models, hashes, zones, natives) is public in our sources. This page will be extended if Cfx.re or Rockstar announce anything.
+- **GTA VI på FiveM eller RedM: ingen annoncering.** Pr. 14. december 2026 har vi ikke fundet nogen udtalelse fra Cfx.re eller Rockstar om, at FiveM virker med GTA VI, og Rockstar har ikke annonceret nogen PC-version. FiveM kører stadig på GTA V.
+- Kontekst, der ikke handler om selve GTA VI:
+  - August 2023: Rockstar overtog Cfx.re, teamet bag FiveM og RedM ([GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/)). Cfx.re sagde derefter, at partnerskabet gjaldt FiveM og RedM og ikke Rockstars andre projekter ([Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/)).
+  - Marts 2026: Cfx.re annoncerede FiveM til GTA V Enhanced, rapporteret af [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/) (vi har ikke læst selve opslaget fra Cfx.re).
+  - 10. september 2026: Rockstar udgav sine Mod Guidelines forud for GTA VI. Ifølge [Game Developer](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down) (22. september 2026) gælder de for GTA V og Red Dead Redemption 2, og multiplayer-modding er begrænset til Rockstars licenserede Creator Platform. Artiklen nævner hverken FiveM, Cfx.re eller roleplay-servere.
+- For en FiveM-udvikler i dag: intet i GTA VI kan scriptes med FiveM-natives, og ingen GTA VI-data (modeller, hashes, zoner, natives) er offentlige i vores kilder. Denne side udvides, hvis Cfx.re eller Rockstar annoncerer noget.
 
-## More facts from the GTA Wiki (not verified)
+## Flere fakta fra GTA Wiki (ikke verificeret)
 
-From the [GTA Wiki article](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) and the [GTABase hub page](https://www.gtabase.com/fr/gta-6/), read on 14 December 2026. Rockstar does not state these itself on the pages we read, so treat them as **unverified**.
+Fra [GTA Wiki-artiklen](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) og [GTABase-oversigtssiden](https://www.gtabase.com/fr/gta-6/), læst den 14. december 2026. Rockstar oplyser ikke selv disse fakta på de sider, vi har læst, så betragt dem som **ikke verificerede**.
 
-| Fact | Value | Source |
+| Fakta | Værdi | Kilde |
 |---|---|---|
-| Developer and publisher | Rockstar Studios develops, Rockstar Games publishes | GTA Wiki, GTABase |
-| Series position | Seventh game of the HD Universe, 17th of the series (the wiki counts) | GTA Wiki |
-| Premise | A criminal couple, Jason Duval and Lucia Caminos, face a job that goes wrong and a conspiracy across Leonida | GTA Wiki |
-| Story structure | A prologue and five chapters | GTA Wiki |
-| First female protagonist | Lucia is the first female main protagonist of the series | GTABase (single source) |
-| Online mode | No successor to GTA Online announced | GTA Wiki |
-| Timeline | The wiki places the story in 2026 and 2027; GTABase gives 2026. The two sources disagree | GTA Wiki, GTABase |
-| Code name | "Project Americas" in press reports | GTA Wiki (single source) |
+| Udvikler og udgiver | Rockstar Studios udvikler, Rockstar Games udgiver | GTA Wiki, GTABase |
+| Placering i serien | Syvende spil i HD-universet, 17. i serien (wikien tæller) | GTA Wiki |
+| Præmis | Et kriminelt par, Jason Duval og Lucia Caminos, står over for et job, der går galt, og en sammensværgelse i hele Leonida | GTA Wiki |
+| Historiens opbygning | En prolog og fem kapitler | GTA Wiki |
+| Første kvindelige hovedperson | Lucia er seriens første kvindelige hovedperson | GTABase (enkelt kilde) |
+| Onlinetilstand | Ingen efterfølger til GTA Online annonceret | GTA Wiki |
+| Tidslinje | Wikien placerer historien i 2026 og 2027; GTABase angiver 2026. De to kilder er uenige | GTA Wiki, GTABase |
+| Kodenavn | "Project Americas" i pressen | GTA Wiki (enkelt kilde) |
 
-See also [Gameplay](gameplay.md) for the systems reported by the community.
+Se også [Gameplay](gameplay.md) for de systemer, fællesskabet har rapporteret.
 
-## Not listed here
+## Ikke medtaget her
 
-Map size, interior counts, animation and dialogue counts, plot details, endings, prices, news headlines, leaks and every other unconfirmed claim: they are rumours or community estimates, not facts.
-
-<small>Tekniske beskrivelser er på engelsk.</small>
+Kortets størrelse, antal interiører, antal animationer og dialoger, handlingsdetaljer, slutninger, priser, nyhedsoverskrifter, lækager og enhver anden ubekræftet påstand: de er rygter eller fællesskabets skøn, ikke fakta.

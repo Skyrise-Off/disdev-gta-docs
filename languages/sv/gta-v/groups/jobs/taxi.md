@@ -1,21 +1,21 @@
 ---
-title: "Taxi driver"
+title: "Taxichaufför"
 parent: "Transport och leverans"
 grand_parent: "Roleplay-yrken"
 nav_order: 18
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/taxi.html"
-description: "Drivers who carry players across the city for a fare."
+description: "Förare som kör spelare genom staden mot betalning."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi driver
+# Taxichaufför
 
-Drivers who carry players across the city for a fare.
+Förare som kör spelare genom staden mot betalning.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -42,19 +42,17 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Fares from the street or the radio
-- Airport runs
-- Night shifts
+- Resor från gatan eller radion
+- Flygplatsturer
+- Nattpass
 
 ## Relaterade sidor
 
-- <a href="taxi-jobs.html">Taxi jobs</a> (Berättelseläge)
-- <a href="taxi-work.html">Taxi Work</a> (GTA Online)
+- <a href="taxi-jobs.html">Taxijobb</a> (Berättelseläge)
+- <a href="taxi-work.html">Taxiarbete</a> (GTA Online)
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

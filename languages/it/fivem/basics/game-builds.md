@@ -4,7 +4,7 @@ parent: "Basi di FiveM"
 grand_parent: "FiveM"
 nav_order: 7
 permalink: "/it/fivem/basics/game-builds.html"
-description: "sv_enforceGameBuild sets which game update (DLC content) every player loads. Each build includes everything before it. Set it at startup (number or alias),…"
+description: "sv_enforceGameBuild stabilisce quale aggiornamento del gioco (contenuti DLC) carica ogni giocatore. Ogni build include tutto ciò che la precede. Impostalo…"
 lang: "it"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # Build del gioco
 
-`sv_enforceGameBuild` sets which game update (DLC content) every player loads. Each build includes everything before it. Set it at startup (number or alias), or require a minimum in a manifest with `dependency '/gameBuild:<value>'`.
+`sv_enforceGameBuild` stabilisce quale aggiornamento del gioco (contenuti DLC) carica ogni giocatore. Ogni build include tutto ciò che la precede. Impostalo all'avvio (numero o alias) oppure richiedi un minimo in un manifest con `dependency '/gameBuild:<value>'`.
 
 Tutti i dettagli (impostazione, Legacy ed Enhanced, controllo nel codice, errori comuni, contenuto di ogni build): [sv_enforceGameBuild](sv-enforcegamebuild.md).
 
@@ -38,10 +38,8 @@ Tutti i dettagli (impostazione, Legacy ed Enhanced, controllo nel codice, errori
 | <code>sv_enforceGameBuild 3751</code><button type="button" class="vcopy" data-copy="sv_enforceGameBuild 3751" data-done="Copiato" aria-label="Copia sv_enforceGameBuild 3751" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> | `mp2025_02` | A Safehouse in the Hills | 2025 |
 | <code>sv_enforceGameBuild 3889</code><button type="button" class="vcopy" data-copy="sv_enforceGameBuild 3889" data-done="Copiato" aria-label="Copia sv_enforceGameBuild 3889" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> | `mp2026_01` | The Kortz Center Heist | 2026 |
 
-- FiveM for GTA V Enhanced supports only the latest build, loaded when the convar is missing; `sv_enforceGameBuild 1` gives the base game without DLC. The older builds apply to FiveM Legacy.
-- Build 1604 also contains every update released before Arena War (2013 to 2018).
-- Some content of the game data exists only on GTA V Enhanced: the five Expanded & Enhanced vehicles (pack `mpg9ec`) do not spawn on FiveM Legacy. They are marked « Enhanced only » in our [vehicle catalogue](../../gta-v/vehicles/catalogue/index.md).
-
-<small>Le descrizioni tecniche sono in inglese.</small>
+- FiveM per GTA V Enhanced supporta solo l'ultima build, caricata quando la convar manca; `sv_enforceGameBuild 1` dà il gioco base senza DLC. Le build precedenti valgono per FiveM Legacy.
+- La build 1604 contiene anche tutti gli aggiornamenti usciti prima di Arena War (dal 2013 al 2018).
+- Alcuni contenuti dei dati di gioco esistono solo su GTA V Enhanced: i cinque veicoli Expanded & Enhanced (pack `mpg9ec`) non compaiono su FiveM Legacy. Sono contrassegnati « Enhanced only » nel nostro [catalogo veicoli](../../gta-v/vehicles/catalogue/index.md).
 
 <small>Fonti: [Cfx documentation](https://docs.fivem.net/docs/server-manual/server-commands/#sv_enforcegamebuild-build). Consultato il 2026-12-13.</small>

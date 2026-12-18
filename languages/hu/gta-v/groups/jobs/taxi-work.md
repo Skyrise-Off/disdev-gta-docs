@@ -1,21 +1,21 @@
 ---
-title: "Taxi Work"
+title: "Taxizás"
 parent: "A GTA Online munkái"
 grand_parent: "Foglalkozások"
 nav_order: 4
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/taxi-work.html"
-description: "A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi.…"
+description: "A GTA Online Free Mode munkája: vegyél fel utasokat a East Vinewood-i Tangerine Street és Mirror Park Boulevard sarkán lévő Downtown Cab Co. telephelyen,…"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi Work
+# Taxizás
 
-A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tangerine Street and Mirror Park Boulevard in East Vinewood, or from any taxi. It cannot be started by a member of an Organization or a Motorcycle Club.
+A GTA Online Free Mode munkája: vegyél fel utasokat a East Vinewood-i Tangerine Street és Mirror Park Boulevard sarkán lévő Downtown Cab Co. telephelyen, vagy bármelyik taxiból. Szervezet vagy Motoros Klub tagja nem indíthatja el.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -32,12 +32,10 @@ A Free Mode job of GTA Online: take fares from the Downtown Cab Co. depot on Tan
 
 ## Kapcsolódó oldalak
 
-- <a href="taxi.html">Taxi driver</a> (Roleplay-ötlet)
+- <a href="taxi.html">Taxisofőr</a> (Roleplay-ötlet)
 
 ## Források
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Work" target="_blank" rel="noopener">GTA Wiki: Taxi Work</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

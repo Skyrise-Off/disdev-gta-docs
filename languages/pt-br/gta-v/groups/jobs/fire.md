@@ -1,21 +1,21 @@
 ---
-title: "Firefighter"
+title: "Bombeiro"
 parent: "Serviços públicos"
 grand_parent: "Trabalhos de roleplay"
 nav_order: 16
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/jobs/fire.html"
-description: "The fire department. The base QBCore and Qbox job lists have no fire job: servers add it themselves."
+description: "O corpo de bombeiros. As listas de empregos base do QBCore e do Qbox não têm emprego de bombeiro: os servidores o adicionam por conta própria."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Firefighter
+# Bombeiro
 
-The fire department. The base QBCore and Qbox job lists have no fire job: servers add it themselves.
+O corpo de bombeiros. As listas de empregos base do QBCore e do Qbox não têm emprego de bombeiro: os servidores o adicionam por conta própria.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">Ideia de roleplay</span></dd></div>
@@ -51,14 +51,12 @@ Esta página é uma ideia de roleplay, não algo que o jogo mostra: só os nomes
 
 ## Ideias de atividades
 
-- Fire calls
-- Vehicle rescue
-- Fire safety checks in businesses
+- Chamados de incêndio
+- Resgate em veículos
+- Vistorias de segurança contra incêndio em comércios
 
 ## Fontes
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = empregos e atividades mostrados pelo jogo; frameworks = empregos e gangues padrão lidos no código público (commit e data indicados); ideas = ideias de empregos de roleplay da DisDev, não fatos do jogo.
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part III</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část III</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Lester Crest</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Michael De Santa, Franklin Clinton, Trevor Philips</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">La Mesa, East Los Santos</span></dd></div>
@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 ## Cíle zlaté medaile
 
-- **Sneak Thief**: Take the Cutter unseen.
-- **Time**: Under 05:00 in total.
+- **Sneak Thief**: Vezmi Cutter bez povšimnutí.
+- **Time**: Celkem pod 05:00.
 
 
 <small>Zdroje: GTA Wiki ([Driller](https://gta.fandom.com/wiki/Driller)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

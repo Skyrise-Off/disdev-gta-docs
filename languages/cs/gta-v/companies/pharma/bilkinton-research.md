@@ -19,7 +19,7 @@ nav_url: "/cs/gta-v/companies/pharma.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:BilkintonResearch-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Pharmaceuticals</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Farmacie</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Bilkinton Research](https://gta.fandom.com/wiki/Bilkinton_Research)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

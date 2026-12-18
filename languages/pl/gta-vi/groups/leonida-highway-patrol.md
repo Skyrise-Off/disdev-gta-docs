@@ -16,14 +16,14 @@ nav_url: "/pl/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: szczegóły fabuły. Kliknij, aby pokazać.</summary>
 
-Statewide highway police; station on US Route 628 in Lummox County. Livery: black and tan, black and gold plates. Allies: VCPD, VDPD. Seen in: The Cartel Heist (Forced Breakout).
+Stanowa policja drogowa; posterunek przy US Route 628 w hrabstwie Lummox. Malowanie: czarno-beżowe, czarno-złote tablice. Sojusznicy: VCPD, VDPD. Występuje w: The Cartel Heist (Forced Breakout).
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">State police</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Policja stanowa</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div>
-<div><dt>Miejsce</dt><dd><span class="vval">statewide highways, Lummox County (station)</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">autostrady w całym stanie, Lummox County (posterunek)</span></dd></div>
 </dl>
 
 ## Źródła
@@ -31,5 +31,3 @@ Statewide highway police; station on US Route 628 in Lummox County. Livery: blac
 - <a href="https://gta.wiki/w/Leonida_Highway_Patrol" target="_blank" rel="noopener">GTA Wiki: Leonida Highway Patrol</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

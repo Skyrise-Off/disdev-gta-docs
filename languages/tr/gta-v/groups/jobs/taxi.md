@@ -1,21 +1,21 @@
 ---
-title: "Taxi driver"
+title: "Taksi şoförü"
 parent: "Ulaşım ve teslimat"
 grand_parent: "Roleplay meslekleri"
 nav_order: 18
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/taxi.html"
-description: "Drivers who carry players across the city for a fare."
+description: "Oyuncuları ücret karşılığı şehirde taşıyan şoförler."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi driver
+# Taksi şoförü
 
-Drivers who carry players across the city for a fare.
+Oyuncuları ücret karşılığı şehirde taşıyan şoförler.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -42,19 +42,17 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Fares from the street or the radio
-- Airport runs
-- Night shifts
+- Sokaktan veya telsizden yolcular
+- Havalimanı seferleri
+- Gece vardiyaları
 
 ## İlgili sayfalar
 
-- <a href="taxi-jobs.html">Taxi jobs</a> (Hikâye modu)
-- <a href="taxi-work.html">Taxi Work</a> (GTA Online)
+- <a href="taxi-jobs.html">Taksi işleri</a> (Hikâye modu)
+- <a href="taxi-work.html">Taksi işleri</a> (GTA Online)
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

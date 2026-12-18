@@ -27,7 +27,7 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Místo</dt><dd><span class="vval">Neznámé</span></dd></div>
 <div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a></span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Odměna</dt><dd><span class="vval">$10,000 per bail jumper (if brought alive), $5,000 per bail jumper (if killed)</span></dd></div>
+<div><dt>Odměna</dt><dd><span class="vval">10 000 $ za každého uprchlíka před soudem (pokud je přiveden živý), 5 000 $ za každého uprchlíka před soudem (pokud je zabit)</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Herní skripty</dt><dd><span class="vval">skripty této postavy: <code>maude1</code>, <code>bailbond1</code>, <code>bailbond2</code>, <code>bailbond3</code>, <code>bailbond4</code>, <code>launcher_maude</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki neuvádí žádný cíl zlaté medaile.
 
 
 <small>Zdroje: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

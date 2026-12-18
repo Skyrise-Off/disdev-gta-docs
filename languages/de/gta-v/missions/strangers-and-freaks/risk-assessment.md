@@ -27,7 +27,7 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Ort</dt><dd><span class="vval">Vinewood Hills, Mount Chiliad</span></dd></div>
 <div><dt>Freigeschaltet durch</dt><dd><span class="vval"><a href="../story/minor-turbulence.html">Minor Turbulence</a></span></dd></div>
 <div><dt>Schaltet frei</dt><dd><span class="vval"><a href="../strangers-and-freaks/liquidity-risk.html">Liquidity Risk</a></span></dd></div>
-<div><dt>Belohnung</dt><dd><span class="vval">Unlocks Parachute Jumps</span></dd></div>
+<div><dt>Belohnung</dt><dd><span class="vval">Schaltet Fallschirmsprünge frei</span></dd></div>
 <div><dt>Erfolg</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Spielskripte</dt><dd><span class="vval">Skripte dieses Charakters: <code>extreme1</code>, <code>extreme2</code>, <code>extreme3</code>, <code>extreme4</code>, <code>launcher_extreme</code></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
 
 ## Goldmedaillen-Ziele
 
-- **Free Faller**: 7 s of free fall before the parachute opens.
-- **Big Air**: 2 s airborne in the bike race.
-- **Downhill King**: Beat Dom on the bike.
+- **Free Faller**: 7 s freier Fall, bevor sich der Fallschirm öffnet.
+- **Big Air**: 2 s in der Luft beim Motorradrennen.
+- **Downhill King**: Dom auf dem Motorrad schlagen.
 
 
 <small>Quellen: GTA Wiki ([Risk Assessment](https://gta.fandom.com/wiki/Risk_Assessment)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -4,7 +4,7 @@ parent: "Keretrendszerek"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/hu/fivem/frameworks/ox-core.html"
-description: "A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs…"
+description: "Az Overextended (ox_lib, ox_inventory) frameworkje, TypeScriptben írva, a OneSync-re, a state bagekre és a szerveroldali entitásokra tervezve. A munkák és a…"
 lang: "hu"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ox_core
 
-A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs are "groups"; money lives in bank accounts that characters and groups own.
+Az Overextended (ox_lib, ox_inventory) frameworkje, TypeScriptben írva, a OneSync-re, a state bagekre és a szerveroldali entitásokra tervezve. A munkák és a bandák „csoportok”; a pénz olyan bankszámlákon van, amelyeknek karakterek és csoportok a tulajdonosai.
 
 <dl class="dd-facts">
 <div><dt>Licenc</dt><dd><span class="vval">LGPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and de
 
 ## Telepítés
 
-Download a release (or build it with `bun i` and `bun run build`), or use the Overextended txAdmin recipe. Start `oxmysql`, `ox_lib`, `ox_core`, then `ox_target` and `ox_inventory`. Settings are convars (`ox:characterSlots`, `ox:spawnLocation`…).
+Tölts le egy kiadást (vagy építsd meg a `bun i` és a `bun run build` paranccsal), vagy használd az Overextended txAdmin recipe-jét. Indítsd el az `oxmysql`, `ox_lib`, `ox_core` resource-okat, majd az `ox_target`-et és az `ox_inventory`-t. A beállítások convarok (`ox:characterSlots`, `ox:spawnLocation`…).
 
 ```cfg
 ensure oxmysql
@@ -52,8 +52,8 @@ ensure ox_inventory
 | Szerver-callback | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Másolva" aria-label="Másolás lib.callback.register('res:name', function(source, ...) return true end)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Hívás a kliensről | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Másolva" aria-label="Másolás lib.callback.await('res:name', false, ...)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Játékosadatok (kliens) | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code><button type="button" class="vcopy" data-copy="-- client OxPlayer: userId, charId, stateId, get(), getGroup()" data-done="Másolva" aria-label="Másolás -- client OxPlayer: userId, charId, stateId, get(), getGroup()" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Pénzszámlák | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
-| Adatbázistáblák | `users`, `characters`, `ox_groups`, `accounts`… (created by ox_core on start) |
+| Pénzszámlák | Bankszámlák (OxAccount), amelyeknek egy karakter vagy egy csoport a tulajdonosa; a készpénz az ox_inventory `money` tárgya |
+| Adatbázistáblák | `users`, `characters`, `ox_groups`, `accounts`… (az ox_core hozza létre indításkor) |
 
 ## Eventek
 
@@ -69,9 +69,7 @@ ensure ox_inventory
 
 ## Megjegyzések
 
-- State bags: `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
-- JavaScript and TypeScript resources use the npm package `@overextended/ox_core`.
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- State bagek: `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
+- A JavaScript és TypeScript resource-ok az `@overextended/ox_core` npm csomagot használják.
 
 <small>Verziók: a legutóbbi kiadás vagy manifest-verzió, 2026-12-13-i állapot. Források: <a href="https://coxdocs.dev/ox_core" rel="noopener">Dokumentáció</a>, <a href="https://github.com/overextended/ox_core" rel="noopener">GitHub</a>.</small>

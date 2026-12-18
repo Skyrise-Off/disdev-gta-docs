@@ -35,9 +35,7 @@ nav_url: "/ro/gta-v/missions/side-missions.html"
 
 ## Obiective pentru medalia de aur
 
-- **No Fly Zone**: Target's helicopter shot down.
+- **No Fly Zone**: Elicopterul țintei doborât.
 
 
 <small>Surse: GTA Wiki ([The Construction Assassination](https://gta.fandom.com/wiki/The_Construction_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

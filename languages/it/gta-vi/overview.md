@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 1
 permalink: "/it/gta-vi/overview.html"
 icon: "rocket"
-description: "Grand Theft Auto VI is the latest main game of the Grand Theft Auto series, released on 19 November 2026, developed and published by Rockstar Games. This…"
+description: "Grand Theft Auto VI è l'ultimo capitolo principale della serie Grand Theft Auto, uscito il 19 novembre 2026, sviluppato e pubblicato da Rockstar Games.…"
 lang: "it"
 generated: true
 ---
@@ -13,65 +13,63 @@ generated: true
 
 # Panoramica e uscita
 
-Grand Theft Auto VI is the latest main game of the Grand Theft Auto series, released on 19 November 2026, developed and published by Rockstar Games. This page keeps only facts that Rockstar states itself or that serious sources report, each with a link. Rumours are not listed. Last check: 14 December 2026.
+Grand Theft Auto VI è l'ultimo capitolo principale della serie Grand Theft Auto, uscito il 19 novembre 2026, sviluppato e pubblicato da Rockstar Games. Questa pagina riporta solo fatti dichiarati da Rockstar stessa o da fonti autorevoli, ciascuno con un link. Le voci di corridoio non sono elencate. Ultimo controllo: 14 dicembre 2026.
 
-## Release (official)
+## Uscita (ufficiale)
 
-| Fact | Value | Source |
+| Fatto | Valore | Fonte |
 |---|---|---|
-| Release date | 19 November 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [official site](https://www.rockstargames.com/VI) ("Now Available") |
-| Platforms | PlayStation 5 (PS5 Pro Enhanced) and Xbox Series X\|S | [Official site](https://www.rockstargames.com/VI), [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| PlayStation 4 | Not available | [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| PC | No release announced by Rockstar (its official page lists PS5 and Xbox Series X\|S only) | [Official site](https://www.rockstargames.com/VI) |
-| Mode | Single-player | [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
-| Setting | Vice City and the state of Leonida, USA | [Official site](https://www.rockstargames.com/VI), see [Locations](locations.md) |
-| Main characters | Jason and Lucia, see [Characters](characters.md) | [Official site](https://www.rockstargames.com/VI/lucia) |
-| Age rating | ESRB Mature | [Official site](https://www.rockstargames.com/VI) (footer) |
+| Data di uscita | 19 novembre 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [sito ufficiale](https://www.rockstargames.com/VI) ("Now Available") |
+| Piattaforme | PlayStation 5 (PS5 Pro Enhanced) e Xbox Series X\|S | [Sito ufficiale](https://www.rockstargames.com/VI), [pagina del PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| PlayStation 4 | Non disponibile | [Pagina del PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| PC | Nessuna uscita annunciata da Rockstar (la sua pagina ufficiale elenca solo PS5 e Xbox Series X\|S) | [Sito ufficiale](https://www.rockstargames.com/VI) |
+| Modalità | Giocatore singolo | [Pagina del PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/) |
+| Ambientazione | Vice City e lo stato di Leonida, USA | [Sito ufficiale](https://www.rockstargames.com/VI), vedi [Luoghi](locations.md) |
+| Protagonisti | Jason e Lucia, vedi [Personaggi](characters.md) | [Sito ufficiale](https://www.rockstargames.com/VI/lucia) |
+| Classificazione per età | ESRB Mature | [Sito ufficiale](https://www.rockstargames.com/VI) (piè di pagina) |
 
-## Release history
+## Cronologia dell'uscita
 
-| Date | Event | Source |
+| Data | Evento | Fonte |
 |---|---|---|
-| December 2023 | First trailer | [Wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) (secondary source) |
-| 2 May 2025 | Rockstar moves the release to 26 May 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026), [Rockstar on X](https://x.com/RockstarGames/status/1918265468076605706) |
-| 6 May 2025 | Rockstar shows six regions of Leonida | [Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi) |
-| 6 November 2025 | Rockstar moves the release to 19 November 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [Rockstar on X](https://x.com/RockstarGames/status/1986540361011880167) |
-| 19 November 2026 | Release on PlayStation 5 and Xbox Series X\|S | [Official site](https://www.rockstargames.com/VI) |
+| Dicembre 2023 | Primo trailer | [Wikipedia](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) (fonte secondaria) |
+| 2 maggio 2025 | Rockstar sposta l'uscita al 26 maggio 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026), [Rockstar su X](https://x.com/RockstarGames/status/1918265468076605706) |
+| 6 maggio 2025 | Rockstar mostra sei regioni di Leonida | [Game Informer](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi) |
+| 6 novembre 2025 | Rockstar sposta l'uscita al 19 novembre 2026 | [Rockstar newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [Rockstar su X](https://x.com/RockstarGames/status/1986540361011880167) |
+| 19 novembre 2026 | Uscita su PlayStation 5 e Xbox Series X\|S | [Sito ufficiale](https://www.rockstargames.com/VI) |
 
-The announcement dates (2 May and 6 November 2025) are the publication dates of Rockstar's posts on X, linked in the table.
+Le date degli annunci (2 maggio e 6 novembre 2025) sono le date di pubblicazione dei post di Rockstar su X, collegati nella tabella.
 
-## Editions and extras named on the official site
+## Edizioni ed extra citati sul sito ufficiale
 
-Names only, no prices: GTA+ (member benefits for console), Ultimate Edition, Vintage Vice City Pack (digital add-on), The Vice City Collection (collector's box). Source: [official site](https://www.rockstargames.com/VI).
+Solo i nomi, senza prezzi: GTA+ (vantaggi per gli abbonati su console), Ultimate Edition, Vintage Vice City Pack (contenuto digitale aggiuntivo), The Vice City Collection (scatola da collezione). Fonte: [sito ufficiale](https://www.rockstargames.com/VI).
 
-## FiveM, Cfx.re and modding
+## FiveM, Cfx.re e modding
 
-- **GTA VI on FiveM or RedM: no announcement.** As of 14 December 2026 we found no statement from Cfx.re or Rockstar that FiveM works with GTA VI, and Rockstar announced no PC version. FiveM still runs on GTA V.
-- Context that is not about GTA VI itself:
-  - August 2023: Rockstar acquired Cfx.re, the team behind FiveM and RedM ([GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/)). Cfx.re then said the partnership concerned FiveM and RedM, not Rockstar's other projects ([Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/)).
-  - March 2026: Cfx.re announced FiveM for GTA V Enhanced, reported by [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/) (we did not read the Cfx.re post itself).
-  - 10 September 2026: Rockstar published its Mod Guidelines ahead of GTA VI. Per [Game Developer](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down) (22 September 2026), they apply to GTA V and Red Dead Redemption 2, and multiplayer modding is limited to Rockstar's licensed Creator Platform. The article does not name FiveM, Cfx.re or roleplay servers.
-- For a FiveM developer today: nothing in GTA VI can be scripted with FiveM natives, and no GTA VI data (models, hashes, zones, natives) is public in our sources. This page will be extended if Cfx.re or Rockstar announce anything.
+- **GTA VI su FiveM o RedM: nessun annuncio.** Al 14 dicembre 2026 non abbiamo trovato alcuna dichiarazione di Cfx.re o Rockstar secondo cui FiveM funzioni con GTA VI, e Rockstar non ha annunciato alcuna versione PC. FiveM continua a girare su GTA V.
+- Contesto che non riguarda GTA VI in sé:
+  - Agosto 2023: Rockstar ha acquisito Cfx.re, il team dietro FiveM e RedM ([GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/)). Cfx.re ha poi precisato che la partnership riguardava FiveM e RedM, non gli altri progetti di Rockstar ([Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/)).
+  - Marzo 2026: Cfx.re ha annunciato FiveM per GTA V Enhanced, riportato da [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/) (non abbiamo letto il post di Cfx.re).
+  - 10 settembre 2026: Rockstar ha pubblicato le sue Mod Guidelines in vista di GTA VI. Secondo [Game Developer](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down) (22 settembre 2026), valgono per GTA V e Red Dead Redemption 2, e il modding multiplayer è limitato alla Creator Platform concessa in licenza da Rockstar. L'articolo non nomina FiveM, Cfx.re né i server roleplay.
+- Per chi sviluppa su FiveM oggi: nulla in GTA VI può essere scritto con le native di FiveM, e nelle nostre fonti non sono pubblici dati di GTA VI (modelli, hash, zone, native). Questa pagina sarà ampliata se Cfx.re o Rockstar annunceranno qualcosa.
 
-## More facts from the GTA Wiki (not verified)
+## Altri fatti dal GTA Wiki (non verificati)
 
-From the [GTA Wiki article](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) and the [GTABase hub page](https://www.gtabase.com/fr/gta-6/), read on 14 December 2026. Rockstar does not state these itself on the pages we read, so treat them as **unverified**.
+Dall'[articolo del GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) e dalla [pagina hub di GTABase](https://www.gtabase.com/fr/gta-6/), lette il 14 dicembre 2026. Rockstar non li dichiara direttamente nelle pagine che abbiamo letto, quindi vanno considerati **non verificati**.
 
-| Fact | Value | Source |
+| Fatto | Valore | Fonte |
 |---|---|---|
-| Developer and publisher | Rockstar Studios develops, Rockstar Games publishes | GTA Wiki, GTABase |
-| Series position | Seventh game of the HD Universe, 17th of the series (the wiki counts) | GTA Wiki |
-| Premise | A criminal couple, Jason Duval and Lucia Caminos, face a job that goes wrong and a conspiracy across Leonida | GTA Wiki |
-| Story structure | A prologue and five chapters | GTA Wiki |
-| First female protagonist | Lucia is the first female main protagonist of the series | GTABase (single source) |
-| Online mode | No successor to GTA Online announced | GTA Wiki |
-| Timeline | The wiki places the story in 2026 and 2027; GTABase gives 2026. The two sources disagree | GTA Wiki, GTABase |
-| Code name | "Project Americas" in press reports | GTA Wiki (single source) |
+| Sviluppatore ed editore | Rockstar Studios sviluppa, Rockstar Games pubblica | GTA Wiki, GTABase |
+| Posizione nella serie | Settimo gioco dell'HD Universe, diciassettesimo della serie (secondo il conteggio del wiki) | GTA Wiki |
+| Trama | Una coppia di criminali, Jason Duval e Lucia Caminos, affronta un lavoro che va storto e una cospirazione in tutta Leonida | GTA Wiki |
+| Struttura della storia | Un prologo e cinque capitoli | GTA Wiki |
+| Prima protagonista donna | Lucia è la prima protagonista principale donna della serie | GTABase (fonte unica) |
+| Modalità online | Nessun successore di GTA Online annunciato | GTA Wiki |
+| Cronologia | Il wiki colloca la storia nel 2026 e nel 2027; GTABase indica il 2026. Le due fonti non concordano | GTA Wiki, GTABase |
+| Nome in codice | "Project Americas" nei resoconti della stampa | GTA Wiki (fonte unica) |
 
-See also [Gameplay](gameplay.md) for the systems reported by the community.
+Vedi anche [Gameplay](gameplay.md) per i sistemi riportati dalla community.
 
-## Not listed here
+## Non elencato qui
 
-Map size, interior counts, animation and dialogue counts, plot details, endings, prices, news headlines, leaks and every other unconfirmed claim: they are rumours or community estimates, not facts.
-
-<small>Le descrizioni tecniche sono in inglese.</small>
+Dimensioni della mappa, numero di interni, numero di animazioni e dialoghi, dettagli della trama, finali, prezzi, titoli di notizie, fughe di notizie e ogni altra affermazione non confermata: sono voci di corridoio o stime della community, non fatti.

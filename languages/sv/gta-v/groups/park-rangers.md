@@ -5,23 +5,23 @@ grand_parent: "Fraktioner"
 nav_order: 23
 nav_exclude: true
 permalink: "/sv/gta-v/groups/park-rangers.html"
-description: "A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle."
+description: "En avdelning av San Andreas Parks Commission som upprätthåller ordningen i Los Santos County och Blaine County, med ett eget Park Ranger-fordon."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/factions.html"
+nav_url: "/sv/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # San Andreas State Park Rangers
 
-A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle.
+En avdelning av San Andreas Parks Commission som upprätthåller ordningen i Los Santos County och Blaine County, med ett eget Park Ranger-fordon.
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Park police</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Parkpolis</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Relationsgrupp</dt><dd><span class="vval"><code>COP</code></span></dd></div>
-<div><dt>Yrke</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Park ranger</a></span></dd></div>
+<div><dt>Yrke</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Parkvakt</a></span></dd></div>
 </dl>
 
 Relationsgruppen är namnet som speldatan ger den här gruppens peds: den avgör hur de behandlar andra peds.
@@ -46,8 +46,6 @@ Relationsgruppen är namnet som speldatan ger den här gruppens peds: den avgör
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_State_Park_Rangers" target="_blank" rel="noopener">GTA Wiki: San Andreas State Park Rangers</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Fordonslistorna lästes den 2026-12-17 från texterna på GTA Wikis fordonssidor och wikikategorierna Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News samt Vehicles requested via SecuroServ. Official = gruppens egna lackering, märkning eller fordon. Also seen = används med gruppen i ett uppdrag eller på gatan.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

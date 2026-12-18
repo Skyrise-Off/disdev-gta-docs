@@ -4,7 +4,7 @@ parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/national-park-rangers.html"
-description: "Rangers keep the peace inside parks but do not chase wanted players and attacking them adds no stars. Stations at Moreau Pass State Park and Belpoint.…"
+description: "Rangerii mențin ordinea în parcuri, dar nu urmăresc jucătorii căutați, iar atacarea lor nu adaugă stele. Stații la Moreau Pass State Park și Belpoint.…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/ro/gta-vi/groups/factions.html"
 
 # National Park Rangers and Preservation Service
 
-Rangers keep the peace inside parks but do not chase wanted players and attacking them adds no stars. Stations at Moreau Pass State Park and Belpoint. Livery: green and white.
+Rangerii mențin ordinea în parcuri, dar nu urmăresc jucătorii căutați, iar atacarea lor nu adaugă stele. Stații la Moreau Pass State Park și Belpoint. Livrea: verde și alb.
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Park service</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Serviciul parcurilor</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Moreau Pass State Park, Belpoint Ranger Station</span></dd></div>
 </dl>
@@ -28,5 +28,3 @@ Rangers keep the peace inside parks but do not chase wanted players and attackin
 - <a href="https://gta.wiki/w/National_Park_Preservation_Service" target="_blank" rel="noopener">GTA Wiki: National Park Preservation Service</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

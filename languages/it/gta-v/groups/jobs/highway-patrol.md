@@ -1,21 +1,21 @@
 ---
-title: "Highway patrol"
+title: "Polizia stradale"
 parent: "Servizi pubblici"
 grand_parent: "Lavori roleplay"
 nav_order: 14
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/highway-patrol.html"
-description: "The state highway patrol, for the freeways and long roads."
+description: "La polizia stradale statale, per le autostrade e le strade lunghe."
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/groups/jobs.html"
+nav_url: "/it/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Highway patrol
+# Polizia stradale
 
-The state highway patrol, for the freeways and long roads.
+La polizia stradale statale, per le autostrade e le strade lunghe.
 
 <dl class="dd-facts">
 <div><dt>Modalità</dt><dd><span class="vval">Idea roleplay</span></dd></div>
@@ -47,14 +47,12 @@ Questa pagina è un’idea di roleplay, non qualcosa che il gioco mostra: solo i
 
 ## Idee di attività
 
-- Speed checks and pursuits
-- Accident response
-- Escorting large vehicles
+- Controlli di velocità e inseguimenti
+- Intervento in caso di incidente
+- Scorta di veicoli di grandi dimensioni
 
 ## Fonti
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = lavori e attività mostrati dal gioco; frameworks = lavori e gang predefiniti letti nel codice pubblico (con commit e data); ideas = idee di lavori roleplay di DisDev, non fatti del gioco.
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

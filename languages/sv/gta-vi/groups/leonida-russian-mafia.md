@@ -16,12 +16,12 @@ nav_url: "/sv/gta-vi/groups/gangs.html"
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klicka för att visa.</summary>
 
-Counterfeit ring selling fake watches around Vice Beach. Rivals: Dre'Quan Priest. Seen in: Watch It.
+Förfalskningsliga som säljer falska klockor kring Vice Beach. Rivaler: Dre'Quan Priest. Syns i: Watch It.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Typ av källa</dt><dd><span class="vval">Gang</span></dd></div>
+<div><dt>Typ av källa</dt><dd><span class="vval">Gäng</span></dd></div>
 <div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">Vice Beach, Ocean Beach</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval"><a href="../characters.html">Crowex Dealer</a></span></dd></div>
@@ -32,5 +32,3 @@ Counterfeit ring selling fake watches around Vice Beach. Rivals: Dre'Quan Priest
 - <a href="https://gta.wiki/w/Leonida_Russian_Mafia" target="_blank" rel="noopener">GTA Wiki: Leonida Russian Mafia</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

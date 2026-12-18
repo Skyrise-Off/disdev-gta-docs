@@ -1,10 +1,10 @@
 ---
-title: "Unique races"
+title: "Özel yarışlar"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/unique-races.html"
-description: "40 races at six venues with entry and vehicle rental fees; first place pays more than both. Winning one opens the next. Seen in: Dealer's Choice opens Hit…"
+description: "Giriş ve araç kiralama ücretli altı mekânda 40 yarış; birincilik ikisinden de fazla öder. Birini kazanmak sonrakini açar. Görüldüğü yerler: Dealer's Choice,…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/tr/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Unique races
+# Özel yarışlar
 
-40 races at six venues with entry and vehicle rental fees; first place pays more than both. Winning one opens the next. Seen in: Dealer's Choice opens Hit 'N Run VC races, Billy's questline opens Thrillbilly Mud Club races.
+Giriş ve araç kiralama ücretli altı mekânda 40 yarış; birincilik ikisinden de fazla öder. Birini kazanmak sonrakini açar. Görüldüğü yerler: Dealer's Choice, Hit 'N Run VC yarışlarını açar; Billy'nin görev zinciri Thrillbilly Mud Club yarışlarını açar.
 
 <dl class="dd-facts">
-<div><dt>Kaynak türü</dt><dd><span class="vval">Activity sport</span></dd></div>
+<div><dt>Kaynak türü</dt><dd><span class="vval">Spor etkinliği</span></dd></div>
 <div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Hit 'N Run VC, Animal Crackers, Gellhorn International Raceway</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval"><a href="../characters.html">Yago Jimenez, Billy</a></span></dd></div>
@@ -28,5 +28,3 @@ nav_url: "/tr/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Unique_Races" target="_blank" rel="noopener">GTA Wiki: Unique Races</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

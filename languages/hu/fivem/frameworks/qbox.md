@@ -4,7 +4,7 @@ parent: "Keretrendszerek"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/hu/fivem/frameworks/qbox.html"
-description: "A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts…"
+description: "A QBCore egykori közreműködői által készített QBCore-fork, amely a teljesítményre és a biztonságra összpontosít, és az ox_lib-re és az ox_inventoryra épül.…"
 lang: "hu"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # Qbox
 
-A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts working: `qbx_core` provides `qb-core`.
+A QBCore egykori közreműködői által készített QBCore-fork, amely a teljesítményre és a biztonságra összpontosít, és az ox_lib-re és az ox_inventoryra épül. Egy híd a legtöbb QBCore scriptet működőképesen tartja: a `qbx_core` biztosítja a `qb-core`-t.
 
 <dl class="dd-facts">
 <div><dt>Licenc</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A fork of QBCore by former QBCore contributors, focused on performance and secur
 
 ## Telepítés
 
-Use the Qbox recipe of txAdmin. The server refuses to start without OneSync, a recent ox_lib and ox_inventory, and `setr inventory:framework "qbx"`. Start order: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
+Használd a txAdmin Qbox recipe-jét. A szerver nem indul el OneSync, friss ox_lib és ox_inventory, valamint `setr inventory:framework "qbx"` nélkül. Indítási sorrend: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
 
 ```cfg
 setr inventory:framework "qbx"
@@ -53,8 +53,8 @@ ensure [qbx]
 | Szerver-callback | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Másolva" aria-label="Másolás lib.callback.register('res:name', function(source, ...) return true end)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Hívás a kliensről | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Másolva" aria-label="Másolás lib.callback.await('res:name', false, ...)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Játékosadatok (kliens) | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code><button type="button" class="vcopy" data-copy="exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" data-done="Másolva" aria-label="Másolás exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Pénzszámlák | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe |
-| Adatbázistáblák | `players` (as QBCore), `player_vehicles` from qbx_vehicles (unique plate). |
+| Pénzszámlák | `cash`, `bank`, `crypto` (mint a QBCore-ban); a piszkos pénz a recipe-ben az ox_inventory `black_money` tárgya |
+| Adatbázistáblák | `players` (mint a QBCore-ban), `player_vehicles` a qbx_vehicles-ből (egyedi rendszám). |
 
 ## Eventek
 
@@ -70,9 +70,7 @@ ensure [qbx]
 
 ## Megjegyzések
 
-- Players can hold several jobs and gangs (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
-- The `qb-core` bridge can be turned off with `setr qbx:enableBridge "false"`.
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- A játékosoknak több munkájuk és bandájuk is lehet (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
+- A `qb-core` híd kikapcsolható a `setr qbx:enableBridge "false"` paranccsal.
 
 <small>Verziók: a legutóbbi kiadás vagy manifest-verzió, 2026-12-13-i állapot. Források: <a href="https://docs.qbox.re/" rel="noopener">Dokumentáció</a>, <a href="https://github.com/Qbox-project/qbx_core" rel="noopener">GitHub</a>.</small>

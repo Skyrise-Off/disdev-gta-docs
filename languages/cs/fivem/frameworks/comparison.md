@@ -30,9 +30,7 @@ Stejný úkol v každém frameworku. Přesné názvy pocházejí z dokumentace k
 | Serverový callback | <code>ESX.RegisterServerCallback('res:name', function(source, cb, ...) cb(true) end)</code> | <code>QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)</code> | <code>lib.callback.register('res:name', function(source, ...) return true end)</code> | <code>lib.callback.register('res:name', function(source, ...) return true end)</code> |
 | Volání z klienta | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code> | <code>QBCore.Functions.TriggerCallback('res:name', function(result) end)</code> | <code>lib.callback.await('res:name', false, ...)</code> | <code>lib.callback.await('res:name', false, ...)</code> |
 | Data hráče (klient) | <code>ESX.GetPlayerData()</code> | <code>QBCore.Functions.GetPlayerData()</code> | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code> | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code> |
-| Peněžní účty | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
+| Peněžní účty | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (špinavé peníze jsou předmět `markedbills`) | `cash`, `bank`, `crypto` (jako QBCore); špinavé peníze jsou v receptu předmět ox_inventory `black_money` | Bankovní účty (OxAccount) vlastněné postavou nebo skupinou; hotovost je předmět `money` z ox_inventory |
 | Licence | GPL-3.0 | GPL-3.0 | GPL-3.0 | LGPL-3.0 |
-
-<small>Technické popisy jsou v angličtině.</small>
 
 <small>Verze: poslední vydání nebo verze z manifestu, ověřeno 2026-12-13.</small>

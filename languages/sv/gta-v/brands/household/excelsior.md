@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/household.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Excelsior-GTAO-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Razor company</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Rakhyvelsföretag</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Excelsior](https://gta.fandom.com/wiki/Excelsior)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

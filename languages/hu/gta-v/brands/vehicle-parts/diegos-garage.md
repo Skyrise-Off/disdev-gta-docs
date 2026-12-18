@@ -19,7 +19,7 @@ nav_url: "/hu/gta-v/brands/vehicle-parts.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:DiegosGarage-GTAV-Front.jpg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Vehicle Repair shop</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Autójavító műhely</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Diego's Garage](https://gta.fandom.com/wiki/Diego's_Garage)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

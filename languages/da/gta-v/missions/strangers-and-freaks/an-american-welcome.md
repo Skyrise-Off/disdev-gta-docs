@@ -35,11 +35,9 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljemål
 
-- **Downed**: First immigrant stopped in under 30 s.
-- **Double Downed**: Second immigrant group stopped in under 55 s.
-- **Shock and Awe**: Every immigrant stopped with the stun gun.
+- **Downed**: Første immigrant stoppet på under 30 s.
+- **Double Downed**: Anden immigrantgruppe stoppet på under 55 s.
+- **Shock and Awe**: Alle immigranter stoppet med stun gun.
 
 
 <small>Kilder: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Police officer"
+title: "Policista"
 parent: "Veřejné služby"
 grand_parent: "Roleplayová povolání"
 nav_order: 12
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/police.html"
-description: "The city police of a roleplay server: patrol, traffic stops, investigations and arrests."
+description: "Městská policie roleplay serveru: hlídky, dopravní kontroly, vyšetřování a zatýkání."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police officer
+# Policista
 
-The city police of a roleplay server: patrol, traffic stops, investigations and arrests.
+Městská policie roleplay serveru: hlídky, dopravní kontroly, vyšetřování a zatýkání.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -58,14 +58,12 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Patrol shifts with a partner
-- Traffic stops and fines
-- Crime scenes and evidence
+- Hlídkové směny s parťákem
+- Dopravní kontroly a pokuty
+- Místa činu a důkazy
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

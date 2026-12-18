@@ -1,5 +1,5 @@
 ---
-title: "Raul Bautista's heist crew"
+title: "Loupežná parta Raula Bautisty"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
@@ -12,18 +12,18 @@ nav_url: "/cs/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Raul Bautista's heist crew
+# Loupežná parta Raula Bautisty
 
 <details class="dd-spoiler"><summary>Spoiler: podrobnosti příběhu. Kliknutím zobrazíte.</summary>
 
-Bank-robbery crew run from the Stockyard area: a hacker, a communications and disguise specialist, a pilot contact and a recruited security expert. Rivals: Kordell Grant's crew, Guardia Brothers, La Polilla Negra, Aldo Mendez. Allies: Brian Heder, Abraham Gonzalez. Seen in: Credit Check, Sinfrontera National Bank, Security Expert, The Missing Link, The Cartel Heist, VCIA Takedown.
+Parta na bankovní loupeže řízená z oblasti Stockyard: hacker, specialista na komunikaci a převleky, pilot jako kontakt a najatý expert na zabezpečení. Rivalové: parta Kordella Granta, Guardia Brothers, La Polilla Negra, Aldo Mendez. Spojenci: Brian Heder, Abraham Gonzalez. Vyskytuje se v: Credit Check, Sinfrontera National Bank, Security Expert, The Missing Link, The Cartel Heist, VCIA Takedown.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Druh zdroje</dt><dd><span class="vval">Crew</span></dd></div>
+<div><dt>Druh zdroje</dt><dd><span class="vval">Parta</span></dd></div>
 <div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">Vice City (Stockyard), Leonard County (houseboat)</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">Vice City (Stockyard), Leonard County (hausbót)</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval"><a href="../characters.html">Raul Bautista, Andrea, Karim, Felipe, Nicole Park</a></span></dd></div>
 </dl>
 
@@ -33,5 +33,3 @@ Bank-robbery crew run from the Stockyard area: a hacker, a communications and di
 - <a href="https://gta.wiki/w/Andrea" target="_blank" rel="noopener">GTA Wiki: Andrea</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

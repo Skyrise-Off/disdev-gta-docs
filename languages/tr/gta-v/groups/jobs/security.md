@@ -1,21 +1,21 @@
 ---
-title: "Security guard and convoy driver"
+title: "Güvenlik görevlisi ve konvoy sürücüsü"
 parent: "Güvenlik ve ödül avcılığı"
 grand_parent: "Roleplay meslekleri"
 nav_order: 28
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/security.html"
-description: "Private guards for buildings, convoys and events."
+description: "Binalar, konvoylar ve etkinlikler için özel korumalar."
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/jobs.html"
+nav_url: "/tr/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Security guard and convoy driver
+# Güvenlik görevlisi ve konvoy sürücüsü
 
-Private guards for buildings, convoys and events.
+Binalar, konvoylar ve etkinlikler için özel korumalar.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Roleplay fikri</span></dd></div>
@@ -51,19 +51,17 @@ Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızc
 
 ## Etkinlik fikirleri
 
-- Guarding a site
-- Escorting cash or people
-- Event security
+- Bir sahayı korumak
+- Nakit veya kişilere eşlik
+- Etkinlik güvenliği
 
 ## İlgili sayfalar
 
-- <a href="organizations.html">Organizations (CEO and VIP)</a> (GTA Online)
-- <a href="security-contracts.html">Security Contracts</a> (GTA Online)
+- <a href="organizations.html">Organizations (CEO ve VIP)</a> (GTA Online)
+- <a href="security-contracts.html">Güvenlik sözleşmeleri</a> (GTA Online)
 
 ## Kaynaklar
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = oyunun gösterdiği meslekler ve etkinlikler; frameworks = herkese açık kodda okunan varsayılan meslekler ve çeteler (commit ve tarih verilir); ideas = DisDev'in roleplay meslek fikirleri, oyunun gerçekleri değil.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

@@ -35,11 +35,9 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **Downed**: First immigrant stopped in under 30 s.
-- **Double Downed**: Second immigrant group stopped in under 55 s.
-- **Shock and Awe**: Every immigrant stopped with the stun gun.
+- **Downed**: Az első bevándorló megállítva 30 másodpercen belül.
+- **Double Downed**: A második bevándorlócsoport megállítva 55 másodpercen belül.
+- **Shock and Awe**: Minden bevándorló megállítva az elektromos sokkolóval.
 
 
 <small>Források: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

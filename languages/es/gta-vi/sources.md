@@ -4,7 +4,7 @@ parent: "GTA VI"
 nav_order: 10
 permalink: "/es/gta-vi/sources.html"
 icon: "book"
-description: "Every fact of the GTA VI section comes from one of these sources, all consulted on 14 December 2026 (brands: 12 December 2026; Groups, services and jobs: 16…"
+description: "Cada dato de la sección de GTA VI procede de una de estas fuentes, todas consultadas el 14 de diciembre de 2026 (marcas: 12 de diciembre de 2026; Bandas,…"
 lang: "es"
 generated: true
 ---
@@ -13,47 +13,45 @@ generated: true
 
 # Fuentes
 
-Every fact of the GTA VI section comes from one of these sources, all consulted on 14 December 2026 (brands: 12 December 2026; Groups, services and jobs: 16 December 2026). Rockstar sources first, then the GTA Wiki, then press. A press source is used only for something Rockstar does not state itself, and is named in the text.
+Cada dato de la sección de GTA VI procede de una de estas fuentes, todas consultadas el 14 de diciembre de 2026 (marcas: 12 de diciembre de 2026; Bandas, servicios y trabajos: 16 de diciembre de 2026). Primero las fuentes de Rockstar, luego el GTA Wiki y luego la prensa. Una fuente de prensa solo se usa para algo que Rockstar no afirma por sí misma, y se nombra en el texto.
 
-## Rockstar Games (official)
+## Rockstar Games (oficial)
 
-- [Grand Theft Auto VI, official site](https://www.rockstargames.com/VI): release status, platforms, setting, editions.
-- [Official character pages](https://www.rockstargames.com/VI/lucia): biographies of the characters.
-- [Official Vice City page](https://www.rockstargames.com/VI/vice-city): regions and places. The region pages ([Ambrosia](https://www.rockstargames.com/VI/ambrosia), [Mount Kalaga](https://www.rockstargames.com/VI/kalaga), [Grassrivers](https://www.rockstargames.com/VI/grassrivers)) and their screenshot descriptions are the source of the [Groups, services and jobs](groups.md) page.
-- [Official editions page](https://www.rockstargames.com/VI/editions): the pre-order edition items named on the [Groups, services and jobs](groups.md) page (Rideout Customs Mod Shop, PTT Youngin$ Illegal Goods Store, Paradise Garage, Shitzu Squalo).
-- [Newswire: now set to launch November 19, 2026](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026) and [now coming May 26, 2026](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026).
-- Rockstar on X: [May 2025](https://x.com/RockstarGames/status/1918265468076605706) and [November 2025](https://x.com/RockstarGames/status/1986540361011880167).
+- [Grand Theft Auto VI, sitio oficial](https://www.rockstargames.com/VI): estado del lanzamiento, plataformas, ambientación, ediciones.
+- [Páginas oficiales de personajes](https://www.rockstargames.com/VI/lucia): biografías de los personajes.
+- [Página oficial de Vice City](https://www.rockstargames.com/VI/vice-city): regiones y lugares. Las páginas de las regiones ([Ambrosia](https://www.rockstargames.com/VI/ambrosia), [Mount Kalaga](https://www.rockstargames.com/VI/kalaga), [Grassrivers](https://www.rockstargames.com/VI/grassrivers)) y las descripciones de sus capturas son la fuente de la página [Bandas, servicios y trabajos](groups.md).
+- [Página oficial de ediciones](https://www.rockstargames.com/VI/editions): los extras de las ediciones de reserva que se nombran en la página [Bandas, servicios y trabajos](groups.md) (Rideout Customs Mod Shop, PTT Youngin$ Illegal Goods Store, Paradise Garage, Shitzu Squalo).
+- [Newswire: now set to launch November 19, 2026](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026) y [now coming May 26, 2026](https://www.rockstargames.com/newswire/article/258aa538o412ok/grand-theft-auto-vi-is-now-coming-may-26-2026).
+- Rockstar en X: [mayo de 2025](https://x.com/RockstarGames/status/1918265468076605706) y [noviembre de 2025](https://x.com/RockstarGames/status/1986540361011880167).
 
-## Platform pages
+## Páginas de plataformas
 
-- [PlayStation Store page](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/): platform (PS5, PS5 Pro Enhanced, no PS4), single-player.
+- [Página de PlayStation Store](https://www.playstation.com/en-gb/games/grand-theft-auto-vi/): plataforma (PS5, PS5 Pro Enhanced, sin PS4), un jugador.
 
-## GTA Wiki (reference of this project)
+## GTA Wiki (referencia de este proyecto)
 
-- [GTA Wiki: Grand Theft Auto VI](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI): general article, pictures.
-- [GTA Wiki: Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI): the vehicle names, classes and "new in GTA VI" marks of the [Vehicles](vehicles/index.md) page, and the vehicle systems of [Gameplay](gameplay.md). Wiki text is CC BY-SA; we copy names only.
-- [GTA Wiki: Vehicle manufacturers](https://gta.fandom.com/wiki/Vehicle_Manufacturers): the "games" column of each brand (brands listed for GTA VI), read through the wiki on 12 December 2026. Brand logos on the brand pages are linked from the wiki.
+- [GTA Wiki: Grand Theft Auto VI](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI): artículo general, imágenes.
+- [GTA Wiki: Vehicles in GTA VI](https://gta.fandom.com/wiki/Vehicles_in_GTA_VI): los nombres de vehículos, las clases y las marcas "nuevo en GTA VI" de la página de [Vehículos](vehicles/index.md), y los sistemas de vehículos de [Jugabilidad](gameplay.md). El texto del wiki es CC BY-SA; copiamos solo los nombres.
+- [GTA Wiki: Vehicle manufacturers](https://gta.fandom.com/wiki/Vehicle_Manufacturers): la columna "juegos" de cada marca (marcas listadas para GTA VI), leída a través del wiki el 12 de diciembre de 2026. Los logotipos de las páginas de marca se enlazan desde el wiki.
 
-## GTABase (fan database, not official)
+## GTABase (base de datos de fans, no oficial)
 
-- [GTABase: GTA 6](https://www.gtabase.com/fr/gta-6/) and [GTABase: vehicles](https://www.gtabase.com/fr/gta-6/vehicules/): general gameplay facts on [Gameplay](gameplay.md), marked "not verified". The site says its databases are protected, so we copied no list, name or number from them and link only.
+- [GTABase: GTA 6](https://www.gtabase.com/fr/gta-6/) y [GTABase: vehicles](https://www.gtabase.com/fr/gta-6/vehicules/): datos generales de jugabilidad en [Jugabilidad](gameplay.md), marcados como "sin verificar". El sitio dice que sus bases de datos están protegidas, así que no copiamos ninguna lista, nombre ni número y solo enlazamos.
 
-## Press and others
+## Prensa y otros
 
-- [Game Informer, 6 May 2025](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi): the six regions of Leonida.
-- [Game Developer, 22 September 2026](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down): Rockstar Mod Guidelines.
-- [GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/) and [Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/): Rockstar and Cfx.re, 2023.
-- [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/): FiveM for GTA V Enhanced, 2026.
-- [Wikipedia: Grand Theft Auto VI](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI): first trailer date only (secondary source).
+- [Game Informer, 6 de mayo de 2025](https://gameinformer.com/2025/05/06/rockstar-shows-off-six-major-areas-of-vice-city-in-grand-theft-auto-vi): las seis regiones de Leonida.
+- [Game Developer, 22 de septiembre de 2026](https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down): Rockstar Mod Guidelines.
+- [GameSpot](https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/) y [Escapist](https://www.escapistmagazine.com/rockstar-reveals-partnership-with-grand-theft-auto-roleplay-devs-amid-excitement-for-gta6/): Rockstar y Cfx.re, 2023.
+- [Gameranx](https://gameranx.com/updates/id/561820/article/fivem-is-coming-to-gta-v-enhanced/): FiveM para GTA V Enhanced, 2026.
+- [Wikipedia: Grand Theft Auto VI](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI): solo la fecha del primer tráiler (fuente secundaria).
 
-## Still to verify
+## Pendiente de verificar
 
-- The Cfx.re announcement about GTA V Enhanced (original post, not only the press report).
-- Whether Rockstar announces a PC version, and whether Cfx.re announces anything for GTA VI.
-- The full text of the Rockstar Mod Guidelines (we read a press summary).
+- El anuncio de Cfx.re sobre GTA V Enhanced (la publicación original, no solo la nota de prensa).
+- Si Rockstar anuncia una versión para PC, y si Cfx.re anuncia algo para GTA VI.
+- El texto completo de las Rockstar Mod Guidelines (leímos un resumen de prensa).
 
-## Images
+## Imágenes
 
-Pictures of GTA VI belong to Rockstar Games. They are linked from their source, never stored here. The section has no pictures yet; cards show a neutral icon.
-
-<small>Las descripciones técnicas están en inglés.</small>
+Las imágenes de GTA VI pertenecen a Rockstar Games. Se enlazan desde su fuente y nunca se guardan aquí. La sección aún no tiene imágenes; las tarjetas muestran un icono neutro.

@@ -8,7 +8,7 @@ permalink: "/hu/gta-v/groups/jobs/roleplay/trade-and-media.html"
 description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
@@ -16,11 +16,9 @@ nav_url: "/hu/gta-vi/groups/jobs.html"
 # Kereskedelem és média
 
 <div class="vgrid">
-<div class="vcard" id="reporter"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/vehicles/rumpo.webp" alt="Reporter" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../reporter.html" title="Reporter">Reporter</a><p class="vdesc">Journalists who report what happens in the city.</p><dl class="vfields"><div><dt>Járművek</dt><dd><span class="vval">3</span></dd></div></dl></div></div>
-<div class="vcard" id="real-estate"><span class="vpic vnopic vnopic--glyph" role="img" aria-label="Nincs kép" title="Nincs kép">{% include icon.html name="tool" %}</span><div class="vbody"><a class="vname" href="../real-estate.html" title="Real estate agent">Real estate agent</a><p class="vdesc">Agents who sell and rent properties.</p><dl class="vfields"></dl></div></div>
-<div class="vcard" id="street-vendor"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/vehicles/taco.webp" alt="Street vendor" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../street-vendor.html" title="Street vendor">Street vendor</a><p class="vdesc">A small street stall. QBCore and Qbox call the job hotdog.</p><dl class="vfields"><div><dt>Járművek</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
+<div class="vcard" id="reporter"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/vehicles/rumpo.webp" alt="Riporter" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../reporter.html" title="Riporter">Riporter</a><p class="vdesc">Újságírók, akik tudósítanak a városban történtekről.</p><dl class="vfields"><div><dt>Járművek</dt><dd><span class="vval">3</span></dd></div></dl></div></div>
+<div class="vcard" id="real-estate"><span class="vpic vnopic vnopic--glyph" role="img" aria-label="Nincs kép" title="Nincs kép">{% include icon.html name="tool" %}</span><div class="vbody"><a class="vname" href="../real-estate.html" title="Ingatlanügynök">Ingatlanügynök</a><p class="vdesc">Ügynökök, akik ingatlanokat adnak el és adnak bérbe.</p><dl class="vfields"></dl></div></div>
+<div class="vcard" id="street-vendor"><span class="vpic vpic--contain"><img src="https://docs.fivem.net/vehicles/taco.webp" alt="Utcai árus" width="160" height="90" loading="lazy" decoding="async"></span><div class="vbody"><a class="vname" href="../street-vendor.html" title="Utcai árus">Utcai árus</a><p class="vdesc">Egy kis utcai árusító stand. A QBCore és a Qbox a munkát hotdognak hívja.</p><dl class="vfields"><div><dt>Járművek</dt><dd><span class="vval">1</span></dd></div></dl></div></div>
 </div>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

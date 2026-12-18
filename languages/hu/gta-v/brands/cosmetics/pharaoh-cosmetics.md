@@ -19,12 +19,12 @@ nav_url: "/hu/gta-v/brands/cosmetics.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:PharaohCosmetics-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Cosmetics manufacturer and store</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Kozmetikai gyártó és bolt</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Aktív</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>PharaohCosmetics-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,9 +37,7 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 ## Termékek
 
-- Products
+- Termékek
 
 
 <small>Források: GTA Wiki ([Pharaoh Cosmetics](https://gta.fandom.com/wiki/Pharaoh_Cosmetics)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -4,7 +4,7 @@ parent: "Útmutatók"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/hu/fivem/tutorials/resource.html"
-description: "A resource is a folder with a fxmanifest.lua (see Resource structure). Installing one means: put the folder in the right place, start it after what it…"
+description: "A resource egy fxmanifest.lua fájlt tartalmazó mappa (lásd A resource felépítése). Telepíteni annyit jelent: a mappát a megfelelő helyre tenni, a szükséges…"
 lang: "hu"
 generated: true
 ---
@@ -13,14 +13,14 @@ generated: true
 
 # Erőforrás telepítése
 
-A resource is a folder with a `fxmanifest.lua` (see [Resource structure](../basics/resource-structure.md)). Installing one means: put the folder in the right place, start it after what it needs, and read the console.
+A resource egy `fxmanifest.lua` fájlt tartalmazó mappa (lásd [A resource felépítése](../basics/resource-structure.md)). Telepíteni annyit jelent: a mappát a megfelelő helyre tenni, a szükséges dolgok után indítani, és olvasni a konzolt.
 
-## 1. Put the folder in place
+## 1. A mappa a helyére tétele
 
-1. Download the resource. Take a **release** zip when the author publishes one: the source code of the repository may need building (NUI) or be newer than the docs.
-2. Extract it. The folder that contains `fxmanifest.lua` is the resource; its name is the resource name.
-3. Rename the folder if needed: `mything-main` must become `mything` when the README or other resources refer to `mything`.
-4. Move it into `resources/`, optionally inside a category folder in brackets:
+1. Töltsd le a resource-ot. Ha a szerző ad ki **release** zipet, azt vedd: a tároló forráskódját esetleg le kell fordítani (NUI), vagy újabb, mint a dokumentáció.
+2. Csomagold ki. Az a mappa, amely a `fxmanifest.lua`-t tartalmazza, a resource; a neve a resource neve.
+3. Szükség esetén nevezd át a mappát: a `mything-main`-nek `mything`-gé kell válnia, ha a README vagy más resource-ok a `mything`-re hivatkoznak.
+4. Told a `resources/` mappába, akár egy szögletes zárójeles kategóriamappán belül:
 
 ```text
 resources/
@@ -31,20 +31,20 @@ resources/
 ```
 
 {: .warning }
-**Figyelem:** Do not nest the folder twice (`resources/mything/mything/fxmanifest.lua`): the server then sees no manifest and the resource does not exist.
+**Figyelem:** Ne ágyazd be kétszer a mappát (`resources/mything/mything/fxmanifest.lua`): a szerver ekkor nem lát manifestet, és a resource nem létezik.
 
-## 2. Read the dependencies
+## 2. A függőségek elolvasása
 
-Open `fxmanifest.lua` and the README. Look for:
+Nyisd meg a `fxmanifest.lua`-t és a README-t. Keresd:
 
-- `dependencies { ... }` or `dependency '...'`: resources that must run first (`ox_lib`, `oxmysql`, a framework);
-- `'@ox_lib/init.lua'` or `'@oxmysql/lib/MySQL.lua'` in the script lists: same thing;
-- an `.sql` file to import ([Set up the database](database.md), step 4);
-- items to add to your inventory, a `config.lua` to fill in.
+- a `dependencies { ... }` vagy `dependency '...'` sort: azok a resource-ok, amelyeknek előbb kell futniuk (`ox_lib`, `oxmysql`, egy framework);
+- a `'@ox_lib/init.lua'` vagy `'@oxmysql/lib/MySQL.lua'` bejegyzést a scriptlistákban: ugyanaz;
+- egy importálandó `.sql` fájlt ([Adatbázis beállítása](database.md), 4. lépés);
+- az inventorydba felveendő tárgyakat, egy kitöltendő `config.lua`-t.
 
-## 3. Add it to server.cfg
+## 3. Hozzáadás a server.cfg-hez
 
-Add an `ensure` line **after** its dependencies:
+Adj hozzá egy `ensure` sort a függőségei **után**:
 
 ```cfg
 ensure oxmysql
@@ -53,43 +53,41 @@ ensure es_extended
 ensure mything
 ```
 
-`ensure [standalone]` starts every resource of a category folder, in alphabetical order. Name the resources that depend on each other one by one when order matters.
+Az `ensure [standalone]` egy kategóriamappa minden resource-át elindítja, ábécésorrendben. Ha a sorrend számít, a egymástól függő resource-okat nevezd meg egyenként.
 
-## 4. Start it without a full restart
+## 4. Indítás teljes újraindítás nélkül
 
-In the server console or in txAdmin *Live Console*:
+A szerverkonzolban vagy a txAdmin *Live Console* oldalán:
 
 ```cfg
 refresh
 ensure mything
 ```
 
-`refresh` makes the server read new or changed manifests; `ensure` starts the resource, or restarts it when it already runs (`restart mything` does the same for a running one, `stop mything` stops it).
+A `refresh` beolvastatja a szerverrel az új vagy módosult manifesteket; az `ensure` elindítja a resource-ot, vagy újraindítja, ha már fut (a `restart mything` ugyanezt teszi egy futóval, a `stop mything` leállítja).
 
 {: .tip }
-**Tipp:** Changing `fxmanifest.lua`, adding files or streamed assets needs `refresh` then a restart of the resource. Players may need to reconnect to see new streamed models.
+**Tipp:** A `fxmanifest.lua` módosítása, fájlok vagy streamelt assetek hozzáadása `refresh`-t, majd a resource újraindítását igényli. Az új streamelt modellek megtekintéséhez a játékosoknak újra kell csatlakozniuk.
 
-## 5. Read the errors
+## 5. A hibák elolvasása
 
-- **Server console** (or txAdmin): errors of server scripts, SQL errors, missing dependencies.
-- **Client console**: press **F8** in game for errors of client scripts and NUI.
-- Errors name the file and line: `@mything/client/main.lua:42: attempt to index a nil value`.
+- **Szerverkonzol** (vagy txAdmin): a szerverscriptek hibái, SQL-hibák, hiányzó függőségek.
+- **Kliensonzol**: játékban nyomd meg az **F8**-at a kliensscriptek és a NUI hibáiért.
+- A hibák megnevezik a fájlt és a sort: `@mything/client/main.lua:42: attempt to index a nil value`.
 
-## Troubleshooting
+## Hibaelhárítás
 
-| Console message | Meaning | Fix |
+| Konzolüzenet | Jelentése | Megoldás |
 |---|---|---|
-| `Couldn't find resource mything` | No folder with a `fxmanifest.lua` under that name | Check the folder name and nesting, then `refresh`. |
-| `Could not find dependency ox_lib for resource mything` | A dependency is missing or not started | Install it and `ensure` it earlier. |
-| `attempt to index a nil value (global 'ESX')` (or `QBCore`, `lib`) | The framework or ox_lib loaded after the resource, or is not declared in its manifest | Fix the start order; check the resource is made for your framework. |
-| `No such export ... in resource ...` | Wrong resource name or version | Install the version the README asks for. |
-| `Table ... doesn't exist` | The SQL was not imported | Import the resource's `.sql`. |
-| NUI stays blank | NUI files not built or missing from `files` | Use the release zip, not the raw source. |
+| `Couldn't find resource mything` | Nincs ilyen nevű mappa `fxmanifest.lua`-val | Ellenőrizd a mappa nevét és a beágyazást, majd `refresh`. |
+| `Could not find dependency ox_lib for resource mything` | Egy függőség hiányzik vagy nincs elindítva | Telepítsd, és `ensure`-öd korábban. |
+| `attempt to index a nil value (global 'ESX')` (vagy `QBCore`, `lib`) | A framework vagy az ox_lib a resource után töltődött be, vagy nincs deklarálva a manifestjében | Javítsd az indítási sorrendet; ellenőrizd, hogy a resource a te frameworködhöz készült-e. |
+| `No such export ... in resource ...` | Rossz resource-név vagy verzió | Telepítsd a README által kért verziót. |
+| `Table ... doesn't exist` | Az SQL nem lett importálva | Importáld a resource `.sql` fájlját. |
+| A NUI üres marad | A NUI-fájlok nincsenek lefordítva, vagy hiányoznak a `files`-ból | A release zipet használd, ne a nyers forrást. |
 
-## Next steps
+## Következő lépések
 
-- [Add vehicles](vehicles.md), [maps](maps.md) or [clothing](clothing.md).
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- [Járművek](vehicles.md), [térképek](maps.md) vagy [ruhák](clothing.md) hozzáadása.
 
 <small>Források: [Cfx: introduction to resources](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/), [Cfx: resource manifest](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: server commands](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: finding resources](https://docs.fivem.net/docs/server-manual/finding-resources/). Megtekintve: 2026-12-13.</small>

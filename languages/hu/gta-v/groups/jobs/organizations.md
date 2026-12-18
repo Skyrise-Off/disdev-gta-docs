@@ -1,21 +1,21 @@
 ---
-title: "Organizations (CEO and VIP)"
+title: "Szervezetek (CEO és VIP)"
 parent: "A GTA Online munkái"
 grand_parent: "Foglalkozások"
 nav_order: 7
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/organizations.html"
-description: "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store…"
+description: "A CEO vagy VIP a SecuroServ hálózaton keresztül vezet egy szervezetet: társakat és testőröket alkalmaz, irodát vásárol, autókat szerez a Vehicle Cargóhoz,…"
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Organizations (CEO and VIP)
+# Szervezetek (CEO és VIP)
 
-A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store and sell Special Cargo from warehouses. Vehicle Cargo missions unlock the Special Vehicle Work missions.
+A CEO vagy VIP a SecuroServ hálózaton keresztül vezet egy szervezetet: társakat és testőröket alkalmaz, irodát vásárol, autókat szerez a Vehicle Cargóhoz, és Special Cargót tárol és ad el raktárakból. A Vehicle Cargo küldetések megnyitják a Special Vehicle Work küldetéseket.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -48,12 +48,10 @@ A CEO or VIP runs an organization through the SecuroServ network: hire associate
 
 ## Kapcsolódó oldalak
 
-- <a href="security.html">Security guard and convoy driver</a> (Roleplay-ötlet)
+- <a href="security.html">Biztonsági őr és szállítmánykísérő sofőr</a> (Roleplay-ötlet)
 
 ## Források
 
 - <a href="https://gta.fandom.com/wiki/Organizations" target="_blank" rel="noopener">GTA Wiki: Organizations</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

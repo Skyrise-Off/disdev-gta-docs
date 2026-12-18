@@ -35,11 +35,9 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 ## Cele złotego medalu
 
-- **Under Par**: Golf club picked up in under 30 s.
-- **Hole in One**: Fostenburg killed with a headshot.
-- **Four!**: Fostenburg and his three guards killed.
+- **Under Par**: Kij golfowy zabrany w mniej niż 30 s.
+- **Hole in One**: Fostenburg zabity strzałem w głowę.
+- **Four!**: Fostenburg i jego trzej ochroniarze zabici.
 
 
 <small>Źródła: GTA Wiki ([Vinewood Souvenirs - Mark](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Mark)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

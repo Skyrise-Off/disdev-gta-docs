@@ -8,7 +8,7 @@ permalink: "/pl/gta-v/weapons/details/weapon_battlerifle.html"
 description: "Komponenty i malowania według dokumentacji FiveM."
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/weapons/assault-rifles.html"
+nav_url: "/pl/gta-v/weapons/assault-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

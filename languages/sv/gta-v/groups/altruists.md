@@ -5,20 +5,20 @@ grand_parent: "Gäng"
 nav_order: 12
 nav_exclude: true
 permalink: "/sv/gta-v/groups/altruists.html"
-description: "A religious cult with a camp in the Chiliad Mountain State Wilderness. Trevor is listed as a former affiliate. In the game data its peds use the group named…"
+description: "En religiös sekt med ett läger i Chiliad Mountain State Wilderness. Trevor står som tidigare medlem. I speldatan använder dess peds gruppen ambient_gang_cult."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/gangs.html"
+nav_url: "/sv/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Altruist Cult
 
-A religious cult with a camp in the Chiliad Mountain State Wilderness. Trevor is listed as a former affiliate. In the game data its peds use the group named ambient_gang_cult.
+En religiös sekt med ett läger i Chiliad Mountain State Wilderness. Trevor står som tidigare medlem. I speldatan använder dess peds gruppen ambient_gang_cult.
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Religious cult</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Religiös sekt</span></dd></div>
 <div><dt>Färg</dt><dd><span class="vval"><span class="tint-swatch" style="background: linear-gradient(90deg, #e74c3c, #f1c40f, #2ecc71, #3498db, #9b59b6)" aria-hidden="true"></span>Regnbåge</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Områden</dt><dd><span class="vval"><a href="../places/zones.html#cmsw">Chiliad Mountain State Wilderness</a></span></dd></div>
@@ -63,8 +63,6 @@ Trevor Philips, Hippies, Rednecks
 
 - <a href="https://gta.fandom.com/wiki/Altruist_Cult" target="_blank" rel="noopener">GTA Wiki: Altruist Cult</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Fordonslistorna lästes den 2026-12-17 från texterna på GTA Wikis fordonssidor och wikikategorierna Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News samt Vehicles requested via SecuroServ. Official = gruppens egna lackering, märkning eller fordon. Also seen = används med gruppen i ett uppdrag eller på gatan.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

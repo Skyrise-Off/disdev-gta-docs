@@ -16,9 +16,9 @@ generated: true
 
 | Zbraň | Kde ji získat | Spolehlivost |
 |---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Jeden zdroj |
-| **Shrewsbury SM-69**<br><small>Výrobce: Shrewsbury</small> | Jen rozšířená Ammu-Nation <small>or HUNT (after unlock)</small> | Jeden zdroj |
-| **Shrewsbury SMS-01**<br><small>Výrobce: Shrewsbury</small> | Odměna za aktivitu nebo úkol <small>(ninth hunting quest)</small> | Jeden zdroj |
+| **Fortune &amp; Son Laird 350**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation <small>(také lovecké obchody)</small> | Jeden zdroj |
+| **Shrewsbury SM-69**<br><small>Výrobce: Shrewsbury</small> | Jen rozšířená Ammu-Nation <small>nebo HUNT (po odemknutí)</small> | Jeden zdroj |
+| **Shrewsbury SMS-01**<br><small>Výrobce: Shrewsbury</small> | Odměna za aktivitu nebo úkol <small>(devátý lovecký úkol)</small> | Jeden zdroj |
 | **Fairview FF-SR**<br><small>Výrobce: Fairview</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
 | **Fairview FF-50**<br><small>Výrobce: Fairview</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
 
@@ -28,5 +28,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

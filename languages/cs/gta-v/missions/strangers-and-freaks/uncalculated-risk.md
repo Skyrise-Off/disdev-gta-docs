@@ -25,7 +25,7 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Zadavatel</dt><dd><span class="vval">Dom Beasley</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Land Act Reservoir, Land Act Dam</span></dd></div>
-<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, the 13 parachute jumps done</span></dd></div>
+<div><dt>Odemyká ji</dt><dd><span class="vval"><a href="../strangers-and-freaks/targeted-risk.html">Targeted Risk</a>, dokončeno 13 seskoků padákem</span></dd></div>
 <div><dt>Odemyká</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Odměna</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Úspěch</dt><dd><span class="vval">—</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Leap of Faith**: Jump from the Land Act Dam too and land safely.
+- **Leap of Faith**: Skoč také z přehrady Land Act Dam a bezpečně dosedni.
 
 
 <small>Zdroje: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

@@ -4,7 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/federal-investigation-bureau.html"
-description: "Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing…"
+description: "Federal myndighet; i det här spelet underfinansierad, den tar beslag på olagliga webbplatser tillsammans med VCPD och säljer annonsplats på dem. Allierade:…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"
@@ -14,12 +14,12 @@ nav_url: "/sv/gta-vi/groups/factions.html"
 
 # Federal Investigation Bureau (FIB)
 
-Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing (mentioned).
+Federal myndighet; i det här spelet underfinansierad, den tar beslag på olagliga webbplatser tillsammans med VCPD och säljer annonsplats på dem. Allierade: VCPD. Syns i: Gone Fishing (nämns).
 
 <dl class="dd-facts">
-<div><dt>Typ av källa</dt><dd><span class="vval">Federal agency</span></dd></div>
+<div><dt>Typ av källa</dt><dd><span class="vval">Federal myndighet</span></dd></div>
 <div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">federal (series-wide: Liberty City, Los Santos)</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">federal (genom hela serien: Liberty City, Los Santos)</span></dd></div>
 </dl>
 
 ## Källor
@@ -27,5 +27,3 @@ Federal agency; in this game poorly funded, it seizes illegal websites with the 
 - <a href="https://gta.wiki/w/Federal_Investigation_Bureau" target="_blank" rel="noopener">GTA Wiki: Federal Investigation Bureau</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

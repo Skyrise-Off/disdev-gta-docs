@@ -19,7 +19,7 @@ nav_url: "/cs/gta-v/companies/pharma.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:BettaPharmaceuticals-GTAIV-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Druh</dt><dd><span class="vval">Medicine</span></dd></div>
+<div><dt>Druh</dt><dd><span class="vval">Medicína</span></dd></div>
 <div><dt>Hry</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
@@ -37,9 +37,7 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 ## Produkty
 
-- Pharmaceuticals
+- Farmaceutika
 
 
 <small>Zdroje: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

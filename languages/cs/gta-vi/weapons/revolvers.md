@@ -19,7 +19,7 @@ generated: true
 | **Wortham WCR1**<br><small>Výrobce: Wortham</small> | Ammu-Nation, po odemčení | Jeden zdroj |
 | **Hawk &amp; Little .38**<br><small>Výrobce: Hawk &amp; Little</small> | Ammu-Nation | Jeden zdroj |
 | **Duke Mustang .357**<br><small>Výrobce: Duke</small> | Ammu-Nation | Jeden zdroj |
-| **Scorpio Akulus**<br><small>Výrobce: Scorpio</small> | Jen rozšířená Ammu-Nation <small>or HUNT</small> | Jeden zdroj |
+| **Scorpio Akulus**<br><small>Výrobce: Scorpio</small> | Jen rozšířená Ammu-Nation <small>nebo HUNT</small> | Jeden zdroj |
 | **Hawk &amp; Little Morgan**<br><small>Výrobce: Hawk &amp; Little</small> | Položka edice Ultimate | Jeden zdroj |
 
 ## Zdroje
@@ -28,5 +28,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

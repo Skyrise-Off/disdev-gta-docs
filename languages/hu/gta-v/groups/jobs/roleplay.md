@@ -39,7 +39,7 @@ permalink: "/hu/gta-v/groups/jobs/roleplay.html"
 description: "Ezek a munkák roleplay-ötletek, nem a játék mutatja őket: csak a nevek és rangok származnak a keretrendszerek nyilvános kódjából."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

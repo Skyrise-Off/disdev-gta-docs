@@ -27,7 +27,7 @@ nav_url: "/tr/gta-v/missions/side-missions.html"
 <div><dt>Yer</dt><dd><span class="vval">Banham Canyon</span></dd></div>
 <div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/meltdown.html">Meltdown</a></span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Ödül</dt><dd><span class="vval">Hang-outs with Jimmy back for Michael</span></dd></div>
+<div><dt>Ödül</dt><dd><span class="vval">Michael için Jimmy ile buluşmalar geri döner</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Oyun betikleri</dt><dd><span class="vval">Bilinmiyor</span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki altın madalya hedefi listelemiyor.
 
 
 <small>Kaynaklar: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>

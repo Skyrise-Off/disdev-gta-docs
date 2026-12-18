@@ -1,21 +1,21 @@
 ---
-title: "Golf club staff"
+title: "Personalul unui club de golf"
 parent: "Agricultură și viața de zi cu zi"
 grand_parent: "Meserii roleplay"
 nav_order: 38
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/golf.html"
-description: "Running a golf club: carts, mowing and service."
+description: "Conducerea unui club de golf: căruțe, tuns iarba și servicii."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Golf club staff
+# Personalul unui club de golf
 
-Running a golf club: carts, mowing and service.
+Conducerea unui club de golf: căruțe, tuns iarba și servicii.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -50,14 +50,12 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Caddy service
-- Mowing the course
-- Club bar
+- Serviciu de caddy
+- Tunsul terenului
+- Barul clubului
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

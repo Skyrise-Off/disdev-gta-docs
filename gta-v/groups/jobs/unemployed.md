@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The starting job of every player in ESX Legacy, QBCore and Qbox."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/jobs.html"
+nav_url: "/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -4,7 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/tactical-response-unit-special-task-force.html"
-description: "Federal armed-response unit under NOOSE. In this game it is called Special Task Force and responds from five stars in blue digital camouflage; six stars add…"
+description: "Federale gewapende interventie-eenheid onder NOOSE. In deze game heet ze Special Task Force en rukt ze vanaf vijf sterren uit in blauwe digitale camouflage;…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/nl/gta-vi/groups/factions.html"
 
 # Tactical Response Unit / Special Task Force
 
-Federal armed-response unit under NOOSE. In this game it is called Special Task Force and responds from five stars in blue digital camouflage; six stars add APCs, Rhinos and Valkyries.
+Federale gewapende interventie-eenheid onder NOOSE. In deze game heet ze Special Task Force en rukt ze vanaf vijf sterren uit in blauwe digitale camouflage; bij zes sterren komen er APC's, Rhinos en Valkyries bij.
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">Federal tactical</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">Federale tactische eenheid</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div>
 <div><dt>Plaats</dt><dd><span class="vval">Leonida</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Federal armed-response unit under NOOSE. In this game it is called Special Task 
 - <a href="https://gta.wiki/w/Tactical_Response_Unit" target="_blank" rel="noopener">GTA Wiki: Tactical Response Unit</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/brands/electronics.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:ThriftEX_Logo.PNG) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Electronics brand</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Elektronikmärke</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([ThriftEX](https://gta.fandom.com/wiki/ThriftEX)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

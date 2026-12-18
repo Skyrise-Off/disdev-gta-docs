@@ -1,10 +1,10 @@
 ---
-title: "Mechanic at Rideout Customs"
+title: "Monteur bij Rideout Customs"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/mod-shop.html"
-description: "The Rideout Customs Mod Shop is an item of the pre-order editions. A screenshot shows a mechanic working under a car inside it while another man stands next…"
+description: "De Rideout Customs Mod Shop is een item van de pre-order-edities. Een screenshot toont een monteur die onder een auto werkt terwijl een andere man naast het…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/nl/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Mechanic at Rideout Customs
+# Monteur bij Rideout Customs
 
-The Rideout Customs Mod Shop is an item of the pre-order editions. A screenshot shows a mechanic working under a car inside it while another man stands next to the vehicle.
+De Rideout Customs Mod Shop is een item van de pre-order-edities. Een screenshot toont een monteur die onder een auto werkt terwijl een andere man naast het voertuig staat.
 
 <dl class="dd-facts">
-<div><dt>Soort bron</dt><dd><span class="vval">edition bonus and screenshot</span></dd></div>
+<div><dt>Soort bron</dt><dd><span class="vval">editiebonus en screenshot</span></dd></div>
 <div><dt>Betrouwbaarheid</dt><dd><span class="vval">Officieel (Rockstar)</span></dd></div>
 </dl>
 
@@ -26,5 +26,3 @@ The Rideout Customs Mod Shop is an item of the pre-order editions. A screenshot 
 - <a href="https://www.rockstargames.com/VI/editions" target="_blank" rel="noopener">Rockstar: editions</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

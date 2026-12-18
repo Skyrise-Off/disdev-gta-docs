@@ -1,10 +1,10 @@
 ---
-title: "Police in Vice City"
+title: "Politiet i Vice City"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/police-vice-city.html"
-description: "A screenshot of Vice City shows a police officer handcuffing two women next to a police car, with a second officer pointing at the ground."
+description: "Et skærmbillede fra Vice City viser en politibetjent, der lægger to kvinder i håndjern ved siden af en politibil, mens en anden betjent peger mod jorden."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"
@@ -12,12 +12,12 @@ nav_url: "/da/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police in Vice City
+# Politiet i Vice City
 
-A screenshot of Vice City shows a police officer handcuffing two women next to a police car, with a second officer pointing at the ground.
+Et skærmbillede fra Vice City viser en politibetjent, der lægger to kvinder i håndjern ved siden af en politibil, mens en anden betjent peger mod jorden.
 
 <dl class="dd-facts">
-<div><dt>Type kilde</dt><dd><span class="vval">screenshot</span></dd></div>
+<div><dt>Type kilde</dt><dd><span class="vval">skærmbillede</span></dd></div>
 <div><dt>Pålidelighed</dt><dd><span class="vval">Officielt (Rockstar)</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Vice City</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ A screenshot of Vice City shows a police officer handcuffing two women next to a
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/vice-city" target="_blank" rel="noopener">Rockstar: Vice City</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

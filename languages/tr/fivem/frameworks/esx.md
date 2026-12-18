@@ -4,7 +4,7 @@ parent: "Framework’ler"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/tr/fivem/frameworks/esx.html"
-description: "The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is es_extended; jobs, society accounts, billing and the other…"
+description: "Büyük roleplay framework'lerinin en eskisi, ESX Legacy olarak sürdürülüyor. Çekirdek resource es_extended'dir; meslekler, şirket hesapları, faturalama ve…"
 lang: "tr"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ESX Legacy
 
-The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is `es_extended`; jobs, society accounts, billing and the other features come as separate `esx_*` resources in the same monorepo.
+Büyük roleplay framework'lerinin en eskisi, ESX Legacy olarak sürdürülüyor. Çekirdek resource `es_extended`'dir; meslekler, şirket hesapları, faturalama ve diğer özellikler aynı monorepo içinde ayrı `esx_*` resource'ları olarak gelir.
 
 <dl class="dd-facts">
 <div><dt>Lisans</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core re
 
 ## Kurulum
 
-Simplest path: the ESX Legacy recipe of txAdmin. By hand: import `es_extended.sql` (tables `users`, `items`, `jobs`, `job_grades`), then start `oxmysql`, `ox_lib`, `es_extended` and, with ox_inventory, `ox_inventory` right after the framework.
+En basit yol: txAdmin'in ESX Legacy recipe'si. Elle: `es_extended.sql` dosyasını içe aktar (`users`, `items`, `jobs`, `job_grades` tabloları), sonra `oxmysql`, `ox_lib`, `es_extended` ve ox_inventory ile birlikte framework'ün hemen ardından `ox_inventory` resource'unu başlat.
 
 ```cfg
 ensure oxmysql
@@ -52,7 +52,7 @@ ensure ox_inventory
 | İstemciden çağır | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="ESX.TriggerServerCallback('res:name', function(result) end)" data-done="Kopyalandı" aria-label="Kopyala ESX.TriggerServerCallback('res:name', function(result) end)" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Oyuncu verisi (istemci) | <code>ESX.GetPlayerData()</code><button type="button" class="vcopy" data-copy="ESX.GetPlayerData()" data-done="Kopyalandı" aria-label="Kopyala ESX.GetPlayerData()" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Para hesapları | `money`, `bank`, `black_money` |
-| Veritabanı tabloları | `users` (key `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` comes from esx_vehicleshop. |
+| Veritabanı tabloları | `users` (anahtar `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` esx_vehicleshop'tan gelir. |
 
 ## Event’ler
 
@@ -68,9 +68,7 @@ ensure ox_inventory
 
 ## Notlar
 
-- With ox_inventory, use its exports (`exports.ox_inventory:AddItem`, `Search`…) instead of the xPlayer item functions.
-- The job is also in the replicated state bag `Player(source).state.job`.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+- ox_inventory ile xPlayer eşya fonksiyonları yerine onun export'larını kullan (`exports.ox_inventory:AddItem`, `Search`…).
+- Meslek ayrıca çoğaltılan `Player(source).state.job` state bag'inde de bulunur.
 
 <small>Sürümler: 2026-12-13 tarihinde görülen son yayın veya manifest sürümü. Kaynaklar: <a href="https://documentation.esx-framework.org/" rel="noopener">Belgeler</a>, <a href="https://github.com/esx-framework/esx_core" rel="noopener">GitHub</a>.</small>

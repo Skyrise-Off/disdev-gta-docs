@@ -1,10 +1,10 @@
 ---
-title: "Independent criminals (catch-all)"
+title: "Infractori independenți (categorie generală)"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/criminals-independents.html"
-description: "Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang."
+description: "Etichetă folosită de lista de operațiuni împotriva bandelor din joc pentru 13 ascunzători mai mici, răspândite în stat, care nu aparțin niciunei bande cu nume."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"
@@ -12,14 +12,14 @@ nav_url: "/ro/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Independent criminals (catch-all)
+# Infractori independenți (categorie generală)
 
-Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang.
+Etichetă folosită de lista de operațiuni împotriva bandelor din joc pentru 13 ascunzători mai mici, răspândite în stat, care nu aparțin niciunei bande cu nume.
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Gang group</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Grup de bande</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
-<div><dt>Loc</dt><dd><span class="vval">Leonida (statewide)</span></dd></div>
+<div><dt>Loc</dt><dd><span class="vval">Leonida (în tot statul)</span></dd></div>
 </dl>
 
 ## Surse
@@ -27,5 +27,3 @@ Label used by the game's gang-operations list for 13 smaller hideouts spread ove
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

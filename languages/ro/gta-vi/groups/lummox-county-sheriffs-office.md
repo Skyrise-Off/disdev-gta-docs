@@ -4,7 +4,7 @@ parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and…"
+description: "Șeriful din Lummox County, cu o SWAT Special Response Unit; nu are secție proprie, mașinile parchează la secția Highway Patrol din Moreau. Livrea: negru și…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/ro/gta-vi/groups/factions.html"
 
 # Lummox County Sheriff's Office (LSO)
 
-Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and gold, SHERIFF lettering; tactical units black and grey.
+Șeriful din Lummox County, cu o SWAT Special Response Unit; nu are secție proprie, mașinile parchează la secția Highway Patrol din Moreau. Livrea: negru și auriu, cu inscripția SHERIFF; unitățile tactice sunt negre și gri.
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">County sheriff</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Șeriful comitatului</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Lummox County</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval"><a href="../characters.html">Daniel Corman, Chris Deponte</a></span></dd></div>
@@ -28,5 +28,3 @@ Sheriff of Lummox County with a SWAT Special Response Unit; no station of its ow
 - <a href="https://gta.wiki/w/Lummox_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Lummox County Sheriff's Office</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

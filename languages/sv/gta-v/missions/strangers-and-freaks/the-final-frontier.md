@@ -25,7 +25,7 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Uppdragsgivare</dt><dd><span class="vval">Omega</span></dd></div>
 <div><dt>Karaktärer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Plats</dt><dd><span class="vval">RON Alternates Wind Farm</span></dd></div>
-<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, all 50 spaceship parts found</span></dd></div>
+<div><dt>Låses upp av</dt><dd><span class="vval"><a href="../strangers-and-freaks/far-out.html">Far Out</a>, alla 50 rymdskeppsdelar hittade</span></dd></div>
 <div><dt>Låser upp</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belöning</dt><dd><span class="vval">Space Docker</span></dd></div>
 <div><dt>Prestation</dt><dd><span class="vval">Achievement From Beyond the Stars</span></dd></div>
@@ -39,5 +39,3 @@ Wikin listar inga guldmedaljmål.
 
 
 <small>Källor: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

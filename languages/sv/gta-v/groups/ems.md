@@ -5,23 +5,23 @@ grand_parent: "Fraktioner"
 nav_order: 27
 nav_exclude: true
 permalink: "/sv/gta-v/groups/ems.html"
-description: "Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own…"
+description: "Ambulanssjukvårdare är fotgängare som rycker ut till skadade i en Ambulance, som i varje spel i serien. Peden heter Paramedic och har en egen…"
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/factions.html"
+nav_url: "/sv/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Paramedics (EMS)
 
-Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own relationship group, MEDIC.
+Ambulanssjukvårdare är fotgängare som rycker ut till skadade i en Ambulance, som i varje spel i serien. Peden heter Paramedic och har en egen relationsgrupp, MEDIC.
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Emergency medical service</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Ambulanssjukvård</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Relationsgrupp</dt><dd><span class="vval"><code>MEDIC</code></span></dd></div>
-<div><dt>Yrke</dt><dd><span class="vval"><a href="jobs/ems.html">Paramedic and doctor</a></span></dd></div>
+<div><dt>Yrke</dt><dd><span class="vval"><a href="jobs/ems.html">Ambulanssjukvårdare och läkare</a></span></dd></div>
 </dl>
 
 Relationsgruppen är namnet som speldatan ger den här gruppens peds: den avgör hur de behandlar andra peds.
@@ -52,8 +52,6 @@ Relationsgruppen är namnet som speldatan ger den här gruppens peds: den avgör
 
 - <a href="https://gta.fandom.com/wiki/Paramedics" target="_blank" rel="noopener">GTA Wiki: Paramedics</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Fordonslistorna lästes den 2026-12-17 från texterna på GTA Wikis fordonssidor och wikikategorierna Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News samt Vehicles requested via SecuroServ. Official = gruppens egna lackering, märkning eller fordon. Also seen = används med gruppen i ett uppdrag eller på gatan.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

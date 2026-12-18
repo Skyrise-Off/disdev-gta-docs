@@ -19,7 +19,7 @@ nav_url: "/sv/gta-v/companies/clothing.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:WinfreyCastiglione-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Fashion retailer</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Modehandlare</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">Brunello Cucinelli</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 ## Produkter
 
-- Designer fashion
+- Designermode
 
 
 <small>Källor: GTA Wiki ([Winfrey Castiglione](https://gta.fandom.com/wiki/Winfrey_Castiglione)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

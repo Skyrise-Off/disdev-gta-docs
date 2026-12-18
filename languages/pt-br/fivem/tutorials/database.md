@@ -4,7 +4,7 @@ parent: "Tutoriais"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/pt-br/fivem/tutorials/database.html"
-description: "Most frameworks and scripts store players, money and items in a MySQL-compatible database, reached through the oxmysql resource. MariaDB is the usual choice."
+description: "A maioria dos frameworks e scripts guarda jogadores, dinheiro e itens em um banco de dados compatível com MySQL, acessado pelo resource oxmysql. O MariaDB é…"
 lang: "pt-br"
 generated: true
 ---
@@ -13,23 +13,23 @@ generated: true
 
 # Preparar o banco de dados
 
-Most frameworks and scripts store players, money and items in a MySQL-compatible database, reached through the **oxmysql** resource. MariaDB is the usual choice.
+A maioria dos frameworks e scripts guarda jogadores, dinheiro e itens em um banco de dados compatível com MySQL, acessado pelo resource **oxmysql**. O MariaDB é a escolha habitual.
 
-## What you need
+## O que você precisa
 
-- A running server ([Windows](install-windows.md) or [Linux](install-linux.md)).
-- On Windows, [HeidiSQL](https://www.heidisql.com/) to look at the data (the MariaDB installer can install it too).
+- Um servidor em execução ([Windows](install-windows.md) ou [Linux](install-linux.md)).
+- No Windows, o [HeidiSQL](https://www.heidisql.com/) para ver os dados (o instalador do MariaDB também pode instalá-lo).
 
 {: .note }
-**Nota:** Qbox asks for MariaDB (10.9 or later at the time of writing); MySQL and XAMPP are not supported there. oxmysql recommends MariaDB too: many resources were written for MySQL 5.7 and can fail on MySQL 8.
+**Nota:** O Qbox pede MariaDB (10.9 ou superior no momento em que escrevemos); MySQL e XAMPP não são suportados nele. O oxmysql também recomenda MariaDB: muitos resources foram escritos para o MySQL 5.7 e podem falhar no MySQL 8.
 
-## 1. Install MariaDB
+## 1. Instale o MariaDB
 
 **Windows**
 
-1. Download the MariaDB installer (`.msi`, a current LTS version) from [mariadb.org](https://mariadb.org/download/).
-2. Run it, keep the defaults, and set a strong password for the `root` user when asked.
-3. Keep *Install as service* checked so the database starts with Windows. The default port is **3306**.
+1. Baixe o instalador do MariaDB (`.msi`, uma versão LTS atual) em [mariadb.org](https://mariadb.org/download/).
+2. Execute-o, mantenha os padrões e defina uma senha forte para o usuário `root` quando solicitado.
+3. Mantenha *Install as service* marcado para que o banco inicie com o Windows. A porta padrão é a **3306**.
 
 **Debian / Ubuntu**
 
@@ -39,11 +39,11 @@ sudo systemctl enable --now mariadb
 sudo mariadb-secure-installation
 ```
 
-Answer the questions: set a root password (or keep socket authentication), remove anonymous users, disallow remote root login, remove the test database.
+Responda às perguntas: defina uma senha de root (ou mantenha a autenticação por socket), remova usuários anônimos, proíba o login remoto do root e remova o banco de testes.
 
-## 2. Create the database and its user
+## 2. Crie o banco de dados e seu usuário
 
-Give the server its own user that can only reach its own database. Open a SQL console (`sudo mariadb` on Linux, or the query tab of HeidiSQL logged in as `root`) and run:
+Dê ao servidor um usuário próprio que só alcance o próprio banco de dados. Abra um console SQL (`sudo mariadb` no Linux, ou a aba de consultas do HeidiSQL logado como `root`) e execute:
 
 ```sql
 CREATE DATABASE fivem CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
@@ -53,58 +53,56 @@ FLUSH PRIVILEGES;
 ```
 
 {: .tip }
-**Dica:** ESX lists `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE` and `ALTER` as the rights it needs. Granting everything on `fivem.*` only is simpler and still keeps the user away from other databases.
+**Dica:** O ESX lista `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE` e `ALTER` como os direitos de que precisa. Conceder tudo apenas em `fivem.*` é mais simples e ainda mantém o usuário longe de outros bancos de dados.
 
-With HeidiSQL instead: right-click the session → *Create new* → *Database*; then *Tools* → *User manager* → *Add*, give a name and a password, *Add object* → your database, tick the rights, *Save*.
+Com o HeidiSQL: clique com o botão direito na sessão → *Create new* → *Database*; depois *Tools* → *User manager* → *Add*, informe um nome e uma senha, *Add object* → seu banco de dados, marque os direitos e *Save*.
 
-## 3. Connect oxmysql
+## 3. Conecte o oxmysql
 
-1. Put `oxmysql` in your resources (txAdmin recipes already include it).
-2. In `server.cfg`, set the connection string **before** any resource that uses the database, then start oxmysql first:
+1. Coloque o `oxmysql` nos seus resources (as recipes do txAdmin já o incluem).
+2. No `server.cfg`, defina a connection string **antes** de qualquer resource que use o banco e inicie o oxmysql primeiro:
 
 ```cfg
 set mysql_connection_string "mysql://fivem:change-this-password@localhost:3306/fivem?charset=utf8mb4"
 ensure oxmysql
 ```
 
-The other accepted form:
+A outra forma aceita:
 
 ```cfg
 set mysql_connection_string "user=fivem;password=change-this-password;host=localhost;port=3306;database=fivem"
 ```
 
 {: .warning }
-**Atenção:** Always `set`, never `setr` or `sets`: those would send your password to every player or publish it. Avoid `; , / ? : @ & = + $ #` in the password, or use the second form if you must.
+**Atenção:** Use sempre `set`, nunca `setr` nem `sets`: eles enviariam sua senha a todos os jogadores ou a publicariam. Evite `; , / ? : @ & = + $ #` na senha, ou use a segunda forma se for necessário.
 
-Optional helpers:
+Auxiliares opcionais:
 
 ```cfg
 set mysql_slow_query_warning 150    # warn about slow queries
 set mysql_debug true                # print every query (development only)
 ```
 
-## 4. Import the SQL of a resource
+## 4. Importe o SQL de um resource
 
-Many resources ship a `.sql` file. In HeidiSQL: select the `fivem` database, *File* → *Run SQL file*. On Linux:
+Muitos resources trazem um arquivo `.sql`. No HeidiSQL: selecione o banco `fivem`, *File* → *Run SQL file*. No Linux:
 
 ```bash
 mariadb -u fivem -p fivem < /path/to/resource/install.sql
 ```
 
-## Troubleshooting
+## Solução de problemas
 
-| Problem | Fix |
+| Problema | Solução |
 |---|---|
-| `ECONNREFUSED 127.0.0.1:3306` | MariaDB is not running, or listens on another port. Start the service, check the port. |
-| `Access denied for user` | Wrong user or password, or the user was created for another host. Recreate it for `localhost`. |
-| `Unknown database` | The name in the connection string does not match the database. |
-| Errors with special characters in names | The database is not `utf8mb4`: recreate it with the line above. |
-| `Table ... doesn't exist` | The SQL of the framework or resource was not imported. |
+| `ECONNREFUSED 127.0.0.1:3306` | O MariaDB não está rodando ou escuta em outra porta. Inicie o serviço e confira a porta. |
+| `Access denied for user` | Usuário ou senha errados, ou o usuário foi criado para outro host. Recrie-o para `localhost`. |
+| `Unknown database` | O nome na connection string não corresponde ao banco de dados. |
+| Erros com caracteres especiais em nomes | O banco não é `utf8mb4`: recrie-o com a linha acima. |
+| `Table ... doesn't exist` | O SQL do framework ou do resource não foi importado. |
 
-## Next steps
+## Próximos passos
 
-- [Install a framework](framework.md).
-
-<small>As descrições técnicas estão em inglês.</small>
+- [Instalar um framework](framework.md).
 
 <small>Fontes: [oxmysql documentation](https://overextended.dev/oxmysql), [MariaDB downloads](https://mariadb.org/download/), [MariaDB: CREATE USER and GRANT](https://mariadb.com/kb/en/grant/), [HeidiSQL](https://www.heidisql.com/), [ESX: installation (database)](https://documentation.esx-framework.org/legacy/installation), [Qbox: installation](https://docs.qbox.re/installation). Consultado em 2026-12-13.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Garbage collector"
+title: "Szemétgyűjtő"
 parent: "Szállítás és kiszállítás"
 grand_parent: "Roleplay foglalkozások"
 nav_order: 22
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/garbage.html"
-description: "Collecting the bins of the city with a garbage truck."
+description: "A város kukáinak ürítése szemétszállító teherautóval."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/jobs.html"
+nav_url: "/hu/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Garbage collector
+# Szemétgyűjtő
 
-Collecting the bins of the city with a garbage truck.
+A város kukáinak ürítése szemétszállító teherautóval.
 
 <dl class="dd-facts">
 <div><dt>Mód</dt><dd><span class="vval">Roleplay-ötlet</span></dd></div>
@@ -47,14 +47,12 @@ Ez az oldal roleplay-ötlet, nem a játék mutatja: csak a munkák nevei és ran
 
 ## Tevékenységötletek
 
-- Collection rounds
-- Recycling points
-- Teamwork with a partner
+- Gyűjtőkörök
+- Újrahasznosító pontok
+- Csapatmunka egy társsal
 
 ## Források
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = a játék által mutatott munkák és tevékenységek; frameworks = a nyilvános kódban olvasott alapértelmezett munkák és bandák (a commit és a dátum megadva); ideas = a DisDev roleplay munkaötletei, nem a játék tényei.
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

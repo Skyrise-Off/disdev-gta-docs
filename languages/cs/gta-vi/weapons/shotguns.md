@@ -16,7 +16,7 @@ generated: true
 
 | Zbraň | Kde ji získat | Spolehlivost |
 |---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Jeden zdroj |
+| **Fortune &amp; Son Moreland 850**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation <small>(sleva v Gear Up)</small> | Jeden zdroj |
 | **Fortune &amp; Son Gorse 425**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation | Jeden zdroj |
 | **Shrewsbury Drifter**<br><small>Výrobce: Shrewsbury</small> | Ammu-Nation | Jeden zdroj |
 | **Shrewsbury Hobo**<br><small>Výrobce: Shrewsbury</small> | Ammu-Nation | Jeden zdroj |
@@ -34,5 +34,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

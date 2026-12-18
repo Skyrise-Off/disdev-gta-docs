@@ -1,21 +1,21 @@
 ---
-title: "Tow truck driver"
+title: "Șofer de camion de remorcare"
 parent: "Transport și livrări"
 grand_parent: "Meserii roleplay"
 nav_order: 19
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/tow.html"
-description: "Tow truck drivers who move broken or abandoned vehicles."
+description: "Șoferi de camion de remorcare care mută vehiculele defecte sau abandonate."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow truck driver
+# Șofer de camion de remorcare
 
-Tow truck drivers who move broken or abandoned vehicles.
+Șoferi de camion de remorcare care mută vehiculele defecte sau abandonate.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -44,18 +44,16 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Calls from players
-- Impound runs
-- Roadside help
+- Apeluri de la jucători
+- Curse la depozitul de mașini ridicate
+- Ajutor pe drum
 
 ## Pagini asociate
 
-- <a href="tow-truck-service.html">Tow Truck Service</a> (GTA Online)
+- <a href="tow-truck-service.html">Serviciu de tractare</a> (GTA Online)
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

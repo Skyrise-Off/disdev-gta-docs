@@ -1,5 +1,5 @@
 ---
-title: "Ride-hailing and taxis (player as passenger)"
+title: "Samåkningsappar och taxi (spelaren som passagerare)"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
@@ -12,18 +12,18 @@ nav_url: "/sv/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Ride-hailing and taxis (player as passenger)
+# Samåkningsappar och taxi (spelaren som passagerare)
 
 <details class="dd-spoiler"><summary>Spoiler: detaljer om handlingen. Klicka för att visa.</summary>
 
-RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lucia drove for RydeMe before the story and her suspended account starts the prologue robbery.
+Appen RydeMe och taxibolag ger snabb förflyttning; varje huvudperson kan ringa en taxi. Lucia körde för RydeMe före storyn och hennes avstängda konto startar rånet i prologen.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Typ av källa</dt><dd><span class="vval">Service</span></dd></div>
+<div><dt>Typ av källa</dt><dd><span class="vval">Tjänst</span></dd></div>
 <div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div>
-<div><dt>Plats</dt><dd><span class="vval">statewide</span></dd></div>
+<div><dt>Plats</dt><dd><span class="vval">hela delstaten</span></dd></div>
 </dl>
 
 ## Källor
@@ -32,5 +32,3 @@ RydeMe app and taxi firms give quick travel; each protagonist can call a cab. Lu
 - <a href="https://gta.wiki/w/Paradise_Taxi" target="_blank" rel="noopener">GTA Wiki: Paradise Taxi</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

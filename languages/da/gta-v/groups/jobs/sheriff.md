@@ -1,21 +1,21 @@
 ---
-title: "Sheriff deputy"
+title: "Sherifassistent"
 parent: "Offentlige tjenester"
 grand_parent: "Roleplay-job"
 nav_order: 13
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/sheriff.html"
-description: "The county sheriff, for the rural areas and the roads outside the city."
+description: "Countyets sherif, for landområderne og vejene uden for byen."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Sheriff deputy
+# Sherifassistent
 
-The county sheriff, for the rural areas and the roads outside the city.
+Countyets sherif, for landområderne og vejene uden for byen.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -49,14 +49,12 @@ Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og gra
 
 ## Idéer til aktiviteter
 
-- Rural patrols
-- Court and jail duty
-- Search missions in the countryside
+- Patruljer på landet
+- Retsbetjent- og fængselstjeneste
+- Eftersøgningsmissioner på landet
 
 ## Kilder
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs og aktiviteter vist af spillet; frameworks = standardjobs og -bander læst i den offentlige kode (commit og dato angivet); ideas = DisDevs ideer til roleplay-jobs, ikke fakta fra spillet.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

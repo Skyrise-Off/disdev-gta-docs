@@ -19,7 +19,7 @@ generated: true
 | **Wortham WCR1**<br><small>Hersteller: Wortham</small> | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
 | **Hawk &amp; Little .38**<br><small>Hersteller: Hawk &amp; Little</small> | Ammu-Nation | Eine Quelle |
 | **Duke Mustang .357**<br><small>Hersteller: Duke</small> | Ammu-Nation | Eine Quelle |
-| **Scorpio Akulus**<br><small>Hersteller: Scorpio</small> | Nur erweiterte Ammu-Nation <small>or HUNT</small> | Eine Quelle |
+| **Scorpio Akulus**<br><small>Hersteller: Scorpio</small> | Nur erweiterte Ammu-Nation <small>oder HUNT</small> | Eine Quelle |
 | **Hawk &amp; Little Morgan**<br><small>Hersteller: Hawk &amp; Little</small> | Gegenstand der Ultimate Edition | Eine Quelle |
 
 ## Quellen
@@ -28,5 +28,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

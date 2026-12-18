@@ -8,7 +8,7 @@ permalink: "/pt-br/gta-v/weapons/details/weapon_combatshotgun.html"
 description: "Componentes e pinturas segundo a documentação do FiveM."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/weapons/shotguns.html"
+nav_url: "/pt-br/gta-v/weapons/shotguns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

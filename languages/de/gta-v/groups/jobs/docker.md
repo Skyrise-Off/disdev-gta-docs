@@ -1,21 +1,21 @@
 ---
-title: "Dock worker"
+title: "Hafenarbeiter"
 parent: "Transport und Lieferung"
 grand_parent: "Roleplay-Jobs"
 nav_order: 35
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/docker.html"
-description: "Loading and moving containers in the harbour."
+description: "Diese Seite ist eine Roleplay-Idee und nichts, was das Spiel zeigt: nur die Jobnamen und Ränge stammen aus dem öffentlichen Code der Frameworks."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Dock worker
+# Hafenarbeiter
 
-Loading and moving containers in the harbour.
+Container im Hafen verladen und bewegen.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-Idee</span></dd></div>
@@ -50,14 +50,12 @@ Diese Seite ist eine Roleplay-Idee und nichts, was das Spiel zeigt: nur die Jobn
 
 ## Ideen für Aktivitäten
 
-- Container handling
-- Forklift work
-- Towing trailers
+- Containerumschlag
+- Arbeit mit dem Gabelstapler
+- Anhänger ziehen
 
 ## Quellen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = vom Spiel gezeigte Jobs und Aktivitäten; frameworks = Standard-Jobs und -Gangs, gelesen im öffentlichen Code (Commit und Datum angegeben); ideas = Roleplay-Job-Ideen von DisDev, keine Fakten des Spiels.
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

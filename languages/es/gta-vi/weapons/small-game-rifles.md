@@ -16,7 +16,7 @@ generated: true
 
 | Arma | Dónde conseguirla | Fiabilidad |
 |---|---|---|
-| **Wortham W-22**<br><small>Fabricante: Wortham</small> | Recompensa de una actividad o una misión <small>(hunting questline as Jason) or HUNT</small> | Una sola fuente |
+| **Wortham W-22**<br><small>Fabricante: Wortham</small> | Recompensa de una actividad o una misión <small>(misiones de caza como Jason) o HUNT</small> | Una sola fuente |
 
 ## Fuentes
 
@@ -24,5 +24,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

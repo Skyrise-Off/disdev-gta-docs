@@ -19,12 +19,12 @@ nav_url: "/da/gta-v/companies/jewelry.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Vangelico_GTA_V.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Jewelry store</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Smykkebutik</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">1852</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval"><code>LCN: VAG</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>Vangelico GTA V.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Vangelico](https://gta.fandom.com/wiki/Vangelico)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

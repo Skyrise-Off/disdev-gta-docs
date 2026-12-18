@@ -19,12 +19,12 @@ nav_url: "/pt-br/gta-v/brands/soft-drinks.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Sprunk-HDUniverse-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Drink brand</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Marca de bebidas</span></dd></div>
 <div><dt>Jogos</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Código na bolsa</dt><dd><span class="vval"><code>BAWSAQ: SPU</code></span></dd></div>
-<div><dt>Situação</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">Ativa</span></dd></div>
 <div><dt>Arquivo do logo</dt><dd><span class="vval"><code>Sprunk-HDUniverse-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,9 +36,7 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 ## Produtos
 
-- Beverages
+- Bebidas
 
 
 <small>Fontes: GTA Wiki ([Sprunk (HD Universe)](https://gta.fandom.com/wiki/Sprunk_%28HD_Universe%29)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

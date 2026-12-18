@@ -4,7 +4,7 @@ parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and…"
+description: "Szeryf hrabstwa Lummox z Special Response Unit jako SWAT; bez własnego komisariatu, auta parkują przy posterunku Highway Patrol w Moreau. Malowanie:…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/pl/gta-vi/groups/factions.html"
 
 # Lummox County Sheriff's Office (LSO)
 
-Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and gold, SHERIFF lettering; tactical units black and grey.
+Szeryf hrabstwa Lummox z Special Response Unit jako SWAT; bez własnego komisariatu, auta parkują przy posterunku Highway Patrol w Moreau. Malowanie: czarno-złote, napis SHERIFF; jednostki taktyczne czarno-szare.
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">County sheriff</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Szeryf hrabstwa</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Lummox County</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval"><a href="../characters.html">Daniel Corman, Chris Deponte</a></span></dd></div>
@@ -28,5 +28,3 @@ Sheriff of Lummox County with a SWAT Special Response Unit; no station of its ow
 - <a href="https://gta.wiki/w/Lummox_County_Sheriff's_Office" target="_blank" rel="noopener">GTA Wiki: Lummox County Sheriff's Office</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

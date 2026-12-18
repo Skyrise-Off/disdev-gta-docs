@@ -7,7 +7,7 @@ nav_exclude: true
 description: "A federal law enforcement agency. Michael, Trevor and Franklin are listed as former affiliates. Its headquarters is in Downtown Los Santos."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

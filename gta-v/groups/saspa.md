@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The authority that runs Bolingbroke Penitentiary. The game has a prison guard ped and two prisoner peds."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -4,7 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/pt-br/fivem/frameworks/esx.html"
-description: "The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is es_extended; jobs, society accounts, billing and the other…"
+description: "O mais antigo dos grandes frameworks de roleplay, mantido como ESX Legacy. O resource principal é es_extended; empregos, contas de sociedade, cobranças e…"
 lang: "pt-br"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ESX Legacy
 
-The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is `es_extended`; jobs, society accounts, billing and the other features come as separate `esx_*` resources in the same monorepo.
+O mais antigo dos grandes frameworks de roleplay, mantido como ESX Legacy. O resource principal é `es_extended`; empregos, contas de sociedade, cobranças e demais recursos vêm como resources `esx_*` separados no mesmo monorepo.
 
 <dl class="dd-facts">
 <div><dt>Licença</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core re
 
 ## Instalação
 
-Simplest path: the ESX Legacy recipe of txAdmin. By hand: import `es_extended.sql` (tables `users`, `items`, `jobs`, `job_grades`), then start `oxmysql`, `ox_lib`, `es_extended` and, with ox_inventory, `ox_inventory` right after the framework.
+Caminho mais simples: a receita ESX Legacy do txAdmin. Manualmente: importe `es_extended.sql` (tabelas `users`, `items`, `jobs`, `job_grades`) e depois inicie `oxmysql`, `ox_lib`, `es_extended` e, com o ox_inventory, `ox_inventory` logo após o framework.
 
 ```cfg
 ensure oxmysql
@@ -52,7 +52,7 @@ ensure ox_inventory
 | Chamá-lo do cliente | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="ESX.TriggerServerCallback('res:name', function(result) end)" data-done="Copiado" aria-label="Copiar ESX.TriggerServerCallback('res:name', function(result) end)" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Dados do jogador (cliente) | <code>ESX.GetPlayerData()</code><button type="button" class="vcopy" data-copy="ESX.GetPlayerData()" data-done="Copiado" aria-label="Copiar ESX.GetPlayerData()" title="Copiar"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Contas de dinheiro | `money`, `bank`, `black_money` |
-| Tabelas do banco de dados | `users` (key `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` comes from esx_vehicleshop. |
+| Tabelas do banco de dados | `users` (chave `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` vem do esx_vehicleshop. |
 
 ## Eventos
 
@@ -68,9 +68,7 @@ ensure ox_inventory
 
 ## Notas
 
-- With ox_inventory, use its exports (`exports.ox_inventory:AddItem`, `Search`…) instead of the xPlayer item functions.
-- The job is also in the replicated state bag `Player(source).state.job`.
-
-<small>As descrições técnicas estão em inglês.</small>
+- Com o ox_inventory, use os exports dele (`exports.ox_inventory:AddItem`, `Search`…) em vez das funções de item do xPlayer.
+- O emprego também está na state bag replicada `Player(source).state.job`.
 
 <small>Versões: último lançamento ou versão do manifesto vista em 2026-12-13. Fontes: <a href="https://documentation.esx-framework.org/" rel="noopener">Documentação</a>, <a href="https://github.com/esx-framework/esx_core" rel="noopener">GitHub</a>.</small>

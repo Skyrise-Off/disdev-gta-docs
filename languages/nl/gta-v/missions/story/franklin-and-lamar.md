@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel I</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Simeon Yetarian</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Bertolt Beach House, Pacific Bluffs, Los Santos</span></dd></div>
@@ -35,37 +35,35 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 ## Gouden-medaille-doelen
 
-- **Not a Scratch**: The repossessed car handed over almost intact.
-- **Focused Driver**: Franklin's special ability on for 7 s.
-- **Winner**: Beat Lamar in the race.
-- **We Come in Peace**: Do not run over any alien in the film studio.
+- **Not a Scratch**: De geheroverde auto bijna ongeschonden afgeleverd.
+- **Focused Driver**: Franklins speciale vaardigheid 7 s lang aan.
+- **Winner**: Versla Lamar in de race.
+- **We Come in Peace**: Rij in de filmstudio geen enkele alien aan.
 
 ## Ontgrendelde inhoud
 
-- Barber Shops
+- Kapperszaken
 - Atomic Blimp
-- Stunt Plane Time Trials
+- Tijdritten met stuntvliegtuig
 - Ammu-Nation
-- Ammu-Nation Shooting Ranges
+- Schietbanen van Ammu-Nation
 - Los Santos Customs
-- Car Washes
+- Carwashes
 - Beeker's Garage
-- Movie Theaters
-- Strip Club
-- Cable Cars
-- Fairground Rides
-- Stunt Jumps
-- Soapboxers
-- Prostitutes
-- Taxi Fares
-- Stock Markets
-- Convenience Stores
+- Bioscopen
+- Stripclub
+- Kabelbanen
+- Kermisattracties
+- Stuntsprongen
+- Zeepkistracers
+- Prostituees
+- Taxiritten
+- Beurzen
+- Buurtsupers
 - Monkey Mosaics
-- Peyote Plants
-- Franklin's Safehouse
-- Franklin's Buffalo S
-- Franklin playable
+- Peyoteplanten
+- Franklins schuilplaats
+- Franklins Buffalo S
+- Franklin speelbaar
 
 <small>Bronnen: GTA Wiki ([Franklin and Lamar](https://gta.fandom.com/wiki/Franklin_and_Lamar)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -1,21 +1,21 @@
 ---
-title: "Mechanic"
+title: "Mechaniker"
 parent: "Autos und Werkstätten"
 grand_parent: "Roleplay-Jobs"
 nav_order: 17
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/mechanic.html"
-description: "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one."
+description: "Werkstätten, die Fahrzeuge reparieren und individualisieren. QBCore hat mehrere Werkstatt-Jobs (mechanic, mechanic2, mechanic3, beeker, bennys), Qbox einen."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Mechanic
+# Mechaniker
 
-Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one.
+Werkstätten, die Fahrzeuge reparieren und individualisieren. QBCore hat mehrere Werkstatt-Jobs (mechanic, mechanic2, mechanic3, beeker, bennys), Qbox einen.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-Idee</span></dd></div>
@@ -56,18 +56,16 @@ Diese Seite ist eine Roleplay-Idee und nichts, was das Spiel zeigt: nur die Jobn
 
 ## Ideen für Aktivitäten
 
-- Repairs and tuning
-- Painting and custom parts
-- Roadside repairs
+- Reparaturen und Tuning
+- Lackierung und Custom-Teile
+- Pannenhilfe am Straßenrand
 
 ## Verwandte Seiten
 
-- <a href="ls-customs-mechanic.html">Los Santos Customs mechanic</a> (Story-Modus)
+- <a href="ls-customs-mechanic.html">Mechaniker bei Los Santos Customs</a> (Story-Modus)
 
 ## Quellen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = vom Spiel gezeigte Jobs und Aktivitäten; frameworks = Standard-Jobs und -Gangs, gelesen im öffentlichen Code (Commit und Datum angegeben); ideas = Roleplay-Job-Ideen von DisDev, keine Fakten des Spiels.
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

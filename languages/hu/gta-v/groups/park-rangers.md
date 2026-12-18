@@ -5,23 +5,23 @@ grand_parent: "Frakciók"
 nav_order: 23
 nav_exclude: true
 permalink: "/hu/gta-v/groups/park-rangers.html"
-description: "A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle."
+description: "A San Andreas Parks Commission egyik részlege, amely Los Santos Countyban és Blaine Countyban tart rendet, saját Park Ranger járművel."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/groups/factions.html"
+nav_url: "/hu/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # San Andreas State Park Rangers
 
-A division of the San Andreas Parks Commission that polices Los Santos County and Blaine County, with its own Park Ranger vehicle.
+A San Andreas Parks Commission egyik részlege, amely Los Santos Countyban és Blaine Countyban tart rendet, saját Park Ranger járművel.
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Park police</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Parkrendőrség</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Kapcsolati csoport</dt><dd><span class="vval"><code>COP</code></span></dd></div>
-<div><dt>Foglalkozás</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Park ranger</a></span></dd></div>
+<div><dt>Foglalkozás</dt><dd><span class="vval"><a href="jobs/park-ranger.html">Parkőr</a></span></dd></div>
 </dl>
 
 A kapcsolati csoport az a név, amelyet a játék adatai e csoport pedjeinek adnak: ez határozza meg, hogyan bánnak a többi peddel.
@@ -46,8 +46,6 @@ A kapcsolati csoport az a név, amelyet a játék adatai e csoport pedjeinek adn
 
 - <a href="https://gta.fandom.com/wiki/San_Andreas_State_Park_Rangers" target="_blank" rel="noopener">GTA Wiki: San Andreas State Park Rangers</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- A járműlistákat 2026-12-17-én olvastuk a GTA Wiki járműoldalainak szövegeiből és a wiki következő kategóriáiból: Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, valamint Vehicles requested via SecuroServ. Hivatalos = a csoport festése, jelölése vagy járműve. Szintén látható = a csoporttal együtt használják egy küldetésben vagy az utcán.
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -19,12 +19,12 @@ nav_url: "/pt-br/gta-v/companies/airlines.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:AirEmu-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Commercial airliner</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Companhia aérea comercial</span></dd></div>
 <div><dt>Jogos</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Código na bolsa</dt><dd><span class="vval"><code>LCN: EMU</code></span></dd></div>
-<div><dt>Situação</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">Ativa</span></dd></div>
 <div><dt>Arquivo do logo</dt><dd><span class="vval"><code>AirEmu-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 <small>Fontes: GTA Wiki ([Air Emu](https://gta.fandom.com/wiki/Air_Emu)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

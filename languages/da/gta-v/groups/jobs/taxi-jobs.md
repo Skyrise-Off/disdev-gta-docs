@@ -1,21 +1,21 @@
 ---
-title: "Taxi jobs"
+title: "Taxajobs"
 parent: "Job i historietilstanden"
 grand_parent: "Erhverv"
 nav_order: 1
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/taxi-jobs.html"
-description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
+description: "Sæt dig i en Taxi og tryk på hornet for at bede radiocentralen om en kunde. Afhentningsstederne er faste, og det nærmeste vælges. Drikkepengene er cirka…"
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi jobs
+# Taxajobs
 
-Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.
+Sæt dig i en Taxi og tryk på hornet for at bede radiocentralen om en kunde. Afhentningsstederne er faste, og det nærmeste vælges. Drikkepengene er cirka halvdelen af grundtaksten og bliver mindre, hvis du er langsom eller beskadiger bilen. Man kan ikke bestille kunder, mens man er eftersøgt.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Historietilstand</span></dd></div>
@@ -30,12 +30,10 @@ Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-
 
 ## Relaterede sider
 
-- <a href="taxi.html">Taxi driver</a> (Roleplay-idé)
+- <a href="taxi.html">Taxachauffør</a> (Roleplay-idé)
 
 ## Kilder
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V" target="_blank" rel="noopener">GTA Wiki: Taxi Jobs in GTA V</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

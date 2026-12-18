@@ -1,5 +1,5 @@
 ---
-title: "Treasure diving (Island Dreams)"
+title: "Hazine dalışı (Island Dreams)"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
@@ -12,16 +12,16 @@ nav_url: "/tr/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Treasure diving (Island Dreams)
+# Hazine dalışı (Island Dreams)
 
 <details class="dd-spoiler"><summary>Spoiler: hikâye ayrıntıları. Göstermek için tıklayın.</summary>
 
-Kenton Rees sends the player to dive sites for finds that he fences; also boat charters and a bachelor-party mission. Rivals: Sir Todd Bancroft. Seen in: Island Dreams, Search the Dive Sites, Check in with Kenton, Maritime Disputes.
+Kenton Rees, oyuncuyu sattığı buluntular için dalış noktalarına gönderir; ayrıca tekne kiralama ve bir bekârlığa veda görevi. Rakipler: Sir Todd Bancroft. Görüldüğü yerler: Island Dreams, Search the Dive Sites, Check in with Kenton, Maritime Disputes.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Kaynak türü</dt><dd><span class="vval">Activity job</span></dd></div>
+<div><dt>Kaynak türü</dt><dd><span class="vval">Etkinlik, iş</span></dd></div>
 <div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Key Lento</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval"><a href="../characters.html">Kenton Rees</a></span></dd></div>
@@ -33,5 +33,3 @@ Kenton Rees sends the player to dive sites for finds that he fences; also boat c
 - <a href="https://gta.wiki/w/Island_Dreams" target="_blank" rel="noopener">GTA Wiki: Island Dreams</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

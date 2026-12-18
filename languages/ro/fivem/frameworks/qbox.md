@@ -4,7 +4,7 @@ parent: "Frameworkuri"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/ro/fivem/frameworks/qbox.html"
-description: "A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts…"
+description: "Un fork al QBCore realizat de foști contribuitori QBCore, axat pe performanță și securitate și construit pe ox_lib și ox_inventory. O punte (bridge)…"
 lang: "ro"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # Qbox
 
-A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts working: `qbx_core` provides `qb-core`.
+Un fork al QBCore realizat de foști contribuitori QBCore, axat pe performanță și securitate și construit pe ox_lib și ox_inventory. O punte (bridge) păstrează funcționale majoritatea scripturilor QBCore: `qbx_core` oferă `qb-core`.
 
 <dl class="dd-facts">
 <div><dt>Licență</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ A fork of QBCore by former QBCore contributors, focused on performance and secur
 
 ## Instalare
 
-Use the Qbox recipe of txAdmin. The server refuses to start without OneSync, a recent ox_lib and ox_inventory, and `setr inventory:framework "qbx"`. Start order: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
+Folosește rețeta Qbox din txAdmin. Serverul refuză să pornească fără OneSync, fără un ox_lib recent și ox_inventory, și fără `setr inventory:framework "qbx"`. Ordinea de pornire: `ox_lib`, `qbx_core`, `ox_target`, `[ox]`, `[qbx]`.
 
 ```cfg
 setr inventory:framework "qbx"
@@ -53,8 +53,8 @@ ensure [qbx]
 | Callback de server | <code>lib.callback.register('res:name', function(source, ...) return true end)</code><button type="button" class="vcopy" data-copy="lib.callback.register('res:name', function(source, ...) return true end)" data-done="Copiat" aria-label="Copiază lib.callback.register('res:name', function(source, ...) return true end)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Apel din client | <code>lib.callback.await('res:name', false, ...)</code><button type="button" class="vcopy" data-copy="lib.callback.await('res:name', false, ...)" data-done="Copiat" aria-label="Copiază lib.callback.await('res:name', false, ...)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Datele jucătorului (client) | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code><button type="button" class="vcopy" data-copy="exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" data-done="Copiat" aria-label="Copiază exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-| Conturi de bani | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe |
-| Tabele din baza de date | `players` (as QBCore), `player_vehicles` from qbx_vehicles (unique plate). |
+| Conturi de bani | `cash`, `bank`, `crypto` (ca la QBCore); banii murdari sunt obiectul ox_inventory `black_money` din rețetă |
+| Tabele din baza de date | `players` (ca la QBCore), `player_vehicles` din qbx_vehicles (număr de înmatriculare unic). |
 
 ## Evenimente
 
@@ -70,9 +70,7 @@ ensure [qbx]
 
 ## Note
 
-- Players can hold several jobs and gangs (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
-- The `qb-core` bridge can be turned off with `setr qbx:enableBridge "false"`.
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- Jucătorii pot avea mai multe joburi și gang-uri (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
+- Puntea `qb-core` poate fi oprită cu `setr qbx:enableBridge "false"`.
 
 <small>Versiuni: ultima lansare sau versiunea din manifest, văzută pe 2026-12-13. Surse: <a href="https://docs.qbox.re/" rel="noopener">Documentație</a>, <a href="https://github.com/Qbox-project/qbx_core" rel="noopener">GitHub</a>.</small>

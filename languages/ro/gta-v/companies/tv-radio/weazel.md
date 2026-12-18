@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/companies/tv-radio.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Weazel_Logo_GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Television network</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Rețea de televiziune</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA Vice City, GTA San Andreas, GTA Liberty City Stories, GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">Fox</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -38,5 +38,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

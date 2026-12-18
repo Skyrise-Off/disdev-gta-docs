@@ -48,9 +48,7 @@ Un framework dà al server giocatori con personaggio, lavoro, denaro e oggetti. 
 
 | Nome | Cos'è | Licenza | Versione | Repository |
 |---|---|---|---|---|
-| ND Framework | Character framework; ox_inventory supports it (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Documentazione</a> |
-| vRP | Older modular framework; the last release dates from 2018. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Documentazione</a> |
-
-<small>Le descrizioni tecniche sono in inglese.</small>
+| ND Framework | Framework per personaggi; ox_inventory lo supporta (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Documentazione</a> |
+| vRP | Vecchio framework modulare; l'ultima versione risale al 2018. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Documentazione</a> |
 
 <small>Versioni: ultima release o versione del manifest vista il 2026-12-13. Fonti: [Cfx documentation](https://docs.fivem.net/docs/server-manual/frameworks/), GitHub.</small>

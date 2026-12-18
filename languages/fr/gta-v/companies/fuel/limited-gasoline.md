@@ -19,7 +19,7 @@ nav_url: "/fr/gta-v/companies/fuel.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:LTDGasoline-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">*Gasoline company *Convenience store chain</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">*Société pétrolière *Chaîne de supérettes</span></dd></div>
 <div><dt>Jeux</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">1973</span></dd></div>
@@ -38,5 +38,3 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Limited Gasoline](https://gta.fandom.com/wiki/Limited_Gasoline)). Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

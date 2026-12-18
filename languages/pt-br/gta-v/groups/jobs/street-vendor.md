@@ -1,21 +1,21 @@
 ---
-title: "Street vendor"
+title: "Vendedor ambulante"
 parent: "Comércio e mídia"
 grand_parent: "Trabalhos de roleplay"
 nav_order: 27
 nav_exclude: true
 permalink: "/pt-br/gta-v/groups/jobs/street-vendor.html"
-description: "A small street stall. QBCore and Qbox call the job hotdog."
+description: "Uma pequena barraca de rua. O QBCore e o Qbox chamam o emprego de hotdog."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/groups/jobs.html"
+nav_url: "/pt-br/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Street vendor
+# Vendedor ambulante
 
-A small street stall. QBCore and Qbox call the job hotdog.
+Uma pequena barraca de rua. O QBCore e o Qbox chamam o emprego de hotdog.
 
 <dl class="dd-facts">
 <div><dt>Modo</dt><dd><span class="vval">Ideia de roleplay</span></dd></div>
@@ -40,14 +40,12 @@ Esta página é uma ideia de roleplay, não algo que o jogo mostra: só os nomes
 
 ## Ideias de atividades
 
-- Selling food on the street
-- Festival stands
-- Supplying a stall
+- Venda de comida na rua
+- Barracas em festivais
+- Abastecimento da barraca
 
 ## Fontes
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = empregos e atividades mostrados pelo jogo; frameworks = empregos e gangues padrão lidos no código público (commit e data indicados); ideas = ideias de empregos de roleplay da DisDev, não fatos do jogo.
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

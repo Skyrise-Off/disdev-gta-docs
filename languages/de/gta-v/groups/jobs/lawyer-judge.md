@@ -1,21 +1,21 @@
 ---
-title: "Lawyer and judge"
+title: "Anwalt und Richter"
 parent: "Öffentliche Dienste"
 grand_parent: "Roleplay-Jobs"
 nav_order: 29
 nav_exclude: true
 permalink: "/de/gta-v/groups/jobs/lawyer-judge.html"
-description: "The legal side of a server: lawyers defend players, judges run hearings."
+description: "Die juristische Seite eines Servers: Anwälte verteidigen Spieler, Richter leiten Verhandlungen."
 lang: "de"
 generated: true
-nav_url: "/de/gta-vi/groups/jobs.html"
+nav_url: "/de/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Lawyer and judge
+# Anwalt und Richter
 
-The legal side of a server: lawyers defend players, judges run hearings.
+Die juristische Seite eines Servers: Anwälte verteidigen Spieler, Richter leiten Verhandlungen.
 
 <dl class="dd-facts">
 <div><dt>Modus</dt><dd><span class="vval">Roleplay-Idee</span></dd></div>
@@ -36,14 +36,12 @@ Diese Seite ist eine Roleplay-Idee und nichts, was das Spiel zeigt: nur die Jobn
 
 ## Ideen für Aktivitäten
 
-- Hearings and sentences
-- Legal advice in an office
-- Contracts and permits
+- Verhandlungen und Urteile
+- Rechtsberatung im Büro
+- Verträge und Genehmigungen
 
 ## Quellen
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = vom Spiel gezeigte Jobs und Aktivitäten; frameworks = Standard-Jobs und -Gangs, gelesen im öffentlichen Code (Commit und Datum angegeben); ideas = Roleplay-Job-Ideen von DisDev, keine Fakten des Spiels.
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

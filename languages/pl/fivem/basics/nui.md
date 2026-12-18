@@ -4,7 +4,7 @@ parent: "Podstawy FiveM"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/pl/fivem/basics/nui.html"
-description: "NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game."
+description: "NUI to interfejs HTML/JS resource'a, wyświetlany jako pełnoekranowa strona nad grą."
 lang: "pl"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # NUI
 
-NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game.
+NUI to interfejs HTML/JS resource'a, wyświetlany jako pełnoekranowa strona nad grą.
 
-1. Declare the page with `ui_page` and list every file it loads in `files`. Files are served from `https://cfx-nui-<resource>/`.
-2. Lua to page: `SendNUIMessage(table)`; the page receives it in a `message` event.
-3. Page to Lua: a POST to `https://<resource>/<name>`, handled by `RegisterNUICallback`. Always answer the callback, or the request hangs.
-4. Give the mouse and keyboard with `SetNuiFocus(true, true)`, and give them back when the page closes.
+1. Zadeklaruj stronę przez `ui_page` i wypisz w `files` każdy ładowany przez nią plik. Pliki są serwowane spod `https://cfx-nui-<resource>/`.
+2. Z Lua do strony: `SendNUIMessage(table)`; strona odbiera to w zdarzeniu `message`.
+3. Ze strony do Lua: POST na `https://<resource>/<name>`, obsługiwany przez `RegisterNUICallback`. Zawsze odpowiadaj na callback, inaczej żądanie zawisa.
+4. Mysz i klawiaturę oddajesz stronie przez `SetNuiFocus(true, true)`; odbierz je z powrotem, gdy strona się zamyka.
 
-- With `nui_callback_strict_mode 'true'` (default on Enhanced), only the resource's own page may call its callbacks.
-- Debug the page at `http://localhost:13172/` or with `nui_devTools` in F8.
+- Z `nui_callback_strict_mode 'true'` (domyślnie włączone w Enhanced) callbacki może wywoływać tylko własna strona resource'a.
+- Debuguj stronę pod `http://localhost:13172/` lub przez `nui_devTools` w F8.
 
 ## Przykład
 
@@ -52,7 +52,5 @@ function close() {
   });
 }
 ```
-
-<small>Opisy techniczne są po angielsku.</small>
 
 <small>Źródła: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/nui-development/). Sprawdzono 2026-12-13.</small>

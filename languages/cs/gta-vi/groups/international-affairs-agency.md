@@ -16,14 +16,14 @@ nav_url: "/cs/gta-vi/groups/factions.html"
 
 <details class="dd-spoiler"><summary>Spoiler: podrobnosti příběhu. Kliknutím zobrazíte.</summary>
 
-Covert intelligence agency, still active in 2026; Cal Hampton asks Jason about IAA links and Pilot Pete believes it is hunting him. Rivals: Pilot Pete. Allies: Bureau of Liquor, Tobacco, and Firearms. Seen in: Company Property.
+Tajná zpravodajská agentura, v roce 2026 stále aktivní; Cal Hampton se Jasona ptá na spojení s IAA a Pilot Pete věří, že ho loví. Rivalové: Pilot Pete. Spojenci: Bureau of Liquor, Tobacco, and Firearms. Vyskytuje se v: Company Property.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Druh zdroje</dt><dd><span class="vval">Federal intelligence</span></dd></div>
+<div><dt>Druh zdroje</dt><dd><span class="vval">Federální zpravodajská služba</span></dd></div>
 <div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div>
-<div><dt>Místo</dt><dd><span class="vval">federal</span></dd></div>
+<div><dt>Místo</dt><dd><span class="vval">federální</span></dd></div>
 </dl>
 
 ## Zdroje
@@ -31,5 +31,3 @@ Covert intelligence agency, still active in 2026; Cal Hampton asks Jason about I
 - <a href="https://gta.wiki/w/International_Affairs_Agency" target="_blank" rel="noopener">GTA Wiki: International Affairs Agency</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

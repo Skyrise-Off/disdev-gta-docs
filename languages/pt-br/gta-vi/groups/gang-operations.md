@@ -1,10 +1,10 @@
 ---
-title: "Gang operations (raiding hideouts)"
+title: "Operações contra gangues (invasão de esconderijos)"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/groups/gang-operations.html"
-description: "Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the safe, key collectibles and drugs are taken; the safe code is found on site or…"
+description: "Invada 39 esconderijos de gangues para pegar dinheiro, drogas e itens colecionáveis. Um local conta quando o cofre, os colecionáveis principais e as drogas…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/pt-br/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Gang operations (raiding hideouts)
+# Operações contra gangues (invasão de esconderijos)
 
-Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the safe, key collectibles and drugs are taken; the safe code is found on site or on a guard; sites refill after a cooldown. Seen in: Kingpin Bowling unlocks through an optional Chapter 2 mission.
+Invada 39 esconderijos de gangues para pegar dinheiro, drogas e itens colecionáveis. Um local conta quando o cofre, os colecionáveis principais e as drogas são levados; o código do cofre é encontrado no local ou com um guarda; os locais se reabastecem após um tempo de espera. Visto em: Kingpin Bowling é desbloqueado por uma missão opcional do Capítulo 2.
 
 <dl class="dd-facts">
-<div><dt>Tipo de fonte</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Tipo de fonte</dt><dd><span class="vval">Atividade criminosa</span></dd></div>
 <div><dt>Confiabilidade</dt><dd><span class="vval">Confirmado por várias fontes</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Port Gellhorn, Vice City, Ambrosia</span></dd></div>
 </dl>
@@ -28,5 +28,3 @@ Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the s
 - <a href="https://allthings.how/?p=373856" target="_blank" rel="noopener">allthings.how: GTA 6 gangs list</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

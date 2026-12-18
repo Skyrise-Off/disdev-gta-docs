@@ -21,13 +21,13 @@ nav_url: "/fr/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Jeu</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Partie</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Partie</dt><dd><span class="vval">Los Santos, partie II</span></dd></div>
 <div><dt>Donnée par</dt><dd><span class="vval">Federal Investigation Bureau / Dave Norton</span></dd></div>
 <div><dt>Personnages</dt><dd><span class="vval">Michael De Santa, Trevor Philips, Franklin Clinton</span></dd></div>
 <div><dt>Lieu</dt><dd><span class="vval">FIB Headquarters, Downtown Los Santos, IAA Headquarters, Dutch London warehouse</span></dd></div>
 <div><dt>Débloquée par</dt><dd><span class="vval"><a href="../story/dead-man-walking.html">Dead Man Walking</a></span></dd></div>
 <div><dt>Débloque</dt><dd><span class="vval"><a href="../story/by-the-book.html">By the Book</a>, <a href="../story/hood-safari.html">Hood Safari</a>, <a href="../strangers-and-freaks/paparazzo-the-partnership.html">Paparazzo - The Partnership</a>, <a href="../strangers-and-freaks/grass-roots-trevor.html">Grass Roots - Trevor</a></span></dd></div>
-<div><dt>Récompense</dt><dd><span class="vval">Frogger at Trevor's airfield, AP Pistol, Heavy Sniper, Franklin and Trevor in each other's contacts</span></dd></div>
+<div><dt>Récompense</dt><dd><span class="vval">Frogger sur le terrain d'aviation de Trevor, AP Pistol, Heavy Sniper, Franklin et Trevor dans les contacts l'un de l'autre</span></dd></div>
 <div><dt>Succès</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripts du jeu</dt><dd><span class="vval"><span class="dd-code"><code>fbi2</code><button type="button" class="vcopy" data-copy="fbi2" data-done="Copié" aria-label="Copier fbi2" title="Copier"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></span> <a href="https://github.com/Sainan/GTA-V-Decompiled-Scripts/blob/HEAD/decompiled_scripts/fbi2.c">.c</a> <span class="muted">(M_FIB2)</span></span></dd></div>
 </dl>
@@ -35,11 +35,9 @@ nav_url: "/fr/gta-v/missions/story-mode.html"
 
 ## Objectifs de médaille d’or
 
-- **Time**: Under 07:30 in total.
-- **Accuracy**: Shooting accuracy: 60% or better.
-- **Headshots**: 10 headshot kills.
+- **Time**: Moins de 07:30 au total.
+- **Accuracy**: Précision de tir : 60 % ou plus.
+- **Headshots**: 10 tués d'une balle dans la tête.
 
 
 <small>Sources: GTA Wiki ([Three's Company](https://gta.fandom.com/wiki/Three's_Company)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
-
-<small>Les descriptions techniques sont en anglais.</small>

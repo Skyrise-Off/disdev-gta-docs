@@ -1,21 +1,21 @@
 ---
-title: "Special Vehicle Work"
+title: "Arbejde med specialkøretøjer"
 parent: "Job i GTA Online"
 grand_parent: "Erhverv"
 nav_order: 11
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/special-vehicle-work.html"
-description: "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused,…"
+description: "Missioner planlagt af SecuroServ med modificerede køretøjer, startet fra kontorcomputeren. Hver låses op efter fire flere Vehicle Cargo-biler på lager, og…"
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Special Vehicle Work
+# Arbejde med specialkøretøjer
 
-Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused, and its vehicle then costs less at Warstock Cache and Carry.
+Missioner planlagt af SecuroServ med modificerede køretøjer, startet fra kontorcomputeren. Hver låses op efter fire flere Vehicle Cargo-biler på lager, og dens køretøj koster derefter mindre hos Warstock Cache and Carry.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -41,5 +41,3 @@ Missions planned by SecuroServ with modified vehicles, started from the office c
 - <a href="https://gta.fandom.com/wiki/Special_Vehicle_Work" target="_blank" rel="noopener">GTA Wiki: Special Vehicle Work</a>
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The coast guard, with patrol boats such as the Police Predator and a ped named Coastguard. The LSPD operates the Police Predator at two stars and more."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

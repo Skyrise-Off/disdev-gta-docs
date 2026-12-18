@@ -1,21 +1,21 @@
 ---
-title: "Tow Truck Service"
+title: "Pomoc drogowa"
 parent: "Prace w GTA Online"
 grand_parent: "Zawody"
 nav_order: 5
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/tow-truck-service.html"
-description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
+description: "Wymaga Salvage Yard z Towtruckiem. Weź lawetę, odbierz oznaczone porzucone auto i przywieź je na plac, gdzie zostanie rozebrane na części. Holować można…"
 lang: "pl"
 generated: true
-nav_url: "/pl/gta-vi/groups/jobs.html"
+nav_url: "/pl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow Truck Service
+# Pomoc drogowa
 
-Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the marked car can be towed.
+Wymaga Salvage Yard z Towtruckiem. Weź lawetę, odbierz oznaczone porzucone auto i przywieź je na plac, gdzie zostanie rozebrane na części. Holować można tylko oznaczone auto.
 
 <dl class="dd-facts">
 <div><dt>Tryb</dt><dd><span class="vval">GTA Online</span></dd></div>
@@ -34,12 +34,10 @@ Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned
 
 ## Powiązane strony
 
-- <a href="tow.html">Tow truck driver</a> (Pomysł na roleplay)
+- <a href="tow.html">Kierowca lawety</a> (Pomysł na roleplay)
 
 ## Źródła
 
 - <a href="https://gta.fandom.com/wiki/Tow_Truck_Service" target="_blank" rel="noopener">GTA Wiki: Tow Truck Service</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

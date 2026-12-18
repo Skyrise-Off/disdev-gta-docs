@@ -4,7 +4,7 @@ parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/watson-bay-police-department.html"
-description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
+description: "Słabo finansowana policja Watson Bay (założona w 1886), mieszcząca się w jednym budynku z ratuszem. Malowanie: białe z czarnym i niebieskim."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"
@@ -14,10 +14,10 @@ nav_url: "/pl/gta-vi/groups/factions.html"
 
 # Watson Bay Police Department (WBPD)
 
-Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue.
+Słabo finansowana policja Watson Bay (założona w 1886), mieszcząca się w jednym budynku z ratuszem. Malowanie: białe z czarnym i niebieskim.
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">City police</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Policja miejska</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Watson Bay, Mariana County</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ Poorly funded police of Watson Bay (founded 1886) sharing a building with city h
 - <a href="https://gta.wiki/w/Watson_Bay_Police_Department" target="_blank" rel="noopener">GTA Wiki: Watson Bay Police Department</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

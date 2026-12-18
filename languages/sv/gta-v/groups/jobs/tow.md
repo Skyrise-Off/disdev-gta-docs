@@ -1,21 +1,21 @@
 ---
-title: "Tow truck driver"
+title: "Bärgningsbilsförare"
 parent: "Transport och leverans"
 grand_parent: "Roleplay-yrken"
 nav_order: 19
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/tow.html"
-description: "Tow truck drivers who move broken or abandoned vehicles."
+description: "Bärgningsbilsförare som flyttar trasiga eller övergivna fordon."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow truck driver
+# Bärgningsbilsförare
 
-Tow truck drivers who move broken or abandoned vehicles.
+Bärgningsbilsförare som flyttar trasiga eller övergivna fordon.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -44,18 +44,16 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Calls from players
-- Impound runs
-- Roadside help
+- Samtal från spelare
+- Turer till upplaget
+- Hjälp vid vägkanten
 
 ## Relaterade sidor
 
-- <a href="tow-truck-service.html">Tow Truck Service</a> (GTA Online)
+- <a href="tow-truck-service.html">Bärgningstjänst</a> (GTA Online)
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

@@ -35,11 +35,9 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 ## Obiective pentru medalia de aur
 
-- **2 for 1**: Two coyotes killed with one bullet.
-- **Pop! Pop!**: The 3 tyres shot with 75% accuracy or better.
-- **Bad Signal**: The 3 satellite dishes shot with no miss.
+- **2 for 1**: Doi coioți uciși cu un singur glonț.
+- **Pop! Pop!**: Cele 3 anvelope lovite cu o precizie de 75% sau mai mult.
+- **Bad Signal**: Cele 3 antene parabolice lovite fără nicio greșeală.
 
 
 <small>Surse: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

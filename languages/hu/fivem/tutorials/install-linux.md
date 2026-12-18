@@ -4,7 +4,7 @@ parent: "Útmutatók"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/hu/fivem/tutorials/install-linux.html"
-description: "Run FXServer on a Debian or Ubuntu machine (VPS or dedicated server), keep it running in the background, and manage it with txAdmin."
+description: "Futtass FXServert Debian vagy Ubuntu gépen (VPS vagy dedikált szerver), tartsd a háttérben futva, és kezeld txAdminnal."
 lang: "hu"
 generated: true
 ---
@@ -13,20 +13,20 @@ generated: true
 
 # Szerver telepítése Linuxra
 
-Run FXServer on a Debian or Ubuntu machine (VPS or dedicated server), keep it running in the background, and manage it with txAdmin.
+Futtass FXServert Debian vagy Ubuntu gépen (VPS vagy dedikált szerver), tartsd a háttérben futva, és kezeld txAdminnal.
 
 {: .note }
-**Megjegyzés:** Cfx provides the Linux server as a courtesy port: problems are more likely to be fixed on Windows. Many hosts still run Linux without trouble.
+**Megjegyzés:** A Cfx a Linux szervert szívességi portként nyújtja: a problémák nagyobb valószínűséggel Windowson kapnak javítást. Sok tárhelyszolgáltató mégis gond nélkül Linuxot futtat.
 
-## What you need
+## Amire szükséged van
 
-- Debian 12 or Ubuntu 22.04/24.04 (64-bit), with `sudo`.
-- A license key from the [Cfx Portal](https://portal.cfx.re/).
-- An SSH connection to the machine.
+- Debian 12 vagy Ubuntu 22.04/24.04 (64 bites), `sudo`-val.
+- Egy licenckulcs a [Cfx Portalról](https://portal.cfx.re/).
+- SSH-kapcsolat a géphez.
 
-## 1. Install the dependencies and a user
+## 1. A függőségek és egy felhasználó telepítése
 
-Never run the server as `root`. Create a user for it:
+Soha ne futtasd a szervert `root`-ként. Hozz létre neki egy felhasználót:
 
 ```bash
 sudo apt update && sudo apt install -y xz-utils git wget tar screen ca-certificates
@@ -34,10 +34,10 @@ sudo adduser --disabled-password --gecos "" fivem
 sudo -iu fivem
 ```
 
-## 2. Download and extract the artifacts
+## 2. Az artifactok letöltése és kicsomagolása
 
-1. Open the [Linux artifacts page](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/) and copy the link of **Latest Recommended** (`fx.tar.xz`).
-2. Download and extract it into its own folder:
+1. Nyisd meg a [Linux artifacts oldalt](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/), és másold ki a **Latest Recommended** linkjét (`fx.tar.xz`).
+2. Töltsd le, és csomagold ki egy saját mappába:
 
 ```bash
 mkdir -p ~/FXServer/server && cd ~/FXServer/server
@@ -45,32 +45,32 @@ wget -O fx.tar.xz "PASTE-THE-ARTIFACT-LINK-HERE"
 tar xf fx.tar.xz && rm fx.tar.xz
 ```
 
-You now have `run.sh` and an `alpine/` folder.
+Most van egy `run.sh` fájlod és egy `alpine/` mappád.
 
 {: .note }
-**Megjegyzés:** On FiveM for GTAV Enhanced, the archive is named `cfx-server-linux_x64`.
+**Megjegyzés:** A FiveM for GTAV Enhanced esetén az archívum neve `cfx-server-linux_x64`.
 
-## 3. First start with txAdmin
+## 3. Első indítás txAdminnal
 
 ```bash
 cd ~/FXServer/server
 bash run.sh
 ```
 
-Without `+exec`, the server starts txAdmin. The console prints an address on port **40120** and a PIN: open `http://YOUR-IP:40120` in a browser and follow the same steps as on Windows (link your Cfx account, password, recipe, license key). See [Install a server on Windows](install-windows.md), step 3.
+`+exec` nélkül a szerver a txAdmint indítja. A konzol kiír egy címet a **40120**-as porton és egy PIN-t: nyisd meg a `http://YOUR-IP:40120` címet egy böngészőben, és kövesd ugyanazokat a lépéseket, mint Windowson (Cfx-fiók összekötése, jelszó, recept, licenckulcs). Lásd: [Szerver telepítése Windowson](install-windows.md), 3. lépés.
 
-## 4. Keep it running
+## 4. Futásban tartás
 
-Pick one of the two ways.
+Válaszd a két mód egyikét.
 
-**screen (quick):**
+**screen (gyors):**
 
 ```bash
 screen -S fivem bash ~/FXServer/server/run.sh
 # leave the console: Ctrl+A then D     come back: screen -r fivem
 ```
 
-**systemd (starts with the machine, restarts on crash):** as an admin user, create `/etc/systemd/system/fivem.service`:
+**systemd (a géppel indul, összeomláskor újraindul):** admin felhasználóként hozd létre az `/etc/systemd/system/fivem.service` fájlt:
 
 ```ini
 [Unit]
@@ -90,7 +90,7 @@ RestartSec=10
 WantedBy=multi-user.target
 ```
 
-Then:
+Majd:
 
 ```bash
 sudo systemctl daemon-reload
@@ -99,9 +99,9 @@ sudo journalctl -u fivem -f      # follow the console output
 ```
 
 {: .tip }
-**Tipp:** With systemd you lose the interactive console; use the txAdmin *Live Console* page instead.
+**Tipp:** Systemd-vel elveszíted az interaktív konzolt; használd helyette a txAdmin *Live Console* oldalát.
 
-## 5. Open the ports
+## 5. A portok megnyitása
 
 ```bash
 sudo ufw allow 30120/tcp
@@ -111,23 +111,21 @@ sudo ufw enable
 ```
 
 {: .warning }
-**Figyelem:** Port 40120 (txAdmin) is reachable by default. Either allow it only from your own IP (`sudo ufw allow from YOUR.IP to any port 40120 proto tcp`) or use an SSH tunnel (`ssh -L 40120:localhost:40120 user@server`).
+**Figyelem:** A 40120-as port (txAdmin) alapból elérhető. Vagy engedélyezd csak a saját IP-dről (`sudo ufw allow from YOUR.IP to any port 40120 proto tcp`), vagy használj SSH-alagutat (`ssh -L 40120:localhost:40120 user@server`).
 
-## Troubleshooting
+## Hibaelhárítás
 
-| Problem | Fix |
+| Probléma | Megoldás |
 |---|---|
-| `tar: xz: Cannot exec` | Install `xz-utils`. |
-| `Permission denied` on `run.sh` | Run it with `bash run.sh`, or `chmod +x run.sh`. |
-| txAdmin page does not open | Port 40120 blocked by ufw or by the host's firewall panel. |
-| Server stops when you close SSH | Start it in `screen` or as a systemd service. |
-| Database connection refused | MariaDB not installed or not started: see [Set up the database](database.md). |
+| `tar: xz: Cannot exec` | Telepítsd az `xz-utils` csomagot. |
+| `Permission denied` a `run.sh`-nál | Futtasd `bash run.sh`-val, vagy `chmod +x run.sh`. |
+| A txAdmin oldal nem nyílik meg | A 40120-as portot az ufw vagy a tárhely tűzfalpanelje blokkolja. |
+| A szerver leáll, amikor bezárod az SSH-t | Indítsd `screen`-ben vagy systemd szolgáltatásként. |
+| Az adatbázis-kapcsolat elutasítva | A MariaDB nincs telepítve vagy nem fut: lásd [Adatbázis beállítása](database.md). |
 
-## Next steps
+## Következő lépések
 
-- [Set up the database](database.md) and [install a framework](framework.md).
-- [Basic security](security.md).
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- [Állítsd be az adatbázist](database.md) és [telepíts egy frameworköt](framework.md).
+- [Alapvető biztonság](security.md).
 
 <small>Források: [Cfx: vanilla server (Linux)](https://docs.fivem.net/docs/server-manual/setting-up-a-server-vanilla/#linux), [Cfx: txAdmin](https://docs.fivem.net/docs/resources/txAdmin/), [Linux artifacts](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/), [ESX: installation (Linux)](https://documentation.esx-framework.org/legacy/installation), [systemd.service manual](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html). Megtekintve: 2026-12-13.</small>

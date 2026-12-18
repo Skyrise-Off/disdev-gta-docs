@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The fire department of Los Santos and its surroundings, with seven stations from the airport to Paleto Bay. The same page of the wiki lists the ambulance…"
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/factions.html"
+nav_url: "/gta-v/groups/factions.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

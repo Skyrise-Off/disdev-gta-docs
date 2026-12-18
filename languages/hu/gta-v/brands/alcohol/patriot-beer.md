@@ -19,12 +19,12 @@ nav_url: "/hu/gta-v/brands/alcohol.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:PatriotBeer-GTAV-Sign.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Beer</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Sör</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">1776</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Aktív</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>PatriotBeer-GTAV-Sign.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Patriot Beer](https://gta.fandom.com/wiki/Patriot_Beer)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

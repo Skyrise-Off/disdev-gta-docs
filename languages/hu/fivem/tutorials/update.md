@@ -4,7 +4,7 @@ parent: "Útmutatók"
 grand_parent: "FiveM"
 nav_order: 11
 permalink: "/hu/fivem/tutorials/update.html"
-description: "Keeping a server up to date means three things: the server program (artifacts, with txAdmin inside), your resources, and the game build players load."
+description: "A szerver naprakészen tartása három dolgot jelent: a szerverprogramot (artifactok, bennük a txAdminnal), a resource-aidat, és a játékbuildet, amelyet a…"
 lang: "hu"
 generated: true
 ---
@@ -13,64 +13,62 @@ generated: true
 
 # A szerver frissítése
 
-Keeping a server up to date means three things: the server program (artifacts, with txAdmin inside), your resources, and the game build players load.
+A szerver naprakészen tartása három dolgot jelent: a szerverprogramot (artifactok, bennük a txAdminnal), a resource-aidat, és a játékbuildet, amelyet a játékosok betöltenek.
 
-## Why it matters
+## Miért fontos
 
-- Cfx supports a **recommended** artifact until six weeks after the next one, a **latest** one until two weeks after the next one.
-- Outdated servers show players an end-of-support (grey) or end-of-life (red) warning. Unsupported artifacts older than three months are no longer joinable from the server browser.
+- A Cfx a **recommended** artifactot a következő megjelenése után hat hétig, a **latest** artifactot a következő után két hétig támogatja.
+- Az elavult szerverek a játékosoknak end-of-support (szürke) vagy end-of-life (piros) figyelmeztetést mutatnak. A három hónapnál régebbi, nem támogatott artifactokkal futó szerverekhez már nem lehet csatlakozni a szerverböngészőből.
 
-## 1. Update the artifacts (and txAdmin)
+## 1. Az artifactok (és a txAdmin) frissítése
 
-txAdmin ships inside FXServer: updating the artifacts updates txAdmin too.
+A txAdmin a FXServerben van: az artifactok frissítése a txAdmint is frissíti.
 
-1. Announce a restart and stop the server (txAdmin → *Stop*).
-2. **Back up** the artifacts folder (`server/`), your `txData/` and your database.
-3. Download the new **Latest Recommended** build ([Windows](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) or [Linux](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/)).
-4. Delete the **content** of `server/` and extract the new build into it. On Linux: `rm -rf alpine run.sh` in that folder, then `tar xf fx.tar.xz`.
-5. Start the server as before and check the console and the version shown by txAdmin.
+1. Jelentsd be az újraindítást, és állítsd le a szervert (txAdmin → *Stop*).
+2. **Készíts biztonsági mentést** az artifactok mappájáról (`server/`), a `txData/`-ról és az adatbázisodról.
+3. Töltsd le az új **Latest Recommended** buildet ([Windows](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/) vagy [Linux](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/)).
+4. Töröld a `server/` **tartalmát**, és csomagold ki bele az új buildet. Linuxon: `rm -rf alpine run.sh` abban a mappában, majd `tar xf fx.tar.xz`.
+5. Indítsd el a szervert a szokásos módon, és ellenőrizd a konzolt és a txAdmin által mutatott verziót.
 
 {: .warning }
-**Figyelem:** Only replace the artifacts folder. Your resources, `server.cfg` and txAdmin data live in `txData/` (or your server-data folder) and must not be deleted.
+**Figyelem:** Csak az artifactok mappáját cseréld le. A resource-aid, a `server.cfg` és a txAdmin adatai a `txData/` mappában (vagy a szerver-adatmappádban) vannak, és nem szabad törölni őket.
 
 {: .tip }
-**Tipp:** Try a new artifact on a test copy first, especially a *Latest Optional* one. If something breaks, put the backup of `server/` back: going back is just swapping folders.
+**Tipp:** Egy új artifactot előbb próbálj ki egy tesztmásolaton, különösen egy *Latest Optional* verziót. Ha valami elromlik, tedd vissza a `server/` mentését: a visszalépés csak mappacsere.
 
-## 2. Update your resources
+## 2. A resource-ok frissítése
 
-1. Read the changelog or release notes of each resource before updating: look for **breaking changes**, new dependencies and SQL migrations.
-2. Keep your own changes out of the original files when you can (config files, `editable` files), so an update does not overwrite them.
-3. Replace the folder with the new release, keep your config, run the SQL migration if there is one.
-4. Update the core first, in order: oxmysql → ox_lib → framework → ox_inventory/ox_target → the rest.
-5. Restart the server and read the console.
+1. Frissítés előtt olvasd el minden resource changelogját vagy kiadási jegyzetét: keresd a **törő változásokat**, az új függőségeket és az SQL-migrációkat.
+2. A saját módosításaidat lehetőleg tartsd az eredeti fájlokon kívül (konfigurációs fájlok, `editable` fájlok), hogy egy frissítés ne írja felül őket.
+3. Cseréld le a mappát az új release-re, tartsd meg a konfigodat, futtasd az SQL-migrációt, ha van.
+4. Először a magot frissítsd, sorrendben: oxmysql → ox_lib → framework → ox_inventory/ox_target → a többi.
+5. Indítsd újra a szervert, és olvasd a konzolt.
 
 {: .note }
-**Megjegyzés:** Resources installed with Git can be updated with `git pull` in their folder; check for conflicts with your local edits first.
+**Megjegyzés:** A Gittel telepített resource-ok a mappájukban `git pull`-lal frissíthetők; előbb ellenőrizd az ütközéseket a helyi módosításaiddal.
 
-## 3. Choose the game build
+## 3. A játékbuild kiválasztása
 
-The game build decides which DLC content (vehicles, clothing, interiors) exists on your server. It is read at startup only:
+A játékbuild dönti el, melyik DLC-tartalom (járművek, ruhák, interiorok) létezik a szervereden. Csak induláskor olvassa be:
 
 ```cfg
 sv_enforceGameBuild 3889
 ```
 
-1. Check that your resources support the build you want (maps and clothing packs often name a minimum).
-2. Change the line, restart the whole server, connect once: players switch build automatically.
-3. After a build change, check add-on clothing and anything that stores clothing indexes.
+1. Ellenőrizd, hogy a resource-aid támogatják-e a kívánt buildet (a térképek és ruhacsomagok gyakran megnevezik a minimumot).
+2. Változtasd meg a sort, indítsd újra az egész szervert, csatlakozz egyszer: a játékosok automatikusan buildet váltanak.
+3. Egy buildváltás után ellenőrizd az add-on ruhákat és mindent, ami ruhaindexeket tárol.
 
-All builds, aliases and what each one adds: [sv_enforceGameBuild](../basics/sv-enforcegamebuild.md).
+Az összes build, alias és hogy mindegyik mit ad hozzá: [sv_enforceGameBuild](../basics/sv-enforcegamebuild.md).
 
-## Troubleshooting
+## Hibaelhárítás
 
-| Problem | Fix |
+| Probléma | Megoldás |
 |---|---|
-| Server does not start after an update | Restore the previous `server/` folder, then update the resource that fails (often an old one using a removed feature). |
-| txAdmin asks to set up again | You deleted `txData/` or changed its location: restore it or start with the same `txDataPath`. |
-| SQL errors after a resource update | A migration was not run: apply the resource's SQL update. |
-| New DLC vehicles do not spawn | The game build is too low: raise `sv_enforceGameBuild`. |
-| Players see an end-of-life warning | The artifacts are too old: update them (step 1). |
-
-<small>A műszaki leírások angol nyelvűek.</small>
+| A szerver egy frissítés után nem indul | Állítsd vissza az előző `server/` mappát, majd frissítsd azt a resource-ot, amelyik hibázik (gyakran egy régi, amely egy eltávolított funkciót használ). |
+| A txAdmin újra beállítást kér | Törölted a `txData/` mappát, vagy megváltoztattad a helyét: állítsd vissza, vagy indítsd ugyanazzal a `txDataPath`-szal. |
+| SQL-hibák egy resource frissítése után | Egy migráció nem lett lefuttatva: alkalmazd a resource SQL-frissítését. |
+| Az új DLC-járművek nem spawnolnak | A játékbuild túl alacsony: emeld az `sv_enforceGameBuild` értékét. |
+| A játékosok end-of-life figyelmeztetést látnak | Az artifactok túl régiek: frissítsd őket (1. lépés). |
 
 <small>Források: [Cfx: txAdmin (updates come with FXServer)](https://docs.fivem.net/docs/resources/txAdmin/), [Cfx: server download](https://docs.fivem.net/docs/server-download/), [Cfx: end of support and end of life of server builds](https://docs.fivem.net/docs/server-manual/end-of-support-end-of-life/), [Cfx: server commands (sv_enforceGameBuild)](https://docs.fivem.net/docs/server-manual/server-commands/), [ESX: updating](https://documentation.esx-framework.org/legacy/updating). Megtekintve: 2026-12-13.</small>

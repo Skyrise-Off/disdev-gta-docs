@@ -1,21 +1,21 @@
 ---
-title: "Sheriff deputy"
+title: "Vice sceriffo"
 parent: "Servizi pubblici"
 grand_parent: "Lavori roleplay"
 nav_order: 13
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/sheriff.html"
-description: "The county sheriff, for the rural areas and the roads outside the city."
+description: "Lo sceriffo della contea, per le zone rurali e le strade fuori città."
 lang: "it"
 generated: true
-nav_url: "/it/gta-vi/groups/jobs.html"
+nav_url: "/it/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Sheriff deputy
+# Vice sceriffo
 
-The county sheriff, for the rural areas and the roads outside the city.
+Lo sceriffo della contea, per le zone rurali e le strade fuori città.
 
 <dl class="dd-facts">
 <div><dt>Modalità</dt><dd><span class="vval">Idea roleplay</span></dd></div>
@@ -49,14 +49,12 @@ Questa pagina è un’idea di roleplay, non qualcosa che il gioco mostra: solo i
 
 ## Idee di attività
 
-- Rural patrols
-- Court and jail duty
-- Search missions in the countryside
+- Pattuglie rurali
+- Servizio in tribunale e in prigione
+- Missioni di ricerca in campagna
 
 ## Fonti
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = lavori e attività mostrati dal gioco; frameworks = lavori e gang predefiniti letti nel codice pubblico (con commit e data); ideas = idee di lavori roleplay di DisDev, non fatti del gioco.
 
 Consultato il 2026-12-17.
-
-<small>Le descrizioni tecniche sono in inglese.</small>

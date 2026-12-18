@@ -19,12 +19,12 @@ nav_url: "/pt-br/gta-v/companies/cafes.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:CoolBeans-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Coffee shop</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Cafeteria</span></dd></div>
 <div><dt>Jogos</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Paródia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Código na bolsa</dt><dd><span class="vval"><code>LCN: BAN</code></span></dd></div>
-<div><dt>Situação</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Situação</dt><dd><span class="vval">Ativa</span></dd></div>
 <div><dt>Arquivo do logo</dt><dd><span class="vval"><code>CoolBeans-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 <small>Fontes: GTA Wiki ([Cool Beans](https://gta.fandom.com/wiki/Cool_Beans)). Consultado em 2026-12-13.</small>
-
-<small>As descrições técnicas estão em inglês.</small>

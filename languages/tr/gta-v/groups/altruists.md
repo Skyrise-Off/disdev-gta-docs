@@ -5,20 +5,20 @@ grand_parent: "Çeteler"
 nav_order: 12
 nav_exclude: true
 permalink: "/tr/gta-v/groups/altruists.html"
-description: "A religious cult with a camp in the Chiliad Mountain State Wilderness. Trevor is listed as a former affiliate. In the game data its peds use the group named…"
+description: "Chiliad Mountain State Wilderness'ta kampı bulunan dini bir tarikat. Trevor eski bir üye olarak listelenir. Oyun verisinde ped'leri ambient_gang_cult adlı…"
 lang: "tr"
 generated: true
-nav_url: "/tr/gta-vi/groups/gangs.html"
+nav_url: "/tr/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
 # Altruist Cult
 
-A religious cult with a camp in the Chiliad Mountain State Wilderness. Trevor is listed as a former affiliate. In the game data its peds use the group named ambient_gang_cult.
+Chiliad Mountain State Wilderness'ta kampı bulunan dini bir tarikat. Trevor eski bir üye olarak listelenir. Oyun verisinde ped'leri ambient_gang_cult adlı grubu kullanır.
 
 <dl class="dd-facts">
-<div><dt>Tür</dt><dd><span class="vval">Religious cult</span></dd></div>
+<div><dt>Tür</dt><dd><span class="vval">Dini tarikat</span></dd></div>
 <div><dt>Renk</dt><dd><span class="vval"><span class="tint-swatch" style="background: linear-gradient(90deg, #e74c3c, #f1c40f, #2ecc71, #3498db, #9b59b6)" aria-hidden="true"></span>Gökkuşağı</span></dd></div>
 <div><dt>Oyunlar</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Bölgeler</dt><dd><span class="vval"><a href="../places/zones.html#cmsw">Chiliad Mountain State Wilderness</a></span></dd></div>
@@ -63,8 +63,6 @@ Trevor Philips, Hippies, Rednecks
 
 - <a href="https://gta.fandom.com/wiki/Altruist_Cult" target="_blank" rel="noopener">GTA Wiki: Altruist Cult</a>
 - <a href="https://github.com/DurtyFree/gta-v-data-dumps" target="_blank" rel="noopener">gta-v-data-dumps: peds.json (RelationshipGroup, display names)</a>
-- Vehicle lists read on 2026-12-17 from the texts of the GTA Wiki vehicle pages and the wiki categories Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News, and Vehicles requested via SecuroServ. Official = livery, marking or vehicle of the group. Also seen = used with the group in a mission or in the street.
+- Araç listeleri 2026-12-17 tarihinde GTA Wiki araç sayfalarının metinlerinden ve şu wiki kategorilerinden okundu: Law enforcement vehicles, Gang vehicles, Military vehicles, Fire and rescue vehicles, Vehicles used by Merryweather, NOOSE, the FIB and Weazel News ve Vehicles requested via SecuroServ. Resmi = grubun kaplaması, işareti veya aracı. Ayrıca görülen = bir görevde veya sokakta grupla birlikte kullanılan.
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

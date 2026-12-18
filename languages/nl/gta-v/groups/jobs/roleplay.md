@@ -39,7 +39,7 @@ permalink: "/nl/gta-v/groups/jobs/roleplay.html"
 description: "Deze banen zijn roleplay-ideeën en geen weergave van het spel: alleen de namen en rangen komen uit de openbare code van de frameworks."
 lang: "nl"
 generated: true
-nav_url: "/nl/gta-vi/groups/jobs.html"
+nav_url: "/nl/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

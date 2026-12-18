@@ -16,11 +16,11 @@ generated: true
 
 | Vapen | Var man får det | Tillförlitlighet |
 |---|---|---|
-| **Baseball Bat** | Finns i världen <small>(beachfront deck, Key Lento)</small> | En källa |
+| **Baseball Bat** | Finns i världen <small>(altan vid stranden, Key Lento)</small> | En källa |
 | **Brass Knuckles** | Ammu-Nation | En källa |
-| **Hammer** | Finns i världen <small>(tool storage areas)</small> | En källa |
-| **Golf Club** | Finns i världen <small>(under a porch, Key Lento)</small> | En källa |
-| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | En källa |
+| **Hammer** | Finns i världen <small>(verktygsförråd)</small> | En källa |
+| **Golf Club** | Finns i världen <small>(under en veranda, Key Lento)</small> | En källa |
+| **Knife** | Ammu-Nation <small>(typerna varierar) eller utforskning</small> | En källa |
 | **Heavy-Duty Blade** | Anges inte av källan | En källa |
 | **Wrench** | Finns i världen <small>(Key Lento)</small> | En källa |
 | **Pool Cue** | Anges inte av källan | En källa |
@@ -32,5 +32,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

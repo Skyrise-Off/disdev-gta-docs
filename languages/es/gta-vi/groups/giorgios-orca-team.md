@@ -1,5 +1,5 @@
 ---
-title: "Giorgio Gallo's ORCA team"
+title: "Equipo ORCA de Giorgio Gallo"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
@@ -12,16 +12,16 @@ nav_url: "/es/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Giorgio Gallo's ORCA team
+# Equipo ORCA de Giorgio Gallo
 
 <details class="dd-spoiler"><summary>Spoiler: detalles de la historia. Haz clic para mostrar.</summary>
 
-Former Navy ORCA operators hired by Giorgio Gallo for a coastal drug operation. Rivals: National Coast Guard, NOOSE agents. Allies: Giorgio Gallo. Seen in: Doggie Bag, Operation Savage Glory.
+Antiguos operadores ORCA de la Marina contratados por Giorgio Gallo para una operación de drogas en la costa. Rivales: National Coast Guard, agentes de NOOSE. Aliados: Giorgio Gallo. Visto en: Doggie Bag, Operation Savage Glory.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Tipo de fuente</dt><dd><span class="vval">Crew</span></dd></div>
+<div><dt>Tipo de fuente</dt><dd><span class="vval">Equipo</span></dd></div>
 <div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div>
 <div><dt>Lugar</dt><dd><span class="vval">Port Vice City, Mile Zero Air Station</span></dd></div>
 <div><dt>Personajes</dt><dd><span class="vval"><a href="../characters.html">Vinny Capsik, Kevin Kueh, Liz Jackson</a></span></dd></div>
@@ -32,5 +32,3 @@ Former Navy ORCA operators hired by Giorgio Gallo for a coastal drug operation. 
 - <a href="https://gta.wiki/w/Vinny_Capsik" target="_blank" rel="noopener">GTA Wiki: Vinny Capsik</a>
 
 Consultado el 2026-12-17.
-
-<small>Las descripciones técnicas están en inglés.</small>

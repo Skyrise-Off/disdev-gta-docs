@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 0
 permalink: "/da/gta-v/vehicles/all.html"
 icon: "search"
+description: "De 921 køretøjer i GTA V og GTA Online på én side. Søg efter navn, model eller mærke, eller filtrér efter drivmiddel, klasse, mærke og opdatering; adressen…"
 lang: "da"
 generated: true
 ---

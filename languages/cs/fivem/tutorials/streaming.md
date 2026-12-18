@@ -4,7 +4,7 @@ parent: "Návody"
 grand_parent: "FiveM"
 nav_order: 9
 permalink: "/cs/fivem/tutorials/streaming.html"
-description: "\"Streaming\" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use,…"
+description: "„Streamování“ je způsob, jakým FiveM posílá vlastní herní soubory (modely, textury, mapy, kolize) hráčům a načítá je jako ty původní. Používá se snadno, ale…"
 lang: "cs"
 generated: true
 ---
@@ -13,74 +13,72 @@ generated: true
 
 # Streaming a limity assetů
 
-"Streaming" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use, but heavy assets are the first cause of invisible cars, missing textures and long downloads.
+„Streamování“ je způsob, jakým FiveM posílá vlastní herní soubory (modely, textury, mapy, kolize) hráčům a načítá je jako ty původní. Používá se snadno, ale těžké assety jsou první příčinou neviditelných aut, chybějících textur a dlouhého stahování.
 
-## How the stream folder works
+## Jak funguje složka stream
 
-- Every file inside a resource's `stream/` folder (subfolders included) is sent to clients and registered with the game. No manifest line is needed.
-- On FiveM for GTAV Enhanced, a `stream_enhanced/` folder is loaded **instead of** `stream/` when it exists. One resource can ship both to support Legacy and Enhanced.
-- Files are matched **by name**. Two resources streaming `police.yft` fight: the one started last wins. A file named like a game file replaces it.
-- Data files (`.meta`) are not streamed: declare them with `files` and `data_file` (see [Add vehicles](vehicles.md)).
+- Každý soubor uvnitř složky `stream/` resourcu (včetně podsložek) je odeslán klientům a zaregistrován ve hře. Není potřeba žádný řádek v manifestu.
+- Ve FiveM for GTAV Enhanced se složka `stream_enhanced/` načítá **místo** `stream/`, pokud existuje. Jeden resource může dodávat obě, aby podporoval Legacy i Enhanced.
+- Soubory se přiřazují **podle názvu**. Dva resourcy streamující `police.yft` se perou: vyhraje ten, který nastartoval později. Soubor pojmenovaný jako herní soubor ho nahradí.
+- Datové soubory (`.meta`) se nestreamují: deklaruj je pomocí `files` a `data_file` (viz [Přidání vozidel](vehicles.md)).
 
-| Extension | Content |
+| Přípona | Obsah |
 |---|---|
-| `.yft` | Fragment model (vehicles, breakable objects) |
-| `.ydr` | Drawable model (props) |
-| `.ydd` | Drawable dictionary (clothing, ped parts) |
-| `.ytd` | Texture dictionary |
-| `.ybn` | Collision |
-| `.ymap` / `.ytyp` | Map placement / archetypes |
-| `.ymt` | Ped variation data (clothing) |
-| `.ypt` | Particle effects |
+| `.yft` | Fragmentový model (vozidla, rozbitné objekty) |
+| `.ydr` | Model drawable (propy) |
+| `.ydd` | Slovník drawables (oblečení, části pedů) |
+| `.ytd` | Slovník textur |
+| `.ybn` | Kolize |
+| `.ymap` / `.ytyp` | Umístění na mapě / archetypy |
+| `.ymt` | Data variant pedů (oblečení) |
+| `.ypt` | Částicové efekty |
 
-## 1. Watch the size warnings
+## 1. Sleduj varování o velikosti
 
-When a resource starts, the server console checks each streamed asset. Above a size it prints a warning such as:
+Při startu resourcu konzole serveru kontroluje každý streamovaný asset. Nad určitou velikostí vypíše varování, například:
 
 ```text
 Asset mypack/myvehicle.ytd uses 42.5 MiB of physical memory. Oversized assets can and WILL lead to streaming issues (such as models not loading/rendering).
 ```
 
 {: .warning }
-**Pozor:** Treat every warning as a bug. The community target is **under 16 MiB of physical memory per asset**; warnings grow louder above 32 and 48 MiB. Those thresholds come from community testing, not from an official Cfx table.
+**Pozor:** Každé varování ber jako chybu. Cíl komunity je **pod 16 MiB fyzické paměti na asset**; varování sílí nad 32 a 48 MiB. Tyto prahy pocházejí z testování komunity, ne z oficiální tabulky Cfx.
 
-## 2. Optimise textures
+## 2. Optimalizuj textury
 
-Textures (`.ytd`) are almost always the problem: a single 4096×4096 texture weighs more than an entire well-made car.
+Textury (`.ytd`) jsou skoro vždy problém: jediná textura 4096×4096 váží víc než celé dobře udělané auto.
 
-1. Open the `.ytd` in a texture editor ([Asset tools](asset-tools.md): CodeWalker or OpenIV) and export the textures.
-2. Downscale the big ones: 4096 → 2048 or 1024 is invisible in game for most surfaces. Keep sizes as powers of two (512, 1024, 2048).
-3. Save in compressed DXT formats: DXT1 (BC1) without transparency, DXT5 (BC3) with transparency. Uncompressed formats (A8R8G8B8) are four to eight times bigger.
-4. Generate mipmaps, or the texture flickers at a distance and costs more memory.
-5. Re-import into the `.ytd` and check the console again.
+1. Otevři `.ytd` v editoru textur ([Nástroje pro assety](asset-tools.md): CodeWalker nebo OpenIV) a exportuj textury.
+2. Zmenši velké: 4096 → 2048 nebo 1024 je ve hře u většiny povrchů neviditelné. Drž velikosti jako mocniny dvou (512, 1024, 2048).
+3. Ukládej ve komprimovaných formátech DXT: DXT1 (BC1) bez průhlednosti, DXT5 (BC3) s průhledností. Nekomprimované formáty (A8R8G8B8) jsou čtyřikrát až osmkrát větší.
+4. Vygeneruj mipmapy, jinak textura na dálku bliká a stojí víc paměti.
+5. Znovu naimportuj do `.ytd` a zkontroluj konzoli.
 
 {: .tip }
-**Tip:** Fix the source pack once rather than every server: if you sell or share assets, ship them already under 16 MiB.
+**Tip:** Oprav zdrojový balíček jednou, ne na každém serveru: pokud assety prodáváš nebo sdílíš, dodávej je už pod 16 MiB.
 
-## 3. Keep downloads reasonable
+## 3. Drž stahování rozumné
 
-- Every player downloads everything you stream when they first join, and again after each change. Remove what you do not use.
-- Group many small files in a few resources rather than hundreds of tiny ones.
-- Players with little memory can lower `str_maxVehicleTextureRes` (client console, default `1024`) to limit vehicle textures, at the cost of quality.
+- Každý hráč si při prvním připojení stáhne vše, co streamuješ, a znovu po každé změně. Odeber, co nepoužíváš.
+- Seskup mnoho malých souborů do několika resourců místo stovek drobných.
+- Hráči s malou pamětí mohou snížit `str_maxVehicleTextureRes` (konzole klienta, výchozí `1024`), aby omezili textury vozidel, za cenu kvality.
 
-## 4. Legacy and Enhanced
+## 4. Legacy a Enhanced
 
-Assets made for GTA V Legacy (Gen8) must be converted for FiveM for GTAV Enhanced (Gen9). Cfx's **Alchemist** (Windows 11, from the [Cfx Portal](https://portal.cfx.re/)) converts a folder of Legacy assets and can also clean up ("refine") Legacy assets made with old tools. Put the converted files in `stream_enhanced/`.
+Assety vytvořené pro GTA V Legacy (Gen8) se pro FiveM for GTAV Enhanced (Gen9) musí převést. **Alchemist** od Cfx (Windows 11, z [Cfx Portalu](https://portal.cfx.re/)) převede složku assetů Legacy a umí také vyčistit („refine“) assety Legacy vytvořené starými nástroji. Převedené soubory dej do `stream_enhanced/`.
 
-## Troubleshooting
+## Řešení potíží
 
-| Problem | Fix |
+| Problém | Oprava |
 |---|---|
-| Car or prop invisible, or low detail only | Oversized asset: shrink its textures. |
-| Textures pop in and out while driving | Too much streamed memory around the player: optimise the biggest `.ytd` files first. |
-| Two different models show for the same name | Two resources stream a file with the same name: rename or remove one. |
-| Changes not visible | `refresh`, restart the resource, and reconnect (clients cache streamed files). |
-| Asset works on Legacy, not on Enhanced | Not converted: run it through Alchemist and use `stream_enhanced/`. |
+| Auto nebo prop neviditelné, nebo jen s nízkým detailem | Příliš velký asset: zmenši jeho textury. |
+| Textury při jízdě naskakují a mizí | Příliš mnoho streamované paměti kolem hráče: optimalizuj nejdřív největší soubory `.ytd`. |
+| Pro stejný název se zobrazují dva různé modely | Dva resourcy streamují soubor se stejným názvem: jeden přejmenuj nebo odeber. |
+| Změny nejsou vidět | `refresh`, restartuj resource a znovu se připoj (klienti streamované soubory kešují). |
+| Asset funguje na Legacy, na Enhanced ne | Není převeden: proženi ho Alchemistem a použij `stream_enhanced/`. |
 
-## Next steps
+## Další kroky
 
-- [Asset tools](asset-tools.md).
-
-<small>Technické popisy jsou v angličtině.</small>
+- [Nástroje pro assety](asset-tools.md).
 
 <small>Zdroje: [Cfx: introduction to resources](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/), [Cfx: what's changed in FiveM for GTAV Enhanced (stream_enhanced)](https://docs.fivem.net/docs/developers/legacy-vs-enhanced/), [Cfx: client console commands (str_maxVehicleTextureRes)](https://docs.fivem.net/docs/client-manual/console-commands/), [Cfx forum: optimize texture size, fixing oversized assets](https://forum.cfx.re/t/how-to-optimize-texture-size-fixing-oversized-assets-bring-any-texture-dictionary-under-16-mb-physical-memory/1764640), [Cfx: Alchemist](https://docs.fivem.net/docs/alchemist/). Navštíveno 2026-12-13.</small>

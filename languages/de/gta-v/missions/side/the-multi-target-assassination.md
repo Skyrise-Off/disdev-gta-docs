@@ -35,9 +35,7 @@ nav_url: "/de/gta-v/missions/side-missions.html"
 
 ## Goldmedaillen-Ziele
 
-- **Speedy Killer**: Targets killed as fast as possible.
+- **Speedy Killer**: Ziele so schnell wie möglich getötet.
 
 
 <small>Quellen: GTA Wiki ([The Multi Target Assassination](https://gta.fandom.com/wiki/The_Multi_Target_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

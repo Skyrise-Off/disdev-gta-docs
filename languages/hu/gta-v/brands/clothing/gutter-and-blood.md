@@ -19,12 +19,12 @@ nav_url: "/hu/gta-v/brands/clothing.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:G&B-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Clothing store chain</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Ruházati boltlánc</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Aktív</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>G&amp;B-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -39,5 +39,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Gutter &amp; Blood](https://gta.fandom.com/wiki/Gutter_&_Blood)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

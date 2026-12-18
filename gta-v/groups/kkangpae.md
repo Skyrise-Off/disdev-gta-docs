@@ -7,7 +7,7 @@ nav_exclude: true
 description: "The Korean Mob of Los Santos, around Ginger Street in Little Seoul. It works alongside the Triads and the Madrazo Cartel."
 lang: "en"
 generated: true
-nav_url: "/gta-vi/groups/gangs.html"
+nav_url: "/gta-v/groups/gangs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

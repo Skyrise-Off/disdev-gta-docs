@@ -4,7 +4,7 @@ parent: "Ghid pentru dezvoltatori"
 grand_parent: "Locuri"
 nav_order: 3
 permalink: "/ro/gta-v/places/guide/entity-sets-and-styles.html"
-description: "Once an interior exists, its look is mostly a list of entity sets that you switch on and off, plus a tint for some of them. This page covers finding the…"
+description: "După ce un interior există, aspectul lui este în mare parte o listă de entity sets pe care le pornești și le oprești, plus o nuanță pentru unele dintre ele.…"
 lang: "ro"
 generated: true
 ---
@@ -13,9 +13,9 @@ generated: true
 
 # Entity set-uri, nuanțe și stiluri
 
-Once an interior exists, its look is mostly a list of **entity sets** that you switch on and off, plus a **tint** for some of them. This page covers finding the interior handle, switching sets, coloring them, when `RefreshInterior` is needed, and the numbered-set pattern (`cash_set_01` to `cash_set_24`).
+După ce un interior există, aspectul lui este în mare parte o listă de **entity sets** pe care le pornești și le oprești, plus o **nuanță** pentru unele dintre ele. Această pagină acoperă găsirea handle-ului interiorului, comutarea seturilor, colorarea lor, când este necesar `RefreshInterior` și modelul seturilor numerotate (`cash_set_01` la `cash_set_24`).
 
-## Find the interior handle
+## Găsește handle-ul interiorului
 
 ```lua
 local interior = GetInteriorAtCoords(x, y, z)   -- 0 when there is no interior there
@@ -24,33 +24,33 @@ if interior ~= 0 and IsValidInterior(interior) and IsInteriorReady(interior) the
 end
 ```
 
-| Native | Signature | Notes | File |
+| Native | Semnătură | Note | Fișier |
 |---|---|---|---|
-| `GetInteriorAtCoords` | `(x, y, z) -> interior` | "Returns interior ID from specified coordinates. If coordinates are outside, then it returns 0." Use a point **inside** the interior. | [`GetInteriorAtCoords`](https://docs.fivem.net/natives/?_0xB0F7F8663821D9C3) |
-| `GetInteriorAtCoordsWithType` | `(x, y, z, interiorType) -> interior` | Same, but you pass the interior type name. The doc notes `GetInteriorAtCoords` returns the same result without the type. Use it only to target one specific archetype at a shared place. | [`GetInteriorAtCoordsWithType`](https://docs.fivem.net/natives/?_0x05B7A89BD78797FC) |
-| `GetInteriorFromEntity` | `(entity) -> interior` | `0` when the entity is outside. | [`GetInteriorFromEntity`](https://docs.fivem.net/natives/?_0x2107BA504071A6BB) |
-| `IsValidInterior` | `(interior) -> boolean` | Guard against stale handles. | [`IsValidInterior`](https://docs.fivem.net/natives/?_0x26B0E73D7EAAF4D3) |
-| `IsInteriorReady` | `(interior) -> boolean` | The interior is loaded enough to be changed. | [`IsInteriorReady`](https://docs.fivem.net/natives/?_0x6726BDCCC1932F0E) |
-| `GetInteriorLocationAndNamehash` | `(interior) -> position, nameHash` | Position and archetype name hash; use it to check which interior you got (page 5). | [`GetInteriorLocationAndNamehash`](https://docs.fivem.net/natives/?_0x252BDC06B73FA6EA) |
+| `GetInteriorAtCoords` | `(x, y, z) -> interior` | „Returns interior ID from specified coordinates. If coordinates are outside, then it returns 0." Folosește un punct **din interiorul** interiorului. | [`GetInteriorAtCoords`](https://docs.fivem.net/natives/?_0xB0F7F8663821D9C3) |
+| `GetInteriorAtCoordsWithType` | `(x, y, z, interiorType) -> interior` | La fel, dar dai numele tipului de interior. Documentația notează că `GetInteriorAtCoords` returnează același rezultat fără tip. Folosește-l doar pentru a viza un anumit archetype într-un loc comun. | [`GetInteriorAtCoordsWithType`](https://docs.fivem.net/natives/?_0x05B7A89BD78797FC) |
+| `GetInteriorFromEntity` | `(entity) -> interior` | `0` când entitatea este în exterior. | [`GetInteriorFromEntity`](https://docs.fivem.net/natives/?_0x2107BA504071A6BB) |
+| `IsValidInterior` | `(interior) -> boolean` | Protecție împotriva handle-urilor expirate. | [`IsValidInterior`](https://docs.fivem.net/natives/?_0x26B0E73D7EAAF4D3) |
+| `IsInteriorReady` | `(interior) -> boolean` | Interiorul este încărcat suficient pentru a fi modificat. | [`IsInteriorReady`](https://docs.fivem.net/natives/?_0x6726BDCCC1932F0E) |
+| `GetInteriorLocationAndNamehash` | `(interior) -> position, nameHash` | Poziția și hash-ul numelui de archetype; folosește-l pentru a verifica ce interior ai primit (pagina 5). | [`GetInteriorLocationAndNamehash`](https://docs.fivem.net/natives/?_0x252BDC06B73FA6EA) |
 
-Notes from running code:
+Note din cod în funcțiune:
 
-- In Lua the last native returns two values: `local _, hash = GetInteriorLocationAndNamehash(interior)` (DisDev IPL `client/apply.lua`).
-- `GetInteriorAtCoords` can return `0` while the interior is still streaming. DisDev IPL's watcher simply tries again every 250 ms while the player is near, for at most 20 s, then goes back to its idle tick (`client/watcher.lua`: `LOADING_MS = 250`, `LOADING_TIMEOUT_MS = 20000`).
-- Pick a coordinate **in the middle of a room**, not on a wall or at the door. DisDev's catalogue uses "a point inside the interior" for every entry (DisDev IPL research notes, §7).
+- În Lua, ultimul native returnează două valori: `local _, hash = GetInteriorLocationAndNamehash(interior)` (DisDev IPL `client/apply.lua`).
+- `GetInteriorAtCoords` poate returna `0` cât timp interiorul încă se încarcă. Watcher-ul DisDev IPL pur și simplu încearcă din nou la fiecare 250 ms cât timp jucătorul este aproape, cel mult 20 s, apoi revine la tick-ul lui de repaus (`client/watcher.lua`: `LOADING_MS = 250`, `LOADING_TIMEOUT_MS = 20000`).
+- Alege o coordonată **în mijlocul unei camere**, nu pe un perete sau la ușă. Catalogul DisDev folosește „un punct din interiorul interiorului" pentru fiecare intrare (note de cercetare DisDev IPL, §7).
 
-> **Not verified yet:** the natives pages above say nothing about the semantics of the `interiorType` string. The doc comment lists examples (`"V_Michael"`, `"V_Franklins"`...) but the DisDev IPL code avoids the native and uses `GetInteriorAtCoords` plus an archetype check.
+> **Încă neverificat:** paginile native-urilor de mai sus nu spun nimic despre semantica șirului `interiorType`. Comentariul din documentație listează exemple (`"V_Michael"`, `"V_Franklins"`...), dar codul DisDev IPL evită native-ul și folosește `GetInteriorAtCoords` plus o verificare de archetype.
 
-## Switch entity sets
+## Comută entity sets
 
-| Native | Signature | File |
+| Native | Semnătură | Fișier |
 |---|---|---|
 | `ActivateInteriorEntitySet` | `(interior, entitySetName)` | [`ActivateInteriorEntitySet`](https://docs.fivem.net/natives/?_0x55E86AF2712B36A1) |
 | `DeactivateInteriorEntitySet` | `(interior, entitySetName)` | [`DeactivateInteriorEntitySet`](https://docs.fivem.net/natives/?_0x420BD37289EEE162) |
 | `IsInteriorEntitySetActive` | `(interior, entitySetName) -> boolean` | [`IsInteriorEntitySetActive`](https://docs.fivem.net/natives/?_0x35F7DD45E8C0A16D) |
 | `RefreshInterior` | `(interior)` | [`RefreshInterior`](https://docs.fivem.net/natives/?_0x41F37C3427C75AE0) |
 
-All client side. Set names are plain strings that belong to one interior (`walls_01`, `furnishings_02`, `cash_set_03`). Names are not shared between interiors; the same name can exist in several.
+Toate pe partea clientului. Numele seturilor sunt șiruri simple care aparțin unui interior (`walls_01`, `furnishings_02`, `cash_set_03`). Numele nu sunt partajate între interioare; același nume poate exista în mai multe.
 
 ```lua
 local function setActive(interior, set, on)
@@ -67,11 +67,11 @@ setActive(interior, 'walls_01', false)
 RefreshInterior(interior)         -- once, after the batch
 ```
 
-Why check `IsInteriorEntitySetActive` first: it makes your code **idempotent**. Applying the same state twice then costs no change and, more importantly, lets you decide whether a refresh is needed at all.
+De ce verifici mai întâi `IsInteriorEntitySetActive`: face codul **idempotent**. Aplicarea aceleiași stări de două ori nu costă nicio schimbare și, mai important, îți permite să decizi dacă este nevoie deloc de un refresh.
 
-### Styles are usually "exclusive groups"
+### Stilurile sunt de obicei „grupuri exclusive"
 
-A "style" of an interior (brick or plain walls, three furnishing packs) is, in practice, a group of entity sets of which **one** must be on. Always switch the others off:
+Un „stil" al unui interior (pereți din cărămidă sau simpli, trei pachete de mobilier) este, în practică, un grup de entity sets din care **unul** trebuie să fie pornit. Oprește-le mereu pe celelalte:
 
 ```lua
 -- Biker clubhouse 1, walls: exactly one of two
@@ -79,17 +79,17 @@ local WALLS = { 'walls_01', 'walls_02' }     -- from data/mpbiker.json, entry bi
 for _, s in ipairs(WALLS) do setActive(interior, s, s == 'walls_02') end
 ```
 
-Skipping the "off" half is the most common reason for two wall styles drawn on top of each other.
+Omiterea jumătății „off" este cea mai frecventă cauză pentru două stiluri de pereți desenate unul peste altul.
 
-## Tints
+## Nuanțe (Tints)
 
-Some entity sets accept a color index.
+Unele entity sets acceptă un index de culoare.
 
-| Native | Signature | File |
+| Native | Semnătură | Fișier |
 |---|---|---|
 | `SetInteriorEntitySetColor` | `(interior, entitySetName, color)` | [`SetInteriorEntitySetColor`](https://docs.fivem.net/natives/?_0xC1F1920BAF281317) |
 
-The docs file is named after the older native name (`_SET_INTERIOR_ENTITY_SET_COLOR`, alias `_SET_INTERIOR_PROP_COLOR`). The same native appears in the native database under the name `SET_INTERIOR_ENTITY_SET_TINT_INDEX` (the native database); the DisDev IPL research records it as introduced in FiveM build 877 under that name, and notes that the citizenfx native documentation still lists the `_COLOR` name (DisDev IPL research notes, §5). **In Lua, both loaders we read call `SetInteriorEntitySetColor`** and it works. If your linter or editor knows only `SetInteriorEntitySetTintIndex`, the signature is the same.
+Fișierul din documentație poartă numele vechi al native-ului (`_SET_INTERIOR_ENTITY_SET_COLOR`, alias `_SET_INTERIOR_PROP_COLOR`). Același native apare în baza de date de native-uri sub numele `SET_INTERIOR_ENTITY_SET_TINT_INDEX` (baza de date de native-uri); cercetarea DisDev IPL îl consemnează ca introdus în build-ul FiveM 877 sub acest nume și notează că documentația native-urilor citizenfx încă listează numele `_COLOR` (note de cercetare DisDev IPL, §5). **În Lua, ambele loader-e pe care le-am citit apelează `SetInteriorEntitySetColor`** și funcționează. Dacă linter-ul sau editorul tău cunoaște doar `SetInteriorEntitySetTintIndex`, semnătura este aceeași.
 
 ```lua
 setActive(interior, 'walls_01', true)
@@ -97,27 +97,27 @@ SetInteriorEntitySetColor(interior, 'walls_01', 4)   -- color index, interior-sp
 RefreshInterior(interior)
 ```
 
-What to remember:
+Ce trebuie reținut:
 
-- The color index is an **interior-specific palette index**, not an RGB value. The valid range depends on the interior: DisDev IPL stores a `max` per entry (3 for the Vinewood villa in `data/mp2025_02.json`, 9 for the biker clubhouse walls).
-- **Activate the set, then color it.** Both loaders we read do it in that order. Whether coloring an inactive set sticks is not documented (**not verified yet**; DisDev IPL's own research flags "to verify in game" for the villa styles).
-- **There is no native that reads the tint back.** Keep the value you set in your own table (DisDev IPL research notes, §5).
-- Passing the wrong type is silent: one loader passed a boolean where the set name belongs, and the tint was never applied (DisDev IPL research notes, §2.6 item 2).
+- Indexul de culoare este un **index de paletă specific interiorului**, nu o valoare RGB. Intervalul valid depinde de interior: DisDev IPL stochează un `max` pentru fiecare intrare (3 pentru vila Vinewood din `data/mp2025_02.json`, 9 pentru pereții clubhouse-ului de motocicliști).
+- **Activează setul, apoi colorează-l.** Ambele loader-e pe care le-am citit fac asta în această ordine. Dacă colorarea unui set inactiv se păstrează nu este documentat (**încă neverificat**; cercetarea DisDev IPL însăși marchează „de verificat în joc" pentru stilurile vilei).
+- **Nu există un native care să citească înapoi nuanța.** Păstrează valoarea setată în propriul tău tabel (note de cercetare DisDev IPL, §5).
+- Transmiterea tipului greșit este silențioasă: un loader a transmis un boolean acolo unde trebuie numele setului, iar nuanța nu a fost niciodată aplicată (note de cercetare DisDev IPL, §2.6 punctul 2).
 
-## When is `RefreshInterior` needed?
+## Când este necesar `RefreshInterior`?
 
-[`RefreshInterior`](https://docs.fivem.net/natives/?_0x41F37C3427C75AE0) has no description. What the code we read does, consistently:
+[`RefreshInterior`](https://docs.fivem.net/natives/?_0x41F37C3427C75AE0) nu are descriere. Ce face codul pe care l-am citit, în mod consecvent:
 
-- After **a batch** of activations, deactivations and color changes, call it **once** for the interior.
-- After `SetInteriorRoomTimecycle`, call it too ([`SetInteriorRoomTimecycle`](https://docs.fivem.net/natives/?_0x31C9A848) shows it in its example).
-- Do not call it when nothing changed. DisDev IPL compares the target state with what is active and calls `RefreshInterior` only if something changed (`client/apply.lua`, `Apply.interior`).
-- Do not call it every frame or in a loop of single changes.
+- După **un lot** de activări, dezactivări și schimbări de culoare, apeleaz-o **o singură dată** pentru interior.
+- După `SetInteriorRoomTimecycle`, apeleaz-o și atunci ([`SetInteriorRoomTimecycle`](https://docs.fivem.net/natives/?_0x31C9A848) o arată în exemplul său).
+- Nu o apela când nu s-a schimbat nimic. DisDev IPL compară starea țintă cu ce este activ și apelează `RefreshInterior` doar dacă s-a schimbat ceva (`client/apply.lua`, `Apply.interior`).
+- Nu o apela la fiecare cadru sau într-o buclă de schimbări individuale.
 
-> **Not verified yet:** the exact mechanism (what the refresh rebuilds) and its cost. A DisDev research note flags the visual cost of `RefreshInterior` as unmeasured: removing and restoring a large set might make the interior flicker (the FiveM documentation, "to verify in game"). If you animate a decor, prefer spawning small movable objects instead of toggling a large entity set.
+> **Încă neverificat:** mecanismul exact (ce reconstruiește refresh-ul) și costul lui. O notă de cercetare DisDev marchează costul vizual al `RefreshInterior` ca nemăsurat: eliminarea și restaurarea unui set mare ar putea face interiorul să pâlpâie (documentația FiveM, „de verificat în joc"). Dacă animezi un decor, preferă să creezi obiecte mici mobile în loc să comuți un entity set mare.
 
-## Numbered sets: the `cash_set_01` to `cash_set_24` pattern
+## Seturi numerotate: modelul `cash_set_01` la `cash_set_24`
 
-Several interiors expose a family of sets that differ only by a number. The CEO offices have `cash_set_01` to `cash_set_24`; the "swag" props come in three fill levels (`swag_art`, `swag_art2`, `swag_art3`). Generate the names, never type them:
+Mai multe interioare expun o familie de seturi care diferă doar printr-un număr. Birourile CEO au `cash_set_01` la `cash_set_24`; props-urile „swag" vin în trei niveluri de umplere (`swag_art`, `swag_art2`, `swag_art3`). Generează numele, nu le scrie de mână:
 
 ```lua
 local function cashSet(n) return ('cash_set_%02d'):format(n) end   -- cash_set_01 .. cash_set_24
@@ -131,17 +131,17 @@ local function setCashLevel(interior, level)
 end
 ```
 
-Whether the cash sets are **cumulative** (set 03 contains sets 01 and 02) or each a separate pile is **not confirmed** in our sources (DisDev IPL models each as an independent option and says the per-level logic needs the game scripts to confirm: **not verified yet**). The code above treats `n <= level` as "show piles up to level", which is a display choice, not a claim about the game.
+Dacă seturile de numerar sunt **cumulative** (setul 03 conține seturile 01 și 02) sau fiecare este o grămadă separată **nu este confirmat** în sursele noastre (DisDev IPL le modelează pe fiecare ca opțiune independentă și spune că logica pe niveluri are nevoie de scripturile jocului pentru confirmare: **încă neverificat**). Codul de mai sus tratează `n <= level` ca „arată grămezi până la nivel", ceea ce este o alegere de afișare, nu o afirmație despre joc.
 
-Where cumulative behavior **is** verified:
+Unde comportamentul cumulativ **este** verificat:
 
-- Biker clubhouse stashes: three levels, cumulative: level 2 = `meth_stash1` + `meth_stash2` (`data/mpbiker.json`, variant `stash_meth`; the FiveM documentation, §3).
-- Cannabis farm plant stages: stage 1, then 1 and 2, then 1 to 3 (DisDev IPL research notes, §6.1).
-- Cocaine lab: the game turns on `table_equipment` **and** `table_equipment_upgrade` together for the upgraded lab; another loader replaces one with the other (DisDev IPL research notes, §6.1).
+- Stash-urile clubhouse-ului de motocicliști: trei niveluri, cumulative: nivelul 2 = `meth_stash1` + `meth_stash2` (`data/mpbiker.json`, varianta `stash_meth`; documentația FiveM, §3).
+- Etapele plantei din ferma de canabis: etapa 1, apoi 1 și 2, apoi 1 la 3 (note de cercetare DisDev IPL, §6.1).
+- Laboratorul de cocaină: jocul pornește `table_equipment` **și** `table_equipment_upgrade` împreună pentru laboratorul îmbunătățit; un alt loader înlocuiește unul cu celălalt (note de cercetare DisDev IPL, §6.1).
 
-## Room timecycles (optional)
+## Timecycle-uri de cameră (opțional)
 
-To tint the light of one room (DisDev IPL does it for some labs):
+Pentru a nuanța lumina unei camere (DisDev IPL face asta pentru unele laboratoare):
 
 ```lua
 local room = GetInteriorRoomIndexByHash(interior, GetHashKey('room_name_here'))
@@ -151,25 +151,23 @@ if room ~= -1 and GetInteriorRoomTimecycle(interior, room) ~= GetHashKey('your_t
 end
 ```
 
-All three are in natives. Check names of timecycle modifiers in the game data before using them (the game data).
+Toate trei se află în native-uri. Verifică numele timecycle modifier-elor în datele jocului înainte de a le folosi (datele jocului).
 
-## Common mistakes
+## Greșeli frecvente
 
-- **Using a coordinate on the street** next to the interior: `GetInteriorAtCoords` returns `0`.
-- **Applying sets before `IsInteriorReady`.** Both loaders we read wait for a valid, ready handle first; the effect of calling too early is not documented (**not verified yet**), so do not rely on it.
-- **Not turning the other members of an exclusive group off**, producing two styles at once.
-- **Typing 24 set names by hand** and misspelling one. Generate them.
-- **One `RefreshInterior` per set**: batch, then refresh once.
-- **Re-applying everything every time** the player moves. Apply the **difference** and only when something changed.
-- **Applying sets to an interior you do not own** (a custom MLO at the same place): check the archetype first (page 5).
-- **Expecting the state to persist.** Entity sets are runtime state on the client. DisDev IPL forgets what it applied when the player leaves, "the game may unload it", and applies again on return (`client/apply.lua`, `Apply.forget`). Do the same (page 6).
+- **Folosirea unei coordonate de pe stradă**, lângă interior: `GetInteriorAtCoords` returnează `0`.
+- **Aplicarea seturilor înainte de `IsInteriorReady`.** Ambele loader-e pe care le-am citit așteaptă mai întâi un handle valid și gata; efectul apelării prea devreme nu este documentat (**încă neverificat**), deci nu te baza pe el.
+- **Neoprirea celorlalți membri ai unui grup exclusiv**, ceea ce produce două stiluri deodată.
+- **Scrierea de mână a 24 de nume de seturi** și greșirea unuia. Generează-le.
+- **Un `RefreshInterior` pentru fiecare set**: grupează, apoi dă refresh o singură dată.
+- **Reaplicarea tuturor la fiecare mișcare** a jucătorului. Aplică **diferența** și doar când s-a schimbat ceva.
+- **Aplicarea seturilor pe un interior care nu este al tău** (un MLO personalizat în același loc): verifică mai întâi archetype-ul (pagina 5).
+- **Așteptarea ca starea să persiste.** Entity sets sunt stare de runtime pe client. DisDev IPL uită ce a aplicat când jucătorul pleacă, „jocul îl poate descărca", și aplică din nou la întoarcere (`client/apply.lua`, `Apply.forget`). Fă la fel (pagina 6).
 
-## Sources
+## Surse
 
 - natives `INTERIOR` (`GetInteriorAtCoords`, `GetInteriorAtCoordsWithType`, `GetInteriorFromEntity`, `IsValidInterior`, `IsInteriorReady`, `GetInteriorLocationAndNamehash`, `ActivateInteriorEntitySet`, `DeactivateInteriorEntitySet`, `IsInteriorEntitySetActive`, `SetInteriorEntitySetColor`, `RefreshInterior`)
 - natives (`GetInteriorRoomIndexByHash`, `SetInteriorRoomTimecycle`, `GetInteriorRoomTimecycle`)
-- the native database
-- DisDev IPL source: `client/apply.lua`, `client/watcher.lua`, `data/mpexecutive.json`, `data/mpbiker.json`, `data/mp2025_02.json`
-- DisDev IPL design notes, `bob74_ipl` (MIT, read only): `dlc_bikers/clubhouse1.lua`, `lib/common.lua`
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- baza de date de native-uri
+- Sursa DisDev IPL: `client/apply.lua`, `client/watcher.lua`, `data/mpexecutive.json`, `data/mpbiker.json`, `data/mp2025_02.json`
+- Note de proiectare DisDev IPL, `bob74_ipl` (MIT, doar citit): `dlc_bikers/clubhouse1.lua`, `lib/common.lua`

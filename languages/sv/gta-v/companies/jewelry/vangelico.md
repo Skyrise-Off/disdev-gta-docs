@@ -19,12 +19,12 @@ nav_url: "/sv/gta-v/companies/jewelry.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Vangelico_GTA_V.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Jewelry store</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Smyckesbutik</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">1852</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>LCN: VAG</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>Vangelico GTA V.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Vangelico](https://gta.fandom.com/wiki/Vangelico)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

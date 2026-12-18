@@ -4,7 +4,7 @@ parent: "Tutoriale"
 grand_parent: "FiveM"
 nav_order: 6
 permalink: "/ro/fivem/tutorials/vehicles.html"
-description: "Custom vehicles are streamed by a resource: players download them when they join. There are two kinds:"
+description: "Vehiculele personalizate sunt transmise prin streaming de o resursă: jucătorii le descarcă când intră. Există două feluri:"
 lang: "ro"
 generated: true
 ---
@@ -13,32 +13,32 @@ generated: true
 
 # Adăugarea vehiculelor
 
-Custom vehicles are streamed by a resource: players download them when they join. There are two kinds:
+Vehiculele personalizate sunt transmise prin streaming de o resursă: jucătorii le descarcă când intră. Există două feluri:
 
-| Kind | What it does | Files |
+| Fel | Ce face | Fișiere |
 |---|---|---|
-| **Add-on** | Adds a new model with its own spawn name, next to the game's vehicles | Models in `stream/` **and** meta files declared with `data_file` |
-| **Replace** | Swaps the look of an existing game model (same spawn name, for example `police`) | Only the models in `stream/`, named exactly like the original |
+| **Add-on** | Adaugă un model nou, cu propriul nume de spawn, lângă vehiculele jocului | Modele în `stream/` **și** fișiere meta declarate cu `data_file` |
+| **Replace** | Schimbă aspectul unui model existent din joc (același nume de spawn, de exemplu `police`) | Doar modelele din `stream/`, numite exact ca originalul |
 
 {: .tip }
-**Sfat:** Prefer add-ons: they do not change the game's own vehicles, and you can remove them without side effects. Before you add a model, check it does not already exist in the game in our [vehicle catalogue](../../gta-v/vehicles/catalogue/index.md); a recent model may just need a higher [game build](../basics/sv-enforcegamebuild.md).
+**Sfat:** Preferă add-on-urile: nu schimbă vehiculele proprii ale jocului și le poți elimina fără efecte secundare. Înainte să adaugi un model, verifică dacă nu există deja în joc în [catalogul nostru de vehicule](../../gta-v/vehicles/catalogue/index.md); un model recent poate avea nevoie doar de un [build al jocului](../basics/sv-enforcegamebuild.md) mai mare.
 
-## 1. Look at the files you received
+## 1. Uită-te la fișierele primite
 
-An add-on vehicle usually comes with:
+Un vehicul add-on vine de obicei cu:
 
-| File | Role |
+| Fișier | Rol |
 |---|---|
-| `name.yft`, `name_hi.yft` | Model (normal and high detail) |
-| `name.ytd` | Textures |
-| `name+hi.ytd` (optional) | High-detail textures |
-| `vehicles.meta` | Model name, handling name, class, sounds, layout, wheels |
-| `carvariations.meta` | Colour combinations, liveries, extras, kits |
-| `handling.meta` | Driving behaviour (speed, grip, mass) |
-| `carcols.meta` (optional) | Mod kits, sirens and lights |
-| `vehiclelayouts.meta` (optional) | Seat and door animations of unusual vehicles |
+| `name.yft`, `name_hi.yft` | Model (detaliu normal și ridicat) |
+| `name.ytd` | Texturi |
+| `name+hi.ytd` (opțional) | Texturi de detaliu ridicat |
+| `vehicles.meta` | Numele modelului, numele handling-ului, clasa, sunete, layout, roți |
+| `carvariations.meta` | Combinații de culori, livrele, extra, kituri |
+| `handling.meta` | Comportament la condus (viteză, aderență, masă) |
+| `carcols.meta` (opțional) | Kituri de modificări, sirene și lumini |
+| `vehiclelayouts.meta` (opțional) | Animații de scaune și uși ale vehiculelor neobișnuite |
 
-## 2. Build the resource
+## 2. Construiește resursa
 
 ```text
 resources/[vehicles]/myvehicle/
@@ -75,22 +75,22 @@ data_file 'VEHICLE_VARIATION_FILE' 'data/carvariations.meta'
 ```
 
 {: .note }
-**Notă:** Every file named in `data_file` must also be listed in `files`, or clients never receive it. The `stream` folder needs no line: everything in it is streamed automatically.
+**Notă:** Fiecare fișier numit într-un `data_file` trebuie listat și în `files`, altfel clienții nu îl primesc niciodată. Folderul `stream` nu are nevoie de nicio linie: tot ce se află în el este transmis automat.
 
-For a **replace**, the resource only needs `fx_version`, `game` and the `stream/` folder with files named like the original (`police.yft`, `police_hi.yft`, `police.ytd`).
+Pentru un **replace**, resursa are nevoie doar de `fx_version`, `game` și folderul `stream/` cu fișiere numite ca originalul (`police.yft`, `police_hi.yft`, `police.ytd`).
 
-## 3. Start it
+## 3. Pornește-l
 
 ```cfg
 ensure myvehicle
 ```
 
-Then `refresh` and `ensure myvehicle` in the console, or restart the server. Reconnect to load the new model.
+Apoi `refresh` și `ensure myvehicle` în consolă sau repornește serverul. Reconectează-te ca să încarci modelul nou.
 
-## 4. Test the spawn
+## 4. Testează spawn-ul
 
-1. Find the model name: the `<modelName>` value in `vehicles.meta` (not the file name of a zip).
-2. Spawn it with your framework's admin command (`/car myvehicle` on ESX, QBCore and Qbox, with admin rights) or a small test script:
+1. Găsește numele modelului: valoarea `<modelName>` din `vehicles.meta` (nu numele fișierului unui zip).
+2. Fă-l să apară cu comanda de admin a framework-ului tău (`/car myvehicle` pe ESX, QBCore și Qbox, cu drepturi de admin) sau cu un mic script de test:
 
 ```lua
 RegisterCommand('testveh', function(_, args)
@@ -107,23 +107,21 @@ RegisterCommand('testveh', function(_, args)
 end, false)
 ```
 
-3. To show a proper name instead of `NULL` or `CARNOTFOUND`, add a text entry on the client: `AddTextEntry('MYVEHICLE', 'My Vehicle')`, where the key is the `<gameName>` of `vehicles.meta`.
+3. Pentru a afișa un nume corect în loc de `NULL` sau `CARNOTFOUND`, adaugă o intrare de text pe client: `AddTextEntry('MYVEHICLE', 'My Vehicle')`, unde cheia este `<gameName>` din `vehicles.meta`.
 
-## Troubleshooting
+## Depanare
 
-| Problem | Fix |
+| Problemă | Remediu |
 |---|---|
-| "Model not found" / nothing spawns | Folder not started, files outside `stream/`, wrong model name, or a game model that needs a higher [build](../basics/sv-enforcegamebuild.md). |
-| Vehicle invisible or textures missing | Oversized textures: see [Streaming and asset limits](streaming.md). |
-| Drives like another car | `handlingName` in `vehicles.meta` does not match a `handlingName` in `handling.meta`, or two resources define the same handling name. |
-| Name shows `NULL` | Add the text entry (step 4.3). |
-| Game crash when the car appears | Broken model or meta file; remove resources one by one to find it, and check `carcols.meta` kit IDs are unique. |
-| Two packs fight over the same car | Two resources stream the same file name: keep one. |
+| „Model not found" / nu apare nimic | Folderul nu este pornit, fișierele sunt în afara `stream/`, numele modelului este greșit sau un model al jocului are nevoie de un [build](../basics/sv-enforcegamebuild.md) mai mare. |
+| Vehicul invizibil sau texturi lipsă | Texturi prea mari: vezi [Streaming și limite de asset-uri](streaming.md). |
+| Se conduce ca altă mașină | `handlingName` din `vehicles.meta` nu se potrivește cu niciun `handlingName` din `handling.meta` sau două resurse definesc același nume de handling. |
+| Numele apare ca `NULL` | Adaugă intrarea de text (pasul 4.3). |
+| Crash al jocului când apare mașina | Model sau fișier meta defect; elimină resursele una câte una ca să îl găsești și verifică dacă ID-urile kiturilor din `carcols.meta` sunt unice. |
+| Două pachete se bat pe aceeași mașină | Două resurse transmit același nume de fișier: păstrează una. |
 
-## Next steps
+## Pașii următori
 
-- [Streaming and asset limits](streaming.md).
-
-<small>Descrierile tehnice sunt în engleză.</small>
+- [Streaming și limite de asset-uri](streaming.md).
 
 <small>Surse: [Cfx: resource manifest (data_file)](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: data files](https://docs.fivem.net/docs/game-references/data-files/), [Cfx: vehicle models](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/). Consultat la 2026-12-13.</small>

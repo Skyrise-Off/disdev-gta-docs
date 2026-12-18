@@ -17,7 +17,7 @@ generated: true
 | Silah | Nereden alınır | Güvenilirlik |
 |---|---|---|
 | **Kozlov KZ-59**<br><small>Üretici: Kozlov</small> | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
-| **Duke 556**<br><small>Üretici: Duke</small> | Ammu-Nation <small>(also a hunting store)</small> | Tek kaynak |
+| **Duke 556**<br><small>Üretici: Duke</small> | Ammu-Nation <small>(aynı zamanda bir av mağazası)</small> | Tek kaynak |
 | **Kozlov Hind**<br><small>Üretici: Kozlov</small> | Ammu-Nation | Tek kaynak |
 | **Hillinger Heathen**<br><small>Üretici: Hillinger</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
 | **ADB FRA**<br><small>Üretici: ADB</small> | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
@@ -29,5 +29,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

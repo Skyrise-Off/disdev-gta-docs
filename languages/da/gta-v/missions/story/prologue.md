@@ -39,8 +39,6 @@ Wikien angiver ingen guldmedaljemål.
 
 ## Oplåst indhold
 
-- Access to GTA Online
+- Adgang til GTA Online
 
 <small>Kilder: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

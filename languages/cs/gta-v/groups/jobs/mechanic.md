@@ -1,21 +1,21 @@
 ---
-title: "Mechanic"
+title: "Mechanik"
 parent: "Auta a dílny"
 grand_parent: "Roleplayová povolání"
 nav_order: 17
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/mechanic.html"
-description: "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one."
+description: "Dílny, které opravují a upravují vozidla. QBCore má několik prací pro dílny (mechanic, mechanic2, mechanic3, beeker, bennys), Qbox jednu."
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Mechanic
+# Mechanik
 
-Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one.
+Dílny, které opravují a upravují vozidla. QBCore má několik prací pro dílny (mechanic, mechanic2, mechanic3, beeker, bennys), Qbox jednu.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Roleplayový nápad</span></dd></div>
@@ -56,18 +56,16 @@ Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného k�
 
 ## Nápady na činnosti
 
-- Repairs and tuning
-- Painting and custom parts
-- Roadside repairs
+- Opravy a tuning
+- Lakování a zakázkové díly
+- Opravy u silnice
 
 ## Související stránky
 
-- <a href="ls-customs-mechanic.html">Los Santos Customs mechanic</a> (Příběhový režim)
+- <a href="ls-customs-mechanic.html">Mechanik Los Santos Customs</a> (Příběhový režim)
 
 ## Zdroje
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = práce a aktivity zobrazené hrou; frameworks = výchozí práce a gangy přečtené ve veřejném kódu (uveden commit a datum); ideas = nápady DisDev na roleplay práce, nikoli fakta ze hry.
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

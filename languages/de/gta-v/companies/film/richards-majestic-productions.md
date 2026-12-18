@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/companies/film.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:RichardsMajesticProductions-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Entertainment</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Unterhaltung</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">GTA V, GTA Online, GTA VI</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">1921</span></dd></div>
@@ -37,5 +37,3 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Richards Majestic Productions](https://gta.fandom.com/wiki/Richards_Majestic_Productions)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

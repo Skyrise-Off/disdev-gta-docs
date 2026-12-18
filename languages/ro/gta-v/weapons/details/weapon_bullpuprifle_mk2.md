@@ -8,7 +8,7 @@ permalink: "/ro/gta-v/weapons/details/weapon_bullpuprifle_mk2.html"
 description: "Componente și vopsele conform documentației FiveM."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/weapons/assault-rifles.html"
+nav_url: "/ro/gta-v/weapons/assault-rifles.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

@@ -16,9 +16,9 @@ generated: true
 
 | Silah | Nereden alınır | Güvenilirlik |
 |---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Tek kaynak |
+| **Flash Grenade** | Ammu-Nation <small>(patlayıcı stoku, doğrulanmadı)</small> | Tek kaynak |
 | **Frag Grenade** | Ammu-Nation | Tek kaynak |
-| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Tek kaynak |
+| **Molotov** | Ammu-Nation <small>(patlayıcı stoku, doğrulanmadı)</small> | Tek kaynak |
 | **Sticky Bomb** | Ammu-Nation | Tek kaynak |
 
 ## Kaynaklar
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Erişim tarihi: 2026-12-17.
-
-<small>Teknik açıklamalar İngilizcedir.</small>

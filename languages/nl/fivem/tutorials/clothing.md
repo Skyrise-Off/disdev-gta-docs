@@ -4,7 +4,7 @@ parent: "Handleidingen"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/nl/fivem/tutorials/clothing.html"
-description: "Add-on clothing adds new pieces to the multiplayer characters (mp_m_freemode_01 for men, mp_f_freemode_01 for women) without replacing the game's own…"
+description: "Add-onkleding voegt nieuwe stukken toe aan de multiplayerpersonages (mp_m_freemode_01 voor mannen, mp_f_freemode_01 voor vrouwen) zonder de eigen kleding…"
 lang: "nl"
 generated: true
 ---
@@ -13,28 +13,28 @@ generated: true
 
 # Kleding toevoegen
 
-Add-on clothing adds new pieces to the multiplayer characters (`mp_m_freemode_01` for men, `mp_f_freemode_01` for women) without replacing the game's own clothes. Packs of uniforms (often called EUP-style packs) work this way.
+Add-onkleding voegt nieuwe stukken toe aan de multiplayerpersonages (`mp_m_freemode_01` voor mannen, `mp_f_freemode_01` voor vrouwen) zonder de eigen kleding van de game te vervangen. Packs met uniformen (vaak EUP-stijl genoemd) werken zo.
 
 {: .warning }
-**Let op:** Use only packs you have the right to use. Many uniform packs are under their authors' terms; do not stream content ripped from paid or leaked packs.
+**Let op:** Gebruik alleen packs waarvoor je de rechten hebt. Veel uniformpacks vallen onder de voorwaarden van hun auteurs; streem geen inhoud uit betaalde of gelekte packs.
 
-## How an add-on pack is named
+## Hoe een add-onpack wordt genoemd
 
-Every pack has a **collection name**, for example `mp_m_freemode_01_mypack`. Every file of the pack starts with it:
+Elk pack heeft een **collectienaam**, bijvoorbeeld `mp_m_freemode_01_mypack`. Elk bestand van het pack begint ermee:
 
-| File | Role |
+| Bestand | Rol |
 |---|---|
-| `mp_m_freemode_01_mypack.ymt` | List of the pack's drawables and textures for the male model |
-| `mp_m_freemode_01_mypack^jbib_000_u.ydd` | Drawable 0 of component `jbib` (tops) |
-| `mp_m_freemode_01_mypack^jbib_diff_000_a_uni.ytd` | Texture `a` of that drawable |
-| `mp_m_freemode_01_p_mypack^p_head_000.ydd` | A prop (hats: `p_head`) |
-| `mp_m_freemode_01_mypack.meta` (optional) | Shop data (`SHOP_PED_APPAREL_META_FILE`) |
+| `mp_m_freemode_01_mypack.ymt` | Lijst met drawables en texturen van het pack voor het mannelijke model |
+| `mp_m_freemode_01_mypack^jbib_000_u.ydd` | Drawable 0 van component `jbib` (tops) |
+| `mp_m_freemode_01_mypack^jbib_diff_000_a_uni.ytd` | Textuur `a` van die drawable |
+| `mp_m_freemode_01_p_mypack^p_head_000.ydd` | Een prop (hoeden: `p_head`) |
+| `mp_m_freemode_01_mypack.meta` (optioneel) | Winkelgegevens (`SHOP_PED_APPAREL_META_FILE`) |
 
-The same set exists with `mp_f_freemode_01` for the female model. Names are all lower case.
+Dezelfde set bestaat met `mp_f_freemode_01` voor het vrouwelijke model. Namen zijn allemaal kleine letters.
 
-## 1. Build the resource
+## 1. De resource bouwen
 
-Tools such as grzyClothTool or durty-cloth-tool generate the whole resource from your models. A typical result:
+Tools zoals grzyClothTool of durty-cloth-tool genereren de hele resource uit je modellen. Een typisch resultaat:
 
 ```text
 resources/[clothing]/mypack/
@@ -60,46 +60,44 @@ data_file 'SHOP_PED_APPAREL_META_FILE' 'mp_f_freemode_01_mypack.meta'
 ```
 
 {: .note }
-**Opmerking:** The `.meta` files are only needed for shop data (names, prices, outfits used by the game's own stores). Without them, the pieces are still streamed and selectable by index.
+**Opmerking:** De `.meta`-bestanden zijn alleen nodig voor winkelgegevens (namen, prijzen, outfits die de eigen winkels van de game gebruiken). Zonder worden de stukken nog steeds gestreamd en zijn ze op index te selecteren.
 
-## 2. Start it
+## 2. Hem starten
 
 ```cfg
 ensure mypack
 ```
 
-Start clothing packs before your clothing menu resource. Reconnect to load them.
+Start kledingpacks vóór de resource van je kledingmenu. Verbind opnieuw om ze te laden.
 
-## 3. Know the limits
+## 3. De limieten kennen
 
-| Limit | Value (community-tested, varies with the build) |
+| Limiet | Waarde (door de community getest, wisselt per build) |
 |---|---|
-| Drawables per component, per `.ymt` | 128 (`000` to `127`); split bigger sets into several packs |
-| Textures per drawable | 26 (`a` to `z`) |
-| `.ymt` files per gender | about 80 to 100 in total, game included; too many crash `SetPlayerModel` |
-| Props in the whole game, per gender | about 255 (game and add-ons together) |
+| Drawables per component, per `.ymt` | 128 (`000` tot `127`); splits grotere sets over meerdere packs |
+| Texturen per drawable | 26 (`a` tot `z`) |
+| `.ymt`-bestanden per geslacht | ongeveer 80 tot 100 in totaal, de game inbegrepen; te veel laten `SetPlayerModel` crashen |
+| Props in de hele game, per geslacht | ongeveer 255 (game en add-ons samen) |
 
 {: .tip }
-**Tip:** Merge small packs into a few bigger ones with a cloth tool: the number of `.ymt` files is the limit servers reach first.
+**Tip:** Voeg kleine packs met een kledingtool samen tot een paar grotere: het aantal `.ymt`-bestanden is de limiet die servers het eerst bereiken.
 
-## 4. Save clothes the right way in scripts
+## 4. Kleding op de juiste manier opslaan in scripts
 
-Each game update adds official collections **before** the custom ones, so the global index of an add-on piece changes after a [build](../basics/sv-enforcegamebuild.md) change. Save a piece as **collection name + local index** with the collection natives (`GetPedDrawableVariationCollectionName`, `GetPedDrawableVariationCollectionLocalIndex`, `SetPedCollectionComponentVariation`), and outfits keep working after updates.
+Elke gameupdate voegt officiële collecties toe **vóór** de eigen collecties, dus de globale index van een add-onstuk verandert na een wijziging van de [build](../basics/sv-enforcegamebuild.md). Sla een stuk op als **collectienaam + lokale index** met de collectienatives (`GetPedDrawableVariationCollectionName`, `GetPedDrawableVariationCollectionLocalIndex`, `SetPedCollectionComponentVariation`), dan blijven outfits na updates werken.
 
-## Troubleshooting
+## Problemen oplossen
 
-| Problem | Fix |
+| Probleem | Oplossing |
 |---|---|
-| Pieces do not appear in the menu | Pack not started, names not matching the `.ymt` collection name, or the menu caches old counts: restart it. |
-| Crash when changing the player model | Too many `.ymt` files per gender: merge packs. |
-| Invisible body parts or holes | The piece hides skin it should not, or a wrong `_u`/`_r` variant; fix in the cloth tool. |
-| Wrong pieces after a game build change | Global indexes shifted: use collection-based saving (step 4). |
-| Textures blurry or missing | Oversized `.ytd`: see [Streaming and asset limits](streaming.md). |
+| Stukken verschijnen niet in het menu | Pack niet gestart, namen komen niet overeen met de collectienaam van de `.ymt`, of het menu cachet oude aantallen: herstart het. |
+| Crash bij het wisselen van het spelermodel | Te veel `.ymt`-bestanden per geslacht: voeg packs samen. |
+| Onzichtbare lichaamsdelen of gaten | Het stuk verbergt huid die het niet zou moeten verbergen, of een verkeerde variant `_u`/`_r`; corrigeer in de kledingtool. |
+| Verkeerde stukken na een wijziging van de gamebuild | Globale indexen zijn verschoven: sla op basis van collecties op (stap 4). |
+| Texturen wazig of ontbrekend | Te grote `.ytd`: zie [Streaming en assetlimieten](streaming.md). |
 
-## Next steps
+## Volgende stappen
 
-- [Streaming and asset limits](streaming.md).
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
+- [Streaming en assetlimieten](streaming.md).
 
 <small>Bronnen: [Cfx: data files (SHOP_PED_APPAREL_META_FILE)](https://docs.fivem.net/docs/game-references/data-files/), [Cfx: drawable components and props by collection](https://docs.fivem.net/docs/scripting-manual/using-new-game-features/collection-based-natives/), [Cfx forum: stream clothes and props as add-ons](https://forum.cfx.re/t/how-to-stream-clothes-and-props-as-addons-for-mp-freemode-models/3345474), [durty-cloth-tool wiki: YMT game limit](https://github.com/DurtyFree/durty-cloth-tool/wiki/YMT-Game-Limit-And-Crash-Issues). Geraadpleegd op 2026-12-13.</small>

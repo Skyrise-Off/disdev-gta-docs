@@ -1,21 +1,21 @@
 ---
-title: "Taxi jobs"
+title: "Práce taxikáře"
 parent: "Práce v příběhovém režimu"
 grand_parent: "Povolání"
 nav_order: 1
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/taxi-jobs.html"
-description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
+description: "Sedni do Taxi a stiskem klaksonu požádej rádiového dispečera o jízdu. Místa vyzvednutí jsou pevná a vybere se nejbližší. Spropitné je zhruba polovina…"
 lang: "cs"
 generated: true
-nav_url: "/cs/gta-vi/groups/jobs.html"
+nav_url: "/cs/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Taxi jobs
+# Práce taxikáře
 
-Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of the base fare and shrinks if you are slow or damage the car. Fares cannot be requested while you are wanted.
+Sedni do Taxi a stiskem klaksonu požádej rádiového dispečera o jízdu. Místa vyzvednutí jsou pevná a vybere se nejbližší. Spropitné je zhruba polovina základního jízdného a snižuje se, když jsi pomalý nebo poškodíš auto. Jízdy nelze požadovat, když jsi hledaný.
 
 <dl class="dd-facts">
 <div><dt>Režim</dt><dd><span class="vval">Příběhový režim</span></dd></div>
@@ -30,12 +30,10 @@ Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-
 
 ## Související stránky
 
-- <a href="taxi.html">Taxi driver</a> (Roleplayový nápad)
+- <a href="taxi.html">Taxikář</a> (Roleplayový nápad)
 
 ## Zdroje
 
 - <a href="https://gta.fandom.com/wiki/Taxi_Jobs_in_GTA_V" target="_blank" rel="noopener">GTA Wiki: Taxi Jobs in GTA V</a>
 
 Navštíveno 2026-12-17.
-
-<small>Technické popisy jsou v angličtině.</small>

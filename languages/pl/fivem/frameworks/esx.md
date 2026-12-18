@@ -4,7 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/pl/fivem/frameworks/esx.html"
-description: "The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is es_extended; jobs, society accounts, billing and the other…"
+description: "Najstarszy z dużych frameworków roleplay, rozwijany jako ESX Legacy. Rdzeń to resource es_extended; prace, konta społeczne, rachunki i pozostałe funkcje to…"
 lang: "pl"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ESX Legacy
 
-The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is `es_extended`; jobs, society accounts, billing and the other features come as separate `esx_*` resources in the same monorepo.
+Najstarszy z dużych frameworków roleplay, rozwijany jako ESX Legacy. Rdzeń to resource `es_extended`; prace, konta społeczne, rachunki i pozostałe funkcje to osobne resource'y `esx_*` w tym samym monorepo.
 
 <dl class="dd-facts">
 <div><dt>Licencja</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core re
 
 ## Instalacja
 
-Simplest path: the ESX Legacy recipe of txAdmin. By hand: import `es_extended.sql` (tables `users`, `items`, `jobs`, `job_grades`), then start `oxmysql`, `ox_lib`, `es_extended` and, with ox_inventory, `ox_inventory` right after the framework.
+Najprościej: przepis ESX Legacy z txAdmin. Ręcznie: zaimportuj `es_extended.sql` (tabele `users`, `items`, `jobs`, `job_grades`), potem uruchom `oxmysql`, `ox_lib`, `es_extended` i, jeśli używasz ox_inventory, `ox_inventory` zaraz po frameworku.
 
 ```cfg
 ensure oxmysql
@@ -52,7 +52,7 @@ ensure ox_inventory
 | Wywołanie z klienta | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="ESX.TriggerServerCallback('res:name', function(result) end)" data-done="Skopiowano" aria-label="Kopiuj ESX.TriggerServerCallback('res:name', function(result) end)" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Dane gracza (klient) | <code>ESX.GetPlayerData()</code><button type="button" class="vcopy" data-copy="ESX.GetPlayerData()" data-done="Skopiowano" aria-label="Kopiuj ESX.GetPlayerData()" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Konta pieniężne | `money`, `bank`, `black_money` |
-| Tabele bazy danych | `users` (key `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` comes from esx_vehicleshop. |
+| Tabele bazy danych | `users` (klucz `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` pochodzi z esx_vehicleshop. |
 
 ## Eventy
 
@@ -68,9 +68,7 @@ ensure ox_inventory
 
 ## Uwagi
 
-- With ox_inventory, use its exports (`exports.ox_inventory:AddItem`, `Search`…) instead of the xPlayer item functions.
-- The job is also in the replicated state bag `Player(source).state.job`.
-
-<small>Opisy techniczne są po angielsku.</small>
+- Z ox_inventory używaj jego exportów (`exports.ox_inventory:AddItem`, `Search`…) zamiast funkcji przedmiotów xPlayer.
+- Praca jest też w replikowanym state bagu `Player(source).state.job`.
 
 <small>Wersje: ostatnie wydanie lub wersja z manifestu, sprawdzone 2026-12-13. Źródła: <a href="https://documentation.esx-framework.org/" rel="noopener">Dokumentacja</a>, <a href="https://github.com/esx-framework/esx_core" rel="noopener">GitHub</a>.</small>

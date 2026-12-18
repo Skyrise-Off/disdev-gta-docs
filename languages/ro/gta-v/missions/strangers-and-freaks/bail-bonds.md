@@ -27,7 +27,7 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Loc</dt><dd><span class="vval">Necunoscut</span></dd></div>
 <div><dt>Deblocată de</dt><dd><span class="vval"><a href="../story/mr-philips.html">Mr. Philips</a></span></dd></div>
 <div><dt>Deblochează</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Recompensă</dt><dd><span class="vval">$10,000 per bail jumper (if brought alive), $5,000 per bail jumper (if killed)</span></dd></div>
+<div><dt>Recompensă</dt><dd><span class="vval">$10,000 pentru fiecare fugar de la cauțiune (dacă este adus în viață), $5,000 pentru fiecare fugar de la cauțiune (dacă este ucis)</span></dd></div>
 <div><dt>Realizare</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Scripturi din joc</dt><dd><span class="vval">scripturile acestui personaj: <code>maude1</code>, <code>bailbond1</code>, <code>bailbond2</code>, <code>bailbond3</code>, <code>bailbond4</code>, <code>launcher_maude</code></span></dd></div>
 </dl>
@@ -39,5 +39,3 @@ Wiki-ul nu listează obiective pentru medalia de aur.
 
 
 <small>Surse: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

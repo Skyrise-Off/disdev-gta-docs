@@ -1,21 +1,21 @@
 ---
-title: "Farmer"
+title: "Fermier"
 parent: "Agricultură și viața de zi cu zi"
 grand_parent: "Meserii roleplay"
 nav_order: 36
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/farmer.html"
-description: "Working fields with tractors and trailers."
+description: "Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele și gradele jobului provin din codul public al framework-urilor."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Farmer
+# Fermier
 
-Working fields with tractors and trailers.
+Munca pe câmp cu tractoare și remorci.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -51,14 +51,12 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Ploughing and harvest
-- Hauling grain
-- Selling produce
+- Arat și recoltare
+- Transportul cerealelor
+- Vânzarea produselor
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

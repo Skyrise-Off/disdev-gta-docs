@@ -1,21 +1,21 @@
 ---
-title: "Sheriff deputy"
+title: "Adjunct de șerif"
 parent: "Servicii publice"
 grand_parent: "Meserii roleplay"
 nav_order: 13
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/sheriff.html"
-description: "The county sheriff, for the rural areas and the roads outside the city."
+description: "Șeriful comitatului, pentru zonele rurale și drumurile din afara orașului."
 lang: "ro"
 generated: true
-nav_url: "/ro/gta-vi/groups/jobs.html"
+nav_url: "/ro/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Sheriff deputy
+# Adjunct de șerif
 
-The county sheriff, for the rural areas and the roads outside the city.
+Șeriful comitatului, pentru zonele rurale și drumurile din afara orașului.
 
 <dl class="dd-facts">
 <div><dt>Mod</dt><dd><span class="vval">Idee de roleplay</span></dd></div>
@@ -49,14 +49,12 @@ Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele �
 
 ## Idei de activități
 
-- Rural patrols
-- Court and jail duty
-- Search missions in the countryside
+- Patrule rurale
+- Serviciu la tribunal și la închisoare
+- Misiuni de căutare la țară
 
 ## Surse
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = joburi și activități afișate de joc; frameworks = joburi și gang-uri implicite citite în codul public (commit și dată indicate); ideas = idei de joburi de roleplay ale DisDev, nu fapte din joc.
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

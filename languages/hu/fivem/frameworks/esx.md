@@ -4,7 +4,7 @@ parent: "Keretrendszerek"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/hu/fivem/frameworks/esx.html"
-description: "The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is es_extended; jobs, society accounts, billing and the other…"
+description: "A nagy roleplay frameworkök közül a legrégebbi, ESX Legacy néven karbantartva. A fő resource az es_extended; a munkák, a társasági számlák, a számlázás és a…"
 lang: "hu"
 generated: true
 ---
@@ -13,7 +13,7 @@ generated: true
 
 # ESX Legacy
 
-The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is `es_extended`; jobs, society accounts, billing and the other features come as separate `esx_*` resources in the same monorepo.
+A nagy roleplay frameworkök közül a legrégebbi, ESX Legacy néven karbantartva. A fő resource az `es_extended`; a munkák, a társasági számlák, a számlázás és a többi funkció külön `esx_*` resource-ként érkezik ugyanabban a monorepóban.
 
 <dl class="dd-facts">
 <div><dt>Licenc</dt><dd><span class="vval">GPL-3.0</span></dd></div>
@@ -25,7 +25,7 @@ The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core re
 
 ## Telepítés
 
-Simplest path: the ESX Legacy recipe of txAdmin. By hand: import `es_extended.sql` (tables `users`, `items`, `jobs`, `job_grades`), then start `oxmysql`, `ox_lib`, `es_extended` and, with ox_inventory, `ox_inventory` right after the framework.
+A legegyszerűbb út: a txAdmin ESX Legacy recipe-je. Kézzel: importáld az `es_extended.sql`-t (táblák: `users`, `items`, `jobs`, `job_grades`), majd indítsd el az `oxmysql`, `ox_lib`, `es_extended` resource-okat, ox_inventory esetén pedig az `ox_inventory`-t közvetlenül a framework után.
 
 ```cfg
 ensure oxmysql
@@ -52,7 +52,7 @@ ensure ox_inventory
 | Hívás a kliensről | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code><button type="button" class="vcopy" data-copy="ESX.TriggerServerCallback('res:name', function(result) end)" data-done="Másolva" aria-label="Másolás ESX.TriggerServerCallback('res:name', function(result) end)" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Játékosadatok (kliens) | <code>ESX.GetPlayerData()</code><button type="button" class="vcopy" data-copy="ESX.GetPlayerData()" data-done="Másolva" aria-label="Másolás ESX.GetPlayerData()" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | Pénzszámlák | `money`, `bank`, `black_money` |
-| Adatbázistáblák | `users` (key `identifier`), `jobs`, `job_grades`, `items`; `owned_vehicles` comes from esx_vehicleshop. |
+| Adatbázistáblák | `users` (kulcs: `identifier`), `jobs`, `job_grades`, `items`; az `owned_vehicles` az esx_vehicleshop-ból származik. |
 
 ## Eventek
 
@@ -68,9 +68,7 @@ ensure ox_inventory
 
 ## Megjegyzések
 
-- With ox_inventory, use its exports (`exports.ox_inventory:AddItem`, `Search`…) instead of the xPlayer item functions.
-- The job is also in the replicated state bag `Player(source).state.job`.
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- Az ox_inventory használatakor az xPlayer tárgyfüggvényei helyett annak exportjait használd (`exports.ox_inventory:AddItem`, `Search`…).
+- A munka a replikált `Player(source).state.job` state bagben is megtalálható.
 
 <small>Verziók: a legutóbbi kiadás vagy manifest-verzió, 2026-12-13-i állapot. Források: <a href="https://documentation.esx-framework.org/" rel="noopener">Dokumentáció</a>, <a href="https://github.com/esx-framework/esx_core" rel="noopener">GitHub</a>.</small>

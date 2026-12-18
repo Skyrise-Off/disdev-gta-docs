@@ -8,7 +8,7 @@ permalink: "/hu/gta-v/weapons/details/weapon_gusenberg.html"
 description: "Alkatrészek és színek a FiveM dokumentációja szerint."
 lang: "hu"
 generated: true
-nav_url: "/hu/gta-vi/weapons/machine-guns.html"
+nav_url: "/hu/gta-v/weapons/machine-guns.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

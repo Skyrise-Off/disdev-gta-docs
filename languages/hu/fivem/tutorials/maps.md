@@ -4,7 +4,7 @@ parent: "Útmutatók"
 grand_parent: "FiveM"
 nav_order: 7
 permalink: "/hu/fivem/tutorials/maps.html"
-description: "Maps change the world: new buildings, props, roads, or MLOs (custom interiors you can walk into). Like vehicles, they are resources with a stream folder."
+description: "A térképek megváltoztatják a világot: új épületek, propok, utak, vagy MLO-k (egyedi interiorok, amelyekbe be lehet sétálni). A járművekhez hasonlóan ezek is…"
 lang: "hu"
 generated: true
 ---
@@ -13,23 +13,23 @@ generated: true
 
 # Térképek és MLO-k hozzáadása
 
-Maps change the world: new buildings, props, roads, or **MLOs** (custom interiors you can walk into). Like vehicles, they are resources with a `stream` folder.
+A térképek megváltoztatják a világot: új épületek, propok, utak, vagy **MLO-k** (egyedi interiorok, amelyekbe be lehet sétálni). A járművekhez hasonlóan ezek is `stream` mappás resource-ok.
 
-## The files
+## A fájlok
 
-| File | Role |
+| Fájl | Szerep |
 |---|---|
-| `.ymap` | Placement: which objects go where, entities, LOD distances, timecycle zones |
-| `.ytyp` | Archetypes: definitions of the objects, and of the interior (rooms, portals) for an MLO |
-| `.ydr` / `.ydd` / `.yft` | Models |
-| `.ytd` | Textures |
-| `.ybn` | Collisions (without them you fall through the floor) |
-| `.ymf` (optional) | Manifest of map dependencies, usually `_manifest.ymf` |
+| `.ymap` | Elhelyezés: mely objektumok hová kerülnek, entitások, LOD-távolságok, timecycle zónák |
+| `.ytyp` | Archetype-ok: az objektumok definíciói, és MLO esetén az interioré (roomok, portálok) |
+| `.ydr` / `.ydd` / `.yft` | Modellek |
+| `.ytd` | Textúrák |
+| `.ybn` | Ütközések (nélkülük átesel a padlón) |
+| `.ymf` (opcionális) | A térkép-függőségek manifestje, általában `_manifest.ymf` |
 
 {: .note }
-**Megjegyzés:** FiveM also reads `.ymap` and `.ytyp` files saved as raw XML, as long as the file is named `name.ymap` (no `.xml` at the end). The game's parser reads them, so behaviour can differ slightly from CodeWalker.
+**Megjegyzés:** A FiveM a nyers XML-ként mentett `.ymap` és `.ytyp` fájlokat is beolvassa, amennyiben a fájl neve `name.ymap` (a végén nincs `.xml`). A játék saját parsere olvassa őket, ezért a viselkedés kissé eltérhet a CodeWalkerétől.
 
-## 1. Build the resource
+## 1. A resource felépítése
 
 ```text
 resources/[maps]/mymap/
@@ -49,50 +49,48 @@ game 'gta5'
 this_is_a_map 'yes'
 ```
 
-Most maps need nothing more: `.ytyp` files in `stream/` are loaded automatically. Some packs ask for an explicit line such as `data_file 'DLC_ITYP_REQUEST' 'stream/mymap.ytyp'`: follow the author's manifest.
+A legtöbb térképhez nem kell több: a `stream/` mappában lévő `.ytyp` fájlok automatikusan betöltődnek. Egyes csomagok kifejezett sort kérnek, például `data_file 'DLC_ITYP_REQUEST' 'stream/mymap.ytyp'`: kövesd a szerző manifestjét.
 
-## 2. Start it
+## 2. Indítás
 
 ```cfg
 ensure bob74_ipl     # if you use it (see below)
 ensure mymap
 ```
 
-Map resources only need to start; players must reconnect to see changes made while they were on the server.
+A térkép-resource-oknak csak el kell indulniuk; a játékosoknak újra kell csatlakozniuk, hogy lássák a szerveren töltött idejük alatt végzett változtatásokat.
 
-## 3. IPLs and interiors of the game
+## 3. A játék IPL-jei és interiorjai
 
-Many interiors of GTA V (apartments, offices, bunkers, nightclubs, North Yankton…) are not loaded by default. They are **IPLs**, loaded with `RequestIpl` (list and loader code in our [IPL pages](../../gta-v/places/ipls/index.md)).
+A GTA V sok interiorja (lakások, irodák, bunkerek, éjszakai klubok, North Yankton…) alapból nincs betöltve. Ezek **IPL-ek**, amelyeket a `RequestIpl`-lel töltesz be (a lista és a loader kódja az [IPL oldalainkon](../../gta-v/places/ipls/index.md)).
 
-[bob74_ipl](https://github.com/Bob74/bob74_ipl) (MIT) loads the missing parts of the map and lets you style many story-mode and Online interiors from your own resources:
+A [bob74_ipl](https://github.com/Bob74/bob74_ipl) (MIT) betölti a térkép hiányzó részeit, és lehetővé teszi, hogy a saját resource-aidból stílusozz sok sztori módos és Online interiort:
 
-1. Download the latest release and copy the `bob74_ipl` folder into `resources/`.
-2. Add `ensure bob74_ipl` to `server.cfg`, before the maps that change the same places.
+1. Töltsd le a legfrissebb release-t, és másold a `bob74_ipl` mappát a `resources/` mappába.
+2. Add hozzá az `ensure bob74_ipl` sort a `server.cfg`-hez, azon térképek elé, amelyek ugyanazokat a helyeket módosítják.
 
 {: .warning }
-**Figyelem:** A custom MLO placed where a game interior or an IPL already stands gives holes, flickering or doubled walls. Read the MLO's README: it often says which IPL to disable (with `RemoveIpl`) or which bob74_ipl option to turn off.
+**Figyelem:** Egy egyedi MLO, amelyet olyan helyre tesznek, ahol már játékbeli interior vagy IPL áll, lyukakat, villogást vagy dupla falakat okoz. Olvasd el az MLO README-jét: gyakran megmondja, melyik IPL-t kell letiltani (`RemoveIpl`-lel), vagy melyik bob74_ipl opciót kell kikapcsolni.
 
-## 4. Check in game
+## 4. Ellenőrzés a játékban
 
-1. Go to the place (`/tp x y z` with your admin tools, or a waypoint).
-2. Walk in: walls should be solid and lights and sounds coherent.
-3. Watch F8 for streaming warnings.
+1. Menj a helyszínre (`/tp x y z` az admin eszközeiddel, vagy egy útpont).
+2. Sétálj be: a falaknak szilárdnak, a fényeknek és hangoknak koherensnek kell lenniük.
+3. Figyeld az F8-at a streaming-figyelmeztetésekért.
 
-## Troubleshooting
+## Hibaelhárítás
 
-| Problem | Fix |
+| Probléma | Megoldás |
 |---|---|
-| Map not visible | Resource not started, files outside `stream/`, or `this_is_a_map` missing for a map that needs it. |
-| You fall through the floor | Collision `.ybn` missing or not loaded; download the full pack. |
-| Flickering or doubled buildings | Two maps edit the same place, or the original building is still there: remove one, or the conflicting IPL. |
-| Interior dark or empty | The game interior needs its IPL or entity sets: load them with bob74_ipl or `RequestIpl`. |
-| Textures blurry or missing near the map | Oversized textures: see [Streaming and asset limits](streaming.md). |
-| Map of a recent update is missing | The [game build](../basics/sv-enforcegamebuild.md) is too low. |
+| A térkép nem látható | A resource nincs elindítva, a fájlok a `stream/`-en kívül vannak, vagy hiányzik a `this_is_a_map` egy olyan térképnél, amelynek kell. |
+| Átesel a padlón | Az `.ybn` ütközés hiányzik vagy nincs betöltve; töltsd le a teljes csomagot. |
+| Villogó vagy kettőzött épületek | Két térkép ugyanazt a helyet szerkeszti, vagy az eredeti épület még ott van: távolítsd el az egyiket, vagy az ütköző IPL-t. |
+| Az interior sötét vagy üres | A játékbeli interiorhoz kell az IPL-je vagy az entity setjei: töltsd be őket a bob74_ipl-lel vagy a `RequestIpl`-lel. |
+| A textúrák homályosak vagy hiányoznak a térkép közelében | Túlméretezett textúrák: lásd [Streaming és asset-korlátok](streaming.md). |
+| Egy friss frissítés térképe hiányzik | A [játékbuild](../basics/sv-enforcegamebuild.md) túl alacsony. |
 
-## Next steps
+## Következő lépések
 
-- [Asset tools](asset-tools.md) to edit or create maps (CodeWalker, Blender with Sollumz).
-
-<small>A műszaki leírások angol nyelvűek.</small>
+- [Asset eszközök](asset-tools.md) térképek szerkesztéséhez vagy készítéséhez (CodeWalker, Blender Sollumzzal).
 
 <small>Források: [Cfx: resource manifest (this_is_a_map)](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: raw .ymap and .ytyp files](https://docs.fivem.net/docs/cookbook/2021/04/09/fyi-fivem-and-redm-support-raw-ymap-ytyp-files/), [Cfx: assets manual (placing assets, map mods)](https://docs.fivem.net/docs/assets-manual/), [bob74_ipl](https://github.com/Bob74/bob74_ipl). Megtekintve: 2026-12-13.</small>

@@ -19,12 +19,12 @@ nav_url: "/sv/gta-v/brands/electronics.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:Tenshun-Logo-GTAO.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Consumer electronics &amp; industrial equipment</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Hemelektronik och industriutrustning</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktiv</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>Tenshun-Logo-GTAO.png</code></span></dd></div>
 </dl>
 
@@ -36,9 +36,7 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 ## Produkter
 
-- Products
+- Produkter
 
 
 <small>Källor: GTA Wiki ([Tenshun](https://gta.fandom.com/wiki/Tenshun)). Hämtad 2026-12-13.</small>
-
-<small>Tekniska beskrivningar är på engelska.</small>

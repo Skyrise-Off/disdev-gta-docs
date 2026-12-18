@@ -1,5 +1,5 @@
 ---
-title: "Raul Bautista's heist crew"
+title: "Ekipa od skoków Raula Bautisty"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
@@ -12,18 +12,18 @@ nav_url: "/pl/gta-vi/groups/gangs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Raul Bautista's heist crew
+# Ekipa od skoków Raula Bautisty
 
 <details class="dd-spoiler"><summary>Spoiler: szczegóły fabuły. Kliknij, aby pokazać.</summary>
 
-Bank-robbery crew run from the Stockyard area: a hacker, a communications and disguise specialist, a pilot contact and a recruited security expert. Rivals: Kordell Grant's crew, Guardia Brothers, La Polilla Negra, Aldo Mendez. Allies: Brian Heder, Abraham Gonzalez. Seen in: Credit Check, Sinfrontera National Bank, Security Expert, The Missing Link, The Cartel Heist, VCIA Takedown.
+Ekipa od napadów na banki działająca z okolic Stockyard: haker, specjalista od łączności i przebrań, kontakt pilot oraz zwerbowany ekspert od zabezpieczeń. Rywale: ekipa Kordella Granta, Guardia Brothers, La Polilla Negra, Aldo Mendez. Sojusznicy: Brian Heder, Abraham Gonzalez. Występuje w: Credit Check, Sinfrontera National Bank, Security Expert, The Missing Link, The Cartel Heist, VCIA Takedown.
 
 </details>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">Crew</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">Ekipa</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div>
-<div><dt>Miejsce</dt><dd><span class="vval">Vice City (Stockyard), Leonard County (houseboat)</span></dd></div>
+<div><dt>Miejsce</dt><dd><span class="vval">Vice City (Stockyard), Leonard County (dom na wodzie)</span></dd></div>
 <div><dt>Postacie</dt><dd><span class="vval"><a href="../characters.html">Raul Bautista, Andrea, Karim, Felipe, Nicole Park</a></span></dd></div>
 </dl>
 
@@ -33,5 +33,3 @@ Bank-robbery crew run from the Stockyard area: a hacker, a communications and di
 - <a href="https://gta.wiki/w/Andrea" target="_blank" rel="noopener">GTA Wiki: Andrea</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

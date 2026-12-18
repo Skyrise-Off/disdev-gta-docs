@@ -25,7 +25,7 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Opdragsgiver</dt><dd><span class="vval">Peter Dreyfuss</span></dd></div>
 <div><dt>Personer</dt><dd><span class="vval">Franklin Clinton</span></dd></div>
 <div><dt>Sted</dt><dd><span class="vval">Vinewood Hills, Los Santos</span></dd></div>
-<div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, all 50 letter scraps found</span></dd></div>
+<div><dt>Låses op af</dt><dd><span class="vval"><a href="../story/repossession.html">Repossession</a>, alle 50 brevstykker fundet</span></dd></div>
 <div><dt>Låser op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Belønning</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Præstation</dt><dd><span class="vval">A Mystery, Solved</span></dd></div>
@@ -35,9 +35,7 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 ## Guldmedaljemål
 
-- **Cut!**: Dreyfuss must die.
+- **Cut!**: Dreyfuss skal dø.
 
 
 <small>Kilder: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Set den 2026-12-13.</small>
-
-<small>Tekniske beskrivelser er på engelsk.</small>

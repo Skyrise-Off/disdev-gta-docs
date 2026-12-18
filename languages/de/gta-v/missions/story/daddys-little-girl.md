@@ -21,7 +21,7 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Spiel</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Teil</dt><dd><span class="vval">Los Santos, Part I</span></dd></div>
+<div><dt>Teil</dt><dd><span class="vval">Los Santos, Teil I</span></dd></div>
 <div><dt>Auftraggeber</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Charaktere</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Ort</dt><dd><span class="vval">De Santa Residence, Rockford Hills, Mr. Spoke Bike Rental, Vespucci Beach, Pleasure Pier, Del Perro Pier, Del Perro, Dignity, Pacific Ocean, Vespucci Canals, Los Santos, Del Perro Beach, Del Perro</span></dd></div>
@@ -35,11 +35,9 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 ## Goldmedaillen-Ziele
 
-- **Fastest Speed**: Max out the Seashark's speed.
-- **Stabilizer**: Stay on the bike.
-- **Faster Than Fish**: Reach the boat swimming in under 01:00.
+- **Fastest Speed**: Die Höchstgeschwindigkeit des Seashark ausreizen.
+- **Stabilizer**: Auf dem Motorrad bleiben.
+- **Faster Than Fish**: Das Boot schwimmend in unter 01:00 erreichen.
 
 
 <small>Quellen: GTA Wiki ([Daddy's Little Girl](https://gta.fandom.com/wiki/Daddy's_Little_Girl)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

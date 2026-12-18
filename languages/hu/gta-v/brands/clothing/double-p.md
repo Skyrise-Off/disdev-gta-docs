@@ -24,7 +24,7 @@ nav_url: "/hu/gta-v/brands/clothing.html"
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Aktív</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>Double-P-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,9 +36,7 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 ## Termékek
 
-- Merchandise
+- Árucikkek
 
 
 <small>Források: GTA Wiki ([Double-P](https://gta.fandom.com/wiki/Double-P)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

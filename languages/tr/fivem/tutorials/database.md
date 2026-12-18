@@ -4,7 +4,7 @@ parent: "Eğitimler"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/tr/fivem/tutorials/database.html"
-description: "Most frameworks and scripts store players, money and items in a MySQL-compatible database, reached through the oxmysql resource. MariaDB is the usual choice."
+description: "Çoğu framework ve script; oyuncuları, parayı ve eşyaları oxmysql resource'u üzerinden erişilen MySQL uyumlu bir veri tabanında saklar. MariaDB olağan seçimdir."
 lang: "tr"
 generated: true
 ---
@@ -13,23 +13,23 @@ generated: true
 
 # Veritabanını hazırlama
 
-Most frameworks and scripts store players, money and items in a MySQL-compatible database, reached through the **oxmysql** resource. MariaDB is the usual choice.
+Çoğu framework ve script; oyuncuları, parayı ve eşyaları **oxmysql** resource'u üzerinden erişilen MySQL uyumlu bir veri tabanında saklar. MariaDB olağan seçimdir.
 
-## What you need
+## Neye ihtiyacın var
 
-- A running server ([Windows](install-windows.md) or [Linux](install-linux.md)).
-- On Windows, [HeidiSQL](https://www.heidisql.com/) to look at the data (the MariaDB installer can install it too).
+- Çalışan bir server ([Windows](install-windows.md) veya [Linux](install-linux.md)).
+- Windows'ta verilere bakmak için [HeidiSQL](https://www.heidisql.com/) (MariaDB yükleyicisi onu da kurabilir).
 
 {: .note }
-**Not:** Qbox asks for MariaDB (10.9 or later at the time of writing); MySQL and XAMPP are not supported there. oxmysql recommends MariaDB too: many resources were written for MySQL 5.7 and can fail on MySQL 8.
+**Not:** Qbox, MariaDB ister (yazı sırasında 10.9 veya üstü); orada MySQL ve XAMPP desteklenmez. oxmysql de MariaDB'yi önerir: birçok resource MySQL 5.7 için yazılmıştır ve MySQL 8'de başarısız olabilir.
 
-## 1. Install MariaDB
+## 1. MariaDB kur
 
 **Windows**
 
-1. Download the MariaDB installer (`.msi`, a current LTS version) from [mariadb.org](https://mariadb.org/download/).
-2. Run it, keep the defaults, and set a strong password for the `root` user when asked.
-3. Keep *Install as service* checked so the database starts with Windows. The default port is **3306**.
+1. MariaDB yükleyicisini (`.msi`, güncel bir LTS sürümü) [mariadb.org](https://mariadb.org/download/) adresinden indir.
+2. Çalıştır, varsayılanları koru ve istendiğinde `root` kullanıcısı için güçlü bir parola belirle.
+3. Veri tabanının Windows ile başlaması için *Install as service* işaretli kalsın. Varsayılan port **3306**'dır.
 
 **Debian / Ubuntu**
 
@@ -39,11 +39,11 @@ sudo systemctl enable --now mariadb
 sudo mariadb-secure-installation
 ```
 
-Answer the questions: set a root password (or keep socket authentication), remove anonymous users, disallow remote root login, remove the test database.
+Sorulara cevap ver: bir root parolası belirle (veya socket kimlik doğrulamasını koru), anonim kullanıcıları kaldır, uzaktan root girişine izin verme, test veri tabanını kaldır.
 
-## 2. Create the database and its user
+## 2. Veri tabanını ve kullanıcısını oluştur
 
-Give the server its own user that can only reach its own database. Open a SQL console (`sudo mariadb` on Linux, or the query tab of HeidiSQL logged in as `root`) and run:
+Server'a yalnızca kendi veri tabanına erişebilen kendi kullanıcısını ver. Bir SQL konsolu aç (Linux'ta `sudo mariadb` veya `root` olarak giriş yapmış HeidiSQL'in sorgu sekmesi) ve çalıştır:
 
 ```sql
 CREATE DATABASE fivem CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
@@ -53,58 +53,56 @@ FLUSH PRIVILEGES;
 ```
 
 {: .tip }
-**İpucu:** ESX lists `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE` and `ALTER` as the rights it needs. Granting everything on `fivem.*` only is simpler and still keeps the user away from other databases.
+**İpucu:** ESX, ihtiyaç duyduğu haklar olarak `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `CREATE` ve `ALTER`'ı listeler. Yalnızca `fivem.*` üzerinde her şeyi vermek daha basittir ve kullanıcıyı yine diğer veri tabanlarından uzak tutar.
 
-With HeidiSQL instead: right-click the session → *Create new* → *Database*; then *Tools* → *User manager* → *Add*, give a name and a password, *Add object* → your database, tick the rights, *Save*.
+Bunun yerine HeidiSQL ile: oturuma sağ tıkla → *Create new* → *Database*; sonra *Tools* → *User manager* → *Add*, bir ad ve parola ver, *Add object* → veri tabanın, hakları işaretle, *Save*.
 
-## 3. Connect oxmysql
+## 3. oxmysql'i bağla
 
-1. Put `oxmysql` in your resources (txAdmin recipes already include it).
-2. In `server.cfg`, set the connection string **before** any resource that uses the database, then start oxmysql first:
+1. `oxmysql`'i resource'larına koy (txAdmin recipe'leri onu zaten içerir).
+2. `server.cfg` içinde bağlantı dizesini veri tabanını kullanan **herhangi bir resource'tan önce** ayarla, sonra önce oxmysql'i başlat:
 
 ```cfg
 set mysql_connection_string "mysql://fivem:change-this-password@localhost:3306/fivem?charset=utf8mb4"
 ensure oxmysql
 ```
 
-The other accepted form:
+Kabul edilen diğer biçim:
 
 ```cfg
 set mysql_connection_string "user=fivem;password=change-this-password;host=localhost;port=3306;database=fivem"
 ```
 
 {: .warning }
-**Dikkat:** Always `set`, never `setr` or `sets`: those would send your password to every player or publish it. Avoid `; , / ? : @ & = + $ #` in the password, or use the second form if you must.
+**Dikkat:** Her zaman `set` kullan, asla `setr` veya `sets`: onlar parolanı her oyuncuya gönderir veya yayımlar. Parolada `; , / ? : @ & = + $ #` karakterlerinden kaçın ya da mecbursan ikinci biçimi kullan.
 
-Optional helpers:
+İsteğe bağlı yardımcılar:
 
 ```cfg
 set mysql_slow_query_warning 150    # warn about slow queries
 set mysql_debug true                # print every query (development only)
 ```
 
-## 4. Import the SQL of a resource
+## 4. Bir resource'un SQL'ini içe aktar
 
-Many resources ship a `.sql` file. In HeidiSQL: select the `fivem` database, *File* → *Run SQL file*. On Linux:
+Birçok resource bir `.sql` dosyası gönderir. HeidiSQL'de: `fivem` veri tabanını seç, *File* → *Run SQL file*. Linux'ta:
 
 ```bash
 mariadb -u fivem -p fivem < /path/to/resource/install.sql
 ```
 
-## Troubleshooting
+## Sorun giderme
 
-| Problem | Fix |
+| Sorun | Çözüm |
 |---|---|
-| `ECONNREFUSED 127.0.0.1:3306` | MariaDB is not running, or listens on another port. Start the service, check the port. |
-| `Access denied for user` | Wrong user or password, or the user was created for another host. Recreate it for `localhost`. |
-| `Unknown database` | The name in the connection string does not match the database. |
-| Errors with special characters in names | The database is not `utf8mb4`: recreate it with the line above. |
-| `Table ... doesn't exist` | The SQL of the framework or resource was not imported. |
+| `ECONNREFUSED 127.0.0.1:3306` | MariaDB çalışmıyor veya başka bir portu dinliyor. Servisi başlat, portu kontrol et. |
+| `Access denied for user` | Yanlış kullanıcı veya parola ya da kullanıcı başka bir host için oluşturulmuş. `localhost` için yeniden oluştur. |
+| `Unknown database` | Bağlantı dizesindeki ad veri tabanıyla eşleşmiyor. |
+| Adlardaki özel karakterlerde hatalar | Veri tabanı `utf8mb4` değil: yukarıdaki satırla yeniden oluştur. |
+| `Table ... doesn't exist` | Framework'ün veya resource'un SQL'i içe aktarılmadı. |
 
-## Next steps
+## Sonraki adımlar
 
-- [Install a framework](framework.md).
-
-<small>Teknik açıklamalar İngilizcedir.</small>
+- [Bir framework kur](framework.md).
 
 <small>Kaynaklar: [oxmysql documentation](https://overextended.dev/oxmysql), [MariaDB downloads](https://mariadb.org/download/), [MariaDB: CREATE USER and GRANT](https://mariadb.com/kb/en/grant/), [HeidiSQL](https://www.heidisql.com/), [ESX: installation (database)](https://documentation.esx-framework.org/legacy/installation), [Qbox: installation](https://docs.qbox.re/installation). Erişim tarihi: 2026-12-13.</small>

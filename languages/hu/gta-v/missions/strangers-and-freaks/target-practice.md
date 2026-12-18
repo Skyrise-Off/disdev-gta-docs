@@ -35,11 +35,9 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 ## Aranyérem-célok
 
-- **2 for 1**: Two coyotes killed with one bullet.
-- **Pop! Pop!**: The 3 tyres shot with 75% accuracy or better.
-- **Bad Signal**: The 3 satellite dishes shot with no miss.
+- **2 for 1**: Két prérifarkas megölve egyetlen golyóval.
+- **Pop! Pop!**: A 3 gumi szétlőve legalább 75%-os pontossággal.
+- **Bad Signal**: A 3 műholdvevő tányér szétlőve egyetlen tévedés nélkül.
 
 
 <small>Források: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

@@ -4,7 +4,7 @@ parent: "Vejledninger"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/da/fivem/tutorials/resource.html"
-description: "A resource is a folder with a fxmanifest.lua (see Resource structure). Installing one means: put the folder in the right place, start it after what it…"
+description: "En resource er en mappe med en fxmanifest.lua (se Resourcestruktur). At installere en betyder: læg mappen det rigtige sted, start den efter det, den har…"
 lang: "da"
 generated: true
 ---
@@ -13,14 +13,14 @@ generated: true
 
 # Installer en ressource
 
-A resource is a folder with a `fxmanifest.lua` (see [Resource structure](../basics/resource-structure.md)). Installing one means: put the folder in the right place, start it after what it needs, and read the console.
+En resource er en mappe med en `fxmanifest.lua` (se [Resourcestruktur](../basics/resource-structure.md)). At installere en betyder: læg mappen det rigtige sted, start den efter det, den har brug for, og læs konsollen.
 
-## 1. Put the folder in place
+## 1. Læg mappen på plads
 
-1. Download the resource. Take a **release** zip when the author publishes one: the source code of the repository may need building (NUI) or be newer than the docs.
-2. Extract it. The folder that contains `fxmanifest.lua` is the resource; its name is the resource name.
-3. Rename the folder if needed: `mything-main` must become `mything` when the README or other resources refer to `mything`.
-4. Move it into `resources/`, optionally inside a category folder in brackets:
+1. Download resourcen. Tag en **release**-zip, når forfatteren udgiver en: repositoriets kildekode kan kræve en build (NUI) eller være nyere end dokumentationen.
+2. Udpak den. Den mappe, der indeholder `fxmanifest.lua`, er resourcen; dens navn er resourcens navn.
+3. Omdøb mappen om nødvendigt: `mything-main` skal blive til `mything`, når README'en eller andre resources henviser til `mything`.
+4. Flyt den til `resources/`, eventuelt inde i en kategorimappe i kantede parenteser:
 
 ```text
 resources/
@@ -31,20 +31,20 @@ resources/
 ```
 
 {: .warning }
-**Advarsel:** Do not nest the folder twice (`resources/mything/mything/fxmanifest.lua`): the server then sees no manifest and the resource does not exist.
+**Advarsel:** Indlejr ikke mappen to gange (`resources/mything/mything/fxmanifest.lua`): så ser serveren intet manifest, og resourcen findes ikke.
 
-## 2. Read the dependencies
+## 2. Læs afhængighederne
 
-Open `fxmanifest.lua` and the README. Look for:
+Åbn `fxmanifest.lua` og README'en. Led efter:
 
-- `dependencies { ... }` or `dependency '...'`: resources that must run first (`ox_lib`, `oxmysql`, a framework);
-- `'@ox_lib/init.lua'` or `'@oxmysql/lib/MySQL.lua'` in the script lists: same thing;
-- an `.sql` file to import ([Set up the database](database.md), step 4);
-- items to add to your inventory, a `config.lua` to fill in.
+- `dependencies { ... }` eller `dependency '...'`: resources, der skal køre først (`ox_lib`, `oxmysql`, et framework);
+- `'@ox_lib/init.lua'` eller `'@oxmysql/lib/MySQL.lua'` i scriptlisterne: det samme;
+- en `.sql`-fil, der skal importeres ([Opsæt databasen](database.md), trin 4);
+- genstande, der skal tilføjes til dit inventar, en `config.lua`, der skal udfyldes.
 
-## 3. Add it to server.cfg
+## 3. Tilføj den til server.cfg
 
-Add an `ensure` line **after** its dependencies:
+Tilføj en `ensure`-linje **efter** dens afhængigheder:
 
 ```cfg
 ensure oxmysql
@@ -53,43 +53,41 @@ ensure es_extended
 ensure mything
 ```
 
-`ensure [standalone]` starts every resource of a category folder, in alphabetical order. Name the resources that depend on each other one by one when order matters.
+`ensure [standalone]` starter alle resources i en kategorimappe i alfabetisk rækkefølge. Navngiv resources, der afhænger af hinanden, én for én, når rækkefølgen har betydning.
 
-## 4. Start it without a full restart
+## 4. Start den uden en fuld genstart
 
-In the server console or in txAdmin *Live Console*:
+I serverkonsollen eller i txAdmins *Live Console*:
 
 ```cfg
 refresh
 ensure mything
 ```
 
-`refresh` makes the server read new or changed manifests; `ensure` starts the resource, or restarts it when it already runs (`restart mything` does the same for a running one, `stop mything` stops it).
+`refresh` får serveren til at læse nye eller ændrede manifester; `ensure` starter resourcen eller genstarter den, hvis den allerede kører (`restart mything` gør det samme for en kørende, `stop mything` stopper den).
 
 {: .tip }
-**Tip:** Changing `fxmanifest.lua`, adding files or streamed assets needs `refresh` then a restart of the resource. Players may need to reconnect to see new streamed models.
+**Tip:** Hvis du ændrer `fxmanifest.lua` eller tilføjer filer eller streamede assets, skal du køre `refresh` og derefter genstarte resourcen. Spillere skal måske oprette forbindelse igen for at se nye streamede modeller.
 
-## 5. Read the errors
+## 5. Læs fejlene
 
-- **Server console** (or txAdmin): errors of server scripts, SQL errors, missing dependencies.
-- **Client console**: press **F8** in game for errors of client scripts and NUI.
-- Errors name the file and line: `@mything/client/main.lua:42: attempt to index a nil value`.
+- **Serverkonsol** (eller txAdmin): fejl i serverscripts, SQL-fejl, manglende afhængigheder.
+- **Clientkonsol**: tryk på **F8** i spillet for fejl i clientscripts og NUI.
+- Fejl angiver filen og linjen: `@mything/client/main.lua:42: attempt to index a nil value`.
 
-## Troubleshooting
+## Fejlfinding
 
-| Console message | Meaning | Fix |
+| Konsolbesked | Betydning | Løsning |
 |---|---|---|
-| `Couldn't find resource mything` | No folder with a `fxmanifest.lua` under that name | Check the folder name and nesting, then `refresh`. |
-| `Could not find dependency ox_lib for resource mything` | A dependency is missing or not started | Install it and `ensure` it earlier. |
-| `attempt to index a nil value (global 'ESX')` (or `QBCore`, `lib`) | The framework or ox_lib loaded after the resource, or is not declared in its manifest | Fix the start order; check the resource is made for your framework. |
-| `No such export ... in resource ...` | Wrong resource name or version | Install the version the README asks for. |
-| `Table ... doesn't exist` | The SQL was not imported | Import the resource's `.sql`. |
-| NUI stays blank | NUI files not built or missing from `files` | Use the release zip, not the raw source. |
+| `Couldn't find resource mything` | Ingen mappe med en `fxmanifest.lua` under det navn | Tjek mappenavnet og indlejringen, og kør derefter `refresh`. |
+| `Could not find dependency ox_lib for resource mything` | En afhængighed mangler eller er ikke startet | Installér den, og `ensure` den tidligere. |
+| `attempt to index a nil value (global 'ESX')` (eller `QBCore`, `lib`) | Frameworket eller ox_lib blev indlæst efter resourcen eller er ikke deklareret i dens manifest | Ret startrækkefølgen; tjek, at resourcen er lavet til dit framework. |
+| `No such export ... in resource ...` | Forkert resourcenavn eller version | Installér den version, README'en beder om. |
+| `Table ... doesn't exist` | SQL'en blev ikke importeret | Importér resourcens `.sql`. |
+| NUI forbliver blank | NUI-filer er ikke bygget eller mangler i `files` | Brug release-zip'en, ikke den rå kildekode. |
 
-## Next steps
+## Næste skridt
 
-- [Add vehicles](vehicles.md), [maps](maps.md) or [clothing](clothing.md).
-
-<small>Tekniske beskrivelser er på engelsk.</small>
+- [Tilføj køretøjer](vehicles.md), [kort](maps.md) eller [tøj](clothing.md).
 
 <small>Kilder: [Cfx: introduction to resources](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/), [Cfx: resource manifest](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: server commands](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: finding resources](https://docs.fivem.net/docs/server-manual/finding-resources/). Set den 2026-12-13.</small>

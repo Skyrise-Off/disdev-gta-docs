@@ -21,7 +21,7 @@ nav_url: "/it/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Gioco</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Los Santos, Parte II</span></dd></div>
 <div><dt>Affidata da</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personaggi</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Luogo</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
@@ -37,17 +37,15 @@ Questa missione è un colpo: [The Merryweather Heist](../../heists/the-merryweat
 
 ## Obiettivi della medaglia d’oro
 
-- **Headshots**: 12 headshot kills.
-- **Accuracy**: Shooting accuracy: 80% or better.
-- **Ninja**: 12 stealth kills.
-- **No Alarms**: Reach the inside of the ship unseen.
-- **Container Hunter**: Container located in under 60 s.
-- **Salvager**: Container located in under 02:00.
-- **Time**: Under 14:30 in total.
-- **Show no Mercenary**: Every Merryweather pursuer killed.
-- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
+- **Headshots**: 12 uccisioni con colpo alla testa.
+- **Accuracy**: Precisione di tiro: 80% o più.
+- **Ninja**: 12 uccisioni furtive.
+- **No Alarms**: Raggiungi l'interno della nave senza farti vedere.
+- **Container Hunter**: Container trovato in meno di 60 s.
+- **Salvager**: Container trovato in meno di 02:00.
+- **Time**: Meno di 14:30 in totale.
+- **Show no Mercenary**: Ogni inseguitore della Merryweather ucciso.
+- **Weathering the Storm**: Inseguitori della Merryweather seminati in meno di 04:00.
 
 
 <small>Fonti: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

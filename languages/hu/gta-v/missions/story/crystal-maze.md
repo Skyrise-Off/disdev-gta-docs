@@ -21,7 +21,7 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Játék</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Rész</dt><dd><span class="vval">Blaine County, Part I</span></dd></div>
+<div><dt>Rész</dt><dd><span class="vval">Blaine County, I. rész</span></dd></div>
 <div><dt>Megbízó</dt><dd><span class="vval">Tao Cheng</span></dd></div>
 <div><dt>Szereplők</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Helyszín</dt><dd><span class="vval">Yellow Jack Inn, Sandy Shores, O'Neil Ranch, Grapeseed</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 ## Aranyérem-célok
 
-- **Headshots**: 10 headshot kills.
-- **Unmarked**: Lose little health and armour.
-- **2 Birds 1 Stone**: Two kills with a single bullet.
-- **Accuracy**: Shooting accuracy: 80% or better.
+- **Headshots**: 10 fejlövéses ölés.
+- **Unmarked**: Keveset veszíts az életerődből és a páncélodból.
+- **2 Birds 1 Stone**: Két ölés egyetlen golyóval.
+- **Accuracy**: Lövési pontosság: 80% vagy jobb.
 
 
 <small>Források: GTA Wiki ([Crystal Maze](https://gta.fandom.com/wiki/Crystal_Maze)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

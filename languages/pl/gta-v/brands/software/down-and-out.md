@@ -19,7 +19,7 @@ nav_url: "/pl/gta-v/brands/software.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Down&Out-GTAV-PosterLogo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Rodzaj</dt><dd><span class="vval">File storage software</span></dd></div>
+<div><dt>Rodzaj</dt><dd><span class="vval">Oprogramowanie do przechowywania plików</span></dd></div>
 <div><dt>Gry</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Założona</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

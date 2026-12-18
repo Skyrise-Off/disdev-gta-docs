@@ -1,21 +1,21 @@
 ---
-title: "Tow truck driver"
+title: "Bjergningsbilschauffør"
 parent: "Transport og levering"
 grand_parent: "Roleplay-job"
 nav_order: 19
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/tow.html"
-description: "Tow truck drivers who move broken or abandoned vehicles."
+description: "Bjergningsbilschauffører, der flytter ødelagte eller efterladte køretøjer."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Tow truck driver
+# Bjergningsbilschauffør
 
-Tow truck drivers who move broken or abandoned vehicles.
+Bjergningsbilschauffører, der flytter ødelagte eller efterladte køretøjer.
 
 <dl class="dd-facts">
 <div><dt>Tilstand</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -44,18 +44,16 @@ Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og gra
 
 ## Idéer til aktiviteter
 
-- Calls from players
-- Impound runs
-- Roadside help
+- Opkald fra spillere
+- Ture til pundtgården
+- Vejhjælp
 
 ## Relaterede sider
 
-- <a href="tow-truck-service.html">Tow Truck Service</a> (GTA Online)
+- <a href="tow-truck-service.html">Bjærgningstjeneste</a> (GTA Online)
 
 ## Kilder
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobs og aktiviteter vist af spillet; frameworks = standardjobs og -bander læst i den offentlige kode (commit og dato angivet); ideas = DisDevs ideer til roleplay-jobs, ikke fakta fra spillet.
 
 Set den 2026-12-17.
-
-<small>Tekniske beskrivelser er på engelsk.</small>

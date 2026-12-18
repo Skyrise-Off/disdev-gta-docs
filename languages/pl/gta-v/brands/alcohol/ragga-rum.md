@@ -24,7 +24,7 @@ nav_url: "/pl/gta-v/brands/alcohol.html"
 <div><dt>Parodia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Założona</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Symbol giełdowy</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Aktywna</span></dd></div>
 <div><dt>Plik logo</dt><dd><span class="vval"><code>RaggaRum-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,5 +37,3 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Ragga Rum](https://gta.fandom.com/wiki/Ragga_Rum)). Sprawdzono 2026-12-13.</small>
-
-<small>Opisy techniczne są po angielsku.</small>

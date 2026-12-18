@@ -1,21 +1,21 @@
 ---
-title: "Sheriff deputy"
+title: "Sheriffens ställföreträdare"
 parent: "Offentliga tjänster"
 grand_parent: "Roleplay-yrken"
 nav_order: 13
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/sheriff.html"
-description: "The county sheriff, for the rural areas and the roads outside the city."
+description: "Countysheriffen, för landsbygden och vägarna utanför staden."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Sheriff deputy
+# Sheriffens ställföreträdare
 
-The county sheriff, for the rural areas and the roads outside the city.
+Countysheriffen, för landsbygden och vägarna utanför staden.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -49,14 +49,12 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Rural patrols
-- Court and jail duty
-- Search missions in the countryside
+- Landsbygdspatruller
+- Domstols- och fängelsetjänst
+- Spaningsuppdrag på landsbygden
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

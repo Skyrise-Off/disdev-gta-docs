@@ -19,7 +19,7 @@ nav_url: "/nl/gta-v/companies/home-stores.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Krapea-GTAIV-Logo.svg) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Furniture store</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Meubelwinkel</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Krapea](https://gta.fandom.com/wiki/Krapea)). Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

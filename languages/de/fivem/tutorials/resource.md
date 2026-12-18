@@ -4,7 +4,7 @@ parent: "Anleitungen"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/de/fivem/tutorials/resource.html"
-description: "A resource is a folder with a fxmanifest.lua (see Resource structure). Installing one means: put the folder in the right place, start it after what it…"
+description: "Eine Resource ist ein Ordner mit einer fxmanifest.lua (siehe Aufbau einer Resource). Eine zu installieren heißt: den Ordner an die richtige Stelle legen,…"
 lang: "de"
 generated: true
 ---
@@ -13,14 +13,14 @@ generated: true
 
 # Ressource installieren
 
-A resource is a folder with a `fxmanifest.lua` (see [Resource structure](../basics/resource-structure.md)). Installing one means: put the folder in the right place, start it after what it needs, and read the console.
+Eine Resource ist ein Ordner mit einer `fxmanifest.lua` (siehe [Aufbau einer Resource](../basics/resource-structure.md)). Eine zu installieren heißt: den Ordner an die richtige Stelle legen, sie nach dem starten, was sie braucht, und die Konsole lesen.
 
-## 1. Put the folder in place
+## 1. Den Ordner ablegen
 
-1. Download the resource. Take a **release** zip when the author publishes one: the source code of the repository may need building (NUI) or be newer than the docs.
-2. Extract it. The folder that contains `fxmanifest.lua` is the resource; its name is the resource name.
-3. Rename the folder if needed: `mything-main` must become `mything` when the README or other resources refer to `mything`.
-4. Move it into `resources/`, optionally inside a category folder in brackets:
+1. Lade die Resource herunter. Nimm ein **Release**-Zip, wenn der Autor eines anbietet: Der Quellcode des Repositorys muss unter Umständen gebaut werden (NUI) oder ist neuer als die Doku.
+2. Entpacke es. Der Ordner, der `fxmanifest.lua` enthält, ist die Resource; sein Name ist der Resource-Name.
+3. Benenne den Ordner bei Bedarf um: `mything-main` muss zu `mything` werden, wenn die README oder andere Resources `mything` nennen.
+4. Verschiebe ihn nach `resources/`, optional in einen Kategorieordner in eckigen Klammern:
 
 ```text
 resources/
@@ -31,20 +31,20 @@ resources/
 ```
 
 {: .warning }
-**Achtung:** Do not nest the folder twice (`resources/mything/mything/fxmanifest.lua`): the server then sees no manifest and the resource does not exist.
+**Achtung:** Verschachtele den Ordner nicht doppelt (`resources/mything/mything/fxmanifest.lua`): Der Server sieht dann kein Manifest, und die Resource existiert nicht.
 
-## 2. Read the dependencies
+## 2. Die Abhängigkeiten lesen
 
-Open `fxmanifest.lua` and the README. Look for:
+Öffne `fxmanifest.lua` und die README. Achte auf:
 
-- `dependencies { ... }` or `dependency '...'`: resources that must run first (`ox_lib`, `oxmysql`, a framework);
-- `'@ox_lib/init.lua'` or `'@oxmysql/lib/MySQL.lua'` in the script lists: same thing;
-- an `.sql` file to import ([Set up the database](database.md), step 4);
-- items to add to your inventory, a `config.lua` to fill in.
+- `dependencies { ... }` oder `dependency '...'`: Resources, die zuerst laufen müssen (`ox_lib`, `oxmysql`, ein Framework);
+- `'@ox_lib/init.lua'` oder `'@oxmysql/lib/MySQL.lua'` in den Script-Listen: dasselbe;
+- eine `.sql`-Datei zum Importieren ([Die Datenbank einrichten](database.md), Schritt 4);
+- Items, die du deinem Inventar hinzufügen musst, eine auszufüllende `config.lua`.
 
-## 3. Add it to server.cfg
+## 3. In die server.cfg eintragen
 
-Add an `ensure` line **after** its dependencies:
+Füge eine `ensure`-Zeile **nach** ihren Abhängigkeiten ein:
 
 ```cfg
 ensure oxmysql
@@ -53,43 +53,41 @@ ensure es_extended
 ensure mything
 ```
 
-`ensure [standalone]` starts every resource of a category folder, in alphabetical order. Name the resources that depend on each other one by one when order matters.
+`ensure [standalone]` startet jede Resource eines Kategorieordners in alphabetischer Reihenfolge. Nenne Resources, die voneinander abhängen, einzeln, wenn die Reihenfolge wichtig ist.
 
-## 4. Start it without a full restart
+## 4. Ohne vollständigen Neustart starten
 
-In the server console or in txAdmin *Live Console*:
+In der Serverkonsole oder in der txAdmin-*Live Console*:
 
 ```cfg
 refresh
 ensure mything
 ```
 
-`refresh` makes the server read new or changed manifests; `ensure` starts the resource, or restarts it when it already runs (`restart mything` does the same for a running one, `stop mything` stops it).
+`refresh` lässt den Server neue oder geänderte Manifeste einlesen; `ensure` startet die Resource oder startet sie neu, wenn sie schon läuft (`restart mything` tut dasselbe für eine laufende, `stop mything` stoppt sie).
 
 {: .tip }
-**Tipp:** Changing `fxmanifest.lua`, adding files or streamed assets needs `refresh` then a restart of the resource. Players may need to reconnect to see new streamed models.
+**Tipp:** Wenn du `fxmanifest.lua` änderst oder Dateien oder gestreamte Assets hinzufügst, brauchst du `refresh` und dann einen Neustart der Resource. Spieler müssen sich eventuell neu verbinden, um neue gestreamte Modelle zu sehen.
 
-## 5. Read the errors
+## 5. Die Fehler lesen
 
-- **Server console** (or txAdmin): errors of server scripts, SQL errors, missing dependencies.
-- **Client console**: press **F8** in game for errors of client scripts and NUI.
-- Errors name the file and line: `@mything/client/main.lua:42: attempt to index a nil value`.
+- **Serverkonsole** (oder txAdmin): Fehler von Server-Scripts, SQL-Fehler, fehlende Abhängigkeiten.
+- **Client-Konsole**: Drücke im Spiel **F8** für Fehler von Client-Scripts und NUI.
+- Fehler nennen die Datei und die Zeile: `@mything/client/main.lua:42: attempt to index a nil value`.
 
-## Troubleshooting
+## Fehlerbehebung
 
-| Console message | Meaning | Fix |
+| Konsolenmeldung | Bedeutung | Lösung |
 |---|---|---|
-| `Couldn't find resource mything` | No folder with a `fxmanifest.lua` under that name | Check the folder name and nesting, then `refresh`. |
-| `Could not find dependency ox_lib for resource mything` | A dependency is missing or not started | Install it and `ensure` it earlier. |
-| `attempt to index a nil value (global 'ESX')` (or `QBCore`, `lib`) | The framework or ox_lib loaded after the resource, or is not declared in its manifest | Fix the start order; check the resource is made for your framework. |
-| `No such export ... in resource ...` | Wrong resource name or version | Install the version the README asks for. |
-| `Table ... doesn't exist` | The SQL was not imported | Import the resource's `.sql`. |
-| NUI stays blank | NUI files not built or missing from `files` | Use the release zip, not the raw source. |
+| `Couldn't find resource mything` | Kein Ordner mit einer `fxmanifest.lua` unter diesem Namen | Ordnername und Verschachtelung prüfen, dann `refresh`. |
+| `Could not find dependency ox_lib for resource mything` | Eine Abhängigkeit fehlt oder ist nicht gestartet | Installieren und früher mit `ensure` starten. |
+| `attempt to index a nil value (global 'ESX')` (oder `QBCore`, `lib`) | Das Framework oder ox_lib wurde nach der Resource geladen oder ist in ihrem Manifest nicht deklariert | Startreihenfolge korrigieren; prüfen, ob die Resource für dein Framework gemacht ist. |
+| `No such export ... in resource ...` | Falscher Resource-Name oder falsche Version | Die Version installieren, die die README verlangt. |
+| `Table ... doesn't exist` | Das SQL wurde nicht importiert | Die `.sql` der Resource importieren. |
+| NUI bleibt leer | NUI-Dateien nicht gebaut oder in `files` nicht enthalten | Das Release-Zip nutzen, nicht den rohen Quellcode. |
 
-## Next steps
+## Nächste Schritte
 
-- [Add vehicles](vehicles.md), [maps](maps.md) or [clothing](clothing.md).
-
-<small>Technische Beschreibungen sind auf Englisch.</small>
+- [Fahrzeuge hinzufügen](vehicles.md), [Karten](maps.md) oder [Kleidung](clothing.md).
 
 <small>Quellen: [Cfx: introduction to resources](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/), [Cfx: resource manifest](https://docs.fivem.net/docs/scripting-reference/resource-manifest/), [Cfx: server commands](https://docs.fivem.net/docs/server-manual/server-commands/), [Cfx: finding resources](https://docs.fivem.net/docs/server-manual/finding-resources/). Abgerufen am 2026-12-13.</small>

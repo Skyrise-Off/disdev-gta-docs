@@ -17,8 +17,8 @@ generated: true
 | Wapen | Waar te krijgen | Betrouwbaarheid |
 |---|---|---|
 | **Hillinger Boomer**<br><small>Fabrikant: Hillinger</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **Deever Tech GLR40**<br><small>Fabrikant: Deever Tech</small> | Alleen uitgebreide Ammu-Nation <small>, or free at a motel garage in Tequesta</small> | Eén bron |
-| **Hauners H-AT**<br><small>Fabrikant: Hauners</small> | Alleen uitgebreide Ammu-Nation <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Eén bron |
+| **Deever Tech GLR40**<br><small>Fabrikant: Deever Tech</small> | Alleen uitgebreide Ammu-Nation <small>, of gratis in een motelgarage in Tequesta</small> | Eén bron |
+| **Hauners H-AT**<br><small>Fabrikant: Hauners</small> | Alleen uitgebreide Ammu-Nation <small>, of een exemplaar zonder eigenaar in een ondergrondse wapenkamer bij een schietbaan in Balsero</small> | Eén bron |
 
 ## Bronnen
 
@@ -26,5 +26,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

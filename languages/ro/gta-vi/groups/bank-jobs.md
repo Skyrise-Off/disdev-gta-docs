@@ -1,10 +1,10 @@
 ---
-title: "Bank jobs"
+title: "Jafuri de bănci"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/bank-jobs.html"
-description: "22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery…"
+description: "22 de bănci: 14 sucursale mici cu casieri (golești sertarul cu numerar și seiful) și 8 mari, cu seifuri care se deschid doar când sosește o dubă de…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/ro/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Bank jobs
+# Jafuri de bănci
 
-22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery gives a four-star wanted level. Allies: Yasmani Cabrera (sells van-route tips). Seen in: Credit Check unlocks small banks, That's Where the Money Is unlocks vaults.
+22 de bănci: 14 sucursale mici cu casieri (golești sertarul cu numerar și seiful) și 8 mari, cu seifuri care se deschid doar când sosește o dubă de securitate. Un jaf la seif aduce un nivel de căutare de patru stele. Aliați: Yasmani Cabrera (vinde informații despre traseele dubelor). Văzut în: Credit Check deblochează băncile mici, That's Where the Money Is deblochează seifurile.
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">Activity crime</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">Activitate infracțională</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Vice City, Vice Beach, Ambrosia</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ nav_url: "/ro/gta-vi/groups/jobs.html"
 - <a href="https://gta.wiki/w/Bank_Jobs" target="_blank" rel="noopener">GTA Wiki: Bank Jobs</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

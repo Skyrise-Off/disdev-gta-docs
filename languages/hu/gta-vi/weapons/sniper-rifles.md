@@ -16,9 +16,9 @@ generated: true
 
 | Fegyver | Hol szerezhető be | Megbízhatóság |
 |---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Gyártó: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | Egy forrás |
-| **Shrewsbury SM-69**<br><small>Gyártó: Shrewsbury</small> | Csak a bővített Ammu-Nation <small>or HUNT (after unlock)</small> | Egy forrás |
-| **Shrewsbury SMS-01**<br><small>Gyártó: Shrewsbury</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(ninth hunting quest)</small> | Egy forrás |
+| **Fortune &amp; Son Laird 350**<br><small>Gyártó: Fortune &amp; Son</small> | Ammu-Nation <small>(vadászboltok is)</small> | Egy forrás |
+| **Shrewsbury SM-69**<br><small>Gyártó: Shrewsbury</small> | Csak a bővített Ammu-Nation <small>vagy HUNT (feloldás után)</small> | Egy forrás |
+| **Shrewsbury SMS-01**<br><small>Gyártó: Shrewsbury</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(kilencedik vadászati küldetés)</small> | Egy forrás |
 | **Fairview FF-SR**<br><small>Gyártó: Fairview</small> | Csak a bővített Ammu-Nation | Egy forrás |
 | **Fairview FF-50**<br><small>Gyártó: Fairview</small> | Csak a bővített Ammu-Nation | Egy forrás |
 
@@ -28,5 +28,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

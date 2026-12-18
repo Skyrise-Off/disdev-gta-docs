@@ -4,6 +4,7 @@ parent: "Vehicles"
 grand_parent: "GTA V"
 nav_order: 0
 icon: "search"
+description: "The 921 vehicles of GTA V and GTA Online on one page. Search by name, model or brand, or filter by energy, class, brand and update; the address keeps the…"
 lang: "en"
 generated: true
 ---

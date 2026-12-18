@@ -35,10 +35,8 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 ## Cíle zlaté medaile
 
-- **Dare Devil**: 8 s of free fall.
-- **Bullseye**: Land on the Flatbed.
+- **Dare Devil**: 8 s volného pádu.
+- **Bullseye**: Dosedni na Flatbed.
 
 
 <small>Zdroje: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

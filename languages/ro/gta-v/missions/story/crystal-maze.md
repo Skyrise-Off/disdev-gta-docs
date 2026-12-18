@@ -21,7 +21,7 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Joc</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Parte</dt><dd><span class="vval">Blaine County, Part I</span></dd></div>
+<div><dt>Parte</dt><dd><span class="vval">Blaine County, Partea I</span></dd></div>
 <div><dt>Dată de</dt><dd><span class="vval">Tao Cheng</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Yellow Jack Inn, Sandy Shores, O'Neil Ranch, Grapeseed</span></dd></div>
@@ -35,12 +35,10 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 ## Obiective pentru medalia de aur
 
-- **Headshots**: 10 headshot kills.
-- **Unmarked**: Lose little health and armour.
-- **2 Birds 1 Stone**: Two kills with a single bullet.
-- **Accuracy**: Shooting accuracy: 80% or better.
+- **Headshots**: 10 eliminări cu lovituri în cap.
+- **Unmarked**: Pierzi puțină viață și armură.
+- **2 Birds 1 Stone**: Două eliminări cu un singur glonț.
+- **Accuracy**: Precizie de tragere: 80% sau mai mult.
 
 
 <small>Surse: GTA Wiki ([Crystal Maze](https://gta.fandom.com/wiki/Crystal_Maze)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

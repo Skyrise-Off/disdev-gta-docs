@@ -1,10 +1,10 @@
 ---
-title: "Jail and Leonida Penitentiary"
+title: "Închisoarea și Leonida Penitentiary"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/jail.html"
-description: "Lucia was jailed in Leonida Penitentiary, according to her official biography. A screenshot shows two women in orange jumpsuits in handcuffs in a jail, with…"
+description: "Lucia a fost închisă în Leonida Penitentiary, conform biografiei ei oficiale. O captură de ecran arată două femei în salopete portocalii, încătușate, într-o…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"
@@ -12,12 +12,12 @@ nav_url: "/ro/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Jail and Leonida Penitentiary
+# Închisoarea și Leonida Penitentiary
 
-Lucia was jailed in Leonida Penitentiary, according to her official biography. A screenshot shows two women in orange jumpsuits in handcuffs in a jail, with an officer standing nearby. The GTA Wiki (gta.wiki) places her in Hamlet Correctional Facility instead, run by the Leonida Department of Corrections, with Leonida State Prison in Gellhorn. The two sources differ and we have not reconciled them.
+Lucia a fost închisă în Leonida Penitentiary, conform biografiei ei oficiale. O captură de ecran arată două femei în salopete portocalii, încătușate, într-o închisoare, cu un ofițer lângă ele. GTA Wiki (gta.wiki) o plasează în schimb în Hamlet Correctional Facility, administrată de Leonida Department of Corrections, cu Leonida State Prison în Gellhorn. Cele două surse diferă și nu le-am împăcat.
 
 <dl class="dd-facts">
-<div><dt>Tipul sursei</dt><dd><span class="vval">biography and screenshot</span></dd></div>
+<div><dt>Tipul sursei</dt><dd><span class="vval">biografie și captură de ecran</span></dd></div>
 <div><dt>Încredere</dt><dd><span class="vval">Oficial (Rockstar)</span></dd></div>
 <div><dt>Loc</dt><dd><span class="vval">Leonida Penitentiary</span></dd></div>
 <div><dt>Personaje</dt><dd><span class="vval"><a href="../characters.html">Lucia</a></span></dd></div>
@@ -29,5 +29,3 @@ Lucia was jailed in Leonida Penitentiary, according to her official biography. A
 - <a href="https://gta.wiki/w/Leonida_Department_of_Corrections" target="_blank" rel="noopener">GTA Wiki: Leonida Department of Corrections</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

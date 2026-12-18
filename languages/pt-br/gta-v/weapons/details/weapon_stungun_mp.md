@@ -8,7 +8,7 @@ permalink: "/pt-br/gta-v/weapons/details/weapon_stungun_mp.html"
 description: "Componentes e pinturas segundo a documentação do FiveM."
 lang: "pt-br"
 generated: true
-nav_url: "/pt-br/gta-vi/weapons/pistols.html"
+nav_url: "/pt-br/gta-v/weapons/pistols.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

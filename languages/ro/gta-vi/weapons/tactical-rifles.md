@@ -16,10 +16,10 @@ generated: true
 
 | Armă | Unde se obține | Încredere |
 |---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Producător: Hawk &amp; Little</small> | Ammu-Nation <small>(discount in Gear Up)</small> | O singură sursă |
+| **Hawk &amp; Little Mediator**<br><small>Producător: Hawk &amp; Little</small> | Ammu-Nation <small>(reducere în Gear Up)</small> | O singură sursă |
 | **Wortham W-14**<br><small>Producător: Wortham</small> | Ammu-Nation | O singură sursă |
-| **Hillinger M306**<br><small>Producător: Hillinger</small> | Doar Ammu-Nation extins <small>or HUNT (after unlock)</small> | O singură sursă |
-| **Hillinger M306 TMR**<br><small>Producător: Hillinger</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(gold medals at the shooting range)</small> | O singură sursă |
+| **Hillinger M306**<br><small>Producător: Hillinger</small> | Doar Ammu-Nation extins <small>sau HUNT (după deblocare)</small> | O singură sursă |
+| **Hillinger M306 TMR**<br><small>Producător: Hillinger</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(medalii de aur la poligon)</small> | O singură sursă |
 
 ## Surse
 
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

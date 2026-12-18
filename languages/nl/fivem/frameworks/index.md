@@ -48,9 +48,7 @@ Een framework geeft de server spelers met personage, job, geld en items. Je kies
 
 | Naam | Wat het is | Licentie | Versie | Repository |
 |---|---|---|---|---|
-| ND Framework | Character framework; ox_inventory supports it (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Documentatie</a> |
-| vRP | Older modular framework; the last release dates from 2018. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Documentatie</a> |
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
+| ND Framework | Karakterframework; ox_inventory ondersteunt het (`inventory:framework "nd"`). | GPL-3.0 | v2.3.2 (2025-02-22) | <a href="https://github.com/ND-Framework/ND_Core" rel="noopener">GitHub</a> · <a href="https://ndcore.dev/" rel="noopener">Documentatie</a> |
+| vRP | Ouder modulair framework; de laatste release dateert van 2018. | MIT | 1.0 (2018-10-09) | <a href="https://github.com/vRP-framework/vRP" rel="noopener">GitHub</a> · <a href="https://vrp-framework.github.io/vRP/" rel="noopener">Documentatie</a> |
 
 <small>Versies: laatste release of manifestversie, gezien op 2026-12-13. Bronnen: [Cfx documentation](https://docs.fivem.net/docs/server-manual/frameworks/), GitHub.</small>

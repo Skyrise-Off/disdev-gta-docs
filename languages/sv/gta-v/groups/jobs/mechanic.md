@@ -1,21 +1,21 @@
 ---
-title: "Mechanic"
+title: "Mekaniker"
 parent: "Bilar och verkstäder"
 grand_parent: "Roleplay-yrken"
 nav_order: 17
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/mechanic.html"
-description: "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one."
+description: "Verkstäder som reparerar och anpassar fordon. QBCore har flera verkstadsjobb (mechanic, mechanic2, mechanic3, beeker, bennys) och Qbox ett."
 lang: "sv"
 generated: true
-nav_url: "/sv/gta-vi/groups/jobs.html"
+nav_url: "/sv/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Mechanic
+# Mekaniker
 
-Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one.
+Verkstäder som reparerar och anpassar fordon. QBCore har flera verkstadsjobb (mechanic, mechanic2, mechanic3, beeker, bennys) och Qbox ett.
 
 <dl class="dd-facts">
 <div><dt>Läge</dt><dd><span class="vval">Roleplay-idé</span></dd></div>
@@ -56,18 +56,16 @@ Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och
 
 ## Idéer för aktiviteter
 
-- Repairs and tuning
-- Painting and custom parts
-- Roadside repairs
+- Reparationer och tuning
+- Lackering och specialdelar
+- Vägassistans
 
 ## Relaterade sidor
 
-- <a href="ls-customs-mechanic.html">Los Santos Customs mechanic</a> (Berättelseläge)
+- <a href="ls-customs-mechanic.html">Mekaniker på Los Santos Customs</a> (Berättelseläge)
 
 ## Källor
 
-- game = jobs and activities shown by the game; frameworks = default jobs and gangs read in the public code (commit and date given); ideas = roleplay job ideas of DisDev, not facts of the game.
+- game = jobb och aktiviteter som spelet visar; frameworks = standardjobb och gäng som lästs i den publika koden (commit och datum anges); ideas = DisDevs roleplay-jobbidéer, inte fakta från spelet.
 
 Hämtad 2026-12-17.
-
-<small>Tekniska beskrivningar är på engelska.</small>

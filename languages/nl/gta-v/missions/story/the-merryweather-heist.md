@@ -21,7 +21,7 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Game</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Deel</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Deel</dt><dd><span class="vval">Los Santos, deel II</span></dd></div>
 <div><dt>Opdrachtgever</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Personages</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Locatie</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
@@ -37,17 +37,15 @@ Deze missie is een overval: [The Merryweather Heist](../../heists/the-merryweath
 
 ## Gouden-medaille-doelen
 
-- **Headshots**: 12 headshot kills.
-- **Accuracy**: Shooting accuracy: 80% or better.
-- **Ninja**: 12 stealth kills.
-- **No Alarms**: Reach the inside of the ship unseen.
-- **Container Hunter**: Container located in under 60 s.
-- **Salvager**: Container located in under 02:00.
-- **Time**: Under 14:30 in total.
-- **Show no Mercenary**: Every Merryweather pursuer killed.
-- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
+- **Headshots**: 12 kills met een headshot.
+- **Accuracy**: Schietnauwkeurigheid: 80% of beter.
+- **Ninja**: 12 stille eliminaties.
+- **No Alarms**: Kom ongezien in het schip.
+- **Container Hunter**: Container in minder dan 60 s gevonden.
+- **Salvager**: Container in minder dan 02:00 gevonden.
+- **Time**: In totaal onder 14:30.
+- **Show no Mercenary**: Elke achtervolger van Merryweather gedood.
+- **Weathering the Storm**: Achtervolgers van Merryweather in minder dan 04:00 kwijtgeraakt.
 
 
 <small>Bronnen: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

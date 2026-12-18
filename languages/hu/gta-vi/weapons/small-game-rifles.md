@@ -16,7 +16,7 @@ generated: true
 
 | Fegyver | Hol szerezhető be | Megbízhatóság |
 |---|---|---|
-| **Wortham W-22**<br><small>Gyártó: Wortham</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(hunting questline as Jason) or HUNT</small> | Egy forrás |
+| **Wortham W-22**<br><small>Gyártó: Wortham</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(vadászati küldetésszál Jasonnel) vagy HUNT</small> | Egy forrás |
 
 ## Források
 
@@ -24,5 +24,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Megtekintve: 2026-12-17.
-
-<small>A műszaki leírások angol nyelvűek.</small>

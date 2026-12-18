@@ -19,7 +19,7 @@ nav_url: "/ro/gta-v/brands/equipment.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Tossa-Inc-Lifts-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Hydraulic Lift Manufacturer</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Producător de elevatoare hidraulice</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Tossa Inc.](https://gta.fandom.com/wiki/Tossa_Inc.)). Consultat la 2026-12-13.</small>
-
-<small>Descrierile tehnice sunt în engleză.</small>

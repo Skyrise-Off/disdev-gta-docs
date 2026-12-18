@@ -35,9 +35,7 @@ nav_url: "/it/gta-v/missions/side-missions.html"
 
 ## Obiettivi della medaglia d’oro
 
-- **No Fly Zone**: Target's helicopter shot down.
+- **No Fly Zone**: Elicottero del bersaglio abbattuto.
 
 
 <small>Fonti: GTA Wiki ([The Construction Assassination](https://gta.fandom.com/wiki/The_Construction_Assassination)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
-
-<small>Le descrizioni tecniche sono in inglese.</small>

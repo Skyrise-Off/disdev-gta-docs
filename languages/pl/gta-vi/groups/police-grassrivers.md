@@ -1,10 +1,10 @@
 ---
-title: "Police chase in the Grassrivers"
+title: "Pościg policji w Grassrivers"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/police-grassrivers.html"
-description: "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the…"
+description: "Zrzut ekranu z Grassrivers pokazuje helikopter i dwa radiowozy ścigające pick-upa przez bagno z aligatorami, a w tle łódź powietrzną."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"
@@ -12,12 +12,12 @@ nav_url: "/pl/gta-vi/groups/factions.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Police chase in the Grassrivers
+# Pościg policji w Grassrivers
 
-A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the background.
+Zrzut ekranu z Grassrivers pokazuje helikopter i dwa radiowozy ścigające pick-upa przez bagno z aligatorami, a w tle łódź powietrzną.
 
 <dl class="dd-facts">
-<div><dt>Rodzaj źródła</dt><dd><span class="vval">screenshot</span></dd></div>
+<div><dt>Rodzaj źródła</dt><dd><span class="vval">zrzut ekranu</span></dd></div>
 <div><dt>Wiarygodność</dt><dd><span class="vval">Oficjalne (Rockstar)</span></dd></div>
 <div><dt>Miejsce</dt><dd><span class="vval">Grassrivers</span></dd></div>
 </dl>
@@ -27,5 +27,3 @@ A screenshot of the Grassrivers shows a helicopter and two police cars chasing a
 - <a href="https://www.rockstargames.com/VI/only-in-leonida/grassrivers" target="_blank" rel="noopener">Rockstar: Grassrivers</a>
 
 Sprawdzono 2026-12-17.
-
-<small>Opisy techniczne są po angielsku.</small>

@@ -39,7 +39,7 @@ permalink: "/da/gta-v/groups/jobs/roleplay.html"
 description: "Disse jobs er roleplay-idéer og ikke noget, spillet viser: kun navne og grader kommer fra frameworks’ offentlige kode."
 lang: "da"
 generated: true
-nav_url: "/da/gta-vi/groups/jobs.html"
+nav_url: "/da/gta-v/groups/jobs.html"
 ---
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>

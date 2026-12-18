@@ -16,7 +16,7 @@ generated: true
 
 | Armă | Unde se obține | Încredere |
 |---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Producător: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | O singură sursă |
+| **Fortune &amp; Son Moreland 850**<br><small>Producător: Fortune &amp; Son</small> | Ammu-Nation <small>(reducere în Gear Up)</small> | O singură sursă |
 | **Fortune &amp; Son Gorse 425**<br><small>Producător: Fortune &amp; Son</small> | Ammu-Nation | O singură sursă |
 | **Shrewsbury Drifter**<br><small>Producător: Shrewsbury</small> | Ammu-Nation | O singură sursă |
 | **Shrewsbury Hobo**<br><small>Producător: Shrewsbury</small> | Ammu-Nation | O singură sursă |
@@ -34,5 +34,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultat la 2026-12-17.
-
-<small>Descrierile tehnice sunt în engleză.</small>

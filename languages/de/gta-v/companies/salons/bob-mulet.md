@@ -19,7 +19,7 @@ nav_url: "/de/gta-v/companies/salons.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Bmlogo-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Art</dt><dd><span class="vval">Hair &amp; Beauty Salon</span></dd></div>
+<div><dt>Art</dt><dd><span class="vval">Friseur- und Beautysalon</span></dd></div>
 <div><dt>Spiele</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
@@ -36,9 +36,7 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 ## Produkte
 
-- Beauty products
+- Schönheitsprodukte
 
 
 <small>Quellen: GTA Wiki ([Bob Mulét](https://gta.fandom.com/wiki/Bob_Mul%C3%A9t)). Abgerufen am 2026-12-13.</small>
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -16,7 +16,7 @@ generated: true
 
 | Wapen | Waar te krijgen | Betrouwbaarheid |
 |---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Fabrikant: Fortune &amp; Son</small> | Ammu-Nation <small>(discount in Gear Up)</small> | Eén bron |
+| **Fortune &amp; Son Moreland 850**<br><small>Fabrikant: Fortune &amp; Son</small> | Ammu-Nation <small>(korting in Gear Up)</small> | Eén bron |
 | **Fortune &amp; Son Gorse 425**<br><small>Fabrikant: Fortune &amp; Son</small> | Ammu-Nation | Eén bron |
 | **Shrewsbury Drifter**<br><small>Fabrikant: Shrewsbury</small> | Ammu-Nation | Eén bron |
 | **Shrewsbury Hobo**<br><small>Fabrikant: Shrewsbury</small> | Ammu-Nation | Eén bron |
@@ -34,5 +34,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Geraadpleegd op 2026-12-17.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>

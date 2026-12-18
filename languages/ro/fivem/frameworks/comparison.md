@@ -30,9 +30,7 @@ Aceeași sarcină în fiecare framework. Numele exacte vin din documentația fie
 | Callback de server | <code>ESX.RegisterServerCallback('res:name', function(source, cb, ...) cb(true) end)</code> | <code>QBCore.Functions.CreateCallback('res:name', function(source, cb, ...) cb(true) end)</code> | <code>lib.callback.register('res:name', function(source, ...) return true end)</code> | <code>lib.callback.register('res:name', function(source, ...) return true end)</code> |
 | Apel din client | <code>ESX.TriggerServerCallback('res:name', function(result) end)</code> | <code>QBCore.Functions.TriggerCallback('res:name', function(result) end)</code> | <code>lib.callback.await('res:name', false, ...)</code> | <code>lib.callback.await('res:name', false, ...)</code> |
 | Datele jucătorului (client) | <code>ESX.GetPlayerData()</code> | <code>QBCore.Functions.GetPlayerData()</code> | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code> | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code> |
-| Conturi de bani | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
+| Conturi de bani | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (banii murdari sunt obiectul `markedbills`) | `cash`, `bank`, `crypto` (ca la QBCore); banii murdari sunt obiectul ox_inventory `black_money` din rețetă | Conturi bancare (OxAccount) deținute de un personaj sau de un grup; banii lichizi sunt obiectul `money` din ox_inventory |
 | Licență | GPL-3.0 | GPL-3.0 | GPL-3.0 | LGPL-3.0 |
-
-<small>Descrierile tehnice sunt în engleză.</small>
 
 <small>Versiuni: ultima lansare sau versiunea din manifest, văzută pe 2026-12-13.</small>

@@ -4,7 +4,7 @@ parent: "Základy FiveM"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/cs/fivem/basics/nui.html"
-description: "NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game."
+description: "NUI je HTML/JS rozhraní resourcu zobrazené jako celoobrazovková stránka nad hrou."
 lang: "cs"
 generated: true
 ---
@@ -13,15 +13,15 @@ generated: true
 
 # NUI
 
-NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game.
+NUI je HTML/JS rozhraní resourcu zobrazené jako celoobrazovková stránka nad hrou.
 
-1. Declare the page with `ui_page` and list every file it loads in `files`. Files are served from `https://cfx-nui-<resource>/`.
-2. Lua to page: `SendNUIMessage(table)`; the page receives it in a `message` event.
-3. Page to Lua: a POST to `https://<resource>/<name>`, handled by `RegisterNUICallback`. Always answer the callback, or the request hangs.
-4. Give the mouse and keyboard with `SetNuiFocus(true, true)`, and give them back when the page closes.
+1. Stránku deklaruj pomocí `ui_page` a v `files` uveď každý soubor, který načítá. Soubory se servírují z `https://cfx-nui-<resource>/`.
+2. Z Lua na stránku: `SendNUIMessage(table)`; stránka to přijme v události `message`.
+3. Ze stránky do Lua: POST na `https://<resource>/<name>`, zpracovaný pomocí `RegisterNUICallback`. Na callback vždy odpověz, jinak požadavek visí.
+4. Myš a klávesnici předáš pomocí `SetNuiFocus(true, true)` a po zavření stránky je vrať.
 
-- With `nui_callback_strict_mode 'true'` (default on Enhanced), only the resource's own page may call its callbacks.
-- Debug the page at `http://localhost:13172/` or with `nui_devTools` in F8.
+- S `nui_callback_strict_mode 'true'` (na Enhanced výchozí) mohou callbacky volat jen vlastní stránky resourcu.
+- Stránku ladíš na `http://localhost:13172/` nebo pomocí `nui_devTools` v F8.
 
 ## Příklad
 
@@ -52,7 +52,5 @@ function close() {
   });
 }
 ```
-
-<small>Technické popisy jsou v angličtině.</small>
 
 <small>Zdroje: [Cfx documentation](https://docs.fivem.net/docs/scripting-manual/nui-development/). Navštíveno 2026-12-13.</small>

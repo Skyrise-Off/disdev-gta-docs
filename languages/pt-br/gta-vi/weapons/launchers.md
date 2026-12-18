@@ -17,8 +17,8 @@ generated: true
 | Arma | Onde obter | Confiabilidade |
 |---|---|---|
 | **Hillinger Boomer**<br><small>Fabricante: Hillinger</small> | Só Ammu-Nation ampliada | Uma só fonte |
-| **Deever Tech GLR40**<br><small>Fabricante: Deever Tech</small> | Só Ammu-Nation ampliada <small>, or free at a motel garage in Tequesta</small> | Uma só fonte |
-| **Hauners H-AT**<br><small>Fabricante: Hauners</small> | Só Ammu-Nation ampliada <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | Uma só fonte |
+| **Deever Tech GLR40**<br><small>Fabricante: Deever Tech</small> | Só Ammu-Nation ampliada <small>, ou de graça na garagem de um motel em Tequesta</small> | Uma só fonte |
+| **Hauners H-AT**<br><small>Fabricante: Hauners</small> | Só Ammu-Nation ampliada <small>, ou uma cópia sem dono em um arsenal subterrâneo perto de um estande de tiro em Balsero</small> | Uma só fonte |
 
 ## Fontes
 
@@ -26,5 +26,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

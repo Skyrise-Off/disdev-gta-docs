@@ -16,9 +16,9 @@ generated: true
 
 | Waffe | Bezugsquelle | Zuverlässigkeit |
 |---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eine Quelle |
+| **Flash Grenade** | Ammu-Nation <small>(Sprengstoffvorrat, unbestätigt)</small> | Eine Quelle |
 | **Frag Grenade** | Ammu-Nation | Eine Quelle |
-| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | Eine Quelle |
+| **Molotov** | Ammu-Nation <small>(Sprengstoffvorrat, unbestätigt)</small> | Eine Quelle |
 | **Sticky Bomb** | Ammu-Nation | Eine Quelle |
 
 ## Quellen
@@ -27,5 +27,3 @@ generated: true
 - <a href="https://www.gameleap.com/articles/gta-6-weapons-guide-unique-variants-ammu-nation-best-picks" target="_blank" rel="noopener">GameLeap, GTA 6 weapons guide: unique variants, Ammu-Nation (published 21 Nov 2026)</a>
 
 Abgerufen am 2026-12-17.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>

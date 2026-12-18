@@ -4,7 +4,7 @@ parent: "Noțiuni de bază FiveM"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/ro/fivem/basics/onesync.html"
-description: "OneSync is the server-side sync of FiveM, built on GTA Online's code. The server knows every entity and decides who receives what."
+description: "OneSync este sincronizarea de pe partea serverului din FiveM, construită pe codul din GTA Online. Serverul cunoaște fiecare entitate și decide cine primește ce."
 lang: "ro"
 generated: true
 ---
@@ -13,20 +13,20 @@ generated: true
 
 # OneSync
 
-OneSync is the server-side sync of FiveM, built on GTA Online's code. The server knows every entity and decides who receives what.
+OneSync este sincronizarea de pe partea serverului din FiveM, construită pe codul din GTA Online. Serverul cunoaște fiecare entitate și decide cine primește ce.
 
-| `onesync` | Meaning |
+| `onesync` | Semnificație |
 |---|---|
-| `on` | Full state awareness (Infinity): up to 2048 players, entities culled outside a 424-unit focus zone. |
-| `legacy` | Compatibility mode, not recommended. |
-| `off` | Peer-to-peer; the server only relays. |
+| `on` | Cunoaștere completă a stării (Infinity): până la 2048 de jucători, entități eliminate în afara unei zone de focus de 424 de unități. |
+| `legacy` | Mod de compatibilitate, nerecomandat. |
+| `off` | Peer-to-peer; serverul doar retransmite. |
 
-- Free up to 48 slots; more needs a paid Cfx tier.
-- On FiveM for GTA V Enhanced, the big mode is the only one.
-- Create entities on the server with `CreateVehicleServerSetter(model, type, x, y, z, heading)`; `SetEntityOrphanMode(entity, 2)` keeps them alive. Client-created entities depend on a client and can fail.
-- `playerEnteredScope` and `playerLeftScope` are costly: prefer state bags.
+- Gratuit până la 48 de sloturi; mai multe cer un nivel Cfx plătit.
+- Pe FiveM pentru GTA V Enhanced, modul mare este singurul.
+- Creează entitățile pe server cu `CreateVehicleServerSetter(model, type, x, y, z, heading)`; `SetEntityOrphanMode(entity, 2)` le păstrează în viață. Entitățile create de client depind de un client și pot eșua.
+- `playerEnteredScope` și `playerLeftScope` sunt costisitoare: preferă state bags.
 
-**Routing buckets** split players and entities into separate worlds (sessions, character screen, game modes), not interiors. `sv_entityLockdown` or `SetRoutingBucketEntityLockdownMode` (`strict`, `relaxed`, `inactive`) controls whether clients may create entities.
+**Routing buckets** împart jucătorii și entitățile în lumi separate (sesiuni, ecranul de personaje, moduri de joc), nu interioare. `sv_entityLockdown` sau `SetRoutingBucketEntityLockdownMode` (`strict`, `relaxed`, `inactive`) controlează dacă clienții pot crea entități.
 
 | Native |
 |---|
@@ -35,7 +35,5 @@ OneSync is the server-side sync of FiveM, built on GTA Online's code. The server
 | <code>SetEntityRoutingBucket(entity, bucket)</code><button type="button" class="vcopy" data-copy="SetEntityRoutingBucket(entity, bucket)" data-done="Copiat" aria-label="Copiază SetEntityRoutingBucket(entity, bucket)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | <code>SetRoutingBucketEntityLockdownMode(bucket, 'strict')</code><button type="button" class="vcopy" data-copy="SetRoutingBucketEntityLockdownMode(bucket, 'strict')" data-done="Copiat" aria-label="Copiază SetRoutingBucketEntityLockdownMode(bucket, 'strict')" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
 | <code>SetRoutingBucketPopulationEnabled(bucket, false)</code><button type="button" class="vcopy" data-copy="SetRoutingBucketPopulationEnabled(bucket, false)" data-done="Copiat" aria-label="Copiază SetRoutingBucketPopulationEnabled(bucket, false)" title="Copiază"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button> |
-
-<small>Descrierile tehnice sunt în engleză.</small>
 
 <small>Surse: [Cfx documentation](https://docs.fivem.net/docs/scripting-reference/onesync/). Consultat la 2026-12-13.</small>

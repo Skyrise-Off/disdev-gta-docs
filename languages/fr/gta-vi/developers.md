@@ -3,7 +3,7 @@ title: "Pour les développeurs"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/fr/gta-vi/developers.html"
-description: "Where GTA VI stands for people who make scripts and servers, as of 17 December 2026. The short answer: the game is on consoles only, and nothing is…"
+description: "Où en est GTA VI pour celles et ceux qui créent des scripts et des serveurs, au 17 décembre 2026. En bref : le jeu n'existe que sur consoles, et rien n'est…"
 lang: "fr"
 generated: true
 ---
@@ -12,11 +12,11 @@ generated: true
 
 # Pour les développeurs
 
-Where GTA VI stands for people who make scripts and servers, as of 17 December 2026. The short answer: the game is on consoles only, and nothing is announced for PC or FiveM. We do not publish rumours about a PC date.
+Où en est GTA VI pour celles et ceux qui créent des scripts et des serveurs, au 17 décembre 2026. En bref : le jeu n'existe que sur consoles, et rien n'est annoncé pour PC ou FiveM. Nous ne publions pas de rumeurs sur une date PC.
 
-## Release and platforms
+## Sortie et plateformes
 
-Released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.
+Sorti le 19 novembre 2026 sur PlayStation 5 et Xbox Series X|S.
 
 **Fiabilité:** Officiel (Rockstar)
 
@@ -24,18 +24,18 @@ Released on 19 November 2026 on PlayStation 5 and Xbox Series X|S.
 - <a href="https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026" target="_blank" rel="noopener">Rockstar Newswire: 'Grand Theft Auto VI is Now Set to Launch November 19, 2026'</a>
 - <a href="https://finviz.com/news/425095/rockstar-games-announces-grand-theft-auto-vi-now-available" target="_blank" rel="noopener">Business Wire release 'Rockstar Games Announces Grand Theft Auto VI Now Available' (19 Nov 2026), syndicated on Finviz: platforms PS5 and Xbox Series X|S; PC, online mode and GTA+ not mentioned</a>
 
-## PC version
+## Version PC
 
-Not announced by Rockstar: no version, date, storefront or system requirements, as of 17 December 2026.
+Non annoncée par Rockstar : ni version, ni date, ni boutique, ni configuration requise, au 17 décembre 2026.
 
 **Fiabilité:** Officiel (Rockstar)
 
 - <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">Rockstar Games, official GTA VI page: purchase area lists PlayStation 5 and Xbox Series X|S; PC not mentioned</a>
 - <a href="https://finviz.com/news/425095/rockstar-games-announces-grand-theft-auto-vi-now-available" target="_blank" rel="noopener">Business Wire release 'Rockstar Games Announces Grand Theft Auto VI Now Available' (19 Nov 2026), syndicated on Finviz: platforms PS5 and Xbox Series X|S; PC, online mode and GTA+ not mentioned</a>
 
-## FiveM for GTA VI
+## FiveM pour GTA VI
 
-Nothing announced by Rockstar or Cfx.re. FiveM and RedM remain platforms for GTA V and Red Dead Redemption 2, and with no PC version there is nothing to run FiveM on.
+Rien d'annoncé par Rockstar ni par Cfx.re. FiveM et RedM restent des plateformes pour GTA V et Red Dead Redemption 2, et sans version PC, FiveM n'a rien sur quoi tourner.
 
 **Fiabilité:** Confirmé par plusieurs sources
 
@@ -45,32 +45,32 @@ Nothing announced by Rockstar or Cfx.re. FiveM and RedM remain platforms for GTA
 
 ## Cfx Marketplace
 
-Launched in January 2026 by Rockstar as the official store for FiveM and RedM mods. It covers GTA V and Red Dead Redemption 2.
+Lancée en janvier 2026 par Rockstar comme boutique officielle des mods FiveM et RedM. Elle couvre GTA V et Red Dead Redemption 2.
 
 **Fiabilité:** Une seule source
 
 - <a href="https://wccftech.com/rockstar-launches-cfx-marketplace-official-modding-store-fivem-redm/amp/" target="_blank" rel="noopener">Wccftech, 15 Jan 2026: Cfx Marketplace, Rockstar's official store for FiveM and RedM mods</a>
 
-## Rockstar mod guidelines
+## Règles de Rockstar pour les mods
 
-Published on 10 September 2026 for GTA VI, GTA V and Red Dead Redemption 2. They forbid mixing maps, characters or assets from one Rockstar game into another, and allow monetisation only through approved channels.
+Publiées le 10 septembre 2026 pour GTA VI, GTA V et Red Dead Redemption 2. Elles interdisent de mélanger cartes, personnages ou ressources d'un jeu Rockstar dans un autre, et n'autorisent la monétisation que par les canaux approuvés.
 
 **Fiabilité:** Officiel (Rockstar)
 
 - <a href="https://www.rockstargames.com/community-resources/mod-guidelines" target="_blank" rel="noopener">Rockstar Games, Mod Guidelines (official page; text not readable by our tool, content taken from the press report below)</a>
 - <a href="https://www.gamedeveloper.com/production/-do-not-rockstar-outlines-modding-rules-before-gta-vi-touches-down" target="_blank" rel="noopener">Game Developer, 22 Sep 2026: Rockstar outlines modding rules (shared 10 Sep 2026); covers GTA VI, GTA V and RDR2</a>
 
-## Assets from other games
+## Ressources d'autres jeux
 
-Servers may not import maps or assets from other games, even Rockstar ones. Press reports a two-week suspension for confirmed offenders and termination for repeats. The original Cfx.re post was not found.
+Les serveurs ne peuvent pas importer de cartes ou de ressources d'autres jeux, même de Rockstar. La presse fait état d'une suspension de deux semaines pour les contrevenants confirmés et d'une résiliation en cas de récidive. Le message d'origine de Cfx.re n'a pas été retrouvé.
 
 **Fiabilité:** Confirmé par plusieurs sources
 
 - <a href="https://www.tweaktown.com/news/113666/gta-6s-leaked-map-has-reportedly-been-ported-into-fivem-letting-gamers-play-an-early-leonida/index.html" target="_blank" rel="noopener">TweakTown and Talkesport (search summaries): Cfx.re reminder that servers may not import maps or assets from other games, two-week suspension then termination; original Cfx.re post not found</a>
 
-## Scripting data
+## Données de script
 
-Nothing official is published: no natives, model names, spawn names or script API. Names on this site are display names seen in the game, not spawn names.
+Rien d'officiel n'est publié : ni natives, ni noms de modèles, ni noms d'apparition, ni API de script. Les noms de ce site sont des noms d'affichage vus dans le jeu, pas des noms d'apparition.
 
 **Fiabilité:** Officiel (Rockstar)
 
@@ -78,5 +78,3 @@ Nothing official is published: no natives, model names, spawn names or script AP
 - <a href="https://www.rockstargames.com/community-resources/mod-guidelines" target="_blank" rel="noopener">Rockstar Games, Mod Guidelines (official page; text not readable by our tool, content taken from the press report below)</a>
 
 Consulté le 2026-12-17.
-
-<small>Les descriptions techniques sont en anglais.</small>

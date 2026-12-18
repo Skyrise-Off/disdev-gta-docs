@@ -1,10 +1,10 @@
 ---
-title: "Fences (selling stolen goods and cars)"
+title: "Receptadores (venda de produtos e carros roubados)"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/groups/fencing.html"
-description: "Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery, marked bills), Moses Watkins (Watkins Auto Parts: cars without trackers),…"
+description: "Personagens que compram produtos ou carros roubados: Yasmani Cabrera (Tropik Haze: joias, notas marcadas), Moses Watkins (Watkins Auto Parts: carros sem…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"
@@ -12,12 +12,12 @@ nav_url: "/pt-br/gta-vi/groups/jobs.html"
 
 <div class="inline-tools">{% include theme-toggle.html %}{% include lang-menu.html inline=true %}</div>
 
-# Fences (selling stolen goods and cars)
+# Receptadores (venda de produtos e carros roubados)
 
-Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery, marked bills), Moses Watkins (Watkins Auto Parts: cars without trackers), Randy Kozlov (Leonida Auto World: cars), Tyrone Russo and Dunk Porter. Seen in: Boobie Time, Moses, Car Service, Randy's Wish List.
+Personagens que compram produtos ou carros roubados: Yasmani Cabrera (Tropik Haze: joias, notas marcadas), Moses Watkins (Watkins Auto Parts: carros sem rastreador), Randy Kozlov (Leonida Auto World: carros), Tyrone Russo e Dunk Porter. Visto em: Boobie Time, Moses, Car Service, Randy's Wish List.
 
 <dl class="dd-facts">
-<div><dt>Tipo de fonte</dt><dd><span class="vval">Job crime</span></dd></div>
+<div><dt>Tipo de fonte</dt><dd><span class="vval">Trabalho criminoso</span></dd></div>
 <div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div>
 <div><dt>Local</dt><dd><span class="vval">Little Cuba, Port Gellhorn, Balsero</span></dd></div>
 <div><dt>Personagens</dt><dd><span class="vval"><a href="../characters.html">Yasmani Cabrera, Moses Watkins, Randy Kozlov, Tyrone Russo, Dunk Porter</a></span></dd></div>
@@ -30,5 +30,3 @@ Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery
 - <a href="https://gta.wiki/w/Leonida_Auto_World" target="_blank" rel="noopener">GTA Wiki: Leonida Auto World</a>
 
 Consultado em 2026-12-17.
-
-<small>As descrições técnicas estão em inglês.</small>

@@ -19,7 +19,7 @@ nav_url: "/hu/gta-v/brands/software.html"
 <small>Logó: [GTA Wiki](https://gta.fandom.com/wiki/File:AntEater-GTAV.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Típus</dt><dd><span class="vval">Antivirus software</span></dd></div>
+<div><dt>Típus</dt><dd><span class="vval">Víruskereső szoftver</span></dd></div>
 <div><dt>Játékok</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
@@ -37,5 +37,3 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([AntEater](https://gta.fandom.com/wiki/AntEater)). Megtekintve: 2026-12-13.</small>
-
-<small>A műszaki leírások angol nyelvűek.</small>

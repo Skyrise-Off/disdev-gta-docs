@@ -21,7 +21,7 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 <dl class="dd-facts">
 <div><dt>Hra</dt><dd><span class="vval">GTA V</span></dd></div>
-<div><dt>Část</dt><dd><span class="vval">Los Santos, Part II</span></dd></div>
+<div><dt>Část</dt><dd><span class="vval">Los Santos, část II</span></dd></div>
 <div><dt>Zadavatel</dt><dd><span class="vval">Heists</span></dd></div>
 <div><dt>Postavy</dt><dd><span class="vval">Trevor Philips, Michael De Santa, Franklin Clinton</span></dd></div>
 <div><dt>Místo</dt><dd><span class="vval">Floyd's Apartment, SS Bulker, Pier 400, Sandy Shores Airfield</span></dd></div>
@@ -37,17 +37,15 @@ Tato mise je loupež: [The Merryweather Heist](../../heists/the-merryweather-hei
 
 ## Cíle zlaté medaile
 
-- **Headshots**: 12 headshot kills.
-- **Accuracy**: Shooting accuracy: 80% or better.
-- **Ninja**: 12 stealth kills.
-- **No Alarms**: Reach the inside of the ship unseen.
-- **Container Hunter**: Container located in under 60 s.
-- **Salvager**: Container located in under 02:00.
-- **Time**: Under 14:30 in total.
-- **Show no Mercenary**: Every Merryweather pursuer killed.
-- **Weathering the Storm**: Merryweather pursuers lost in under 04:00.
+- **Headshots**: 12 zabití střelou do hlavy.
+- **Accuracy**: Přesnost střelby: 80 % nebo lepší.
+- **Ninja**: 12 tichých zabití.
+- **No Alarms**: Dostaň se do lodi bez povšimnutí.
+- **Container Hunter**: Kontejner nalezen za méně než 60 s.
+- **Salvager**: Kontejner nalezen za méně než 02:00.
+- **Time**: Celkem pod 14:30.
+- **Show no Mercenary**: Každý pronásledovatel z Merryweather zabit.
+- **Weathering the Storm**: Pronásledovatelé z Merryweather setřeseni za méně než 04:00.
 
 
 <small>Zdroje: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
-
-<small>Technické popisy jsou v angličtině.</small>

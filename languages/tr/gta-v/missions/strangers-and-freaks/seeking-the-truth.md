@@ -25,7 +25,7 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 <div><dt>Görevi veren</dt><dd><span class="vval">Epsilon Program</span></dd></div>
 <div><dt>Karakterler</dt><dd><span class="vval">Michael De Santa</span></dd></div>
 <div><dt>Yer</dt><dd><span class="vval">Raton Canyon</span></dd></div>
-<div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Epsilon website test passed</span></dd></div>
+<div><dt>Açan görev</dt><dd><span class="vval"><a href="../story/complications.html">Complications</a>, Epsilon web sitesi testi geçildi</span></dd></div>
 <div><dt>Açtıkları</dt><dd><span class="vval"><a href="../strangers-and-freaks/accepting-the-truth.html">Accepting the Truth</a></span></dd></div>
 <div><dt>Ödül</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Başarım</dt><dd><span class="vval">—</span></dd></div>
@@ -39,5 +39,3 @@ Wiki altın madalya hedefi listelemiyor.
 
 
 <small>Kaynaklar: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Erişim tarihi: 2026-12-13.</small>
-
-<small>Teknik açıklamalar İngilizcedir.</small>
