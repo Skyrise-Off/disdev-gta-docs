@@ -17,7 +17,7 @@ Jak wygląda sytuacja GTA VI dla osób tworzących skrypty i serwery, stan na 17
 
 ## Premiera i platformy
 
-Wydana 19 listopada 2026 na PlayStation 5 i Xbox Series X|S.
+Wydana 19 listopada 2026 na PlayStation 5 i Xbox Series X&#124;S.
 
 **Wiarygodność:** Oficjalne (Rockstar)
 

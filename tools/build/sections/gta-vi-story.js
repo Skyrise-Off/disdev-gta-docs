@@ -173,7 +173,7 @@ module.exports.buildViDev = function buildViDev(lang, s, TITLE) {
   const D = scope(lang);
   const ext = (url, label) => `<a href="${url}" target="_blank" rel="noopener">${esc(label)}</a>`;
   const intro = D('gta-vi-dev.intro', DEV.intro);
-  const items = DEV.items.map(i => ({ ...i, name: D(`gta-vi-dev.${i.id}.name`, i.name, 'heading of a fact for developers'), text: D(`gta-vi-dev.${i.id}.text`, i.text) }));
+  const items = DEV.items.map(i => ({ ...i, name: D(`gta-vi-dev.${i.id}.name`, i.name, 'heading of a fact for developers'), text: D(`gta-vi-dev.${i.id}.text`, i.text).replace(/\|/g, '&#124;') })); // a pipe alone on a line would start a Markdown table (Xbox Series X|S)
   page(lang, 'gta-vi/developers.md', { title: Y.dev, parent: TITLE, nav_order: 7 }, `
 # ${Y.dev}
 

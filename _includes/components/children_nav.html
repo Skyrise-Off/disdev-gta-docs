@@ -72,6 +72,15 @@
 
 {%- endunless -%}
 
+{%- comment -%} GTA V and GTA VI have pages with the same titles (Pistols, Weapons...): a page only lists children of its own game. {%- endcomment -%}
+{%- assign page_is_vi = false -%}{%- if page.url contains '/gta-vi/' -%}{%- assign page_is_vi = true -%}{%- endif -%}
+{%- assign nav_same_game = "" | split: "" -%}
+{%- for nav_child in nav_children -%}
+  {%- assign child_is_vi = false -%}{%- if nav_child.url contains '/gta-vi/' -%}{%- assign child_is_vi = true -%}{%- endif -%}
+  {%- if child_is_vi == page_is_vi -%}{%- assign nav_same_game = nav_same_game | push: nav_child -%}{%- endif -%}
+{%- endfor -%}
+{%- assign nav_children = nav_same_game -%}
+
 {%- if nav_children.size >= 1 -%}
 
   {%- if page.child_nav_order == 'desc' or page.child_nav_order == 'reversed' -%}

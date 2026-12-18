@@ -17,7 +17,7 @@ Jak si GTA VI stojí z pohledu tvůrců skriptů a serverů k 17. prosinci 2026.
 
 ## Vydání a platformy
 
-Vydáno 19. listopadu 2026 na PlayStation 5 a Xbox Series X|S.
+Vydáno 19. listopadu 2026 na PlayStation 5 a Xbox Series X&#124;S.
 
 **Spolehlivost:** Oficiální (Rockstar)
 

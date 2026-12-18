@@ -17,7 +17,7 @@ Waar GTA VI staat voor mensen die scripts en servers maken, per 17 december 2026
 
 ## Release en platforms
 
-Uitgebracht op 19 november 2026 voor PlayStation 5 en Xbox Series X|S.
+Uitgebracht op 19 november 2026 voor PlayStation 5 en Xbox Series X&#124;S.
 
 **Betrouwbaarheid:** Officieel (Rockstar)
 

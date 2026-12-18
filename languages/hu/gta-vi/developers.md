@@ -17,7 +17,7 @@ A GTA VI helyzete a scriptet és szervert készítők számára, 2026. december 
 
 ## Megjelenés és platformok
 
-2026. november 19-én jelent meg PlayStation 5-ön és Xbox Series X|S-en.
+2026. november 19-én jelent meg PlayStation 5-ön és Xbox Series X&#124;S-en.
 
 **Megbízhatóság:** Hivatalos (Rockstar)
 

@@ -17,7 +17,7 @@ GTA VI'nın script ve server geliştiricileri açısından 17 Aralık 2026 itiba
 
 ## Çıkış ve platformlar
 
-19 Kasım 2026'da PlayStation 5 ve Xbox Series X|S için çıktı.
+19 Kasım 2026'da PlayStation 5 ve Xbox Series X&#124;S için çıktı.
 
 **Güvenilirlik:** Resmî (Rockstar)
 

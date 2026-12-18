@@ -17,7 +17,7 @@
 {%- endcapture -%}
 
 {%- capture nav_list_link -%}
-<a href="{{ page.url | relative_url }}" class="nav-list-link">
+<a href="{{ page.nav_url | default: page.url | relative_url }}" class="nav-list-link">
 {%- endcapture -%}
 
 {%- capture nav_list_simple -%}
@@ -80,6 +80,12 @@
 
 {%- endunless -%}
 {%- endfor -%}
+
+{%- comment -%} Page left out of the menu (nav_url): the crumbs stop at its nearest listed ancestor, which is added here (GTA V and GTA VI share titles, so the ancestor is found by address). {%- endcomment -%}
+{%- if page.nav_url -%}
+  {%- assign nav_listed = site.html_pages | where: "url", page.nav_url | first -%}
+  {%- if nav_listed -%}{%- capture nav_listed_link -%}<a href="{{ page.nav_url | relative_url }}">{{ nav_listed.title }}</a>{%- endcapture -%}{%- assign nav_breadcrumbs = nav_breadcrumbs | push: nav_listed_link -%}{%- endif -%}
+{%- endif -%}
 
 <nav aria-label="{{ site.data.i18n[page.lang].breadcrumb }}" class="breadcrumb-nav">
   <ol class="breadcrumb-nav-list">

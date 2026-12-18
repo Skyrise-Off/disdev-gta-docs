@@ -17,7 +17,7 @@ A situação do GTA VI para quem cria scripts e servidores, em 17 de dezembro de
 
 ## Lançamento e plataformas
 
-Lançado em 19 de novembro de 2026 para PlayStation 5 e Xbox Series X|S.
+Lançado em 19 de novembro de 2026 para PlayStation 5 e Xbox Series X&#124;S.
 
 **Confiabilidade:** Oficial (Rockstar)
 
