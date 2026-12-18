@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 81
 nav_exclude: true
 permalink: "/hu/gta-v/missions/side/abandonment-issues.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ A wiki nem sorol fel aranyérem-célt.
 
 
 <small>Források: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

@@ -4,6 +4,7 @@ parent: "Restauration rapide"
 grand_parent: "Entreprises"
 nav_exclude: true
 permalink: "/fr/gta-v/companies/fast-food/burger-shot.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/companies/fast-food.html"
@@ -23,7 +24,7 @@ nav_url: "/fr/gta-v/companies/fast-food.html"
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Code boursier</dt><dd><span class="vval"><code>LCN: BGR</code></span></dd></div>
-<div><dt>Statut</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Statut</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fichier du logo</dt><dd><span class="vval"><code>BurgerShot-HDLogo.svg</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Burger Shot (HD Universe)](https://gta.fandom.com/wiki/Burger_Shot_%28HD_Universe%29)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

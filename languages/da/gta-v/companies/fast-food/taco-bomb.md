@@ -4,6 +4,7 @@ parent: "Fastfood"
 grand_parent: "Virksomheder"
 nav_exclude: true
 permalink: "/da/gta-v/companies/fast-food/taco-bomb.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/companies/fast-food.html"
@@ -23,7 +24,7 @@ nav_url: "/da/gta-v/companies/fast-food.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">1970</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval"><code>LCN: TBO</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>TacoBomb-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Taco Bomb](https://gta.fandom.com/wiki/Taco_Bomb)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

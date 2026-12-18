@@ -6,6 +6,7 @@ nav_order: 7
 nav_exclude: true
 icon: "car"
 permalink: "/sv/gta-vi/vehicles/catalogue/supercars.html"
+description: "9 fordon, varav 1 nya i GTA VI. Fordonskatalog · Fordonsklasser · Fordonsmärken"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/vehicles/catalogue/"

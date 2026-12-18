@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 5
 nav_exclude: true
 permalink: "/ro/gta-v/missions/story/father-son.html"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
@@ -45,3 +46,5 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 - Franklin able to hang out with Michael and Jimmy
 
 <small>Surse: GTA Wiki ([Father/Son](https://gta.fandom.com/wiki/Father/Son)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

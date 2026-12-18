@@ -6,6 +6,7 @@ nav_order: 5
 nav_exclude: true
 icon: "car"
 permalink: "/hu/gta-vi/vehicles/catalogue/sedans.html"
+description: "29 jármű, ebből 15 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

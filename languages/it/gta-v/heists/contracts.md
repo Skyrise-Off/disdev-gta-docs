@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 17
 nav_exclude: true
 permalink: "/it/gta-v/heists/contracts.html"
+description: "Contratti di rapina presi dalla bacheca dei lavori di un Auto Shop. Ogni contratto ha due missioni di pianificazione in Freemode e un finale da guidare con…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641" alt="Contracts (Auto Shop Robbery Contracts)" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
 
 Contratti di rapina presi dalla bacheca dei lavori di un Auto Shop. Ogni contratto ha due missioni di pianificazione in Freemode e un finale da guidare con un'auto di classe Tuner; in totale sono otto, e il Union Depository Contract, aggiunto in seguito, è quello che paga di più.
 

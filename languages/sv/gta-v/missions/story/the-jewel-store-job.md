@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 15
 nav_exclude: true
 permalink: "/sv/gta-v/missions/story/the-jewel-store-job.html"
+description: "Det här uppdraget är en kupp: The Jewel Store Job."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Det här uppdraget är en kupp: [The Jewel Store Job](../../heists/the-jewel-sto
 - Ammu-Nation: Special Carbine
 
 <small>Källor: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

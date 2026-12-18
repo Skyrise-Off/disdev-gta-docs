@@ -4,6 +4,7 @@ parent: "Tutoriais"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/pt-br/fivem/tutorials/database.html"
+description: "Most frameworks and scripts store players, money and items in a MySQL-compatible database, reached through the oxmysql resource. MariaDB is the usual choice."
 lang: "pt-br"
 generated: true
 ---

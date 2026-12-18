@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/pl/gta-v/groups/gangs.html"
 icon: "users"
+description: "Gangi i organizacje przestępcze z GTA V i GTA Online. Każda karta podaje modele pedów, pojazdy i obszary grupy, jej wrogów i sojuszników oraz grupę relacji,…"
 lang: "pl"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Gangi
 
 Gangi i organizacje przestępcze z GTA V i GTA Online. Każda karta podaje modele pedów, pojazdy i obszary grupy, jej wrogów i sojuszników oraz grupę relacji, którą gra nadaje jej pedom.
-
-<small>Opisy techniczne są po angielsku.</small>
 
 {% include cards.html items=page.cards %}

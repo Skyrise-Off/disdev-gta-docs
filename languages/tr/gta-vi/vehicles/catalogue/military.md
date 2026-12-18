@@ -6,6 +6,7 @@ nav_order: 16
 nav_exclude: true
 icon: "tank"
 permalink: "/tr/gta-vi/vehicles/catalogue/military.html"
+description: "8 araç, bunların 1 tanesi GTA VI'da yeni. Araç kataloğu · Araç sınıfları · Araç markaları"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/vehicles/catalogue/"

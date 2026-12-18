@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 6
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-big-score.html"
+description: "Storyns sista kupp riktar sig mot guldreserverna i Union Depository. Teamet kapar antingen pansarbilar och kör ut guldet förklädda innan de byter till…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047" alt="The Big Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
 
 Storyns sista kupp riktar sig mot guldreserverna i Union Depository. Teamet kapar antingen pansarbilar och kör ut guldet förklädda innan de byter till trimmade Gauntlets (Subtle), eller borrar sig in i valvet och lyfter ut guldet med helikopter till ett tåg i rörelse (Obvious).
 

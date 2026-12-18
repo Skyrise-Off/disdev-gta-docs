@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 11
 nav_exclude: true
 permalink: "/es/gta-v/heists/the-pacific-standard-job.html"
+description: "El último de los golpes originales enfrenta a cuatro jugadores con la sucursal principal del Pacific Standard. Dos jugadores controlan a la gente mientras…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/es/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagen: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 El último de los golpes originales enfrenta a cuatro jugadores con la sucursal principal del Pacific Standard. Dos jugadores controlan a la gente mientras los demás atraviesan las rejas de seguridad con cargas térmicas y hackean la cámara; después, el equipo huye en motos Lectro, salta desde un puente sobre un cañón y baja en paracaídas hasta un barco.
 

@@ -4,6 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/bobcat-security.html"
+description: "Security-camera brand logo seen across the state; no vehicles or role documented."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

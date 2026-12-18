@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 1
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-jewel-store-job.html"
+description: "Michael heeft geld nodig om zijn schuld bij Martin Madrazo af te lossen, dus overvalt hij met Franklin juwelier Vangelico, geholpen door Lester en drie…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/49/TheJewelStoreJob-GTAV-Montage.jpg/revision/latest?cb=20140405121255" alt="The Jewel Store Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
 
 Michael heeft geld nodig om zijn schuld bij Martin Madrazo af te lossen, dus overvalt hij met Franklin juwelier Vangelico, geholpen door Lester en drie ingehuurde specialisten. De crew vult de winkel met gas via een ventilatierooster op het dak (Smart) of bestormt hem openlijk (Loud), en vlucht daarna op motoren door de afwateringskanalen naar een wachtende vrachtwagen.
 

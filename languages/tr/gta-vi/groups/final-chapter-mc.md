@@ -4,6 +4,7 @@ parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/final-chapter-mc.html"
+description: "Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

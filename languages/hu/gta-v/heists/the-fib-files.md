@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 20
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-fib-files.html"
+description: "Négy titkos művelet, amelyeket a Garment Factory megvásárlása után a Darnell Inc. alkalmazásból lehet indítani. Minden aktához három előkészítő küldetés…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTA%2B-December-2024-GTAOee-TheFIBFiles.jpg/revision/latest?cb=20241210171319" alt="The FIB Files" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
 
 Négy titkos művelet, amelyeket a Garment Factory megvásárlása után a Darnell Inc. alkalmazásból lehet indítani. Minden aktához három előkészítő küldetés kell a tényleges művelet előtt, és hetente egy aktát Priority File-ként jelölnek meg, amely dupla jutalmat fizet.
 

@@ -4,6 +4,7 @@ parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/cash-city.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

@@ -6,6 +6,7 @@ nav_order: 10
 nav_exclude: true
 icon: "motorbike"
 permalink: "/sv/gta-vi/vehicles/catalogue/motorcycles-and-bicycles.html"
+description: "29 fordon, varav 12 nya i GTA VI. Fordonskatalog · Fordonsklasser · Fordonsmärken"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/vehicles/catalogue/"

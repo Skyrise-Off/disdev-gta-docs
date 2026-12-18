@@ -4,6 +4,7 @@ parent: "Framework’ler"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/tr/fivem/frameworks/qbcore.html"
+description: "A roleplay framework built around qb-core and a set of qb-* resources (inventory, garages, banking, phone…). Players are characters identified by a…"
 lang: "tr"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/fencing.html"
+description: "Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery, marked bills), Moses Watkins (Watkins Auto Parts: cars without trackers),…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

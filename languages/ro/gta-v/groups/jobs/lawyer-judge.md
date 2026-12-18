@@ -5,6 +5,7 @@ grand_parent: "Meserii roleplay"
 nav_order: 29
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/lawyer-judge.html"
+description: "The legal side of a server: lawyers defend players, judges run hearings."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

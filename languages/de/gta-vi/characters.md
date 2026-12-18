@@ -4,6 +4,7 @@ parent: "GTA VI"
 nav_order: 3
 permalink: "/de/gta-vi/characters.html"
 icon: "users"
+description: "The people Rockstar presents on its official character pages. The summaries are in our own words. Last check: 14 December 2026."
 lang: "de"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Hushållsprodukter"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/household/sudz.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/brands/household.html"
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Sudz](https://gta.fandom.com/wiki/Sudz)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

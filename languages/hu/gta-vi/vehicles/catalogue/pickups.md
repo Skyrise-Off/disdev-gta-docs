@@ -6,6 +6,7 @@ nav_order: 4
 nav_exclude: true
 icon: "car-4wd"
 permalink: "/hu/gta-vi/vehicles/catalogue/pickups.html"
+description: "17 jármű, ebből 6 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

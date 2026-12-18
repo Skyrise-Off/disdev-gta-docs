@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 5
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-bureau-raid.html"
+description: "Michael és Franklin betör az FIB épületébe, hogy adatokat szerezzen a szerverekről Steve Hainesről. Vagy tüzet okoznak, és tűzoltónak álcázva lépnek be…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/TheBureauRaid-GTAV-Thumbnail.jpg/revision/latest?cb=20140715185250" alt="The Bureau Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
 
 Michael és Franklin betör az FIB épületébe, hogy adatokat szerezzen a szerverekről Steve Hainesről. Vagy tüzet okoznak, és tűzoltónak álcázva lépnek be (Covert), vagy egy helikopterből ereszkednek le kötélen a tetőre (Roof), majd harcolva jutnak le és ki az égő toronyból.
 

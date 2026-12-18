@@ -6,6 +6,7 @@ nav_order: 14
 nav_exclude: true
 icon: "tool"
 permalink: "/ro/gta-vi/vehicles/catalogue/utility.html"
+description: "9 vehicule, dintre care 2 noi în GTA VI. Catalogul vehiculelor · Clase de vehicule · Mărci de vehicule"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/vehicles/catalogue/"

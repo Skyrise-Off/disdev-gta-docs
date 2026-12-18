@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 6
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-big-score.html"
+description: "Ostatni napad fabuły celuje w rezerwy złota Union Depository. Ekipa porywa opancerzone furgonetki i wywozi złoto w przebraniu, po czym przesiada się do…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047" alt="The Big Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
 
 Ostatni napad fabuły celuje w rezerwy złota Union Depository. Ekipa porywa opancerzone furgonetki i wywozi złoto w przebraniu, po czym przesiada się do tuningowanych Gauntletów (Subtle), albo przewierca się do skarbca i przenosi złoto helikopterem na jadący pociąg (Obvious).
 

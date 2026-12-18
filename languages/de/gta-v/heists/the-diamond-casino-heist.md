@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 15
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng heuert den Spieler und Lester an, den Tresor von The Diamond Casino & Resort auszurauben, geplant von einer Spielhalle aus, die als Tarnung…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng heuert den Spieler und Lester an, den Tresor von The Diamond Casino & Resort auszurauben, geplant von einer Spielhalle aus, die als Tarnung dient. Nach dem Auskundschaften des Casinos und seines Tresors wählt der Anführer eine von drei Vorgehensweisen, erledigt Freemode-Vorbereitungen und heuert einen NPC-Schützen, -Fahrer und -Hacker an, die jeweils einen Anteil erhalten.
 

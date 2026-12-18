@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 3
 permalink: "/hu/gta-vi/vehicles/classes.html"
 icon: "list-details"
+description: "A GTA wiki osztályai, amelyek a játék járműadatbázisát követik. Minden osztály a saját oldalát nyitja."
 lang: "hu"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Marchi di elettronica"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/electronics/fruit.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/electronics.html"
@@ -23,7 +24,7 @@ nav_url: "/it/gta-v/brands/electronics.html"
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">1975</span></dd></div>
 <div><dt>Simbolo di borsa</dt><dd><span class="vval"><code>BAWSAQ: FRT</code></span></dd></div>
-<div><dt>Stato</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>File del logo</dt><dd><span class="vval"><code>Fruit-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Fruit (HD Universe)](https://gta.fandom.com/wiki/Fruit_%28HD_Universe%29)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

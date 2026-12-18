@@ -1,7 +1,20 @@
 {%- assign i18n = site.data.i18n[page.lang] -%}
+{%- comment -%}
+  The same page in every language (hreflang), for search engines: the first language is at the root, the others under /<code>/.
+  Only generated pages: every one of them exists in every language (tools/check-i18n.js checks it).
+{%- endcomment -%}
+{%- if page.generated -%}
+{%- assign dd_first = site.languages.first.code -%}
+{%- assign dd_path = page.url -%}
+{%- if page.lang and page.lang != dd_first -%}{%- assign dd_prefix = '/' | append: page.lang -%}{%- assign dd_path = page.url | remove_first: dd_prefix -%}{%- endif -%}
+{%- for dd_l in site.languages -%}
+{%- if dd_l.code == dd_first -%}{%- assign dd_u = dd_path -%}{%- else -%}{%- assign dd_u = '/' | append: dd_l.code | append: dd_path -%}{%- endif %}
+<link rel="alternate" hreflang="{{ dd_l.code }}" href="{{ dd_u | absolute_url }}">
+{%- endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ dd_path | absolute_url }}">
+{%- endif %}
 <script>
-  /* Page language and saved theme, applied before the first paint (no flash). Dark is the default. Same key as DisDev Item Images (same site origin), so the choice is shared. No // comments: the theme puts the page on one line. */
-  document.documentElement.lang = "{{ page.lang | default: site.lang }}";
+  /* Saved theme, applied before the first paint (no flash). Dark is the default. Same key as DisDev Item Images (same site origin), so the choice is shared. The page language is written by the server (_layouts/default.html). No // comments: the theme puts the page on one line. */
   try {
     if (localStorage.getItem("dd-theme") === "light") {
       document.documentElement.classList.add("theme-light");
@@ -13,7 +26,7 @@ window.GTADOCS_LANG = '{{ page.lang | default: site.lang }}';
 {%- if page.nav_url %}
 window.GTADOCS_NAV = '{{ page.nav_url | relative_url }}'; // page left out of the menu: its nearest listed ancestor is shown as current
 {%- endif %}
-window.GTADOCS = { lbClose: {{ i18n.lbClose | jsonify }}, lbPrev: {{ i18n.lbPrev | jsonify }}, lbNext: {{ i18n.lbNext | jsonify }}, lbOpen: {{ i18n.lbOpen | jsonify }}, lbImage: {{ i18n.lbImage | jsonify }} };
+window.GTADOCS = { lbClose: {{ i18n.lbClose | jsonify }}, lbPrev: {{ i18n.lbPrev | jsonify }}, lbNext: {{ i18n.lbNext | jsonify }}, lbOpen: {{ i18n.lbOpen | jsonify }}, lbImage: {{ i18n.lbImage | jsonify }}, noResults: {{ i18n.noResults | jsonify }}, copyCode: {{ i18n.copyCode | jsonify }} };
 </script>
 <script>
   /* External links (other hostname) open in a new tab. Skips mailto/tel/javascript/# links and links that already set a target. No // comments: the page is one line. */

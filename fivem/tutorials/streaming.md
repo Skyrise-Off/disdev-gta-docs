@@ -3,6 +3,7 @@ title: "Streaming and asset limits"
 parent: "Tutorials"
 grand_parent: "FiveM"
 nav_order: 9
+description: "\"Streaming\" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use,…"
 lang: "en"
 generated: true
 ---

@@ -272,6 +272,7 @@ cards:
     badge: "1 vozidlo"
 permalink: "/cs/gta-vi/vehicles/brands/"
 icon: "tag"
+description: "Značky (50): ty, které wiki GTA uvádí pro GTA VI, a ty z názvů vozidel."
 lang: "cs"
 generated: true
 ---

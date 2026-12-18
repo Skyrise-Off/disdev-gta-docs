@@ -77,6 +77,7 @@ cards:
     icon: "tool"
 permalink: "/es/gta-v/weapons/"
 icon: "crosshair"
+description: "Las 113 armas del juego, por categoría, y sus fabricantes."
 lang: "es"
 generated: true
 ---

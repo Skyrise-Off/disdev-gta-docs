@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 47
 nav_exclude: true
 permalink: "/ro/gta-v/missions/story/the-paleto-score.html"
+description: "Această misiune este un jaf: The Paleto Score."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Această misiune este un jaf: [The Paleto Score](../../heists/the-paleto-score.m
 
 
 <small>Surse: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

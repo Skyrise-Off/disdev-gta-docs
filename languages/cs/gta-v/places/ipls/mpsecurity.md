@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Místa"
 nav_exclude: true
 permalink: "/cs/gta-v/places/ipls/mpsecurity.html"
+description: "19 IPL, abecedně. Balíček (balíčky) DLC: mpsecurity."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/places/ipls/"

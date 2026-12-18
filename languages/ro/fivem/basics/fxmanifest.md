@@ -4,6 +4,7 @@ parent: "Noțiuni de bază FiveM"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/ro/fivem/basics/fxmanifest.html"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 ---

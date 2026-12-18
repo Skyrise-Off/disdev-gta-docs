@@ -459,6 +459,7 @@ cards:
     text: "cars, utility"
     badge: "3 models"
 icon: "tag"
+description: "Every vehicle brand of the GTA universe found in the « Vehicle manufacturers » category of the GTA Wiki, its list page and the game data."
 lang: "en"
 generated: true
 ---

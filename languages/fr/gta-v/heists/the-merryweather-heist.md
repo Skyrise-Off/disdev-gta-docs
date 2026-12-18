@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 2
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-merryweather-heist.html"
+description: "Trevor, avec Wade et Floyd, entraîne Michael et Franklin dans le vol d'un appareil expérimental que Merryweather Security transporte en mer. Ils coulent le…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/story-mode.html"

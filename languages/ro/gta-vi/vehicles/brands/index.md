@@ -272,6 +272,7 @@ cards:
     badge: "1 vehicul"
 permalink: "/ro/gta-vi/vehicles/brands/"
 icon: "tag"
+description: "50 mărci: cele listate de wiki-ul GTA pentru GTA VI și cele din numele vehiculelor."
 lang: "ro"
 generated: true
 ---

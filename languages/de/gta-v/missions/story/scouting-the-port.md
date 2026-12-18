@@ -5,6 +5,7 @@ grand_parent: "Missionen"
 nav_order: 25
 nav_exclude: true
 permalink: "/de/gta-v/missions/story/scouting-the-port.html"
+description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/missions/story-mode.html"
@@ -41,3 +42,5 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 
 
 <small>Quellen: GTA Wiki ([Scouting the Port](https://gta.fandom.com/wiki/Scouting_the_Port)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

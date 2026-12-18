@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/ro/fivem/resources.html"
 icon: "package"
+description: "Resurse gata de folosit pe care un server le instalează și le rulează: inventar, targeting, uși, combustibil, hartă, voce. Scripturile pot apela și…"
 lang: "ro"
 generated: true
 ---

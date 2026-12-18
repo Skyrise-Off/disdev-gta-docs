@@ -6,6 +6,7 @@ nav_order: 16
 has_toc: false
 permalink: "/sv/gta-v/brands/other.html"
 icon: "tag"
+description: "2 märken, i bokstavsordning. Varje märke har en egen sida."
 lang: "sv"
 generated: true
 ---
@@ -22,3 +23,5 @@ generated: true
 </div>
 
 Källa: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) på GTA Wiki, korsad med dess märkeskategorier (Fashion brands, Alcohol brands…), lästa via MediaWikis API. Hämtad 2026-12-13.
+
+<small>Tekniska beskrivningar är på engelska.</small>

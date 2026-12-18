@@ -5,6 +5,7 @@ grand_parent: "Missões"
 nav_order: 15
 nav_exclude: true
 permalink: "/pt-br/gta-v/missions/story/the-jewel-store-job.html"
+description: "Esta missão é um golpe: The Jewel Store Job."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Esta missão é um golpe: [The Jewel Store Job](../../heists/the-jewel-store-job
 - Ammu-Nation: Special Carbine
 
 <small>Fontes: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

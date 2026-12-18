@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 93
 nav_exclude: true
 permalink: "/pl/gta-v/missions/strangers-and-freaks/grass-roots-the-smoke-in.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"

@@ -4,6 +4,7 @@ parent: "Studi legali"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/law/hammerstein-and-faust.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/law.html"
@@ -18,7 +19,7 @@ nav_url: "/it/gta-v/companies/law.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Hammerstein&Faust-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Law firm</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Law Firm</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
@@ -36,3 +37,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Hammerstein &amp; Faust](https://gta.fandom.com/wiki/Hammerstein_&_Faust)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

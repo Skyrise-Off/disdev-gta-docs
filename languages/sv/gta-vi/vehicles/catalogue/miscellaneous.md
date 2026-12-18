@@ -6,6 +6,7 @@ nav_order: 21
 nav_exclude: true
 icon: "steering-wheel"
 permalink: "/sv/gta-vi/vehicles/catalogue/miscellaneous.html"
+description: "3 fordon, varav 3 nya i GTA VI. Fordonskatalog · Fordonsklasser · Fordonsmärken"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/vehicles/catalogue/"

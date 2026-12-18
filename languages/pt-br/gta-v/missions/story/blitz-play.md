@@ -5,6 +5,7 @@ grand_parent: "Missões"
 nav_order: 37
 nav_exclude: true
 permalink: "/pt-br/gta-v/missions/story/blitz-play.html"
+description: "Esta missão é um golpe: Blitz Play."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Esta missão é um golpe: [Blitz Play](../../heists/blitz-play.md).
 
 
 <small>Fontes: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

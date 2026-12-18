@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/da/gta-v/groups/factions.html"
 icon: "flag"
+description: "Politi, føderale myndigheder, brandvæsen og redning, hær og privat sikkerhed i GTA V og GTA Online. Hvert kort viser ped-modeller, køretøjer, stationer og…"
 lang: "da"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Fraktioner
 
 Politi, føderale myndigheder, brandvæsen og redning, hær og privat sikkerhed i GTA V og GTA Online. Hvert kort viser ped-modeller, køretøjer, stationer og spillets relationsgruppe.
-
-<small>Tekniske beskrivelser er på engelsk.</small>
 
 {% include cards.html items=page.cards %}

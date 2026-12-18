@@ -4,6 +4,7 @@ parent: "Základy FiveM"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/cs/fivem/basics/resource-structure.html"
+description: "A resource is a folder in resources/ with a fxmanifest.lua. The server can start, stop and restart it at any time. Folders named in brackets, like…"
 lang: "cs"
 generated: true
 ---

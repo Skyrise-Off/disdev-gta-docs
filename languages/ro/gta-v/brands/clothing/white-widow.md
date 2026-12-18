@@ -4,6 +4,7 @@ parent: "Mărci de haine"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/clothing/white-widow.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/clothing.html"
@@ -37,3 +38,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([White Widow](https://gta.fandom.com/wiki/White_Widow)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

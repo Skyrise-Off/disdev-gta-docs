@@ -4,6 +4,7 @@ parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/lummox-county-sheriffs-office.html"
+description: "Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

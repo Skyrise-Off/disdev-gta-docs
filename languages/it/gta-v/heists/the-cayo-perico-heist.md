@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 16
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-cayo-perico-heist.html"
+description: "Pianificato da un sottomarino Kosatka, questo colpo porta il giocatore sull'isola privata del signore della droga Juan Strickler (El Rubio) per rubare un…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Pianificato da un sottomarino Kosatka, questo colpo porta il giocatore sull'isola privata del signore della droga Juan Strickler (El Rubio) per rubare un obiettivo principale dalla sua tenuta, più eventuale bottino secondario. A differenza dei colpi precedenti si può giocare interamente da soli, e l'isola si può raggiungere e lasciare da diversi percorsi scelti liberamente durante il finale.
 

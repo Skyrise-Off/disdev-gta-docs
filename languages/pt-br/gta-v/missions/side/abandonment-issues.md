@@ -5,6 +5,7 @@ grand_parent: "Missões"
 nav_order: 81
 nav_exclude: true
 permalink: "/pt-br/gta-v/missions/side/abandonment-issues.html"
+description: "O wiki não lista objetivos de medalha de ouro."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ O wiki não lista objetivos de medalha de ouro.
 
 
 <small>Fontes: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

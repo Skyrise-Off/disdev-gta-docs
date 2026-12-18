@@ -67,6 +67,7 @@ cards:
     text: "RCON, Script Hook, uprawnienia ACE, sekrety, wyciekłe skrypty"
 permalink: "/pl/fivem/tutorials/"
 icon: "rocket"
+description: "Poradniki krok po kroku dla właścicieli serwerów i deweloperów. Każda strona ma krótki wstęp, numerowane kroki, polecenia do skopiowania, wskazówki i…"
 lang: "pl"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/watson-bay-police-department.html"
+description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

@@ -4,6 +4,7 @@ parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/stick-ups.html"
+description: "91 convenience, liquor and fast-food stores. Aim at the clerk or knock them out; police are called; high-security stores have armed guards. Available from…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

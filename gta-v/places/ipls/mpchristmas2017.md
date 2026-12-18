@@ -3,6 +3,7 @@ title: "IPLs: The Doomsday Heist"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "13 IPL(s), in alphabetical order. DLC pack(s): mpchristmas2017."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

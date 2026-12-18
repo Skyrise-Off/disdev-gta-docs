@@ -4,6 +4,7 @@ parent: "GTA Online jobs"
 grand_parent: "Jobs"
 nav_order: 6
 nav_exclude: true
+description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

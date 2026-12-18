@@ -4,6 +4,7 @@ parent: "Køretøjsmærker"
 grand_parent: "Køretøjer"
 nav_exclude: true
 permalink: "/da/gta-v/vehicles/brands/toundra.html"
+description: "Fransk producent af sportscoupéer (GTA Online)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/brands/"

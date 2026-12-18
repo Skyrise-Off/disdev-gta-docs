@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 74
 nav_exclude: true
 permalink: "/ro/gta-v/missions/side/the-good-husband.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/side-missions.html"

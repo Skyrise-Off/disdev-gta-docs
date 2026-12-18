@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 18
 nav_exclude: true
 permalink: "/fr/gta-v/heists/salvage-yard-robberies.html"
+description: "Depuis le tableau de préparation d'une Salvage Yard, le joueur choisit l'une des trois voitures cibles qui changent chaque semaine, effectue un repérage,…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

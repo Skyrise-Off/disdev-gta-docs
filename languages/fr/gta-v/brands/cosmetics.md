@@ -6,6 +6,7 @@ nav_order: 5
 has_toc: false
 permalink: "/fr/gta-v/brands/cosmetics.html"
 icon: "tag"
+description: "7 marques, par ordre alphabétique. Chaque marque a sa page."
 lang: "fr"
 generated: true
 ---
@@ -27,3 +28,5 @@ generated: true
 </div>
 
 Source : [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sur le GTA Wiki, croisée avec ses catégories de marques (Fashion brands, Alcohol brands…), lues par l’API MediaWiki. Consulté le 2026-12-13.
+
+<small>Les descriptions techniques sont en anglais.</small>

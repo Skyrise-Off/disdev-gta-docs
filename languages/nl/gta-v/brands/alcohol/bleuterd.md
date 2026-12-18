@@ -4,6 +4,7 @@ parent: "Alcohol"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/alcohol/bleuterd.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Blêuter'd](https://gta.fandom.com/wiki/Bl%C3%AAuter'd)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

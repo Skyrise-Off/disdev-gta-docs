@@ -4,6 +4,7 @@ parent: "Marki odzieżowe"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/clothing/broker.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/brands/clothing.html"
@@ -37,3 +38,5 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Broker (brand)](https://gta.fandom.com/wiki/Broker_%28brand%29)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

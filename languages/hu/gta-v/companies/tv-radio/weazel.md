@@ -4,6 +4,7 @@ parent: "Tévécsatornák"
 grand_parent: "Cégek"
 nav_exclude: true
 permalink: "/hu/gta-v/companies/tv-radio/weazel.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/companies/tv-radio.html"
@@ -37,3 +38,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

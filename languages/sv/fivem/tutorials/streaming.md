@@ -4,6 +4,7 @@ parent: "Guider"
 grand_parent: "FiveM"
 nav_order: 9
 permalink: "/sv/fivem/tutorials/streaming.html"
+description: "\"Streaming\" is how FiveM sends custom game files (models, textures, maps, collisions) to players and loads them like the game's own. It is simple to use,…"
 lang: "sv"
 generated: true
 ---

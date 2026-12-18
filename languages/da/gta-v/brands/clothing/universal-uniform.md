@@ -4,6 +4,7 @@ parent: "Tøjmærker"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/clothing/universal-uniform.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/brands/clothing.html"

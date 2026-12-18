@@ -4,6 +4,7 @@ parent: "Street gangs"
 grand_parent: "Gangs"
 nav_order: 1
 nav_exclude: true
+description: "The green gang of south Los Santos. Its sets hold Chamberlain Hills, Strawberry, Forum Drive and Carson Avenue, and part of Davis. Franklin and Lamar belong…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

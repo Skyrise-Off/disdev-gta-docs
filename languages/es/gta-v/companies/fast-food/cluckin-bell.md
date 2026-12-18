@@ -4,6 +4,7 @@ parent: "Comida rápida"
 grand_parent: "Empresas"
 nav_exclude: true
 permalink: "/es/gta-v/companies/fast-food/cluckin-bell.html"
+description: "Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí siguen siendo desconocidas."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/companies/fast-food.html"
@@ -23,7 +24,7 @@ nav_url: "/es/gta-v/companies/fast-food.html"
 <div><dt>Parodia de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fundada</dt><dd><span class="vval">1917</span></dd></div>
 <div><dt>Símbolo bursátil</dt><dd><span class="vval"><code>LCN: CLK</code></span></dd></div>
-<div><dt>Estado</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Estado</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Archivo del logo</dt><dd><span class="vval"><code>CluckinBell-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Cluckin' Bell (HD Universe)](https://gta.fandom.com/wiki/Cluckin'_Bell_%28HD_Universe%29)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

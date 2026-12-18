@@ -4,6 +4,7 @@ parent: "Produse de uz casnic"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/household/pontius-advanced-hand-sanitizer.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/household.html"

@@ -64,7 +64,7 @@ ${U.sources}: [GTA Wiki](${g.source}). ${sources}
     page(lang, `gta-v/heists/${x.slug}.md`, { title: x.name, parent: groupOf(x).title, grand_parent: U.title, nav_order: i + 1, nav_exclude: true }, `
 # ${x.name}
 
-${x.image ? `<img class="dd-banner dd-banner--photo" src="${x.image}" alt="${esc(x.name)}" width="1200" height="675" loading="lazy">\n\n<small>${L.image || 'Image'}: [GTA Wiki](https://gta.fandom.com/wiki/File:${encodeURI(x.imageFile.replace(/ /g, '_'))}) (Rockstar Games)</small>` : ''}
+${x.image ? `<img class="dd-banner dd-banner--photo" src="${x.image}" alt="${esc(x.name)}" width="1200" height="675" loading="lazy">\n\n<small>${s.S.mx.image}: [GTA Wiki](https://gta.fandom.com/wiki/File:${encodeURI(x.imageFile.replace(/ /g, '_'))}) (Rockstar Games)</small>` : ''}
 
 ${X.summaries[x.slug] || x.summary}
 

@@ -4,6 +4,7 @@ parent: "Alcool"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/alcohol/flojoscope.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Flojoscope](https://gta.fandom.com/wiki/Flojoscope)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

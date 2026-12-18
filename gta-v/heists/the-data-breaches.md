@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 12
 nav_exclude: true
+description: "Act I of The Doomsday Heist. Working with Lester and Avon Hertz, the crew fights through an IAA base under attack, clears the server level and uses the base…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 111
 nav_exclude: true
 permalink: "/ro/gta-v/missions/strangers-and-freaks/accepting-the-truth.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wiki-ul nu listează obiective pentru medalia de aur.
 
 
 <small>Surse: GTA Wiki ([Accepting the Truth](https://gta.fandom.com/wiki/Accepting_the_Truth)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

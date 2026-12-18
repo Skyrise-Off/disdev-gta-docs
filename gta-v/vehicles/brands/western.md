@@ -3,6 +3,7 @@ title: "Western Motorcycle Company"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Motorcycle branch of Western Company: choppers, cruisers and road bikes."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

@@ -3,6 +3,7 @@ title: "IPLs: Cayo Perico Heist"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "125 IPL(s), in alphabetical order. DLC pack(s): mpheist4."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

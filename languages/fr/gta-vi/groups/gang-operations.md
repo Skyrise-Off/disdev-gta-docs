@@ -4,6 +4,7 @@ parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/gang-operations.html"
+description: "Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the safe, key collectibles and drugs are taken; the safe code is found on site or…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

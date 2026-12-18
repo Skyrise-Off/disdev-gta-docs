@@ -4,6 +4,7 @@ parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/shakedowns.html"
+description: "Brian lets Jason live rent-free as long as he helps with local shakedowns. The rap duo Real Dimez turned its time shaking down local dealers into money…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

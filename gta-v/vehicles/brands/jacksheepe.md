@@ -3,6 +3,7 @@ title: "Jack Sheepe"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Farm machinery brand modelled on John Deere: Jack stands for John and a sheep replaces the deer. Its one GTA V vehicle is the Lawn Mower, named \"Jacksheepe\"…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

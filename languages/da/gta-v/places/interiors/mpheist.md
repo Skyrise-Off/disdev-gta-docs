@@ -4,6 +4,7 @@ parent: "Interiører"
 grand_parent: "Steder"
 nav_exclude: true
 permalink: "/da/gta-v/places/interiors/mpheist.html"
+description: "Kilder: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, spilopdatering v3717) og FiveM-dokumentationen om zoner."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/places/interiors.html"

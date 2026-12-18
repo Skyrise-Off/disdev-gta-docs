@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 81
 nav_exclude: true
 permalink: "/tr/gta-v/missions/side/abandonment-issues.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ Wiki altın madalya hedefi listelemiyor.
 
 
 <small>Kaynaklar: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

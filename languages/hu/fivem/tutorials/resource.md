@@ -4,6 +4,7 @@ parent: "Útmutatók"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/hu/fivem/tutorials/resource.html"
+description: "A resource is a folder with a fxmanifest.lua (see Resource structure). Installing one means: put the folder in the right place, start it after what it…"
 lang: "hu"
 generated: true
 ---

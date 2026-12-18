@@ -4,6 +4,7 @@ parent: "Federal agencies"
 grand_parent: "Factions"
 nav_order: 21
 nav_exclude: true
+description: "An intelligence agency. Its headquarters is in Pillbox Hill, Downtown Los Santos, and it keeps a satellite relay station in the Grand Senora Desert. Lester…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

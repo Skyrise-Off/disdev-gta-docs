@@ -134,6 +134,7 @@ cards:
     badge: "3 vehículos"
 permalink: "/es/gta-vi/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Los 306 vehículos que la wiki de GTA lista para GTA VI, una página por clase."
 lang: "es"
 generated: true
 ---

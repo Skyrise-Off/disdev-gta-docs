@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 4
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-paleto-score.html"
+description: "Michael, Trevor, tutulan bir tetikçi ve Franklin, FIB için yapılacak sonraki bir baskını finanse etmek üzere Paleto Bay'deki küçük bankayı soyar. Askerî bir…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/20/ThePaletoScore-GTA5.png/revision/latest?cb=20131026173822" alt="The Paleto Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
 
 Michael, Trevor, tutulan bir tetikçi ve Franklin, FIB için yapılacak sonraki bir baskını finanse etmek üzere Paleto Bay'deki küçük bankayı soyar. Askerî bir konvoydan çalınan ağır zırhlar giyen soyguncular polis ve ordu birliklerinin arasından yürüyerek geçer, Franklin onları bir buldozerle alır ve bir yük treniyle kaçarlar; ganimetin çoğu FIB'e gider.
 

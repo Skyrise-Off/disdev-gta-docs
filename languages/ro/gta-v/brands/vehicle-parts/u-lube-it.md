@@ -4,6 +4,7 @@ parent: "Piese auto"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/vehicle-parts/u-lube-it.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/vehicle-parts.html"
@@ -39,3 +40,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

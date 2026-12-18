@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 151
 nav_exclude: true
 permalink: "/pl/gta-v/missions/strangers-and-freaks/pulling-one-last-favor.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Źródła: GTA Wiki ([Pulling One Last Favor](https://gta.fandom.com/wiki/Pulling_One_Last_Favor)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

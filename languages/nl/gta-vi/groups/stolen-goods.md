@@ -4,6 +4,7 @@ parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/stolen-goods.html"
+description: "The Paradise Garage in Watson Bay, an item of the pre-order editions, has a weapon locker and a secure place to deposit stolen goods to be fenced."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

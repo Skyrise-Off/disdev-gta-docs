@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 20
 nav_exclude: true
+description: "Four clandestine operations started from the Darnell Inc. app after buying the Garment Factory. Each file needs three preparation missions before the…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

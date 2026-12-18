@@ -3,6 +3,7 @@ title: "IPLs: IPLs with a known purpose"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "279 IPLs whose place and purpose are named in the data dump, by kind."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

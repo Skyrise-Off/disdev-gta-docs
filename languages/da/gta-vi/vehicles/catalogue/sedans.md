@@ -6,6 +6,7 @@ nav_order: 5
 nav_exclude: true
 icon: "car"
 permalink: "/da/gta-vi/vehicles/catalogue/sedans.html"
+description: "29 køretøjer, heraf 15 nye i GTA VI. Køretøjskatalog · Køretøjsklasser · Køretøjsmærker"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/vehicles/catalogue/"

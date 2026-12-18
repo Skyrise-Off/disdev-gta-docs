@@ -41,6 +41,7 @@ cards:
     icon: "tool"
 permalink: "/ro/fivem/"
 icon: "code"
+description: "Referință pentru dezvoltatorii FiveM: cum funcționează o resursă, principalele frameworkuri și biblioteci și uneltele comunității. Fiecare pagină își…"
 lang: "ro"
 generated: true
 ---

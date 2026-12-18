@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 17
 nav_exclude: true
 permalink: "/de/gta-v/heists/contracts.html"
+description: "Raubaufträge vom Auftragsbrett einer Auto Shop. Jeder Auftrag besteht aus zwei Freemode-Planungsmissionen und einem Finale, das in einem Auto der…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641" alt="Contracts (Auto Shop Robbery Contracts)" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
 
 Raubaufträge vom Auftragsbrett einer Auto Shop. Jeder Auftrag besteht aus zwei Freemode-Planungsmissionen und einem Finale, das in einem Auto der Tuner-Klasse gefahren werden muss; insgesamt gibt es acht, wobei der Union Depository Contract am besten bezahlt und später hinzugefügt wurde.
 

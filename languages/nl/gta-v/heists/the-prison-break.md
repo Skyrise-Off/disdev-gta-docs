@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 8
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-prison-break.html"
+description: "Vier spelers bevrijden wetenschapper Maxim Rashkovsky uit Bolingbroke. Twee gaan naar binnen als bewaker en gevangene in een gestolen gevangenenbus, één…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254" alt="The Prison Break" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Vier spelers bevrijden wetenschapper Maxim Rashkovsky uit Bolingbroke. Twee gaan naar binnen als bewaker en gevangene in een gestolen gevangenenbus, één vernietigt de echte bus en geeft dekking vanuit een helikopter, en de piloot vliegt iedereen weg in een smokkelvliegtuig terwijl hij straaljagers ontwijkt.
 

@@ -4,6 +4,7 @@ parent: "Filmstudio’s"
 grand_parent: "Bedrijven"
 nav_exclude: true
 permalink: "/nl/gta-v/companies/film/richards-majestic-productions.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/companies/film.html"
@@ -36,3 +37,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Richards Majestic Productions](https://gta.fandom.com/wiki/Richards_Majestic_Productions)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

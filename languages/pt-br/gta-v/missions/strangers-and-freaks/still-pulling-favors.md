@@ -5,6 +5,7 @@ grand_parent: "Missões"
 nav_order: 150
 nav_exclude: true
 permalink: "/pt-br/gta-v/missions/strangers-and-freaks/still-pulling-favors.html"
+description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Fontes: GTA Wiki ([Still Pulling Favors](https://gta.fandom.com/wiki/Still_Pulling_Favors)). Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

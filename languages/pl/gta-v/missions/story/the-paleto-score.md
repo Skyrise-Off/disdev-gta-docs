@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 47
 nav_exclude: true
 permalink: "/pl/gta-v/missions/story/the-paleto-score.html"
+description: "Ta misja jest napadem: The Paleto Score."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Ta misja jest napadem: [The Paleto Score](../../heists/the-paleto-score.md).
 
 
 <small>Źródła: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

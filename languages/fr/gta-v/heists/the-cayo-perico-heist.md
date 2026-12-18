@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 16
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-cayo-perico-heist.html"
+description: "Préparé depuis un sous-marin Kosatka, ce braquage envoie le joueur sur l'île privée du baron de la drogue Juan Strickler (El Rubio) pour voler une cible…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/pl/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Producent broni: karabiny szturmowe, strzelby, karabiny maszynowe, wyrzutnie rakiet."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/weapons/manufacturers/"

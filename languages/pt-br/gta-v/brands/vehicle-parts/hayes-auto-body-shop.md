@@ -4,6 +4,7 @@ parent: "Peças de veículos"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/pt-br/gta-v/brands/vehicle-parts/hayes-auto-body-shop.html"
+description: "Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/brands/vehicle-parts.html"

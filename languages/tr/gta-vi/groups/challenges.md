@@ -4,6 +4,7 @@ parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/challenges.html"
+description: "80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

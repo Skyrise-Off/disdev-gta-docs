@@ -134,6 +134,7 @@ cards:
     badge: "3 vozidla"
 permalink: "/cs/gta-vi/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Všechna vozidla (306), která wiki GTA uvádí pro GTA VI, jedna stránka na třídu."
 lang: "cs"
 generated: true
 ---

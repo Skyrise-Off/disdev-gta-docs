@@ -4,6 +4,7 @@ parent: "Public services"
 grand_parent: "Roleplay jobs"
 nav_order: 14
 nav_exclude: true
+description: "The state highway patrol, for the freeways and long roads."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

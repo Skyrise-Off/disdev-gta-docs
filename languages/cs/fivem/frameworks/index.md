@@ -31,6 +31,7 @@ cards:
     text: "Stejný úkol pro každý framework"
 permalink: "/cs/fivem/frameworks/"
 icon: "layout-grid"
+description: "Framework dává serveru hráče s postavou, prací, penězi a předměty. Na server se volí jeden: skripty volají jeho API."
 lang: "cs"
 generated: true
 ---

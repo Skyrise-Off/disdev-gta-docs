@@ -6,6 +6,7 @@ nav_order: 12
 nav_exclude: true
 icon: "plane"
 permalink: "/nl/gta-vi/vehicles/catalogue/aircraft.html"
+description: "17 voertuigen, waarvan 5 nieuw in GTA VI. Voertuigcatalogus · Voertuigklassen · Voertuigmerken"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/vehicles/catalogue/"

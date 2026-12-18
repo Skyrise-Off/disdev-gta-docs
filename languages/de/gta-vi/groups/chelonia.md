@@ -4,6 +4,7 @@ parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/chelonia.html"
+description: "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 3
 permalink: "/pt-br/gta-vi/vehicles/classes.html"
 icon: "list-details"
+description: "As classes usadas pela wiki de GTA, que seguem o banco de veículos do jogo. Cada classe abre sua página."
 lang: "pt-br"
 generated: true
 ---

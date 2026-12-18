@@ -6,6 +6,7 @@ nav_order: 21
 nav_exclude: true
 icon: "steering-wheel"
 permalink: "/de/gta-vi/vehicles/catalogue/miscellaneous.html"
+description: "3 Fahrzeuge, davon 3 neu in GTA VI. Fahrzeugkatalog · Fahrzeugklassen · Fahrzeugmarken"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/vehicles/catalogue/"

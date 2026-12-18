@@ -4,6 +4,7 @@ parent: "Public services"
 grand_parent: "Roleplay jobs"
 nav_order: 12
 nav_exclude: true
+description: "The city police of a roleplay server: patrol, traffic stops, investigations and arrests."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 28
 nav_exclude: true
 permalink: "/ro/gta-v/missions/story/the-merryweather-heist.html"
+description: "Această misiune este un jaf: The Merryweather Heist."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
@@ -48,3 +49,5 @@ Această misiune este un jaf: [The Merryweather Heist](../../heists/the-merrywea
 
 
 <small>Surse: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

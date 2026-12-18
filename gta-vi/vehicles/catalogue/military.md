@@ -5,6 +5,7 @@ grand_parent: "Vehicles and brands"
 nav_order: 16
 nav_exclude: true
 icon: "tank"
+description: "8 vehicles, 1 of them new in GTA VI. Vehicle catalogue · Vehicle classes · Vehicle brands"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/vehicles/catalogue/"

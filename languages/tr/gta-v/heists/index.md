@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/tr/gta-v/heists/"
 icon: "moneybag"
+description: "GTA V hikâye modunun ve GTA Online'ın tüm soygunları; hazırlıkları, ekibi ve yaklaşımlarıyla. Soygun, görev, yer ve yaklaşım adları oyundaki gibi İngilizce…"
 lang: "tr"
 generated: true
 ---

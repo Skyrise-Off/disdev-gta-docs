@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 68
 nav_exclude: true
 permalink: "/tr/gta-v/missions/story/driller.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
@@ -39,3 +40,5 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 
 
 <small>Kaynaklar: GTA Wiki ([Driller](https://gta.fandom.com/wiki/Driller)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

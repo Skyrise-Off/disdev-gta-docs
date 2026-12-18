@@ -4,6 +4,7 @@ parent: "Handleidingen"
 grand_parent: "FiveM"
 nav_order: 6
 permalink: "/nl/fivem/tutorials/vehicles.html"
+description: "Custom vehicles are streamed by a resource: players download them when they join. There are two kinds:"
 lang: "nl"
 generated: true
 ---

@@ -31,6 +31,7 @@ cards:
     text: "To samo zadanie w każdym frameworku"
 permalink: "/pl/fivem/frameworks/"
 icon: "layout-grid"
+description: "Framework daje serwerowi graczy z postacią, pracą, pieniędzmi i przedmiotami. Na serwer wybiera się jeden: skrypty wywołują jego API."
 lang: "pl"
 generated: true
 ---

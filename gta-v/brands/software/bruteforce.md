@@ -3,6 +3,7 @@ title: "BruteForce"
 parent: "Software"
 grand_parent: "Brands"
 nav_exclude: true
+description: "Locations are the places named by the GTA Wiki; it gives no map coordinates, so they stay unknown here."
 lang: "en"
 generated: true
 nav_url: "/gta-v/brands/software.html"

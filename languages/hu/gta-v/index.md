@@ -61,6 +61,7 @@ cards:
     icon: "code"
 permalink: "/hu/gta-v/"
 icon: "device-gamepad-2"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 ---

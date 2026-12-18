@@ -35,6 +35,7 @@ cards:
     image: "https://docs.fivem.net/vehicles/tractor.webp"
     fit: "contain"
     badge: "5"
+description: "These jobs are roleplay ideas, not something the game shows: only the job names and grades come from the public code of the frameworks."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

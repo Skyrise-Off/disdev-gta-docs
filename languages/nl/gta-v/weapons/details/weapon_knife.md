@@ -5,6 +5,7 @@ grand_parent: "Wapens"
 nav_exclude: true
 search_exclude: true
 permalink: "/nl/gta-v/weapons/details/weapon_knife.html"
+description: "Onderdelen en kleuren volgens de FiveM-documentatie."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/weapons/melee.html"
@@ -20,7 +21,7 @@ nav_url: "/nl/gta-v/weapons/melee.html"
 <div><dt>Hash</dt><dd title="WEAPON_KNIFE"><code>WEAPON_KNIFE</code><button type="button" class="vcopy" data-copy="WEAPON_KNIFE" data-done="Gekopieerd" aria-label="Kopiëren WEAPON_KNIFE" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="2578778090"><code>2578778090</code><button type="button" class="vcopy" data-copy="2578778090" data-done="Gekopieerd" aria-label="Kopiëren 2578778090" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_me_knife_01"><code>w_me_knife_01</code><button type="button" class="vcopy" data-copy="w_me_knife_01" data-done="Gekopieerd" aria-label="Kopiëren w_me_knife_01" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">Basisgame</span></dd></div>
 <div><dt>Groep</dt><dd><span class="vval"><a href="../melee.html#weapon_knife">Melee</a></span></dd></div>
 <div><dt>Fabrikant</dt><dd><span class="vval"><a href="../manufacturers/hawk-and-little.html">Hawk &amp; Little</a></span></dd></div>
 </dl>

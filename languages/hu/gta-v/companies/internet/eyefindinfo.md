@@ -4,6 +4,7 @@ parent: "Internet"
 grand_parent: "Cégek"
 nav_exclude: true
 permalink: "/hu/gta-v/companies/internet/eyefindinfo.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/companies/internet.html"
@@ -36,3 +37,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Eyefind.info](https://gta.fandom.com/wiki/Eyefind.info)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

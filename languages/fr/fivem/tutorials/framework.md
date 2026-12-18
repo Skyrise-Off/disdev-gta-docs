@@ -4,6 +4,7 @@ parent: "Tutoriels"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/fr/fivem/tutorials/framework.html"
+description: "Un framework donne au serveur des personnages, des métiers, de l'argent et des objets. Choisissez-en un par serveur : ESX Legacy, QBCore ou Qbox (comparés…"
 lang: "fr"
 generated: true
 ---

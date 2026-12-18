@@ -4,6 +4,7 @@ parent: "Marki pojazdów"
 grand_parent: "Pojazdy"
 nav_exclude: true
 permalink: "/pl/gta-v/vehicles/brands/progen.html"
+description: "Brytyjski producent supersamochodów nastawionych na tor."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/vehicles/brands/"

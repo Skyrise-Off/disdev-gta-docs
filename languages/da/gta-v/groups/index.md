@@ -25,6 +25,7 @@ cards:
     icon: "tool"
 permalink: "/da/gta-v/groups/"
 icon: "users"
+description: "Bander, politi og tjenester, privat sikkerhed og erhverv i San Andreas."
 lang: "da"
 generated: true
 ---

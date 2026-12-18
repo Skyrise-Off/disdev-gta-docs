@@ -4,6 +4,7 @@ parent: "Élelmiszer"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/food/the-cherry-popper-ice-cream-company.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/food.html"
@@ -37,3 +38,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([The Cherry Popper Ice Cream Company (HD Universe)](https://gta.fandom.com/wiki/The_Cherry_Popper_Ice_Cream_Company_%28HD_Universe%29)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

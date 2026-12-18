@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/pl/gta-v/heists/"
 icon: "moneybag"
+description: "Wszystkie napady z trybu fabularnego GTA V i z GTA Online, z przygotowaniami, ekipą i sposobami wykonania. Nazwy napadów, misji, miejsc i sposobów wykonania…"
 lang: "pl"
 generated: true
 ---

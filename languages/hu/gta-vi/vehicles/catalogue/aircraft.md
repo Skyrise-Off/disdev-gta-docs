@@ -6,6 +6,7 @@ nav_order: 12
 nav_exclude: true
 icon: "plane"
 permalink: "/hu/gta-vi/vehicles/catalogue/aircraft.html"
+description: "17 jármű, ebből 5 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

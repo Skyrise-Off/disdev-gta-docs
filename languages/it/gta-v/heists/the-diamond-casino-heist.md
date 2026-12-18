@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 15
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng ingaggia il giocatore e Lester per rapinare il caveau di The Diamond Casino & Resort, pianificando il colpo da una sala giochi usata come…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng ingaggia il giocatore e Lester per rapinare il caveau di The Diamond Casino & Resort, pianificando il colpo da una sala giochi usata come copertura. Dopo il sopralluogo del casinò e del caveau, il capo sceglie uno dei tre approcci, completa i lavori di preparazione in Freemode e ingaggia un tiratore, un autista e un hacker PNG, ognuno dei quali prende una percentuale.
 

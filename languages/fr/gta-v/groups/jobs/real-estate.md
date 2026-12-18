@@ -5,6 +5,7 @@ grand_parent: "Métiers roleplay"
 nav_order: 24
 nav_exclude: true
 permalink: "/fr/gta-v/groups/jobs/real-estate.html"
+description: "Cette page est une idée de roleplay, pas quelque chose que le jeu montre : seuls les noms et grades du métier viennent du code public des frameworks."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

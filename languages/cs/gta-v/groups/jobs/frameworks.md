@@ -5,6 +5,7 @@ grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 has_toc: false
 permalink: "/cs/gta-v/groups/jobs/frameworks.html"
+description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"
@@ -15,8 +16,6 @@ nav_url: "/cs/gta-vi/groups/jobs.html"
 # Výchozí povolání frameworků
 
 Výchozí povolání a gangy frameworků
-
-<small>Technické popisy jsou v angličtině.</small>
 
 ## ESX Legacy
 
@@ -85,3 +84,5 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Gangy:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Navštíveno 2026-12-17.
+
+<small>Technické popisy jsou v angličtině.</small>

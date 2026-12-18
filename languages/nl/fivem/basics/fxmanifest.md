@@ -4,6 +4,7 @@ parent: "FiveM-basis"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/nl/fivem/basics/fxmanifest.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 ---

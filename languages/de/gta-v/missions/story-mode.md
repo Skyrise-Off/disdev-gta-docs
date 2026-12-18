@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/de/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "Die 73 Zeilen der Liste des GTA Wiki, in ihrer Reihenfolge, nach Teil der Geschichte. Jede Karte öffnet die Missionsseite; der Skriptname hat eine…"
 lang: "de"
 generated: true
 ---
@@ -122,3 +123,5 @@ Die 73 Zeilen der Liste des GTA Wiki, in ihrer Reihenfolge, nach Teil der Geschi
 Das Wiki zählt 69 Story-Missionen; seine Liste führt auch die Überfälle und die drei Schlussmissionen in eigenen Zeilen. Missionsnamen bleiben englisch, wie im Spiel.
 
 Quellen: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Abgerufen am 2026-12-13.
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

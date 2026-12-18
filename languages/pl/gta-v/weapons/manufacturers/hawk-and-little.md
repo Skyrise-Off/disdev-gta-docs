@@ -101,6 +101,7 @@ cards:
     text: "WEAPON_SMOKEGRENADE"
     icon: "bomb"
 permalink: "/pl/gta-v/weapons/manufacturers/hawk-and-little.html"
+description: "Producent broni: pistolety, pistolety maszynowe, karabiny bullpup, granaty i wyrzutnie."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/weapons/manufacturers/"

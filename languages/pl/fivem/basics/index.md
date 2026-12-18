@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/pl/fivem/basics/"
 icon: "list-details"
+description: "Z czego składa się zasób i jak serwer go uruchamia. Każda strona jest krótka i odsyła do oficjalnej dokumentacji."
 lang: "pl"
 generated: true
 ---

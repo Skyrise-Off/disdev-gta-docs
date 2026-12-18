@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 21
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/oscar-guzman-flies-again.html"
+description: "Depois de comprar o McKenzie Field Hangar, o jogador ajuda o contrabandista de armas Oscar Guzman a roubar um avião de combate Titan 250 D da fabricante de…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/58/OscarGuzmanFliesAgain-GTAO-Artwork.jpg/revision/latest?cb=20250228154903" alt="Oscar Guzman Flies Again" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 Depois de comprar o McKenzie Field Hangar, o jogador ajuda o contrabandista de armas Oscar Guzman a roubar um avião de combate Titan 250 D da fabricante de armas Eberhard. Os preparativos reúnem um Mogul, bloqueadores de sinal, um DH-7 Iron Mule e munição; o avião roubado é então usado contra alvos da Eberhard antes que Oscar o venda.
 

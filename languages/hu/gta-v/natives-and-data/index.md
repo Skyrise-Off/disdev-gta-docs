@@ -4,6 +4,7 @@ parent: "GTA V"
 nav_order: 8
 permalink: "/hu/gta-v/natives-and-data/"
 icon: "code"
+description: "Nyilvános műszaki források a GTA V-ről (native-ok, modellisták, animációk, hangok…)."
 lang: "hu"
 generated: true
 ---

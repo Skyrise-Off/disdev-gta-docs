@@ -4,6 +4,7 @@ parent: "FiveM temelleri"
 grand_parent: "FiveM"
 nav_order: 6
 permalink: "/tr/fivem/basics/server-cfg.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 ---

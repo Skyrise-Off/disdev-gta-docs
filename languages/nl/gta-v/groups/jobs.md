@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/nl/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Wat het spel als beroep toont, dan de standaardberoepen van ESX Legacy, QBCore en Qbox, en daarna roleplay-ideeën die een beroep koppelen aan de voertuigen…"
 lang: "nl"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Beroepen
 
 Wat het spel als beroep toont, dan de standaardberoepen van ESX Legacy, QBCore en Qbox, en daarna roleplay-ideeën die een beroep koppelen aan de voertuigen en peds van het spel.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
 
 {% include cards.html items=page.cards %}

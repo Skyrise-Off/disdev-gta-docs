@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 5
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-bureau-raid.html"
+description: "Michael og Franklin bryder ind i FIB-bygningen for at hente data om Steve Haines fra serverne. De starter enten en brand og går ind forklædt som brandmænd…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/TheBureauRaid-GTAV-Thumbnail.jpg/revision/latest?cb=20140715185250" alt="The Bureau Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
 
 Michael og Franklin bryder ind i FIB-bygningen for at hente data om Steve Haines fra serverne. De starter enten en brand og går ind forklædt som brandmænd (Covert) eller rappeller ned fra en helikopter på taget (Roof) og kæmper sig derefter ned og ud af det brændende tårn.
 

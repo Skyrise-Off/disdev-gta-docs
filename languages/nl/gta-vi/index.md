@@ -57,6 +57,7 @@ cards:
     icon: "book"
 permalink: "/nl/gta-vi/"
 icon: "beach"
+description: "Wat er publiek bekend is over GTA VI: release, locaties, personages, voertuigen en gameplay. Elk feit met bron."
 lang: "nl"
 generated: true
 ---

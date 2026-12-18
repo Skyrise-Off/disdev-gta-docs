@@ -4,6 +4,7 @@ parent: "Geliştirici rehberi"
 grand_parent: "Yerler"
 nav_order: 6
 permalink: "/tr/gta-v/places/guide/performance.html"
+description: "An interior script should cost nothing when nobody is near an interior, little when someone is, and leave the world as it found it when it stops. This page…"
 lang: "tr"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 12
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-data-breaches.html"
+description: "Akt I av The Doomsday Heist. Tillsammans med Lester och Avon Hertz kämpar sig teamet genom en IAA-bas under attack, rensar servervåningen och använder…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/2e/TheDataBreaches-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Data Breaches" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akt I av The Doomsday Heist. Tillsammans med Lester och Avon Hertz kämpar sig teamet genom en IAA-bas under attack, rensar servervåningen och använder basens kanontorn för att slå tillbaka anfallet.
 

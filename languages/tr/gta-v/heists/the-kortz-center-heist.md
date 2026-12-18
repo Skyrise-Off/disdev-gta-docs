@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 22
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-kortz-center-heist.html"
+description: "Bay Faber, oyuncuyu Kortz Center sanat müzesinin kasasından değerli bir tabloyu çalmak için tutar; soygun bir malikânenin Art Studio'sundan planlanır. Cayo…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 Bay Faber, oyuncuyu Kortz Center sanat müzesinin kasasından değerli bir tabloyu çalmak için tutar; soygun bir malikânenin Art Studio'sundan planlanır. Cayo Perico gibi tek başına yapılabilir; personel kapısından, tavan penceresinden, yükleme rampasından ya da kanalizasyondan girilir ve geride güvenlik kamerası kaydı ya da tanık gardiyan kalırsa ödeme düşer; lider tabloyu satmak yerine dekorasyon olarak saklayabilir.
 

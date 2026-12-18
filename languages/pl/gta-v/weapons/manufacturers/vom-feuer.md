@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/pl/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Austriacki producent broni: karabinki, karabiny snajperskie, strzelby, pistolety maszynowe. Zobacz też markę pojazdów Vom Feuer."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/weapons/manufacturers/"

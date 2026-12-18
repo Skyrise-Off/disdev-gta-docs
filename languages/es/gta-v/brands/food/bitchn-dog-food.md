@@ -4,6 +4,7 @@ parent: "Alimentación"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/es/gta-v/brands/food/bitchn-dog-food.html"
+description: "Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí siguen siendo desconocidas."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/brands/food.html"
@@ -36,3 +37,5 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Bitch'n' Dog Food (HD Universe)](https://gta.fandom.com/wiki/Bitch'n'_Dog_Food_%28HD_Universe%29)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

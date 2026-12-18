@@ -4,6 +4,7 @@ parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/bravo-security.html"
+description: "Guards bank branches and moves cash across the state in white and blue armoured vans. Livery: white and blue."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

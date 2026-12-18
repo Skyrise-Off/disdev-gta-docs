@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 76
 nav_exclude: true
 permalink: "/pl/gta-v/missions/side/parenting-101.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ Wiki nie podaje celów złotego medalu.
 
 
 <small>Źródła: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

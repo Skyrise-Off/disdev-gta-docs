@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 21
 nav_exclude: true
 permalink: "/ro/gta-v/heists/oscar-guzman-flies-again.html"
+description: "După cumpărarea McKenzie Field Hangar, jucătorul îl ajută pe traficantul de arme Oscar Guzman să fure un avion de atac Titan 250 D de la producătorul de…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/58/OscarGuzmanFliesAgain-GTAO-Artwork.jpg/revision/latest?cb=20250228154903" alt="Oscar Guzman Flies Again" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 După cumpărarea McKenzie Field Hangar, jucătorul îl ajută pe traficantul de arme Oscar Guzman să fure un avion de atac Titan 250 D de la producătorul de arme Eberhard. Pregătirile adună un Mogul, bruiaje de semnal, un DH-7 Iron Mule și muniție; avionul furat este apoi folosit împotriva țintelor Eberhard înainte ca Oscar să-l vândă.
 

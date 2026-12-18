@@ -4,6 +4,7 @@ parent: "Guía del desarrollador"
 grand_parent: "Lugares"
 nav_order: 4
 permalink: "/es/gta-v/places/guide/recipes.html"
+description: "Four short, tested-pattern recipes: load a property with a style, switch the style for everyone from the server, detect \"player is inside\" without a…"
 lang: "es"
 generated: true
 ---

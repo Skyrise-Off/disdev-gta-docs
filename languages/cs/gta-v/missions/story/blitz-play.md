@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 37
 nav_exclude: true
 permalink: "/cs/gta-v/missions/story/blitz-play.html"
+description: "Tato mise je loupež: Blitz Play."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Tato mise je loupež: [Blitz Play](../../heists/blitz-play.md).
 
 
 <small>Zdroje: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

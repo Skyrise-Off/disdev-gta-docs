@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
 permalink: "/es/gta-vi/missions/chapter-2.html"
+description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Capítulo 2: Paradise Lost
 
 Port Gellhorn.
-
-<small>Las descripciones técnicas están en inglés.</small>
 
 <section class="dd-mission"><p><strong>1. What's in the Bag?</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Starlet Motel, Port Gellhorn</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Chapter 2 opens at the motel with Jason injured.</details></section>
 
@@ -46,3 +45,5 @@ Port Gellhorn.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Consultado el 2026-12-17.
+
+<small>Las descripciones técnicas están en inglés.</small>

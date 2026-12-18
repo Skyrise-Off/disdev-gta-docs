@@ -31,6 +31,7 @@ cards:
     text: "Aceeași sarcină scrisă pentru fiecare framework"
 permalink: "/ro/fivem/frameworks/"
 icon: "layout-grid"
+description: "Un framework dă serverului jucători cu personaj, job, bani și obiecte. Se alege unul pe server: scripturile îi apelează API-ul."
 lang: "ro"
 generated: true
 ---

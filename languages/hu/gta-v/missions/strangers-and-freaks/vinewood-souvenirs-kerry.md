@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 135
 nav_exclude: true
 permalink: "/hu/gta-v/missions/strangers-and-freaks/vinewood-souvenirs-kerry.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Források: GTA Wiki ([Vinewood Souvenirs - Kerry](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Kerry)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

@@ -3,6 +3,7 @@ title: "Developer tools"
 parent: "FiveM"
 nav_order: 6
 icon: "tool"
+description: "Sites and programs used to find model names, edit the map, read game files and run a server. The links go to the tools themselves."
 lang: "en"
 generated: true
 ---

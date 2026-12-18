@@ -4,6 +4,7 @@ parent: "Finance"
 grand_parent: "Entreprises"
 nav_exclude: true
 permalink: "/fr/gta-v/companies/finance/fleeca.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/companies/finance.html"
@@ -23,7 +24,7 @@ nav_url: "/fr/gta-v/companies/finance.html"
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">1899/1913</span></dd></div>
 <div><dt>Code boursier</dt><dd><span class="vval"><code>LCN: FLC</code></span></dd></div>
-<div><dt>Statut</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Statut</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fichier du logo</dt><dd><span class="vval"><code>Fleeca-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Fleeca](https://gta.fandom.com/wiki/Fleeca)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

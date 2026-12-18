@@ -4,6 +4,7 @@ parent: "Pharmalabore"
 grand_parent: "Unternehmen"
 nav_exclude: true
 permalink: "/de/gta-v/companies/pharma/betta-pharmaceuticals.html"
+description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, daher bleiben sie hier unbekannt."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/companies/pharma.html"
@@ -40,3 +41,5 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

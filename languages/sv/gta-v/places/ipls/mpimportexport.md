@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Platser"
 nav_exclude: true
 permalink: "/sv/gta-v/places/ipls/mpimportexport.html"
+description: "16 IPL, i bokstavsordning. DLC-paket: mpimportexport."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/places/ipls/"

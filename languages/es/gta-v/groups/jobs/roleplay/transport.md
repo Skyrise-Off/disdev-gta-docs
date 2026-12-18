@@ -5,6 +5,7 @@ grand_parent: "Oficios"
 nav_exclude: true
 has_toc: false
 permalink: "/es/gta-v/groups/jobs/roleplay/transport.html"
+description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

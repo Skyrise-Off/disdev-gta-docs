@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 18
 nav_exclude: true
+description: "From a Salvage Yard planning wall, the player picks one of three target cars that rotate weekly, completes a scope-out, planning work and robbery tasks,…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

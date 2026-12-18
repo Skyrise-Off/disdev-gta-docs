@@ -134,6 +134,7 @@ cards:
     badge: "3 vehicule"
 permalink: "/ro/gta-vi/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Toate cele 306 vehicule pe care wiki-ul GTA le listează pentru GTA VI, o pagină pe clasă."
 lang: "ro"
 generated: true
 ---

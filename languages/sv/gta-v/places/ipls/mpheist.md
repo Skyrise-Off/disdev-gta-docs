@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Platser"
 nav_exclude: true
 permalink: "/sv/gta-v/places/ipls/mpheist.html"
+description: "78 IPL, i bokstavsordning. DLC-paket: mpheist."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/places/ipls/"

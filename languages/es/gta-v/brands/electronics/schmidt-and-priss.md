@@ -4,6 +4,7 @@ parent: "Marcas de electrónica"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/es/gta-v/brands/electronics/schmidt-and-priss.html"
+description: "Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí siguen siendo desconocidas."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/brands/electronics.html"
@@ -36,3 +37,5 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Schmidt &amp; Priss](https://gta.fandom.com/wiki/Schmidt_&_Priss)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Luoghi"
 nav_exclude: true
 permalink: "/it/gta-v/places/ipls/mpgunrunning.html"
+description: "17 IPL, in ordine alfabetico. Pacchetto/i DLC: mpgunrunning."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/places/ipls/"

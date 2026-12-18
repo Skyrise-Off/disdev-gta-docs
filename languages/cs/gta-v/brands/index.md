@@ -119,6 +119,7 @@ cards:
     icon: "tag"
 permalink: "/cs/gta-v/brands/"
 icon: "tag"
+description: "Smyšlené značky GTA V a GTA Online: výrobci vozidel, výrobci zbraní a značky výrobků (oblečení, nápoje, jídlo, elektronika…). Firmy jsou ve Firmách."
 lang: "cs"
 generated: true
 ---

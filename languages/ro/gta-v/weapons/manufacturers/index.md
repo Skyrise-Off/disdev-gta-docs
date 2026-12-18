@@ -7,6 +7,7 @@ has_children: true
 has_toc: false
 permalink: "/ro/gta-v/weapons/manufacturers/"
 icon: "building-factory-2"
+description: "Producătorii de arme din GTA V și GTA Online numiți de GTA Wiki, cu armele lor."
 lang: "ro"
 generated: true
 ---

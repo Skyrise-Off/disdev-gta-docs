@@ -41,6 +41,7 @@ cards:
     icon: "tool"
 permalink: "/da/fivem/"
 icon: "code"
+description: "Opslagsværk for FiveM-udviklere: hvordan en ressource virker, de vigtigste frameworks og biblioteker og fællesskabets værktøjer. Hver side angiver sine kilder."
 lang: "da"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/criminals-independents.html"
+description: "Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

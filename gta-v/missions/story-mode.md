@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 has_toc: false
 icon: "flag"
+description: "The 73 rows of the GTA Wiki list, in its order, by part of the story. Each card opens the mission page; the script name has a copy button."
 lang: "en"
 generated: true
 ---

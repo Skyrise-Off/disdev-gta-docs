@@ -4,6 +4,7 @@ parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/groups/national-park-rangers.html"
+description: "Rangers keep the peace inside parks but do not chase wanted players and attacking them adds no stars. Stations at Moreau Pass State Park and Belpoint.…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

@@ -3,6 +3,7 @@ title: "Independent criminals (catch-all)"
 parent: "Gangs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

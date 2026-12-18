@@ -4,6 +4,7 @@ parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/final-chapter-mc.html"
+description: "Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

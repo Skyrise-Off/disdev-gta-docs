@@ -4,6 +4,7 @@ parent: "Alkohol"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/alcohol/logger-beer.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/brands/alcohol.html"
@@ -23,7 +24,7 @@ nav_url: "/da/gta-v/brands/alcohol.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">Unknown (), 1874 (HD Universe)</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval"><code>LCN: LOG</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>LoggerBeer-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Logger Beer](https://gta.fandom.com/wiki/Logger_Beer)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

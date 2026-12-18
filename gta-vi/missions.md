@@ -25,6 +25,7 @@ cards:
     url: "/gta-vi/missions/chapter-5.html"
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "7"
+description: "The 91 main missions of GTA VI: a prologue and five chapters. Names, chapters and counts agree across three sources; givers, places and summaries come…"
 lang: "en"
 generated: true
 ---

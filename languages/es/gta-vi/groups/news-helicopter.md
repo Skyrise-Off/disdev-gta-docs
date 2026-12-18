@@ -4,6 +4,7 @@ parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/news-helicopter.html"
+description: "A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

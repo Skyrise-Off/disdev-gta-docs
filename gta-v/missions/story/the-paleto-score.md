@@ -4,6 +4,7 @@ parent: "Story missions"
 grand_parent: "Missions"
 nav_order: 47
 nav_exclude: true
+description: "This mission is a heist: The Paleto Score."
 lang: "en"
 generated: true
 nav_url: "/gta-v/missions/story-mode.html"

@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Steder"
 nav_exclude: true
 permalink: "/da/gta-v/places/ipls/mptuner.html"
+description: "7 IPL, alfabetisk. DLC-pakke(r): mptuner."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/places/ipls/"

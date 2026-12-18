@@ -6,6 +6,7 @@ nav_order: 7
 nav_exclude: true
 icon: "car"
 permalink: "/da/gta-vi/vehicles/catalogue/supercars.html"
+description: "9 køretøjer, heraf 1 nye i GTA VI. Køretøjskatalog · Køretøjsklasser · Køretøjsmærker"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/vehicles/catalogue/"

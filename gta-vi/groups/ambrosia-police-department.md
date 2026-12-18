@@ -3,6 +3,7 @@ title: "Ambrosia Police Department (APD)"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Police of Ambrosia described as corrupt: it ignores the Final Chapter MC's crimes. Shown behind Jason at a gas station in official art. Livery: white, black…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

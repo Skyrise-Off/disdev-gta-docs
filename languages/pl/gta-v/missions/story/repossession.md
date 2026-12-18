@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 3
 nav_exclude: true
 permalink: "/pl/gta-v/missions/story/repossession.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/story-mode.html"
@@ -47,3 +48,5 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 - Lamar is available for friend activities
 
 <small>Źródła: GTA Wiki ([Repossession](https://gta.fandom.com/wiki/Repossession)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

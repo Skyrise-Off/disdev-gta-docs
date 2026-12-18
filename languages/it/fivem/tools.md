@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 6
 permalink: "/it/fivem/tools.html"
 icon: "tool"
+description: "Siti e programmi per trovare i nomi dei modelli, modificare la mappa, leggere i file del gioco e gestire un server. I link portano agli strumenti stessi."
 lang: "it"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 22
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-kortz-center-heist.html"
+description: "Mr. Faber felbéreli a játékost, hogy lopjon el egy értékes festményt a Kortz Center művészeti múzeum széfjéből; a tervezés egy kúria Art Studiójából folyik.…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 Mr. Faber felbéreli a játékost, hogy lopjon el egy értékes festményt a Kortz Center művészeti múzeum széfjéből; a tervezés egy kúria Art Studiójából folyik. A Cayo Perico-hoz hasonlóan egyedül is teljesíthető, a személyzeti ajtón, a tetőablakon, a rakodórámpán vagy a csatornán át bejutva, és a kifizetés csökken, ha kamerafelvételek vagy szemtanú őrök maradnak hátra; a vezető el is adhatja a festményt, vagy megtarthatja dekorációnak.
 

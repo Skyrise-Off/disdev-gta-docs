@@ -6,6 +6,7 @@ nav_order: 21
 search_exclude: true
 permalink: "/tr/gta-v/weapons/components.html"
 icon: "puzzle"
+description: "Oyundaki 455 silah parçası, türe göre, her birini kabul eden silahlarla."
 lang: "tr"
 generated: true
 ---

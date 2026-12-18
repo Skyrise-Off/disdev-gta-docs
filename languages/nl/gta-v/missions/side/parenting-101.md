@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 76
 nav_exclude: true
 permalink: "/nl/gta-v/missions/side/parenting-101.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ De wiki noemt geen gouden-medaille-doel.
 
 
 <small>Bronnen: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

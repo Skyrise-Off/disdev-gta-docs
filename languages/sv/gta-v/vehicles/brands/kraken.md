@@ -4,6 +4,7 @@ parent: "Fordonsmärken"
 grand_parent: "Fordon"
 nav_exclude: true
 permalink: "/sv/gta-v/vehicles/brands/kraken.html"
+description: "Källa: spelets fordonslista (visningsnamn på engelska), med hash och DLC från FiveM-dokumentationen. 1 post."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/vehicles/brands/"

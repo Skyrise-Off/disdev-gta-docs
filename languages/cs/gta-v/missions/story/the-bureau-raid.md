@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 59
 nav_exclude: true
 permalink: "/cs/gta-v/missions/story/the-bureau-raid.html"
+description: "Tato mise je loupež: The Bureau Raid."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/story-mode.html"
@@ -49,3 +50,5 @@ Tato mise je loupež: [The Bureau Raid](../../heists/the-bureau-raid.md).
 
 
 <small>Zdroje: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

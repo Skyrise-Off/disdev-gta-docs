@@ -6,6 +6,7 @@ nav_order: 12
 nav_exclude: true
 icon: "plane"
 permalink: "/fr/gta-vi/vehicles/catalogue/aircraft.html"
+description: "17 véhicules, dont 5 nouveaux dans GTA VI. Catalogue des véhicules · Classes de véhicules · Marques de véhicules"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/vehicles/catalogue/"

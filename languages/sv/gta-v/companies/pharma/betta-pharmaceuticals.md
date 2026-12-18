@@ -4,6 +4,7 @@ parent: "Läkemedelslabb"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/pharma/betta-pharmaceuticals.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/pharma.html"
@@ -40,3 +41,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

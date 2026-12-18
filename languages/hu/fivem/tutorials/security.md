@@ -4,6 +4,7 @@ parent: "Útmutatók"
 grand_parent: "FiveM"
 nav_order: 12
 permalink: "/hu/fivem/tutorials/security.html"
+description: "A few settings and habits stop most attacks on a new FiveM server. Do them before you open the server to the public."
 lang: "hu"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 4
 nav_exclude: true
 permalink: "/pl/gta-v/characters/scenario.html"
+description: "Modele: 152, alfabetycznie. *Typ* to typ peda z danych gry; *Nazwa* to nazwa w grze, jeśli istnieje."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/characters/"

@@ -118,6 +118,7 @@ cards:
     text: "2 brands"
     icon: "tag"
 icon: "tag"
+description: "Fictional brands of GTA V and GTA Online: vehicle makers, weapon makers and the brands of products (clothes, drinks, food, electronics…). Businesses are in…"
 lang: "en"
 generated: true
 ---

@@ -6,6 +6,7 @@ nav_order: 9
 nav_exclude: true
 icon: "truck-delivery"
 permalink: "/cs/gta-vi/vehicles/catalogue/vans.html"
+description: "Vozidla: 14, z toho nová v GTA VI: 7. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

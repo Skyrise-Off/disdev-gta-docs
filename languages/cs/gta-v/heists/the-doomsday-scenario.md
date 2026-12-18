@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 14
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-doomsday-scenario.html"
+description: "Akt III a finále loupeže The Doomsday Heist. Tým vjede obrněným vozidlem do tajné základny pod Mount Chiliad, hackne konzole, aby zastavil start rakety,…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/TheDoomsdayScenario-GTAO-JobImage.jpg/revision/latest?cb=20230921114031" alt="The Doomsday Scenario" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akt III a finále loupeže The Doomsday Heist. Tým vjede obrněným vozidlem do tajné základny pod Mount Chiliad, hackne konzole, aby zastavil start rakety, zničí servery AI orbitálním dělem a nakonec pronásleduje Avona Hertze s jetpacky.
 

@@ -101,6 +101,7 @@ cards:
     text: "WEAPON_SMOKEGRENADE"
     icon: "bomb"
 permalink: "/tr/gta-v/weapons/manufacturers/hawk-and-little.html"
+description: "Silah üreticisi: tabancalar, hafif makineli tüfekler, bullpup tüfekler, el bombaları ve fırlatıcılar."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/weapons/manufacturers/"

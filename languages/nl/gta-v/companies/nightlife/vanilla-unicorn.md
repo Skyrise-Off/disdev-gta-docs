@@ -4,6 +4,7 @@ parent: "Uitgaansleven"
 grand_parent: "Bedrijven"
 nav_exclude: true
 permalink: "/nl/gta-v/companies/nightlife/vanilla-unicorn.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/companies/nightlife.html"
@@ -23,7 +24,7 @@ nav_url: "/nl/gta-v/companies/nightlife.html"
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">1984</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval"><code>LCN: UNI</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>VanillaUnicorn-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Vanilla Unicorn](https://gta.fandom.com/wiki/Vanilla_Unicorn)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

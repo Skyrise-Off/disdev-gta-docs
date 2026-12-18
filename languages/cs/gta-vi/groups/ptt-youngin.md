@@ -4,6 +4,7 @@ parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/ptt-youngin.html"
+description: "Young Southside Vice City crew known for viral videos and reckless violence. Its compound can be raided through the Illegal Goods Store bonus."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

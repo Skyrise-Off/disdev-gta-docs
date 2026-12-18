@@ -3,6 +3,7 @@ title: "Enus"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "British maker of ultra-luxury sedans and SUVs."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

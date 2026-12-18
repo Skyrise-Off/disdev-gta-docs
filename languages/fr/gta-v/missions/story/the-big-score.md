@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 70
 nav_exclude: true
 permalink: "/fr/gta-v/missions/story/the-big-score.html"
+description: "Cette mission est un braquage : The Big Score."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Cette mission est un braquage : [The Big Score](../../heists/the-big-score.md).
 
 
 <small>Sources: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

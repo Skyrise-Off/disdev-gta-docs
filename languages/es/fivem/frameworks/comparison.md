@@ -4,6 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 10
 permalink: "/es/fivem/frameworks/comparison.html"
+description: "La misma tarea en cada framework. Los nombres exactos vienen de la documentación de cada framework; compruebe su versión."
 lang: "es"
 generated: true
 ---
@@ -31,5 +32,7 @@ La misma tarea en cada framework. Los nombres exactos vienen de la documentació
 | Datos del jugador (cliente) | <code>ESX.GetPlayerData()</code> | <code>QBCore.Functions.GetPlayerData()</code> | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code> | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code> |
 | Cuentas de dinero | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
 | Licencia | GPL-3.0 | GPL-3.0 | GPL-3.0 | LGPL-3.0 |
+
+<small>Las descripciones técnicas están en inglés.</small>
 
 <small>Versiones: última publicación o versión del manifiesto vista el 2026-12-13.</small>

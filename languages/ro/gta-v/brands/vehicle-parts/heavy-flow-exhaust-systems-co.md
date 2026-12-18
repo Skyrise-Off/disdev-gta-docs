@@ -4,6 +4,7 @@ parent: "Piese auto"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/vehicle-parts/heavy-flow-exhaust-systems-co.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/vehicle-parts.html"
@@ -23,7 +24,7 @@ nav_url: "/ro/gta-v/brands/vehicle-parts.html"
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Stare</dt><dd><span class="vval">unknown</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">Unknown</span></dd></div>
 <div><dt>Fișierul logoului</dt><dd><span class="vval"><code>ExhaustSystemsCo-HeavyFlow-King-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Heavy Flow Exhaust Systems Co.](https://gta.fandom.com/wiki/Heavy_Flow_Exhaust_Systems_Co.)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

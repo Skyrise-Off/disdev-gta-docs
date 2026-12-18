@@ -98,6 +98,7 @@ cards:
     badge: "13"
 permalink: "/pl/gta-v/places/ipls/"
 icon: "list-details"
+description: "IPL (item placement list) to blok mapy, który gra ładuje lub usuwa w całości: stany budynków, wnętrza, rekwizyty misji, obszary DLC. Oto 895 IPL z danych…"
 lang: "pl"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 150
 nav_exclude: true
 permalink: "/cs/gta-v/missions/strangers-and-freaks/still-pulling-favors.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Zdroje: GTA Wiki ([Still Pulling Favors](https://gta.fandom.com/wiki/Still_Pulling_Favors)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

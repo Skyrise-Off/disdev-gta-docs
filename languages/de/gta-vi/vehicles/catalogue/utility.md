@@ -6,6 +6,7 @@ nav_order: 14
 nav_exclude: true
 icon: "tool"
 permalink: "/de/gta-vi/vehicles/catalogue/utility.html"
+description: "9 Fahrzeuge, davon 2 neu in GTA VI. Fahrzeugkatalog · Fahrzeugklassen · Fahrzeugmarken"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/vehicles/catalogue/"

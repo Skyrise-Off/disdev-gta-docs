@@ -4,6 +4,7 @@ parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/kalaga-radicals.html"
+description: "The woods around Mount Kalaga, a national landmark on the northern border of the state, are home to what Rockstar calls hillbilly mystics and paranoid…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

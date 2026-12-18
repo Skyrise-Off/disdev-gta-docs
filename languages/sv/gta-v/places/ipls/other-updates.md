@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Platser"
 nav_exclude: true
 permalink: "/sv/gta-v/places/ipls/other-updates.html"
+description: "13 IPL, i bokstavsordning. DLC-paket: mpbiker, mpheist3, mplowrider, mp2023_01_g9ec, mp2023_01, mpsum2, mpsum."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/places/ipls/"

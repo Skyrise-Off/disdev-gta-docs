@@ -4,6 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/watson-bay-police-department.html"
+description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 21
 nav_exclude: true
 permalink: "/cs/gta-v/heists/oscar-guzman-flies-again.html"
+description: "Po koupi McKenzie Field Hangar pomáhá hráč pašeráku zbraní Oscaru Guzmanovi ukrást bitevní letoun Titan 250 D výrobci zbraní Eberhard. Přípravy obstarají…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/58/OscarGuzmanFliesAgain-GTAO-Artwork.jpg/revision/latest?cb=20250228154903" alt="Oscar Guzman Flies Again" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 Po koupi McKenzie Field Hangar pomáhá hráč pašeráku zbraní Oscaru Guzmanovi ukrást bitevní letoun Titan 250 D výrobci zbraní Eberhard. Přípravy obstarají Mogul, rušičky signálu, DH-7 Iron Mule a munici; ukradený letoun se pak použije proti cílům Eberhard, než ho Oscar prodá.
 

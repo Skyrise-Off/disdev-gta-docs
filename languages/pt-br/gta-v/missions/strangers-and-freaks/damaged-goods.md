@@ -5,6 +5,7 @@ grand_parent: "Missões"
 nav_order: 131
 nav_exclude: true
 permalink: "/pt-br/gta-v/missions/strangers-and-freaks/damaged-goods.html"
+description: "O wiki não lista objetivos de medalha de ouro."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"

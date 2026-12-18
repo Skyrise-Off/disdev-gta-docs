@@ -5,6 +5,7 @@ grand_parent: "Yrken"
 nav_exclude: true
 has_toc: false
 permalink: "/sv/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

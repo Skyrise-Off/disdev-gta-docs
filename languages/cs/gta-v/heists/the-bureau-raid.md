@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 5
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-bureau-raid.html"
+description: "Michael a Franklin se vloupají do budovy FIB, aby ze serverů získali data o Stevu Hainesovi. Buď založí požár a vstoupí převlečení za hasiče (Covert), nebo…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/TheBureauRaid-GTAV-Thumbnail.jpg/revision/latest?cb=20140715185250" alt="The Bureau Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
 
 Michael a Franklin se vloupají do budovy FIB, aby ze serverů získali data o Stevu Hainesovi. Buď založí požár a vstoupí převlečení za hasiče (Covert), nebo se spustí z vrtulníku na střechu (Roof), a pak se probojují dolů a ven z hořící věže.
 

@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 3
 nav_exclude: true
 permalink: "/ro/gta-v/heists/blitz-play.html"
+description: "La ordinul agentului FIB Steve Haines, cei trei protagoniști atacă un camion blindat al IAA care transportă bani din droguri. O mașină de gunoi blochează…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
 
 La ordinul agentului FIB Steve Haines, cei trei protagoniști atacă un camion blindat al IAA care transportă bani din droguri. O mașină de gunoi blochează strada, o mașină de tractare lovește duba, ușile ei sunt aruncate în aer, iar echipa respinge poliția și unitățile NOOSE înainte de a da foc mașinii de gunoi pentru a-și acoperi fuga.
 

@@ -3,6 +3,7 @@ title: "Troubleshooting"
 parent: "Developer guide"
 grand_parent: "Places"
 nav_order: 5
+description: "When an interior is black, empty, missing a floor, flickering or \"mixed up\", the cause is nearly always one of a short list. This page gives the symptom…"
 lang: "en"
 generated: true
 ---

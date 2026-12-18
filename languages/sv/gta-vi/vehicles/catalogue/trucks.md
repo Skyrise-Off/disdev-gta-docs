@@ -6,6 +6,7 @@ nav_order: 13
 nav_exclude: true
 icon: "truck"
 permalink: "/sv/gta-vi/vehicles/catalogue/trucks.html"
+description: "12 fordon, varav 4 nya i GTA VI. Fordonskatalog · Fordonsklasser · Fordonsmärken"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/vehicles/catalogue/"

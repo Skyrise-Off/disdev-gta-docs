@@ -455,6 +455,7 @@ cards:
     icon: "building-store"
 permalink: "/hu/gta-v/companies/"
 icon: "building-store"
+description: "A GTA V és a GTA Online cégei és üzletei, fajta szerint. Minden kártya megadja a logót, az üzlet típusát, a játékokat, a helyszíneket és ha ismert, a…"
 lang: "hu"
 generated: true
 ---

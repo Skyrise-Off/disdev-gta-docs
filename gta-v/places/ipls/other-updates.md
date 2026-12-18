@@ -3,6 +3,7 @@ title: "IPLs: Other updates"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "13 IPL(s), in alphabetical order. DLC pack(s): mpbiker, mpheist3, mplowrider, mp2023_01_g9ec, mp2023_01, mpsum2, mpsum."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

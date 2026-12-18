@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 18
 nav_exclude: true
 permalink: "/tr/gta-v/heists/salvage-yard-robberies.html"
+description: "Bir Salvage Yard'ın planlama duvarından oyuncu, her hafta değişen üç hedef arabadan birini seçer, keşif, planlama işleri ve soygun görevlerini tamamlar,…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/de/SalvageYardRobberies-GTAOe-NewswirePromo.jpg/revision/latest?cb=20231212153102" alt="Salvage Yard Robberies" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
 
 Bir Salvage Yard'ın planlama duvarından oyuncu, her hafta değişen üç hedef arabadan birini seçer, keşif, planlama işleri ve soygun görevlerini tamamlar, ardından arabayı çalar. Araba Yusuf Amir'e satılabilir ya da hurda için parçalanabilir; bazı hedefler daha sonra kişisel araç olarak alınabilir.
 

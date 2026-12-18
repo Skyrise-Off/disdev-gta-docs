@@ -4,6 +4,7 @@ parent: "Imprensa"
 grand_parent: "Empresas"
 nav_exclude: true
 permalink: "/pt-br/gta-v/companies/press/talkin-balls.html"
+description: "Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/companies/press.html"
@@ -36,3 +37,5 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 <small>Fontes: GTA Wiki ([Talkin' Balls!](https://gta.fandom.com/wiki/Talkin'_Balls!)). Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

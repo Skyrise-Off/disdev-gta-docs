@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 4
 has_toc: false
 permalink: "/pl/gta-vi/weapons/shotguns.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 ---

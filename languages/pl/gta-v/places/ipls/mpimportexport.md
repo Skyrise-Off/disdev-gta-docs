@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Miejsca"
 nav_exclude: true
 permalink: "/pl/gta-v/places/ipls/mpimportexport.html"
+description: "16 IPL, alfabetycznie. Pakiet(y) DLC: mpimportexport."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/places/ipls/"

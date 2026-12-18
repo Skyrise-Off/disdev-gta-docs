@@ -4,6 +4,7 @@ parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/shakedowns.html"
+description: "Brian lets Jason live rent-free as long as he helps with local shakedowns. The rap duo Real Dimez turned its time shaking down local dealers into money…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

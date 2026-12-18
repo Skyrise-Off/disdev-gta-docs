@@ -4,6 +4,7 @@ parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/police-grassrivers.html"
+description: "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

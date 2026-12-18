@@ -4,6 +4,7 @@ parent: "Eğitimler"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/tr/fivem/tutorials/install-windows.html"
+description: "Run a FiveM server (FXServer) on a Windows PC or a Windows server, with the txAdmin web panel that comes inside it. About 15 minutes."
 lang: "tr"
 generated: true
 ---

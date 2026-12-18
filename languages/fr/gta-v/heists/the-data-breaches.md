@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 12
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-data-breaches.html"
+description: "Acte I de The Doomsday Heist. Aux côtés de Lester et d'Avon Hertz, l'équipe traverse une base de l'IAA attaquée, nettoie le niveau des serveurs et utilise…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

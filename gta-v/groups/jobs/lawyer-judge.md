@@ -4,6 +4,7 @@ parent: "Public services"
 grand_parent: "Roleplay jobs"
 nav_order: 29
 nav_exclude: true
+description: "The legal side of a server: lawyers defend players, judges run hearings."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

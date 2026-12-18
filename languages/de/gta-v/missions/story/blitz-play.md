@@ -5,6 +5,7 @@ grand_parent: "Missionen"
 nav_order: 37
 nav_exclude: true
 permalink: "/de/gta-v/missions/story/blitz-play.html"
+description: "Diese Mission ist ein Überfall: Blitz Play."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Diese Mission ist ein Überfall: [Blitz Play](../../heists/blitz-play.md).
 
 
 <small>Quellen: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

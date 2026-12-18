@@ -4,6 +4,7 @@ parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/kalaga-radicals.html"
+description: "The woods around Mount Kalaga, a national landmark on the northern border of the state, are home to what Rockstar calls hillbilly mystics and paranoid…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

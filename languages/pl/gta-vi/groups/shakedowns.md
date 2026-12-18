@@ -4,6 +4,7 @@ parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/shakedowns.html"
+description: "Brian lets Jason live rent-free as long as he helps with local shakedowns. The rap duo Real Dimez turned its time shaking down local dealers into money…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

@@ -4,6 +4,7 @@ parent: "Banky"
 grand_parent: "Firmy"
 nav_exclude: true
 permalink: "/cs/gta-v/companies/banks/pacific-standard-public-deposit-bank.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/companies/banks.html"

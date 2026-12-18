@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 59
 nav_exclude: true
 permalink: "/nl/gta-v/missions/story/the-bureau-raid.html"
+description: "Deze missie is een overval: The Bureau Raid."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
@@ -49,3 +50,5 @@ Deze missie is een overval: [The Bureau Raid](../../heists/the-bureau-raid.md).
 
 
 <small>Bronnen: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

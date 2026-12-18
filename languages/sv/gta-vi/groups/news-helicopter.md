@@ -4,6 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/news-helicopter.html"
+description: "A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

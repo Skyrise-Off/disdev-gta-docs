@@ -6,6 +6,7 @@ nav_order: 10
 nav_exclude: true
 icon: "motorbike"
 permalink: "/cs/gta-vi/vehicles/catalogue/motorcycles-and-bicycles.html"
+description: "Vozidla: 29, z toho nová v GTA VI: 12. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

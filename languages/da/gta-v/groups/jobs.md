@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/da/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Hvad spillet viser som erhverv, derefter standarderhvervene i ESX Legacy, QBCore og Qbox og til sidst roleplay-idéer, der knytter et erhverv til spillets…"
 lang: "da"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Erhverv
 
 Hvad spillet viser som erhverv, derefter standarderhvervene i ESX Legacy, QBCore og Qbox og til sidst roleplay-idéer, der knytter et erhverv til spillets køretøjer og peds.
-
-<small>Tekniske beskrivelser er på engelsk.</small>
 
 {% include cards.html items=page.cards %}

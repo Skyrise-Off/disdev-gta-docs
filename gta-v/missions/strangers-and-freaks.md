@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 has_toc: false
 icon: "flag"
+description: "Missions given by the strangers and freaks met around the map, by character. The scripts of each character are listed under its name: the scripts do not…"
 lang: "en"
 generated: true
 ---

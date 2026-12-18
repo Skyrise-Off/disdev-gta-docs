@@ -6,6 +6,7 @@ nav_order: 16
 nav_exclude: true
 icon: "tank"
 permalink: "/da/gta-vi/vehicles/catalogue/military.html"
+description: "8 køretøjer, heraf 1 nye i GTA VI. Køretøjskatalog · Køretøjsklasser · Køretøjsmærker"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/vehicles/catalogue/"

@@ -101,6 +101,7 @@ cards:
     text: "WEAPON_SMOKEGRENADE"
     icon: "bomb"
 permalink: "/hu/gta-v/weapons/manufacturers/hawk-and-little.html"
+description: "Fegyvergyártó: pisztolyok, géppisztolyok, bullpup puskák, gránátok és vetők."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/weapons/manufacturers/"

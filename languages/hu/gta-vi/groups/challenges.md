@@ -4,6 +4,7 @@ parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/challenges.html"
+description: "80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

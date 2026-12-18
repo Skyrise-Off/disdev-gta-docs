@@ -27,6 +27,7 @@ cards:
     icon: "book"
 permalink: "/cs/gta-v/places/"
 icon: "map-pin"
+description: "Zóny mapy a IPL (části mapy a interiéry) z GTA V se souřadnicemi pro skripty."
 lang: "cs"
 generated: true
 ---

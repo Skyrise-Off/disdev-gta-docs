@@ -5,6 +5,7 @@ grand_parent: "Zbraně"
 nav_exclude: true
 search_exclude: true
 permalink: "/cs/gta-v/weapons/details/weapon_heavysniper_mk2.html"
+description: "Součásti a barvy podle dokumentace FiveM."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/weapons/sniper-rifles.html"

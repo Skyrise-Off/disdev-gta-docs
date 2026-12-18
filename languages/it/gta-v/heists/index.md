@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/it/gta-v/heists/"
 icon: "moneybag"
+description: "Tutti i colpi della modalità storia di GTA V e di GTA Online, con preparativi, squadra e approcci. I nomi dei colpi, delle missioni, dei luoghi e degli…"
 lang: "it"
 generated: true
 ---

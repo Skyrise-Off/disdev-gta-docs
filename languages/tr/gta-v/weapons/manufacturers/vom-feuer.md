@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/tr/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Avusturyalı silah üreticisi: karabinalar, keskin nişancı tüfekleri, pompalı tüfekler, hafif makineli tüfekler. Ayrıca bakınız: Vom Feuer araç markası."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/weapons/manufacturers/"

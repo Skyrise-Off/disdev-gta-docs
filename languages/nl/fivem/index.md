@@ -41,6 +41,7 @@ cards:
     icon: "tool"
 permalink: "/nl/fivem/"
 icon: "code"
+description: "Naslag voor FiveM-ontwikkelaars: hoe een resource werkt, de belangrijkste frameworks en bibliotheken en de tools van de community. Elke pagina noemt haar…"
 lang: "nl"
 generated: true
 ---

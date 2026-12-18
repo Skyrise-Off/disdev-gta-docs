@@ -4,6 +4,7 @@ parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/stolen-goods.html"
+description: "The Paradise Garage in Watson Bay, an item of the pre-order editions, has a weapon locker and a secure place to deposit stolen goods to be fenced."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 7
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-fleeca-job.html"
+description: "Il colpo tutorial di GTA Online, per due giocatori. Il Driver porta la Kuruma blindata e tiene a bada gli ostaggi mentre il Driller hackera il caveau e…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Il colpo tutorial di GTA Online, per due giocatori. Il Driver porta la Kuruma blindata e tiene a bada gli ostaggi mentre il Driller hackera il caveau e trapana la cassetta di sicurezza 167; i due seminano poi la polizia e vengono portati via da un Cargobob.
 

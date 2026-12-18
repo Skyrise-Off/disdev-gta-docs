@@ -4,6 +4,7 @@ parent: "Trade and media"
 grand_parent: "Roleplay jobs"
 nav_order: 23
 nav_exclude: true
+description: "Journalists who report what happens in the city."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

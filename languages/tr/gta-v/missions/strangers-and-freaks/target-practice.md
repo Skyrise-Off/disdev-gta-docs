@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 103
 nav_exclude: true
 permalink: "/tr/gta-v/missions/strangers-and-freaks/target-practice.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
@@ -40,3 +41,5 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Kaynaklar: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

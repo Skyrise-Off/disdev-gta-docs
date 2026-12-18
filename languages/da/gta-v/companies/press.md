@@ -6,6 +6,7 @@ nav_order: 4
 has_toc: false
 permalink: "/da/gta-v/companies/press.html"
 icon: "building-store"
+description: "22 virksomheder, alfabetisk. Virksomheder med børskode eller kendt virkeligt forbillede har deres egen side."
 lang: "da"
 generated: true
 ---
@@ -42,3 +43,5 @@ generated: true
 </div>
 
 Kilde: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) på GTA Wiki og typekategorierne for hver side, læst via MediaWikis API. Set den 2026-12-13.
+
+<small>Tekniske beskrivelser er på engelsk.</small>

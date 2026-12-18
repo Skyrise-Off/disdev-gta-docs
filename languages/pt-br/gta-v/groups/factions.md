@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/pt-br/gta-v/groups/factions.html"
 icon: "flag"
+description: "Polícia, agências federais, bombeiros e serviços médicos, exército e segurança privada de GTA V e GTA Online. Cada ficha traz os modelos de peds, os…"
 lang: "pt-br"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Facções
 
 Polícia, agências federais, bombeiros e serviços médicos, exército e segurança privada de GTA V e GTA Online. Cada ficha traz os modelos de peds, os veículos, as delegacias e o grupo de relações do jogo.
-
-<small>As descrições técnicas estão em inglês.</small>
 
 {% include cards.html items=page.cards %}

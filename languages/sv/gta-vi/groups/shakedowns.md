@@ -4,6 +4,7 @@ parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/shakedowns.html"
+description: "Brian lets Jason live rent-free as long as he helps with local shakedowns. The rap duo Real Dimez turned its time shaking down local dealers into money…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

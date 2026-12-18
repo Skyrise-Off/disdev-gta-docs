@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
 permalink: "/hu/gta-vi/missions/chapter-2.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Fejezet 2: Paradise Lost
 
 Port Gellhorn.
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 <section class="dd-mission"><p><strong>1. What's in the Bag?</strong></p><dl class="dd-facts"><div><dt>Szereplő</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Hely</dt><dd><span class="vval">Starlet Motel, Port Gellhorn</span></dd></div><div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div></dl><details class="dd-spoiler"><summary>Összefoglaló (spoiler)</summary>Chapter 2 opens at the motel with Jason injured.</details></section>
 
@@ -46,3 +45,5 @@ Port Gellhorn.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Megtekintve: 2026-12-17.
+
+<small>A műszaki leírások angol nyelvűek.</small>

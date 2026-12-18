@@ -6,6 +6,7 @@ nav_order: 16
 nav_exclude: true
 icon: "tank"
 permalink: "/pl/gta-vi/vehicles/catalogue/military.html"
+description: "Pojazdy: 8, w tym nowe w GTA VI: 1. Katalog pojazdów · Klasy pojazdów · Marki pojazdów"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/vehicles/catalogue/"

@@ -6,6 +6,7 @@ nav_order: 2
 nav_exclude: true
 icon: "car"
 permalink: "/de/gta-vi/vehicles/catalogue/muscle-cars.html"
+description: "26 Fahrzeuge, davon 6 neu in GTA VI. Fahrzeugkatalog · Fahrzeugklassen · Fahrzeugmarken"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/vehicles/catalogue/"

@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 3
 nav_exclude: true
 permalink: "/hu/gta-v/heists/blitz-play.html"
+description: "Steve Haines FIB-ügynök parancsára a három főszereplő megtámad egy drogpénzt szállító IAA páncélautót. Egy kukásautó elzárja az utcát, egy autómentő…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
 
 Steve Haines FIB-ügynök parancsára a három főszereplő megtámad egy drogpénzt szállító IAA páncélautót. Egy kukásautó elzárja az utcát, egy autómentő belerohan a furgonba, az ajtajait felrobbantják, a csapat pedig visszaveri a rendőrséget és a NOOSE egységeit, mielőtt felgyújtja a kukásautót, hogy elfedje a menekülést.
 

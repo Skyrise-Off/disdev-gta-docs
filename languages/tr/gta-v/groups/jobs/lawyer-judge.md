@@ -5,6 +5,7 @@ grand_parent: "Roleplay meslekleri"
 nav_order: 29
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/lawyer-judge.html"
+description: "The legal side of a server: lawyers defend players, judges run hearings."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

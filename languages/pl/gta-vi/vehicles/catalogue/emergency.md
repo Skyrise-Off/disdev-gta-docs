@@ -6,6 +6,7 @@ nav_order: 15
 nav_exclude: true
 icon: "ambulance"
 permalink: "/pl/gta-vi/vehicles/catalogue/emergency.html"
+description: "Pojazdy: 7, w tym nowe w GTA VI: 3. Katalog pojazdów · Klasy pojazdów · Marki pojazdów"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/vehicles/catalogue/"

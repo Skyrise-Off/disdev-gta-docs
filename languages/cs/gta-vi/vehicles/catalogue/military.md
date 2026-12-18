@@ -6,6 +6,7 @@ nav_order: 16
 nav_exclude: true
 icon: "tank"
 permalink: "/cs/gta-vi/vehicles/catalogue/military.html"
+description: "Vozidla: 8, z toho nová v GTA VI: 1. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

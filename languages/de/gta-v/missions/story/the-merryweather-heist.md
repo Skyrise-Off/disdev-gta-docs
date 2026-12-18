@@ -5,6 +5,7 @@ grand_parent: "Missionen"
 nav_order: 28
 nav_exclude: true
 permalink: "/de/gta-v/missions/story/the-merryweather-heist.html"
+description: "Diese Mission ist ein Überfall: The Merryweather Heist."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/missions/story-mode.html"
@@ -48,3 +49,5 @@ Diese Mission ist ein Überfall: [The Merryweather Heist](../../heists/the-merry
 
 
 <small>Quellen: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 3
 nav_exclude: true
 permalink: "/fr/gta-v/heists/blitz-play.html"
+description: "Sur ordre de l'agent du FIB Steve Haines, les trois protagonistes attaquent un fourgon blindé de l'IAA transportant de l'argent de la drogue. Une benne à…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/story-mode.html"

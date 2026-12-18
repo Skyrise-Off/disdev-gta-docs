@@ -4,6 +4,7 @@ parent: "Pistols"
 grand_parent: "Weapons"
 nav_exclude: true
 search_exclude: true
+description: "Components and tints as listed by the FiveM documentation."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/weapons/pistols.html"

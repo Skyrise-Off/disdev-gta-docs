@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 4
 permalink: "/da/fivem/libraries.html"
 icon: "puzzle"
+description: "Kode, som andre ressourcer kalder: exports, @resource-filer og hjælpefunktioner. Et bibliotek gør intet alene; dine scripts afhænger af det. Hvert kort…"
 lang: "da"
 generated: true
 ---

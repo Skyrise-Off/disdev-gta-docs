@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 120
 nav_exclude: true
 permalink: "/tr/gta-v/missions/strangers-and-freaks/closing-the-deal.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Kaynaklar: GTA Wiki ([Closing the Deal](https://gta.fandom.com/wiki/Closing_the_Deal)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

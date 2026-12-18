@@ -4,6 +4,7 @@ parent: "Tutoriels"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/fr/fivem/tutorials/resource.html"
+description: "Une ressource est un dossier qui contient un fxmanifest.lua (voir Structure d'une ressource). En installer une, c'est : mettre le dossier au bon endroit, la…"
 lang: "fr"
 generated: true
 ---

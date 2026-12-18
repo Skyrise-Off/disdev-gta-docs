@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 5
 nav_exclude: true
 permalink: "/nl/gta-v/characters/story.html"
+description: "258 model(len), alfabetisch. *Type* is het ped-type van de speldata; *Naam* de naam in het spel als die er is."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/characters/"

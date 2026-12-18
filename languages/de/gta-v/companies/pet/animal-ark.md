@@ -4,6 +4,7 @@ parent: "Haustiere"
 grand_parent: "Unternehmen"
 nav_exclude: true
 permalink: "/de/gta-v/companies/pet/animal-ark.html"
+description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, daher bleiben sie hier unbekannt."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/companies/pet.html"
@@ -36,3 +37,5 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Animal Ark](https://gta.fandom.com/wiki/Animal_Ark)). Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

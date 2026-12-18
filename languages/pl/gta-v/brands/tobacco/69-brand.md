@@ -4,6 +4,7 @@ parent: "Tytoń"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/tobacco/69-brand.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/brands/tobacco.html"
@@ -23,7 +24,7 @@ nav_url: "/pl/gta-v/brands/tobacco.html"
 <div><dt>Parodia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Założona</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Symbol giełdowy</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Plik logo</dt><dd><span class="vval"><code>69Brand-GTA4-logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([69 Brand](https://gta.fandom.com/wiki/69_Brand)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

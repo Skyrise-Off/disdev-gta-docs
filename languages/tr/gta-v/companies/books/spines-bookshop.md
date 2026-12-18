@@ -4,6 +4,7 @@ parent: "Kitapçılar"
 grand_parent: "Şirketler"
 nav_exclude: true
 permalink: "/tr/gta-v/companies/books/spines-bookshop.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/companies/books.html"
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Spines Bookshop](https://gta.fandom.com/wiki/Spines_Bookshop)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

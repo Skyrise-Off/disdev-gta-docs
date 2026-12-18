@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/pl/fivem/resources.html"
 icon: "package"
+description: "Gotowe zasoby, które serwer instaluje i uruchamia: ekwipunek, celowanie, drzwi, paliwo, mapa, głos. Skrypty mogą też wywoływać ich eksporty. Każda karta…"
 lang: "pl"
 generated: true
 ---

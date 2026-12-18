@@ -4,6 +4,7 @@ parent: "Járműalkatrészek"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/vehicle-parts/los-santos-customs.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/vehicle-parts.html"
@@ -36,3 +37,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Los Santos Customs](https://gta.fandom.com/wiki/Los_Santos_Customs)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

@@ -4,6 +4,7 @@ parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/criminals-independents.html"
+description: "Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

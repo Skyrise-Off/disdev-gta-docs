@@ -3,6 +3,7 @@ title: "JoBuilt"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "American maker of heavy trucks and civilian and military aircraft."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

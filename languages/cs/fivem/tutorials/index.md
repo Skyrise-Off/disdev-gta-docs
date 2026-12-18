@@ -67,6 +67,7 @@ cards:
     text: "RCON, Script Hook, oprávnění ACE, tajné údaje, uniklé skripty"
 permalink: "/cs/fivem/tutorials/"
 icon: "rocket"
+description: "Návody krok za krokem pro majitele serverů a vývojáře. Každá stránka má krátký úvod, číslované kroky, příkazy ke zkopírování, tipy a varování, tabulku…"
 lang: "cs"
 generated: true
 ---

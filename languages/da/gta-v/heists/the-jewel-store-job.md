@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 1
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-jewel-store-job.html"
+description: "Michael har brug for penge til at betale sin gæld til Martin Madrazo, så han og Franklin røver smykkebutikken Vangelico med hjælp fra Lester og tre hyrede…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/49/TheJewelStoreJob-GTAV-Montage.jpg/revision/latest?cb=20140405121255" alt="The Jewel Store Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
 
 Michael har brug for penge til at betale sin gæld til Martin Madrazo, så han og Franklin røver smykkebutikken Vangelico med hjælp fra Lester og tre hyrede specialister. Holdet fylder enten butikken med gas gennem en ventil på taget (Smart) eller stormer den åbenlyst (Loud) og flygter derefter på motorcykler gennem regnvandskanalerne til en ventende lastbil.
 

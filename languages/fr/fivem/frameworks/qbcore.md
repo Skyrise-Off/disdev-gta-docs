@@ -4,6 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/fr/fivem/frameworks/qbcore.html"
+description: "Un framework roleplay construit autour de qb-core et d'un ensemble de ressources qb-* (inventaire, garages, banque, téléphone…). Les joueurs sont des…"
 lang: "fr"
 generated: true
 ---
@@ -69,5 +70,7 @@ ensure [qb]
 
 - Chaque fonction serveur de `QBCore.Functions` est aussi un export : `exports['qb-core']:GetPlayer(source)`.
 - `QBCore:Server:OnPlayerLoaded` est un net event envoyé par le client : côté serveur, écoutez `QBCore:Server:PlayerLoaded`.
+
+<small>Les descriptions techniques sont en anglais.</small>
 
 <small>Versions : dernière publication ou version du manifeste vue le 2026-12-13. Sources: <a href="https://docs.qbcore.org/" rel="noopener">Documentation</a>, <a href="https://github.com/qbcore-fivem/qb-core" rel="noopener">GitHub</a>.</small>

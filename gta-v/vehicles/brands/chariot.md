@@ -3,6 +3,7 @@ title: "Chariot"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Source: game vehicle list (display names in English), with hash and DLC from the FiveM documentation. 1 entry."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

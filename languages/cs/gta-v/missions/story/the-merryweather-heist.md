@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 28
 nav_exclude: true
 permalink: "/cs/gta-v/missions/story/the-merryweather-heist.html"
+description: "Tato mise je loupež: The Merryweather Heist."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/story-mode.html"
@@ -48,3 +49,5 @@ Tato mise je loupež: [The Merryweather Heist](../../heists/the-merryweather-hei
 
 
 <small>Zdroje: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

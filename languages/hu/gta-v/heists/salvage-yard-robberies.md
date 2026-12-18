@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 18
 nav_exclude: true
 permalink: "/hu/gta-v/heists/salvage-yard-robberies.html"
+description: "Egy Salvage Yard tervezőfaláról a játékos kiválaszt egyet a hetente cserélődő három célautó közül, elvégzi a felderítést, a tervezési munkát és a rablási…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/de/SalvageYardRobberies-GTAOe-NewswirePromo.jpg/revision/latest?cb=20231212153102" alt="Salvage Yard Robberies" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
 
 Egy Salvage Yard tervezőfaláról a játékos kiválaszt egyet a hetente cserélődő három célautó közül, elvégzi a felderítést, a tervezési munkát és a rablási feladatokat, majd ellopja az autót. Eladhatja Yusuf Amirnak vagy szétszedheti fémhulladéknak, és egyes célpontok később saját járműként megtarthatók.
 

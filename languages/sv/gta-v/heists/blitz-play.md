@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 3
 nav_exclude: true
 permalink: "/sv/gta-v/heists/blitz-play.html"
+description: "På order av FIB-agenten Steve Haines slår de tre huvudpersonerna till mot en pansarbil från IAA med drogpengar. En sopbil blockerar gatan, en bärgningsbil…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
 
 På order av FIB-agenten Steve Haines slår de tre huvudpersonerna till mot en pansarbil från IAA med drogpengar. En sopbil blockerar gatan, en bärgningsbil rammar skåpbilen, dörrarna sprängs upp och teamet slår tillbaka polis och NOOSE-styrkor innan de bränner sopbilen för att dölja flykten.
 

@@ -3,6 +3,7 @@ title: "Annis"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Japanese maker of sport coupes and everyday sedans."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

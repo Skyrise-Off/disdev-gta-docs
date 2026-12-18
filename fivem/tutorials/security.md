@@ -3,6 +3,7 @@ title: "Basic security"
 parent: "Tutorials"
 grand_parent: "FiveM"
 nav_order: 12
+description: "A few settings and habits stop most attacks on a new FiveM server. Do them before you open the server to the public."
 lang: "en"
 generated: true
 ---

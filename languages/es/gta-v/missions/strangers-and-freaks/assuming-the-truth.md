@@ -5,6 +5,7 @@ grand_parent: "Misiones"
 nav_order: 112
 nav_exclude: true
 permalink: "/es/gta-v/missions/strangers-and-freaks/assuming-the-truth.html"
+description: "El wiki no lista objetivos de medalla de oro."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ El wiki no lista objetivos de medalla de oro.
 
 
 <small>Fuentes: GTA Wiki ([Assuming the Truth](https://gta.fandom.com/wiki/Assuming_the_Truth)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

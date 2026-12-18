@@ -5,6 +5,7 @@ grand_parent: "Misiones"
 nav_order: 76
 nav_exclude: true
 permalink: "/es/gta-v/missions/side/parenting-101.html"
+description: "El wiki no lista objetivos de medalla de oro."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ El wiki no lista objetivos de medalla de oro.
 
 
 <small>Fuentes: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

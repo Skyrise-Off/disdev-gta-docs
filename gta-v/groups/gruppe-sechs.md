@@ -4,6 +4,7 @@ parent: "Private security"
 grand_parent: "Factions"
 nav_order: 15
 nav_exclude: true
+description: "A private security company that also offers riot control. The game has two Gruppe Sechs peds, an officer and a driver."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

@@ -3,6 +3,7 @@ title: "IPLs: Further Adventures in Finance and Felony"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "36 IPL(s), in alphabetical order. DLC pack(s): mpexecutive."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

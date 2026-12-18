@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 8
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-prison-break.html"
+description: "Fyra spelare befriar forskaren Maxim Rashkovsky från Bolingbroke. Två tar sig in förklädda till en vakt och en fånge på en stulen fångbuss, en förstör den…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254" alt="The Prison Break" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Fyra spelare befriar forskaren Maxim Rashkovsky från Bolingbroke. Två tar sig in förklädda till en vakt och en fånge på en stulen fångbuss, en förstör den riktiga bussen och ger luftstöd från en helikopter, och piloten flyger ut alla i ett smugglarplan och undviker stridsflygplan.
 

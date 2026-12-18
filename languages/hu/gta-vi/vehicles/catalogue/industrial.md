@@ -6,6 +6,7 @@ nav_order: 17
 nav_exclude: true
 icon: "bulldozer"
 permalink: "/hu/gta-vi/vehicles/catalogue/industrial.html"
+description: "6 jármű, ebből 3 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

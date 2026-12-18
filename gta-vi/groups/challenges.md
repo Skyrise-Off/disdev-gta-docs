@@ -3,6 +3,7 @@ title: "Challenges"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

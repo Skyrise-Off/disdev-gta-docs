@@ -6,6 +6,7 @@ nav_order: 2
 nav_exclude: true
 icon: "car"
 permalink: "/sv/gta-vi/vehicles/catalogue/muscle-cars.html"
+description: "26 fordon, varav 6 nya i GTA VI. Fordonskatalog · Fordonsklasser · Fordonsmärken"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/vehicles/catalogue/"

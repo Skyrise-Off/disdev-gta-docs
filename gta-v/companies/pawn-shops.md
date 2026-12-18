@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 38
 has_toc: false
 icon: "building-store"
+description: "5 businesses, in alphabetical order. Companies with a stock ticker or a known real-world model have their own page."
 lang: "en"
 generated: true
 ---

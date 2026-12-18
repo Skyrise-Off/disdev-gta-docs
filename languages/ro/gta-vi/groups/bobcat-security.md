@@ -4,6 +4,7 @@ parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/bobcat-security.html"
+description: "Security-camera brand logo seen across the state; no vehicles or role documented."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

@@ -6,6 +6,7 @@ nav_order: 1
 nav_exclude: true
 icon: "car"
 permalink: "/sv/gta-vi/vehicles/catalogue/coupes.html"
+description: "18 fordon, varav 6 nya i GTA VI. Fordonskatalog · Fordonsklasser · Fordonsmärken"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/vehicles/catalogue/"

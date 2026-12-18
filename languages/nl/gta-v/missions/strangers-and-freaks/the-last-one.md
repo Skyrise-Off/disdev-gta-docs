@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 146
 nav_exclude: true
 permalink: "/nl/gta-v/missions/strangers-and-freaks/the-last-one.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
@@ -40,3 +41,5 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Bronnen: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

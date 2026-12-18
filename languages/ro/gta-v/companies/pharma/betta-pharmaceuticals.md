@@ -4,6 +4,7 @@ parent: "Laboratoare farmaceutice"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/pharma/betta-pharmaceuticals.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/pharma.html"
@@ -40,3 +41,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

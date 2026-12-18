@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 87
 nav_exclude: true
 permalink: "/ro/gta-v/missions/strangers-and-freaks/what-lies-beneath.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wiki-ul nu listează obiective pentru medalia de aur.
 
 
 <small>Surse: GTA Wiki ([What Lies Beneath](https://gta.fandom.com/wiki/What_Lies_Beneath)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

@@ -22,6 +22,7 @@ cards:
     text: "Uscita, luoghi, personaggi, veicoli e gameplay"
     icon: "beach"
 icon: "home"
+description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V: dati del gioco, nomi in codice, hash e coordinate, ogni…"
 lang: "it"
 generated: true
 ---
@@ -34,7 +35,7 @@ Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a p
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Stelle su GitHub" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Ultimo aggiornamento" height="20"></a></p>
 
 **Non affiliato.** Questo sito non è affiliato, approvato né sostenuto da Rockstar Games o Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online e i nomi citati appartengono ai rispettivi proprietari.
 

@@ -5,6 +5,7 @@ grand_parent: "Trabajos de rol"
 nav_order: 30
 nav_exclude: true
 permalink: "/es/gta-v/groups/jobs/bounty-hunter.html"
+description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

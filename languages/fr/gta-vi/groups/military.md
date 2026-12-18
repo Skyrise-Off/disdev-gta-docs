@@ -4,6 +4,7 @@ parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/military.html"
+description: "Armed forces shown at Mile Zero Air Station (Goose Key); personnel wear Woodland MARPAT and olive clothing."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

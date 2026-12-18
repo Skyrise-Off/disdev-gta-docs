@@ -4,6 +4,7 @@ parent: "GTA V story mode"
 grand_parent: "Heists"
 nav_order: 5
 nav_exclude: true
+description: "Michael and Franklin break into the FIB building to pull data from its servers about Steve Haines. They either start a fire and enter disguised as…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/story-mode.html"

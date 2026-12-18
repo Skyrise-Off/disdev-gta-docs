@@ -4,6 +4,7 @@ parent: "Transport and delivery"
 grand_parent: "Roleplay jobs"
 nav_order: 22
 nav_exclude: true
+description: "Collecting the bins of the city with a garbage truck."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

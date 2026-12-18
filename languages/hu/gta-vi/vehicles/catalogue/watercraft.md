@@ -6,6 +6,7 @@ nav_order: 11
 nav_exclude: true
 icon: "sailboat"
 permalink: "/hu/gta-vi/vehicles/catalogue/watercraft.html"
+description: "28 jármű, ebből 26 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

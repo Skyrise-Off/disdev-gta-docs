@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 11
 nav_exclude: true
+description: "The last of the original heists has four players rob the main Pacific Standard branch. Two players hold the crowd while the others burn through the security…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

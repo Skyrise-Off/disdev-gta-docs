@@ -4,6 +4,7 @@ parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/army.html"
+description: "Jason served in the Army before returning to the Keys. This is part of his past and no army unit is shown."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

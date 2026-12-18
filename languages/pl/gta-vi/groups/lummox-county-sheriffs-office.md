@@ -4,6 +4,7 @@ parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/lummox-county-sheriffs-office.html"
+description: "Sheriff of Lummox County with a SWAT Special Response Unit; no station of its own, cars park at the Highway Patrol station in Moreau. Livery: black and…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

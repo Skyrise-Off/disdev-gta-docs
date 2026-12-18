@@ -4,6 +4,7 @@ parent: "Voertuigmerken"
 grand_parent: "Voertuigen"
 nav_exclude: true
 permalink: "/nl/gta-v/vehicles/brands/penaud.html"
+description: "Franse fabrikant, bekend om een kleine elektrische auto (GTA Online)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/brands/"

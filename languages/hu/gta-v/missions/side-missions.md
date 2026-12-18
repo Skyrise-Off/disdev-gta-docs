@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/hu/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Mellékküldetések sorozat szerint. Lester merényleteinek külön oldaluk van; a The Hotel Assassination történetküldetés is."
 lang: "hu"
 generated: true
 ---
@@ -45,3 +46,5 @@ Mellékküldetések sorozat szerint. Lester merényleteinek külön oldaluk van;
 </div>
 
 Források: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Megtekintve: 2026-12-13.
+
+<small>A műszaki leírások angol nyelvűek.</small>

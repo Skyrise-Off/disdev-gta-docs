@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/da/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Våbenproducent: stormgeværer, haglgeværer, maskingeværer, raketkastere."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/weapons/manufacturers/"

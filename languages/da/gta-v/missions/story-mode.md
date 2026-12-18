@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/da/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "De 73 rækker i GTA Wikis liste, i dens rækkefølge, efter del af historien. Hvert kort åbner missionssiden; scriptnavnet har en kopiknap."
 lang: "da"
 generated: true
 ---
@@ -122,3 +123,5 @@ De 73 rækker i GTA Wikis liste, i dens rækkefølge, efter del af historien. Hv
 Wikien tæller 69 historiemissioner; dens liste giver også kuppene og de tre slutmissioner på egne rækker. Missionsnavne forbliver på engelsk, som i spillet.
 
 Kilder: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Set den 2026-12-13.
+
+<small>Tekniske beskrivelser er på engelsk.</small>

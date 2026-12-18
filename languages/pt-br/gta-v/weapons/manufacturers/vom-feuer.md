@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/pt-br/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Fabricante austríaca de armas: carabinas, fuzis de precisão, escopetas, submetralhadoras. Veja também a marca de veículos Vom Feuer."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/weapons/manufacturers/"

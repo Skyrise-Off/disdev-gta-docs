@@ -6,6 +6,7 @@ nav_order: 23
 nav_exclude: true
 permalink: "/hu/gta-v/vehicles/catalogue/open-wheel.html"
 icon: "steering-wheel"
+description: "Források: a játék járműlistája; megjelenített nevek, hashek, DLC-k és képek a FiveM-dokumentációból (Rockstar Games). Megtekintve: 2026-12-12."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/catalogue/"

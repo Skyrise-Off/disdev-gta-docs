@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
 permalink: "/es/gta-vi/missions/chapter-1.html"
+description: "Leonida Keys (Key Lento, Hamlet, Grassrivers)."
 lang: "es"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Capítulo 1: Just Like Paradise
 
 Leonida Keys (Key Lento, Hamlet, Grassrivers).
-
-<small>Las descripciones técnicas están en inglés.</small>
 
 <section class="dd-mission"><p><strong>1. Prologue</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">prison counsellor</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Hamlet Correctional, then a flashback</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Lucia talks about early release, then a flashback shows the robbery that put her in prison.</details></section>
 
@@ -68,3 +67,5 @@ Leonida Keys (Key Lento, Hamlet, Grassrivers).
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Consultado el 2026-12-17.
+
+<small>Las descripciones técnicas están en inglés.</small>

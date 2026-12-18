@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 4
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-paleto-score.html"
+description: "Michael, Trevor, najatý střelec a Franklin vyloupí malou banku v Paleto Bay, aby financovali pozdější akci pro FIB. V těžkém brnění ukradeném vojenskému…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/20/ThePaletoScore-GTA5.png/revision/latest?cb=20131026173822" alt="The Paleto Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
 
 Michael, Trevor, najatý střelec a Franklin vyloupí malou banku v Paleto Bay, aby financovali pozdější akci pro FIB. V těžkém brnění ukradeném vojenskému konvoji lupiči prochází mezi policií a armádou, zatímco je Franklin nabere buldozerem a uprchnou nákladním vlakem; většina lupu připadne FIB.
 

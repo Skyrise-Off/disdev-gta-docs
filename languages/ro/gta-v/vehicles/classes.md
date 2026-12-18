@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 permalink: "/ro/gta-v/vehicles/classes.html"
 icon: "list-details"
+description: "Numere returnate de nativa GET_VEHICLE_CLASS. Fiecare clasă deschide pagina sa din catalog. Numărătorile provin din lista de vehicule a jocului."
 lang: "ro"
 generated: true
 ---

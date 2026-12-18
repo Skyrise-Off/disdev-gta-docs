@@ -3,6 +3,7 @@ title: "Natives and data"
 parent: "GTA V"
 nav_order: 8
 icon: "code"
+description: "Public technical sources on GTA V (natives, model lists, animations, sounds…)."
 lang: "en"
 generated: true
 ---

@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/cs/gta-v/groups/factions.html"
 icon: "flag"
+description: "Policie, federální úřady, hasiči a záchranáři, armáda a soukromá ochranka z GTA V a GTA Online. Každá karta uvádí modely pedů, vozidla, stanice a skupinu…"
 lang: "cs"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Frakce
 
 Policie, federální úřady, hasiči a záchranáři, armáda a soukromá ochranka z GTA V a GTA Online. Každá karta uvádí modely pedů, vozidla, stanice a skupinu vztahů ze hry.
-
-<small>Technické popisy jsou v angličtině.</small>
 
 {% include cards.html items=page.cards %}

@@ -26,6 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/de/gta-v/vehicles/"
 icon: "car"
+description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 ---

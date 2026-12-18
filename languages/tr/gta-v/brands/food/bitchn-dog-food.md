@@ -4,6 +4,7 @@ parent: "Gıda"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/food/bitchn-dog-food.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/food.html"
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Bitch'n' Dog Food (HD Universe)](https://gta.fandom.com/wiki/Bitch'n'_Dog_Food_%28HD_Universe%29)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

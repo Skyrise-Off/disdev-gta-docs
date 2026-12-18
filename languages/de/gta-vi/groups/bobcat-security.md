@@ -4,6 +4,7 @@ parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/bobcat-security.html"
+description: "Security-camera brand logo seen across the state; no vehicles or role documented."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

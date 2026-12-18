@@ -4,6 +4,7 @@ parent: "Marchi di abbigliamento"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/clothing/caca.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/clothing.html"
@@ -39,3 +40,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Caca](https://gta.fandom.com/wiki/Caca)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

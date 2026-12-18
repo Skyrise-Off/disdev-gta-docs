@@ -4,6 +4,7 @@ parent: "Luchtvaartmaatschappijen"
 grand_parent: "Bedrijven"
 nav_exclude: true
 permalink: "/nl/gta-v/companies/airlines/flyus.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/companies/airlines.html"
@@ -23,7 +24,7 @@ nav_url: "/nl/gta-v/companies/airlines.html"
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">1983</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval"><code>LCN: FUS</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>FlyUS-GTASAde-AltLogo.png</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([FlyUS](https://gta.fandom.com/wiki/FlyUS)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

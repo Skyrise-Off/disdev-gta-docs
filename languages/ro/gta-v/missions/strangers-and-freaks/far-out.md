@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 139
 nav_exclude: true
 permalink: "/ro/gta-v/missions/strangers-and-freaks/far-out.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"

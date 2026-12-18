@@ -6,6 +6,7 @@ nav_order: 14
 nav_exclude: true
 icon: "tool"
 permalink: "/da/gta-vi/vehicles/catalogue/utility.html"
+description: "9 køretøjer, heraf 2 nye i GTA VI. Køretøjskatalog · Køretøjsklasser · Køretøjsmærker"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/vehicles/catalogue/"

@@ -455,6 +455,7 @@ cards:
     icon: "building-store"
 permalink: "/fr/gta-v/companies/"
 icon: "building-store"
+description: "Entreprises et commerces de GTA V et GTA Online, par genre. Chaque carte donne le logo, le type d’activité, les jeux, les lieux et, quand on les connaît,…"
 lang: "fr"
 generated: true
 ---

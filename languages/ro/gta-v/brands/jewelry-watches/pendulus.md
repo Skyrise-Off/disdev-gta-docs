@@ -4,6 +4,7 @@ parent: "Bijuterii și ceasuri"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/jewelry-watches/pendulus.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/jewelry-watches.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Pendulus](https://gta.fandom.com/wiki/Pendulus)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

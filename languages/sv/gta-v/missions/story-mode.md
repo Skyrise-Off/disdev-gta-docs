@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/sv/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "De 73 raderna i GTA Wikis lista, i dess ordning, efter del av berättelsen. Varje kort öppnar uppdragssidan; skriptnamnet har en kopieringsknapp."
 lang: "sv"
 generated: true
 ---
@@ -122,3 +123,5 @@ De 73 raderna i GTA Wikis lista, i dess ordning, efter del av berättelsen. Varj
 Wikin räknar 69 storyuppdrag; dess lista tar också med kupperna och de tre slutuppdragen på egna rader. Uppdragsnamnen förblir på engelska, som i spelet.
 
 Källor: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Hämtad 2026-12-13.
+
+<small>Tekniska beskrivningar är på engelska.</small>

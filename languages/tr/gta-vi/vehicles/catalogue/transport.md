@@ -6,6 +6,7 @@ nav_order: 18
 nav_exclude: true
 icon: "bus"
 permalink: "/tr/gta-vi/vehicles/catalogue/transport.html"
+description: "6 araç, bunların 2 tanesi GTA VI'da yeni. Araç kataloğu · Araç sınıfları · Araç markaları"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/vehicles/catalogue/"

@@ -4,6 +4,7 @@ parent: "Framework’ler"
 grand_parent: "FiveM"
 nav_order: 10
 permalink: "/tr/fivem/frameworks/comparison.html"
+description: "Her framework’te aynı görev. Tam adlar her framework’ün belgelerinden gelir; kullandığınız sürümü kontrol edin."
 lang: "tr"
 generated: true
 ---
@@ -31,5 +32,7 @@ Her framework’te aynı görev. Tam adlar her framework’ün belgelerinden gel
 | Oyuncu verisi (istemci) | <code>ESX.GetPlayerData()</code> | <code>QBCore.Functions.GetPlayerData()</code> | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code> | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code> |
 | Para hesapları | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
 | Lisans | GPL-3.0 | GPL-3.0 | GPL-3.0 | LGPL-3.0 |
+
+<small>Teknik açıklamalar İngilizcedir.</small>
 
 <small>Sürümler: 2026-12-13 tarihinde görülen son yayın veya manifest sürümü.</small>

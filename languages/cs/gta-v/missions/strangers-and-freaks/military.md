@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 144
 nav_exclude: true
 permalink: "/cs/gta-v/missions/strangers-and-freaks/military.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"

@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 37
 nav_exclude: true
 permalink: "/ro/gta-v/missions/story/blitz-play.html"
+description: "Această misiune este un jaf: Blitz Play."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Această misiune este un jaf: [Blitz Play](../../heists/blitz-play.md).
 
 
 <small>Surse: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

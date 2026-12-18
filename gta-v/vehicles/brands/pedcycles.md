@@ -3,6 +3,7 @@ title: "PED Cycles"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Bicycle brand, probably modelled on BMC Switzerland. It never appears on screen: its logo can be found on the Pedal and Metal Cycles website and inside the…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

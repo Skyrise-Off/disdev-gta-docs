@@ -4,6 +4,7 @@ parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/leonida-department-of-corrections.html"
+description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

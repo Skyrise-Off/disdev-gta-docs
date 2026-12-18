@@ -4,6 +4,7 @@ parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/club-dancers.html"
+description: "Boobie Ike turned his street earnings into a business empire of real estate, a strip club and a recording studio. Screenshots show a Vice City club with…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

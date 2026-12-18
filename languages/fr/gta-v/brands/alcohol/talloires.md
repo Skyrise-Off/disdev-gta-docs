@@ -4,6 +4,7 @@ parent: "Alcool"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/alcohol/talloires.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Talloires](https://gta.fandom.com/wiki/Talloires)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

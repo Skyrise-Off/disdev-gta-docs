@@ -5,6 +5,7 @@ grand_parent: "Frakcje"
 nav_order: 21
 nav_exclude: true
 permalink: "/pl/gta-v/groups/iaa.html"
+description: "An intelligence agency. Its headquarters is in Pillbox Hill, Downtown Los Santos, and it keeps a satellite relay station in the Grand Senora Desert. Lester…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

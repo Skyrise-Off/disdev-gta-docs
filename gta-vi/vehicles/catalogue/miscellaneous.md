@@ -5,6 +5,7 @@ grand_parent: "Vehicles and brands"
 nav_order: 21
 nav_exclude: true
 icon: "steering-wheel"
+description: "3 vehicles, 3 of them new in GTA VI. Vehicle catalogue · Vehicle classes · Vehicle brands"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/vehicles/catalogue/"

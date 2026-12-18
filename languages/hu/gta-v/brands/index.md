@@ -119,6 +119,7 @@ cards:
     icon: "tag"
 permalink: "/hu/gta-v/brands/"
 icon: "tag"
+description: "A GTA V és a GTA Online kitalált márkái: járműgyártók, fegyvergyártók és termékmárkák (ruha, ital, étel, elektronika…). A cégek a Cégek részben vannak."
 lang: "hu"
 generated: true
 ---

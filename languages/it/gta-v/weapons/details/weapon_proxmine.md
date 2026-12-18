@@ -5,6 +5,7 @@ grand_parent: "Armi"
 nav_exclude: true
 search_exclude: true
 permalink: "/it/gta-v/weapons/details/weapon_proxmine.html"
+description: "Componenti e colorazioni secondo la documentazione di FiveM."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/weapons/thrown.html"

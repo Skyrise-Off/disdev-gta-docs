@@ -4,6 +4,7 @@ parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/military.html"
+description: "Armed forces shown at Mile Zero Air Station (Goose Key); personnel wear Woodland MARPAT and olive clothing."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 86
 nav_exclude: true
 permalink: "/fr/gta-v/missions/strangers-and-freaks/death-at-sea.html"
+description: "Aucun objectif de médaille d’or listé par le wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

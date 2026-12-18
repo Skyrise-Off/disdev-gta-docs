@@ -4,6 +4,7 @@ parent: "Alkohol"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/alcohol/pi-wasser.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Pißwasser](https://gta.fandom.com/wiki/Pi%C3%9Fwasser)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

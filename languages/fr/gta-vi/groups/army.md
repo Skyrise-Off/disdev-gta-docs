@@ -4,6 +4,7 @@ parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/army.html"
+description: "Jason served in the Army before returning to the Keys. This is part of his past and no army unit is shown."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

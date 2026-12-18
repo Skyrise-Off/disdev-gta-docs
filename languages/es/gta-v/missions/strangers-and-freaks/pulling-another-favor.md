@@ -5,6 +5,7 @@ grand_parent: "Misiones"
 nav_order: 148
 nav_exclude: true
 permalink: "/es/gta-v/missions/strangers-and-freaks/pulling-another-favor.html"
+description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Fuentes: GTA Wiki ([Pulling Another Favor](https://gta.fandom.com/wiki/Pulling_Another_Favor)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

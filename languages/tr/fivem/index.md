@@ -41,6 +41,7 @@ cards:
     icon: "tool"
 permalink: "/tr/fivem/"
 icon: "code"
+description: "FiveM geliştiricileri için başvuru: bir kaynağın nasıl çalıştığı, başlıca framework ve kütüphaneler ve topluluğun araçları. Her sayfa kaynaklarını belirtir."
 lang: "tr"
 generated: true
 ---

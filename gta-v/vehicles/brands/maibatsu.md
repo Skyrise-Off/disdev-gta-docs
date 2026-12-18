@@ -3,6 +3,7 @@ title: "Maibatsu"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Japanese group: cars, motorcycles, trucks and helicopters."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

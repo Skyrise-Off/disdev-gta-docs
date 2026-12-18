@@ -5,6 +5,7 @@ grand_parent: "Fegyverek"
 nav_exclude: true
 search_exclude: true
 permalink: "/hu/gta-v/weapons/details/weapon_railgunxm3.html"
+description: "Alkatrészek és színek a FiveM dokumentációja szerint."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/weapons/heavy.html"

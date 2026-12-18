@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 2
 nav_exclude: true
 permalink: "/hu/gta-v/characters/ambient.html"
+description: "223 modell, ábécérendben. A *Típus* a játék adatainak ped-típusa; a *Név* a játékban látható név, ha van."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/characters/"

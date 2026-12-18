@@ -4,6 +4,7 @@ parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/payday-loans.html"
+description: "Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lose the police. Allies: Yasmani Cabrera. Seen in: unlocked by Credit Check."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

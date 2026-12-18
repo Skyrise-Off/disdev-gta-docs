@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/pl/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "73 wierszy listy GTA Wiki, w jej kolejności, według części fabuły. Każda karta otwiera stronę misji; nazwa skryptu ma przycisk kopiowania."
 lang: "pl"
 generated: true
 ---
@@ -122,3 +123,5 @@ generated: true
 Wiki liczy 69 misji fabularnych; jej lista podaje też napady i trzy misje końcowe w osobnych wierszach. Nazwy misji pozostają po angielsku, jak w grze.
 
 Źródła: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Sprawdzono 2026-12-13.
+
+<small>Opisy techniczne są po angielsku.</small>

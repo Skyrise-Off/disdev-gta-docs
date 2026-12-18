@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 11
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-pacific-standard-job.html"
+description: "V poslední z původních loupeží vyloupí čtyři hráči hlavní pobočku Pacific Standard. Dva hráči drží v šachu dav, zatímco ostatní propálí bezpečnostní mříže…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 V poslední z původních loupeží vyloupí čtyři hráči hlavní pobočku Pacific Standard. Dva hráči drží v šachu dav, zatímco ostatní propálí bezpečnostní mříže termickými náložemi a hacknou trezor; tým pak prchá na motorkách Lectro, skočí z mostu přes kaňon a doletí na padácích k člunu.
 

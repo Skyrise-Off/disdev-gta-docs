@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/base-game.html"
+description: "84 IPL, ábécérendben. DLC-csomag(ok): basegame."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

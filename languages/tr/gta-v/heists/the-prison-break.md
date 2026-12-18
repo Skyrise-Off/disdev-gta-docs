@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 8
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-prison-break.html"
+description: "Dört oyuncu bilim insanı Maxim Rashkovsky'yi Bolingbroke'tan kurtarır. İkisi çalıntı bir nakil otobüsüyle gardiyan ve mahkûm kılığında içeri girer, biri…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254" alt="The Prison Break" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Dört oyuncu bilim insanı Maxim Rashkovsky'yi Bolingbroke'tan kurtarır. İkisi çalıntı bir nakil otobüsüyle gardiyan ve mahkûm kılığında içeri girer, biri gerçek otobüsü yok edip helikopterden hava desteği sağlar, pilot ise savaş uçaklarından kaçarak herkesi bir kaçakçılık uçağıyla uzaklaştırır.
 

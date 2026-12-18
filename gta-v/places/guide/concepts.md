@@ -3,6 +3,7 @@ title: "Concepts"
 parent: "Developer guide"
 grand_parent: "Places"
 nav_order: 1
+description: "You will meet six words in every IPL or interior thread: IPL, interior, entity set, MLO, ytyp and archetype. Mixing them up is the first cause of \"it works…"
 lang: "en"
 generated: true
 ---

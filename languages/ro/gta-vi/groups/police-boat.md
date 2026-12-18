@@ -4,6 +4,7 @@ parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/police-boat.html"
+description: "A top-down screenshot of the Shitzu Squalo boat shows a police boat close by and a police helicopter overhead."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

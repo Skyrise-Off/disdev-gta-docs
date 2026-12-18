@@ -77,6 +77,7 @@ cards:
     icon: "tool"
 permalink: "/ro/gta-v/weapons/"
 icon: "crosshair"
+description: "Toate cele 113 arme ale jocului, pe categorii, și producătorii lor."
 lang: "ro"
 generated: true
 ---

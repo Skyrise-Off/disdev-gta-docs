@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 47
 nav_exclude: true
 permalink: "/cs/gta-v/missions/story/the-paleto-score.html"
+description: "Tato mise je loupež: The Paleto Score."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Tato mise je loupež: [The Paleto Score](../../heists/the-paleto-score.md).
 
 
 <small>Zdroje: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

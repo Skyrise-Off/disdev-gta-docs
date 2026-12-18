@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/ro/fivem/basics/"
 icon: "list-details"
+description: "Din ce e făcută o resursă și cum o rulează serverul. Fiecare pagină e scurtă și trimite la documentația oficială."
 lang: "ro"
 generated: true
 ---

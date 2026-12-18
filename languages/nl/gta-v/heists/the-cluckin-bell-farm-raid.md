@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 19
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-cluckin-bell-farm-raid.html"
+description: "Een reeks missies in overvalstijl zonder eisen aan rang of eigendom, gegeven door LSPD-agent Vincent Effenburger. Na vijf voorbereidingsmissies valt de…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432" alt="The Cluckin' Bell Farm Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 Een reeks missies in overvalstijl zonder eisen aan rang of eigendom, gegeven door LSPD-agent Vincent Effenburger. Na vijf voorbereidingsmissies valt de speler een cocaïneoperatie van een kartel aan die verborgen zit in de Cluckin' Bell-fabriek in Paleto Bay, waarbij hij binnenkomt met een goederentrein en de aanpak in de laatste voorbereiding wordt gekozen.
 

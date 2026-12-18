@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 9
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-humane-labs-raid.html"
+description: "Nachdem ein EMP den Strom der Anlage lahmgelegt hat, springt ein Bodenteam aus zwei Spielern mit dem Fallschirm über Humane Labs ab, holt die…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Nachdem ein EMP den Strom der Anlage lahmgelegt hat, springt ein Bodenteam aus zwei Spielern mit dem Fallschirm über Humane Labs ab, holt die Forschungsdaten und entkommt durch einen gefluteten Kühltunnel. Die anderen zwei Spieler fliegen darüber einen Valkyrie-Kampfhubschrauber, halten Merryweather in Schach und holen das Bodenteam am Strand ab.
 

@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 48
 nav_exclude: true
 permalink: "/sv/gta-v/missions/story/derailed.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/story-mode.html"
@@ -40,3 +41,5 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 
 
 <small>Källor: GTA Wiki ([Derailed](https://gta.fandom.com/wiki/Derailed)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

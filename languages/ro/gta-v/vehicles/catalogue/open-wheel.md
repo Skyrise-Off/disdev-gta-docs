@@ -6,6 +6,7 @@ nav_order: 23
 nav_exclude: true
 permalink: "/ro/gta-v/vehicles/catalogue/open-wheel.html"
 icon: "steering-wheel"
+description: "Clasa de joc nr. 22: 4 vehicule, în ordine alfabetică."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/catalogue/"

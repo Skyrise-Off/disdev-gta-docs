@@ -4,6 +4,7 @@ parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/federal-investigation-bureau.html"
+description: "Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 10
 has_toc: false
 permalink: "/hu/gta-vi/weapons/launchers.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 ---

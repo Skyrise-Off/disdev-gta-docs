@@ -4,6 +4,7 @@ parent: "Bases de FiveM"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/fr/fivem/basics/sv-enforcegamebuild.html"
+description: "sv_enforceGameBuild dit à chaque client quelle mise à jour du jeu (title update et contenu des DLC) charger sur votre serveur. Les véhicules, armes,…"
 lang: "fr"
 generated: true
 ---

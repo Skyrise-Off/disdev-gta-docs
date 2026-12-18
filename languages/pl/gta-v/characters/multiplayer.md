@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 7
 nav_exclude: true
 permalink: "/pl/gta-v/characters/multiplayer.html"
+description: "Modele: 41, alfabetycznie. *Typ* to typ peda z danych gry; *Nazwa* to nazwa w grze, jeśli istnieje."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/characters/"

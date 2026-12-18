@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 18
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/salvage-yard-robberies.html"
+description: "No quadro de planejamento de um Salvage Yard, o jogador escolhe um de três carros-alvo que mudam toda semana, faz um reconhecimento, trabalhos de…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/de/SalvageYardRobberies-GTAOe-NewswirePromo.jpg/revision/latest?cb=20231212153102" alt="Salvage Yard Robberies" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
 
 No quadro de planejamento de um Salvage Yard, o jogador escolhe um de três carros-alvo que mudam toda semana, faz um reconhecimento, trabalhos de planejamento e tarefas do roubo, e então rouba o carro. Ele pode ser vendido a Yusuf Amir ou desmontado como sucata, e alguns alvos podem depois ser resgatados como veículos pessoais.
 

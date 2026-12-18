@@ -4,6 +4,7 @@ parent: "Járműmárkák"
 grand_parent: "Járművek"
 nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/maxwell.html"
+description: "Brit gyártó, kisautókat és bugikat gyárt (GTA Online)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"

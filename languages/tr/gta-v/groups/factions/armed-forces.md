@@ -5,6 +5,7 @@ grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 has_toc: false
 permalink: "/tr/gta-v/groups/factions/armed-forces.html"
+description: "Kaynaklar: GTA Wiki, gta-v-data-dumps. Erişim tarihi: 2026-12-17."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"
@@ -19,3 +20,5 @@ nav_url: "/tr/gta-vi/groups/factions.html"
 </div>
 
 Kaynaklar: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Erişim tarihi: 2026-12-17.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

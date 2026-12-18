@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 3
 permalink: "/da/gta-vi/vehicles/classes.html"
 icon: "list-details"
+description: "Klasserne, som GTA-wikien bruger, efter spillets køretøjsdatabase. Hver klasse åbner sin side."
 lang: "da"
 generated: true
 ---

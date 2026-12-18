@@ -4,6 +4,7 @@ parent: "Háztartási termékek"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/household/horn.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/household.html"
@@ -23,7 +24,7 @@ nav_url: "/hu/gta-v/brands/household.html"
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>Horn-GTAIV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Horn](https://gta.fandom.com/wiki/Horn)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

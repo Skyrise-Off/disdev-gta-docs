@@ -4,6 +4,7 @@ parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/bank-robbers.html"
+description: "Raul Bautista is presented as a seasoned bank robber who is always looking for talent ready to take big risks."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

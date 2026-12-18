@@ -4,6 +4,7 @@ parent: "Farming and daily life"
 grand_parent: "Roleplay jobs"
 nav_order: 38
 nav_exclude: true
+description: "Running a golf club: carts, mowing and service."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

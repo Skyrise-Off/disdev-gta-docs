@@ -4,6 +4,7 @@ parent: "Bases de FiveM"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/fr/fivem/basics/state-bags.html"
+description: "Les state bags sont des paires clé/valeur attachées à une entité, un joueur ou tout le serveur, synchronisées par OneSync. Ils remplacent les rafales…"
 lang: "fr"
 generated: true
 ---

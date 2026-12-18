@@ -4,6 +4,7 @@ parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/news-helicopter.html"
+description: "A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 permalink: "/ro/gta-v/places/zones.html"
 icon: "world"
+description: "Cele 97 zone ale hărții. *Zonă* este valoarea returnată de native-ul GET_NAME_OF_ZONE (cu majuscule în joc), *Nume* numele englezesc din joc. *Centru* este…"
 lang: "ro"
 generated: true
 ---

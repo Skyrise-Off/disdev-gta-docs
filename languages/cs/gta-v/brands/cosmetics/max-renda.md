@@ -4,6 +4,7 @@ parent: "Kosmetika"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/cosmetics/max-renda.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/brands/cosmetics.html"
@@ -37,3 +38,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Max Renda](https://gta.fandom.com/wiki/Max_Renda)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

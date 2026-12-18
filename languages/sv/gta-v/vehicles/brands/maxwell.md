@@ -4,6 +4,7 @@ parent: "Fordonsmärken"
 grand_parent: "Fordon"
 nav_exclude: true
 permalink: "/sv/gta-v/vehicles/brands/maxwell.html"
+description: "Brittisk tillverkare av småbilar och buggyer (GTA Online)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/vehicles/brands/"

@@ -4,6 +4,7 @@ parent: "Fast food"
 grand_parent: "Şirketler"
 nav_exclude: true
 permalink: "/tr/gta-v/companies/fast-food/up-n-atom-burger.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/companies/fast-food.html"
@@ -23,7 +24,7 @@ nav_url: "/tr/gta-v/companies/fast-food.html"
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">1947</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval"><code>LCN: UPA</code></span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>UpNAtom-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Up-n-Atom Burger](https://gta.fandom.com/wiki/Up-n-Atom_Burger)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

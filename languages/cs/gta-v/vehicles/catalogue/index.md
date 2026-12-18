@@ -146,6 +146,7 @@ cards:
     icon: "steering-wheel"
 permalink: "/cs/gta-v/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Všechna vozidla hry (921), jedna stránka na třídu. U každého vozidla je obrázek, zobrazovaný název, název modelu, hash, DLC a značka."
 lang: "cs"
 generated: true
 ---

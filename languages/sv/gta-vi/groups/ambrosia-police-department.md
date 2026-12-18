@@ -4,6 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/ambrosia-police-department.html"
+description: "Police of Ambrosia described as corrupt: it ignores the Final Chapter MC's crimes. Shown behind Jason at a gas station in official art. Livery: white, black…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

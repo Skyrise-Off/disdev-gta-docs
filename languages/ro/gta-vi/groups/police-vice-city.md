@@ -4,6 +4,7 @@ parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/police-vice-city.html"
+description: "A screenshot of Vice City shows a police officer handcuffing two women next to a police car, with a second officer pointing at the ground."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

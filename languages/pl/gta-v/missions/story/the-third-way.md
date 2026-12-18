@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 73
 nav_exclude: true
 permalink: "/pl/gta-v/missions/story/the-third-way.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 
 <small>Źródła: GTA Wiki ([The Third Way](https://gta.fandom.com/wiki/The_Third_Way)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

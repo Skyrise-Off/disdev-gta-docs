@@ -4,6 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/news-helicopter.html"
+description: "A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

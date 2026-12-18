@@ -26,6 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/hu/gta-vi/vehicles/"
 icon: "car"
+description: "The vehicles known for GTA VI, from the GTA Wiki article Vehicles in GTA VI (read on 14 December 2026), and the vehicle brands the wiki lists for the game.…"
 lang: "hu"
 generated: true
 ---

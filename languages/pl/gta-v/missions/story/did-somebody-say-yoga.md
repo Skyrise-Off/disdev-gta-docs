@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 29
 nav_exclude: true
 permalink: "/pl/gta-v/missions/story/did-somebody-say-yoga.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/story-mode.html"
@@ -41,3 +42,5 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 
 
 <small>Źródła: GTA Wiki ([Did Somebody Say Yoga?](https://gta.fandom.com/wiki/Did_Somebody_Say_Yoga?)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

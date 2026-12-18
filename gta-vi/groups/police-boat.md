@@ -3,6 +3,7 @@ title: "Police boat and helicopter"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "A top-down screenshot of the Shitzu Squalo boat shows a police boat close by and a police helicopter overhead."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

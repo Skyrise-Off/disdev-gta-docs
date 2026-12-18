@@ -4,6 +4,7 @@ parent: "Places"
 grand_parent: "GTA V"
 nav_order: 1
 icon: "world"
+description: "The 97 zones of the map. *Zone* is the value returned by the native GET_NAME_OF_ZONE (in capitals in the game), *Name* the English name shown in the game.…"
 lang: "en"
 generated: true
 ---

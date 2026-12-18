@@ -4,6 +4,7 @@ parent: "Police and sheriff"
 grand_parent: "Factions"
 nav_order: 17
 nav_exclude: true
+description: "The police of the city of Los Santos. Its black and white cruisers answer the wanted levels in the city. The department shares some stations with the…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

@@ -6,6 +6,7 @@ nav_order: 6
 nav_exclude: true
 icon: "car"
 permalink: "/pl/gta-vi/vehicles/catalogue/sports-cars.html"
+description: "Pojazdy: 13, w tym nowe w GTA VI: 2. Katalog pojazdów · Klasy pojazdów · Marki pojazdów"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/vehicles/catalogue/"

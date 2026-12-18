@@ -5,6 +5,7 @@ grand_parent: "Missioni"
 nav_order: 1
 nav_exclude: true
 permalink: "/it/gta-v/missions/story/prologue.html"
+description: "Il wiki non elenca obiettivi della medaglia d’oro."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/story-mode.html"
@@ -41,3 +42,5 @@ Il wiki non elenca obiettivi della medaglia d’oro.
 - Access to GTA Online
 
 <small>Fonti: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

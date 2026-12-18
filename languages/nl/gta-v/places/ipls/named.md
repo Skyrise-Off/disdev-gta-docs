@@ -4,6 +4,7 @@ parent: "IPL's"
 grand_parent: "Locaties"
 nav_exclude: true
 permalink: "/nl/gta-v/places/ipls/named.html"
+description: "279 IPL's waarvan plek en doel in de gegevens staan, per soort."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/places/ipls/"

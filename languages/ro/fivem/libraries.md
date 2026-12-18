@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 4
 permalink: "/ro/fivem/libraries.html"
 icon: "puzzle"
+description: "Cod pe care îl apelează alte resurse: exporturi, fișiere @resource și funcții ajutătoare. O bibliotecă nu face nimic singură; scripturile tale depind de ea.…"
 lang: "ro"
 generated: true
 ---

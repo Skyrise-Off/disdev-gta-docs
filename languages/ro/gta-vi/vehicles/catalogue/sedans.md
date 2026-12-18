@@ -6,6 +6,7 @@ nav_order: 5
 nav_exclude: true
 icon: "car"
 permalink: "/ro/gta-vi/vehicles/catalogue/sedans.html"
+description: "29 vehicule, dintre care 15 noi în GTA VI. Catalogul vehiculelor · Clase de vehicule · Mărci de vehicule"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/vehicles/catalogue/"

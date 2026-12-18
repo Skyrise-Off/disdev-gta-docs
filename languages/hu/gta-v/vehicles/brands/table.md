@@ -5,6 +5,7 @@ grand_parent: "Járművek"
 nav_order: 0
 permalink: "/hu/gta-v/vehicles/brands/table.html"
 icon: "list-details"
+description: "A GTA V és a GTA Online márkái (65) egyetlen táblázatban. *Valós ihlet* = fő ihletforrás a GTA Wiki szerint; *Típusok* = a modellek osztályai alapján.…"
 lang: "hu"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Intérieurs"
 grand_parent: "Lieux"
 nav_exclude: true
 permalink: "/fr/gta-v/places/interiors/other-updates.html"
+description: "Sources : DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, mise à jour du jeu v3717) et la documentation FiveM sur les zones."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/places/interiors.html"

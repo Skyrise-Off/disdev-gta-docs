@@ -6,6 +6,7 @@ nav_order: 4
 has_toc: false
 permalink: "/hu/gta-v/companies/press.html"
 icon: "building-store"
+description: "22 cég, ábécérendben. A tőzsdei jellel vagy ismert valódi mintával rendelkező cégeknek külön oldaluk van."
 lang: "hu"
 generated: true
 ---
@@ -42,3 +43,5 @@ generated: true
 </div>
 
 Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája és az egyes oldalak típuskategóriái, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-13.
+
+<small>A műszaki leírások angol nyelvűek.</small>

@@ -56,6 +56,7 @@ cards:
     image: "/assets/images/cards/vi-sources.webp"
     icon: "book"
 icon: "beach"
+description: "What is public about GTA VI: release, places, characters, vehicles and gameplay. Every fact is sourced."
 lang: "en"
 generated: true
 ---

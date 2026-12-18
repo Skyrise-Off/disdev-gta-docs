@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 32
 nav_exclude: true
 permalink: "/nl/gta-v/missions/story/blitz-play-intro.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
@@ -38,3 +39,5 @@ De wiki noemt geen gouden-medaille-doel.
 
 
 <small>Bronnen: GTA Wiki ([Blitz Play Intro](https://gta.fandom.com/wiki/Blitz_Play_Intro)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

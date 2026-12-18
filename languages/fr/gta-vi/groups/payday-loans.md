@@ -4,6 +4,7 @@ parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/payday-loans.html"
+description: "Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lose the police. Allies: Yasmani Cabrera. Seen in: unlocked by Credit Check."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

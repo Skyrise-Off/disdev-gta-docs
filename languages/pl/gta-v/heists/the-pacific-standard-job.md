@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 11
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-pacific-standard-job.html"
+description: "W ostatnim z pierwotnych napadów czterech graczy okrada główny oddział Pacific Standard. Dwóch graczy pilnuje tłumu, a pozostali przepalają kraty…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 W ostatnim z pierwotnych napadów czterech graczy okrada główny oddział Pacific Standard. Dwóch graczy pilnuje tłumu, a pozostali przepalają kraty bezpieczeństwa ładunkami termicznymi i hakują skarbiec; następnie ekipa ucieka na motocyklach Lectro, skacze z mostu nad kanionem i ląduje na spadochronach przy łodzi.
 

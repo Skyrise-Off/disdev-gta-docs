@@ -4,6 +4,7 @@ parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/watson-bay-police-department.html"
+description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

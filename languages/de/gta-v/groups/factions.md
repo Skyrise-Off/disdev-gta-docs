@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/de/gta-v/groups/factions.html"
 icon: "flag"
+description: "Polizei, Bundesbehörden, Feuerwehr und Rettungsdienst, Armee und private Sicherheit von GTA V und GTA Online. Jedes Blatt nennt Ped-Modelle, Fahrzeuge,…"
 lang: "de"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Fraktionen
 
 Polizei, Bundesbehörden, Feuerwehr und Rettungsdienst, Armee und private Sicherheit von GTA V und GTA Online. Jedes Blatt nennt Ped-Modelle, Fahrzeuge, Wachen und die Beziehungsgruppe des Spiels.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>
 
 {% include cards.html items=page.cards %}

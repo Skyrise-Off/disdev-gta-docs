@@ -6,6 +6,7 @@ nav_order: 21
 search_exclude: true
 permalink: "/ro/gta-v/weapons/components.html"
 icon: "puzzle"
+description: "Componentele de arme din joc (455), pe tipuri, cu armele care le acceptă."
 lang: "ro"
 generated: true
 ---

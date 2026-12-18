@@ -3,6 +3,7 @@ title: "Grotti"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Italian maker of sports cars, supercars and hypercars."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

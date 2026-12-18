@@ -47,6 +47,13 @@
     {%- assign dd_new = '"headline":"' | append: site.title | append: '"' -%}
     {%- assign dd_seo = dd_seo | replace: dd_old, dd_new -%}
   {%- endif -%}
+  {%- comment -%} Language of the preview: og:locale of the page language (jekyll-seo-tag writes en_US); description: page.description, written by the build in the page language. {%- endcomment -%}
+  {%- assign dd_i18n = site.data.i18n[page.lang] -%}
+  {%- if dd_i18n.locale -%}
+    {%- assign dd_seo = dd_seo | replace: '<meta property="og:locale" content="en_US" />', '' -%}
+    {%- capture dd_locale %}<meta property="og:locale" content="{{ dd_i18n.locale }}" />{% endcapture -%}
+    {%- assign dd_seo = dd_seo | append: dd_locale -%}
+  {%- endif -%}
   {%- if site.social_image -%}
     {%- assign dd_seo = dd_seo | replace: '<meta name="twitter:card" content="summary" />', '<meta name="twitter:card" content="summary_large_image" />' -%}
   {%- endif -%}
@@ -56,7 +63,7 @@
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1280" />
   <meta property="og:image:height" content="640" />
-  <meta property="og:image:alt" content="{{ site.title }}: {{ site.description | strip | escape }}" />
+  <meta property="og:image:alt" content="{{ site.title }}: {{ dd_i18n.description | default: site.description | strip | escape }}" />
   <meta name="twitter:image" content="{{ site.social_image | absolute_url }}" />
   {%- endif %}
 

@@ -4,6 +4,7 @@ parent: "Mărci de vehicule"
 grand_parent: "Vehicule"
 nav_exclude: true
 permalink: "/ro/gta-v/vehicles/brands/eberhard.html"
+description: "Producător de aeronave și arme (GTA Online, 2024)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/brands/"

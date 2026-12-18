@@ -4,6 +4,7 @@ parent: "Internet"
 grand_parent: "Virksomheder"
 nav_exclude: true
 permalink: "/da/gta-v/companies/internet/lifeinvader.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/companies/internet.html"
@@ -36,3 +37,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Lifeinvader](https://gta.fandom.com/wiki/Lifeinvader)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

@@ -5,6 +5,7 @@ grand_parent: "Trabajos de rol"
 nav_order: 24
 nav_exclude: true
 permalink: "/es/gta-v/groups/jobs/real-estate.html"
+description: "Esta página es una idea de rol, no algo que muestre el juego: solo los nombres y rangos del trabajo salen del código público de los frameworks."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

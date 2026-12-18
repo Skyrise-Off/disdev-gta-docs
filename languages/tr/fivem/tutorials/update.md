@@ -4,6 +4,7 @@ parent: "Eğitimler"
 grand_parent: "FiveM"
 nav_order: 11
 permalink: "/tr/fivem/tutorials/update.html"
+description: "Keeping a server up to date means three things: the server program (artifacts, with txAdmin inside), your resources, and the game build players load."
 lang: "tr"
 generated: true
 ---

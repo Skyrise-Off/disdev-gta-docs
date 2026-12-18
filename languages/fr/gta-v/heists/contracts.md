@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 17
 nav_exclude: true
 permalink: "/fr/gta-v/heists/contracts.html"
+description: "Contrats de vol pris sur le tableau de missions d'un Auto Shop. Chaque contrat comprend deux missions de préparation en Freemode et une finale à réaliser…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

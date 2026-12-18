@@ -3,6 +3,7 @@ title: "Steel Horse"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Motorcycle brand modelled on the defunct US chopper maker American IronHorse; \"steel horse\" is old slang for a motorbike. In GTA V no bike wears its badge.…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

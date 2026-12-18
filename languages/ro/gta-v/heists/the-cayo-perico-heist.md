@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 16
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-cayo-perico-heist.html"
+description: "Planificat dintr-un submarin Kosatka, acest jaf trimite jucătorul pe insula privată a baronului drogurilor Juan Strickler (El Rubio) pentru a fura o țintă…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Planificat dintr-un submarin Kosatka, acest jaf trimite jucătorul pe insula privată a baronului drogurilor Juan Strickler (El Rubio) pentru a fura o țintă principală din complexul său, plus eventuală pradă secundară. Spre deosebire de jafurile anterioare, poate fi jucat în întregime solo, iar insula poate fi accesată și părăsită pe mai multe rute alese liber în timpul finalului.
 

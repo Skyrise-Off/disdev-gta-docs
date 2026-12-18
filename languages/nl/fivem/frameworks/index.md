@@ -31,6 +31,7 @@ cards:
     text: "Dezelfde taak voor elk framework"
 permalink: "/nl/fivem/frameworks/"
 icon: "layout-grid"
+description: "Een framework geeft de server spelers met personage, job, geld en items. Je kiest er één per server: scripts roepen zijn API aan."
 lang: "nl"
 generated: true
 ---

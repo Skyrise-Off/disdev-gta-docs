@@ -4,6 +4,7 @@ parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/gang-operations.html"
+description: "Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the safe, key collectibles and drugs are taken; the safe code is found on site or…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

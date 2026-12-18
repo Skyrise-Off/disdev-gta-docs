@@ -4,6 +4,7 @@ parent: "GTA VI"
 nav_order: 1
 permalink: "/ro/gta-vi/overview.html"
 icon: "rocket"
+description: "Grand Theft Auto VI is the latest main game of the Grand Theft Auto series, released on 19 November 2026, developed and published by Rockstar Games. This…"
 lang: "ro"
 generated: true
 ---

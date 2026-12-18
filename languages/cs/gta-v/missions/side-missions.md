@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/cs/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Vedlejší mise podle série. Lesterovy vraždy mají každá vlastní stránku; The Hotel Assassination je zároveň příběhová mise."
 lang: "cs"
 generated: true
 ---
@@ -45,3 +46,5 @@ Vedlejší mise podle série. Lesterovy vraždy mají každá vlastní stránku;
 </div>
 
 Zdroje: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Navštíveno 2026-12-13.
+
+<small>Technické popisy jsou v angličtině.</small>

@@ -6,6 +6,7 @@ nav_order: 11
 nav_exclude: true
 icon: "sailboat"
 permalink: "/ro/gta-vi/vehicles/catalogue/watercraft.html"
+description: "28 vehicule, dintre care 26 noi în GTA VI. Catalogul vehiculelor · Clase de vehicule · Mărci de vehicule"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/vehicles/catalogue/"

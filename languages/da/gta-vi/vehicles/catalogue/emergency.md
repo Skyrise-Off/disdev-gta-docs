@@ -6,6 +6,7 @@ nav_order: 15
 nav_exclude: true
 icon: "ambulance"
 permalink: "/da/gta-vi/vehicles/catalogue/emergency.html"
+description: "7 køretøjer, heraf 3 nye i GTA VI. Køretøjskatalog · Køretøjsklasser · Køretøjsmærker"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/vehicles/catalogue/"

@@ -4,6 +4,7 @@ parent: "Kledingmerken"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/clothing/croq-a-hoop.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/brands/clothing.html"
@@ -18,7 +19,7 @@ nav_url: "/nl/gta-v/brands/clothing.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Croq-a-Hoop-GTAV-Logo1.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Clothing Store</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Clothing store</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -39,3 +40,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Croq-A-Hoop](https://gta.fandom.com/wiki/Croq-A-Hoop)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

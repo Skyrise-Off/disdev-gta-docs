@@ -4,6 +4,7 @@ parent: "Kultur"
 grand_parent: "Virksomheder"
 nav_exclude: true
 permalink: "/da/gta-v/companies/culture/full-moon-film-theater.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/companies/culture.html"
@@ -36,3 +37,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Full Moon Film Theater](https://gta.fandom.com/wiki/Full_Moon_Film_Theater)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

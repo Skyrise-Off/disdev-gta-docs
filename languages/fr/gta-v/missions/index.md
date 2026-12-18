@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/fr/gta-v/missions/"
 icon: "flag"
+description: "Toutes les missions de GTA V : les missions de l’histoire (une page chacune), les missions secondaires, Inconnus et Détraqués (Strangers and Freaks) et les…"
 lang: "fr"
 generated: true
 ---

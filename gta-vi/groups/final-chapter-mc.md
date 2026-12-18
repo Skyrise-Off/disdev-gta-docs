@@ -3,6 +3,7 @@ title: "Final Chapter MC"
 parent: "Gangs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

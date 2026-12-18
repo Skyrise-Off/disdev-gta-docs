@@ -4,6 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/ambrosia-police-department.html"
+description: "Police of Ambrosia described as corrupt: it ignores the Final Chapter MC's crimes. Shown behind Jason at a gas station in official art. Livery: white, black…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

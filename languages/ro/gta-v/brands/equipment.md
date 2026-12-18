@@ -6,6 +6,7 @@ nav_order: 15
 has_toc: false
 permalink: "/ro/gta-v/brands/equipment.html"
 icon: "tag"
+description: "5 mărci, în ordine alfabetică. Fiecare marcă are pagina ei."
 lang: "ro"
 generated: true
 ---
@@ -25,3 +26,5 @@ generated: true
 </div>
 
 Sursă: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) pe GTA Wiki, încrucișată cu categoriile sale de mărci (Fashion brands, Alcohol brands…), citite prin API-ul MediaWiki. Consultat la 2026-12-13.
+
+<small>Descrierile tehnice sunt în engleză.</small>

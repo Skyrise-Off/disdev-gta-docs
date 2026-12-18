@@ -3,6 +3,7 @@ title: "IPLs: Gunrunning"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "17 IPL(s), in alphabetical order. DLC pack(s): mpgunrunning."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

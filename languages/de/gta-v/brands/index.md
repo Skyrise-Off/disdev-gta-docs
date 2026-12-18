@@ -119,6 +119,7 @@ cards:
     icon: "tag"
 permalink: "/de/gta-v/brands/"
 icon: "tag"
+description: "Fiktive Marken von GTA V und GTA Online: Fahrzeughersteller, Waffenhersteller und Produktmarken (Kleidung, Getränke, Essen, Elektronik…). Unternehmen stehen…"
 lang: "de"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 16
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-cayo-perico-heist.html"
+description: "Von einem Kosatka-U-Boot aus geplant, schickt dieser Überfall den Spieler auf die Privatinsel des Drogenbarons Juan Strickler (El Rubio), um aus seinem…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Von einem Kosatka-U-Boot aus geplant, schickt dieser Überfall den Spieler auf die Privatinsel des Drogenbarons Juan Strickler (El Rubio), um aus seinem Anwesen ein Hauptziel und beliebige Nebenbeute zu stehlen. Anders als frühere Überfälle lässt er sich komplett allein spielen, und die Insel kann im Finale über mehrere frei wählbare Wege betreten und verlassen werden.
 

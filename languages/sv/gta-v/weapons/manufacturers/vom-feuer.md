@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/sv/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Österrikisk vapentillverkare: karbiner, prickskyttegevär, hagelgevär, kulsprutepistoler. Se även fordonsmärket Vom Feuer."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/weapons/manufacturers/"

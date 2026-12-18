@@ -4,6 +4,7 @@ parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/vice-dale-ocean-rescue.html"
+description: "Lifeguards of the beaches around Ocean Beach. Livery: red."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

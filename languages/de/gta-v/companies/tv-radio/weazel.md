@@ -4,6 +4,7 @@ parent: "Fernsehsender"
 grand_parent: "Unternehmen"
 nav_exclude: true
 permalink: "/de/gta-v/companies/tv-radio/weazel.html"
+description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, daher bleiben sie hier unbekannt."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/companies/tv-radio.html"
@@ -37,3 +38,5 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Weazel](https://gta.fandom.com/wiki/Weazel)). Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

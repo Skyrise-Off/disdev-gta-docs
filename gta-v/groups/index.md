@@ -24,6 +24,7 @@ cards:
     badge: "38"
     icon: "tool"
 icon: "users"
+description: "Gangs, police and services, private security and jobs of San Andreas."
 lang: "en"
 generated: true
 ---

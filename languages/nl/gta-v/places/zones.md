@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 permalink: "/nl/gta-v/places/zones.html"
 icon: "world"
+description: "De 97 zones van de kaart. *Zone* is de waarde van de native GET_NAME_OF_ZONE (in hoofdletters in het spel), *Naam* de Engelse naam in het spel. *Midden* is…"
 lang: "nl"
 generated: true
 ---

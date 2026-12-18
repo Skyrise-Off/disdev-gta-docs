@@ -5,6 +5,7 @@ grand_parent: "Fegyverek"
 nav_exclude: true
 search_exclude: true
 permalink: "/hu/gta-v/weapons/details/weapon_compactrifle.html"
+description: "Alkatrészek és színek a FiveM dokumentációja szerint."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/assault-rifles.html"

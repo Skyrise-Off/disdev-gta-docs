@@ -4,6 +4,7 @@ parent: "Køretøjsmærker"
 grand_parent: "Køretøjer"
 nav_exclude: true
 permalink: "/da/gta-v/vehicles/brands/vomfeuer.html"
+description: "Østrigsk våbenproducent; optræder kun som køretøjsmærke på en militærtrailer i spildataene."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/brands/"

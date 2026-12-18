@@ -4,6 +4,7 @@ parent: "Járműalkatrészek"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/vehicle-parts/hayes-auto-body-shop.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/vehicle-parts.html"

@@ -4,6 +4,7 @@ parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/hunting.html"
+description: "After the Veteran Hunted mission Jason hunts and sells carcasses to Bret Vogel's shop; payment depends on how cleanly the animal was killed. Seen in:…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

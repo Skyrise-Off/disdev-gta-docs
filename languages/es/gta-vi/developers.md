@@ -3,6 +3,7 @@ title: "Para desarrolladores"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/es/gta-vi/developers.html"
+description: "Where GTA VI stands for people who make scripts and servers, as of 17 December 2026. The short answer: the game is on consoles only, and nothing is…"
 lang: "es"
 generated: true
 ---
@@ -12,8 +13,6 @@ generated: true
 # Para desarrolladores
 
 Where GTA VI stands for people who make scripts and servers, as of 17 December 2026. The short answer: the game is on consoles only, and nothing is announced for PC or FiveM. We do not publish rumours about a PC date.
-
-<small>Las descripciones técnicas están en inglés.</small>
 
 ## Release and platforms
 
@@ -79,3 +78,5 @@ Nothing official is published: no natives, model names, spawn names or script AP
 - <a href="https://www.rockstargames.com/community-resources/mod-guidelines" target="_blank" rel="noopener">Rockstar Games, Mod Guidelines (official page; text not readable by our tool, content taken from the press report below)</a>
 
 Consultado el 2026-12-17.
+
+<small>Las descripciones técnicas están en inglés.</small>

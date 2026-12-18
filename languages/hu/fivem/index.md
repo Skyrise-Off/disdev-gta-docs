@@ -41,6 +41,7 @@ cards:
     icon: "tool"
 permalink: "/hu/fivem/"
 icon: "code"
+description: "Kézikönyv FiveM-fejlesztőknek: hogyan működik egy erőforrás, a fő keretrendszerek és könyvtárak, és a közösség eszközei. Minden oldal megnevezi a forrásait."
 lang: "hu"
 generated: true
 ---

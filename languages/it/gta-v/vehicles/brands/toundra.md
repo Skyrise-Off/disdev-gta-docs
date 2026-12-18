@@ -4,6 +4,7 @@ parent: "Marche di veicoli"
 grand_parent: "Veicoli"
 nav_exclude: true
 permalink: "/it/gta-v/vehicles/brands/toundra.html"
+description: "Produttore francese di coupé sportive (GTA Online)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/vehicles/brands/"

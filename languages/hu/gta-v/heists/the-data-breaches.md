@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 12
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-data-breaches.html"
+description: "A The Doomsday Heist I. felvonása. Lesterrel és Avon Hertzcel a csapat átküzdi magát egy megtámadott IAA-bázison, megtisztítja a szerverszintet, és a bázis…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/2e/TheDataBreaches-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Data Breaches" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 A The Doomsday Heist I. felvonása. Lesterrel és Avon Hertzcel a csapat átküzdi magát egy megtámadott IAA-bázison, megtisztítja a szerverszintet, és a bázis lövegtornyaival veri vissza a támadást.
 

@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 15
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng engage le joueur et Lester pour braquer la salle des coffres de The Diamond Casino & Resort, en préparant le coup depuis une salle d'arcade…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

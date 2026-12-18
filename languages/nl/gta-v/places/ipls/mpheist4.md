@@ -4,6 +4,7 @@ parent: "IPL's"
 grand_parent: "Locaties"
 nav_exclude: true
 permalink: "/nl/gta-v/places/ipls/mpheist4.html"
+description: "125 IPL('s), alfabetisch. DLC-pakket(ten): mpheist4."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/places/ipls/"

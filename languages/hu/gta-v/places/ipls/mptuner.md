@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/mptuner.html"
+description: "7 IPL, ábécérendben. DLC-csomag(ok): mptuner."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

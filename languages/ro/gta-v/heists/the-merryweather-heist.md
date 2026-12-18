@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 2
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-merryweather-heist.html"
+description: "Trevor, împreună cu Wade și Floyd, îi atrage pe Michael și Franklin în furtul unui dispozitiv experimental pe care Merryweather Security îl transportă pe…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/42/GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg/revision/latest?cb=20140405122351" alt="The Merryweather Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
 
 Trevor, împreună cu Wade și Floyd, îi atrage pe Michael și Franklin în furtul unui dispozitiv experimental pe care Merryweather Security îl transportă pe mare. Fie scufundă nava de marfă care îl transportă și recuperează dispozitivul din epavă (Freighter), fie duc cu elicopterul un mini-submarin la locul de testare din larg și îl iau de pe fundul mării (Offshore). Lester le spune apoi că este o armă pe care trebuie să o returneze.
 

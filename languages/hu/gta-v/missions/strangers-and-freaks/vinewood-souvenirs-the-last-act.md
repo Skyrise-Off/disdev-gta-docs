@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 138
 nav_exclude: true
 permalink: "/hu/gta-v/missions/strangers-and-freaks/vinewood-souvenirs-the-last-act.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Források: GTA Wiki ([Vinewood Souvenirs - The Last Act](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_The_Last_Act)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

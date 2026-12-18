@@ -4,6 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/army.html"
+description: "Jason served in the Army before returning to the Keys. This is part of his past and no army unit is shown."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

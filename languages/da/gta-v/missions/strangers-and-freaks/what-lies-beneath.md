@@ -5,6 +5,7 @@ grand_parent: "Missioner"
 nav_order: 87
 nav_exclude: true
 permalink: "/da/gta-v/missions/strangers-and-freaks/what-lies-beneath.html"
+description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wikien angiver ingen guldmedaljemål.
 
 
 <small>Kilder: GTA Wiki ([What Lies Beneath](https://gta.fandom.com/wiki/What_Lies_Beneath)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

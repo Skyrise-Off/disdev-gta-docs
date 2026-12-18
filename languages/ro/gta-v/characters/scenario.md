@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 4
 nav_exclude: true
 permalink: "/ro/gta-v/characters/scenario.html"
+description: "152 model(e), în ordine alfabetică. *Tip* este tipul de ped din datele jocului; *Nume* numele afișat în joc când există."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/characters/"

@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 107
 nav_exclude: true
 permalink: "/pl/gta-v/missions/strangers-and-freaks/targeted-risk.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Źródła: GTA Wiki ([Targeted Risk](https://gta.fandom.com/wiki/Targeted_Risk)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

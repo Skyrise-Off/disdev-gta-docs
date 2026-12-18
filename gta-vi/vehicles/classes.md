@@ -4,6 +4,7 @@ parent: "Vehicles and brands"
 grand_parent: "GTA VI"
 nav_order: 3
 icon: "list-details"
+description: "The classes the GTA Wiki uses, which follow the vehicle database of the game. Each class opens its page."
 lang: "en"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Roleplay foglalkozások"
 nav_order: 25
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/car-dealer.html"
+description: "Selling vehicles to other players from a showroom."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

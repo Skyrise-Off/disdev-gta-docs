@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/nl/gta-v/groups/factions.html"
 icon: "flag"
+description: "Politie, federale diensten, brandweer en ambulance, leger en particuliere beveiliging van GTA V en GTA Online. Elk blad geeft de ped-modellen, voertuigen,…"
 lang: "nl"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Facties
 
 Politie, federale diensten, brandweer en ambulance, leger en particuliere beveiliging van GTA V en GTA Online. Elk blad geeft de ped-modellen, voertuigen, bureaus en de relatiegroep van het spel.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
 
 {% include cards.html items=page.cards %}

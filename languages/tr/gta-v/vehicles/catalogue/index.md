@@ -146,6 +146,7 @@ cards:
     icon: "steering-wheel"
 permalink: "/tr/gta-v/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Oyunun 921 aracının tamamı, her sınıf için bir sayfa. Her araçta resmi, görünen adı, model adı, hash’i, DLC’si ve markası yer alır."
 lang: "tr"
 generated: true
 ---

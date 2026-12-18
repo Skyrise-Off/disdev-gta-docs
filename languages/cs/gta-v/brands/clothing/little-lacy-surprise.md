@@ -4,6 +4,7 @@ parent: "Oděvní značky"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/clothing/little-lacy-surprise.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/brands/clothing.html"

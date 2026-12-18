@@ -6,6 +6,7 @@ nav_order: 8
 nav_exclude: true
 icon: "car-suv"
 permalink: "/tr/gta-vi/vehicles/catalogue/suvs.html"
+description: "23 araç, bunların 6 tanesi GTA VI'da yeni. Araç kataloğu · Araç sınıfları · Araç markaları"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/vehicles/catalogue/"

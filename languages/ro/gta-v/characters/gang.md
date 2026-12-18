@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 nav_exclude: true
 permalink: "/ro/gta-v/characters/gang.html"
+description: "62 model(e), în ordine alfabetică. *Tip* este tipul de ped din datele jocului; *Nume* numele afișat în joc când există."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/characters/"

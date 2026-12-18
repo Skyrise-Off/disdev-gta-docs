@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 4
 permalink: "/nl/gta-v/missions/gta-online.html"
 icon: "world"
+description: "234 contactmissies van GTA Online van 23 contacten, met de vereiste rang, het aantal spelers en de maximale beloningen volgens de GTA Wiki."
 lang: "nl"
 generated: true
 ---

@@ -6,6 +6,7 @@ nav_order: 9
 has_toc: false
 permalink: "/tr/gta-v/brands/alcohol.html"
 icon: "tag"
+description: "30 marka, alfabetik sırayla. Her markanın kendi sayfası vardır."
 lang: "tr"
 generated: true
 ---
@@ -50,3 +51,5 @@ generated: true
 </div>
 
 Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi, marka kategorileriyle (Fashion brands, Alcohol brands…) kesiştirildi, MediaWiki API ile okundu. Erişim tarihi: 2026-12-13.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

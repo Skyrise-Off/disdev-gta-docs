@@ -4,6 +4,7 @@ parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/ambrosia-bikers.html"
+description: "Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provides the jobs and the local biker gang provides almost everything else. A…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

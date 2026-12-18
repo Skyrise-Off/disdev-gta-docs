@@ -4,6 +4,7 @@ parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/challenges.html"
+description: "80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

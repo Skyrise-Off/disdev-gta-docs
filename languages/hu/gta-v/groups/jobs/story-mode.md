@@ -5,6 +5,7 @@ grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 has_toc: false
 permalink: "/hu/gta-v/groups/jobs/story-mode.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

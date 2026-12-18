@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 17
 nav_exclude: true
 permalink: "/pl/gta-v/heists/contracts.html"
+description: "Zlecenia rabunkowe z tablicy zleceń Auto Shop. Każde zlecenie ma dwie misje planowania w Freemode i finał, który trzeba przejechać samochodem klasy Tuner;…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641" alt="Contracts (Auto Shop Robbery Contracts)" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
 
 Zlecenia rabunkowe z tablicy zleceń Auto Shop. Każde zlecenie ma dwie misje planowania w Freemode i finał, który trzeba przejechać samochodem klasy Tuner; łącznie jest ich osiem, a najlepiej płatny jest dodany później Union Depository Contract.
 

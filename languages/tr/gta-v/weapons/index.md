@@ -77,6 +77,7 @@ cards:
     icon: "tool"
 permalink: "/tr/gta-v/weapons/"
 icon: "crosshair"
+description: "Oyunun 113 silahının tamamı, kategorilere göre, üreticileriyle birlikte."
 lang: "tr"
 generated: true
 ---

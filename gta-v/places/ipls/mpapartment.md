@@ -3,6 +3,7 @@ title: "IPLs: Executives and Other Criminals"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "121 IPL(s), in alphabetical order. DLC pack(s): mpapartment."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

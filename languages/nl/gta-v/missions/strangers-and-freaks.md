@@ -6,6 +6,7 @@ nav_order: 3
 has_toc: false
 permalink: "/nl/gta-v/missions/strangers-and-freaks.html"
 icon: "flag"
+description: "Missies van de vreemden en zonderlingen op de kaart, per personage. De scripts van elk personage staan onder zijn naam: ze dragen geen missie-ID, dus…"
 lang: "nl"
 generated: true
 ---
@@ -209,3 +210,5 @@ Scripts: `tonya1`, `tonya2`, `tonya3`, `tonya4`, `tonya5`, `launcher_tonya`
 </div>
 
 Bronnen: [GTA Wiki, Strangers and Freaks](https://gta.fandom.com/wiki/Strangers_and_Freaks), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Geraadpleegd op 2026-12-13.
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -30,6 +30,7 @@ cards:
     placeholder: "compare"
     text: "The same task written for each framework"
 icon: "layout-grid"
+description: "A framework gives the server players with characters, jobs, money and items. Pick one per server: scripts call its API."
 lang: "en"
 generated: true
 ---

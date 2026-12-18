@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 8
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-prison-break.html"
+description: "Négy játékos kiszabadítja Maxim Rashkovsky tudóst Bolingbroke-ból. Ketten egy őrnek és egy rabnak kiadva magukat jutnak be egy lopott rabszállító buszon,…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254" alt="The Prison Break" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Négy játékos kiszabadítja Maxim Rashkovsky tudóst Bolingbroke-ból. Ketten egy őrnek és egy rabnak kiadva magukat jutnak be egy lopott rabszállító buszon, egyikük megsemmisíti az igazi buszt, és helikopterről légi fedezetet nyújt, a pilóta pedig egy csempészrepülővel mindenkit kimenekít, vadászgépek elől kitérve.
 

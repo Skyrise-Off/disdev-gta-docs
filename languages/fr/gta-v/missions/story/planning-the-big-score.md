@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 65
 nav_exclude: true
 permalink: "/fr/gta-v/missions/story/planning-the-big-score.html"
+description: "Aucun objectif de médaille d’or listé par le wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/story-mode.html"
@@ -38,3 +39,5 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

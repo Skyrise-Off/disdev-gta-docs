@@ -4,6 +4,7 @@ parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/vice-dale-ocean-rescue.html"
+description: "Lifeguards of the beaches around Ocean Beach. Livery: red."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

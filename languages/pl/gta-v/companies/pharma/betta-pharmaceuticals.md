@@ -4,6 +4,7 @@ parent: "Laboratoria farmaceutyczne"
 grand_parent: "Firmy"
 nav_exclude: true
 permalink: "/pl/gta-v/companies/pharma/betta-pharmaceuticals.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/companies/pharma.html"
@@ -40,3 +41,5 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Betta Pharmaceuticals](https://gta.fandom.com/wiki/Betta_Pharmaceuticals)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

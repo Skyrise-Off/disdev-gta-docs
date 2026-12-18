@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 1
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-jewel-store-job.html"
+description: "Michael a besoin d'argent pour régler sa dette envers Martin Madrazo : avec Franklin, il braque la bijouterie Vangelico, aidé de Lester et de trois…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/story-mode.html"

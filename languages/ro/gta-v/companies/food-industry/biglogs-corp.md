@@ -4,6 +4,7 @@ parent: "Industrie alimentară"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/food-industry/biglogs-corp.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/food-industry.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Biglogs Corp.](https://gta.fandom.com/wiki/Biglogs_Corp.)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

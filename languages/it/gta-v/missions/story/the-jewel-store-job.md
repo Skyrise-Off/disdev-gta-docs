@@ -5,6 +5,7 @@ grand_parent: "Missioni"
 nav_order: 15
 nav_exclude: true
 permalink: "/it/gta-v/missions/story/the-jewel-store-job.html"
+description: "Questa missione è un colpo: The Jewel Store Job."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Questa missione è un colpo: [The Jewel Store Job](../../heists/the-jewel-store-
 - Ammu-Nation: Special Carbine
 
 <small>Fonti: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

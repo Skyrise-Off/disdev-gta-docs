@@ -3,6 +3,7 @@ title: "Gruppe Sechs"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Armoured-car company. The wiki lists only one vehicle for this game, the Stockade, shown being robbed in the trailer. No locations, uniforms or missions are…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

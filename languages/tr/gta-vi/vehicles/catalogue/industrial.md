@@ -6,6 +6,7 @@ nav_order: 17
 nav_exclude: true
 icon: "bulldozer"
 permalink: "/tr/gta-vi/vehicles/catalogue/industrial.html"
+description: "6 araç, bunların 3 tanesi GTA VI'da yeni. Araç kataloğu · Araç sınıfları · Araç markaları"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/vehicles/catalogue/"

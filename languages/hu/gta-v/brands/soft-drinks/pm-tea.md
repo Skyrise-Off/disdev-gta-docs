@@ -4,6 +4,7 @@ parent: "Üdítőitalok"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/soft-drinks/pm-tea.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/soft-drinks.html"
@@ -36,3 +37,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([PM Tea](https://gta.fandom.com/wiki/PM_Tea)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

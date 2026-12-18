@@ -4,6 +4,7 @@ parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/watson-bay-police-department.html"
+description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

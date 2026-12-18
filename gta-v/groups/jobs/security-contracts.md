@@ -4,6 +4,7 @@ parent: "GTA Online jobs"
 grand_parent: "Jobs"
 nav_order: 9
 nav_exclude: true
+description: "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

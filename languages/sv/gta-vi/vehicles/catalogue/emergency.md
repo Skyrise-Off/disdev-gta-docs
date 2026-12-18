@@ -6,6 +6,7 @@ nav_order: 15
 nav_exclude: true
 icon: "ambulance"
 permalink: "/sv/gta-vi/vehicles/catalogue/emergency.html"
+description: "7 fordon, varav 3 nya i GTA VI. Fordonskatalog · Fordonsklasser · Fordonsmärken"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/vehicles/catalogue/"

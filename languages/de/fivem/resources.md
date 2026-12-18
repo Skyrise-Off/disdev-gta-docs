@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/de/fivem/resources.html"
 icon: "package"
+description: "Einsatzbereite Ressourcen, die ein Server installiert und betreibt: Inventar, Targeting, Türen, Kraftstoff, Karte, Sprache. Skripte können auch ihre Exports…"
 lang: "de"
 generated: true
 ---

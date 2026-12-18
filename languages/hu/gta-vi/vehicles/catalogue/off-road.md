@@ -6,6 +6,7 @@ nav_order: 3
 nav_exclude: true
 icon: "car-4wd"
 permalink: "/hu/gta-vi/vehicles/catalogue/off-road.html"
+description: "8 jármű, ebből 3 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

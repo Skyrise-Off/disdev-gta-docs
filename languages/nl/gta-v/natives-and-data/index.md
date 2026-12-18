@@ -4,6 +4,7 @@ parent: "GTA V"
 nav_order: 8
 permalink: "/nl/gta-v/natives-and-data/"
 icon: "code"
+description: "Openbare technische bronnen over GTA V (natives, modellenlijsten, animaties, geluiden…)."
 lang: "nl"
 generated: true
 ---

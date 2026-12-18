@@ -6,6 +6,7 @@ nav_order: 20
 nav_exclude: true
 icon: "truck"
 permalink: "/cs/gta-vi/vehicles/catalogue/trailers.html"
+description: "Vozidla: 18, z toho nová v GTA VI: 1. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

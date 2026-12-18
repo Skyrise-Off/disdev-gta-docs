@@ -4,6 +4,7 @@ parent: "Finans"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/finance/fleeca.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/finance.html"
@@ -23,7 +24,7 @@ nav_url: "/sv/gta-v/companies/finance.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">1899/1913</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>LCN: FLC</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>Fleeca-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Fleeca](https://gta.fandom.com/wiki/Fleeca)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

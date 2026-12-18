@@ -4,6 +4,7 @@ parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/police-grassrivers.html"
+description: "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

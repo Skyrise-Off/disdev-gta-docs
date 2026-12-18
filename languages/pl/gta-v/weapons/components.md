@@ -6,6 +6,7 @@ nav_order: 21
 search_exclude: true
 permalink: "/pl/gta-v/weapons/components.html"
 icon: "puzzle"
+description: "Komponenty broni w grze według typu (455), z broniami, które je przyjmują."
 lang: "pl"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "GTA Online jobs"
 grand_parent: "Jobs"
 nav_order: 8
 nav_exclude: true
+description: "Buy a Clubhouse, then become the president of your own club from the Interaction Menu. A club has at most 8 members including the president, who start as…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

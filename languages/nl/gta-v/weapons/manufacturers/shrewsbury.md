@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/nl/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Wapenfabrikant: aanvalsgeweren, shotguns, machinegeweren, raketwerpers."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/weapons/manufacturers/"

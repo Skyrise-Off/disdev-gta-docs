@@ -4,6 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/jail.html"
+description: "Lucia was jailed in Leonida Penitentiary, according to her official biography. A screenshot shows two women in orange jumpsuits in handcuffs in a jail, with…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

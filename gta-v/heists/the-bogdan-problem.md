@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 13
 nav_exclude: true
+description: "Act II of The Doomsday Heist. One team reaches a submarine in Stromberg submersible cars and storms it to confront its commander Bogdan, while the other…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

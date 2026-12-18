@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 70
 nav_exclude: true
 permalink: "/sv/gta-v/missions/story/the-big-score.html"
+description: "Det här uppdraget är en kupp: The Big Score."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Det här uppdraget är en kupp: [The Big Score](../../heists/the-big-score.md).
 
 
 <small>Källor: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

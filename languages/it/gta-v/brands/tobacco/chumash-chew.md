@@ -4,6 +4,7 @@ parent: "Tabacco"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/tobacco/chumash-chew.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/tobacco.html"
@@ -18,7 +19,7 @@ nav_url: "/it/gta-v/brands/tobacco.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ChumashChew-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tipo</dt><dd><span class="vval">Tobacco Brand</span></dd></div>
+<div><dt>Tipo</dt><dd><span class="vval">Tobacco brand</span></dd></div>
 <div><dt>Giochi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
@@ -36,3 +37,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Chumash Chew](https://gta.fandom.com/wiki/Chumash_Chew)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

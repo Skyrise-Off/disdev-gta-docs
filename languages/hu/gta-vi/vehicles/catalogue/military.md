@@ -6,6 +6,7 @@ nav_order: 16
 nav_exclude: true
 icon: "tank"
 permalink: "/hu/gta-vi/vehicles/catalogue/military.html"
+description: "8 jármű, ebből 1 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

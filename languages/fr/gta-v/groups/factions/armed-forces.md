@@ -5,6 +5,7 @@ grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 has_toc: false
 permalink: "/fr/gta-v/groups/factions/armed-forces.html"
+description: "Sources: GTA Wiki, gta-v-data-dumps. Consulté le 2026-12-17."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"
@@ -19,3 +20,5 @@ nav_url: "/fr/gta-vi/groups/factions.html"
 </div>
 
 Sources: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Consulté le 2026-12-17.
+
+<small>Les descriptions techniques sont en anglais.</small>

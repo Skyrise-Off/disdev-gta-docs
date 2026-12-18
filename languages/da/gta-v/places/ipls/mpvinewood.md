@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Steder"
 nav_exclude: true
 permalink: "/da/gta-v/places/ipls/mpvinewood.html"
+description: "8 IPL, alfabetisk. DLC-pakke(r): mpvinewood."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/places/ipls/"

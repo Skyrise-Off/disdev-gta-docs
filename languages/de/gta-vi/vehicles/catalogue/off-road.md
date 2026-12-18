@@ -6,6 +6,7 @@ nav_order: 3
 nav_exclude: true
 icon: "car-4wd"
 permalink: "/de/gta-vi/vehicles/catalogue/off-road.html"
+description: "8 Fahrzeuge, davon 3 neu in GTA VI. Fahrzeugkatalog · Fahrzeugklassen · Fahrzeugmarken"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/vehicles/catalogue/"

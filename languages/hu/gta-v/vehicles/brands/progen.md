@@ -4,6 +4,7 @@ parent: "Járműmárkák"
 grand_parent: "Járművek"
 nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/progen.html"
+description: "Brit gyártó, pályára szánt szuperautókat gyárt."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"

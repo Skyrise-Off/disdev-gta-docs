@@ -4,6 +4,7 @@ parent: "Vehicles"
 grand_parent: "GTA V"
 nav_order: 3
 icon: "list-details"
+description: "Numbers returned by the native GET_VEHICLE_CLASS. Each class opens its catalogue page. Counts come from the game vehicle list."
 lang: "en"
 generated: true
 ---

@@ -26,6 +26,7 @@ cards:
     fit: "contain"
     badge: "2"
 icon: "users"
+description: "The gangs and criminal organizations of GTA V and GTA Online. Each sheet gives the ped models, vehicles and areas of the group, its enemies and allies, and…"
 lang: "en"
 generated: true
 ---

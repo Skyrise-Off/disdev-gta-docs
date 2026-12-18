@@ -4,6 +4,7 @@ parent: "Alkohol"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/alcohol/am-beer.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/brands/alcohol.html"
@@ -23,7 +24,7 @@ nav_url: "/cs/gta-v/brands/alcohol.html"
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Stav</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Soubor loga</dt><dd><span class="vval"><code>AMBeer-GTAIV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([A.M. Beer](https://gta.fandom.com/wiki/A.M._Beer)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

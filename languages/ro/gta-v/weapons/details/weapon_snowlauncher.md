@@ -5,6 +5,7 @@ grand_parent: "Arme"
 nav_exclude: true
 search_exclude: true
 permalink: "/ro/gta-v/weapons/details/weapon_snowlauncher.html"
+description: "Componente și vopsele conform documentației FiveM."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/heavy.html"

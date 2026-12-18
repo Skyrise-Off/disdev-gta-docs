@@ -25,6 +25,7 @@ cards:
     icon: "tool"
 permalink: "/nl/gta-v/groups/"
 icon: "users"
+description: "Bendes, politie en diensten, particuliere beveiliging en beroepen van San Andreas."
 lang: "nl"
 generated: true
 ---

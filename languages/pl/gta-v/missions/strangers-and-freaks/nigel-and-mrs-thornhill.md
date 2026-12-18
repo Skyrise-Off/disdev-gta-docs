@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 132
 nav_exclude: true
 permalink: "/pl/gta-v/missions/strangers-and-freaks/nigel-and-mrs-thornhill.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wiki nie podaje celów złotego medalu.
 
 
 <small>Źródła: GTA Wiki ([Vinewood Souvenirs - Nigel and Mrs. Thornhill](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Nigel_and_Mrs._Thornhill)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

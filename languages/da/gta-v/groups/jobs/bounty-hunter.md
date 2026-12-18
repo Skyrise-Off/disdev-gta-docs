@@ -5,6 +5,7 @@ grand_parent: "Roleplay-job"
 nav_order: 30
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/bounty-hunter.html"
+description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

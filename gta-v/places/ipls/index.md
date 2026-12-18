@@ -97,6 +97,7 @@ cards:
     image: "/assets/images/cards/places.webp"
     badge: "13"
 icon: "list-details"
+description: "An IPL (item placement list) is a block of the map that the game loads or unloads as a whole: building states, interiors, mission props, DLC areas. Here are…"
 lang: "en"
 generated: true
 ---

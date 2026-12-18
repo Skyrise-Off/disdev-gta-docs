@@ -5,6 +5,7 @@ grand_parent: "Missioni"
 nav_order: 85
 nav_exclude: true
 permalink: "/it/gta-v/missions/side/the-construction-assassination.html"
+description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ nav_url: "/it/gta-v/missions/side-missions.html"
 
 
 <small>Fonti: GTA Wiki ([The Construction Assassination](https://gta.fandom.com/wiki/The_Construction_Assassination)), Sainan/GTA-V-Decompiled-Scripts. I nomi degli script sono i file degli script di gioco (`.ysc`), verificati nella copia decompilata pubblica: l’identificatore tra parentesi è la stringa della missione trovata nello script. Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

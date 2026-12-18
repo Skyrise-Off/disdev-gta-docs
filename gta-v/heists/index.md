@@ -18,6 +18,7 @@ cards:
     badge: "16"
     icon: "world"
 icon: "moneybag"
+description: "Every heist of GTA V story mode and GTA Online, with its setups, crew and approaches. Heist names, mission names, places and approaches stay in English, as…"
 lang: "en"
 generated: true
 ---

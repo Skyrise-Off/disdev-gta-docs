@@ -4,6 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/news-helicopter.html"
+description: "A screenshot shows a news helicopter flying over a wooded ridge of Mount Kalaga National Park."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

@@ -3,6 +3,7 @@ title: "Add clothing"
 parent: "Tutorials"
 grand_parent: "FiveM"
 nav_order: 8
+description: "Add-on clothing adds new pieces to the multiplayer characters (mp_m_freemode_01 for men, mp_f_freemode_01 for women) without replacing the game's own…"
 lang: "en"
 generated: true
 ---

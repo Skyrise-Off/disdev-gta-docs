@@ -5,6 +5,7 @@ grand_parent: "Roleplay-job"
 nav_order: 24
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/real-estate.html"
+description: "Denne side er en roleplay-idé og ikke noget, spillet viser: kun jobnavne og grader kommer fra frameworks’ offentlige kode."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

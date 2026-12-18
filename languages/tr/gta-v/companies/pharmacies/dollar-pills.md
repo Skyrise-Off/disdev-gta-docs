@@ -4,6 +4,7 @@ parent: "Eczaneler"
 grand_parent: "Şirketler"
 nav_exclude: true
 permalink: "/tr/gta-v/companies/pharmacies/dollar-pills.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/companies/pharmacies.html"
@@ -38,3 +39,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Dollar Pills](https://gta.fandom.com/wiki/Dollar_Pills)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

@@ -4,6 +4,7 @@ parent: "Cartels and mafias"
 grand_parent: "Gangs"
 nav_order: 13
 nav_exclude: true
+description: "A crime syndicate of GTA Online only, enemy of the Families and the Madrazo Cartel and allied with the FIB. The sources we use name no ped model for it."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

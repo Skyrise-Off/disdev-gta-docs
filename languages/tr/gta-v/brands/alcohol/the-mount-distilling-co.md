@@ -4,6 +4,7 @@ parent: "Alkol"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/alcohol/the-mount-distilling-co.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([The Mount Distilling Co.](https://gta.fandom.com/wiki/The_Mount_Distilling_Co.)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

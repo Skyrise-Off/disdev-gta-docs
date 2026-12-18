@@ -6,6 +6,7 @@ nav_order: 9
 nav_exclude: true
 icon: "truck-delivery"
 permalink: "/pt-br/gta-vi/vehicles/catalogue/vans.html"
+description: "14 veículos, 7 deles novos em GTA VI. Catálogo de veículos · Classes de veículos · Marcas de veículos"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/vehicles/catalogue/"

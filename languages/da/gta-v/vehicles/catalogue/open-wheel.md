@@ -6,6 +6,7 @@ nav_order: 23
 nav_exclude: true
 permalink: "/da/gta-v/vehicles/catalogue/open-wheel.html"
 icon: "steering-wheel"
+description: "Spilklasse #22: 4 køretøjer, i alfabetisk rækkefølge."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/catalogue/"

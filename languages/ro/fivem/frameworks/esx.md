@@ -4,6 +4,7 @@ parent: "Frameworkuri"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/ro/fivem/frameworks/esx.html"
+description: "The oldest of the big roleplay frameworks, maintained as ESX Legacy. The core resource is es_extended; jobs, society accounts, billing and the other…"
 lang: "ro"
 generated: true
 ---

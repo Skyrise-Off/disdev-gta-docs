@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 13
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-bogdan-problem.html"
+description: "Acte II de The Doomsday Heist. Une équipe rejoint un sous-marin à bord de voitures submersibles Stromberg et le prend d'assaut pour affronter son commandant…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

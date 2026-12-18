@@ -6,6 +6,7 @@ nav_order: 8
 nav_exclude: true
 icon: "car-suv"
 permalink: "/nl/gta-vi/vehicles/catalogue/suvs.html"
+description: "23 voertuigen, waarvan 6 nieuw in GTA VI. Voertuigcatalogus · Voertuigklassen · Voertuigmerken"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/vehicles/catalogue/"

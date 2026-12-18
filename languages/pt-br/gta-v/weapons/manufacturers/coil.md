@@ -47,6 +47,7 @@ cards:
     text: "WEAPON_STUNGUN_MP"
     icon: "crosshair"
 permalink: "/pt-br/gta-v/weapons/manufacturers/coil.html"
+description: "Fabricante de carros elétricos que também produz armas elétricas e pesadas. Veja também a marca de veículos Coil."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/weapons/manufacturers/"

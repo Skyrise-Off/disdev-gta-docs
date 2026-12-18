@@ -4,6 +4,7 @@ parent: "Bijoux et montres"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/jewelry-watches/pendulus.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/brands/jewelry-watches.html"
@@ -36,3 +37,5 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Pendulus](https://gta.fandom.com/wiki/Pendulus)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

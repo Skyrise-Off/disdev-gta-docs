@@ -25,6 +25,7 @@ cards:
     icon: "tool"
 permalink: "/cs/gta-v/groups/"
 icon: "users"
+description: "Gangy, policie a služby, soukromá ochranka a povolání San Andreas."
 lang: "cs"
 generated: true
 ---

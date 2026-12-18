@@ -5,6 +5,7 @@ grand_parent: "Misiones"
 nav_order: 108
 nav_exclude: true
 permalink: "/es/gta-v/missions/strangers-and-freaks/uncalculated-risk.html"
+description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Fuentes: GTA Wiki ([Uncalculated Risk](https://gta.fandom.com/wiki/Uncalculated_Risk)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

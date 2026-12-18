@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/es/fivem/resources.html"
 icon: "package"
+description: "Recursos listos para usar que un servidor instala y ejecuta: inventario, targeting, puertas, combustible, mapa, voz. Los scripts también pueden llamar a sus…"
 lang: "es"
 generated: true
 ---

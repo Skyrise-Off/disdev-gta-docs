@@ -4,6 +4,7 @@ parent: "IPLs"
 grand_parent: "Orte"
 nav_exclude: true
 permalink: "/de/gta-v/places/ipls/mpvinewood.html"
+description: "8 IPL(s), alphabetisch. DLC-Paket(e): mpvinewood."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/places/ipls/"

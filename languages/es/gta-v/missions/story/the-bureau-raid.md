@@ -5,6 +5,7 @@ grand_parent: "Misiones"
 nav_order: 59
 nav_exclude: true
 permalink: "/es/gta-v/missions/story/the-bureau-raid.html"
+description: "Esta misión es un golpe: The Bureau Raid."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/missions/story-mode.html"
@@ -49,3 +50,5 @@ Esta misión es un golpe: [The Bureau Raid](../../heists/the-bureau-raid.md).
 
 
 <small>Fuentes: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Los nombres de script son los archivos de los scripts del juego (`.ysc`), comprobados en la copia descompilada pública: el identificador entre paréntesis es la cadena de misión hallada en el script. Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

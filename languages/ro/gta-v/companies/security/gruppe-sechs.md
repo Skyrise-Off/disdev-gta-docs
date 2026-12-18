@@ -4,6 +4,7 @@ parent: "Securitate"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/security/gruppe-sechs.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/security.html"
@@ -23,7 +24,7 @@ nav_url: "/ro/gta-v/companies/security.html"
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval"><code>LCN: GRU</code></span></dd></div>
-<div><dt>Stare</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fișierul logoului</dt><dd><span class="vval"><code>Gruppe Sechs Logo 2008.png</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Gruppe Sechs (HD Universe)](https://gta.fandom.com/wiki/Gruppe_Sechs_%28HD_Universe%29)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

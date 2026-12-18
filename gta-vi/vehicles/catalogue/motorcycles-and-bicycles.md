@@ -5,6 +5,7 @@ grand_parent: "Vehicles and brands"
 nav_order: 10
 nav_exclude: true
 icon: "motorbike"
+description: "29 vehicles, 12 of them new in GTA VI. Vehicle catalogue · Vehicle classes · Vehicle brands"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/vehicles/catalogue/"

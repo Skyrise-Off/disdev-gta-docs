@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 3
 nav_exclude: true
 permalink: "/da/gta-v/heists/blitz-play.html"
+description: "På ordre fra FIB-agenten Steve Haines angriber de tre hovedpersoner en panservogn fra IAA med narkopenge. En skraldebil spærrer gaden, en kranvogn ramler…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
 
 På ordre fra FIB-agenten Steve Haines angriber de tre hovedpersoner en panservogn fra IAA med narkopenge. En skraldebil spærrer gaden, en kranvogn ramler varevognen, dørene sprænges op, og holdet kæmper mod politi og NOOSE-enheder, før de brænder skraldebilen af for at skjule flugten.
 

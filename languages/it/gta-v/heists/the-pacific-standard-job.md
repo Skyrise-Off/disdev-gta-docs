@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 11
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-pacific-standard-job.html"
+description: "L'ultimo dei colpi originali vede quattro giocatori rapinare la sede principale della Pacific Standard. Due tengono a bada la folla mentre gli altri…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 L'ultimo dei colpi originali vede quattro giocatori rapinare la sede principale della Pacific Standard. Due tengono a bada la folla mentre gli altri sfondano i cancelli di sicurezza con cariche termiche e hackerano il caveau; la squadra fugge poi su moto Lectro, salta da un ponte su un canyon e si paracaduta su una barca.
 

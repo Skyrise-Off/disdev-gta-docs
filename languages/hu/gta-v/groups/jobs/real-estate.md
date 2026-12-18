@@ -5,6 +5,7 @@ grand_parent: "Roleplay foglalkozások"
 nav_order: 24
 nav_exclude: true
 permalink: "/hu/gta-v/groups/jobs/real-estate.html"
+description: "Ez az oldal roleplay-ötlet, nem a játék mutatja: csak a munkák nevei és rangjai származnak a keretrendszerek nyilvános kódjából."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

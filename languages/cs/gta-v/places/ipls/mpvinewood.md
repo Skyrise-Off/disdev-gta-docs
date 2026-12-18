@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Místa"
 nav_exclude: true
 permalink: "/cs/gta-v/places/ipls/mpvinewood.html"
+description: "8 IPL, abecedně. Balíček (balíčky) DLC: mpvinewood."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/places/ipls/"

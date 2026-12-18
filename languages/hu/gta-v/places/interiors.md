@@ -38,6 +38,7 @@ cards:
     badge: "42"
 permalink: "/hu/gta-v/places/interiors.html"
 icon: "home"
+description: "A játék adatainak 296 belső tere (MLO), az őket hozzáadó DLC-csomaggal és a pozíciójukkal. A többször elhelyezett belső tér az első pozíciót és a helyek…"
 lang: "hu"
 generated: true
 ---

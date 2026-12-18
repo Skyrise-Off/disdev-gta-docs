@@ -4,6 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/police-boat.html"
+description: "A top-down screenshot of the Shitzu Squalo boat shows a police boat close by and a police helicopter overhead."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

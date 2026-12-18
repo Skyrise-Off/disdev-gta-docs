@@ -4,6 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/police-vice-city.html"
+description: "A screenshot of Vice City shows a police officer handcuffing two women next to a police car, with a second officer pointing at the ground."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

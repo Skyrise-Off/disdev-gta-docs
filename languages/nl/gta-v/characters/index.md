@@ -52,6 +52,7 @@ cards:
     badge: "11"
 permalink: "/nl/gta-v/characters/"
 icon: "users"
+description: "De drie hoofdpersonages van GTA V en alle ped-modellen van het spel."
 lang: "nl"
 generated: true
 ---

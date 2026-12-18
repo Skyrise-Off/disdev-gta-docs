@@ -5,6 +5,7 @@ grand_parent: "Araçlar"
 nav_order: 0
 permalink: "/tr/gta-v/vehicles/brands/table.html"
 icon: "list-details"
+description: "GTA V ve GTA Online’ın 65 markası tek tabloda. *Gerçek dünyadaki ilham kaynağı* = GTA Wiki’ye göre ana ilham kaynağı; *Türler* = modellerin sınıflarından.…"
 lang: "tr"
 generated: true
 ---

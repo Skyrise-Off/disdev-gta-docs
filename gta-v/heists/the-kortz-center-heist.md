@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 22
 nav_exclude: true
+description: "Mr. Faber hires the player to steal a valuable painting from the vault of the Kortz Center art museum, planned from the Art Studio of a mansion. Like Cayo…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

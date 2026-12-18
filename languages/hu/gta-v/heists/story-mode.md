@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/hu/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
+description: "Források: GTA Wiki. Megtekintve: 2026-12-12."
 lang: "hu"
 generated: true
 ---

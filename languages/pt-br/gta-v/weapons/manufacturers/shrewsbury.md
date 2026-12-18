@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/pt-br/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Fabricante de armas: fuzis de assalto, escopetas, metralhadoras, lança-foguetes."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/weapons/manufacturers/"

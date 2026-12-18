@@ -4,6 +4,7 @@ parent: "Laboratuvar ekipmanı"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/lab-equipment/miasma.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/lab-equipment.html"
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Miasma](https://gta.fandom.com/wiki/Miasma)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

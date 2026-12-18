@@ -4,6 +4,7 @@ parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/bank-jobs.html"
+description: "22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

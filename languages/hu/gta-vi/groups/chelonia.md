@@ -4,6 +4,7 @@ parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/chelonia.html"
+description: "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

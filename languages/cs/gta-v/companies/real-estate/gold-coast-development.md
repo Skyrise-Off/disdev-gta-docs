@@ -4,6 +4,7 @@ parent: "Reality"
 grand_parent: "Firmy"
 nav_exclude: true
 permalink: "/cs/gta-v/companies/real-estate/gold-coast-development.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/companies/real-estate.html"
@@ -36,3 +37,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Gold Coast Development](https://gta.fandom.com/wiki/Gold_Coast_Development)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

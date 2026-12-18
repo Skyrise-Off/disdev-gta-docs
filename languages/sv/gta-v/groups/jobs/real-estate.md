@@ -5,6 +5,7 @@ grand_parent: "Roleplay-yrken"
 nav_order: 24
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/real-estate.html"
+description: "Den här sidan är en roleplay-idé, inte något spelet visar: bara jobbnamn och grader kommer från frameworkens öppna kod."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

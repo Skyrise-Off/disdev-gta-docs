@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/sv/gta-v/missions/"
 icon: "flag"
+description: "Alla uppdrag i GTA V: storyuppdragen (en sida var), sidouppdragen, Strangers and Freaks och kontaktuppdragen i GTA Online. En uppdragssida anger…"
 lang: "sv"
 generated: true
 ---

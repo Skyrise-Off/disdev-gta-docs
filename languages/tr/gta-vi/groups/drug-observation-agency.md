@@ -4,6 +4,7 @@ parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/drug-observation-agency.html"
+description: "Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

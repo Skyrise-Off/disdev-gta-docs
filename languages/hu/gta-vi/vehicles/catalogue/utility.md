@@ -6,6 +6,7 @@ nav_order: 14
 nav_exclude: true
 icon: "tool"
 permalink: "/hu/gta-vi/vehicles/catalogue/utility.html"
+description: "9 jármű, ebből 2 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

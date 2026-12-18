@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/pl/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Misje poboczne według serii. Zabójstwa Lestera mają własne strony; The Hotel Assassination to także misja fabularna."
 lang: "pl"
 generated: true
 ---
@@ -45,3 +46,5 @@ Misje poboczne według serii. Zabójstwa Lestera mają własne strony; The Hotel
 </div>
 
 Źródła: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Sprawdzono 2026-12-13.
+
+<small>Opisy techniczne są po angielsku.</small>

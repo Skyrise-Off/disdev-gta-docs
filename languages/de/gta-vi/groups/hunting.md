@@ -4,6 +4,7 @@ parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/hunting.html"
+description: "After the Veteran Hunted mission Jason hunts and sells carcasses to Bret Vogel's shop; payment depends on how cleanly the animal was killed. Seen in:…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

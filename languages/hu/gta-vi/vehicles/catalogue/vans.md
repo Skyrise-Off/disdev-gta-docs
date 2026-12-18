@@ -6,6 +6,7 @@ nav_order: 9
 nav_exclude: true
 icon: "truck-delivery"
 permalink: "/hu/gta-vi/vehicles/catalogue/vans.html"
+description: "14 jármű, ebből 7 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

@@ -4,6 +4,7 @@ parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/unique-races.html"
+description: "40 races at six venues with entry and vehicle rental fees; first place pays more than both. Winning one opens the next. Seen in: Dealer's Choice opens Hit…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

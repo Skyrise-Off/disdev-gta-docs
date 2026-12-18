@@ -6,6 +6,7 @@ nav_order: 5
 nav_exclude: true
 icon: "car"
 permalink: "/pl/gta-vi/vehicles/catalogue/sedans.html"
+description: "Pojazdy: 29, w tym nowe w GTA VI: 15. Katalog pojazdów · Klasy pojazdów · Marki pojazdów"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/vehicles/catalogue/"

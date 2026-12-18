@@ -4,6 +4,7 @@ parent: "Tutoriels"
 grand_parent: "FiveM"
 nav_order: 11
 permalink: "/fr/fivem/tutorials/update.html"
+description: "Tenir un serveur à jour, c'est trois choses : le programme du serveur (artifacts, avec txAdmin dedans), vos ressources, et le build du jeu que chargent les…"
 lang: "fr"
 generated: true
 ---

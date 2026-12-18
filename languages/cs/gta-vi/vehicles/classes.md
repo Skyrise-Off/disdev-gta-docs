@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 3
 permalink: "/cs/gta-vi/vehicles/classes.html"
 icon: "list-details"
+description: "Třídy, které používá wiki GTA a které odpovídají databázi vozidel ve hře. Každá třída otevírá svou stránku."
 lang: "cs"
 generated: true
 ---

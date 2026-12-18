@@ -4,6 +4,7 @@ parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/military.html"
+description: "Armed forces shown at Mile Zero Air Station (Goose Key); personnel wear Woodland MARPAT and olive clothing."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

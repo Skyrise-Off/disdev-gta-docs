@@ -98,6 +98,7 @@ cards:
     badge: "13"
 permalink: "/tr/gta-v/places/ipls/"
 icon: "list-details"
+description: "IPL (item placement list), oyunun tek seferde yüklediği veya kaldırdığı bir harita bloğudur: bina durumları, iç mekânlar, görev dekorları, DLC alanları.…"
 lang: "tr"
 generated: true
 ---

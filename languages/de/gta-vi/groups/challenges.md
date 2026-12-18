@@ -4,6 +4,7 @@ parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/challenges.html"
+description: "80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

@@ -5,6 +5,7 @@ grand_parent: "Povolání"
 nav_exclude: true
 has_toc: false
 permalink: "/cs/gta-v/groups/jobs/roleplay/security-and-bounty.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

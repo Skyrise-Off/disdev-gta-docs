@@ -4,6 +4,7 @@ parent: "Marcas de veículos"
 grand_parent: "Veículos"
 nav_exclude: true
 permalink: "/pt-br/gta-v/vehicles/brands/rune.html"
+description: "Fabricante russa: carros baratos, veículos especiais, um submarino militar (GTA Online)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/vehicles/brands/"

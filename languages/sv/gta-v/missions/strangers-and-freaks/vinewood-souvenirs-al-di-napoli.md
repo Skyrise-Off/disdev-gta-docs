@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 137
 nav_exclude: true
 permalink: "/sv/gta-v/missions/strangers-and-freaks/vinewood-souvenirs-al-di-napoli.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
@@ -40,3 +41,5 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Källor: GTA Wiki ([Vinewood Souvenirs - Al Di Napoli](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Al_Di_Napoli)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -3,6 +3,7 @@ title: "Överflöd"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Swedish maker of supercars and hypercars. Shown in game as Overflod."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

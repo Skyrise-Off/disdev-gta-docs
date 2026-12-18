@@ -27,6 +27,7 @@ cards:
     icon: "book"
 permalink: "/pt-br/gta-v/places/"
 icon: "map-pin"
+description: "Zonas do mapa e IPLs (partes do mapa e interiores) do GTA V, com coordenadas para scripts."
 lang: "pt-br"
 generated: true
 ---

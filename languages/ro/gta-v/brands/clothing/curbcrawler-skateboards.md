@@ -4,6 +4,7 @@ parent: "Mărci de haine"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/clothing/curbcrawler-skateboards.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/clothing.html"

@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 3
 nav_exclude: true
 permalink: "/de/gta-v/heists/blitz-play.html"
+description: "Im Auftrag von FIB-Agent Steve Haines überfallen die drei Protagonisten einen gepanzerten Transporter der IAA mit Drogengeld. Ein Müllwagen blockiert die…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
 
 Im Auftrag von FIB-Agent Steve Haines überfallen die drei Protagonisten einen gepanzerten Transporter der IAA mit Drogengeld. Ein Müllwagen blockiert die Straße, ein Abschleppwagen rammt den Transporter, seine Türen werden aufgesprengt und die Crew wehrt Polizei und NOOSE-Einheiten ab, bevor sie den Müllwagen in Brand setzt, um ihre Flucht zu verschleiern.
 

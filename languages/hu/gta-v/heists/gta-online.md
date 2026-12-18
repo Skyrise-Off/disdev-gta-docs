@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/hu/gta-v/heists/gta-online.html"
 icon: "world"
+description: "Források: GTA Wiki. Megtekintve: 2026-12-12."
 lang: "hu"
 generated: true
 ---

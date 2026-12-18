@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 3
 permalink: "/tr/gta-vi/vehicles/classes.html"
 icon: "list-details"
+description: "GTA Wiki'nin kullandığı, oyunun araç veritabanını izleyen sınıflar. Her sınıf kendi sayfasını açar."
 lang: "tr"
 generated: true
 ---

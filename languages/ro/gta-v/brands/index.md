@@ -119,6 +119,7 @@ cards:
     icon: "tag"
 permalink: "/ro/gta-v/brands/"
 icon: "tag"
+description: "Mărci fictive din GTA V și GTA Online: producători de vehicule, producători de arme și mărci de produse (haine, băuturi, mâncare, electronice…). Companiile…"
 lang: "ro"
 generated: true
 ---

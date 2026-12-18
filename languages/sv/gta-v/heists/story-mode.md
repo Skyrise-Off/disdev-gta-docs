@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/sv/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
+description: "Källor: GTA Wiki. Hämtad 2026-12-12."
 lang: "sv"
 generated: true
 ---

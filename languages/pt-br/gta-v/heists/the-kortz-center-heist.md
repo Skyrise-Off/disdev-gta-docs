@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 22
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-kortz-center-heist.html"
+description: "O Sr. Faber contrata o jogador para roubar uma pintura valiosa do cofre do museu de arte do Kortz Center, planejado a partir do Art Studio de uma mansão.…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 O Sr. Faber contrata o jogador para roubar uma pintura valiosa do cofre do museu de arte do Kortz Center, planejado a partir do Art Studio de uma mansão. Assim como Cayo Perico, pode ser feito solo, entrando pela porta dos funcionários, pela claraboia, pela doca de carga ou pelo esgoto, e o pagamento cai se ficarem gravações das câmeras ou guardas como testemunhas; o líder pode ficar com a pintura como decoração em vez de vendê-la.
 

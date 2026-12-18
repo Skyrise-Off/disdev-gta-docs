@@ -4,6 +4,7 @@ parent: "Bufetes de abogados"
 grand_parent: "Empresas"
 nav_exclude: true
 permalink: "/es/gta-v/companies/law/bullhead.html"
+description: "Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí siguen siendo desconocidas."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/companies/law.html"
@@ -36,3 +37,5 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Bullhead](https://gta.fandom.com/wiki/Bullhead)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

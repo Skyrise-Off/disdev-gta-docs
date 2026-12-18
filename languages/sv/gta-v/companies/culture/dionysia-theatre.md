@@ -4,6 +4,7 @@ parent: "Kultur"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/culture/dionysia-theatre.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/culture.html"
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Dionysia Theatre](https://gta.fandom.com/wiki/Dionysia_Theatre)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

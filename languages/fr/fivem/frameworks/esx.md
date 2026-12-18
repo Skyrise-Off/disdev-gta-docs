@@ -4,6 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/fr/fivem/frameworks/esx.html"
+description: "Le plus ancien des grands frameworks roleplay, maintenu sous le nom ESX Legacy. La ressource principale est es_extended ; métiers, comptes de société,…"
 lang: "fr"
 generated: true
 ---
@@ -69,5 +70,7 @@ ensure ox_inventory
 
 - Avec ox_inventory, utilisez ses exports (`exports.ox_inventory:AddItem`, `Search`…) plutôt que les fonctions d'objets du xPlayer.
 - Le métier est aussi dans le state bag répliqué `Player(source).state.job`.
+
+<small>Les descriptions techniques sont en anglais.</small>
 
 <small>Versions : dernière publication ou version du manifeste vue le 2026-12-13. Sources: <a href="https://documentation.esx-framework.org/" rel="noopener">Documentation</a>, <a href="https://github.com/esx-framework/esx_core" rel="noopener">GitHub</a>.</small>

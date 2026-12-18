@@ -4,6 +4,7 @@ parent: "Mărci de vehicule"
 grand_parent: "Vehicule și mărci"
 nav_exclude: true
 permalink: "/ro/gta-vi/vehicles/brands/truffade.html"
+description: "1 vehicule ale acestei mărci în lista wiki-ului."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/vehicles/brands/"

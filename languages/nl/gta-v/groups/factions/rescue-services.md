@@ -5,6 +5,7 @@ grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 has_toc: false
 permalink: "/nl/gta-v/groups/factions/rescue-services.html"
+description: "Bronnen: GTA Wiki, gta-v-data-dumps. Geraadpleegd op 2026-12-17."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"
@@ -21,3 +22,5 @@ nav_url: "/nl/gta-vi/groups/factions.html"
 </div>
 
 Bronnen: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Geraadpleegd op 2026-12-17.
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

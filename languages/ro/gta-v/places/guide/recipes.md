@@ -4,6 +4,7 @@ parent: "Ghid pentru dezvoltatori"
 grand_parent: "Locuri"
 nav_order: 4
 permalink: "/ro/gta-v/places/guide/recipes.html"
+description: "Four short, tested-pattern recipes: load a property with a style, switch the style for everyone from the server, detect \"player is inside\" without a…"
 lang: "ro"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/club-dancers.html"
+description: "Boobie Ike turned his street earnings into a business empire of real estate, a strip club and a recording studio. Screenshots show a Vice City club with…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

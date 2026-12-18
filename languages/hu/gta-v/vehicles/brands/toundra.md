@@ -4,6 +4,7 @@ parent: "Járműmárkák"
 grand_parent: "Járművek"
 nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/toundra.html"
+description: "Francia gyártó, sportkupékat gyárt (GTA Online)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"

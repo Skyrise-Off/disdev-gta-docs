@@ -4,6 +4,7 @@ parent: "Fordonsmärken"
 grand_parent: "Fordon"
 nav_exclude: true
 permalink: "/sv/gta-v/vehicles/brands/progen.html"
+description: "Brittisk tillverkare av banfokuserade superbilar."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/vehicles/brands/"

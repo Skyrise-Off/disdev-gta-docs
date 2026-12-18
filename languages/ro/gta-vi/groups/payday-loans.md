@@ -4,6 +4,7 @@ parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/payday-loans.html"
+description: "Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lose the police. Allies: Yasmani Cabrera. Seen in: unlocked by Credit Check."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

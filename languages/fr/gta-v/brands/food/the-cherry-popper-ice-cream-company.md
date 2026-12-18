@@ -4,6 +4,7 @@ parent: "Alimentation"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/food/the-cherry-popper-ice-cream-company.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/brands/food.html"
@@ -37,3 +38,5 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([The Cherry Popper Ice Cream Company (HD Universe)](https://gta.fandom.com/wiki/The_Cherry_Popper_Ice_Cream_Company_%28HD_Universe%29)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

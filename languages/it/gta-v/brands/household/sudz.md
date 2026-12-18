@@ -4,6 +4,7 @@ parent: "Prodotti per la casa"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/household/sudz.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/household.html"
@@ -36,3 +37,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Sudz](https://gta.fandom.com/wiki/Sudz)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

@@ -4,6 +4,7 @@ parent: "Araç markaları"
 grand_parent: "Araçlar"
 nav_exclude: true
 permalink: "/tr/gta-v/vehicles/brands/toundra.html"
+description: "Spor coupe’ler üreten Fransız üretici (GTA Online)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/brands/"

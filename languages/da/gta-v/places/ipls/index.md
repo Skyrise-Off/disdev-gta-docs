@@ -98,6 +98,7 @@ cards:
     badge: "13"
 permalink: "/da/gta-v/places/ipls/"
 icon: "list-details"
+description: "En IPL (item placement list) er en blok af kortet, som spillet indlæser eller fjerner på én gang: bygningstilstande, interiører, missionsrekvisitter,…"
 lang: "da"
 generated: true
 ---

@@ -6,6 +6,7 @@ nav_order: 15
 has_toc: false
 permalink: "/de/gta-v/brands/equipment.html"
 icon: "tag"
+description: "5 Marken, alphabetisch. Jede Marke hat eine eigene Seite."
 lang: "de"
 generated: true
 ---
@@ -25,3 +26,5 @@ generated: true
 </div>
 
 Quelle: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) im GTA Wiki, gekreuzt mit seinen Markenkategorien (Fashion brands, Alcohol brands…), gelesen über die MediaWiki-API. Abgerufen am 2026-12-13.
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

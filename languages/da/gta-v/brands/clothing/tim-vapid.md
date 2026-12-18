@@ -4,6 +4,7 @@ parent: "Tøjmærker"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/clothing/tim-vapid.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/brands/clothing.html"
@@ -36,3 +37,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Tim Vapid (business)](https://gta.fandom.com/wiki/Tim_Vapid_%28business%29)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

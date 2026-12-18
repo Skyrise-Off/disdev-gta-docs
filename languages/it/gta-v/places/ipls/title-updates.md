@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Luoghi"
 nav_exclude: true
 permalink: "/it/gta-v/places/ipls/title-updates.html"
+description: "215 IPL, in ordine alfabetico. Pacchetto/i DLC: patchday1ng, patchday27ng, patchday2ng, patchday3ng."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/places/ipls/"

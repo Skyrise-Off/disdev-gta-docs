@@ -4,6 +4,7 @@ parent: "Napoje bezalkoholowe"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/soft-drinks/sludgie.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/brands/soft-drinks.html"

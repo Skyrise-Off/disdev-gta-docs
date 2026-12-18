@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/mpheist4.html"
+description: "125 IPL, ábécérendben. DLC-csomag(ok): mpheist4."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

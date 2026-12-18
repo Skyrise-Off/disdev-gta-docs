@@ -31,6 +31,7 @@ cards:
     text: "Samma uppgift skriven för varje ramverk"
 permalink: "/sv/fivem/frameworks/"
 icon: "layout-grid"
+description: "Ett ramverk ger servern spelare med karaktär, jobb, pengar och föremål. Man väljer ett per server: skripten anropar dess API."
 lang: "sv"
 generated: true
 ---

@@ -148,6 +148,7 @@ cards:
     fit: "contain"
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
+description: "Austrian arms maker: carbines, sniper rifles, shotguns, SMGs. See also the Vom Feuer vehicle brand."
 lang: "en"
 generated: true
 nav_url: "/gta-v/weapons/manufacturers/"

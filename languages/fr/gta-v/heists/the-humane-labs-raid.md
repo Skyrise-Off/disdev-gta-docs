@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 9
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-humane-labs-raid.html"
+description: "Après qu'une IEM a coupé le courant du site, une équipe au sol de deux joueurs saute en parachute sur Humane Labs, s'empare des données de recherche et…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

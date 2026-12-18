@@ -98,6 +98,7 @@ cards:
     badge: "13"
 permalink: "/es/gta-v/places/ipls/"
 icon: "list-details"
+description: "Un IPL (item placement list) es un bloque del mapa que el juego carga o descarga entero: estados de edificios, interiores, decorados de misiones, zonas de…"
 lang: "es"
 generated: true
 ---

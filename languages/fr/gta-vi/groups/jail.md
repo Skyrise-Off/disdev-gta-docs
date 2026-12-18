@@ -4,6 +4,7 @@ parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/jail.html"
+description: "Lucia was jailed in Leonida Penitentiary, according to her official biography. A screenshot shows two women in orange jumpsuits in handcuffs in a jail, with…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

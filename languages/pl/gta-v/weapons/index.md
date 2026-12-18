@@ -77,6 +77,7 @@ cards:
     icon: "tool"
 permalink: "/pl/gta-v/weapons/"
 icon: "crosshair"
+description: "Cała broń w grze (113), według kategorii, oraz jej producenci."
 lang: "pl"
 generated: true
 ---

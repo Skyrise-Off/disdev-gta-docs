@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 16
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-cayo-perico-heist.html"
+description: "Bir Kosatka denizaltısından planlanan bu soygun, oyuncuyu uyuşturucu baronu Juan Strickler'ın (El Rubio) özel adasına, malikânesinden bir ana hedefi ve ek…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Bir Kosatka denizaltısından planlanan bu soygun, oyuncuyu uyuşturucu baronu Juan Strickler'ın (El Rubio) özel adasına, malikânesinden bir ana hedefi ve ek ganimeti çalmaya gönderir. Önceki soygunların aksine tamamen tek başına oynanabilir ve adaya finalde serbestçe seçilen birkaç yoldan girilip çıkılabilir.
 

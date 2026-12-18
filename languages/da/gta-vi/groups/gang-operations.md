@@ -4,6 +4,7 @@ parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/gang-operations.html"
+description: "Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the safe, key collectibles and drugs are taken; the safe code is found on site or…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

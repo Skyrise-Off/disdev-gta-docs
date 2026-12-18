@@ -4,6 +4,7 @@ parent: "Ostatní značky"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/other/red-hot-steamer.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/brands/other.html"
@@ -36,3 +37,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Red Hot Steamer](https://gta.fandom.com/wiki/Red_Hot_Steamer)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

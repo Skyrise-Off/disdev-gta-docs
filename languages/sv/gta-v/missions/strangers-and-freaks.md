@@ -6,6 +6,7 @@ nav_order: 3
 has_toc: false
 permalink: "/sv/gta-v/missions/strangers-and-freaks.html"
 icon: "flag"
+description: "Uppdrag från främlingar och original på kartan, per karaktär. Varje karaktärs skript listas under namnet: de bär ingen uppdrags-id, så vi knyter dem inte…"
 lang: "sv"
 generated: true
 ---
@@ -209,3 +210,5 @@ Skript: `tonya1`, `tonya2`, `tonya3`, `tonya4`, `tonya5`, `launcher_tonya`
 </div>
 
 Källor: [GTA Wiki, Strangers and Freaks](https://gta.fandom.com/wiki/Strangers_and_Freaks), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Hämtad 2026-12-13.
+
+<small>Tekniska beskrivningar är på engelska.</small>

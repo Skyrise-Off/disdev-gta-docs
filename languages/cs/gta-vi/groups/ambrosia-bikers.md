@@ -4,6 +4,7 @@ parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/ambrosia-bikers.html"
+description: "Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provides the jobs and the local biker gang provides almost everything else. A…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

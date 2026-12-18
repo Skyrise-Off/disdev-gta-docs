@@ -4,6 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/watson-bay-police-department.html"
+description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

@@ -6,6 +6,7 @@ nav_order: 11
 nav_exclude: true
 icon: "sailboat"
 permalink: "/tr/gta-vi/vehicles/catalogue/watercraft.html"
+description: "28 araç, bunların 26 tanesi GTA VI'da yeni. Araç kataloğu · Araç sınıfları · Araç markaları"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/vehicles/catalogue/"

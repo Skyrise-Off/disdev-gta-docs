@@ -4,6 +4,7 @@ parent: "Motorcycle clubs"
 grand_parent: "Gangs"
 nav_order: 6
 nav_exclude: true
+description: "An outlaw motorcycle club from Liberty City with a chapter in Blaine County (Stab City, Grand Senora Desert, Grapeseed) and a clubhouse in East Vinewood.…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

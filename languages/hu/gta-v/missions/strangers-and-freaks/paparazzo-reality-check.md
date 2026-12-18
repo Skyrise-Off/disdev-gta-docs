@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 99
 nav_exclude: true
 permalink: "/hu/gta-v/missions/strangers-and-freaks/paparazzo-reality-check.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Források: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

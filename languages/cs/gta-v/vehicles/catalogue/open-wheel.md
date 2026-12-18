@@ -6,6 +6,7 @@ nav_order: 23
 nav_exclude: true
 permalink: "/cs/gta-v/vehicles/catalogue/open-wheel.html"
 icon: "steering-wheel"
+description: "Herní třída č. 22: 4 vozidla, v abecedním pořadí."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/vehicles/catalogue/"

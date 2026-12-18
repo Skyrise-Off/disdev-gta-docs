@@ -6,6 +6,7 @@ nav_order: 18
 nav_exclude: true
 icon: "bus"
 permalink: "/es/gta-vi/vehicles/catalogue/transport.html"
+description: "6 vehículos, 2 de ellos nuevos en GTA VI. Catálogo de vehículos · Clases de vehículos · Marcas de vehículos"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/vehicles/catalogue/"

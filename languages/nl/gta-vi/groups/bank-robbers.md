@@ -4,6 +4,7 @@ parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/bank-robbers.html"
+description: "Raul Bautista is presented as a seasoned bank robber who is always looking for talent ready to take big risks."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

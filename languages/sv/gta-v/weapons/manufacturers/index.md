@@ -7,6 +7,7 @@ has_children: true
 has_toc: false
 permalink: "/sv/gta-v/weapons/manufacturers/"
 icon: "building-factory-2"
+description: "Vapentillverkare i GTA V och GTA Online som namnges av GTA Wiki, med deras vapen."
 lang: "sv"
 generated: true
 ---

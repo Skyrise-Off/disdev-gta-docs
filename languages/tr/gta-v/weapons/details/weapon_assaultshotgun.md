@@ -5,6 +5,7 @@ grand_parent: "Silahlar"
 nav_exclude: true
 search_exclude: true
 permalink: "/tr/gta-v/weapons/details/weapon_assaultshotgun.html"
+description: "FiveM belgelerine göre parçalar ve renkler."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/shotguns.html"
@@ -20,7 +21,7 @@ nav_url: "/tr/gta-vi/weapons/shotguns.html"
 <div><dt>Hash</dt><dd title="WEAPON_ASSAULTSHOTGUN"><code>WEAPON_ASSAULTSHOTGUN</code><button type="button" class="vcopy" data-copy="WEAPON_ASSAULTSHOTGUN" data-done="Kopyalandı" aria-label="Kopyala WEAPON_ASSAULTSHOTGUN" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="3800352039"><code>3800352039</code><button type="button" class="vcopy" data-copy="3800352039" data-done="Kopyalandı" aria-label="Kopyala 3800352039" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_sg_assaultshotgun"><code>w_sg_assaultshotgun</code><button type="button" class="vcopy" data-copy="w_sg_assaultshotgun" data-done="Kopyalandı" aria-label="Kopyala w_sg_assaultshotgun" title="Kopyala"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">Temel oyun</span></dd></div>
 <div><dt>Grup</dt><dd><span class="vval"><a href="../shotguns.html#weapon_assaultshotgun">Shotgun</a></span></dd></div>
 <div><dt>Üretici</dt><dd><span class="vval"><a href="../manufacturers/vom-feuer.html">Vom Feuer</a></span></dd></div>
 </dl>

@@ -4,6 +4,7 @@ parent: "Tutoriels"
 grand_parent: "FiveM"
 nav_order: 12
 permalink: "/fr/fivem/tutorials/security.html"
+description: "Quelques réglages et habitudes arrêtent la plupart des attaques contre un nouveau serveur FiveM. Faites-les avant d'ouvrir le serveur au public."
 lang: "fr"
 generated: true
 ---

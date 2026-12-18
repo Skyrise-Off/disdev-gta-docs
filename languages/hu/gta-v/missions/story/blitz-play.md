@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 37
 nav_exclude: true
 permalink: "/hu/gta-v/missions/story/blitz-play.html"
+description: "Ez a küldetés rablás: Blitz Play."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Ez a küldetés rablás: [Blitz Play](../../heists/blitz-play.md).
 
 
 <small>Források: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

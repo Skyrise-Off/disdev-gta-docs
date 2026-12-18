@@ -6,6 +6,7 @@ nav_order: 14
 nav_exclude: true
 icon: "tool"
 permalink: "/it/gta-vi/vehicles/catalogue/utility.html"
+description: "9 veicoli, di cui 2 nuovi in GTA VI. Catalogo dei veicoli · Classi di veicoli · Marchi di veicoli"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/vehicles/catalogue/"

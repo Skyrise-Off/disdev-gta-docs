@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/sv/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Sidouppdrag per serie. Lesters mord har var sin sida; The Hotel Assassination är också ett storyuppdrag."
 lang: "sv"
 generated: true
 ---
@@ -45,3 +46,5 @@ Sidouppdrag per serie. Lesters mord har var sin sida; The Hotel Assassination ä
 </div>
 
 Källor: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Hämtad 2026-12-13.
+
+<small>Tekniska beskrivningar är på engelska.</small>

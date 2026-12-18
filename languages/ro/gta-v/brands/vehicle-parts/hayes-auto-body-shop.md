@@ -4,6 +4,7 @@ parent: "Piese auto"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/vehicle-parts/hayes-auto-body-shop.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/vehicle-parts.html"

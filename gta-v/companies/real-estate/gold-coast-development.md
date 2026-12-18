@@ -3,6 +3,7 @@ title: "Gold Coast Development"
 parent: "Real estate"
 grand_parent: "Companies"
 nav_exclude: true
+description: "Locations are the places named by the GTA Wiki; it gives no map coordinates, so they stay unknown here."
 lang: "en"
 generated: true
 nav_url: "/gta-v/companies/real-estate.html"

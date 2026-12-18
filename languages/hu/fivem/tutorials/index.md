@@ -67,6 +67,7 @@ cards:
     text: "RCON, Script Hook, ACE-jogosultságok, titkok, kiszivárgott szkriptek"
 permalink: "/hu/fivem/tutorials/"
 icon: "rocket"
+description: "Lépésről lépésre útmutatók szervertulajdonosoknak és fejlesztőknek. Minden oldalon rövid bevezető, számozott lépések, másolható parancsok, tippek és…"
 lang: "hu"
 generated: true
 ---

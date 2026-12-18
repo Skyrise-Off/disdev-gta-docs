@@ -4,6 +4,7 @@ parent: "Cults and other groups"
 grand_parent: "Gangs"
 nav_order: 12
 nav_exclude: true
+description: "A religious cult with a camp in the Chiliad Mountain State Wilderness. Trevor is listed as a former affiliate. In the game data its peds use the group named…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

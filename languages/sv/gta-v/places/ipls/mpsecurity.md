@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Platser"
 nav_exclude: true
 permalink: "/sv/gta-v/places/ipls/mpsecurity.html"
+description: "19 IPL, i bokstavsordning. DLC-paket: mpsecurity."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/places/ipls/"

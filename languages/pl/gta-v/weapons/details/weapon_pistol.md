@@ -5,6 +5,7 @@ grand_parent: "Broń"
 nav_exclude: true
 search_exclude: true
 permalink: "/pl/gta-v/weapons/details/weapon_pistol.html"
+description: "Komponenty i malowania według dokumentacji FiveM."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/pistols.html"
@@ -20,7 +21,7 @@ nav_url: "/pl/gta-vi/weapons/pistols.html"
 <div><dt>Hash</dt><dd title="WEAPON_PISTOL"><code>WEAPON_PISTOL</code><button type="button" class="vcopy" data-copy="WEAPON_PISTOL" data-done="Skopiowano" aria-label="Kopiuj WEAPON_PISTOL" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="453432689"><code>453432689</code><button type="button" class="vcopy" data-copy="453432689" data-done="Skopiowano" aria-label="Kopiuj 453432689" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="W_PI_PISTOL"><code>W_PI_PISTOL</code><button type="button" class="vcopy" data-copy="W_PI_PISTOL" data-done="Skopiowano" aria-label="Kopiuj W_PI_PISTOL" title="Kopiuj"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">Gra podstawowa</span></dd></div>
 <div><dt>Grupa</dt><dd><span class="vval"><a href="../pistols.html#weapon_pistol">Pistol</a></span></dd></div>
 <div><dt>Producent</dt><dd><span class="vval"><a href="../manufacturers/hawk-and-little.html">Hawk &amp; Little</a></span></dd></div>
 </dl>

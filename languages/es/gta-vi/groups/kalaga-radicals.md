@@ -4,6 +4,7 @@ parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/kalaga-radicals.html"
+description: "The woods around Mount Kalaga, a national landmark on the northern border of the state, are home to what Rockstar calls hillbilly mystics and paranoid…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

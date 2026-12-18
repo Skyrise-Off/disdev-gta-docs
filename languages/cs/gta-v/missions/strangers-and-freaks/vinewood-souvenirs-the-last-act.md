@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 138
 nav_exclude: true
 permalink: "/cs/gta-v/missions/strangers-and-freaks/vinewood-souvenirs-the-last-act.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Zdroje: GTA Wiki ([Vinewood Souvenirs - The Last Act](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_The_Last_Act)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

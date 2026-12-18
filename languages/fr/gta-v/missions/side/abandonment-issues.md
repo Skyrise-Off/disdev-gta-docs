@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 81
 nav_exclude: true
 permalink: "/fr/gta-v/missions/side/abandonment-issues.html"
+description: "Aucun objectif de médaille d’or listé par le wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([Abandonment Issues](https://gta.fandom.com/wiki/Abandonment_Issues)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

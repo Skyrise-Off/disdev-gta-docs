@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/tr/fivem/resources.html"
 icon: "package"
+description: "Bir sunucunun kurup çalıştırdığı kullanıma hazır kaynaklar: envanter, hedefleme, kapılar, yakıt, harita, ses. Script’ler export’larını da çağırabilir. Her…"
 lang: "tr"
 generated: true
 ---

@@ -52,6 +52,7 @@ cards:
     badge: "11"
 permalink: "/hu/gta-v/characters/"
 icon: "users"
+description: "A GTA V három főszereplője és a játék összes ped-modellje."
 lang: "hu"
 generated: true
 ---

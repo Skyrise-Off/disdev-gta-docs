@@ -4,6 +4,7 @@ parent: "Alcool"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/alcohol/logger-beer.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/brands/alcohol.html"
@@ -23,7 +24,7 @@ nav_url: "/fr/gta-v/brands/alcohol.html"
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">Unknown (), 1874 (HD Universe)</span></dd></div>
 <div><dt>Code boursier</dt><dd><span class="vval"><code>LCN: LOG</code></span></dd></div>
-<div><dt>Statut</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Statut</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fichier du logo</dt><dd><span class="vval"><code>LoggerBeer-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Logger Beer](https://gta.fandom.com/wiki/Logger_Beer)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

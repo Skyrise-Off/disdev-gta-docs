@@ -57,6 +57,7 @@ cards:
     icon: "book"
 permalink: "/ro/gta-vi/"
 icon: "beach"
+description: "Ce este public despre GTA VI: lansare, locuri, personaje, vehicule și gameplay. Fiecare informație are sursă."
 lang: "ro"
 generated: true
 ---

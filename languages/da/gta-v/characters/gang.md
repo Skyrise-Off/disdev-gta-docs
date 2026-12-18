@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 nav_exclude: true
 permalink: "/da/gta-v/characters/gang.html"
+description: "62 model(ler), i alfabetisk orden. *Type* er ped-typen i spildataene; *Navn* navnet i spillet, når der er et."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/characters/"

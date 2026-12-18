@@ -4,6 +4,7 @@ parent: "Bănci"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/banks/maze-bank.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/banks.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Maze Bank](https://gta.fandom.com/wiki/Maze_Bank)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

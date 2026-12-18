@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 121
 nav_exclude: true
 permalink: "/nl/gta-v/missions/strangers-and-freaks/surreal-estate.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Bronnen: GTA Wiki ([Surreal Estate](https://gta.fandom.com/wiki/Surreal_Estate)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

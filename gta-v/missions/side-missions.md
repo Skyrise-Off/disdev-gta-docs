@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 2
 has_toc: false
 icon: "flag"
+description: "Side missions by strand. Lester's assassinations open their own page; The Hotel Assassination is also a story mission."
 lang: "en"
 generated: true
 ---

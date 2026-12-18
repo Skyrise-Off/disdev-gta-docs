@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 9
 nav_exclude: true
 permalink: "/sv/gta-v/characters/other.html"
+description: "11 modell(er), i bokstavsordning. *Typ* är ped-typen i speldatan; *Namn* namnet i spelet när det finns."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/characters/"

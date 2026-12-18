@@ -24,12 +24,13 @@ const buildAbout = require('./sections/about.js');
 const SECTIONS = require('./i18n/sections.js');
 const PAGES = require('./i18n/pages.js'); // texts of the mission, company, brand and IPL pages
 const GROUPS = require('./i18n/groups.js'); // names of the company categories and brand kinds
+const { saveSource } = require('./lib/tr.js'); // translations of the facts (i18n/data/<lang>/*.json)
 
 for (const lang of LANGS) {
   const t = require(`./i18n/${lang}.js`);
   const S = { ...SECTIONS[lang], ...PAGES[lang], titles: { ...SECTIONS[lang].titles, ...PAGES[lang].titles } }; // texts of places, characters, missions, companies, brands and trunk facts
   S.companies = { ...S.companies, groups: GROUPS.companies[lang] }; S.brands = { ...S.brands, groups: GROUPS.brands[lang] };
-  const L = { ...(CARDS[lang] || CARDS.en), trunk: S.trunk };
+  const L = { ...(CARDS[lang] || CARDS.en), trunk: S.trunk, baseGame: S.ipl.baseGame };
   const HX = heistTexts(lang).ui; // every language of _config.yml needs its file
   const T = t.titles;
   const n = (k, count) => t.count(count, t.words[k], t.words[k + 's']);
@@ -53,4 +54,5 @@ for (const lang of LANGS) {
 }
 flushPages();
 writeSearchData();
-console.log(`${pageCount()} pages written for ${LANGS.join(', ')}`);
+const keys = saveSource(); // i18n/data/en/*.json: every text of the facts to translate, recorded while the English pages were built
+console.log(`${pageCount()} pages written for ${LANGS.join(', ')}; ${keys} texts of the facts in tools/build/i18n/data/en (list what is missing: node tools/i18n-missing.js)`);

@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 28
 nav_exclude: true
 permalink: "/fr/gta-v/missions/story/the-merryweather-heist.html"
+description: "Cette mission est un braquage : The Merryweather Heist."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/story-mode.html"
@@ -48,3 +49,5 @@ Cette mission est un braquage : [The Merryweather Heist](../../heists/the-merryw
 
 
 <small>Sources: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 59
 nav_exclude: true
 permalink: "/tr/gta-v/missions/story/the-bureau-raid.html"
+description: "Bu görev bir soygundur: The Bureau Raid."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
@@ -49,3 +50,5 @@ Bu görev bir soygundur: [The Bureau Raid](../../heists/the-bureau-raid.md).
 
 
 <small>Kaynaklar: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

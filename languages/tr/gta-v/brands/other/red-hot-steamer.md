@@ -4,6 +4,7 @@ parent: "Diğer markalar"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/other/red-hot-steamer.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/other.html"
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Red Hot Steamer](https://gta.fandom.com/wiki/Red_Hot_Steamer)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

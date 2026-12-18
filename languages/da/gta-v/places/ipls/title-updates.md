@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Steder"
 nav_exclude: true
 permalink: "/da/gta-v/places/ipls/title-updates.html"
+description: "215 IPL, alfabetisk. DLC-pakke(r): patchday1ng, patchday27ng, patchday2ng, patchday3ng."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/places/ipls/"

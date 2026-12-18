@@ -4,6 +4,7 @@ parent: "Alcool"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/alcohol/orang-o-tang.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/alcohol.html"
@@ -23,7 +24,7 @@ nav_url: "/ro/gta-v/brands/alcohol.html"
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Stare</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fișierul logoului</dt><dd><span class="vval"><code>Orang-O-Tang-GTA4-logo.png</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Orang-O-Tang](https://gta.fandom.com/wiki/Orang-O-Tang)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

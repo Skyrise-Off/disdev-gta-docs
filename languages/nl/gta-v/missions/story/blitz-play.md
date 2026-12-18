@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 37
 nav_exclude: true
 permalink: "/nl/gta-v/missions/story/blitz-play.html"
+description: "Deze missie is een overval: Blitz Play."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Deze missie is een overval: [Blitz Play](../../heists/blitz-play.md).
 
 
 <small>Bronnen: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

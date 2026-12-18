@@ -98,6 +98,7 @@ cards:
     badge: "13"
 permalink: "/hu/gta-v/places/ipls/"
 icon: "list-details"
+description: "Az IPL (item placement list) a térkép egy blokkja, amelyet a játék egyben tölt be vagy távolít el: épületállapotok, belső terek, küldetéskellékek,…"
 lang: "hu"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Lavori roleplay"
 nav_order: 32
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/unemployed.html"
+description: "The starting job of every player in ESX Legacy, QBCore and Qbox."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

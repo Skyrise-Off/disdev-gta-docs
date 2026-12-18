@@ -4,6 +4,7 @@ parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/gang-operations.html"
+description: "Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the safe, key collectibles and drugs are taken; the safe code is found on site or…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

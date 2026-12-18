@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 4
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-paleto-score.html"
+description: "Michael, Trevor, een ingehuurde schutter en Franklin overvallen de kleine bank in Paleto Bay om een latere operatie voor de FIB te financieren. In zware…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/20/ThePaletoScore-GTA5.png/revision/latest?cb=20131026173822" alt="The Paleto Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
 
 Michael, Trevor, een ingehuurde schutter en Franklin overvallen de kleine bank in Paleto Bay om een latere operatie voor de FIB te financieren. In zware bepantsering, gestolen uit een militair konvooi, lopen de overvallers dwars door politie en leger terwijl Franklin hen met een bulldozer ophaalt, waarna ze ontsnappen met een goederentrein; het grootste deel van de buit gaat naar de FIB.
 

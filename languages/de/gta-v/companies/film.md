@@ -6,6 +6,7 @@ nav_order: 6
 has_toc: false
 permalink: "/de/gta-v/companies/film.html"
 icon: "building-store"
+description: "8 Unternehmen, alphabetisch. Unternehmen mit Börsenkürzel oder bekanntem realem Vorbild haben eine eigene Seite."
 lang: "de"
 generated: true
 ---
@@ -28,3 +29,5 @@ generated: true
 </div>
 
 Quelle: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) im GTA Wiki und die Typkategorien jeder Seite, gelesen über die MediaWiki-API. Abgerufen am 2026-12-13.
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

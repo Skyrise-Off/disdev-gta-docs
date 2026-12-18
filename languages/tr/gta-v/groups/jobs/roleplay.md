@@ -36,6 +36,7 @@ cards:
     fit: "contain"
     badge: "5"
 permalink: "/tr/gta-v/groups/jobs/roleplay.html"
+description: "Bu işler roleplay fikirleridir, oyunun gösterdiği bir şey değildir: yalnızca adlar ve dereceler framework’lerin herkese açık kodundan gelir."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"
@@ -46,8 +47,6 @@ nav_url: "/tr/gta-vi/groups/jobs.html"
 # Roleplay meslekleri
 
 Bu işler roleplay fikirleridir, oyunun gösterdiği bir şey değildir: yalnızca adlar ve dereceler framework’lerin herkese açık kodundan gelir.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 {% include cards.html items=page.cards %}
 

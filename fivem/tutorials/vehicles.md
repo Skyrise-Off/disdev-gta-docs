@@ -3,6 +3,7 @@ title: "Add vehicles"
 parent: "Tutorials"
 grand_parent: "FiveM"
 nav_order: 6
+description: "Custom vehicles are streamed by a resource: players download them when they join. There are two kinds:"
 lang: "en"
 generated: true
 ---

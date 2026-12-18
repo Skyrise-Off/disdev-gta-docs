@@ -4,6 +4,7 @@ parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/kalaga-radicals.html"
+description: "The woods around Mount Kalaga, a national landmark on the northern border of the state, are home to what Rockstar calls hillbilly mystics and paranoid…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

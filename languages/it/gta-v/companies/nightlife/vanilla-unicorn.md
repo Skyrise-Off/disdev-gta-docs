@@ -4,6 +4,7 @@ parent: "Vita notturna"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/nightlife/vanilla-unicorn.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/nightlife.html"
@@ -23,7 +24,7 @@ nav_url: "/it/gta-v/companies/nightlife.html"
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">1984</span></dd></div>
 <div><dt>Simbolo di borsa</dt><dd><span class="vval"><code>LCN: UNI</code></span></dd></div>
-<div><dt>Stato</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>File del logo</dt><dd><span class="vval"><code>VanillaUnicorn-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Vanilla Unicorn](https://gta.fandom.com/wiki/Vanilla_Unicorn)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

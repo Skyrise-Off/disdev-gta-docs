@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 13
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-bogdan-problem.html"
+description: "Akt II av The Doomsday Heist. Ett team når en ubåt i Stromberg-bilar som kan köra under vatten och stormar den för att konfrontera befälhavaren Bogdan,…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/c/c8/TheBogdanProblem-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Bogdan Problem" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akt II av The Doomsday Heist. Ett team når en ubåt i Stromberg-bilar som kan köra under vatten och stormar den för att konfrontera befälhavaren Bogdan, medan det andra teamet ger skydd från en Avenger. Avon avslöjar sedan sina egna planer, ubåten sänks och teamet måste fly.
 

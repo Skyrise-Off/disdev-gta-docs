@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 4
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-paleto-score.html"
+description: "Michael, Trevor, egy felbérelt fegyveres és Franklin kirabolja a kis Paleto Bay-i bankot, hogy finanszírozzanak egy későbbi akciót az FIB-nek. Egy katonai…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/20/ThePaletoScore-GTA5.png/revision/latest?cb=20131026173822" alt="The Paleto Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
 
 Michael, Trevor, egy felbérelt fegyveres és Franklin kirabolja a kis Paleto Bay-i bankot, hogy finanszírozzanak egy későbbi akciót az FIB-nek. Egy katonai konvojtól lopott nehéz páncélzatban a rablók kisétálnak a rendőrök és katonák között, miközben Franklin egy buldózerrel felveszi őket, és egy tehervonaton menekülnek; a zsákmány nagy része az FIB-hez kerül.
 

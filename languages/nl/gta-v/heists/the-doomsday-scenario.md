@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 14
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-doomsday-scenario.html"
+description: "Akte III en finale van The Doomsday Heist. De crew rijdt met een gepantserd voertuig een geheime basis onder Mount Chiliad binnen, hackt consoles om een…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/TheDoomsdayScenario-GTAO-JobImage.jpg/revision/latest?cb=20230921114031" alt="The Doomsday Scenario" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akte III en finale van The Doomsday Heist. De crew rijdt met een gepantserd voertuig een geheime basis onder Mount Chiliad binnen, hackt consoles om een raketlancering te stoppen, vernietigt de AI-servers met het orbitale kanon en achtervolgt ten slotte Avon Hertz met jetpacks.
 

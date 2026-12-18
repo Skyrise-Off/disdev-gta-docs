@@ -3,6 +3,7 @@ title: "Shakedowns"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Brian lets Jason live rent-free as long as he helps with local shakedowns. The rap duo Real Dimez turned its time shaking down local dealers into money…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

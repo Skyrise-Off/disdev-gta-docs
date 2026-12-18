@@ -6,6 +6,7 @@ nav_order: 21
 search_exclude: true
 permalink: "/sv/gta-v/weapons/components.html"
 icon: "puzzle"
+description: "Spelets 455 vapenkomponenter, per typ, med vapnen som tar emot dem."
 lang: "sv"
 generated: true
 ---

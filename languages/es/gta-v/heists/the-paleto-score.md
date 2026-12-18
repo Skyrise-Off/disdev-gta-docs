@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 4
 nav_exclude: true
 permalink: "/es/gta-v/heists/the-paleto-score.html"
+description: "Michael, Trevor, un pistolero contratado y Franklin asaltan el pequeño banco de Paleto Bay para financiar una futura incursión para el FIB. Con armaduras…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/es/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/20/ThePaletoScore-GTA5.png/revision/latest?cb=20131026173822" alt="The Paleto Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
+<small>Imagen: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
 
 Michael, Trevor, un pistolero contratado y Franklin asaltan el pequeño banco de Paleto Bay para financiar una futura incursión para el FIB. Con armaduras pesadas robadas a un convoy militar, los atracadores atraviesan a la policía y al ejército mientras Franklin los recoge con una excavadora, y escapan en un tren de mercancías; la mayor parte del botín es para el FIB.
 

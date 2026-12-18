@@ -5,6 +5,7 @@ grand_parent: "Missionen"
 nav_order: 30
 nav_exclude: true
 permalink: "/de/gta-v/missions/story/hood-safari.html"
+description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/missions/story-mode.html"
@@ -45,3 +46,5 @@ nav_url: "/de/gta-v/missions/story-mode.html"
 - Lamar and Trevor able to hang out
 
 <small>Quellen: GTA Wiki ([Hood Safari](https://gta.fandom.com/wiki/Hood_Safari)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

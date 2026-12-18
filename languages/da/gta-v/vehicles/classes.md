@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 permalink: "/da/gta-v/vehicles/classes.html"
 icon: "list-details"
+description: "Tal returneret af native-funktionen GET_VEHICLE_CLASS. Hver klasse åbner sin katalogside. Antallene stammer fra spillets køretøjsliste."
 lang: "da"
 generated: true
 ---

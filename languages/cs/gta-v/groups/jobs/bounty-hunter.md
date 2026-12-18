@@ -5,6 +5,7 @@ grand_parent: "Roleplayová povolání"
 nav_order: 30
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/bounty-hunter.html"
+description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

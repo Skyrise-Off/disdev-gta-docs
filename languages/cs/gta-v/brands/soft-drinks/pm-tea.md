@@ -4,6 +4,7 @@ parent: "Nealkoholické nápoje"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/soft-drinks/pm-tea.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/brands/soft-drinks.html"
@@ -36,3 +37,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([PM Tea](https://gta.fandom.com/wiki/PM_Tea)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

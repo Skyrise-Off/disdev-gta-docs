@@ -4,6 +4,7 @@ parent: "Interiéry"
 grand_parent: "Místa"
 nav_exclude: true
 permalink: "/cs/gta-v/places/interiors/other-updates.html"
+description: "Zdroje: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, aktualizace hry v3717) a dokumentace FiveM o zónách."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/places/interiors.html"

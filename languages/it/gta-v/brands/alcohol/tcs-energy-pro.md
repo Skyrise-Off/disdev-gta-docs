@@ -4,6 +4,7 @@ parent: "Alcolici"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/alcohol/tcs-energy-pro.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/alcohol.html"

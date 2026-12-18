@@ -5,6 +5,7 @@ grand_parent: "Roleplayová povolání"
 nav_order: 24
 nav_exclude: true
 permalink: "/cs/gta-v/groups/jobs/real-estate.html"
+description: "Tato stránka je roleplayový nápad, ne něco, co hra ukazuje: z veřejného kódu frameworků pocházejí jen názvy a hodnosti."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

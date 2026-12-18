@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 6
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-big-score.html"
+description: "Ultimul jaf din poveste vizează rezervele de aur ale Union Depository. Echipa fie deturnează camioane blindate și scoate aurul deghizată înainte de a trece…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047" alt="The Big Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
 
 Ultimul jaf din poveste vizează rezervele de aur ale Union Depository. Echipa fie deturnează camioane blindate și scoate aurul deghizată înainte de a trece la niște Gauntlet modificate (Subtle), fie forează seiful și ridică aurul cu elicopterul până la un tren în mers (Obvious).
 

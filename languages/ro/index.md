@@ -22,6 +22,7 @@ cards:
     text: "Lansare, locuri, personaje, vehicule și gameplay"
     icon: "beach"
 icon: "home"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V: date din joc, nume de cod, hash-uri și…"
 lang: "ro"
 generated: true
 ---
@@ -34,7 +35,7 @@ Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocu
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Stele pe GitHub" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Ultima actualizare" height="20"></a></p>
 
 **Fără afiliere.** Acest site nu este afiliat, aprobat sau susținut de Rockstar Games sau Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online și numele citate aparțin proprietarilor lor.
 

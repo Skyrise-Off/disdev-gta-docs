@@ -4,6 +4,7 @@ parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/groups/criminals-independents.html"
+description: "Label used by the game's gang-operations list for 13 smaller hideouts spread over the state that belong to no named gang."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

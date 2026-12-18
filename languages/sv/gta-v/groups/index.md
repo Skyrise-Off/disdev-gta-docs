@@ -25,6 +25,7 @@ cards:
     icon: "tool"
 permalink: "/sv/gta-v/groups/"
 icon: "users"
+description: "Gäng, polis och tjänster, privat säkerhet och yrken i San Andreas."
 lang: "sv"
 generated: true
 ---

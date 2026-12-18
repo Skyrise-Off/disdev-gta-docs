@@ -4,6 +4,7 @@ parent: "Bankok"
 grand_parent: "Cégek"
 nav_exclude: true
 permalink: "/hu/gta-v/companies/banks/pacific-standard-public-deposit-bank.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/companies/banks.html"

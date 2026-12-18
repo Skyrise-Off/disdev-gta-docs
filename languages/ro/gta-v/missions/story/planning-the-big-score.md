@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 65
 nav_exclude: true
 permalink: "/ro/gta-v/missions/story/planning-the-big-score.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
@@ -38,3 +39,5 @@ Wiki-ul nu listează obiective pentru medalia de aur.
 
 
 <small>Surse: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

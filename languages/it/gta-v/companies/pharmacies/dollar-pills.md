@@ -4,6 +4,7 @@ parent: "Farmacie"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/pharmacies/dollar-pills.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/pharmacies.html"
@@ -38,3 +39,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Dollar Pills](https://gta.fandom.com/wiki/Dollar_Pills)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

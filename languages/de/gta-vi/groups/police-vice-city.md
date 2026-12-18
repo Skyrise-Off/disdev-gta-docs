@@ -4,6 +4,7 @@ parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/police-vice-city.html"
+description: "A screenshot of Vice City shows a police officer handcuffing two women next to a police car, with a second officer pointing at the ground."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

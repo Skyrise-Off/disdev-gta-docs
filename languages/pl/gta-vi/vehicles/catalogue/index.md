@@ -134,6 +134,7 @@ cards:
     badge: "3 pojazdy"
 permalink: "/pl/gta-vi/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Wszystkie pojazdy (306), które wiki GTA podaje dla GTA VI, jedna strona na klasę."
 lang: "pl"
 generated: true
 ---

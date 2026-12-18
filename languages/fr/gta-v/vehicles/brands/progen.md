@@ -4,6 +4,7 @@ parent: "Marques de véhicules"
 grand_parent: "Véhicules"
 nav_exclude: true
 permalink: "/fr/gta-v/vehicles/brands/progen.html"
+description: "Constructeur britannique de supersportives orientées circuit."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/vehicles/brands/"

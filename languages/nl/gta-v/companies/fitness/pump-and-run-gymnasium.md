@@ -4,6 +4,7 @@ parent: "Sport en fitness"
 grand_parent: "Bedrijven"
 nav_exclude: true
 permalink: "/nl/gta-v/companies/fitness/pump-and-run-gymnasium.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/companies/fitness.html"
@@ -36,3 +37,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Pump &amp; Run Gymnasium](https://gta.fandom.com/wiki/Pump_&_Run_Gymnasium)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

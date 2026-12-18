@@ -6,6 +6,7 @@ nav_order: 6
 nav_exclude: true
 icon: "car"
 permalink: "/hu/gta-vi/vehicles/catalogue/sports-cars.html"
+description: "13 jármű, ebből 2 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

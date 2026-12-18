@@ -4,6 +4,7 @@ parent: "Alkohol"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/alcohol/vinewood.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Vinewood (alcohol)](https://gta.fandom.com/wiki/Vinewood_%28alcohol%29)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

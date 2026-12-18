@@ -3,6 +3,7 @@ title: "QBCore"
 parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 2
+description: "A roleplay framework built around qb-core and a set of qb-* resources (inventory, garages, banking, phone…). Players are characters identified by a…"
 lang: "en"
 generated: true
 ---

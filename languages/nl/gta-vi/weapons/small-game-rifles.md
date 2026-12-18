@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 7
 has_toc: false
 permalink: "/nl/gta-vi/weapons/small-game-rifles.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 ---

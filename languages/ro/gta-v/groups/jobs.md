@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/ro/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Ce arată jocul ca meserie, apoi meseriile implicite din ESX Legacy, QBCore și Qbox, apoi idei de roleplay care leagă o meserie de vehiculele și pedurile din…"
 lang: "ro"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Meserii
 
 Ce arată jocul ca meserie, apoi meseriile implicite din ESX Legacy, QBCore și Qbox, apoi idei de roleplay care leagă o meserie de vehiculele și pedurile din joc.
-
-<small>Descrierile tehnice sunt în engleză.</small>
 
 {% include cards.html items=page.cards %}

@@ -4,6 +4,7 @@ parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/challenges.html"
+description: "80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

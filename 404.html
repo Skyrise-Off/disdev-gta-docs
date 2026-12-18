@@ -1,0 +1,35 @@
+---
+layout: default
+title: Page not found
+lang: en
+nav_exclude: true
+search_exclude: true
+sitemap: false
+permalink: /404.html
+---
+{%- comment -%}
+  GitHub Pages serves this one page for every missing address. It is written in English and switches to the language of the
+  address (/<code>/…) in the browser, with the texts of _data/i18n/<code>.yml (keys notFoundTitle, notFoundText, notFoundHome).
+{%- endcomment -%}
+<h1 id="dd-404-title">{{ site.data.i18n.en.notFoundTitle }}</h1>
+
+<p id="dd-404-text">{{ site.data.i18n.en.notFoundText }}</p>
+
+<p><a id="dd-404-home" href="{{ '/' | relative_url }}">{{ site.data.i18n.en.notFoundHome }}</a></p>
+
+<script>
+  (function () {
+    var texts = { {%- for l in site.languages -%}{%- assign x = site.data.i18n[l.code] -%}{{ l.code | jsonify }}: { title: {{ x.notFoundTitle | jsonify }}, text: {{ x.notFoundText | jsonify }}, home: {{ x.notFoundHome | jsonify }} }{%- unless forloop.last -%}, {% endunless -%}{%- endfor -%} };
+    var base = {{ site.baseurl | jsonify }};
+    var m = location.pathname.slice(base.length).match(/^\/([a-z]{2}(?:-[a-z]{2})?)(\/|$)/);
+    if (!m || !texts[m[1]]) return;
+    var t = texts[m[1]];
+    document.documentElement.lang = m[1];
+    document.title = document.title.replace({{ site.data.i18n.en.notFoundTitle | jsonify }}, t.title);
+    document.getElementById('dd-404-title').textContent = t.title;
+    document.getElementById('dd-404-text').textContent = t.text;
+    var home = document.getElementById('dd-404-home');
+    home.textContent = t.home;
+    home.href = base + '/' + m[1] + '/';
+  })();
+</script>

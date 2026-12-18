@@ -27,6 +27,7 @@ cards:
     icon: "book"
 permalink: "/ro/gta-v/places/"
 icon: "map-pin"
+description: "Zonele hărții și IPL-urile (părți de hartă și interioare) din GTA V, cu coordonate pentru scripturi."
 lang: "ro"
 generated: true
 ---

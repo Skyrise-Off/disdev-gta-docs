@@ -4,6 +4,7 @@ parent: "Tv-kanaler"
 grand_parent: "Virksomheder"
 nav_exclude: true
 permalink: "/da/gta-v/companies/tv-radio/conglomerated-national-television.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/companies/tv-radio.html"
@@ -23,7 +24,7 @@ nav_url: "/da/gta-v/companies/tv-radio.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">1974</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval"><code>BAWSAQ: CNTU</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>CNT-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,3 +38,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Conglomerated National Television](https://gta.fandom.com/wiki/Conglomerated_National_Television)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

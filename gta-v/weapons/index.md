@@ -76,6 +76,7 @@ cards:
     badge: "6 weapons"
     icon: "tool"
 icon: "crosshair"
+description: "All 113 weapons of the game, by category, and their manufacturers."
 lang: "en"
 generated: true
 ---

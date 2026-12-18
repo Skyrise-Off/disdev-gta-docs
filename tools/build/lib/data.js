@@ -54,7 +54,8 @@ const hero = (name, logo) => `<div class="dd-hero"><img class="dd-banner" src="{
 const wikiUrl = t => 'https://gta.fandom.com/wiki/' + encodeURI(t.replace(/ /g, '_'));
 const fileUrl = f => wikiUrl('File:' + f);
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
-const dlcLabel = d => !d ? '—' : d === 'core' ? 'Base game' : d;
+// DLC shown on a card: the base game is a text of the page's language (base = PAGES[lang].ipl.baseGame), a DLC name stays as in the game.
+const dlcLabel = (d, base = 'Base game') => !d ? '—' : d === 'core' || d === 'Base game' ? base : d;
 
 // ---------- indexes ----------
 const brandByMake = Object.fromEntries(brands.filter(b => b.make).map(b => [b.make, b]));

@@ -454,6 +454,7 @@ cards:
     text: "25 businesses"
     icon: "building-store"
 icon: "building-store"
+description: "Businesses and companies of GTA V and GTA Online, by kind. Each card gives the logo, the type of business, the games, the places and, when known, the real…"
 lang: "en"
 generated: true
 ---

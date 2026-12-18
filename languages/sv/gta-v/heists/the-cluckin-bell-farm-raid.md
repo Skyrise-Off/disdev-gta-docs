@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 19
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-cluckin-bell-farm-raid.html"
+description: "En kupp-liknande uppdragsserie utan krav på rank eller fastighet, som delas ut av LSPD-polisen Vincent Effenburger. Efter fem förberedande uppdrag slår…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432" alt="The Cluckin' Bell Farm Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 En kupp-liknande uppdragsserie utan krav på rank eller fastighet, som delas ut av LSPD-polisen Vincent Effenburger. Efter fem förberedande uppdrag slår spelaren till mot en kartells kokainverksamhet som gömts i Cluckin' Bell-fabriken i Paleto Bay och tar sig in med godståg; tillvägagångssättet bestäms i den sista förberedelsen.
 

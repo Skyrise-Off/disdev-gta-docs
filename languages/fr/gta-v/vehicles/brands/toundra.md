@@ -4,6 +4,7 @@ parent: "Marques de véhicules"
 grand_parent: "Véhicules"
 nav_exclude: true
 permalink: "/fr/gta-v/vehicles/brands/toundra.html"
+description: "Constructeur français de coupés sportifs (GTA Online)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/vehicles/brands/"

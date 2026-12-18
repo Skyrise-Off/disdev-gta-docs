@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/tr/gta-v/missions/"
 icon: "flag"
+description: "GTA V’in tüm görevleri: hikâye görevleri (her biri ayrı sayfada), yan görevler, Strangers and Freaks ve GTA Online’ın bağlantı görevleri. Görev sayfası…"
 lang: "tr"
 generated: true
 ---

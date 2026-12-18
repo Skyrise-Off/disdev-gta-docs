@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/ro/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "Cele 73 rânduri ale listei de pe GTA Wiki, în ordinea ei, pe părți ale poveștii. Fiecare card deschide pagina misiunii; numele scriptului are un buton de…"
 lang: "ro"
 generated: true
 ---
@@ -122,3 +123,5 @@ Cele 73 rânduri ale listei de pe GTA Wiki, în ordinea ei, pe părți ale pove�
 Wiki-ul numără 69 de misiuni din poveste; lista lui dă și jafurile și cele trei misiuni finale pe rânduri separate. Numele misiunilor rămân în engleză, ca în joc.
 
 Surse: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Consultat la 2026-12-13.
+
+<small>Descrierile tehnice sunt în engleză.</small>

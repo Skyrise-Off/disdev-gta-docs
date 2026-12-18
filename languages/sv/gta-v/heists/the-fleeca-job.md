@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 7
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-fleeca-job.html"
+description: "Introduktionskuppen i GTA Online, för två spelare. Driver tar med den bepansrade Kuruma och håller gisslan i schack medan Driller hackar valvet och borrar…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Introduktionskuppen i GTA Online, för två spelare. Driver tar med den bepansrade Kuruma och håller gisslan i schack medan Driller hackar valvet och borrar upp bankfack 167; paret skakar sedan av sig polisen och lyfts bort av en Cargobob.
 

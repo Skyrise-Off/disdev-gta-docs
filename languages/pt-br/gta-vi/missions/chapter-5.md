@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 5
 has_toc: false
 permalink: "/pt-br/gta-vi/missions/chapter-5.html"
+description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Capítulo 5: Top of the World, Ma
 
 Vice City.
-
-<small>As descrições técnicas estão em inglês.</small>
 
 <section class="dd-mission"><p><strong>1. Bird in the Hand</strong></p><dl class="dd-facts"><div><dt>Personagem</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Local</dt><dd><span class="vval">Penthouse, coast guard HQ, Mile Zero</span></dd></div><div><dt>Confiabilidade</dt><dd><span class="vval">Confirmado por várias fontes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumo (spoiler)</summary>Steal a helicopter for the next operation.</details></section>
 
@@ -38,3 +37,5 @@ Vice City.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Consultado em 2026-12-17.
+
+<small>As descrições técnicas estão em inglês.</small>

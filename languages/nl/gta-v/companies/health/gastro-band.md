@@ -4,6 +4,7 @@ parent: "Gezondheidszorg"
 grand_parent: "Bedrijven"
 nav_exclude: true
 permalink: "/nl/gta-v/companies/health/gastro-band.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/companies/health.html"
@@ -36,3 +37,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Gastro Band](https://gta.fandom.com/wiki/Gastro_Band)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

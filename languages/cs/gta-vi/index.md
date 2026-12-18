@@ -57,6 +57,7 @@ cards:
     icon: "book"
 permalink: "/cs/gta-vi/"
 icon: "beach"
+description: "Co je o GTA VI veřejně známo: vydání, místa, postavy, vozidla a hratelnost. Každý údaj má zdroj."
 lang: "cs"
 generated: true
 ---

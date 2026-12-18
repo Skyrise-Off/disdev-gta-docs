@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/nl/gta-v/missions/"
 icon: "flag"
+description: "Alle missies van GTA V: de verhaalmissies (elk een eigen pagina), de nevenmissies, Strangers and Freaks en de contactmissies van GTA Online. Een…"
 lang: "nl"
 generated: true
 ---

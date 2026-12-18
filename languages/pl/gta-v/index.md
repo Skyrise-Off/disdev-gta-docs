@@ -61,6 +61,7 @@ cards:
     icon: "code"
 permalink: "/pl/gta-v/"
 icon: "device-gamepad-2"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 ---

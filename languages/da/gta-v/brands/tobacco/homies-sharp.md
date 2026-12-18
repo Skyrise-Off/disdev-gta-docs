@@ -4,6 +4,7 @@ parent: "Tobak"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/tobacco/homies-sharp.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/brands/tobacco.html"
@@ -36,3 +37,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Homies Sharp](https://gta.fandom.com/wiki/Homies_Sharp)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

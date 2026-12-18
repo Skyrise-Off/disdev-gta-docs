@@ -5,6 +5,7 @@ grand_parent: "Roleplay-banen"
 nav_order: 24
 nav_exclude: true
 permalink: "/nl/gta-v/groups/jobs/real-estate.html"
+description: "Deze pagina is een roleplay-idee en geen weergave van het spel: alleen de banennamen en rangen komen uit de openbare code van de frameworks."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

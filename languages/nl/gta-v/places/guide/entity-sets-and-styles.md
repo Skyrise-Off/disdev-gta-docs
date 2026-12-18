@@ -4,6 +4,7 @@ parent: "Ontwikkelaarsgids"
 grand_parent: "Locaties"
 nav_order: 3
 permalink: "/nl/gta-v/places/guide/entity-sets-and-styles.html"
+description: "Once an interior exists, its look is mostly a list of entity sets that you switch on and off, plus a tint for some of them. This page covers finding the…"
 lang: "nl"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
 permalink: "/tr/gta-vi/missions/chapter-2.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Bölüm 2: Paradise Lost
 
 Port Gellhorn.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 <section class="dd-mission"><p><strong>1. What's in the Bag?</strong></p><dl class="dd-facts"><div><dt>Karakter</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Yer</dt><dd><span class="vval">Starlet Motel, Port Gellhorn</span></dd></div><div><dt>Güvenilirlik</dt><dd><span class="vval">Birden fazla kaynakla doğrulandı</span></dd></div></dl><details class="dd-spoiler"><summary>Özet (spoiler)</summary>Chapter 2 opens at the motel with Jason injured.</details></section>
 
@@ -46,3 +45,5 @@ Port Gellhorn.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Erişim tarihi: 2026-12-17.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Místa"
 nav_exclude: true
 permalink: "/cs/gta-v/places/ipls/base-game.html"
+description: "84 IPL, abecedně. Balíček (balíčky) DLC: basegame."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/places/ipls/"

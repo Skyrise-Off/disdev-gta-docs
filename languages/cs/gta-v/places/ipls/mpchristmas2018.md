@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Místa"
 nav_exclude: true
 permalink: "/cs/gta-v/places/ipls/mpchristmas2018.html"
+description: "5 IPL, abecedně. Balíček (balíčky) DLC: mpchristmas2018."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/places/ipls/"

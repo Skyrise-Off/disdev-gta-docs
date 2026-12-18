@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/nl/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Nevenmissies per reeks. Lesters moordopdrachten hebben elk een eigen pagina; The Hotel Assassination is ook een verhaalmissie."
 lang: "nl"
 generated: true
 ---
@@ -45,3 +46,5 @@ Nevenmissies per reeks. Lesters moordopdrachten hebben elk een eigen pagina; The
 </div>
 
 Bronnen: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Geraadpleegd op 2026-12-13.
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

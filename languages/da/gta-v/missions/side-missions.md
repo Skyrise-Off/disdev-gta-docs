@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/da/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Sidemissioner efter serie. Lesters mord har hver deres side; The Hotel Assassination er også en historiemission."
 lang: "da"
 generated: true
 ---
@@ -45,3 +46,5 @@ Sidemissioner efter serie. Lesters mord har hver deres side; The Hotel Assassina
 </div>
 
 Kilder: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Set den 2026-12-13.
+
+<small>Tekniske beskrivelser er på engelsk.</small>

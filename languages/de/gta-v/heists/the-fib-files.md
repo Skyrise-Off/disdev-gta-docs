@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 20
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-fib-files.html"
+description: "Vier verdeckte Operationen, die nach dem Kauf der Garment Factory über die App von Darnell Inc. gestartet werden. Jede Akte erfordert drei…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTA%2B-December-2024-GTAOee-TheFIBFiles.jpg/revision/latest?cb=20241210171319" alt="The FIB Files" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
 
 Vier verdeckte Operationen, die nach dem Kauf der Garment Factory über die App von Darnell Inc. gestartet werden. Jede Akte erfordert drei Vorbereitungsmissionen vor der eigentlichen Operation, und jede Woche ist eine Akte als Priority File markiert und bringt doppelt so viel ein.
 

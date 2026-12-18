@@ -4,6 +4,7 @@ parent: "Story mode jobs"
 grand_parent: "Jobs"
 nav_order: 2
 nav_exclude: true
+description: "Trevor can hunt in the Chiliad Mountain State Wilderness (Blaine County) between 5:00 and 19:00, once he has met Cletus. Each kill is photographed and sent…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

@@ -4,6 +4,7 @@ parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/bank-robbers.html"
+description: "Raul Bautista is presented as a seasoned bank robber who is always looking for talent ready to take big risks."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

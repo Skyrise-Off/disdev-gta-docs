@@ -41,6 +41,7 @@ cards:
     icon: "tool"
 permalink: "/it/fivem/"
 icon: "code"
+description: "Riferimento per sviluppatori FiveM: come funziona una risorsa, i principali framework e librerie e gli strumenti della community. Ogni pagina cita le sue fonti."
 lang: "it"
 generated: true
 ---

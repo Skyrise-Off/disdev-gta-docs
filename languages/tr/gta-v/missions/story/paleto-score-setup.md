@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 44
 nav_exclude: true
 permalink: "/tr/gta-v/missions/story/paleto-score-setup.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
@@ -42,3 +43,5 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 - Director Mode: Heist Crew Members
 
 <small>Kaynaklar: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

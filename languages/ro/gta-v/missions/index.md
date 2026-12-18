@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/ro/gta-v/missions/"
 icon: "flag"
+description: "Toate misiunile din GTA V: misiunile din poveste (câte o pagină fiecare), misiunile secundare, Strangers and Freaks și misiunile de contact din GTA Online.…"
 lang: "ro"
 generated: true
 ---

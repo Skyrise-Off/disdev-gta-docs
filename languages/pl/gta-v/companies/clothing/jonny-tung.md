@@ -4,6 +4,7 @@ parent: "Sklepy odzieżowe"
 grand_parent: "Firmy"
 nav_exclude: true
 permalink: "/pl/gta-v/companies/clothing/jonny-tung.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/companies/clothing.html"
@@ -39,3 +40,5 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

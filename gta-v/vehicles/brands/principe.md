@@ -3,6 +3,7 @@ title: "Principe"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Italian maker of motorcycles and scooters."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 149
 nav_exclude: true
 permalink: "/sv/gta-v/missions/strangers-and-freaks/pulling-favors-again.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Källor: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

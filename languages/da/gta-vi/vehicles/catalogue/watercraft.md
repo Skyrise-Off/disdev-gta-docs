@@ -6,6 +6,7 @@ nav_order: 11
 nav_exclude: true
 icon: "sailboat"
 permalink: "/da/gta-vi/vehicles/catalogue/watercraft.html"
+description: "28 køretøjer, heraf 26 nye i GTA VI. Køretøjskatalog · Køretøjsklasser · Køretøjsmærker"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/vehicles/catalogue/"

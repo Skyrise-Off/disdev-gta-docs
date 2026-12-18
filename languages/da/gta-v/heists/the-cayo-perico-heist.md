@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 16
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-cayo-perico-heist.html"
+description: "Dette kup planlægges fra en Kosatka-ubåd og sender spilleren til narkobaronen Juan Stricklers (El Rubio) private ø for at stjæle et primært mål fra hans…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Dette kup planlægges fra en Kosatka-ubåd og sender spilleren til narkobaronen Juan Stricklers (El Rubio) private ø for at stjæle et primært mål fra hans ejendom samt eventuelt sekundært bytte. I modsætning til tidligere kup kan det spilles helt solo, og øen kan nås og forlades ad flere ruter, der vælges frit under finalen.
 

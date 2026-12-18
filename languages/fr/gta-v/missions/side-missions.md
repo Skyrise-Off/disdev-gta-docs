@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/fr/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Missions secondaires par série. Les assassinats de Lester ont chacun leur page ; The Hotel Assassination est aussi une mission de l’histoire."
 lang: "fr"
 generated: true
 ---
@@ -45,3 +46,5 @@ Missions secondaires par série. Les assassinats de Lester ont chacun leur page 
 </div>
 
 Sources: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Consulté le 2026-12-13.
+
+<small>Les descriptions techniques sont en anglais.</small>

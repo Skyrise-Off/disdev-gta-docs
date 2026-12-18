@@ -67,6 +67,7 @@ cards:
     text: "RCON, Script Hook, permisiuni ACE, secrete, scripturi furate"
 permalink: "/ro/fivem/tutorials/"
 icon: "rocket"
+description: "Ghiduri pas cu pas pentru proprietarii de servere și dezvoltatori. Fiecare pagină are o scurtă introducere, pași numerotați, comenzi de copiat, sfaturi și…"
 lang: "ro"
 generated: true
 ---

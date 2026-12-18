@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/de/fivem/basics/"
 icon: "list-details"
+description: "Woraus eine Ressource besteht und wie der Server sie startet. Jede Seite ist kurz und verlinkt die offizielle Dokumentation."
 lang: "de"
 generated: true
 ---

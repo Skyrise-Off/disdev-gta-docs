@@ -4,6 +4,7 @@ parent: "Erfrischungsgetränke"
 grand_parent: "Marken"
 nav_exclude: true
 permalink: "/de/gta-v/brands/soft-drinks/sludgie.html"
+description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, daher bleiben sie hier unbekannt."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/brands/soft-drinks.html"

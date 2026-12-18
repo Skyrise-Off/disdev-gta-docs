@@ -5,6 +5,7 @@ grand_parent: "Meserii"
 nav_order: 10
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/client-jobs.html"
+description: "Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

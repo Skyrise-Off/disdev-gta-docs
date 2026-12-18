@@ -4,6 +4,7 @@ parent: "Tobak"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/tobacco/69-brand.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/brands/tobacco.html"
@@ -23,7 +24,7 @@ nav_url: "/sv/gta-v/brands/tobacco.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>69Brand-GTA4-logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([69 Brand](https://gta.fandom.com/wiki/69_Brand)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

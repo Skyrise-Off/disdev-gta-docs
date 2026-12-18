@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/pl/gta-v/missions/"
 icon: "flag"
+description: "Wszystkie misje GTA V: misje fabularne (każda na osobnej stronie), misje poboczne, Strangers and Freaks i misje kontaktowe GTA Online. Strona misji podaje…"
 lang: "pl"
 generated: true
 ---

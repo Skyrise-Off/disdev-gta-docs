@@ -4,6 +4,7 @@ parent: "Cabinete de avocatură"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/law/bullhead.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/law.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Bullhead](https://gta.fandom.com/wiki/Bullhead)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

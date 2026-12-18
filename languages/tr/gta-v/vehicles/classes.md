@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 permalink: "/tr/gta-v/vehicles/classes.html"
 icon: "list-details"
+description: "GET_VEHICLE_CLASS native’inin döndürdüğü numaralar. Her sınıf kendi katalog sayfasını açar. Sayılar oyunun araç listesinden gelir."
 lang: "tr"
 generated: true
 ---

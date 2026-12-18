@@ -4,6 +4,7 @@ parent: "FiveM alapok"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/hu/fivem/basics/fxmanifest.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 ---

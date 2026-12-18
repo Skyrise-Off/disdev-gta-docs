@@ -3,6 +3,7 @@ title: "Progen"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "British maker of track-focused supercars."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

@@ -61,6 +61,7 @@ cards:
     icon: "code"
 permalink: "/ro/gta-v/"
 icon: "device-gamepad-2"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 ---

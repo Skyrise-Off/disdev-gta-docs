@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 5
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-bureau-raid.html"
+description: "Michael și Franklin intră prin efracție în clădirea FIB pentru a extrage de pe servere date despre Steve Haines. Fie provoacă un incendiu și intră deghizați…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/TheBureauRaid-GTAV-Thumbnail.jpg/revision/latest?cb=20140715185250" alt="The Bureau Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
 
 Michael și Franklin intră prin efracție în clădirea FIB pentru a extrage de pe servere date despre Steve Haines. Fie provoacă un incendiu și intră deghizați în pompieri (Covert), fie coboară în rapel dintr-un elicopter pe acoperiș (Roof), apoi își croiesc drum luptând în jos și afară din turnul în flăcări.
 

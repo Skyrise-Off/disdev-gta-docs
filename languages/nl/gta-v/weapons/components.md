@@ -6,6 +6,7 @@ nav_order: 21
 search_exclude: true
 permalink: "/nl/gta-v/weapons/components.html"
 icon: "puzzle"
+description: "De 455 wapenonderdelen van het spel, per type, met de wapens die ze accepteren."
 lang: "nl"
 generated: true
 ---

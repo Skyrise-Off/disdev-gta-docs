@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 70
 nav_exclude: true
 permalink: "/hu/gta-v/missions/story/the-big-score.html"
+description: "Ez a küldetés rablás: The Big Score."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Ez a küldetés rablás: [The Big Score](../../heists/the-big-score.md).
 
 
 <small>Források: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

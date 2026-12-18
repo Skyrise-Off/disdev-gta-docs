@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 65
 nav_exclude: true
 permalink: "/tr/gta-v/missions/story/planning-the-big-score.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
@@ -38,3 +39,5 @@ Wiki altın madalya hedefi listelemiyor.
 
 
 <small>Kaynaklar: GTA Wiki ([Planning the Big Score](https://gta.fandom.com/wiki/Planning_the_Big_Score)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

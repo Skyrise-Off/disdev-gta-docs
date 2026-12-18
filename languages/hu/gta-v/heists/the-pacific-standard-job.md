@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 11
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-pacific-standard-job.html"
+description: "Az eredeti rablások utolsójában négy játékos kirabolja a Pacific Standard központi fiókját. Két játékos sakkban tartja a tömeget, míg a többiek termikus…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Az eredeti rablások utolsójában négy játékos kirabolja a Pacific Standard központi fiókját. Két játékos sakkban tartja a tömeget, míg a többiek termikus töltetekkel átégetik a biztonsági rácsokat, és feltörik a széfet; a csapat ezután Lectro motorokon menekül, leugrik egy kanyon feletti hídról, és ejtőernyővel egy hajóhoz száll le.
 

@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 129
 nav_exclude: true
 permalink: "/tr/gta-v/missions/strangers-and-freaks/curtis-weaver.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/strangers-and-freaks.html"

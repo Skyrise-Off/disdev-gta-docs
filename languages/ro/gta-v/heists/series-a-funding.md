@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 10
 nav_exclude: true
 permalink: "/ro/gta-v/heists/series-a-funding.html"
+description: "Echipa fură droguri de la mai multe bande pentru ca Trevor Philips Industries să poată face o vânzare mare. În final apără marfa într-un depozit, apoi…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/df/SeriesA-JobImage-GTAO.jpg/revision/latest?cb=20160521125359" alt="Series A Funding" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Echipa fură droguri de la mai multe bande pentru ca Trevor Philips Industries să poată face o vânzare mare. În final apără marfa într-un depozit, apoi escortează camioanele încărcate prin tot statul până la cumpărătorul de la El Gordo Lighthouse, care se dovedește a fi un agent federal sub acoperire.
 

@@ -4,6 +4,7 @@ parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 permalink: "/da/gta-vi/groups/mod-shop.html"
+description: "The Rideout Customs Mod Shop is an item of the pre-order editions. A screenshot shows a mechanic working under a car inside it while another man stands next…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

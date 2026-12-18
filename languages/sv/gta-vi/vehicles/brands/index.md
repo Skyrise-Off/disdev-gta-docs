@@ -272,6 +272,7 @@ cards:
     badge: "1 fordon"
 permalink: "/sv/gta-vi/vehicles/brands/"
 icon: "tag"
+description: "50 märken: de som GTA-wikin listar för GTA VI och de som finns i fordonsnamnen."
 lang: "sv"
 generated: true
 ---

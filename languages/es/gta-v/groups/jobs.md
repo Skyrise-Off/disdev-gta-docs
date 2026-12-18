@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/es/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Lo que el juego muestra como oficio, luego los oficios por defecto de ESX Legacy, QBCore y Qbox, y por último ideas de roleplay que unen un oficio con los…"
 lang: "es"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Oficios
 
 Lo que el juego muestra como oficio, luego los oficios por defecto de ESX Legacy, QBCore y Qbox, y por último ideas de roleplay que unen un oficio con los vehículos y peds del juego.
-
-<small>Las descripciones técnicas están en inglés.</small>
 
 {% include cards.html items=page.cards %}

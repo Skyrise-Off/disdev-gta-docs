@@ -5,6 +5,7 @@ grand_parent: "Vapen"
 nav_exclude: true
 search_exclude: true
 permalink: "/sv/gta-v/weapons/details/weapon_microsmg.html"
+description: "Komponenter och färger enligt FiveM-dokumentationen."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/weapons/submachine-guns.html"
@@ -20,7 +21,7 @@ nav_url: "/sv/gta-vi/weapons/submachine-guns.html"
 <div><dt>Hash</dt><dd title="WEAPON_MICROSMG"><code>WEAPON_MICROSMG</code><button type="button" class="vcopy" data-copy="WEAPON_MICROSMG" data-done="Kopierat" aria-label="Kopiera WEAPON_MICROSMG" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="324215364"><code>324215364</code><button type="button" class="vcopy" data-copy="324215364" data-done="Kopierat" aria-label="Kopiera 324215364" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_sb_microsmg"><code>w_sb_microsmg</code><button type="button" class="vcopy" data-copy="w_sb_microsmg" data-done="Kopierat" aria-label="Kopiera w_sb_microsmg" title="Kopiera"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">Grundspelet</span></dd></div>
 <div><dt>Grupp</dt><dd><span class="vval"><a href="../smgs.html#weapon_microsmg">SMG</a></span></dd></div>
 <div><dt>Tillverkare</dt><dd><span class="vval"><a href="../manufacturers/shrewsbury.html">Shrewsbury</a></span></dd></div>
 </dl>

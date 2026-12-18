@@ -5,6 +5,7 @@ grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 has_toc: false
 permalink: "/sv/gta-v/groups/factions/armed-forces.html"
+description: "Källor: GTA Wiki, gta-v-data-dumps. Hämtad 2026-12-17."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"
@@ -19,3 +20,5 @@ nav_url: "/sv/gta-vi/groups/factions.html"
 </div>
 
 Källor: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Hämtad 2026-12-17.
+
+<small>Tekniska beskrivningar är på engelska.</small>

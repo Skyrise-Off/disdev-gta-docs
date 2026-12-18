@@ -4,6 +4,7 @@ parent: "Egyéb márkák"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/other/red-hot-steamer.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/other.html"
@@ -36,3 +37,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Red Hot Steamer](https://gta.fandom.com/wiki/Red_Hot_Steamer)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

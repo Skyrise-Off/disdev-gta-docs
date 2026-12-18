@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 10
 nav_exclude: true
+description: "The crew steals drugs from several gangs so that Trevor Philips Industries can make one big sale. In the finale they defend the stash at a warehouse, then…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

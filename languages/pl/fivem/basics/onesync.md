@@ -4,6 +4,7 @@ parent: "Podstawy FiveM"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/pl/fivem/basics/onesync.html"
+description: "OneSync is the server-side sync of FiveM, built on GTA Online's code. The server knows every entity and decides who receives what."
 lang: "pl"
 generated: true
 ---

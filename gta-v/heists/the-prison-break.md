@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 8
 nav_exclude: true
+description: "Four players free scientist Maxim Rashkovsky from Bolingbroke. Two go inside posing as a guard and an inmate on a stolen transport bus, one destroys the…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

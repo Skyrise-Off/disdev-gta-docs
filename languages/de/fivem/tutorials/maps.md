@@ -4,6 +4,7 @@ parent: "Anleitungen"
 grand_parent: "FiveM"
 nav_order: 7
 permalink: "/de/fivem/tutorials/maps.html"
+description: "Maps change the world: new buildings, props, roads, or MLOs (custom interiors you can walk into). Like vehicles, they are resources with a stream folder."
 lang: "de"
 generated: true
 ---

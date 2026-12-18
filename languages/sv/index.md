@@ -22,6 +22,7 @@ cards:
     text: "Release, platser, karaktärer, fordon och spelupplägg"
     icon: "beach"
 icon: "home"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V: speldata, kodnamn, hashar och koordinater, varje uppgift med…"
 lang: "sv"
 generated: true
 ---
@@ -34,7 +35,7 @@ Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med 
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Stjärnor på GitHub" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Senaste uppdatering" height="20"></a></p>
 
 **Ingen anknytning.** Den här webbplatsen är inte knuten till, godkänd eller stödd av Rockstar Games eller Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online och de nämnda namnen tillhör sina ägare.
 

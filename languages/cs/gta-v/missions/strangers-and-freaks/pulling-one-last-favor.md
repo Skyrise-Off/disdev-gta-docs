@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 151
 nav_exclude: true
 permalink: "/cs/gta-v/missions/strangers-and-freaks/pulling-one-last-favor.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Zdroje: GTA Wiki ([Pulling One Last Favor](https://gta.fandom.com/wiki/Pulling_One_Last_Favor)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

@@ -5,6 +5,7 @@ grand_parent: "Silahlar"
 nav_exclude: true
 search_exclude: true
 permalink: "/tr/gta-v/weapons/details/weapon_pistolxm3.html"
+description: "FiveM belgelerine göre parçalar ve renkler."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/weapons/pistols.html"

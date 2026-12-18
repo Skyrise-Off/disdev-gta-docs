@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 19
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-cluckin-bell-farm-raid.html"
+description: "Rablás jellegű küldetéssorozat rang- vagy ingatlankövetelmény nélkül, amelyet Vincent Effenburger LSPD-rendőr ad. Öt előkészítő küldetés után a játékos…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432" alt="The Cluckin' Bell Farm Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 Rablás jellegű küldetéssorozat rang- vagy ingatlankövetelmény nélkül, amelyet Vincent Effenburger LSPD-rendőr ad. Öt előkészítő küldetés után a játékos rajtaüt egy kartell kokainüzemén, amely a Paleto Bay-i Cluckin' Bell gyárban rejtőzik; tehervonaton jut be, a megközelítésről az utolsó előkészület dönt.
 

@@ -4,6 +4,7 @@ parent: "Cartels and mafias"
 grand_parent: "Gangs"
 nav_order: 7
 nav_exclude: true
+description: "A Chinese crime syndicate based in Little Seoul, formerly called the Wei Cheng Triad. In the game data its peds use the group named ambient_gang_weicheng,…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

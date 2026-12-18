@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 10
 nav_exclude: true
 permalink: "/es/gta-v/heists/series-a-funding.html"
+description: "El equipo roba droga a varias bandas para que Trevor Philips Industries pueda hacer una gran venta. En el final defienden el alijo en un almacén y luego…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/es/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/df/SeriesA-JobImage-GTAO.jpg/revision/latest?cb=20160521125359" alt="Series A Funding" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagen: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 El equipo roba droga a varias bandas para que Trevor Philips Industries pueda hacer una gran venta. En el final defienden el alijo en un almacén y luego escoltan los camiones cargados a través del estado hasta el comprador en El Gordo Lighthouse, que resulta ser un agente federal encubierto.
 

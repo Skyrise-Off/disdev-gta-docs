@@ -4,6 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/police-grassrivers.html"
+description: "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

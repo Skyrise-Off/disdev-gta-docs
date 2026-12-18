@@ -4,6 +4,7 @@ parent: "Street gangs"
 grand_parent: "Gangs"
 nav_order: 3
 nav_exclude: true
+description: "The yellow gang of Rancho and Cypress Flats, described in the game as the largest Hispanic street gang of Los Santos. It is at war with the Families and the…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

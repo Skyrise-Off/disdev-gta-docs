@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 13
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-bogdan-problem.html"
+description: "Actul II din The Doomsday Heist. O echipă ajunge la un submarin cu mașinile submersibile Stromberg și îl ia cu asalt pentru a-l înfrunta pe comandantul…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/c/c8/TheBogdanProblem-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Bogdan Problem" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Actul II din The Doomsday Heist. O echipă ajunge la un submarin cu mașinile submersibile Stromberg și îl ia cu asalt pentru a-l înfrunta pe comandantul Bogdan, în timp ce cealaltă echipă o acoperă dintr-un Avenger. Avon își dezvăluie apoi propriile planuri, submarinul este scufundat, iar echipa trebuie să fugă.
 

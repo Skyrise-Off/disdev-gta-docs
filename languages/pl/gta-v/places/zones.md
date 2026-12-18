@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 permalink: "/pl/gta-v/places/zones.html"
 icon: "world"
+description: "Strefy mapy (97). *Strefa* to wartość zwracana przez native GET_NAME_OF_ZONE (w grze wielkimi literami), *Nazwa* to angielska nazwa w grze. *Środek* to…"
 lang: "pl"
 generated: true
 ---

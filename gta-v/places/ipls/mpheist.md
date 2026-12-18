@@ -3,6 +3,7 @@ title: "IPLs: Heists"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "78 IPL(s), in alphabetical order. DLC pack(s): mpheist."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

@@ -5,6 +5,7 @@ grand_parent: "Zawody"
 nav_exclude: true
 has_toc: false
 permalink: "/pl/gta-v/groups/jobs/roleplay/transport.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

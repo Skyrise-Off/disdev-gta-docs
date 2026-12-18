@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 22
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-kortz-center-heist.html"
+description: "Pan Faber wynajmuje gracza do kradzieży cennego obrazu ze skarbca muzeum sztuki w Kortz Center, planowanej z Art Studio w rezydencji. Podobnie jak Cayo…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 Pan Faber wynajmuje gracza do kradzieży cennego obrazu ze skarbca muzeum sztuki w Kortz Center, planowanej z Art Studio w rezydencji. Podobnie jak Cayo Perico można go wykonać solo, wchodząc drzwiami dla personelu, przez świetlik, rampę załadunkową lub kanały, a wypłata spada, jeśli zostaną nagrania z monitoringu lub strażnicy jako świadkowie; lider może zatrzymać obraz jako dekorację zamiast go sprzedać.
 

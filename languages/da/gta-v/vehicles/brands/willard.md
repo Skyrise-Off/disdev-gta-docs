@@ -4,6 +4,7 @@ parent: "Køretøjsmærker"
 grand_parent: "Køretøjer"
 nav_exclude: true
 permalink: "/da/gta-v/vehicles/brands/willard.html"
+description: "Amerikansk producent af luksussedaner og coupéer."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/brands/"

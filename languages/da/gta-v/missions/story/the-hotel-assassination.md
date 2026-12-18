@@ -5,6 +5,7 @@ grand_parent: "Missioner"
 nav_order: 31
 nav_exclude: true
 permalink: "/da/gta-v/missions/story/the-hotel-assassination.html"
+description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/story-mode.html"
@@ -39,3 +40,5 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 
 
 <small>Kilder: GTA Wiki ([The Hotel Assassination](https://gta.fandom.com/wiki/The_Hotel_Assassination)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

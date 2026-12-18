@@ -4,6 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/federal-investigation-bureau.html"
+description: "Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

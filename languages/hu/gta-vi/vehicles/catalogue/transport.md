@@ -6,6 +6,7 @@ nav_order: 18
 nav_exclude: true
 icon: "bus"
 permalink: "/hu/gta-vi/vehicles/catalogue/transport.html"
+description: "6 jármű, ebből 2 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

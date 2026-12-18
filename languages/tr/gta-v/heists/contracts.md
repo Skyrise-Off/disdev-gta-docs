@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 17
 nav_exclude: true
 permalink: "/tr/gta-v/heists/contracts.html"
+description: "Bir Auto Shop'un iş panosundan alınan soygun sözleşmeleri. Her sözleşmede iki Freemode planlama görevi ve Tuner sınıfı bir arabayla yapılması gereken bir…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641" alt="Contracts (Auto Shop Robbery Contracts)" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
 
 Bir Auto Shop'un iş panosundan alınan soygun sözleşmeleri. Her sözleşmede iki Freemode planlama görevi ve Tuner sınıfı bir arabayla yapılması gereken bir final vardır; toplam sekiz tane bulunur ve sonradan eklenen Union Depository Contract en çok kazandıranıdır.
 

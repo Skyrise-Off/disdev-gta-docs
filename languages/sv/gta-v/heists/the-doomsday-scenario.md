@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 14
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-doomsday-scenario.html"
+description: "Akt III och final av The Doomsday Heist. Teamet kör ett pansarfordon in i en hemlig bas under Mount Chiliad, hackar konsoler för att stoppa en…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/TheDoomsdayScenario-GTAO-JobImage.jpg/revision/latest?cb=20230921114031" alt="The Doomsday Scenario" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akt III och final av The Doomsday Heist. Teamet kör ett pansarfordon in i en hemlig bas under Mount Chiliad, hackar konsoler för att stoppa en missiluppskjutning, förstör AI-servrarna med orbitalkanonen och jagar till sist Avon Hertz med jetpacks.
 

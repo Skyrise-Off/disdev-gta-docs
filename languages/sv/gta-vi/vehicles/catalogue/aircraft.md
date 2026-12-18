@@ -6,6 +6,7 @@ nav_order: 12
 nav_exclude: true
 icon: "plane"
 permalink: "/sv/gta-vi/vehicles/catalogue/aircraft.html"
+description: "17 fordon, varav 5 nya i GTA VI. Fordonskatalog · Fordonsklasser · Fordonsmärken"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/vehicles/catalogue/"

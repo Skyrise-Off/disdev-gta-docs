@@ -4,6 +4,7 @@ parent: "Návody"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/cs/fivem/tutorials/clothing.html"
+description: "Add-on clothing adds new pieces to the multiplayer characters (mp_m_freemode_01 for men, mp_f_freemode_01 for women) without replacing the game's own…"
 lang: "cs"
 generated: true
 ---

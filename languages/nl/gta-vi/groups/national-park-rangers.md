@@ -4,6 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/national-park-rangers.html"
+description: "Rangers keep the peace inside parks but do not chase wanted players and attacking them adds no stars. Stations at Moreau Pass State Park and Belpoint.…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

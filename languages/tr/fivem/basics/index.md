@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/tr/fivem/basics/"
 icon: "list-details"
+description: "Bir kaynağın nelerden oluştuğu ve sunucunun onu nasıl çalıştırdığı. Her sayfa kısadır ve resmî belgelere bağlantı verir."
 lang: "tr"
 generated: true
 ---

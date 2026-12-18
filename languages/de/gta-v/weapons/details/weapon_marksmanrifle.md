@@ -5,6 +5,7 @@ grand_parent: "Waffen"
 nav_exclude: true
 search_exclude: true
 permalink: "/de/gta-v/weapons/details/weapon_marksmanrifle.html"
+description: "Komponenten und Lackierungen laut FiveM-Dokumentation."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/weapons/sniper-rifles.html"

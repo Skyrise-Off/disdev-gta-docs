@@ -4,6 +4,7 @@ parent: "Tobak"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/tobacco/coral-reefers-smokeshop.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/brands/tobacco.html"
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Coral Reefers Smokeshop](https://gta.fandom.com/wiki/Coral_Reefers_Smokeshop)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

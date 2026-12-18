@@ -51,6 +51,7 @@ cards:
     fit: "contain"
     badge: "11"
 icon: "users"
+description: "The three protagonists of GTA V and every ped model of the game."
 lang: "en"
 generated: true
 ---

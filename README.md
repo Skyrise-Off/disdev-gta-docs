@@ -11,7 +11,7 @@
 [![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DrSNm7w7tP)
 [![Patreon](https://img.shields.io/badge/Patreon-support-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/disdevoff)
 
-[Website](https://skyrise-off.github.io/disdev-gta-docs/) · [What's inside](#whats-inside) · [Use the data](#use-the-data) · [Add a page](#add-a-page) · [License](#license) · [Français](README.fr.md)
+[Website](https://skyrise-off.github.io/disdev-gta-docs/) · [What's inside](#whats-inside) · [Use the data](#use-the-data) · [Add a page](#add-a-page) · [Translate](#translate-the-site) · [License](#license) · [Français](README.fr.md)
 
 </div>
 
@@ -25,6 +25,7 @@
 - [Use the data](#use-the-data)
 - [How it is organised](#how-it-is-organised)
 - [Add a page](#add-a-page)
+- [Translate the site](#translate-the-site)
 - [Credits and sources](#credits-and-sources)
 - [Help and support](#help-and-support)
 - [More from DisDev](#more-from-disdev)
@@ -45,7 +46,7 @@ Browse it on the website: every level is a grid of cards, down to the vehicle or
 - **GTA VI.** Its own section, with no link to the GTA V pages: release and platforms, the regions of Leonida and Vice City, the characters presented by Rockstar, the groups, services and jobs Rockstar shows (official pages only), gameplay, and a vehicle catalogue (classes, cards, brands) taken from the GTA Wiki, with a sources page and consultation dates. Facts with a public source only; rumours are left out.
 - **About and contributing.** One page for what the site is, its sources and licences, the non-affiliation notice and how to help ([`about.md`](about.md)).
 - **Everything is cross-linked.** A class, a brand, a model or a weapon always links to its page or card.
-- **14 languages.** English (default), Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Same pages, same URLs and anchors; code names (classes, model names, hashes, DLC) stay in English everywhere.
+- **14 languages.** English (default), Français, Deutsch, Español, Português (Brasil), Nederlands, Polski, Türkçe, Italiano, Čeština, Svenska, Dansk, Română, Magyar. Same pages, same URLs and anchors, every text a reader sees in the page's language; only proper names (vehicles, weapons, brands, characters, places, missions, heists, DLC names) and code names (classes, model names, hashes, framework job and grade ids) stay as in the game. Each page tells search engines about its other languages (`hreflang`).
 - **Places.** The 97 map zones (name returned by `GET_NAME_OF_ZONE`, display name, centre), the 895 IPLs by update (map files loaded with , sections by kind of place, live search and filters), and on their own page the 296 interiors no IPL holds (rooms already in the map, used with their interior id and entity sets). Cards show a picture of the place when known, name and position with copy buttons, interior, DLC pack, and a small map of the position, with how to load IPLs (`RequestIpl`, `RemoveIpl`, `IsIplActive`).
 - **Gangs, factions and jobs.** 28 sheets, in sub-categories (street gangs, cartels, clubs, services, private security…), for the gangs (Families, Ballas, Vagos, Marabunta, Aztecas, Lost MC, Triads, Madrazo Cartel…), the services (LSPD, Sheriff, Highway Patrol, FIB, IAA, NOOSE, Rangers, Prison Authority, Coast Guard, fire, EMS, Army) and the private security companies: ped models, vehicles, areas linked to the map zones, stations with the coordinates we have, enemies and allies, and the relationship group the game data gives their peds. One page per job (jobs shown by the game and roleplay jobs by domain) with a reference table of the default jobs and gangs of ESX Legacy, QBCore and Qbox (read in their public code, with the commit) and roleplay ideas that link a job to vehicles and peds. Vehicle and ped cards say which group uses them.
 - **Characters.** The three protagonists and the 1,109 ped models of the game by group, with hash, ped type, DLC pack and picture.
@@ -58,7 +59,7 @@ Browse it on the website: every level is a grid of cards, down to the vehicle or
 **https://skyrise-off.github.io/disdev-gta-docs/** (English; other languages under `/<code>/`, e.g. [`/fr/`](https://skyrise-off.github.io/disdev-gta-docs/fr/), [`/de/`](https://skyrise-off.github.io/disdev-gta-docs/de/), [`/pt-br/`](https://skyrise-off.github.io/disdev-gta-docs/pt-br/))
 
 > [!NOTE]
-> The translations other than English and French are machine-assisted. Corrections are welcome: edit `tools/build/i18n/<code>.js` and open a pull request.
+> The translations other than English and French are machine-assisted. Corrections are welcome: see [Translate the site](#translate-the-site) and open a pull request.
 
 Built with Jekyll and the [Just the Docs](https://just-the-docs.com/) theme on GitHub Pages, with search, breadcrumbs and a language menu.
 
@@ -106,13 +107,16 @@ disdev-gta-docs/
 ├── assets/images/              cards/ (AI illustrations, CC0), placeholders/ (AI icons for entries without a picture, CC0), brand/ (site logo), icons.svg (Tabler, MIT)
 ├── tools/
 │   ├── build/build.js          entry point: runs every section for every language
-│   ├── build/lib/              data.js (facts, constants, indexes), html.js (cards, logos), icons.js, writer.js (pages, search)
+│   ├── build/lib/              data.js (facts, constants, indexes), html.js (cards, logos), icons.js, writer.js (pages, search, descriptions), tr.js (translations of the facts)
 │   ├── build/sections/         one file per part of the site: home.js, about.js, vehicles.js, weapons.js, heists.js, places.js, guide-ipl.js, characters.js, missions.js, companies.js, gta-vi.js, fivem.js, uitexts.js
 │   ├── build/data/             facts (*.json, fivem*.js) and page bodies (about/, gta-vi/, guide-ipl/, tutorials/)
-│   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), sections.js (places, characters, companies, brands, trunk facts), pages.js (mission, company, brand and IPL pages), heists/<lang>.json
+│   ├── build/i18n/             <lang>.js (texts), cards.js (card and UI labels), sections.js (places, characters, companies, brands, trunk facts), pages.js (mission, company, brand and IPL pages), site.js (layout, search, 404), heists/<lang>.json
+│   ├── build/i18n/data/        translations of the facts: en/ (source written by the build), <lang>/<dataset>.json
 │   ├── build/templates/        search-data.json (per-language search index template)
 │   ├── check-links.js          links, anchors, cards, menus, every page in every language
-│   └── check-i18n.js           translations: missing keys, texts left in English, pages without their translation
+│   ├── check-i18n.js           translations: missing keys, every visible text left in English, pages without their translation (names allowed: i18n-allow.js)
+│   ├── i18n-missing.js         what is left to translate, per language (and --scaffold for translators)
+│   └── lib/visible-text.js     the texts a reader sees on a page (used by check-i18n.js)
 ├── .github/                    Pages workflow, issue and PR templates, funding
 ├── docs/                       maintainer notes (RELEASE-POST.md), not part of the site
 ├── CHANGELOG.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, THIRD-PARTY-NOTICES.md, LICENSE
@@ -138,7 +142,28 @@ disdev-gta-docs/
 6. **Facts only, sources always**: names, numbers, lists, in our own words, with a link and the date consulted. Never copy long texts, never store an image from Rockstar or a wiki: link it.
 7. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules. Run `node tools/check-links.js` (links, anchors, cards, menus, both languages), then commit with an English message.
 
-**Add a language:** add it under `languages:` in `_config.yml`, copy `tools/build/i18n/en.js` to `<code>.js` and translate it, add a `<code>` entry to `cards.js` and `sections.js` and a `heists/<code>.json`, run the build, then translate the hand-written pages under `languages/<code>/`.
+**Add a language:** add it under `languages:` in `_config.yml`, copy `tools/build/i18n/en.js` to `<code>.js` and translate it, add a `<code>` entry to `cards.js`, `sections.js`, `site.js` and the other tables, and a `heists/<code>.json`, run the build, then translate the texts of the facts (see below) and the hand-written pages under `languages/<code>/`.
+
+## Translate the site
+
+Every page exists in the 14 languages, and everything a reader sees is translated: titles, labels, cards, paragraphs, table cells, picture texts, the menu, the search and the link previews. Only proper names stay as in the game (vehicles, weapons, brands, characters, places, missions, heists, DLC names) with the code names (model names, hashes, classes, framework job and grade ids).
+
+| What | Where |
+|---|---|
+| Interface (titles, labels, card texts) | `tools/build/i18n/<code>.js`, `cards.js`, `sections.js`, `pages.js`, `orgs.js`, `orgs-sub.js`, `site.js`… (one value per language) |
+| Texts of the facts (summaries, jobs, business types, mission rewards and gold medals, GTA VI facts, FiveM descriptions…) | `tools/build/i18n/data/<code>/<dataset>.json`, same keys as the English source `tools/build/i18n/data/en/<dataset>.json` |
+| Long texts (GTA VI pages, IPL guide, FiveM tutorials) | `<name>.<code>.md` next to `<name>.en.md` in `tools/build/data/gta-vi/`, `guide-ipl/` and `tutorials/` |
+
+The English files of `tools/build/i18n/data/en/` are written by the build from the data: never edit them by hand. A key is `<dataset>.<id>.<field>` (`jobs.hunting.summary`); an `@<key>` entry next to it is a hint for the translator, not a text. Keep the Markdown, the code in backticks and the names of the game as they are.
+
+```sh
+node tools/i18n-missing.js                  # what is left, per language
+node tools/i18n-missing.js de               # one language: datasets and Markdown files left, with word counts
+node tools/i18n-missing.js de --keys        # every missing key
+node tools/i18n-missing.js de --scaffold    # adds the missing keys, empty, to tools/build/i18n/data/de/*.json
+```
+
+A missing or empty key falls back to English and its page shows a short note. `node tools/check-i18n.js` (run by `npm run build` and before every deploy) fails on any English text left on a translated page, except the names and the texts still listed by `i18n-missing.js`: that list must end empty.
 
 ## Credits and sources
 

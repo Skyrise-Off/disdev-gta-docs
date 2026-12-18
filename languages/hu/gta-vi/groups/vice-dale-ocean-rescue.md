@@ -4,6 +4,7 @@ parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/vice-dale-ocean-rescue.html"
+description: "Lifeguards of the beaches around Ocean Beach. Livery: red."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

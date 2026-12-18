@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/tr/gta-v/groups/factions.html"
 icon: "flag"
+description: "GTA V ve GTA Online’ın polisi, federal kurumları, itfaiye ve sağlık hizmetleri, ordusu ve özel güvenliği. Her kart ped modellerini, araçları, karakolları ve…"
 lang: "tr"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Gruplar
 
 GTA V ve GTA Online’ın polisi, federal kurumları, itfaiye ve sağlık hizmetleri, ordusu ve özel güvenliği. Her kart ped modellerini, araçları, karakolları ve oyunun ilişki grubunu gösterir.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 {% include cards.html items=page.cards %}

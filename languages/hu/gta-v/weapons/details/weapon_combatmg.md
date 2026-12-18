@@ -5,6 +5,7 @@ grand_parent: "Fegyverek"
 nav_exclude: true
 search_exclude: true
 permalink: "/hu/gta-v/weapons/details/weapon_combatmg.html"
+description: "Alkatrészek és színek a FiveM dokumentációja szerint."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/weapons/machine-guns.html"
@@ -20,7 +21,7 @@ nav_url: "/hu/gta-vi/weapons/machine-guns.html"
 <div><dt>Hash</dt><dd title="WEAPON_COMBATMG"><code>WEAPON_COMBATMG</code><button type="button" class="vcopy" data-copy="WEAPON_COMBATMG" data-done="Másolva" aria-label="Másolás WEAPON_COMBATMG" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="2144741730"><code>2144741730</code><button type="button" class="vcopy" data-copy="2144741730" data-done="Másolva" aria-label="Másolás 2144741730" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_mg_combatmg"><code>w_mg_combatmg</code><button type="button" class="vcopy" data-copy="w_mg_combatmg" data-done="Másolva" aria-label="Másolás w_mg_combatmg" title="Másolás"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">Alapjáték</span></dd></div>
 <div><dt>Csoport</dt><dd><span class="vval"><a href="../machine-guns.html#weapon_combatmg">Machine gun</a></span></dd></div>
 <div><dt>Gyártó</dt><dd><span class="vval">A wiki nem nevezi meg</span></dd></div>
 </dl>

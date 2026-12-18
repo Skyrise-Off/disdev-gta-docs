@@ -5,6 +5,7 @@ grand_parent: "Zbraně"
 nav_exclude: true
 search_exclude: true
 permalink: "/cs/gta-v/weapons/details/weapon_dagger.html"
+description: "Součásti a barvy podle dokumentace FiveM."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/weapons/melee.html"

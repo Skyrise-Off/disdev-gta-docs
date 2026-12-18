@@ -460,6 +460,7 @@ cards:
     badge: "3 modeller"
 permalink: "/sv/gta-v/vehicles/brands/"
 icon: "tag"
+description: "Alla fordonsmärken i GTA-universumet som finns i kategorin ”Vehicle manufacturers” på GTA Wiki, dess listsida och speldatan."
 lang: "sv"
 generated: true
 ---

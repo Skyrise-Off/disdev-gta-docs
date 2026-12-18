@@ -4,6 +4,7 @@ parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/police-grassrivers.html"
+description: "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

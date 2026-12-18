@@ -5,6 +5,7 @@ grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 has_toc: false
 permalink: "/da/gta-v/groups/factions/rescue-services.html"
+description: "Kilder: GTA Wiki, gta-v-data-dumps. Set den 2026-12-17."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"
@@ -21,3 +22,5 @@ nav_url: "/da/gta-vi/groups/factions.html"
 </div>
 
 Kilder: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Set den 2026-12-17.
+
+<small>Tekniske beskrivelser er på engelsk.</small>

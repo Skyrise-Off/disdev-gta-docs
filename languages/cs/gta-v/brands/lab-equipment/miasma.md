@@ -4,6 +4,7 @@ parent: "Laboratorní vybavení"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/lab-equipment/miasma.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/brands/lab-equipment.html"
@@ -36,3 +37,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Miasma](https://gta.fandom.com/wiki/Miasma)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

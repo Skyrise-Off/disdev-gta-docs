@@ -6,6 +6,7 @@ nav_order: 17
 nav_exclude: true
 icon: "bulldozer"
 permalink: "/nl/gta-vi/vehicles/catalogue/industrial.html"
+description: "6 voertuigen, waarvan 3 nieuw in GTA VI. Voertuigcatalogus · Voertuigklassen · Voertuigmerken"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/vehicles/catalogue/"

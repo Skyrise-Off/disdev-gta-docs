@@ -4,6 +4,7 @@ parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/ambrosia-bikers.html"
+description: "Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provides the jobs and the local biker gang provides almost everything else. A…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

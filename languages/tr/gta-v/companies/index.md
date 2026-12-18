@@ -455,6 +455,7 @@ cards:
     icon: "building-store"
 permalink: "/tr/gta-v/companies/"
 icon: "building-store"
+description: "GTA V ve GTA Online’ın şirketleri ve işletmeleri, türe göre. Her kart logoyu, işletme türünü, oyunları, yerleri ve biliniyorsa parodisi yapılan gerçek…"
 lang: "tr"
 generated: true
 ---

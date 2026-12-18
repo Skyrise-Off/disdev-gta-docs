@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 132
 nav_exclude: true
 permalink: "/fr/gta-v/missions/strangers-and-freaks/nigel-and-mrs-thornhill.html"
+description: "Aucun objectif de médaille d’or listé par le wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Aucun objectif de médaille d’or listé par le wiki.
 
 
 <small>Sources: GTA Wiki ([Vinewood Souvenirs - Nigel and Mrs. Thornhill](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Nigel_and_Mrs._Thornhill)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

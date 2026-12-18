@@ -4,6 +4,7 @@ parent: "Marche di veicoli"
 grand_parent: "Veicoli"
 nav_exclude: true
 permalink: "/it/gta-v/vehicles/brands/willard.html"
+description: "Produttore americano di berline di lusso e coupé."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/vehicles/brands/"

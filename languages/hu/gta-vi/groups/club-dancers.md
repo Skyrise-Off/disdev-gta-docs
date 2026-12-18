@@ -4,6 +4,7 @@ parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 permalink: "/hu/gta-vi/groups/club-dancers.html"
+description: "Boobie Ike turned his street earnings into a business empire of real estate, a strip club and a recording studio. Screenshots show a Vice City club with…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

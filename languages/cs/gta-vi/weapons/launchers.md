@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 10
 has_toc: false
 permalink: "/cs/gta-vi/weapons/launchers.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 ---

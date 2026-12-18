@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/hu/gta-v/heists/"
 icon: "moneybag"
+description: "A GTA V történetmódjának és a GTA Online-nak minden rablása, az előkészületekkel, a csapattal és a megközelítésekkel. A rablások, küldetések, helyszínek és…"
 lang: "hu"
 generated: true
 ---

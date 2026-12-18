@@ -4,6 +4,7 @@ parent: "GTA Online jobs"
 grand_parent: "Jobs"
 nav_order: 7
 nav_exclude: true
+description: "A CEO or VIP runs an organization through the SecuroServ network: hire associates and bodyguards, buy an office, source cars for Vehicle Cargo, and store…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

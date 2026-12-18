@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/cs/fivem/basics/"
 icon: "list-details"
+description: "Z čeho se zdroj skládá a jak ho server spouští. Každá stránka je krátká a odkazuje na oficiální dokumentaci."
 lang: "cs"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Försäkring"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/insurance/mors-mutual-insurance.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/insurance.html"
@@ -23,7 +24,7 @@ nav_url: "/sv/gta-v/companies/insurance.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>LCN: MOR</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>MorsMutual-Logo-GTAV.png</code></span></dd></div>
 </dl>
 
@@ -37,3 +38,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Mors Mutual Insurance](https://gta.fandom.com/wiki/Mors_Mutual_Insurance)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

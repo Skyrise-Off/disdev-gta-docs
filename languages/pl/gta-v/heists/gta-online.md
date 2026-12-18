@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/pl/gta-v/heists/gta-online.html"
 icon: "world"
+description: "Źródła: GTA Wiki. Sprawdzono 2026-12-12."
 lang: "pl"
 generated: true
 ---

@@ -6,6 +6,7 @@ nav_order: 3
 has_toc: false
 permalink: "/fr/gta-v/missions/strangers-and-freaks.html"
 icon: "flag"
+description: "Missions données par les inconnus et détraqués croisés sur la carte, par personnage. Les scripts de chaque personnage sont listés sous son nom : ils ne…"
 lang: "fr"
 generated: true
 ---
@@ -209,3 +210,5 @@ Scripts: `tonya1`, `tonya2`, `tonya3`, `tonya4`, `tonya5`, `launcher_tonya`
 </div>
 
 Sources: [GTA Wiki, Strangers and Freaks](https://gta.fandom.com/wiki/Strangers_and_Freaks), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consulté le 2026-12-13.
+
+<small>Les descriptions techniques sont en anglais.</small>

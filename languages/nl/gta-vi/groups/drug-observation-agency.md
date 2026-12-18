@@ -4,6 +4,7 @@ parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 permalink: "/nl/gta-vi/groups/drug-observation-agency.html"
+description: "Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

@@ -5,6 +5,7 @@ grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 has_toc: false
 permalink: "/tr/gta-v/groups/jobs/frameworks.html"
+description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"
@@ -15,8 +16,6 @@ nav_url: "/tr/gta-vi/groups/jobs.html"
 # Framework’lerin varsayılan işleri
 
 Frameworklerin varsayılan meslekleri ve çeteleri
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 ## ESX Legacy
 
@@ -85,3 +84,5 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Çeteler:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Erişim tarihi: 2026-12-17.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

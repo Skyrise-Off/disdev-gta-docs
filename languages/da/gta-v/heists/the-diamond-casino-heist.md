@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 15
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng hyrer spilleren og Lester til at røve boksen i The Diamond Casino & Resort, planlagt fra en spillehal, der bruges som facade. Efter at have…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng hyrer spilleren og Lester til at røve boksen i The Diamond Casino & Resort, planlagt fra en spillehal, der bruges som facade. Efter at have rekognosceret kasinoet og boksen vælger lederen én af tre fremgangsmåder, gennemfører forberedelser i Freemode og hyrer en NPC-skytte, -chauffør og -hacker, som hver tager en andel.
 

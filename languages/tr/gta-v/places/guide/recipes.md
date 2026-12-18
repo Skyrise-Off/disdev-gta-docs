@@ -4,6 +4,7 @@ parent: "Geliştirici rehberi"
 grand_parent: "Yerler"
 nav_order: 4
 permalink: "/tr/gta-v/places/guide/recipes.html"
+description: "Four short, tested-pattern recipes: load a property with a style, switch the style for everyone from the server, detect \"player is inside\" without a…"
 lang: "tr"
 generated: true
 ---

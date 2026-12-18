@@ -3,6 +3,7 @@ title: "Declasse"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "American mass-market maker: sedans, muscle cars, pickups, vans, service vehicles."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

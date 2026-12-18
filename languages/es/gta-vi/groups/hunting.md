@@ -4,6 +4,7 @@ parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/hunting.html"
+description: "After the Veteran Hunted mission Jason hunts and sells carcasses to Bret Vogel's shop; payment depends on how cleanly the animal was killed. Seen in:…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

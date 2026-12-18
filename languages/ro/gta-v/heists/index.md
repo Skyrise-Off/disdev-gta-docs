@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/ro/gta-v/heists/"
 icon: "moneybag"
+description: "Toate jafurile din modul poveste al GTA V și din GTA Online, cu pregătirile, echipa și abordările lor. Numele jafurilor, ale misiunilor, ale locurilor și…"
 lang: "ro"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Transport and delivery"
 grand_parent: "Roleplay jobs"
 nav_order: 18
 nav_exclude: true
+description: "Drivers who carry players across the city for a fare."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

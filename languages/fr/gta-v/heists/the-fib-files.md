@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 20
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-fib-files.html"
+description: "Quatre opérations clandestines lancées depuis l'application Darnell Inc. après l'achat du Garment Factory. Chaque dossier demande trois missions de…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

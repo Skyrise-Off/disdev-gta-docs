@@ -4,6 +4,7 @@ parent: "Echipament de laborator"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/lab-equipment/isomorph-technologies.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/lab-equipment.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Isomorph Technologies](https://gta.fandom.com/wiki/Isomorph_Technologies)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

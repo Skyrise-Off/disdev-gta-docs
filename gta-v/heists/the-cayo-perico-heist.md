@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 16
 nav_exclude: true
+description: "Planned from a Kosatka submarine, this heist sends the player to the private island of drug lord Juan Strickler (El Rubio) to steal a primary target from…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

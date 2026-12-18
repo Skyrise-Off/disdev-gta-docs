@@ -5,6 +5,7 @@ grand_parent: "Fordon"
 nav_order: 0
 permalink: "/sv/gta-v/vehicles/brands/table.html"
 icon: "list-details"
+description: "De 65 märkena i GTA V och GTA Online i en tabell. *Verklig förebild* = huvudsaklig förebild enligt GTA Wiki; *Typer* = utifrån modellernas klasser. Tillbaka…"
 lang: "sv"
 generated: true
 ---

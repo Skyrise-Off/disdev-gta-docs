@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/de/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Was das Spiel als Beruf zeigt, dann die Standardberufe von ESX Legacy, QBCore und Qbox, dann Roleplay-Ideen, die einen Beruf mit den Fahrzeugen und Peds des…"
 lang: "de"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Berufe
 
 Was das Spiel als Beruf zeigt, dann die Standardberufe von ESX Legacy, QBCore und Qbox, dann Roleplay-Ideen, die einen Beruf mit den Fahrzeugen und Peds des Spiels verbinden.
-
-<small>Technische Beschreibungen sind auf Englisch.</small>
 
 {% include cards.html items=page.cards %}

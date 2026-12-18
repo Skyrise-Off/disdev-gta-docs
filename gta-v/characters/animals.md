@@ -4,6 +4,7 @@ parent: "Characters"
 grand_parent: "GTA V"
 nav_order: 1
 nav_exclude: true
+description: "43 model(s), in alphabetical order. *Type* is the ped type of the game data; *Name* the name shown in the game when it has one."
 lang: "en"
 generated: true
 nav_url: "/gta-v/characters/"

@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 13
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-bogdan-problem.html"
+description: "The Doomsday Heist'in II. perdesi. Bir ekip Stromberg dalış otomobilleriyle bir denizaltıya ulaşır ve komutanı Bogdan ile yüzleşmek için denizaltıyı basar,…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/c/c8/TheBogdanProblem-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Bogdan Problem" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 The Doomsday Heist'in II. perdesi. Bir ekip Stromberg dalış otomobilleriyle bir denizaltıya ulaşır ve komutanı Bogdan ile yüzleşmek için denizaltıyı basar, diğer ekip ise bir Avenger'dan destek verir. Ardından Avon kendi planlarını açıklar, denizaltı batırılır ve ekip kaçmak zorunda kalır.
 

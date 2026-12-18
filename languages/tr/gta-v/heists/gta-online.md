@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/tr/gta-v/heists/gta-online.html"
 icon: "world"
+description: "Kaynaklar: GTA Wiki. Erişim tarihi: 2026-12-12."
 lang: "tr"
 generated: true
 ---

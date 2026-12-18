@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/pl/gta-v/groups/factions.html"
 icon: "flag"
+description: "Policja, agencje federalne, straż pożarna i pogotowie, armia i ochrona prywatna z GTA V i GTA Online. Każda karta podaje modele pedów, pojazdy, posterunki i…"
 lang: "pl"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Frakcje
 
 Policja, agencje federalne, straż pożarna i pogotowie, armia i ochrona prywatna z GTA V i GTA Online. Każda karta podaje modele pedów, pojazdy, posterunki i grupę relacji z gry.
-
-<small>Opisy techniczne są po angielsku.</small>
 
 {% include cards.html items=page.cards %}

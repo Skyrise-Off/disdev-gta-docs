@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/tr/gta-v/groups/gangs.html"
 icon: "users"
+description: "GTA V ve GTA Online’ın çeteleri ve suç örgütleri. Her kart grubun ped modellerini, araçlarını ve bölgelerini, düşmanlarını ve müttefiklerini, bir de oyunun…"
 lang: "tr"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Çeteler
 
 GTA V ve GTA Online’ın çeteleri ve suç örgütleri. Her kart grubun ped modellerini, araçlarını ve bölgelerini, düşmanlarını ve müttefiklerini, bir de oyunun pedlerine verdiği ilişki grubunu gösterir.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 {% include cards.html items=page.cards %}

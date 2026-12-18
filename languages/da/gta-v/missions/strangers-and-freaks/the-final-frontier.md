@@ -5,6 +5,7 @@ grand_parent: "Missioner"
 nav_order: 140
 nav_exclude: true
 permalink: "/da/gta-v/missions/strangers-and-freaks/the-final-frontier.html"
+description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wikien angiver ingen guldmedaljemål.
 
 
 <small>Kilder: GTA Wiki ([The Final Frontier](https://gta.fandom.com/wiki/The_Final_Frontier)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

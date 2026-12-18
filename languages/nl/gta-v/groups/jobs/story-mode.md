@@ -5,6 +5,7 @@ grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
 has_toc: false
 permalink: "/nl/gta-v/groups/jobs/story-mode.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

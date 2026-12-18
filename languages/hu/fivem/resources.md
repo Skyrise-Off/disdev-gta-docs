@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/hu/fivem/resources.html"
 icon: "package"
+description: "Kész erőforrások, amelyeket a szerver telepít és futtat: inventory, célzás, ajtók, üzemanyag, térkép, hang. A szkriptek az exportjaikat is hívhatják. Minden…"
 lang: "hu"
 generated: true
 ---

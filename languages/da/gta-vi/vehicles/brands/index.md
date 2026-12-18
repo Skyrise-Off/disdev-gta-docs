@@ -272,6 +272,7 @@ cards:
     badge: "1 køretøj"
 permalink: "/da/gta-vi/vehicles/brands/"
 icon: "tag"
+description: "50 mærker: dem, GTA-wikien oplister for GTA VI, og dem i køretøjernes navne."
 lang: "da"
 generated: true
 ---

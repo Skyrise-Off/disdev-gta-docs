@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 9
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-humane-labs-raid.html"
+description: "Poté co EMP vyřadí napájení areálu, seskočí dvoučlenný pozemní tým na padácích do Humane Labs, vezme výzkumná data a uteče zatopeným chladicím tunelem.…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Poté co EMP vyřadí napájení areálu, seskočí dvoučlenný pozemní tým na padácích do Humane Labs, vezme výzkumná data a uteče zatopeným chladicím tunelem. Druzí dva hráči létají nad nimi s bitevním vrtulníkem Valkyrie, drží Merryweather v šachu a pak pozemní tým vyzvednou na pláži.
 

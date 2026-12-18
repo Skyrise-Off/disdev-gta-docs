@@ -6,6 +6,7 @@ nav_order: 21
 search_exclude: true
 permalink: "/da/gta-v/weapons/components.html"
 icon: "puzzle"
+description: "Spillets 455 våbenkomponenter, efter type, med de våben der tager dem."
 lang: "da"
 generated: true
 ---

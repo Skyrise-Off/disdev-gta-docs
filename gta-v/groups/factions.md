@@ -31,6 +31,7 @@ cards:
     fit: "contain"
     badge: "4"
 icon: "flag"
+description: "Police, federal agencies, fire and medical services, the army and private security of GTA V and GTA Online. Each sheet gives the ped models, vehicles,…"
 lang: "en"
 generated: true
 ---

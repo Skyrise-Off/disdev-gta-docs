@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 4
 permalink: "/pl/fivem/libraries.html"
 icon: "puzzle"
+description: "Kod, który wywołują inne zasoby: eksporty, pliki @resource i funkcje pomocnicze. Biblioteka sama nic nie robi; twoje skrypty od niej zależą. Każda karta…"
 lang: "pl"
 generated: true
 ---

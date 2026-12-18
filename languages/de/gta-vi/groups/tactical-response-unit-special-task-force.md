@@ -4,6 +4,7 @@ parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
 permalink: "/de/gta-vi/groups/tactical-response-unit-special-task-force.html"
+description: "Federal armed-response unit under NOOSE. In this game it is called Special Task Force and responds from five stars in blue digital camouflage; six stars add…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

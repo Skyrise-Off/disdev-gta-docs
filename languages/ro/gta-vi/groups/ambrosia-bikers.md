@@ -4,6 +4,7 @@ parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/ambrosia-bikers.html"
+description: "Rockstar says that in Ambrosia, in the heart of Leonida, a sugar refinery provides the jobs and the local biker gang provides almost everything else. A…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

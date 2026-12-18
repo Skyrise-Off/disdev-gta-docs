@@ -4,6 +4,7 @@ parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/club-dancers.html"
+description: "Boobie Ike turned his street earnings into a business empire of real estate, a strip club and a recording studio. Screenshots show a Vice City club with…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

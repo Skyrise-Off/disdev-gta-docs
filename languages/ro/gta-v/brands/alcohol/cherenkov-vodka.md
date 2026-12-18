@@ -4,6 +4,7 @@ parent: "Alcool"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/alcohol/cherenkov-vodka.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Cherenkov Vodka](https://gta.fandom.com/wiki/Cherenkov_Vodka)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

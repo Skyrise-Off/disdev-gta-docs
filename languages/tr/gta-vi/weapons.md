@@ -54,6 +54,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "4"
 permalink: "/tr/gta-vi/weapons.html"
+description: "The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our…"
 lang: "tr"
 generated: true
 ---
@@ -64,10 +65,10 @@ generated: true
 
 The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our sources, so none are listed. Prices are not copied.
 
-<small>Teknik açıklamalar İngilizcedir.</small>
-
 Yaklaşık 130 benzersiz çeşit vardır (belirli bir mağazada bulunur veya satılır, eklenti takılamaz). Yalnızca var olduklarını not ediyoruz.
 
 {% include cards.html items=page.cards %}
 
 Erişim tarihi: 2026-12-17.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

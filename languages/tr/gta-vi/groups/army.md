@@ -4,6 +4,7 @@ parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
 permalink: "/tr/gta-vi/groups/army.html"
+description: "Jason served in the Army before returning to the Keys. This is part of his past and no army unit is shown."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

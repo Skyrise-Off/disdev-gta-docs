@@ -5,6 +5,7 @@ grand_parent: "Profissões"
 nav_exclude: true
 has_toc: false
 permalink: "/pt-br/gta-v/groups/jobs/roleplay/farming-and-daily-life.html"
+description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

@@ -4,6 +4,7 @@ parent: "Yazılım"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/software/down-and-out.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/software.html"
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

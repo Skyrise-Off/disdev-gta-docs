@@ -4,6 +4,7 @@ parent: "Services publics"
 grand_parent: "Entreprises"
 nav_exclude: true
 permalink: "/fr/gta-v/companies/utilities/los-santos-department-of-water-and-power.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/companies/utilities.html"
@@ -23,7 +24,7 @@ nav_url: "/fr/gta-v/companies/utilities.html"
 <div><dt>Parodie de</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondée</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Code boursier</dt><dd><span class="vval"><code>BAWSAQ: WAP</code></span></dd></div>
-<div><dt>Statut</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Statut</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fichier du logo</dt><dd><span class="vval"><code>LosSantosDepartmentofWater&amp;Power-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Los Santos Department of Water &amp; Power](https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

@@ -52,6 +52,7 @@ cards:
     badge: "11"
 permalink: "/da/gta-v/characters/"
 icon: "users"
+description: "GTA V’s tre hovedpersoner og alle spillets ped-modeller."
 lang: "da"
 generated: true
 ---

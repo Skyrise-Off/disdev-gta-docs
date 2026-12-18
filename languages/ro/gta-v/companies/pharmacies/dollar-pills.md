@@ -4,6 +4,7 @@ parent: "Farmacii"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/pharmacies/dollar-pills.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/pharmacies.html"
@@ -38,3 +39,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Dollar Pills](https://gta.fandom.com/wiki/Dollar_Pills)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

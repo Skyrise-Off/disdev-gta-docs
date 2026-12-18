@@ -27,6 +27,7 @@ cards:
     icon: "book"
 permalink: "/pl/gta-v/places/"
 icon: "map-pin"
+description: "Strefy mapy i IPL-e (fragmenty mapy i wnętrza) GTA V, ze współrzędnymi dla skryptów."
 lang: "pl"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 5
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-bureau-raid.html"
+description: "Michael e Franklin invadem o prédio do FIB para tirar de seus servidores dados sobre Steve Haines. Eles provocam um incêndio e entram disfarçados de…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/TheBureauRaid-GTAV-Thumbnail.jpg/revision/latest?cb=20140715185250" alt="The Bureau Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
 
 Michael e Franklin invadem o prédio do FIB para tirar de seus servidores dados sobre Steve Haines. Eles provocam um incêndio e entram disfarçados de bombeiros (Covert) ou descem de rapel de um helicóptero até o telhado (Roof), e depois abrem caminho para baixo e para fora da torre em chamas.
 

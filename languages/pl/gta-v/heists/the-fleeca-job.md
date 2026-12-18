@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 7
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-fleeca-job.html"
+description: "Wprowadzający napad GTA Online dla dwóch graczy. Driver przyprowadza opancerzone Kuruma i pilnuje zakładników, a Driller hakuje skarbiec i przewierca…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Wprowadzający napad GTA Online dla dwóch graczy. Driver przyprowadza opancerzone Kuruma i pilnuje zakładników, a Driller hakuje skarbiec i przewierca skrytkę depozytową 167; następnie duet gubi policję i zostaje zabrany przez Cargobob.
 

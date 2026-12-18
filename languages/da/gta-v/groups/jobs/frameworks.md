@@ -5,6 +5,7 @@ grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
 has_toc: false
 permalink: "/da/gta-v/groups/jobs/frameworks.html"
+description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"
@@ -15,8 +16,6 @@ nav_url: "/da/gta-vi/groups/jobs.html"
 # Frameworks standardjob
 
 Standarderhverv og standardbander i frameworks
-
-<small>Tekniske beskrivelser er på engelsk.</small>
 
 ## ESX Legacy
 
@@ -85,3 +84,5 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Bander:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Set den 2026-12-17.
+
+<small>Tekniske beskrivelser er på engelsk.</small>

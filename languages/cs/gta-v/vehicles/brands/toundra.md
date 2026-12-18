@@ -4,6 +4,7 @@ parent: "Značky vozidel"
 grand_parent: "Vozidla"
 nav_exclude: true
 permalink: "/cs/gta-v/vehicles/brands/toundra.html"
+description: "Francouzský výrobce sportovních kupé (GTA Online)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/vehicles/brands/"

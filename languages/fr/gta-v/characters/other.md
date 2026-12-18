@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 9
 nav_exclude: true
 permalink: "/fr/gta-v/characters/other.html"
+description: "11 modèle(s), par ordre alphabétique. *Type* est le type de PNJ des données du jeu ; *Nom* le nom affiché en jeu quand il en a un."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/characters/"

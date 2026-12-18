@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 4
 permalink: "/it/fivem/libraries.html"
 icon: "puzzle"
+description: "Codice che altre risorse chiamano: export, file @resource e funzioni di utilità. Una libreria da sola non fa nulla; i tuoi script dipendono da essa. Ogni…"
 lang: "it"
 generated: true
 ---

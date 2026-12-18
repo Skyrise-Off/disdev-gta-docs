@@ -4,6 +4,7 @@ parent: "Značky vozidel"
 grand_parent: "Vozidla a značky"
 nav_exclude: true
 permalink: "/cs/gta-vi/vehicles/brands/emperor.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/brands/"

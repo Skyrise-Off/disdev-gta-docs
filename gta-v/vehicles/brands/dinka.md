@@ -3,6 +3,7 @@ title: "Dinka"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Japanese maker with a wide range: cars, motorcycles, boats, quads."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

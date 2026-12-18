@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/tr/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Seriye göre yan görevler. Lester’ın suikastlarının her birinin kendi sayfası vardır; The Hotel Assassination aynı zamanda bir hikâye görevidir."
 lang: "tr"
 generated: true
 ---
@@ -45,3 +46,5 @@ Seriye göre yan görevler. Lester’ın suikastlarının her birinin kendi sayf
 </div>
 
 Kaynaklar: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Erişim tarihi: 2026-12-13.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

@@ -4,6 +4,7 @@ parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/dodos-rising.html"
+description: "Animal-rights activist group (a parody) south of Vice City International Airport with its own mission chain. Seen in: Sisters of the Sea, Bring Out the…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

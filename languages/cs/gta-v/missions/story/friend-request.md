@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 10
 nav_exclude: true
 permalink: "/cs/gta-v/missions/story/friend-request.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/story-mode.html"
@@ -39,3 +40,5 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 
 <small>Zdroje: GTA Wiki ([Friend Request](https://gta.fandom.com/wiki/Friend_Request)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

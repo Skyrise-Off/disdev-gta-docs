@@ -4,6 +4,7 @@ parent: "Carburante"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/fuel/limited-gasoline.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/fuel.html"
@@ -23,7 +24,7 @@ nav_url: "/it/gta-v/companies/fuel.html"
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">1973</span></dd></div>
 <div><dt>Simbolo di borsa</dt><dd><span class="vval"><code>BAWSAQ: LTD</code></span></dd></div>
-<div><dt>Stato</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>File del logo</dt><dd><span class="vval"><code>LTDGasoline-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,3 +38,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Limited Gasoline](https://gta.fandom.com/wiki/Limited_Gasoline)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

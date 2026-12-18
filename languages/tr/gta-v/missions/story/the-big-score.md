@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 70
 nav_exclude: true
 permalink: "/tr/gta-v/missions/story/the-big-score.html"
+description: "Bu görev bir soygundur: The Big Score."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Bu görev bir soygundur: [The Big Score](../../heists/the-big-score.md).
 
 
 <small>Kaynaklar: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

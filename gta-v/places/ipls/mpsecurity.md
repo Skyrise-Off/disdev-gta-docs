@@ -3,6 +3,7 @@ title: "IPLs: The Contract"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "19 IPL(s), in alphabetical order. DLC pack(s): mpsecurity."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

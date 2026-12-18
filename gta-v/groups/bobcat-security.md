@@ -4,6 +4,7 @@ parent: "Private security"
 grand_parent: "Factions"
 nav_order: 29
 nav_exclude: true
+description: "A secured-transport and home-security company. Its armoured trucks are the ones robbed in the prologue (North Yankton) and delivered in Safeguard Deliveries…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

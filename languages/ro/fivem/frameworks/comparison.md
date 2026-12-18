@@ -4,6 +4,7 @@ parent: "Frameworkuri"
 grand_parent: "FiveM"
 nav_order: 10
 permalink: "/ro/fivem/frameworks/comparison.html"
+description: "Aceeași sarcină în fiecare framework. Numele exacte vin din documentația fiecărui framework; verificați versiunea folosită."
 lang: "ro"
 generated: true
 ---
@@ -31,5 +32,7 @@ Aceeași sarcină în fiecare framework. Numele exacte vin din documentația fie
 | Datele jucătorului (client) | <code>ESX.GetPlayerData()</code> | <code>QBCore.Functions.GetPlayerData()</code> | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code> | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code> |
 | Conturi de bani | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
 | Licență | GPL-3.0 | GPL-3.0 | GPL-3.0 | LGPL-3.0 |
+
+<small>Descrierile tehnice sunt în engleză.</small>
 
 <small>Versiuni: ultima lansare sau versiunea din manifest, văzută pe 2026-12-13.</small>

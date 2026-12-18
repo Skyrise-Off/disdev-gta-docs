@@ -6,6 +6,7 @@ nav_order: 56
 has_toc: false
 permalink: "/tr/gta-v/companies/manufacturing.html"
 icon: "building-store"
+description: "8 işletme, alfabetik sırayla. Borsa kodu veya bilinen gerçek bir örneği olan şirketlerin kendi sayfası vardır."
 lang: "tr"
 generated: true
 ---
@@ -28,3 +29,5 @@ generated: true
 </div>
 
 Kaynak: GTA Wiki’deki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategorisi ve her sayfanın tür kategorileri, MediaWiki API ile okundu. Erişim tarihi: 2026-12-13.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

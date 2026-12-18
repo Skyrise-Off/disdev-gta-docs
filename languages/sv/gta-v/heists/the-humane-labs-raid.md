@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 9
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-humane-labs-raid.html"
+description: "Efter att en EMP slagit ut strömmen i anläggningen hoppar ett markteam på två spelare fallskärm in i Humane Labs, tar forskningsdatan och flyr genom en…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Efter att en EMP slagit ut strömmen i anläggningen hoppar ett markteam på två spelare fallskärm in i Humane Labs, tar forskningsdatan och flyr genom en översvämmad kyltunnel. De andra två spelarna flyger en Valkyrie-attackhelikopter ovanför för att hålla Merryweather borta och hämtar sedan markteamet på stranden.
 

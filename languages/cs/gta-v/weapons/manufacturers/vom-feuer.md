@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/cs/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Rakouský výrobce zbraní: karabiny, odstřelovací pušky, brokovnice, samopaly. Viz také značka vozidel Vom Feuer."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/weapons/manufacturers/"

@@ -4,6 +4,7 @@ parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_order: 0
 icon: "list-details"
+description: "The 65 GTA V and GTA Online brands in one table. *Real-world inspiration* = main inspiration according to the GTA Wiki; *Types* = from the classes of the…"
 lang: "en"
 generated: true
 ---

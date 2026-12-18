@@ -4,6 +4,7 @@ parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/stunts.html"
+description: "397 stunts in four kinds: 130 stunt jumps, 202 under-the-bridge flights, 40 knife flights (Vice-Dale County only) and 25 base jumps. Seen in: AudaCity Stunts."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

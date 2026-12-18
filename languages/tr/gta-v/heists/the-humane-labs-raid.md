@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 9
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-humane-labs-raid.html"
+description: "Bir EMP tesisin elektriğini kestikten sonra iki kişilik bir kara ekibi Humane Labs'e paraşütle atlar, araştırma verilerini alır ve su basmış bir soğutma…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Bir EMP tesisin elektriğini kestikten sonra iki kişilik bir kara ekibi Humane Labs'e paraşütle atlar, araştırma verilerini alır ve su basmış bir soğutma tünelinden kaçar. Diğer iki oyuncu yukarıda bir Valkyrie savaş helikopteri uçurarak Merryweather'ı durdurur, sonra kara ekibini sahilden alır.
 

@@ -4,6 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/fr/fivem/frameworks/qbox.html"
+description: "Un fork de QBCore par d'anciens contributeurs de QBCore, centré sur la performance et la sécurité, bâti sur ox_lib et ox_inventory. Une passerelle garde la…"
 lang: "fr"
 generated: true
 ---
@@ -71,5 +72,7 @@ ensure [qbx]
 
 - Un joueur peut avoir plusieurs métiers et gangs (`exports.qbx_core:AddPlayerToJob`, `HasGroup`).
 - La passerelle `qb-core` se coupe avec `setr qbx:enableBridge "false"`.
+
+<small>Les descriptions techniques sont en anglais.</small>
 
 <small>Versions : dernière publication ou version du manifeste vue le 2026-12-13. Sources: <a href="https://docs.qbox.re/" rel="noopener">Documentation</a>, <a href="https://github.com/Qbox-project/qbx_core" rel="noopener">GitHub</a>.</small>

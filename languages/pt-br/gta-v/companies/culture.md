@@ -6,6 +6,7 @@ nav_order: 18
 has_toc: false
 permalink: "/pt-br/gta-v/companies/culture.html"
 icon: "building-store"
+description: "9 empresas, em ordem alfabética. As que têm código na bolsa ou um modelo real conhecido têm página própria."
 lang: "pt-br"
 generated: true
 ---
@@ -29,3 +30,5 @@ generated: true
 </div>
 
 Fonte: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) no GTA Wiki e as categorias de tipo de cada página, lidas pela API do MediaWiki. Consultado em 2026-12-13.
+
+<small>As descrições técnicas estão em inglês.</small>

@@ -40,6 +40,7 @@ cards:
     badge: "10"
     icon: "tool"
 icon: "code"
+description: "Reference for FiveM developers: how a resource works, the main frameworks, libraries and resources, and the tools the community uses. Every page names its…"
 lang: "en"
 generated: true
 ---

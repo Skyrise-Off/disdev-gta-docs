@@ -4,6 +4,7 @@ parent: "Elektronicamerken"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/electronics/snappers-delight.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/brands/electronics.html"
@@ -36,3 +37,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Snapper's Delight](https://gta.fandom.com/wiki/Snapper's_Delight)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

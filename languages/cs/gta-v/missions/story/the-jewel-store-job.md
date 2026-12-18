@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 15
 nav_exclude: true
 permalink: "/cs/gta-v/missions/story/the-jewel-store-job.html"
+description: "Tato mise je loupež: The Jewel Store Job."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Tato mise je loupež: [The Jewel Store Job](../../heists/the-jewel-store-job.md)
 - Ammu-Nation: Special Carbine
 
 <small>Zdroje: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

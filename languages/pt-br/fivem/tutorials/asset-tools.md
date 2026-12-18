@@ -4,6 +4,7 @@ parent: "Tutoriais"
 grand_parent: "FiveM"
 nav_order: 10
 permalink: "/pt-br/fivem/tutorials/asset-tools.html"
+description: "The programs the community uses to open, edit and create GTA V assets, and what each one is for. More links in Developer tools."
 lang: "pt-br"
 generated: true
 ---

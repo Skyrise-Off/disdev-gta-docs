@@ -57,6 +57,7 @@ cards:
     icon: "book"
 permalink: "/da/gta-vi/"
 icon: "beach"
+description: "Det, der er offentligt om GTA VI: udgivelse, steder, karakterer, køretøjer og gameplay. Hver oplysning har en kilde."
 lang: "da"
 generated: true
 ---

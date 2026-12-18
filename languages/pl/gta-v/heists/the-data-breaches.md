@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 12
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-data-breaches.html"
+description: "Akt I The Doomsday Heist. Razem z Lesterem i Avonem Hertzem ekipa przebija się przez zaatakowaną bazę IAA, oczyszcza poziom serwerów i odpiera szturm za…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/2e/TheDataBreaches-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Data Breaches" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akt I The Doomsday Heist. Razem z Lesterem i Avonem Hertzem ekipa przebija się przez zaatakowaną bazę IAA, oczyszcza poziom serwerów i odpiera szturm za pomocą wieżyczek bazy.
 

@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/de/gta-v/missions/"
 icon: "flag"
+description: "Alle Missionen von GTA V: die Story-Missionen (je eine Seite), die Nebenmissionen, Strangers and Freaks und die Kontaktmissionen von GTA Online. Eine…"
 lang: "de"
 generated: true
 ---

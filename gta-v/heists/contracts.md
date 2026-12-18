@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 17
 nav_exclude: true
+description: "Robbery contracts taken from the job board of an Auto Shop. Each contract has two Freemode planning missions and a finale that must be driven in a…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

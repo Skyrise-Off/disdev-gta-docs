@@ -4,6 +4,7 @@ parent: "Flygbolag"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/airlines/air-emu.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/airlines.html"
@@ -23,7 +24,7 @@ nav_url: "/sv/gta-v/companies/airlines.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>LCN: EMU</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>AirEmu-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Air Emu](https://gta.fandom.com/wiki/Air_Emu)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -4,6 +4,7 @@ parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/challenges.html"
+description: "80 optional goals in eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

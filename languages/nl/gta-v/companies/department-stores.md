@@ -6,6 +6,7 @@ nav_order: 31
 has_toc: false
 permalink: "/nl/gta-v/companies/department-stores.html"
 icon: "building-store"
+description: "7 bedrijven, alfabetisch. Bedrijven met een beurscode of een bekend echt voorbeeld hebben een eigen pagina."
 lang: "nl"
 generated: true
 ---
@@ -27,3 +28,5 @@ generated: true
 </div>
 
 Bron: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) op de GTA Wiki en de typecategorieën van elke pagina, gelezen via de MediaWiki-API. Geraadpleegd op 2026-12-13.
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

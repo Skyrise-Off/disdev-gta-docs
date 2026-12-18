@@ -4,6 +4,7 @@ parent: "Biżuteria i zegarki"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/jewelry-watches/face.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/brands/jewelry-watches.html"
@@ -36,3 +37,5 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Face](https://gta.fandom.com/wiki/Face)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

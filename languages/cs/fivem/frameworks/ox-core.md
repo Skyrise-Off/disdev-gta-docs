@@ -4,6 +4,7 @@ parent: "Frameworky"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/cs/fivem/frameworks/ox-core.html"
+description: "A framework by Overextended (ox_lib, ox_inventory), written in TypeScript and designed around OneSync, state bags and server-side entities. Jobs and gangs…"
 lang: "cs"
 generated: true
 ---

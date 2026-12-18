@@ -5,6 +5,7 @@ grand_parent: "Missioni"
 nav_order: 99
 nav_exclude: true
 permalink: "/it/gta-v/missions/strangers-and-freaks/paparazzo-reality-check.html"
+description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Fonti: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

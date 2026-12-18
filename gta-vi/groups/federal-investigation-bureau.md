@@ -3,6 +3,7 @@ title: "Federal Investigation Bureau (FIB)"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Federal agency; in this game poorly funded, it seizes illegal websites with the VCPD and sells ad space on them. Allies: VCPD. Seen in: Gone Fishing…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

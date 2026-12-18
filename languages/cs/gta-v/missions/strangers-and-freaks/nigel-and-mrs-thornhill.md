@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 132
 nav_exclude: true
 permalink: "/cs/gta-v/missions/strangers-and-freaks/nigel-and-mrs-thornhill.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wiki neuvádí žádný cíl zlaté medaile.
 
 
 <small>Zdroje: GTA Wiki ([Vinewood Souvenirs - Nigel and Mrs. Thornhill](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Nigel_and_Mrs._Thornhill)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

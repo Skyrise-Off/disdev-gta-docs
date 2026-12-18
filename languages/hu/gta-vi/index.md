@@ -57,6 +57,7 @@ cards:
     icon: "book"
 permalink: "/hu/gta-vi/"
 icon: "beach"
+description: "Ami a GTA VI-ról nyilvános: megjelenés, helyszínek, szereplők, járművek és játékmenet. Minden adat forrással."
 lang: "hu"
 generated: true
 ---

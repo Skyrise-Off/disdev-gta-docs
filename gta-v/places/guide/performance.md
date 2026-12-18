@@ -3,6 +3,7 @@ title: "Performance and good practice"
 parent: "Developer guide"
 grand_parent: "Places"
 nav_order: 6
+description: "An interior script should cost nothing when nobody is near an interior, little when someone is, and leave the world as it found it when it stops. This page…"
 lang: "en"
 generated: true
 ---

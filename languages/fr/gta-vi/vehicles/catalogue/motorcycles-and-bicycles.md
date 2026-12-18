@@ -6,6 +6,7 @@ nav_order: 10
 nav_exclude: true
 icon: "motorbike"
 permalink: "/fr/gta-vi/vehicles/catalogue/motorcycles-and-bicycles.html"
+description: "29 véhicules, dont 12 nouveaux dans GTA VI. Catalogue des véhicules · Classes de véhicules · Marques de véhicules"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/vehicles/catalogue/"

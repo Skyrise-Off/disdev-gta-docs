@@ -6,6 +6,7 @@ nav_order: 14
 has_toc: false
 permalink: "/ro/gta-v/companies/food-industry.html"
 icon: "building-store"
+description: "14 firme, în ordine alfabetică. Cele cu simbol bursier sau cu un model real cunoscut au pagina lor."
 lang: "ro"
 generated: true
 ---
@@ -34,3 +35,5 @@ generated: true
 </div>
 
 Sursă: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) pe GTA Wiki și categoriile de tip ale fiecărei pagini, citite prin API-ul MediaWiki. Consultat la 2026-12-13.
+
+<small>Descrierile tehnice sunt în engleză.</small>

@@ -4,6 +4,7 @@ parent: "Poradnik dla deweloperów"
 grand_parent: "Miejsca"
 nav_order: 1
 permalink: "/pl/gta-v/places/guide/concepts.html"
+description: "You will meet six words in every IPL or interior thread: IPL, interior, entity set, MLO, ytyp and archetype. Mixing them up is the first cause of \"it works…"
 lang: "pl"
 generated: true
 ---

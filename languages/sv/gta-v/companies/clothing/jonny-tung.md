@@ -4,6 +4,7 @@ parent: "Klädbutiker"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/clothing/jonny-tung.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/clothing.html"
@@ -39,3 +40,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -4,6 +4,7 @@ parent: "Voertuigmerken"
 grand_parent: "Voertuigen en merken"
 nav_exclude: true
 permalink: "/nl/gta-vi/vehicles/brands/lapwing.html"
+description: "5 voertuigen van dit merk in de wikilijst."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/vehicles/brands/"

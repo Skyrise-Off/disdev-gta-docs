@@ -4,6 +4,7 @@ parent: "GTA V story mode"
 grand_parent: "Heists"
 nav_order: 6
 nav_exclude: true
+description: "The final heist of the story targets the gold reserves of the Union Depository. The crew either hijacks armored trucks and drives the gold out in disguise…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/story-mode.html"

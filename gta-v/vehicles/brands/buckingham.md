@@ -3,6 +3,7 @@ title: "Buckingham"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Aircraft maker: civilian and military planes and helicopters."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

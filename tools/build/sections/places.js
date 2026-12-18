@@ -8,6 +8,7 @@ const { KINDS, kindOf } = require('../lib/place-kinds.js');
 const { copyBtn, codeRow, picture, cardName } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 const buildGuide = require('./guide-ipl.js');
+const { tr, keyOf } = require('../lib/tr.js');
 
 // pack code -> group of the IPL pages: base game, title updates, one page per update with 5 IPLs or more, the rest together.
 const packBase = p => p.replace(/_g9ec$/, '');
@@ -68,7 +69,7 @@ ${P.sources}
   const titleOf = i => [i.label, i.group].find(x => x && !/^Auto YMAP Group/.test(x)) || i.name;
   const iplCard = (i, withKind) => {
     const pl = placeFor(i.group), title = titleOf(i), w = whereMap(i.position, title, U);
-    return card(cardPic(pl, packBase(i.dlc), title), title, areaOf(i), (withKind && i.category ? pill(i.category, I.cols.kind) : '') + pill(i.dlc, I.cols.dlc),
+    return card(cardPic(pl, packBase(i.dlc), title), title, areaOf(i), (withKind && i.category ? pill(tr(lang, `places.ipl-category.${keyOf(i.category)}`, i.category, 'kind of place of an IPL (game data category)'), I.cols.kind) : '') + pill(i.dlc, I.cols.dlc),
       codeRow(I.cols.name, i.name, L) + posRow(short(I.cols.position), i.position, w) + (i.interior ? codeRow(short(I.cols.interior), i.interior, L) : ''), w.map);
   };
   // Long lists: sections by what the place is (collapsible, first 12 cards then « Show all »), search box, filter chips and jump links (assets/js/gtadocs.js).

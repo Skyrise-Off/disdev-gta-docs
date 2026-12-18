@@ -77,6 +77,7 @@ cards:
     icon: "tool"
 permalink: "/sv/gta-v/weapons/"
 icon: "crosshair"
+description: "Alla 113 vapen i spelet, per kategori, och deras tillverkare."
 lang: "sv"
 generated: true
 ---

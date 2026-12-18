@@ -4,6 +4,7 @@ parent: "Voertuigmerken"
 grand_parent: "Voertuigen"
 nav_exclude: true
 permalink: "/nl/gta-v/vehicles/brands/vomfeuer.html"
+description: "Oostenrijkse wapenfabrikant; verschijnt in de gamegegevens alleen als voertuigmerk op een militaire aanhanger."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/brands/"

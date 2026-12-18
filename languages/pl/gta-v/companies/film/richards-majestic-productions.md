@@ -4,6 +4,7 @@ parent: "Studia filmowe"
 grand_parent: "Firmy"
 nav_exclude: true
 permalink: "/pl/gta-v/companies/film/richards-majestic-productions.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/companies/film.html"
@@ -36,3 +37,5 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Richards Majestic Productions](https://gta.fandom.com/wiki/Richards_Majestic_Productions)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

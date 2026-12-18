@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 90
 nav_exclude: true
 permalink: "/fr/gta-v/missions/strangers-and-freaks/grass-roots-franklin.html"
+description: "Aucun objectif de médaille d’or listé par le wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"

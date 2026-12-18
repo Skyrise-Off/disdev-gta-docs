@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 12
 has_toc: false
 permalink: "/pl/gta-vi/weapons/explosives.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/bravo-security.html"
+description: "Guards bank branches and moves cash across the state in white and blue armoured vans. Livery: white and blue."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

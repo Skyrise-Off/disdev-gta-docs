@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 21
 nav_exclude: true
 permalink: "/fr/gta-v/heists/oscar-guzman-flies-again.html"
+description: "Après l'achat du McKenzie Field Hangar, le joueur aide le trafiquant d'armes Oscar Guzman à voler un avion de combat Titan 250 D au fabricant d'armes…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

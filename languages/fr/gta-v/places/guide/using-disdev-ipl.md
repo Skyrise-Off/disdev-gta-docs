@@ -4,6 +4,7 @@ parent: "Guide du développeur"
 grand_parent: "Lieux"
 nav_order: 7
 permalink: "/fr/gta-v/places/guide/using-disdev-ipl.html"
+description: "DisDev IPL is a standalone resource (no framework, no dependency) that loads GTA V and GTA Online interiors and map states from a catalogue, synchronises…"
 lang: "fr"
 generated: true
 ---

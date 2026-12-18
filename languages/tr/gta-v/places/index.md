@@ -27,6 +27,7 @@ cards:
     icon: "book"
 permalink: "/tr/gta-v/places/"
 icon: "map-pin"
+description: "GTA V harita bölgeleri ve IPL’ler (harita parçaları ve iç mekânlar), betikler için koordinatlarla."
 lang: "tr"
 generated: true
 ---

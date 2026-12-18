@@ -4,6 +4,7 @@ parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
 has_toc: false
+description: "The source calls these law enforcement vehicles but does not say which agency uses them, so no sheet claims them. The note gives the update that added each one."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 22
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-kortz-center-heist.html"
+description: "Mr. Faber ingaggia il giocatore per rubare un dipinto di valore dal caveau del museo d'arte Kortz Center, pianificando il colpo dall'Art Studio di una…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 Mr. Faber ingaggia il giocatore per rubare un dipinto di valore dal caveau del museo d'arte Kortz Center, pianificando il colpo dall'Art Studio di una villa. Come Cayo Perico si può fare da soli, entrando dalla porta del personale, dal lucernario, dalla zona di carico o dalle fogne, e il compenso cala se restano filmati delle telecamere o guardie testimoni; il capo può tenere il dipinto come decorazione invece di venderlo.
 

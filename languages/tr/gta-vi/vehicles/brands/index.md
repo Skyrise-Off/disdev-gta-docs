@@ -272,6 +272,7 @@ cards:
     badge: "1 araç"
 permalink: "/tr/gta-vi/vehicles/brands/"
 icon: "tag"
+description: "50 marka: GTA Wiki'nin GTA VI için listeledikleri ve araç adlarında geçenler."
 lang: "tr"
 generated: true
 ---

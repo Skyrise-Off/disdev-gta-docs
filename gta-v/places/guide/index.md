@@ -6,6 +6,7 @@ nav_order: 4
 has_children: true
 has_toc: false
 icon: "book"
+description: "A practical guide for FiveM developers. Every page has a short intro, working snippets, a \"Common mistakes\" list and its sources. Unverified points are…"
 lang: "en"
 generated: true
 ---

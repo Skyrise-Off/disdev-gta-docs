@@ -4,6 +4,7 @@ parent: "Strangers and Freaks"
 grand_parent: "Missions"
 nav_order: 124
 nav_exclude: true
+description: "No gold medal objective listed by the wiki."
 lang: "en"
 generated: true
 nav_url: "/gta-v/missions/strangers-and-freaks.html"

@@ -5,6 +5,7 @@ grand_parent: "Erhverv"
 nav_order: 11
 nav_exclude: true
 permalink: "/da/gta-v/groups/jobs/special-vehicle-work.html"
+description: "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused,…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

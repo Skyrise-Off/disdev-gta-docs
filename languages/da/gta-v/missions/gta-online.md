@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 4
 permalink: "/da/gta-v/missions/gta-online.html"
 icon: "world"
+description: "234 kontaktmissioner i GTA Online fra 23 kontakter, med krævet rang, antal spillere og højeste belønninger ifølge GTA Wiki."
 lang: "da"
 generated: true
 ---

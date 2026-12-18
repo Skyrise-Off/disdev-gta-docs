@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 12
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-data-breaches.html"
+description: "Akt I loupeže The Doomsday Heist. S Lesterem a Avonem Hertzem se tým probojuje napadenou základnou IAA, vyčistí patro se servery a pomocí věží základny…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/2e/TheDataBreaches-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Data Breaches" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akt I loupeže The Doomsday Heist. S Lesterem a Avonem Hertzem se tým probojuje napadenou základnou IAA, vyčistí patro se servery a pomocí věží základny odrazí útok.
 

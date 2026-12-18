@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 63
 nav_exclude: true
 permalink: "/nl/gta-v/missions/story/legal-trouble.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
@@ -41,3 +42,5 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 
 <small>Bronnen: GTA Wiki ([Legal Trouble](https://gta.fandom.com/wiki/Legal_Trouble)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

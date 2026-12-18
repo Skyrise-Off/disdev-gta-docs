@@ -4,6 +4,7 @@ parent: "Street gangs"
 grand_parent: "Gangs"
 nav_order: 2
 nav_exclude: true
+description: "The purple gang of Davis and Rancho. In GTA Online it is the secondary antagonist of the Lowriders missions and a main group of The Contract."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

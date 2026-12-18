@@ -4,6 +4,7 @@ parent: "Trade and media"
 grand_parent: "Roleplay jobs"
 nav_order: 27
 nav_exclude: true
+description: "A small street stall. QBCore and Qbox call the job hotdog."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

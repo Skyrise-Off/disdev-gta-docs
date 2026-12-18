@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/es/fivem/basics/"
 icon: "list-details"
+description: "De qué se compone un recurso y cómo lo ejecuta el servidor. Cada página es corta y enlaza a la documentación oficial."
 lang: "es"
 generated: true
 ---

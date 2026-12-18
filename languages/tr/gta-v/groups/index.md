@@ -25,6 +25,7 @@ cards:
     icon: "tool"
 permalink: "/tr/gta-v/groups/"
 icon: "users"
+description: "San Andreas’ın çeteleri, polis ve hizmetleri, özel güvenlik ve meslekleri."
 lang: "tr"
 generated: true
 ---

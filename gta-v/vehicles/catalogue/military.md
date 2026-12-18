@@ -5,6 +5,7 @@ grand_parent: "Vehicles"
 nav_order: 20
 nav_exclude: true
 icon: "tank"
+description: "Game class #19: 17 vehicle(s), in alphabetical order."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/catalogue/"

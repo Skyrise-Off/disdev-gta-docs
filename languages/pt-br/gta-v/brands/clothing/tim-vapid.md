@@ -4,6 +4,7 @@ parent: "Marcas de roupas"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/pt-br/gta-v/brands/clothing/tim-vapid.html"
+description: "Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/brands/clothing.html"
@@ -36,3 +37,5 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 <small>Fontes: GTA Wiki ([Tim Vapid (business)](https://gta.fandom.com/wiki/Tim_Vapid_%28business%29)). Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

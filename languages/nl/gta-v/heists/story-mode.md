@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/nl/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
+description: "Bronnen: GTA Wiki. Geraadpleegd op 2026-12-12."
 lang: "nl"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 10
 nav_exclude: true
 permalink: "/fr/gta-v/heists/series-a-funding.html"
+description: "L'équipe vole de la drogue à plusieurs gangs pour que Trevor Philips Industries puisse conclure une grosse vente. Dans la finale, elle défend le stock dans…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

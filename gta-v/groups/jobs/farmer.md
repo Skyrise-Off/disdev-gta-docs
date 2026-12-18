@@ -4,6 +4,7 @@ parent: "Farming and daily life"
 grand_parent: "Roleplay jobs"
 nav_order: 36
 nav_exclude: true
+description: "Working fields with tractors and trailers."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

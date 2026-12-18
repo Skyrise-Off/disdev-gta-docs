@@ -4,6 +4,7 @@ parent: "Kafeler"
 grand_parent: "Şirketler"
 nav_exclude: true
 permalink: "/tr/gta-v/companies/cafes/bean-machine.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/companies/cafes.html"
@@ -23,7 +24,7 @@ nav_url: "/tr/gta-v/companies/cafes.html"
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">1970</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval"><code>LCN: BEN</code></span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>TheBeanMachine-GTA4-logo.png</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Bean Machine](https://gta.fandom.com/wiki/Bean_Machine)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

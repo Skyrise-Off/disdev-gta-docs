@@ -4,6 +4,7 @@ parent: "Bijuterii"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/jewelry/vangelico.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/jewelry.html"
@@ -23,7 +24,7 @@ nav_url: "/ro/gta-v/companies/jewelry.html"
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">1852</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval"><code>LCN: VAG</code></span></dd></div>
-<div><dt>Stare</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fișierul logoului</dt><dd><span class="vval"><code>Vangelico GTA V.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Vangelico](https://gta.fandom.com/wiki/Vangelico)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

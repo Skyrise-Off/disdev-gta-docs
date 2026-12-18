@@ -4,6 +4,7 @@ parent: "Tutoriels"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/fr/fivem/tutorials/clothing.html"
+description: "Les vêtements add-on ajoutent de nouvelles pièces aux personnages multijoueur (mp_m_freemode_01 pour les hommes, mp_f_freemode_01 pour les femmes) sans…"
 lang: "fr"
 generated: true
 ---

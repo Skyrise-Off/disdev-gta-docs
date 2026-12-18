@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/hu/fivem/basics/"
 icon: "list-details"
+description: "Miből áll egy erőforrás, és hogyan futtatja a szerver. Minden oldal rövid, és a hivatalos dokumentációra mutat."
 lang: "hu"
 generated: true
 ---

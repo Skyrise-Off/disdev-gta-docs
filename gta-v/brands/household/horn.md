@@ -3,6 +3,7 @@ title: "Horn"
 parent: "Household products"
 grand_parent: "Brands"
 nav_exclude: true
+description: "Locations are the places named by the GTA Wiki; it gives no map coordinates, so they stay unknown here."
 lang: "en"
 generated: true
 nav_url: "/gta-v/brands/household.html"
@@ -22,7 +23,7 @@ nav_url: "/gta-v/brands/household.html"
 <div><dt>Parody of</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Founded</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Stock ticker</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logo file</dt><dd><span class="vval"><code>Horn-GTAIV-Logo.png</code></span></dd></div>
 </dl>
 

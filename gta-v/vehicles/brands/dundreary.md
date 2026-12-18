@@ -3,6 +3,7 @@ title: "Dundreary"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "American maker of luxury sedans, coupes and SUVs."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

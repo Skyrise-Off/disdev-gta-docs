@@ -4,6 +4,7 @@ parent: "Compagnie aeree"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/airlines/flyus.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/airlines.html"
@@ -23,7 +24,7 @@ nav_url: "/it/gta-v/companies/airlines.html"
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">1983</span></dd></div>
 <div><dt>Simbolo di borsa</dt><dd><span class="vval"><code>LCN: FUS</code></span></dd></div>
-<div><dt>Stato</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>File del logo</dt><dd><span class="vval"><code>FlyUS-GTASAde-AltLogo.png</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([FlyUS](https://gta.fandom.com/wiki/FlyUS)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

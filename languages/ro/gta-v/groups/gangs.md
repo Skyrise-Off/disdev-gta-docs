@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/ro/gta-v/groups/gangs.html"
 icon: "users"
+description: "Găștile și organizațiile criminale din GTA V și GTA Online. Fiecare fișă arată modelele de peds, vehiculele și zonele grupului, dușmanii și aliații lui și…"
 lang: "ro"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Găști
 
 Găștile și organizațiile criminale din GTA V și GTA Online. Fiecare fișă arată modelele de peds, vehiculele și zonele grupului, dușmanii și aliații lui și grupul de relații pe care jocul îl dă pedurilor sale.
-
-<small>Descrierile tehnice sunt în engleză.</small>
 
 {% include cards.html items=page.cards %}

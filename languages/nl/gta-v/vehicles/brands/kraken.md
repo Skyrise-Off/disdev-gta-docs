@@ -4,6 +4,7 @@ parent: "Voertuigmerken"
 grand_parent: "Voertuigen"
 nav_exclude: true
 permalink: "/nl/gta-v/vehicles/brands/kraken.html"
+description: "Bron: voertuiglijst van de game (weergavenamen in het Engels), met hash en DLC uit de FiveM-documentatie. 1 item."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/brands/"

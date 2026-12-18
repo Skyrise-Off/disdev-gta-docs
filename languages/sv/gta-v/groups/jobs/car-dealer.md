@@ -5,6 +5,7 @@ grand_parent: "Roleplay-yrken"
 nav_order: 25
 nav_exclude: true
 permalink: "/sv/gta-v/groups/jobs/car-dealer.html"
+description: "Selling vehicles to other players from a showroom."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

@@ -5,6 +5,7 @@ grand_parent: "Missionen"
 nav_order: 1
 nav_exclude: true
 permalink: "/de/gta-v/missions/story/prologue.html"
+description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/missions/story-mode.html"
@@ -41,3 +42,5 @@ Das Wiki nennt kein Goldmedaillen-Ziel.
 - Access to GTA Online
 
 <small>Quellen: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

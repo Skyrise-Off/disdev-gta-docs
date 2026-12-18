@@ -134,6 +134,7 @@ cards:
     badge: "3 jármű"
 permalink: "/hu/gta-vi/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Mind a 306 jármű, amelyet a GTA wiki a GTA VI-hoz listáz, osztályonként egy oldal."
 lang: "hu"
 generated: true
 ---

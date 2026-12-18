@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 10
 nav_exclude: true
 permalink: "/hu/gta-v/heists/series-a-funding.html"
+description: "A csapat több bandától lop drogot, hogy a Trevor Philips Industries egyetlen nagy üzletet köthessen. A fináléban egy raktárban védik az árut, majd az egész…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/df/SeriesA-JobImage-GTAO.jpg/revision/latest?cb=20160521125359" alt="Series A Funding" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 A csapat több bandától lop drogot, hogy a Trevor Philips Industries egyetlen nagy üzletet köthessen. A fináléban egy raktárban védik az árut, majd az egész államon át kísérik a megrakott teherautókat az El Gordo Lighthouse-nál váró vevőhöz, akiről kiderül, hogy beépített szövetségi ügynök.
 

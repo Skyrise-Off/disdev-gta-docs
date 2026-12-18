@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 64
 nav_exclude: true
 permalink: "/nl/gta-v/missions/story/meltdown.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
@@ -41,3 +42,5 @@ nav_url: "/nl/gta-v/missions/story-mode.html"
 
 
 <small>Bronnen: GTA Wiki ([Meltdown (GTA V)](https://gta.fandom.com/wiki/Meltdown_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

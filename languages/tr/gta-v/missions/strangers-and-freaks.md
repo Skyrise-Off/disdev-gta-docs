@@ -6,6 +6,7 @@ nav_order: 3
 has_toc: false
 permalink: "/tr/gta-v/missions/strangers-and-freaks.html"
 icon: "flag"
+description: "Haritada karşılaşılan yabancıların ve tuhafların verdiği görevler, karaktere göre. Her karakterin betikleri adının altında listelenir: görev kimliği…"
 lang: "tr"
 generated: true
 ---
@@ -209,3 +210,5 @@ Betikler: `tonya1`, `tonya2`, `tonya3`, `tonya4`, `tonya5`, `launcher_tonya`
 </div>
 
 Kaynaklar: [GTA Wiki, Strangers and Freaks](https://gta.fandom.com/wiki/Strangers_and_Freaks), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Erişim tarihi: 2026-12-13.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

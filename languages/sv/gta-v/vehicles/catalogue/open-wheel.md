@@ -6,6 +6,7 @@ nav_order: 23
 nav_exclude: true
 permalink: "/sv/gta-v/vehicles/catalogue/open-wheel.html"
 icon: "steering-wheel"
+description: "Spelklass nr 22: 4 fordon, i alfabetisk ordning."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/vehicles/catalogue/"

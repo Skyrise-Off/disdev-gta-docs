@@ -6,6 +6,7 @@ nav_order: 8
 has_toc: false
 permalink: "/nl/gta-v/brands/soft-drinks.html"
 icon: "tag"
+description: "8 merken, alfabetisch. Elk merk heeft een eigen pagina."
 lang: "nl"
 generated: true
 ---
@@ -28,3 +29,5 @@ generated: true
 </div>
 
 Bron: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) op de GTA Wiki, gekruist met de merkcategorieën (Fashion brands, Alcohol brands…), gelezen via de MediaWiki-API. Geraadpleegd op 2026-12-13.
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

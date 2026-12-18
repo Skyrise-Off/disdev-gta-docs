@@ -4,6 +4,7 @@ parent: "Banche"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/banks/bank-of-liberty.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/banks.html"
@@ -36,3 +37,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Bank of Liberty (HD Universe)](https://gta.fandom.com/wiki/Bank_of_Liberty_%28HD_Universe%29)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

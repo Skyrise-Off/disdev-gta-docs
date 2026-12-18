@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/da/gta-v/heists/"
 icon: "moneybag"
+description: "Alle kup i historietilstanden i GTA V og i GTA Online, med forberedelser, hold og fremgangsmåder. Navne på kup, missioner, steder og fremgangsmåder…"
 lang: "da"
 generated: true
 ---

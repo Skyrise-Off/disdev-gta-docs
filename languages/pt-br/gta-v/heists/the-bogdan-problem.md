@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 13
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-bogdan-problem.html"
+description: "Ato II de The Doomsday Heist. Uma equipe chega a um submarino em carros submersíveis Stromberg e o invade para enfrentar seu comandante Bogdan, enquanto a…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/c/c8/TheBogdanProblem-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Bogdan Problem" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Ato II de The Doomsday Heist. Uma equipe chega a um submarino em carros submersíveis Stromberg e o invade para enfrentar seu comandante Bogdan, enquanto a outra equipe dá cobertura de um Avenger. Avon então revela seus próprios planos, o submarino é afundado e a equipe precisa escapar.
 

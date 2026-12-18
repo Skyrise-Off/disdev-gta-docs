@@ -36,6 +36,7 @@ cards:
     fit: "contain"
     badge: "5"
 permalink: "/pl/gta-v/groups/jobs/roleplay.html"
+description: "Te zawody to pomysły na roleplay, a nie coś, co pokazuje gra: z publicznego kodu frameworków pochodzą tylko nazwy i stopnie."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"
@@ -46,8 +47,6 @@ nav_url: "/pl/gta-vi/groups/jobs.html"
 # Zawody roleplay
 
 Te zawody to pomysły na roleplay, a nie coś, co pokazuje gra: z publicznego kodu frameworków pochodzą tylko nazwy i stopnie.
-
-<small>Opisy techniczne są po angielsku.</small>
 
 {% include cards.html items=page.cards %}
 

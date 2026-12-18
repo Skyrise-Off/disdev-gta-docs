@@ -3,6 +3,7 @@ title: "Shitzu"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Japanese group: sport bikes and watercraft."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

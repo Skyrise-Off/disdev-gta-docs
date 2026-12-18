@@ -4,6 +4,7 @@ parent: "Guida per sviluppatori"
 grand_parent: "Luoghi"
 nav_order: 6
 permalink: "/it/gta-v/places/guide/performance.html"
+description: "An interior script should cost nothing when nobody is near an interior, little when someone is, and leave the world as it found it when it stops. This page…"
 lang: "it"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 19
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-cluckin-bell-farm-raid.html"
+description: "Seria misji w stylu napadu, bez wymagań co do rangi ani nieruchomości, zlecana przez funkcjonariusza LSPD Vincenta Effenburgera. Po pięciu misjach…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432" alt="The Cluckin' Bell Farm Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 Seria misji w stylu napadu, bez wymagań co do rangi ani nieruchomości, zlecana przez funkcjonariusza LSPD Vincenta Effenburgera. Po pięciu misjach przygotowawczych gracz atakuje kartelową wytwórnię kokainy ukrytą w fabryce Cluckin' Bell w Paleto Bay, wjeżdżając pociągiem towarowym, a sposób wykonania wybiera w ostatnim przygotowaniu.
 

@@ -5,6 +5,7 @@ grand_parent: "Wapens"
 nav_exclude: true
 search_exclude: true
 permalink: "/nl/gta-v/weapons/details/weapon_combatpdw.html"
+description: "Onderdelen en kleuren volgens de FiveM-documentatie."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/weapons/submachine-guns.html"

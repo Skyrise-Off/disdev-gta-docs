@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 4
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-paleto-score.html"
+description: "Michael, Trevor, un trăgător angajat și Franklin jefuiesc mica bancă din Paleto Bay pentru a finanța o acțiune ulterioară pentru FIB. Purtând armuri grele…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/20/ThePaletoScore-GTA5.png/revision/latest?cb=20131026173822" alt="The Paleto Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
 
 Michael, Trevor, un trăgător angajat și Franklin jefuiesc mica bancă din Paleto Bay pentru a finanța o acțiune ulterioară pentru FIB. Purtând armuri grele furate dintr-un convoi militar, jefuitorii ies printre poliție și armată, în timp ce Franklin îi ia cu un buldozer și fug cu un tren de marfă; cea mai mare parte a prăzii ajunge la FIB.
 

@@ -6,6 +6,7 @@ nav_order: 9
 has_toc: false
 permalink: "/cs/gta-v/brands/alcohol.html"
 icon: "tag"
+description: "30 značek, abecedně. Každá značka má vlastní stránku."
 lang: "cs"
 generated: true
 ---
@@ -50,3 +51,5 @@ generated: true
 </div>
 
 Zdroj: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki, propojeno s jeho kategoriemi značek (Fashion brands, Alcohol brands…), načteno přes MediaWiki API. Navštíveno 2026-12-13.
+
+<small>Technické popisy jsou v angličtině.</small>

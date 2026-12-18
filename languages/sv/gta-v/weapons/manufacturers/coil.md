@@ -47,6 +47,7 @@ cards:
     text: "WEAPON_STUNGUN_MP"
     icon: "crosshair"
 permalink: "/sv/gta-v/weapons/manufacturers/coil.html"
+description: "Elbilstillverkare som även tillverkar elektriska och tunga vapen. Se även fordonsmärket Coil."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/weapons/manufacturers/"

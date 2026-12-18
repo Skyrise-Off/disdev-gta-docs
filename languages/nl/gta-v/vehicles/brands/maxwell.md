@@ -4,6 +4,7 @@ parent: "Voertuigmerken"
 grand_parent: "Voertuigen"
 nav_exclude: true
 permalink: "/nl/gta-v/vehicles/brands/maxwell.html"
+description: "Britse fabrikant van kleine auto’s en buggy’s (GTA Online)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/brands/"

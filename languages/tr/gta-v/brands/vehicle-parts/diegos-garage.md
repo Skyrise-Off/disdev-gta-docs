@@ -4,6 +4,7 @@ parent: "Araç parçaları"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/vehicle-parts/diegos-garage.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/vehicle-parts.html"
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Diego's Garage](https://gta.fandom.com/wiki/Diego's_Garage)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

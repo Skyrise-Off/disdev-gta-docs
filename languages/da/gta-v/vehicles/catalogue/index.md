@@ -146,6 +146,7 @@ cards:
     icon: "steering-wheel"
 permalink: "/da/gta-v/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Alle spillets 921 køretøjer, én side pr. klasse. Hvert køretøj vises med billede, visningsnavn, modelnavn, hash, DLC og mærke."
 lang: "da"
 generated: true
 ---

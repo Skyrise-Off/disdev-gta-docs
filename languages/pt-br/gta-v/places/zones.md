@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 permalink: "/pt-br/gta-v/places/zones.html"
 icon: "world"
+description: "As 97 zonas do mapa. *Zona* é o valor retornado pelo native GET_NAME_OF_ZONE (em maiúsculas no jogo), *Nome* o nome em inglês do jogo. *Centro* é o meio das…"
 lang: "pt-br"
 generated: true
 ---

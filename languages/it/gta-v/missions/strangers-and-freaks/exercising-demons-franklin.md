@@ -5,6 +5,7 @@ grand_parent: "Missioni"
 nav_order: 124
 nav_exclude: true
 permalink: "/it/gta-v/missions/strangers-and-freaks/exercising-demons-franklin.html"
+description: "Il wiki non elenca obiettivi della medaglia d’oro."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/strangers-and-freaks.html"

@@ -5,6 +5,7 @@ grand_parent: "Meserii roleplay"
 nav_order: 24
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/real-estate.html"
+description: "Această pagină este o idee de roleplay, nu ceva ce arată jocul: doar numele și gradele jobului provin din codul public al framework-urilor."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

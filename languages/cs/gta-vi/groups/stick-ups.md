@@ -4,6 +4,7 @@ parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 permalink: "/cs/gta-vi/groups/stick-ups.html"
+description: "91 convenience, liquor and fast-food stores. Aim at the clerk or knock them out; police are called; high-security stores have armed guards. Available from…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

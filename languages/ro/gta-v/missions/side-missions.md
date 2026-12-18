@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/ro/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Misiuni secundare pe serii. Asasinatele lui Lester au fiecare pagina lor; The Hotel Assassination este și o misiune din poveste."
 lang: "ro"
 generated: true
 ---
@@ -45,3 +46,5 @@ Misiuni secundare pe serii. Asasinatele lui Lester au fiecare pagina lor; The Ho
 </div>
 
 Surse: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Consultat la 2026-12-13.
+
+<small>Descrierile tehnice sunt în engleză.</small>

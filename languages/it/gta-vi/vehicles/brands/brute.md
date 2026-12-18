@@ -4,6 +4,7 @@ parent: "Marchi di veicoli"
 grand_parent: "Veicoli e marchi"
 nav_exclude: true
 permalink: "/it/gta-vi/vehicles/brands/brute.html"
+description: "4 veicoli di questo marchio nell'elenco della wiki."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/vehicles/brands/"

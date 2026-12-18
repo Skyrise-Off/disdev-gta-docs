@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Luoghi"
 nav_exclude: true
 permalink: "/it/gta-v/places/ipls/named.html"
+description: "279 IPL il cui luogo e funzione sono nominati nei dati, per tipo."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/places/ipls/"

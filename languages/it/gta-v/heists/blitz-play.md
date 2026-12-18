@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 3
 nav_exclude: true
 permalink: "/it/gta-v/heists/blitz-play.html"
+description: "Su ordine dell'agente FIB Steve Haines, i tre protagonisti assaltano un furgone blindato dell'IAA che trasporta denaro della droga. Un camion della…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
 
 Su ordine dell'agente FIB Steve Haines, i tre protagonisti assaltano un furgone blindato dell'IAA che trasporta denaro della droga. Un camion della spazzatura blocca la strada, un carro attrezzi sperona il furgone, le porte vengono fatte saltare e la squadra respinge polizia e unità NOOSE prima di incendiare il camion della spazzatura per coprire la fuga.
 

@@ -4,6 +4,7 @@ parent: "Laboratoriumapparatuur"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/lab-equipment/queefstat.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/brands/lab-equipment.html"
@@ -36,3 +37,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Queefstat](https://gta.fandom.com/wiki/Queefstat)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

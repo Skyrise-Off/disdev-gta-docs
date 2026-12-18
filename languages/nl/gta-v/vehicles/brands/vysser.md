@@ -4,6 +4,7 @@ parent: "Voertuigmerken"
 grand_parent: "Voertuigen"
 nav_exclude: true
 permalink: "/nl/gta-v/vehicles/brands/vysser.html"
+description: "Nederlandse fabrikant, één sportcoupé (GTA Online)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/vehicles/brands/"

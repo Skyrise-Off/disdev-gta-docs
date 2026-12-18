@@ -4,6 +4,7 @@ parent: "Transport and delivery"
 grand_parent: "Roleplay jobs"
 nav_order: 20
 nav_exclude: true
+description: "This page is a roleplay idea, not something the game shows: only the job names and grades come from the public code of the frameworks."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

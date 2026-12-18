@@ -3,6 +3,7 @@ title: "Dewbauchee"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "British maker of luxury GTs and supercars."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

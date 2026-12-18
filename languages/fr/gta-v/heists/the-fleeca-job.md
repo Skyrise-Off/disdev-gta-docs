@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 7
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-fleeca-job.html"
+description: "Le braquage d'initiation de GTA Online, joué à deux. Le Driver amène la Kuruma blindée et surveille les otages pendant que le Driller pirate la salle des…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

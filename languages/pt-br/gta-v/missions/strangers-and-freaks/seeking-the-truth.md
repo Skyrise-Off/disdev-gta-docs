@@ -5,6 +5,7 @@ grand_parent: "Missões"
 nav_order: 110
 nav_exclude: true
 permalink: "/pt-br/gta-v/missions/strangers-and-freaks/seeking-the-truth.html"
+description: "O wiki não lista objetivos de medalha de ouro."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ O wiki não lista objetivos de medalha de ouro.
 
 
 <small>Fontes: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/de/gta-v/missions/side-missions.html"
 icon: "flag"
+description: "Nebenmissionen nach Reihe. Lesters Attentate haben je eine eigene Seite; The Hotel Assassination ist auch eine Story-Mission."
 lang: "de"
 generated: true
 ---
@@ -45,3 +46,5 @@ Nebenmissionen nach Reihe. Lesters Attentate haben je eine eigene Seite; The Hot
 </div>
 
 Quellen: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Abgerufen am 2026-12-13.
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

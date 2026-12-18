@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 22
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-kortz-center-heist.html"
+description: "Mr. Faber huurt de speler in om een waardevol schilderij te stelen uit de kluis van het kunstmuseum in het Kortz Center, voorbereid vanuit de Art Studio van…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 Mr. Faber huurt de speler in om een waardevol schilderij te stelen uit de kluis van het kunstmuseum in het Kortz Center, voorbereid vanuit de Art Studio van een villa. Net als Cayo Perico kan hij solo worden gedaan, met toegang via de personeelsdeur, het dakraam, het laadperron of het riool, en de beloning daalt als er camerabeelden of bewakers als getuigen achterblijven; de leider kan het schilderij als decoratie houden in plaats van het te verkopen.
 

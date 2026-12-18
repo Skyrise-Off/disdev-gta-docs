@@ -4,6 +4,7 @@ parent: "Banky"
 grand_parent: "Firmy"
 nav_exclude: true
 permalink: "/cs/gta-v/companies/banks/bank-of-liberty.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/companies/banks.html"
@@ -36,3 +37,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Bank of Liberty (HD Universe)](https://gta.fandom.com/wiki/Bank_of_Liberty_%28HD_Universe%29)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

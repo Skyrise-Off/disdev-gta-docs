@@ -5,6 +5,7 @@ grand_parent: "Missioner"
 nav_order: 100
 nav_exclude: true
 permalink: "/da/gta-v/missions/strangers-and-freaks/the-civil-border-patrol.html"
+description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Kilder: GTA Wiki ([The Civil Border Patrol](https://gta.fandom.com/wiki/The_Civil_Border_Patrol)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

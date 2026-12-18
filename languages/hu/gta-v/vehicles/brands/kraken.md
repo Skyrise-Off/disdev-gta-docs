@@ -4,6 +4,7 @@ parent: "Járműmárkák"
 grand_parent: "Járművek"
 nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/kraken.html"
+description: "Forrás: a játék járműlistája (megjelenített nevek angolul), hash és DLC a FiveM-dokumentációból. 1 tétel."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"

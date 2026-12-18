@@ -4,6 +4,7 @@ parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
 permalink: "/fr/gta-vi/groups/ptt-youngin.html"
+description: "Young Southside Vice City crew known for viral videos and reckless violence. Its compound can be raided through the Illegal Goods Store bonus."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

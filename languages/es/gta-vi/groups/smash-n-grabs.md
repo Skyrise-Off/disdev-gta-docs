@@ -4,6 +4,7 @@ parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/smash-n-grabs.html"
+description: "35 pawn shops and jewellery stores: smash the display, loot the back-room safe, sell the goods to fences. Allies: Yasmani Cabrera. Seen in: pawn shops after…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

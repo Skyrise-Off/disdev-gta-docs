@@ -4,6 +4,7 @@ parent: "GTA V story mode"
 grand_parent: "Heists"
 nav_order: 3
 nav_exclude: true
+description: "On orders from FIB agent Steve Haines, the three protagonists hit an IAA armored truck carrying drug money. A garbage truck blocks the street, a tow truck…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/story-mode.html"

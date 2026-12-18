@@ -4,6 +4,7 @@ parent: "Logiciels"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/software/down-and-out.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/brands/software.html"
@@ -36,3 +37,5 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Down &amp; Out](https://gta.fandom.com/wiki/Down_&_Out)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

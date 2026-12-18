@@ -4,6 +4,7 @@ parent: "Tobak"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/tobacco/chumash-chew.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/brands/tobacco.html"
@@ -18,7 +19,7 @@ nav_url: "/da/gta-v/brands/tobacco.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ChumashChew-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Tobacco Brand</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Tobacco brand</span></dd></div>
 <div><dt>Spil</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">—</span></dd></div>
@@ -36,3 +37,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Chumash Chew](https://gta.fandom.com/wiki/Chumash_Chew)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

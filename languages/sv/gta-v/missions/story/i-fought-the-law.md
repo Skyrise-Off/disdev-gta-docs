@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 38
 nav_exclude: true
 permalink: "/sv/gta-v/missions/story/i-fought-the-law.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/story-mode.html"
@@ -47,3 +48,5 @@ nav_url: "/sv/gta-v/missions/story-mode.html"
 - Cheetah and Entity XF available on Legendary Motorsport website
 
 <small>Källor: GTA Wiki ([I Fought the Law...](https://gta.fandom.com/wiki/I_Fought_the_Law...)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

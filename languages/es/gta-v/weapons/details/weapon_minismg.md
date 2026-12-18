@@ -5,6 +5,7 @@ grand_parent: "Armas"
 nav_exclude: true
 search_exclude: true
 permalink: "/es/gta-v/weapons/details/weapon_minismg.html"
+description: "Componentes y tintes según la documentación de FiveM."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/weapons/submachine-guns.html"

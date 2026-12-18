@@ -3,6 +3,7 @@ title: "HVY"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "American maker of heavy trucks, construction machinery and military vehicles."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

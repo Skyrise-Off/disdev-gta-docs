@@ -101,6 +101,7 @@ cards:
     text: "WEAPON_SMOKEGRENADE"
     icon: "bomb"
 permalink: "/fr/gta-v/weapons/manufacturers/hawk-and-little.html"
+description: "Fabricant d'armes : pistolets, mitraillettes, fusils bullpup, grenades et lanceurs."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/weapons/manufacturers/"

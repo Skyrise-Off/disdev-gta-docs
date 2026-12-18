@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 15
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng anlitar spelaren och Lester för att råna valvet på The Diamond Casino & Resort, med planeringen från en spelhall som fungerar som täckmantel.…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng anlitar spelaren och Lester för att råna valvet på The Diamond Casino & Resort, med planeringen från en spelhall som fungerar som täckmantel. Efter att ha rekat kasinot och valvet väljer ledaren ett av tre tillvägagångssätt, slutför förberedelser i Freemode och hyr in en NPC-skytt, förare och hackare som alla tar en andel.
 

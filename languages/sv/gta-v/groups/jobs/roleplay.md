@@ -36,6 +36,7 @@ cards:
     fit: "contain"
     badge: "5"
 permalink: "/sv/gta-v/groups/jobs/roleplay.html"
+description: "De här jobben är roleplay-idéer, inte något spelet visar: bara namn och grader kommer från frameworkens öppna kod."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"
@@ -46,8 +47,6 @@ nav_url: "/sv/gta-vi/groups/jobs.html"
 # Roleplay-yrken
 
 De här jobben är roleplay-idéer, inte något spelet visar: bara namn och grader kommer från frameworkens öppna kod.
-
-<small>Tekniska beskrivningar är på engelska.</small>
 
 {% include cards.html items=page.cards %}
 

@@ -6,6 +6,7 @@ nav_order: 3
 has_toc: false
 permalink: "/ro/gta-v/missions/strangers-and-freaks.html"
 icon: "flag"
+description: "Misiuni de la străinii și ciudații întâlniți pe hartă, pe personaje. Scripturile fiecărui personaj sunt listate sub numele lui: nu au identificator de…"
 lang: "ro"
 generated: true
 ---
@@ -209,3 +210,5 @@ Scripturi: `tonya1`, `tonya2`, `tonya3`, `tonya4`, `tonya5`, `launcher_tonya`
 </div>
 
 Surse: [GTA Wiki, Strangers and Freaks](https://gta.fandom.com/wiki/Strangers_and_Freaks), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Consultat la 2026-12-13.
+
+<small>Descrierile tehnice sunt în engleză.</small>

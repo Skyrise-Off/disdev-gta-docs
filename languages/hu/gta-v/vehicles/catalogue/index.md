@@ -146,6 +146,7 @@ cards:
     icon: "steering-wheel"
 permalink: "/hu/gta-v/vehicles/catalogue/"
 icon: "layout-grid"
+description: "A játék összes járműve (921), osztályonként egy oldalon. Minden járműnél látható a kép, a megjelenített név, a modellnév, a hash, a DLC és a márka."
 lang: "hu"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "GTA V story mode"
 grand_parent: "Heists"
 nav_order: 4
 nav_exclude: true
+description: "Michael, Trevor, a hired gunman and Franklin rob the small bank in Paleto Bay to fund a later raid for the FIB. Wearing heavy armor stolen from a military…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/story-mode.html"

@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 6
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-big-score.html"
+description: "Hikâyenin son soygunu Union Depository'nin altın rezervlerini hedef alır. Ekip ya zırhlı araçları kaçırıp altını kılık değiştirerek dışarı çıkarır ve…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047" alt="The Big Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
 
 Hikâyenin son soygunu Union Depository'nin altın rezervlerini hedef alır. Ekip ya zırhlı araçları kaçırıp altını kılık değiştirerek dışarı çıkarır ve ardından modifiyeli Gauntlet'lere geçer (Subtle) ya da kasaya delerek girip altını helikopterle hareket hâlindeki bir trene taşır (Obvious).
 

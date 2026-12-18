@@ -6,6 +6,7 @@ nav_order: 19
 nav_exclude: true
 icon: "train"
 permalink: "/fr/gta-vi/vehicles/catalogue/trains.html"
+description: "6 véhicules, dont 3 nouveaux dans GTA VI. Catalogue des véhicules · Classes de véhicules · Marques de véhicules"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/vehicles/catalogue/"

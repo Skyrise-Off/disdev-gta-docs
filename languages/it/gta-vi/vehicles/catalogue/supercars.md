@@ -6,6 +6,7 @@ nav_order: 7
 nav_exclude: true
 icon: "car"
 permalink: "/it/gta-vi/vehicles/catalogue/supercars.html"
+description: "9 veicoli, di cui 1 nuovi in GTA VI. Catalogo dei veicoli · Classi di veicoli · Marchi di veicoli"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/vehicles/catalogue/"

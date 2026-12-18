@@ -31,6 +31,7 @@ cards:
     text: "Her framework için yazılmış aynı görev"
 permalink: "/tr/fivem/frameworks/"
 icon: "layout-grid"
+description: "Framework, sunucuya karakteri, mesleği, parası ve eşyaları olan oyuncular sağlar. Sunucu başına bir tane seçilir: script’ler onun API’sini çağırır."
 lang: "tr"
 generated: true
 ---

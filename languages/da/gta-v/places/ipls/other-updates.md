@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Steder"
 nav_exclude: true
 permalink: "/da/gta-v/places/ipls/other-updates.html"
+description: "13 IPL, alfabetisk. DLC-pakke(r): mpbiker, mpheist3, mplowrider, mp2023_01_g9ec, mp2023_01, mpsum2, mpsum."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/places/ipls/"

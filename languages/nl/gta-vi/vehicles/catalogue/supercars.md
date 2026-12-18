@@ -6,6 +6,7 @@ nav_order: 7
 nav_exclude: true
 icon: "car"
 permalink: "/nl/gta-vi/vehicles/catalogue/supercars.html"
+description: "9 voertuigen, waarvan 1 nieuw in GTA VI. Voertuigcatalogus · Voertuigklassen · Voertuigmerken"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/vehicles/catalogue/"

@@ -6,6 +6,7 @@ nav_order: 19
 nav_exclude: true
 icon: "train"
 permalink: "/cs/gta-vi/vehicles/catalogue/trains.html"
+description: "Vozidla: 6, z toho nová v GTA VI: 3. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/fr/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Fabricant d'armes : fusils d'assaut, fusils à pompe, mitrailleuses, lance-roquettes."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/weapons/manufacturers/"

@@ -57,6 +57,7 @@ cards:
     icon: "book"
 permalink: "/tr/gta-vi/"
 icon: "beach"
+description: "GTA VI hakkında herkese açık bilgiler: çıkış, mekânlar, karakterler, araçlar ve oynanış. Her bilginin kaynağı var."
 lang: "tr"
 generated: true
 ---

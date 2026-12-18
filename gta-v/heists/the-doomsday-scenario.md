@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 14
 nav_exclude: true
+description: "Act III and finale of The Doomsday Heist. The crew drives an armored vehicle into a secret base under Mount Chiliad, hacks consoles to stop a missile…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

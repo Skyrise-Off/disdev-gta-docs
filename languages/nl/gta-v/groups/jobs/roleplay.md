@@ -36,6 +36,7 @@ cards:
     fit: "contain"
     badge: "5"
 permalink: "/nl/gta-v/groups/jobs/roleplay.html"
+description: "Deze banen zijn roleplay-ideeën en geen weergave van het spel: alleen de namen en rangen komen uit de openbare code van de frameworks."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"
@@ -46,8 +47,6 @@ nav_url: "/nl/gta-vi/groups/jobs.html"
 # Roleplay-banen
 
 Deze banen zijn roleplay-ideeën en geen weergave van het spel: alleen de namen en rangen komen uit de openbare code van de frameworks.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
 
 {% include cards.html items=page.cards %}
 

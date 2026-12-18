@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 4
 permalink: "/hu/fivem/libraries.html"
 icon: "puzzle"
+description: "Kód, amelyet más erőforrások hívnak: exportok, @resource fájlok és segédfüggvények. Egy könyvtár önmagában semmit sem csinál; a szkriptjeid függenek tőle.…"
 lang: "hu"
 generated: true
 ---

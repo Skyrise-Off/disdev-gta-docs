@@ -4,6 +4,7 @@ parent: "Marcas de veículos"
 grand_parent: "Veículos e marcas"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/vehicles/brands/declasse.html"
+description: "11 veículos desta marca na lista da wiki."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/vehicles/brands/"

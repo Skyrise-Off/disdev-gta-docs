@@ -4,6 +4,7 @@ parent: "Základy FiveM"
 grand_parent: "FiveM"
 nav_order: 6
 permalink: "/cs/fivem/basics/server-cfg.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 ---

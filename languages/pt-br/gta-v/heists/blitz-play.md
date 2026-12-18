@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 3
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/blitz-play.html"
+description: "A mando do agente do FIB Steve Haines, os três protagonistas atacam um carro-forte da IAA que transporta dinheiro do tráfico. Um caminhão de lixo bloqueia a…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
 
 A mando do agente do FIB Steve Haines, os três protagonistas atacam um carro-forte da IAA que transporta dinheiro do tráfico. Um caminhão de lixo bloqueia a rua, um guincho bate no carro-forte, as portas são explodidas e a equipe enfrenta a polícia e as unidades do NOOSE antes de incendiar o caminhão de lixo para encobrir a fuga.
 

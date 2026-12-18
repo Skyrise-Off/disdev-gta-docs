@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 9
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-humane-labs-raid.html"
+description: "Gdy impuls elektromagnetyczny odcina zasilanie obiektu, dwuosobowy zespół naziemny skacze ze spadochronami na Humane Labs, zabiera dane badawcze i ucieka…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Gdy impuls elektromagnetyczny odcina zasilanie obiektu, dwuosobowy zespół naziemny skacze ze spadochronami na Humane Labs, zabiera dane badawcze i ucieka zalanym tunelem chłodzącym. Pozostali dwaj gracze lecą nad nimi śmigłowcem bojowym Valkyrie, powstrzymując Merryweather, a potem zabierają zespół naziemny z plaży.
 

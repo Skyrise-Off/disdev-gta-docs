@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 8
 nav_exclude: true
 permalink: "/tr/gta-v/characters/unique.html"
+description: "96 model, alfabetik sırayla. *Tür* oyun verilerindeki ped türüdür; *Ad* varsa oyunda görünen addır."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/characters/"

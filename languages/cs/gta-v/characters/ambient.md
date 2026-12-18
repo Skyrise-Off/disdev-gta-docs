@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 2
 nav_exclude: true
 permalink: "/cs/gta-v/characters/ambient.html"
+description: "Modelů: 223, abecedně. *Typ* je typ peda z dat hry; *Název* je jméno ve hře, pokud existuje."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/characters/"

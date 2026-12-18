@@ -3,6 +3,7 @@ title: "Watson Bay Police Department (WBPD)"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Poorly funded police of Watson Bay (founded 1886) sharing a building with city hall. Livery: white with black and blue."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

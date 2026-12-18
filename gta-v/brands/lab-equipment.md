@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 13
 has_toc: false
 icon: "tag"
+description: "5 brands, in alphabetical order. Each brand has its own page."
 lang: "en"
 generated: true
 ---

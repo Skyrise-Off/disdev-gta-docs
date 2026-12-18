@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 37
 nav_exclude: true
 permalink: "/tr/gta-v/missions/story/blitz-play.html"
+description: "Bu görev bir soygundur: Blitz Play."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Bu görev bir soygundur: [Blitz Play](../../heists/blitz-play.md).
 
 
 <small>Kaynaklar: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 48
 nav_exclude: true
 permalink: "/fr/gta-v/missions/story/derailed.html"
+description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/story-mode.html"
@@ -40,3 +41,5 @@ nav_url: "/fr/gta-v/missions/story-mode.html"
 
 
 <small>Sources: GTA Wiki ([Derailed](https://gta.fandom.com/wiki/Derailed)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

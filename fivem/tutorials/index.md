@@ -66,6 +66,7 @@ cards:
     number: "12"
     text: "RCON, Script Hook, ACE permissions, secrets, leaked scripts"
 icon: "rocket"
+description: "Step-by-step guides for server owners and developers. Each page has a short introduction, numbered steps, commands you can copy, tips and warnings, a…"
 lang: "en"
 generated: true
 ---

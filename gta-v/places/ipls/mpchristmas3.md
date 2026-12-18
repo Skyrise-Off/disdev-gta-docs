@@ -3,6 +3,7 @@ title: "IPLs: Los Santos Drug Wars"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "10 IPL(s), in alphabetical order. DLC pack(s): mpchristmas3."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

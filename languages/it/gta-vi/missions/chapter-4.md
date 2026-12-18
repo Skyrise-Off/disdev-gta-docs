@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 4
 has_toc: false
 permalink: "/it/gta-vi/missions/chapter-4.html"
+description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Capitolo 4: Vice City, Baby
 
 Vice City.
-
-<small>Le descrizioni tecniche sono in inglese.</small>
 
 <section class="dd-mission"><p><strong>1. Ocean Beach</strong></p><dl class="dd-facts"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Valentina</span></dd></div><div><dt>Luogo</dt><dd><span class="vval">Y Hotel, suite 701</span></dd></div><div><dt>Affidabilità</dt><dd><span class="vval">Confermato da più fonti</span></dd></div></dl><details class="dd-spoiler"><summary>Riassunto (spoiler)</summary>Settle into the hotel suite and meet Valentina.</details></section>
 
@@ -74,3 +73,5 @@ Vice City.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Consultato il 2026-12-17.
+
+<small>Le descrizioni tecniche sono in inglese.</small>

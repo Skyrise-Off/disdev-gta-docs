@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Lieux"
 nav_exclude: true
 permalink: "/fr/gta-v/places/ipls/named.html"
+description: "279 IPL dont le lieu et le rôle sont nommés dans les données, par genre."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/places/ipls/"

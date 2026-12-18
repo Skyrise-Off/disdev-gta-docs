@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/tr/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "GTA Wiki listesinin 73 satırı, kendi sırasıyla, hikâyenin bölümlerine göre. Her kart görev sayfasını açar; betik adının kopyalama düğmesi vardır."
 lang: "tr"
 generated: true
 ---
@@ -122,3 +123,5 @@ GTA Wiki listesinin 73 satırı, kendi sırasıyla, hikâyenin bölümlerine gö
 Wiki 69 hikâye görevi sayar; listesi soygunları ve üç final görevini de ayrı satırlarda verir. Görev adları oyundaki gibi İngilizce kalır.
 
 Kaynaklar: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Erişim tarihi: 2026-12-13.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

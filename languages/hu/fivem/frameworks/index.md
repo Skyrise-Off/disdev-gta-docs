@@ -31,6 +31,7 @@ cards:
     text: "Ugyanaz a feladat minden keretrendszerre megírva"
 permalink: "/hu/fivem/frameworks/"
 icon: "layout-grid"
+description: "A keretrendszer karakterrel, munkával, pénzzel és tárgyakkal rendelkező játékosokat ad a szervernek. Szerverenként egyet választanak: a szkriptek az API-ját…"
 lang: "hu"
 generated: true
 ---

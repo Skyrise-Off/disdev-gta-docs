@@ -3,6 +3,7 @@ title: "NUI"
 parent: "FiveM basics"
 grand_parent: "FiveM"
 nav_order: 5
+description: "NUI is the HTML/JS interface of a resource, shown as a full-screen page over the game."
 lang: "en"
 generated: true
 ---

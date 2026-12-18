@@ -4,6 +4,7 @@ parent: "Ev ürünleri"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/household/sudz.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/household.html"
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Sudz](https://gta.fandom.com/wiki/Sudz)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

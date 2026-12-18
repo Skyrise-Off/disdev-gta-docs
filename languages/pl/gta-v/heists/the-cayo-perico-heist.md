@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 16
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-cayo-perico-heist.html"
+description: "Planowany z okrętu podwodnego Kosatka napad wysyła gracza na prywatną wyspę barona narkotykowego Juana Stricklera (El Rubio), by ukraść główny cel z jego…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Planowany z okrętu podwodnego Kosatka napad wysyła gracza na prywatną wyspę barona narkotykowego Juana Stricklera (El Rubio), by ukraść główny cel z jego posiadłości oraz dowolny łup dodatkowy. W przeciwieństwie do wcześniejszych napadów można go przejść całkowicie solo, a na wyspę można wejść i ją opuścić kilkoma trasami wybieranymi swobodnie w finale.
 

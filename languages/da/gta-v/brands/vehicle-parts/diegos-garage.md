@@ -4,6 +4,7 @@ parent: "Køretøjsdele"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/vehicle-parts/diegos-garage.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/brands/vehicle-parts.html"
@@ -36,3 +37,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Diego's Garage](https://gta.fandom.com/wiki/Diego's_Garage)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

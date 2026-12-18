@@ -4,6 +4,7 @@ parent: "Ekipman"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/equipment/pharte-air.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/equipment.html"
@@ -23,7 +24,7 @@ nav_url: "/tr/gta-v/brands/equipment.html"
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>PharteAir-GTAV-LogoSign.png</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

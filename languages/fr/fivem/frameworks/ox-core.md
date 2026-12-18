@@ -4,6 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/fr/fivem/frameworks/ox-core.html"
+description: "Un framework d'Overextended (ox_lib, ox_inventory), écrit en TypeScript et pensé pour OneSync, les state bags et les entités côté serveur. Métiers et gangs…"
 lang: "fr"
 generated: true
 ---
@@ -70,5 +71,7 @@ ensure ox_inventory
 
 - State bags : `groups`, `group.<name>`, `status.<name>`, `license.<name>`.
 - Les ressources JavaScript et TypeScript utilisent le paquet npm `@overextended/ox_core`.
+
+<small>Les descriptions techniques sont en anglais.</small>
 
 <small>Versions : dernière publication ou version du manifeste vue le 2026-12-13. Sources: <a href="https://coxdocs.dev/ox_core" rel="noopener">Documentation</a>, <a href="https://github.com/overextended/ox_core" rel="noopener">GitHub</a>.</small>

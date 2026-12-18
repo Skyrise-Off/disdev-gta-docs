@@ -4,6 +4,7 @@ parent: "GTA VI"
 nav_order: 9
 permalink: "/tr/gta-vi/gameplay.html"
 icon: "device-gamepad-2"
+description: "Gameplay systems reported for GTA VI. Everything on this page comes from the community GTA Wiki and its vehicles article, or from the fan database GTABase…"
 lang: "tr"
 generated: true
 ---

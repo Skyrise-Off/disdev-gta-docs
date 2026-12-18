@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 22
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-kortz-center-heist.html"
+description: "Mr. Faber najme hráče, aby ukradl cenný obraz z trezoru uměleckého muzea Kortz Center; loupež se plánuje z Art Studia v sídle. Stejně jako Cayo Perico ji…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 Mr. Faber najme hráče, aby ukradl cenný obraz z trezoru uměleckého muzea Kortz Center; loupež se plánuje z Art Studia v sídle. Stejně jako Cayo Perico ji lze zvládnout sólo, se vstupem služebními dveřmi, světlíkem, nakládací rampou nebo kanalizací, a odměna klesá, pokud zůstanou záznamy z kamer nebo strážní svědci; vůdce si může obraz místo prodeje nechat jako dekoraci.
 

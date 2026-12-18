@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/it/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Produttore di armi: fucili d'assalto, fucili a pompa, mitragliatrici, lanciarazzi."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/weapons/manufacturers/"

@@ -6,6 +6,7 @@ nav_order: 12
 nav_exclude: true
 icon: "plane"
 permalink: "/cs/gta-vi/vehicles/catalogue/aircraft.html"
+description: "Vozidla: 17, z toho nová v GTA VI: 5. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

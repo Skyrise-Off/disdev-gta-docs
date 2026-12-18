@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/hu/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "A GTA Wiki listájának 73 sora, annak sorrendjében, a történet részei szerint. Minden kártya megnyitja a küldetés oldalát; a szkript nevéhez másolás gomb…"
 lang: "hu"
 generated: true
 ---
@@ -122,3 +123,5 @@ A GTA Wiki listájának 73 sora, annak sorrendjében, a történet részei szeri
 A wiki 69 történetküldetést számol; a listája a rablásokat és a három befejező küldetést is külön sorban adja. A küldetések neve angol marad, mint a játékban.
 
 Források: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Megtekintve: 2026-12-13.
+
+<small>A műszaki leírások angol nyelvűek.</small>

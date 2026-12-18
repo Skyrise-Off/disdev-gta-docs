@@ -3,6 +3,7 @@ title: "Zirconium"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "American maker: motorhomes (Journey line) and a station wagon."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

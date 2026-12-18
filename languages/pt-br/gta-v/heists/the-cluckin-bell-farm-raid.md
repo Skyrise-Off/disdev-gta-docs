@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 19
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-cluckin-bell-farm-raid.html"
+description: "Uma série de missões no estilo de golpe, sem exigência de nível ou de propriedade, passada pelo policial do LSPD Vincent Effenburger. Depois de cinco…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432" alt="The Cluckin' Bell Farm Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 Uma série de missões no estilo de golpe, sem exigência de nível ou de propriedade, passada pelo policial do LSPD Vincent Effenburger. Depois de cinco missões de preparação, o jogador invade uma operação de cocaína de um cartel escondida na fábrica Cluckin' Bell em Paleto Bay, entrando por um trem de carga, com a abordagem decidida na última preparação.
 

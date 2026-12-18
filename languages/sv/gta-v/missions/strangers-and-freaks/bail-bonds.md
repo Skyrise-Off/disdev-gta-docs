@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 126
 nav_exclude: true
 permalink: "/sv/gta-v/missions/strangers-and-freaks/bail-bonds.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wikin listar inga guldmedaljmål.
 
 
 <small>Källor: GTA Wiki ([Bail Bond](https://gta.fandom.com/wiki/Bail_Bond)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Platser"
 nav_exclude: true
 permalink: "/sv/gta-v/places/ipls/named.html"
+description: "279 IPL vars plats och syfte namnges i datan, efter typ."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/places/ipls/"

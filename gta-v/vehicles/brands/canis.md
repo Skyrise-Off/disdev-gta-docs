@@ -3,6 +3,7 @@ title: "Canis"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "American maker of 4x4s and off-road vehicles."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

@@ -5,6 +5,7 @@ grand_parent: "Misiones"
 nav_order: 138
 nav_exclude: true
 permalink: "/es/gta-v/missions/strangers-and-freaks/vinewood-souvenirs-the-last-act.html"
+description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Fuentes: GTA Wiki ([Vinewood Souvenirs - The Last Act](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_The_Last_Act)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

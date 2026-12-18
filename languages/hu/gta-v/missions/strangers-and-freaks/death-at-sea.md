@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 86
 nav_exclude: true
 permalink: "/hu/gta-v/missions/strangers-and-freaks/death-at-sea.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ A wiki nem sorol fel aranyérem-célt.
 
 
 <small>Források: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

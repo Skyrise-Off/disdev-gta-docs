@@ -4,6 +4,7 @@ parent: "GTA VI"
 nav_order: 10
 permalink: "/de/gta-vi/sources.html"
 icon: "book"
+description: "Every fact of the GTA VI section comes from one of these sources, all consulted on 14 December 2026 (brands: 12 December 2026; Groups, services and jobs: 16…"
 lang: "de"
 generated: true
 ---

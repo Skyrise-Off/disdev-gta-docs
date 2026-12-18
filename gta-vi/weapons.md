@@ -53,6 +53,7 @@ cards:
     url: "/gta-vi/weapons/explosives.html"
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "4"
+description: "The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our…"
 lang: "en"
 generated: true
 ---

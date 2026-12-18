@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/hu/gta-v/groups/gangs.html"
 icon: "users"
+description: "A GTA V és a GTA Online bandái és bűnszervezetei. Minden lap megadja a csoport ped-modelljeit, járműveit és területeit, ellenségeit és szövetségeseit,…"
 lang: "hu"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Bandák
 
 A GTA V és a GTA Online bandái és bűnszervezetei. Minden lap megadja a csoport ped-modelljeit, járműveit és területeit, ellenségeit és szövetségeseit, valamint azt a kapcsolati csoportot, amelyet a játék a pedjeinek ad.
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 {% include cards.html items=page.cards %}

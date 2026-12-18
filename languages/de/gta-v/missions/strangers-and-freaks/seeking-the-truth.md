@@ -5,6 +5,7 @@ grand_parent: "Missionen"
 nav_order: 110
 nav_exclude: true
 permalink: "/de/gta-v/missions/strangers-and-freaks/seeking-the-truth.html"
+description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Das Wiki nennt kein Goldmedaillen-Ziel.
 
 
 <small>Quellen: GTA Wiki ([Seeking the Truth](https://gta.fandom.com/wiki/Seeking_the_Truth)). Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

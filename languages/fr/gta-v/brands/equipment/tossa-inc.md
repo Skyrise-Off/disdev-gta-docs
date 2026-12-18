@@ -4,6 +4,7 @@ parent: "Équipement"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/equipment/tossa-inc.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/brands/equipment.html"
@@ -36,3 +37,5 @@ Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, ell
 
 
 <small>Sources: GTA Wiki ([Tossa Inc.](https://gta.fandom.com/wiki/Tossa_Inc.)). Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

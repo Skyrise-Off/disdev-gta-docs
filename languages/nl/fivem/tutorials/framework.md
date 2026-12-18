@@ -4,6 +4,7 @@ parent: "Handleidingen"
 grand_parent: "FiveM"
 nav_order: 4
 permalink: "/nl/fivem/tutorials/framework.html"
+description: "A framework gives your server characters, jobs, money and items. Pick one per server: ESX Legacy, QBCore or Qbox (compared in Framework comparison). The…"
 lang: "nl"
 generated: true
 ---

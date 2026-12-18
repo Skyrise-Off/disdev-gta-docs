@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/ro/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Producător austriac de arme: carabine, puști cu lunetă, puști cu alice, pistoale-mitralieră. Vedeți și marca de vehicule Vom Feuer."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/manufacturers/"

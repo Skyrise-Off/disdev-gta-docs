@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/da/gta-v/missions/"
 icon: "flag"
+description: "Alle missioner i GTA V: historiemissionerne (en side hver), sidemissionerne, Strangers and Freaks og kontaktmissionerne i GTA Online. En missionsside giver…"
 lang: "da"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Prensa"
 grand_parent: "Empresas"
 nav_exclude: true
 permalink: "/es/gta-v/companies/press/daily-globe.html"
+description: "Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí siguen siendo desconocidas."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/companies/press.html"
@@ -37,3 +38,5 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Daily Globe](https://gta.fandom.com/wiki/Daily_Globe)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

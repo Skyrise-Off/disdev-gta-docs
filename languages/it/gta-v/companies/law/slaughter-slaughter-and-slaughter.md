@@ -4,6 +4,7 @@ parent: "Studi legali"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/law/slaughter-slaughter-and-slaughter.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/law.html"
@@ -36,3 +37,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Slaughter, Slaughter &amp; Slaughter](https://gta.fandom.com/wiki/Slaughter,_Slaughter_&_Slaughter)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

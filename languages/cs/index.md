@@ -22,6 +22,7 @@ cards:
     text: "Vydání, místa, postavy, vozidla a hratelnost"
     icon: "beach"
 icon: "home"
+description: "Dokumentace pro vývojáře skriptů FiveM a módů GTA o hrách GTA, začínáme GTA V: herní data, kódová jména, hashe a souřadnice, každý údaj se zdrojem."
 lang: "cs"
 generated: true
 ---
@@ -34,7 +35,7 @@ Dokumentace pro vývojáře skriptů FiveM a módů GTA o hrách GTA, začínám
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Hvězdičky na GitHubu" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Poslední aktualizace" height="20"></a></p>
 
 **Bez příslušnosti.** Tento web není spojen se společnostmi Rockstar Games ani Take-Two Interactive a není jimi schválen ani podporován. Grand Theft Auto, GTA V, GTA Online a uvedené názvy patří svým vlastníkům.
 

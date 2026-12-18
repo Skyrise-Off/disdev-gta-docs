@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 15
 nav_exclude: true
+description: "Georgina Cheng hires the player and Lester to rob the vault of The Diamond Casino & Resort, planned from an arcade used as a front. After scoping the casino…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

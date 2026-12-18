@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 6
 permalink: "/hu/fivem/tools.html"
 icon: "tool"
+description: "Oldalak és programok modellnevek kereséséhez, a térkép szerkesztéséhez, a játékfájlok olvasásához és szerver futtatásához. A linkek magukhoz az eszközökhöz…"
 lang: "hu"
 generated: true
 ---

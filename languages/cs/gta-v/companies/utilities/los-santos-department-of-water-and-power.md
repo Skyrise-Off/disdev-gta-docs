@@ -4,6 +4,7 @@ parent: "Veřejné služby"
 grand_parent: "Firmy"
 nav_exclude: true
 permalink: "/cs/gta-v/companies/utilities/los-santos-department-of-water-and-power.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/companies/utilities.html"
@@ -23,7 +24,7 @@ nav_url: "/cs/gta-v/companies/utilities.html"
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Burzovní symbol</dt><dd><span class="vval"><code>BAWSAQ: WAP</code></span></dd></div>
-<div><dt>Stav</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Soubor loga</dt><dd><span class="vval"><code>LosSantosDepartmentofWater&amp;Power-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Los Santos Department of Water &amp; Power](https://gta.fandom.com/wiki/Los_Santos_Department_of_Water_&_Power)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

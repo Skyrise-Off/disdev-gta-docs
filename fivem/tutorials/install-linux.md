@@ -3,6 +3,7 @@ title: "Install a server on Linux"
 parent: "Tutorials"
 grand_parent: "FiveM"
 nav_order: 2
+description: "Run FXServer on a Debian or Ubuntu machine (VPS or dedicated server), keep it running in the background, and manage it with txAdmin."
 lang: "en"
 generated: true
 ---

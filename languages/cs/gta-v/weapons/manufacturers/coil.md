@@ -47,6 +47,7 @@ cards:
     text: "WEAPON_STUNGUN_MP"
     icon: "crosshair"
 permalink: "/cs/gta-v/weapons/manufacturers/coil.html"
+description: "Výrobce elektromobilů, který vyrábí také elektrické a těžké zbraně. Viz také značka vozidel Coil."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/weapons/manufacturers/"

@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 139
 nav_exclude: true
 permalink: "/fr/gta-v/missions/strangers-and-freaks/far-out.html"
+description: "Aucun objectif de médaille d’or listé par le wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/strangers-and-freaks.html"

@@ -9,6 +9,7 @@ const fs = require('fs'), path = require('path');
 const { esc, ROOT, vehicles, weapons, peds, ipls, CLASS_SLUG, byName } = require('../lib/data.js');
 const { copyBtn, row, vcard, vgrid, factsList, picture, cardName } = require('../lib/html.js');
 const { page, link } = require('../lib/writer.js');
+const { scope, keyOf, englishNote, readMd, inline } = require('../lib/tr.js');
 
 const code = (v, L) => `<code>${esc(v)}</code>${copyBtn(v, L)}`;
 // inline markdown inside HTML cards (kramdown does not parse it there): `code` and [text](page.md)
@@ -183,14 +184,32 @@ const SRC = {
   statebags: 'scripting-manual/networking/state-bags/', onesync: 'scripting-reference/onesync/', nui: 'scripting-manual/nui-development/',
   servercfg: 'server-manual/server-commands/', enforce: 'server-manual/server-commands/#sv_enforcegamebuild-build', builds: 'server-manual/server-commands/#sv_enforcegamebuild-build', escrow: 'server-manual/asset-escrow/',
 };
+// Every { en, fr } text of P, data/fivem.js and data/fivem-gamebuild.js gets a stable key (its path, list items by slug or name)
+// so that the other languages read it from i18n/data/<lang>/fivem.json (see lib/tr.js).
+(function keyTexts(o, at) {
+  if (!o || typeof o !== 'object') return;
+  if (!Array.isArray(o) && (typeof o.en === 'string' || Array.isArray(o.en))) { Object.defineProperty(o, '__key', { value: at }); return; }
+  if (Array.isArray(o)) o.forEach((x, i) => keyTexts(x, `${at}.${x && (x.slug || x.name) ? keyOf(x.slug || x.name) : Array.isArray(x) && typeof x[0] === 'string' ? keyOf(x[0]) : i + 1}`));
+  else for (const [k, v] of Object.entries(o)) keyTexts(v, at ? `${at}.${keyOf(k)}` : keyOf(k));
+})({ basics: P, data: F, gamebuild: GB }, '');
 const BASICS = ['structure', 'manifest', 'statebags', 'onesync', 'nui', 'servercfg', 'builds', 'enforce', 'escrow'];
 const BASIC_FILE = { structure: 'resource-structure', manifest: 'fxmanifest', statebags: 'state-bags', onesync: 'onesync', nui: 'nui', servercfg: 'server-cfg', builds: 'game-builds', enforce: 'sv-enforcegamebuild', escrow: 'asset-escrow' };
 
 module.exports = function buildFivem(lang, s) {
   const { t, L } = s;
   const X = FX[lang] || FX.en;
-  const tx = o => (o && typeof o === 'object' && !Array.isArray(o) ? (o[lang] || o.en) : o);
-  const enNote = lang === 'en' || lang === 'fr' ? '' : `\n\n<small>${X.englishNote}</small>`;
+  // tx({ en, fr }): the text in the page's language. French is written next to the English in the code; the other languages
+  // come from i18n/data/<lang>/fivem.json. enNote() closes a page: English note while one of its texts fell back to English.
+  let D = scope(lang);
+  const tx = o => {
+    if (!o || typeof o !== 'object' || Array.isArray(o)) return o;
+    const key = o.__key ? `fivem.${o.__key}` : null;
+    if (lang !== 'en' && o[lang]) { if (key) inline(lang, key, o[lang]); return o[lang]; }
+    if (!key) return o.en;
+    return Array.isArray(o.en) ? o.en.map((x, i) => D(`${key}.${i + 1}`, x)) : D(key, o.en);
+  };
+  const accounts = f => D(`fivem.data.frameworks.${keyOf(f.slug)}.accounts`, f.accounts, 'money accounts of the framework; keep the code in backticks');
+  const enNote = () => { const n = englishNote(lang, D.missing); D = scope(lang); return n; };
   const T = { ...X.titles };
   const cfxLine = p => `${X.lab.source}: [Cfx documentation](${F.CFX(p)}). ${t.words.consulted} ${F.DATE_FIVEM}.`;
   const TX = TUTX[lang] || TUTX.en;
@@ -262,7 +281,7 @@ ${tx(GB.errors)}
 
 ${TX.gb.perBuildIntro}
 
-${sections}${enNote}
+${sections}${enNote()}
 
 <small>${sourcesList(GB.sources)}</small>
 `);
@@ -282,12 +301,12 @@ ${TX.intro}
 {% include cards.html items=page.cards %}
 `);
     TUTORIALS.forEach((slug, i) => {
-      const body = l => { const f = path.join(__dirname, '..', 'data', 'tutorials', `${slug}.${l}.md`); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n') : null; };
-      const text = body(lang === 'fr' ? 'fr' : 'en') || body('en');
+      const md = readMd(path.join(__dirname, '..', 'data', 'tutorials'), slug, lang);
+      const text = md.text.replace(/\r\n/g, '\n');
       page(lang, `fivem/tutorials/${slug}.md`, { title: TX.pages[slug][0], parent: TX.title, grand_parent: T.fivem, nav_order: i + 1 }, `
 # ${TX.pages[slug][0]}
 
-${callouts(text.trim())}${enNote}
+${callouts(text.trim())}${englishNote(lang, md.missing)}
 
 <small>${sourcesList(TUTORIAL_SOURCES[slug])}</small>
 `);
@@ -323,7 +342,7 @@ ${X.basicsIntro}
   const basic = (k, i, body) => page(lang, `fivem/basics/${BASIC_FILE[k]}.md`, { title: X.pages[k], parent: T.basics, grand_parent: T.fivem, nav_order: i + 1 }, `
 # ${X.pages[k]}
 
-${body.trim()}${enNote}
+${body.trim()}${enNote()}
 
 <small>${cfxLine(SRC[k])}</small>
 `);
@@ -397,7 +416,7 @@ ${X.frameworksIntro}
 
 | ${X.lab.name} | ${X.lab.what} | ${X.lab.licence} | ${X.lab.version} | ${X.lab.repo} |
 |---|---|---|---|---|
-${F.otherFrameworks.map(o => `| ${o.name} | ${tx(o.what)} | ${o.licence} | ${o.version} | ${ext(o.repo, 'GitHub')} · ${ext(o.docs, X.lab.docs)} |`).join('\n')}${enNote}
+${F.otherFrameworks.map(o => `| ${o.name} | ${tx(o.what)} | ${o.licence} | ${o.version} | ${ext(o.repo, 'GitHub')} · ${ext(o.docs, X.lab.docs)} |`).join('\n')}${enNote()}
 
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: [Cfx documentation](${F.CFX('server-manual/frameworks/')}), GitHub.</small>
 `);
@@ -428,8 +447,8 @@ ${f.ensure.join('\n')}
 | ${X.lab.task} | Code |
 |---|---|
 ${Object.entries(f.api).map(([k, v]) => `| ${X.api[k]} | ${code(v, L)} |`).join('\n')}
-| ${X.accounts} | ${f.accounts} |
-| ${X.lab.tables} | ${f.tables} |
+| ${X.accounts} | ${accounts(f)} |
+| ${X.lab.tables} | ${D(`fivem.data.frameworks.${keyOf(f.slug)}.tables`, f.tables, 'database tables of the framework; keep the code in backticks')} |
 
 ## ${X.lab.events}
 
@@ -439,7 +458,7 @@ ${f.events.map(([e, side, a]) => `| ${code(e, L)} | ${side} | ${a === null ? X.l
 
 ## ${X.lab.notes}
 
-${tx(f.notes).map(x => '- ' + x).join('\n')}${enNote}
+${tx(f.notes).map(x => '- ' + x).join('\n')}${enNote()}
 
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: ${ext(f.docs, X.lab.docs)}, ${ext(f.repo, 'GitHub')}.</small>
 `);
@@ -453,8 +472,8 @@ ${X.compareIntro}
 | ${X.lab.task} | ${F.frameworks.map(f => `[${f.name}](${f.slug}.md)`).join(' | ')} |
 |---|${F.frameworks.map(() => '---|').join('')}
 ${keys.map(k => `| ${X.api[k]} | ${F.frameworks.map(f => `<code>${esc(f.api[k])}</code>`).join(' | ')} |`).join('\n')}
-| ${X.accounts} | ${F.frameworks.map(f => f.accounts).join(' | ')} |
-| ${X.lab.licence} | ${F.frameworks.map(f => f.licence).join(' | ')} |
+| ${X.accounts} | ${F.frameworks.map(accounts).join(' | ')} |
+| ${X.lab.licence} | ${F.frameworks.map(f => f.licence).join(' | ')} |${enNote()}
 
 <small>${X.versionNote(F.DATE_FIVEM)}</small>
 `);
@@ -473,7 +492,7 @@ ${vgrid(items.filter(x => x.group === g).map(card), `${two ? ' vgrid-two' : ''}$
 
 ${X.librariesIntro}
 
-${grid(F.libraries, libCard, true)}${enNote}
+${grid(F.libraries, libCard, true)}${enNote()}
 
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: GitHub, coxdocs.dev.</small>
 `);
@@ -482,7 +501,7 @@ ${grid(F.libraries, libCard, true)}${enNote}
 
 ${X.resourcesIntro}
 
-${grid(F.resources, libCard, true)}${enNote}
+${grid(F.resources, libCard, true)}${enNote()}
 
 <small>${X.versionNote(F.DATE_FIVEM)} ${X.lab.source}: GitHub, coxdocs.dev.</small>
 `);
@@ -492,7 +511,7 @@ ${grid(F.resources, libCard, true)}${enNote}
 
 ${X.toolsIntro}
 
-${grid(F.tools, toolCard)}${enNote}
+${grid(F.tools, toolCard)}${enNote()}
 
 <small>${t.words.consulted} ${F.DATE_FIVEM}.</small>
 `);

@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/it/gta-v/groups/gangs.html"
 icon: "users"
+description: "Le gang e le organizzazioni criminali di GTA V e GTA Online. Ogni scheda riporta i modelli di ped, i veicoli e le zone del gruppo, i suoi nemici e alleati e…"
 lang: "it"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Gang
 
 Le gang e le organizzazioni criminali di GTA V e GTA Online. Ogni scheda riporta i modelli di ped, i veicoli e le zone del gruppo, i suoi nemici e alleati e il gruppo di relazioni che il gioco dà ai suoi ped.
-
-<small>Le descrizioni tecniche sono in inglese.</small>
 
 {% include cards.html items=page.cards %}

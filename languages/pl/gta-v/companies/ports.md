@@ -6,6 +6,7 @@ nav_order: 48
 has_toc: false
 permalink: "/pl/gta-v/companies/ports.html"
 icon: "building-store"
+description: "3 firm, alfabetycznie. Firmy z symbolem giełdowym lub znanym prawdziwym pierwowzorem mają własną stronę."
 lang: "pl"
 generated: true
 ---
@@ -23,3 +24,5 @@ generated: true
 </div>
 
 Źródło: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki i kategorie typu każdej strony, odczytane przez API MediaWiki. Sprawdzono 2026-12-13.
+
+<small>Opisy techniczne są po angielsku.</small>

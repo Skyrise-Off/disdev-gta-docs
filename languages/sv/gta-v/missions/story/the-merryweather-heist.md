@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 28
 nav_exclude: true
 permalink: "/sv/gta-v/missions/story/the-merryweather-heist.html"
+description: "Det här uppdraget är en kupp: The Merryweather Heist."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/story-mode.html"
@@ -48,3 +49,5 @@ Det här uppdraget är en kupp: [The Merryweather Heist](../../heists/the-merryw
 
 
 <small>Källor: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -4,6 +4,7 @@ parent: "Cultura"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/culture/full-moon-film-theater.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/culture.html"
@@ -36,3 +37,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Full Moon Film Theater](https://gta.fandom.com/wiki/Full_Moon_Film_Theater)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

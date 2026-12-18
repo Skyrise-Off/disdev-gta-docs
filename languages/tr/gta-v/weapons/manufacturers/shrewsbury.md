@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/tr/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Silah üreticisi: saldırı tüfekleri, pompalı tüfekler, makineli tüfekler, roketatarlar."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/weapons/manufacturers/"

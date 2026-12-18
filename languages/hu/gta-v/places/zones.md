@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 permalink: "/hu/gta-v/places/zones.html"
 icon: "world"
+description: "A térkép 97 zónája. A *Zóna* a GET_NAME_OF_ZONE native által visszaadott érték (a játékban nagybetűvel), a *Név* a játék angol neve. A *Közép* a zóna…"
 lang: "hu"
 generated: true
 ---

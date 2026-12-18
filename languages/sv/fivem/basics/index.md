@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/sv/fivem/basics/"
 icon: "list-details"
+description: "Vad en resurs består av och hur servern kör den. Varje sida är kort och länkar till den officiella dokumentationen."
 lang: "sv"
 generated: true
 ---

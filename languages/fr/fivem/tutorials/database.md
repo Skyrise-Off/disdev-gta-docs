@@ -4,6 +4,7 @@ parent: "Tutoriels"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/fr/fivem/tutorials/database.html"
+description: "La plupart des frameworks et des scripts enregistrent joueurs, argent et objets dans une base compatible MySQL, jointe par la ressource oxmysql. MariaDB est…"
 lang: "fr"
 generated: true
 ---

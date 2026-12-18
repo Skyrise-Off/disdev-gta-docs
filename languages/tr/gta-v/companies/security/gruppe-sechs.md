@@ -4,6 +4,7 @@ parent: "Güvenlik"
 grand_parent: "Şirketler"
 nav_exclude: true
 permalink: "/tr/gta-v/companies/security/gruppe-sechs.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/companies/security.html"
@@ -23,7 +24,7 @@ nav_url: "/tr/gta-v/companies/security.html"
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval"><code>LCN: GRU</code></span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>Gruppe Sechs Logo 2008.png</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Gruppe Sechs (HD Universe)](https://gta.fandom.com/wiki/Gruppe_Sechs_%28HD_Universe%29)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 permalink: "/hu/gta-v/vehicles/classes.html"
 icon: "list-details"
+description: "A GET_VEHICLE_CLASS native által visszaadott számok. Minden osztály a saját katalógusoldalára visz. A darabszámok a játék járműlistájából származnak."
 lang: "hu"
 generated: true
 ---

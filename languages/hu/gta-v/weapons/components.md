@@ -6,6 +6,7 @@ nav_order: 21
 search_exclude: true
 permalink: "/hu/gta-v/weapons/components.html"
 icon: "puzzle"
+description: "A játék fegyveralkatrészei típus szerint (455), az őket fogadó fegyverekkel."
 lang: "hu"
 generated: true
 ---

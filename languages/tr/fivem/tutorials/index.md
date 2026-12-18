@@ -67,6 +67,7 @@ cards:
     text: "RCON, Script Hook, ACE izinleri, gizli bilgiler, sızdırılmış script’ler"
 permalink: "/tr/fivem/tutorials/"
 icon: "rocket"
+description: "Sunucu sahipleri ve geliştiriciler için adım adım kılavuzlar. Her sayfada kısa bir giriş, numaralı adımlar, kopyalanabilir komutlar, ipuçları ve uyarılar,…"
 lang: "tr"
 generated: true
 ---

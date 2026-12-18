@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/cs/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Výrobce zbraní: útočné pušky, brokovnice, kulomety, raketomety."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/weapons/manufacturers/"

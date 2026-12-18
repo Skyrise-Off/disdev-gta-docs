@@ -77,6 +77,7 @@ cards:
     icon: "tool"
 permalink: "/cs/gta-v/weapons/"
 icon: "crosshair"
+description: "Všechny zbraně hry (113) podle kategorií a jejich výrobci."
 lang: "cs"
 generated: true
 ---

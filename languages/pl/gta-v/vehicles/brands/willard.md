@@ -4,6 +4,7 @@ parent: "Marki pojazdów"
 grand_parent: "Pojazdy"
 nav_exclude: true
 permalink: "/pl/gta-v/vehicles/brands/willard.html"
+description: "Amerykański producent luksusowych sedanów i coupé."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/vehicles/brands/"

@@ -47,6 +47,7 @@ cards:
     text: "WEAPON_STUNGUN_MP"
     icon: "crosshair"
 permalink: "/hu/gta-v/weapons/manufacturers/coil.html"
+description: "Elektromosautó-gyártó, amely elektromos és nehézfegyvereket is gyárt. Lásd még: Coil járműmárka."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/weapons/manufacturers/"

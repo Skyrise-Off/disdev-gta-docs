@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 22
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-kortz-center-heist.html"
+description: "Mr. Faber îl angajează pe jucător să fure un tablou valoros din seiful muzeului de artă Kortz Center, planificat din Art Studio-ul unei vile. La fel ca Cayo…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 Mr. Faber îl angajează pe jucător să fure un tablou valoros din seiful muzeului de artă Kortz Center, planificat din Art Studio-ul unei vile. La fel ca Cayo Perico, poate fi făcut solo, intrând pe ușa personalului, prin luminator, prin zona de încărcare sau prin canalizare, iar câștigul scade dacă rămân înregistrări ale camerelor sau gardieni martori; liderul poate păstra tabloul ca decor în loc să-l vândă.
 

@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/named.html"
+description: "279 IPL, amelynek helyét és célját az adatok megnevezik, fajta szerint."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

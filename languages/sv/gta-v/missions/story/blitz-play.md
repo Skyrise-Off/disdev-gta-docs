@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 37
 nav_exclude: true
 permalink: "/sv/gta-v/missions/story/blitz-play.html"
+description: "Det här uppdraget är en kupp: Blitz Play."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Det här uppdraget är en kupp: [Blitz Play](../../heists/blitz-play.md).
 
 
 <small>Källor: GTA Wiki ([Blitz Play](https://gta.fandom.com/wiki/Blitz_Play)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

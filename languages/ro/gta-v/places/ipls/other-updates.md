@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Locuri"
 nav_exclude: true
 permalink: "/ro/gta-v/places/ipls/other-updates.html"
+description: "13 IPL, în ordine alfabetică. Pachet(e) DLC: mpbiker, mpheist3, mplowrider, mp2023_01_g9ec, mp2023_01, mpsum2, mpsum."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/places/ipls/"

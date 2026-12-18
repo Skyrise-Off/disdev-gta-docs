@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 74
 nav_exclude: true
 permalink: "/fr/gta-v/missions/side/the-good-husband.html"
+description: "Aucun objectif de médaille d’or listé par le wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/side-missions.html"

@@ -4,6 +4,7 @@ parent: "Cafenele"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/cafes/cool-beans.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/cafes.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Cool Beans](https://gta.fandom.com/wiki/Cool_Beans)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

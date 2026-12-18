@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/sv/gta-v/groups/gangs.html"
 icon: "users"
+description: "Gängen och de kriminella organisationerna i GTA V och GTA Online. Varje blad ger gruppens ped-modeller, fordon och områden, dess fiender och allierade och…"
 lang: "sv"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Gäng
 
 Gängen och de kriminella organisationerna i GTA V och GTA Online. Varje blad ger gruppens ped-modeller, fordon och områden, dess fiender och allierade och den relationsgrupp som spelet ger dess peds.
-
-<small>Tekniska beskrivningar är på engelska.</small>
 
 {% include cards.html items=page.cards %}

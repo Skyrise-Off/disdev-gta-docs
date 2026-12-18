@@ -4,6 +4,7 @@ parent: "Alkohol"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/alcohol/the-mount-distilling-co.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([The Mount Distilling Co.](https://gta.fandom.com/wiki/The_Mount_Distilling_Co.)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

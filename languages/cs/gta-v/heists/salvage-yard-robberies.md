@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 18
 nav_exclude: true
 permalink: "/cs/gta-v/heists/salvage-yard-robberies.html"
+description: "Z plánovací stěny Salvage Yardu si hráč vybere jedno ze tří cílových aut, která se každý týden mění, splní průzkum, plánovací práce a úkoly loupeže a pak…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/de/SalvageYardRobberies-GTAOe-NewswirePromo.jpg/revision/latest?cb=20231212153102" alt="Salvage Yard Robberies" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
 
 Z plánovací stěny Salvage Yardu si hráč vybere jedno ze tří cílových aut, která se každý týden mění, splní průzkum, plánovací práce a úkoly loupeže a pak auto ukradne. Může ho prodat Yusufu Amirovi nebo rozebrat na šrot a některé cíle si později může nechat jako osobní vozidla.
 

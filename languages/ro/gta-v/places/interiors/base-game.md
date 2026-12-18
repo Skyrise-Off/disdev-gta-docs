@@ -4,6 +4,7 @@ parent: "Interioare"
 grand_parent: "Locuri"
 nav_exclude: true
 permalink: "/ro/gta-v/places/interiors/base-game.html"
+description: "Surse: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, actualizarea jocului v3717) și documentația FiveM despre zone."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/places/interiors.html"

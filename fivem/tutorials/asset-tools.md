@@ -3,6 +3,7 @@ title: "Asset tools"
 parent: "Tutorials"
 grand_parent: "FiveM"
 nav_order: 10
+description: "The programs the community uses to open, edit and create GTA V assets, and what each one is for. More links in Developer tools."
 lang: "en"
 generated: true
 ---

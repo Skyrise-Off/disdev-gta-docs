@@ -3,6 +3,7 @@ title: "Vom Feuer"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Austrian arms maker; appears as a vehicle brand only on a military trailer in the game data."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

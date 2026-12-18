@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 16
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-cayo-perico-heist.html"
+description: "Tato loupež, plánovaná z ponorky Kosatka, posílá hráče na soukromý ostrov drogového bosse Juana Stricklera (El Rubio), aby z jeho sídla ukradl hlavní cíl a…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Tato loupež, plánovaná z ponorky Kosatka, posílá hráče na soukromý ostrov drogového bosse Juana Stricklera (El Rubio), aby z jeho sídla ukradl hlavní cíl a k tomu případnou vedlejší kořist. Na rozdíl od dřívějších loupeží ji lze hrát celou sólo a na ostrov se dá dostat i z něj odejít několika cestami zvolenými volně během finále.
 

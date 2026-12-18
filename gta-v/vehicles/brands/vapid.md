@@ -3,6 +3,7 @@ title: "Vapid"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "American mass-market maker: cars, pickups, vans, trucks, service vehicles."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

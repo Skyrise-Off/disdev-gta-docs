@@ -4,6 +4,7 @@ parent: "Fordonsmärken"
 grand_parent: "Fordon"
 nav_exclude: true
 permalink: "/sv/gta-v/vehicles/brands/vysser.html"
+description: "Nederländsk tillverkare, en sportkupé (GTA Online)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/vehicles/brands/"

@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 59
 nav_exclude: true
 permalink: "/fr/gta-v/missions/story/the-bureau-raid.html"
+description: "Cette mission est un braquage : The Bureau Raid."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/story-mode.html"
@@ -49,3 +50,5 @@ Cette mission est un braquage : [The Bureau Raid](../../heists/the-bureau-raid.m
 
 
 <small>Sources: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

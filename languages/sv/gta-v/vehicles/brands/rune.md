@@ -4,6 +4,7 @@ parent: "Fordonsmärken"
 grand_parent: "Fordon"
 nav_exclude: true
 permalink: "/sv/gta-v/vehicles/brands/rune.html"
+description: "Rysk tillverkare: billiga bilar, specialfordon, en militär ubåt (GTA Online)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/vehicles/brands/"

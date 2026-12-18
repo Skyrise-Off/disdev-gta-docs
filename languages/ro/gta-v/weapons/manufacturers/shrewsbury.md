@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/ro/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Producător de arme: puști de asalt, puști cu alice, mitraliere, lansatoare de rachete."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/manufacturers/"

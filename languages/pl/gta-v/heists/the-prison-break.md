@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 8
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-prison-break.html"
+description: "Czterech graczy uwalnia naukowca Maxima Rashkovsky'ego z Bolingbroke. Dwóch wchodzi do środka jako strażnik i więzień w skradzionym autobusie więziennym,…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254" alt="The Prison Break" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Czterech graczy uwalnia naukowca Maxima Rashkovsky'ego z Bolingbroke. Dwóch wchodzi do środka jako strażnik i więzień w skradzionym autobusie więziennym, jeden niszczy prawdziwy autobus i zapewnia osłonę z helikoptera, a pilot wywozi wszystkich samolotem przemytniczym, unikając myśliwców.
 

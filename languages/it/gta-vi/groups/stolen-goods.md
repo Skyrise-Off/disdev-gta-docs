@@ -4,6 +4,7 @@ parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 permalink: "/it/gta-vi/groups/stolen-goods.html"
+description: "The Paradise Garage in Watson Bay, an item of the pre-order editions, has a weapon locker and a secure place to deposit stolen goods to be fenced."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

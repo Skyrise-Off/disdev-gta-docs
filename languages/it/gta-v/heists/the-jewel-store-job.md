@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 1
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-jewel-store-job.html"
+description: "Michael ha bisogno di soldi per saldare il debito con Martin Madrazo, così lui e Franklin rapinano la gioielleria Vangelico con l'aiuto di Lester e di tre…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/49/TheJewelStoreJob-GTAV-Montage.jpg/revision/latest?cb=20140405121255" alt="The Jewel Store Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
 
 Michael ha bisogno di soldi per saldare il debito con Martin Madrazo, così lui e Franklin rapinano la gioielleria Vangelico con l'aiuto di Lester e di tre specialisti ingaggiati. La squadra riempie il negozio di gas da una presa d'aria sul tetto (Smart) oppure fa irruzione apertamente (Loud), poi fugge in moto attraverso i canali di scolo fino a un camion in attesa.
 

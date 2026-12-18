@@ -3,6 +3,7 @@ title: "Stolen goods and fencing"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "The Paradise Garage in Watson Bay, an item of the pre-order editions, has a weapon locker and a secure place to deposit stolen goods to be fenced."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

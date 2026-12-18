@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 59
 nav_exclude: true
 permalink: "/ro/gta-v/missions/story/the-bureau-raid.html"
+description: "Această misiune este un jaf: The Bureau Raid."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
@@ -49,3 +50,5 @@ Această misiune este un jaf: [The Bureau Raid](../../heists/the-bureau-raid.md)
 
 
 <small>Surse: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

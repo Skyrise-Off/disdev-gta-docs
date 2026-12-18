@@ -4,6 +4,7 @@ parent: "Rescue services"
 grand_parent: "Factions"
 nav_order: 25
 nav_exclude: true
+description: "The coast guard, with patrol boats such as the Police Predator and a ped named Coastguard. The LSPD operates the Police Predator at two stars and more."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

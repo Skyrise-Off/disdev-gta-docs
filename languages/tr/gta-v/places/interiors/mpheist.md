@@ -4,6 +4,7 @@ parent: "İç mekânlar"
 grand_parent: "Yerler"
 nav_exclude: true
 permalink: "/tr/gta-v/places/interiors/mpheist.html"
+description: "Kaynaklar: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, oyun güncellemesi v3717) ve bölgeler hakkında FiveM belgeleri."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/places/interiors.html"

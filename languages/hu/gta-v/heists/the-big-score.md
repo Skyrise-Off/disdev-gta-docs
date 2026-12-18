@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 6
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-big-score.html"
+description: "A történet utolsó rablása a Union Depository aranytartalékát célozza. A csapat vagy páncélautókat térít el, és álcázva viszi ki az aranyat, mielőtt…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047" alt="The Big Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
 
 A történet utolsó rablása a Union Depository aranytartalékát célozza. A csapat vagy páncélautókat térít el, és álcázva viszi ki az aranyat, mielőtt tuningolt Gauntletekre vált (Subtle), vagy átfúrja magát a széfbe, és helikopterrel emeli ki az aranyat egy mozgó vonatra (Obvious).
 

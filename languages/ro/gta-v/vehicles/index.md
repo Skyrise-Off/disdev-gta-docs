@@ -26,6 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/ro/gta-v/vehicles/"
 icon: "car"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 ---

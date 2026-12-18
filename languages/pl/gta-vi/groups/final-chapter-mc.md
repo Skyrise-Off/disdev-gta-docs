@@ -4,6 +4,7 @@ parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/final-chapter-mc.html"
+description: "Outlaw motorcycle club of Ambrosia, founded 1982, with public charity events and private meth manufacturing, extortion and racketeering. Allied with the…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

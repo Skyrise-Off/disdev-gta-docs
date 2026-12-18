@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/sv/fivem/resources.html"
 icon: "package"
+description: "Färdiga resurser som en server installerar och kör: inventarie, targeting, dörrar, bränsle, karta, röst. Skript kan också anropa deras exports. Varje kort…"
 lang: "sv"
 generated: true
 ---

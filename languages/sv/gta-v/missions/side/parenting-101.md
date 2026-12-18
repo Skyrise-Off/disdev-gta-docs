@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 76
 nav_exclude: true
 permalink: "/sv/gta-v/missions/side/parenting-101.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ Wikin listar inga guldmedaljmål.
 
 
 <small>Källor: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

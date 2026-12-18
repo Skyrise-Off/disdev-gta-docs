@@ -6,6 +6,7 @@ nav_order: 21
 nav_exclude: true
 icon: "steering-wheel"
 permalink: "/hu/gta-vi/vehicles/catalogue/miscellaneous.html"
+description: "3 jármű, ebből 3 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

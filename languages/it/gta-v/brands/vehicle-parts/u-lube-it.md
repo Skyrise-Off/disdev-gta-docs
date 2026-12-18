@@ -4,6 +4,7 @@ parent: "Ricambi per veicoli"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/vehicle-parts/u-lube-it.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/vehicle-parts.html"
@@ -39,3 +40,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([U Lube It](https://gta.fandom.com/wiki/U_Lube_It)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

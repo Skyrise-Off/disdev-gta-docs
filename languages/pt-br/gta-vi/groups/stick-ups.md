@@ -4,6 +4,7 @@ parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
 permalink: "/pt-br/gta-vi/groups/stick-ups.html"
+description: "91 convenience, liquor and fast-food stores. Aim at the clerk or knock them out; police are called; high-security stores have armed guards. Available from…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

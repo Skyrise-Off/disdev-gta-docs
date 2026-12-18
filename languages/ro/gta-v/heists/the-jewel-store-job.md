@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 1
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-jewel-store-job.html"
+description: "Michael are nevoie de bani ca să-și plătească datoria față de Martin Madrazo, așa că el și Franklin jefuiesc bijuteria Vangelico cu ajutorul lui Lester și…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/49/TheJewelStoreJob-GTAV-Montage.jpg/revision/latest?cb=20140405121255" alt="The Jewel Store Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
 
 Michael are nevoie de bani ca să-și plătească datoria față de Martin Madrazo, așa că el și Franklin jefuiesc bijuteria Vangelico cu ajutorul lui Lester și al trei specialiști angajați. Echipa fie umple magazinul cu gaz printr-o ventilație de pe acoperiș (Smart), fie dă buzna deschis (Loud), apoi fuge pe motociclete prin canalele de scurgere până la un camion care așteaptă.
 

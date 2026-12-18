@@ -4,6 +4,7 @@ parent: "Animale de companie"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/pet/animal-ark.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/pet.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Animal Ark](https://gta.fandom.com/wiki/Animal_Ark)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

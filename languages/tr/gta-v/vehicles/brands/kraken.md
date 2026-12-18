@@ -4,6 +4,7 @@ parent: "Araç markaları"
 grand_parent: "Araçlar"
 nav_exclude: true
 permalink: "/tr/gta-v/vehicles/brands/kraken.html"
+description: "Kaynak: oyunun araç listesi (görünen adlar İngilizce), hash ve DLC FiveM belgelerinden. 1 kayıt."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/brands/"

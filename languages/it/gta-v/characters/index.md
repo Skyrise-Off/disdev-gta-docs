@@ -52,6 +52,7 @@ cards:
     badge: "11"
 permalink: "/it/gta-v/characters/"
 icon: "users"
+description: "I tre protagonisti di GTA V e tutti i modelli di ped del gioco."
 lang: "it"
 generated: true
 ---

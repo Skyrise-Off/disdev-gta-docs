@@ -5,6 +5,7 @@ grand_parent: "Missioni"
 nav_order: 115
 nav_exclude: true
 permalink: "/it/gta-v/missions/strangers-and-freaks/delivering-the-truth.html"
+description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/it/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Fonti: GTA Wiki ([Delivering the Truth](https://gta.fandom.com/wiki/Delivering_the_Truth)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 7
 nav_exclude: true
 permalink: "/hu/gta-v/characters/multiplayer.html"
+description: "41 modell, ábécérendben. A *Típus* a játék adatainak ped-típusa; a *Név* a játékban látható név, ha van."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/characters/"

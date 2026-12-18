@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 21
 nav_exclude: true
 permalink: "/hu/gta-v/heists/oscar-guzman-flies-again.html"
+description: "A McKenzie Field Hangar megvásárlása után a játékos segít Oscar Guzman fegyvercsempésznek ellopni egy Titan 250 D harci repülőgépet az Eberhard…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/58/OscarGuzmanFliesAgain-GTAO-Artwork.jpg/revision/latest?cb=20250228154903" alt="Oscar Guzman Flies Again" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 A McKenzie Field Hangar megvásárlása után a játékos segít Oscar Guzman fegyvercsempésznek ellopni egy Titan 250 D harci repülőgépet az Eberhard fegyvergyártótól. Az előkészületek során megszereznek egy Mogult, jelzavarókat, egy DH-7 Iron Mule-t és lőszert; az ellopott gépet ezután Eberhard-célpontok ellen vetik be, mielőtt Oscar eladja.
 

@@ -4,6 +4,7 @@ parent: "Alkohol"
 grand_parent: "Marken"
 nav_exclude: true
 permalink: "/de/gta-v/brands/alcohol/jakeys-lager.html"
+description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, daher bleiben sie hier unbekannt."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Jakey's Lager](https://gta.fandom.com/wiki/Jakey's_Lager)). Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

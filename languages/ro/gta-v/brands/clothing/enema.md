@@ -4,6 +4,7 @@ parent: "Mărci de haine"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/clothing/enema.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/clothing.html"
@@ -23,7 +24,7 @@ nav_url: "/ro/gta-v/brands/clothing.html"
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">1922</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Stare</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fișierul logoului</dt><dd><span class="vval"><code>Enema-GTAV-Logo-Texture.png</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Enema](https://gta.fandom.com/wiki/Enema)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

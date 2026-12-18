@@ -3,6 +3,7 @@ title: "Police in Vice City"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "A screenshot of Vice City shows a police officer handcuffing two women next to a police car, with a second officer pointing at the ground."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

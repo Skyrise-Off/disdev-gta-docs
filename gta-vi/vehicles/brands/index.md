@@ -271,6 +271,7 @@ cards:
     logo_w: 39
     badge: "1 vehicle"
 icon: "tag"
+description: "50 brands: those the GTA Wiki lists for GTA VI and those found in the names of its vehicles."
 lang: "en"
 generated: true
 ---

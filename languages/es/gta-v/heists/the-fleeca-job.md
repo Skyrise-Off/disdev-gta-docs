@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 7
 nav_exclude: true
 permalink: "/es/gta-v/heists/the-fleeca-job.html"
+description: "El golpe de introducción de GTA Online, para dos jugadores. El Driver trae el Kuruma blindado y vigila a los rehenes mientras el Driller hackea la cámara y…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/es/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagen: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 El golpe de introducción de GTA Online, para dos jugadores. El Driver trae el Kuruma blindado y vigila a los rehenes mientras el Driller hackea la cámara y perfora la caja de seguridad 167; después, la pareja despista a la policía y un Cargobob se los lleva.
 

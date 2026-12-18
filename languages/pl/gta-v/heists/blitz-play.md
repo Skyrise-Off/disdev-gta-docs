@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 3
 nav_exclude: true
 permalink: "/pl/gta-v/heists/blitz-play.html"
+description: "Na polecenie agenta FIB Steve'a Hainesa trzech bohaterów atakuje opancerzoną furgonetkę IAA z pieniędzmi z narkotyków. Śmieciarka blokuje ulicę, holownik…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
 
 Na polecenie agenta FIB Steve'a Hainesa trzech bohaterów atakuje opancerzoną furgonetkę IAA z pieniędzmi z narkotyków. Śmieciarka blokuje ulicę, holownik taranuje furgonetkę, jej drzwi zostają wysadzone, a ekipa odpiera policję i oddziały NOOSE, po czym podpala śmieciarkę, by zatrzeć ślady ucieczki.
 

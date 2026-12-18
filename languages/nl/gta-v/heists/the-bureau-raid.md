@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 5
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-bureau-raid.html"
+description: "Michael en Franklin breken in bij het FIB-gebouw om gegevens over Steve Haines van de servers te halen. Ze stichten brand en gaan verkleed als…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/TheBureauRaid-GTAV-Thumbnail.jpg/revision/latest?cb=20140715185250" alt="The Bureau Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
 
 Michael en Franklin breken in bij het FIB-gebouw om gegevens over Steve Haines van de servers te halen. Ze stichten brand en gaan verkleed als brandweerlieden naar binnen (Covert) of dalen vanuit een helikopter af op het dak (Roof), en vechten zich daarna een weg naar beneden en uit de brandende toren.
 

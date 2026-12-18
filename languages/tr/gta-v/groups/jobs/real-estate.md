@@ -5,6 +5,7 @@ grand_parent: "Roleplay meslekleri"
 nav_order: 24
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/real-estate.html"
+description: "Bu sayfa bir roleplay fikridir, oyunun gösterdiği bir şey değildir: yalnızca iş adları ve dereceler framework’lerin herkese açık kodundan gelir."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

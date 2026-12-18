@@ -4,6 +4,7 @@ parent: "Tutoriels"
 grand_parent: "FiveM"
 nav_order: 6
 permalink: "/fr/fivem/tutorials/vehicles.html"
+description: "Les véhicules personnalisés sont streamés par une ressource : les joueurs les téléchargent en se connectant. Il y en a deux sortes :"
 lang: "fr"
 generated: true
 ---

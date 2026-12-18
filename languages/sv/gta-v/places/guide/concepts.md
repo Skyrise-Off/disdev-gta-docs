@@ -4,6 +4,7 @@ parent: "Utvecklarguide"
 grand_parent: "Platser"
 nav_order: 1
 permalink: "/sv/gta-v/places/guide/concepts.html"
+description: "You will meet six words in every IPL or interior thread: IPL, interior, entity set, MLO, ytyp and archetype. Mixing them up is the first cause of \"it works…"
 lang: "sv"
 generated: true
 ---

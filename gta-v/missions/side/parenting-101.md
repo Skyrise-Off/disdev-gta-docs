@@ -4,6 +4,7 @@ parent: "Side missions"
 grand_parent: "Missions"
 nav_order: 76
 nav_exclude: true
+description: "No gold medal objective listed by the wiki."
 lang: "en"
 generated: true
 nav_url: "/gta-v/missions/side-missions.html"

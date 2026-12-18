@@ -3,6 +3,7 @@ title: "Install a server on Windows"
 parent: "Tutorials"
 grand_parent: "FiveM"
 nav_order: 1
+description: "Run a FiveM server (FXServer) on a Windows PC or a Windows server, with the txAdmin web panel that comes inside it. About 15 minutes."
 lang: "en"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Belső terek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/interiors/mpchristmas2017.html"
+description: "Források: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, v3717-es játékfrissítés) és a FiveM dokumentáció a zónákról."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/interiors.html"

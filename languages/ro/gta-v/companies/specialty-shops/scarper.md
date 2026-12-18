@@ -4,6 +4,7 @@ parent: "Magazine specializate"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/specialty-shops/scarper.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/specialty-shops.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Scarper](https://gta.fandom.com/wiki/Scarper)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

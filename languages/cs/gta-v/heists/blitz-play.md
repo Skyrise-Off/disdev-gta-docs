@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 3
 nav_exclude: true
 permalink: "/cs/gta-v/heists/blitz-play.html"
+description: "Na rozkaz agenta FIB Steva Hainese přepadnou tři protagonisté obrněný vůz IAA převážející peníze z drog. Popelářský vůz zablokuje ulici, odtahovka do…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/6a/BlitzPlay-Mission-GTAV.png/revision/latest?cb=20140314165045" alt="Blitz Play" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:BlitzPlay-Mission-GTAV.png) (Rockstar Games)</small>
 
 Na rozkaz agenta FIB Steva Hainese přepadnou tři protagonisté obrněný vůz IAA převážející peníze z drog. Popelářský vůz zablokuje ulici, odtahovka do dodávky narazí, její dveře jsou vyhozeny do vzduchu a tým odráží policii a jednotky NOOSE, než popelářský vůz zapálí, aby zakryl útěk.
 

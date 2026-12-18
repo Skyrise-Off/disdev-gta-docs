@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/cs/fivem/resources.html"
 icon: "package"
+description: "Zdroje připravené k použití, které server nainstaluje a spustí: inventář, cílení, dveře, palivo, mapa, hlas. Skripty mohou volat i jejich exporty. Každá…"
 lang: "cs"
 generated: true
 ---

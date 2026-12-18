@@ -52,6 +52,7 @@ cards:
     badge: "11"
 permalink: "/ro/gta-v/characters/"
 icon: "users"
+description: "Cei trei protagoniști din GTA V și toate modelele de ped din joc."
 lang: "ro"
 generated: true
 ---

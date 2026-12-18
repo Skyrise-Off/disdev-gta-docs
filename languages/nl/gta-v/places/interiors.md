@@ -38,6 +38,7 @@ cards:
     badge: "42"
 permalink: "/nl/gta-v/places/interiors.html"
 icon: "home"
+description: "De 296 interieurs (MLO) van de speldata, met het DLC-pakket dat ze toevoegt en hun positie. Een interieur dat vaker geplaatst is toont de eerste positie en…"
 lang: "nl"
 generated: true
 ---

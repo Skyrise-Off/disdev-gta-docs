@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 9
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-humane-labs-raid.html"
+description: "Depois que um PEM derruba a energia das instalações, uma equipe de solo de dois jogadores salta de paraquedas sobre a Humane Labs, pega os dados da pesquisa…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Depois que um PEM derruba a energia das instalações, uma equipe de solo de dois jogadores salta de paraquedas sobre a Humane Labs, pega os dados da pesquisa e escapa por um túnel de resfriamento inundado. Os outros dois jogadores pilotam um helicóptero de combate Valkyrie acima para conter a Merryweather e depois buscam a equipe de solo na praia.
 

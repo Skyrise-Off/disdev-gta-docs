@@ -5,6 +5,7 @@ grand_parent: "Missioner"
 nav_order: 114
 nav_exclude: true
 permalink: "/da/gta-v/missions/strangers-and-freaks/bearing-the-truth.html"
+description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wikien angiver ingen guldmedaljemål.
 
 
 <small>Kilder: GTA Wiki ([Bearing the Truth](https://gta.fandom.com/wiki/Bearing_the_Truth)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

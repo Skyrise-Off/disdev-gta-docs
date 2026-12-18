@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 144
 nav_exclude: true
 permalink: "/ro/gta-v/missions/strangers-and-freaks/military.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"

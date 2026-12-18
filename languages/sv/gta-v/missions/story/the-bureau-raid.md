@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 59
 nav_exclude: true
 permalink: "/sv/gta-v/missions/story/the-bureau-raid.html"
+description: "Det här uppdraget är en kupp: The Bureau Raid."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/story-mode.html"
@@ -49,3 +50,5 @@ Det här uppdraget är en kupp: [The Bureau Raid](../../heists/the-bureau-raid.m
 
 
 <small>Källor: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamnen är filerna för spelets skript (`.ysc`), kontrollerade i den offentliga dekompilerade kopian: id:t inom parentes är uppdragssträngen som finns i skriptet. Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 17
 nav_exclude: true
 permalink: "/ro/gta-v/heists/contracts.html"
+description: "Contracte de jaf luate de pe panoul de lucrări al unui Auto Shop. Fiecare contract are două misiuni de planificare în Freemode și un final care trebuie…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641" alt="Contracts (Auto Shop Robbery Contracts)" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
 
 Contracte de jaf luate de pe panoul de lucrări al unui Auto Shop. Fiecare contract are două misiuni de planificare în Freemode și un final care trebuie condus cu o mașină din clasa Tuner; există opt în total, iar Union Depository Contract, adăugat ulterior, este cel mai bine plătit.
 

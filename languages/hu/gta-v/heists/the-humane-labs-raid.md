@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 9
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-humane-labs-raid.html"
+description: "Miután egy EMP kiüti a létesítmény áramellátását, egy kétfős földi csapat ejtőernyővel érkezik a Humane Labsbe, megszerzi a kutatási adatokat, és egy…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Miután egy EMP kiüti a létesítmény áramellátását, egy kétfős földi csapat ejtőernyővel érkezik a Humane Labsbe, megszerzi a kutatási adatokat, és egy elárasztott hűtőalagúton menekül. A másik két játékos egy Valkyrie harci helikopterrel repül fölöttük, hogy feltartsa a Merryweathert, majd a tengerparton felveszi a földi csapatot.
 

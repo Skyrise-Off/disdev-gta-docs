@@ -3,6 +3,7 @@ title: "Imponte"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Source: game vehicle list (display names in English), with hash and DLC from the FiveM documentation. 11 entries."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

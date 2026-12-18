@@ -4,6 +4,7 @@ parent: "IPL's"
 grand_parent: "Locaties"
 nav_exclude: true
 permalink: "/nl/gta-v/places/ipls/mpsecurity.html"
+description: "19 IPL('s), alfabetisch. DLC-pakket(ten): mpsecurity."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/places/ipls/"

@@ -133,6 +133,7 @@ cards:
     fit: "contain"
     badge: "3 vehicles"
 icon: "layout-grid"
+description: "All 306 vehicles the GTA Wiki lists for GTA VI, one page per class."
 lang: "en"
 generated: true
 ---

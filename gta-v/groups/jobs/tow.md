@@ -4,6 +4,7 @@ parent: "Transport and delivery"
 grand_parent: "Roleplay jobs"
 nav_order: 19
 nav_exclude: true
+description: "Tow truck drivers who move broken or abandoned vehicles."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

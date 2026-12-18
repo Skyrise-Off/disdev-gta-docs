@@ -7,6 +7,7 @@ has_children: true
 has_toc: false
 permalink: "/fr/gta-v/places/guide/"
 icon: "book"
+description: "A practical guide for FiveM developers. Every page has a short intro, working snippets, a \"Common mistakes\" list and its sources. Unverified points are…"
 lang: "fr"
 generated: true
 ---

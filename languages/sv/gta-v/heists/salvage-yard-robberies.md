@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 18
 nav_exclude: true
 permalink: "/sv/gta-v/heists/salvage-yard-robberies.html"
+description: "Från planeringsväggen i en Salvage Yard väljer spelaren en av tre målbilar som byts ut varje vecka, slutför en rekognosering, planeringsarbete och…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/de/SalvageYardRobberies-GTAOe-NewswirePromo.jpg/revision/latest?cb=20231212153102" alt="Salvage Yard Robberies" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
 
 Från planeringsväggen i en Salvage Yard väljer spelaren en av tre målbilar som byts ut varje vecka, slutför en rekognosering, planeringsarbete och rånuppgifter och stjäl sedan bilen. Den kan säljas till Yusuf Amir eller skrotas, och vissa mål kan senare behållas som egna fordon.
 

@@ -36,6 +36,7 @@ cards:
     fit: "contain"
     badge: "5"
 permalink: "/it/gta-v/groups/jobs/roleplay.html"
+description: "Questi lavori sono idee di roleplay, non qualcosa che il gioco mostra: solo i nomi e i gradi vengono dal codice pubblico dei framework."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"
@@ -46,8 +47,6 @@ nav_url: "/it/gta-vi/groups/jobs.html"
 # Lavori roleplay
 
 Questi lavori sono idee di roleplay, non qualcosa che il gioco mostra: solo i nomi e i gradi vengono dal codice pubblico dei framework.
-
-<small>Le descrizioni tecniche sono in inglese.</small>
 
 {% include cards.html items=page.cards %}
 

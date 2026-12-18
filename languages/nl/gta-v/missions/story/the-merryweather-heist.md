@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 28
 nav_exclude: true
 permalink: "/nl/gta-v/missions/story/the-merryweather-heist.html"
+description: "Deze missie is een overval: The Merryweather Heist."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
@@ -48,3 +49,5 @@ Deze missie is een overval: [The Merryweather Heist](../../heists/the-merryweath
 
 
 <small>Bronnen: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

@@ -26,6 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/tr/gta-v/vehicles/"
 icon: "car"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 ---

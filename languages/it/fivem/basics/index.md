@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/it/fivem/basics/"
 icon: "list-details"
+description: "Di cosa è fatta una risorsa e come la esegue il server. Ogni pagina è breve e rimanda alla documentazione ufficiale."
 lang: "it"
 generated: true
 ---

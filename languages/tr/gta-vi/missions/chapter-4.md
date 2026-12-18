@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 4
 has_toc: false
 permalink: "/tr/gta-vi/missions/chapter-4.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Bölüm 4: Vice City, Baby
 
 Vice City.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 <section class="dd-mission"><p><strong>1. Ocean Beach</strong></p><dl class="dd-facts"><div><dt>Karakter</dt><dd><span class="vval">Jason ve Lucia</span></dd></div><div><dt>Veren</dt><dd><span class="vval">Valentina</span></dd></div><div><dt>Yer</dt><dd><span class="vval">Y Hotel, suite 701</span></dd></div><div><dt>Güvenilirlik</dt><dd><span class="vval">Birden fazla kaynakla doğrulandı</span></dd></div></dl><details class="dd-spoiler"><summary>Özet (spoiler)</summary>Settle into the hotel suite and meet Valentina.</details></section>
 
@@ -74,3 +73,5 @@ Vice City.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Erişim tarihi: 2026-12-17.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

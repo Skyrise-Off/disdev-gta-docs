@@ -4,6 +4,7 @@ parent: "Alcolici"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/alcohol/blarneys-stout.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/alcohol.html"
@@ -38,3 +39,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Blarneys Stout](https://gta.fandom.com/wiki/Blarneys_Stout)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

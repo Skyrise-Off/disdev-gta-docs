@@ -146,6 +146,7 @@ cards:
     icon: "steering-wheel"
 permalink: "/sv/gta-v/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Alla 921 fordon i spelet, en sida per klass. Varje fordon visar bild, visningsnamn, modellnamn, hash, DLC och märke."
 lang: "sv"
 generated: true
 ---

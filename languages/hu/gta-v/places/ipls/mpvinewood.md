@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/mpvinewood.html"
+description: "8 IPL, ábécérendben. DLC-csomag(ok): mpvinewood."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

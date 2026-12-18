@@ -4,6 +4,7 @@ parent: "Značky vozidel"
 grand_parent: "Vozidla"
 nav_exclude: true
 permalink: "/cs/gta-v/vehicles/brands/kraken.html"
+description: "Zdroj: seznam vozidel hry (zobrazované názvy v angličtině), s hashem a DLC z dokumentace FiveM. 1 záznam."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/vehicles/brands/"

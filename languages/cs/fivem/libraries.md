@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 4
 permalink: "/cs/fivem/libraries.html"
 icon: "puzzle"
+description: "Kód, který volají jiné zdroje: exporty, soubory @resource a pomocné funkce. Knihovna sama nic nedělá; vaše skripty na ní závisí. Každá karta uvádí účel,…"
 lang: "cs"
 generated: true
 ---

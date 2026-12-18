@@ -5,6 +5,7 @@ grand_parent: "Missioner"
 nav_order: 102
 nav_exclude: true
 permalink: "/da/gta-v/missions/strangers-and-freaks/minute-man-blues.html"
+description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/da/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Kilder: GTA Wiki ([Minute Man Blues](https://gta.fandom.com/wiki/Minute_Man_Blues)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

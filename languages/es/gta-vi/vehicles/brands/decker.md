@@ -4,6 +4,7 @@ parent: "Marcas de vehículos"
 grand_parent: "Vehículos y marcas"
 nav_exclude: true
 permalink: "/es/gta-vi/vehicles/brands/decker.html"
+description: "1 vehículos de esta marca en la lista de la wiki."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/vehicles/brands/"

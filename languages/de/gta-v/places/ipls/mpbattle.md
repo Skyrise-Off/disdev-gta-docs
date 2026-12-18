@@ -4,6 +4,7 @@ parent: "IPLs"
 grand_parent: "Orte"
 nav_exclude: true
 permalink: "/de/gta-v/places/ipls/mpbattle.html"
+description: "61 IPL(s), alphabetisch. DLC-Paket(e): mpbattle."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/places/ipls/"

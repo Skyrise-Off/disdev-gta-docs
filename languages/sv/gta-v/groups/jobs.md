@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/sv/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Vad spelet visar som yrke, sedan standardyrkena i ESX Legacy, QBCore och Qbox, och sist roleplay-idéer som kopplar ett yrke till spelets fordon och peds."
 lang: "sv"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Yrken
 
 Vad spelet visar som yrke, sedan standardyrkena i ESX Legacy, QBCore och Qbox, och sist roleplay-idéer som kopplar ett yrke till spelets fordon och peds.
-
-<small>Tekniska beskrivningar är på engelska.</small>
 
 {% include cards.html items=page.cards %}

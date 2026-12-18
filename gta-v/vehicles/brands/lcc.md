@@ -3,6 +3,7 @@ title: "Liberty City Cycles (LCC)"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Chopper motorcycle maker based in Liberty City. Shown in game as LCC."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

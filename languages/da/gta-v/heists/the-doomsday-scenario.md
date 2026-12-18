@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 14
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-doomsday-scenario.html"
+description: "Akt III og finale af The Doomsday Heist. Holdet kører et pansret køretøj ind i en hemmelig base under Mount Chiliad, hacker konsoller for at stoppe en…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/TheDoomsdayScenario-GTAO-JobImage.jpg/revision/latest?cb=20230921114031" alt="The Doomsday Scenario" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akt III og finale af The Doomsday Heist. Holdet kører et pansret køretøj ind i en hemmelig base under Mount Chiliad, hacker konsoller for at stoppe en missilaffyring, ødelægger AI-serverne med orbitalkanonen og jagter til sidst Avon Hertz med jetpacks.
 

@@ -4,6 +4,7 @@ parent: "IPLs"
 grand_parent: "Lugares"
 nav_exclude: true
 permalink: "/es/gta-v/places/ipls/mpexecutive.html"
+description: "36 IPL, por orden alfabético. Paquete(s) DLC: mpexecutive."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/places/ipls/"

@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 7
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-fleeca-job.html"
+description: "GTA Online'ın iki oyunculu giriş soygunu. Driver zırhlı Kuruma'yı getirir ve rehineleri kontrol altında tutarken Driller kasayı hackler ve 167 numaralı…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 GTA Online'ın iki oyunculu giriş soygunu. Driver zırhlı Kuruma'yı getirir ve rehineleri kontrol altında tutarken Driller kasayı hackler ve 167 numaralı kiralık kasayı deler; ikili ardından polisi atlatır ve bir Cargobob tarafından alınır.
 

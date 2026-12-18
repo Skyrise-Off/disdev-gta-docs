@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/mpgunrunning.html"
+description: "17 IPL, ábécérendben. DLC-csomag(ok): mpgunrunning."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

@@ -26,6 +26,7 @@ cards:
     text: "How IPLs, interiors and entity sets work, with recipes and troubleshooting."
     icon: "book"
 icon: "map-pin"
+description: "Map zones and IPLs (map parts and interiors) of GTA V, with coordinates for scripts."
 lang: "en"
 generated: true
 ---

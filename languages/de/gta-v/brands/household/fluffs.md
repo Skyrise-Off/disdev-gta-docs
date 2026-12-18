@@ -4,6 +4,7 @@ parent: "Haushaltsprodukte"
 grand_parent: "Marken"
 nav_exclude: true
 permalink: "/de/gta-v/brands/household/fluffs.html"
+description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, daher bleiben sie hier unbekannt."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/brands/household.html"
@@ -36,3 +37,5 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Fluffs](https://gta.fandom.com/wiki/Fluffs)). Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

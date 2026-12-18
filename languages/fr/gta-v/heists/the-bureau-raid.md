@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 5
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-bureau-raid.html"
+description: "Michael et Franklin s'introduisent dans l'immeuble du FIB pour extraire de ses serveurs des données sur Steve Haines. Ils déclenchent un incendie et entrent…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/story-mode.html"

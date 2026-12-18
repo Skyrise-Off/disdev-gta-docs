@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 12
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-data-breaches.html"
+description: "Atto I di The Doomsday Heist. Insieme a Lester e Avon Hertz, la squadra si fa strada in una base IAA sotto attacco, ripulisce il livello dei server e usa le…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/2e/TheDataBreaches-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Data Breaches" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Atto I di The Doomsday Heist. Insieme a Lester e Avon Hertz, la squadra si fa strada in una base IAA sotto attacco, ripulisce il livello dei server e usa le torrette della base per respingere l'assalto.
 

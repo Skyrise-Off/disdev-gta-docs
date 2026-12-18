@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 4
 permalink: "/pt-br/gta-v/missions/gta-online.html"
 icon: "world"
+description: "234 missões de contato do GTA Online de 23 contatos, com o nível exigido, o número de jogadores e as recompensas máximas segundo o GTA Wiki."
 lang: "pt-br"
 generated: true
 ---

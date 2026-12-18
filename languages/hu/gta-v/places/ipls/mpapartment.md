@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/mpapartment.html"
+description: "121 IPL, ábécérendben. DLC-csomag(ok): mpapartment."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

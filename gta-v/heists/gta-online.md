@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 2
 has_toc: false
 icon: "world"
+description: "Sources: GTA Wiki. Consulted on 2026-12-12."
 lang: "en"
 generated: true
 ---

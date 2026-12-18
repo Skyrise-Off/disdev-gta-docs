@@ -25,6 +25,7 @@ cards:
     icon: "tool"
 permalink: "/ro/gta-v/groups/"
 icon: "users"
+description: "Găști, poliție și servicii, pază privată și meserii din San Andreas."
 lang: "ro"
 generated: true
 ---

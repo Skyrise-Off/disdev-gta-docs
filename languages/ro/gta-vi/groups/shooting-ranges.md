@@ -4,6 +4,7 @@ parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 permalink: "/ro/gta-vi/groups/shooting-ranges.html"
+description: "42 shooting challenges at the Rodgers Ranch ranges in Port Gellhorn and the Griffin ranges, mostly in Vice City."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

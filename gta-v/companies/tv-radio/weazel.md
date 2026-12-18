@@ -3,6 +3,7 @@ title: "Weazel"
 parent: "TV channels"
 grand_parent: "Companies"
 nav_exclude: true
+description: "Locations are the places named by the GTA Wiki; it gives no map coordinates, so they stay unknown here."
 lang: "en"
 generated: true
 nav_url: "/gta-v/companies/tv-radio.html"

@@ -4,6 +4,7 @@ parent: "Bases de FiveM"
 grand_parent: "FiveM"
 nav_order: 1
 permalink: "/fr/fivem/basics/resource-structure.html"
+description: "Une ressource est un dossier de resources/ qui contient un fxmanifest.lua. Le serveur peut la démarrer, l'arrêter et la redémarrer à tout moment. Les…"
 lang: "fr"
 generated: true
 ---

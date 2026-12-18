@@ -6,6 +6,7 @@ nav_order: 3
 has_toc: false
 permalink: "/hu/gta-v/missions/strangers-and-freaks.html"
 icon: "flag"
+description: "A térképen talált idegenek és furcsa alakok küldetései, szereplő szerint. Minden szereplő szkriptjei a neve alatt szerepelnek: nincs bennük…"
 lang: "hu"
 generated: true
 ---
@@ -209,3 +210,5 @@ Szkriptek: `tonya1`, `tonya2`, `tonya3`, `tonya4`, `tonya5`, `launcher_tonya`
 </div>
 
 Források: [GTA Wiki, Strangers and Freaks](https://gta.fandom.com/wiki/Strangers_and_Freaks), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Megtekintve: 2026-12-13.
+
+<small>A műszaki leírások angol nyelvűek.</small>

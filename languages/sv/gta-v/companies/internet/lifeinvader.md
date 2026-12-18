@@ -4,6 +4,7 @@ parent: "Internet"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/internet/lifeinvader.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/internet.html"
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Lifeinvader](https://gta.fandom.com/wiki/Lifeinvader)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
 permalink: "/nl/gta-vi/missions/chapter-1.html"
+description: "Leonida Keys (Key Lento, Hamlet, Grassrivers)."
 lang: "nl"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Hoofdstuk 1: Just Like Paradise
 
 Leonida Keys (Key Lento, Hamlet, Grassrivers).
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
 
 <section class="dd-mission"><p><strong>1. Prologue</strong></p><dl class="dd-facts"><div><dt>Personage</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Gegeven door</dt><dd><span class="vval">prison counsellor</span></dd></div><div><dt>Plaats</dt><dd><span class="vval">Hamlet Correctional, then a flashback</span></dd></div><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Bevestigd door meerdere bronnen</span></dd></div></dl><details class="dd-spoiler"><summary>Samenvatting (spoiler)</summary>Lucia talks about early release, then a flashback shows the robbery that put her in prison.</details></section>
 
@@ -68,3 +67,5 @@ Leonida Keys (Key Lento, Hamlet, Grassrivers).
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Geraadpleegd op 2026-12-17.
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

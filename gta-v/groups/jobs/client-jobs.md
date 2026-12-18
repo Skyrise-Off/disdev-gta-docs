@@ -4,6 +4,7 @@ parent: "GTA Online jobs"
 grand_parent: "Jobs"
 nav_order: 10
 nav_exclude: true
+description: "Paige Harris gives six jobs through the touchscreen of the Terrorbyte (After Hours update), for example stealing gold during a bank robbery or retrieving…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

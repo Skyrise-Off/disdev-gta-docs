@@ -4,6 +4,7 @@ parent: "Tutun"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/tobacco/chumash-chew.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/tobacco.html"
@@ -18,7 +19,7 @@ nav_url: "/ro/gta-v/brands/tobacco.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:ChumashChew-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Tobacco Brand</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Tobacco brand</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Chumash Chew](https://gta.fandom.com/wiki/Chumash_Chew)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

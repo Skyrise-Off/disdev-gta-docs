@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/other-updates.html"
+description: "13 IPL, ábécérendben. DLC-csomag(ok): mpbiker, mpheist3, mplowrider, mp2023_01_g9ec, mp2023_01, mpsum2, mpsum."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

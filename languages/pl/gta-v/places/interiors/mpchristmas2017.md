@@ -4,6 +4,7 @@ parent: "Wnętrza"
 grand_parent: "Miejsca"
 nav_exclude: true
 permalink: "/pl/gta-v/places/interiors/mpchristmas2017.html"
+description: "Źródła: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, aktualizacja gry v3717) i dokumentacja FiveM o strefach."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/places/interiors.html"

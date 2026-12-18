@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/cs/gta-v/missions/"
 icon: "flag"
+description: "Všechny mise GTA V: příběhové mise (každá na vlastní stránce), vedlejší mise, Strangers and Freaks a kontaktní mise GTA Online. Stránka mise uvádí…"
 lang: "cs"
 generated: true
 ---

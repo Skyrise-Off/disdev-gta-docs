@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 15
 nav_exclude: true
 permalink: "/fr/gta-v/missions/story/the-jewel-store-job.html"
+description: "Cette mission est un braquage : The Jewel Store Job."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Cette mission est un braquage : [The Jewel Store Job](../../heists/the-jewel-sto
 - Ammu-Nation: Special Carbine
 
 <small>Sources: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

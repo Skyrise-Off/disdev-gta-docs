@@ -4,6 +4,7 @@ parent: "GTA VI"
 nav_order: 2
 permalink: "/de/gta-vi/locations.html"
 icon: "map-pin"
+description: "GTA VI takes place in Leonida, a fictional US state, with Vice City as its main city. Leonida is a fictional counterpart of Florida; the names below are the…"
 lang: "de"
 generated: true
 ---

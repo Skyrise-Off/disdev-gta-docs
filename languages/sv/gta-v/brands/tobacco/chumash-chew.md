@@ -4,6 +4,7 @@ parent: "Tobak"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/tobacco/chumash-chew.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/brands/tobacco.html"
@@ -18,7 +19,7 @@ nav_url: "/sv/gta-v/brands/tobacco.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:ChumashChew-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Tobacco Brand</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Tobacco brand</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Chumash Chew](https://gta.fandom.com/wiki/Chumash_Chew)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

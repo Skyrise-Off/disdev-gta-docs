@@ -4,6 +4,7 @@ parent: "GTA Online jobs"
 grand_parent: "Jobs"
 nav_order: 5
 nav_exclude: true
+description: "Needs a Salvage Yard with a Towtruck. Take the truck, fetch the marked abandoned car and bring it back to the yard, where it is salvaged for parts. Only the…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

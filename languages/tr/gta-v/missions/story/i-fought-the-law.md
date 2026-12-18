@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 38
 nav_exclude: true
 permalink: "/tr/gta-v/missions/story/i-fought-the-law.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
@@ -47,3 +48,5 @@ nav_url: "/tr/gta-v/missions/story-mode.html"
 - Cheetah and Entity XF available on Legendary Motorsport website
 
 <small>Kaynaklar: GTA Wiki ([I Fought the Law...](https://gta.fandom.com/wiki/I_Fought_the_Law...)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 9
 nav_exclude: true
 permalink: "/pl/gta-v/missions/story/the-long-stretch.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/story-mode.html"
@@ -44,3 +45,5 @@ nav_url: "/pl/gta-v/missions/story-mode.html"
 - Director Mode: Lamar Davis and Stretch
 
 <small>Źródła: GTA Wiki ([The Long Stretch](https://gta.fandom.com/wiki/The_Long_Stretch)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

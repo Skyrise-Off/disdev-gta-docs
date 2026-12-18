@@ -4,6 +4,7 @@ parent: "Fai da te e casa"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/home-stores/krapea.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/home-stores.html"
@@ -38,3 +39,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Krapea](https://gta.fandom.com/wiki/Krapea)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

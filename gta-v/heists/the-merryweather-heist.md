@@ -4,6 +4,7 @@ parent: "GTA V story mode"
 grand_parent: "Heists"
 nav_order: 2
 nav_exclude: true
+description: "Trevor, with Wade and Floyd, pulls Michael and Franklin into stealing an experimental device that Merryweather Security is moving at sea. They either sink…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/story-mode.html"

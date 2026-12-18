@@ -4,6 +4,7 @@ parent: "Security and bounty"
 grand_parent: "Roleplay jobs"
 nav_order: 30
 nav_exclude: true
+description: "Finding and bringing in people wanted by a bail office. Not part of the default jobs of the frameworks."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

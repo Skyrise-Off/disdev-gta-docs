@@ -146,6 +146,7 @@ cards:
     icon: "steering-wheel"
 permalink: "/nl/gta-v/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Alle 921 voertuigen van de game, één pagina per klasse. Elk voertuig toont afbeelding, weergavenaam, modelnaam, hash, DLC en merk."
 lang: "nl"
 generated: true
 ---

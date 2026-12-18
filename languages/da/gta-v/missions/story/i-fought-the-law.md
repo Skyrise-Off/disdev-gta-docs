@@ -5,6 +5,7 @@ grand_parent: "Missioner"
 nav_order: 38
 nav_exclude: true
 permalink: "/da/gta-v/missions/story/i-fought-the-law.html"
+description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/story-mode.html"
@@ -47,3 +48,5 @@ nav_url: "/da/gta-v/missions/story-mode.html"
 - Cheetah and Entity XF available on Legendary Motorsport website
 
 <small>Kilder: GTA Wiki ([I Fought the Law...](https://gta.fandom.com/wiki/I_Fought_the_Law...)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

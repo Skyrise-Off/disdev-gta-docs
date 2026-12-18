@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 10
 nav_exclude: true
 permalink: "/da/gta-v/heists/series-a-funding.html"
+description: "Holdet stjæler narko fra flere bander, så Trevor Philips Industries kan lave ét stort salg. I finalen forsvarer de lageret i en lagerbygning og eskorterer…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/df/SeriesA-JobImage-GTAO.jpg/revision/latest?cb=20160521125359" alt="Series A Funding" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Holdet stjæler narko fra flere bander, så Trevor Philips Industries kan lave ét stort salg. I finalen forsvarer de lageret i en lagerbygning og eskorterer derefter de lastede lastbiler gennem staten til køberen ved El Gordo Lighthouse, som viser sig at være en undercover føderal agent.
 

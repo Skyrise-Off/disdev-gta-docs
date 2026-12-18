@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 3
 permalink: "/ro/gta-vi/vehicles/classes.html"
 icon: "list-details"
+description: "Clasele folosite de wiki-ul GTA, după baza de vehicule a jocului. Fiecare clasă își deschide pagina."
 lang: "ro"
 generated: true
 ---

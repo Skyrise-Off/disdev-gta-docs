@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 5
 has_toc: false
 permalink: "/tr/gta-vi/missions/chapter-5.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Bölüm 5: Top of the World, Ma
 
 Vice City.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 <section class="dd-mission"><p><strong>1. Bird in the Hand</strong></p><dl class="dd-facts"><div><dt>Karakter</dt><dd><span class="vval">Jason ve Lucia</span></dd></div><div><dt>Veren</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Yer</dt><dd><span class="vval">Penthouse, coast guard HQ, Mile Zero</span></dd></div><div><dt>Güvenilirlik</dt><dd><span class="vval">Birden fazla kaynakla doğrulandı</span></dd></div></dl><details class="dd-spoiler"><summary>Özet (spoiler)</summary>Steal a helicopter for the next operation.</details></section>
 
@@ -38,3 +37,5 @@ Vice City.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Erişim tarihi: 2026-12-17.
+
+<small>Teknik açıklamalar İngilizcedir.</small>

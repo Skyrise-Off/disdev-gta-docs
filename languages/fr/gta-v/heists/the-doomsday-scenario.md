@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 14
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-doomsday-scenario.html"
+description: "Acte III et finale de The Doomsday Heist. L'équipe entre en véhicule blindé dans une base secrète sous le Mount Chiliad, pirate des consoles pour empêcher…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

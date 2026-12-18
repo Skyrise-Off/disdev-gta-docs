@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 15
 nav_exclude: true
 permalink: "/nl/gta-v/missions/story/the-jewel-store-job.html"
+description: "Deze missie is een overval: The Jewel Store Job."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Deze missie is een overval: [The Jewel Store Job](../../heists/the-jewel-store-j
 - Ammu-Nation: Special Carbine
 
 <small>Bronnen: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

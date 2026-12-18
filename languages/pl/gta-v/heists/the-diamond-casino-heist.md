@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 15
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng wynajmuje gracza i Lestera do obrabowania skarbca The Diamond Casino & Resort, planowanego z salonu gier służącego za przykrywkę. Po…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng wynajmuje gracza i Lestera do obrabowania skarbca The Diamond Casino & Resort, planowanego z salonu gier służącego za przykrywkę. Po rozpoznaniu kasyna i skarbca lider wybiera jeden z trzech sposobów wykonania, wykonuje przygotowania w Freemode i wynajmuje strzelca, kierowcę i hakera NPC, z których każdy bierze swoją działkę.
 

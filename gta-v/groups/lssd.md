@@ -4,6 +4,7 @@ parent: "Police and sheriff"
 grand_parent: "Factions"
 nav_order: 18
 nav_exclude: true
+description: "The county law enforcement of Los Santos County. The wiki says it also works in Blaine County, and the game has a ped named Blaine County Sheriff."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

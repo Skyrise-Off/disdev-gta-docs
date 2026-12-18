@@ -4,6 +4,7 @@ parent: "Equipamento de laboratório"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/pt-br/gta-v/brands/lab-equipment/miasma.html"
+description: "Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/brands/lab-equipment.html"
@@ -36,3 +37,5 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 <small>Fontes: GTA Wiki ([Miasma](https://gta.fandom.com/wiki/Miasma)). Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

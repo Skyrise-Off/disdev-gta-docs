@@ -88,7 +88,7 @@ const vehicleCard = (v, t, L, dirs, opts = {}) => {
   checkFuel(v);
   const edition = v.edition === 'enhanced' ? row(L.trunk.edition, esc(L.trunk.enhanced), L.trunk.enhancedLong) : '';
   return vcard({ id: opts.withId ? v.spawn : '', media: withBadge(picture(v.image ? FIVEM_VEHICLE(v.spawn) : v.imageUrl, v.name, t.words.noImage), fuelBadge(v, L)),
-    body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc)), dlcLabel(v.dlc))}${row(L.labelClass, cls)}${fuelRow(v, L)}${edition}${trunkRows(v.trunk, L.trunk)}${usedBy(v, L, dirs)}</dl>` });
+    body: `${cardName(v.name, opts.nameHref)}${sub}<dl class="vfields">${codeRow('Model', v.spawn, L)}${codeRow('Hash', String(v.hash), L)}${row('DLC', esc(dlcLabel(v.dlc, L.baseGame)), dlcLabel(v.dlc, L.baseGame))}${row(L.labelClass, cls)}${fuelRow(v, L)}${edition}${trunkRows(v.trunk, L.trunk)}${usedBy(v, L, dirs)}</dl>` });
 };
 
 // ---------- weapon components and tints (FiveM documentation) ----------

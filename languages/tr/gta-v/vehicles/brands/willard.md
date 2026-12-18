@@ -4,6 +4,7 @@ parent: "Araç markaları"
 grand_parent: "Araçlar"
 nav_exclude: true
 permalink: "/tr/gta-v/vehicles/brands/willard.html"
+description: "Lüks sedan ve coupe üreten Amerikan üretici."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/brands/"

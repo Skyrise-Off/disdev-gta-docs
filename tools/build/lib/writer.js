@@ -3,6 +3,18 @@ const fs = require('fs'), path = require('path');
 const { ROOT, DATE, LANGS } = require('./data.js');
 const { ICONS, iconForUrl } = require('./icons.js');
 const { placeholderUrl } = require('./html.js');
+const SITE = require('../i18n/site.js');
+
+// Description of a page for search engines and link previews (jekyll-seo-tag: description, og:description, twitter:description):
+// the first sentence-like paragraph of its body, in the page's language; the site description of the language otherwise.
+function describe(lang, body) {
+  const text = body.replace(/```[\s\S]*?```/g, '').replace(/\{%[\s\S]*?%\}|\{\{[\s\S]*?\}\}/g, '').replace(/<(div|details|dl|table)[\s\S]*?<\/\1>/g, '')
+    .split(/\n\s*\n/).map(p => p.trim()).find(p => p && !/^(#|\||<|-\s|\d+\.\s|\{:|!)/.test(p) && /[a-zA-ZÀ-ÿ]{3,}.*[.!?:)]$/.test(p.replace(/\s+/g, ' ')) && p.length > 40);
+  if (!text) return SITE[lang].description;
+  const plain = text.replace(/<[^>]+>/g, '').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/`([^`]*)`/g, '$1').replace(/\*\*|__/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
+  if (plain.length <= 160) return plain;
+  return plain.slice(0, 157).replace(/\s+\S*$/, '') + '…';
+}
 
 // ---------- writing ----------
 let written = 0;
@@ -16,6 +28,7 @@ function page(lang, rel, front, body) {
   if (lang !== LANGS[0] && !front.permalink) front = { ...front, permalink: '/' + lang + pageUrl(rel) };
   if (fs.existsSync(file) && !/^generated: true$/m.test(fs.readFileSync(file, 'utf8').split('\n---')[0])) return; // hand-written page
   if (ICONS[rel] && !front.icon) front = { ...front, icon: ICONS[rel] };
+  if (!front.description) front = { ...front, description: describe(lang, body) };
   if (front.cards) front = { ...front, cards: front.cards.map(c => c.icon || !iconForUrl(c.url) ? c : { ...c, icon: iconForUrl(c.url) }) };
   // A card without a picture shows a placeholder icon (no-image by default): check the kind exists.
   if (front.cards) for (const c of front.cards) if (!c.image) placeholderUrl(c.placeholder || 'no-image');

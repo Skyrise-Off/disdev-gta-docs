@@ -6,6 +6,7 @@ nav_order: 3
 has_toc: false
 permalink: "/cs/gta-v/missions/strangers-and-freaks.html"
 icon: "flag"
+description: "Mise od cizinců a podivínů na mapě, podle postavy. Skripty každé postavy jsou uvedeny pod jejím jménem: nemají identifikátor mise, proto je nepřiřazujeme…"
 lang: "cs"
 generated: true
 ---
@@ -209,3 +210,5 @@ Skripty: `tonya1`, `tonya2`, `tonya3`, `tonya4`, `tonya5`, `launcher_tonya`
 </div>
 
 Zdroje: [GTA Wiki, Strangers and Freaks](https://gta.fandom.com/wiki/Strangers_and_Freaks), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Navštíveno 2026-12-13.
+
+<small>Technické popisy jsou v angličtině.</small>

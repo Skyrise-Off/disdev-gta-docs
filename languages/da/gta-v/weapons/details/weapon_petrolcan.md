@@ -5,6 +5,7 @@ grand_parent: "Våben"
 nav_exclude: true
 search_exclude: true
 permalink: "/da/gta-v/weapons/details/weapon_petrolcan.html"
+description: "Komponenter og farver ifølge FiveM-dokumentationen."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/weapons/misc.html"
@@ -20,7 +21,7 @@ nav_url: "/da/gta-v/weapons/misc.html"
 <div><dt>Hash</dt><dd title="WEAPON_PETROLCAN"><code>WEAPON_PETROLCAN</code><button type="button" class="vcopy" data-copy="WEAPON_PETROLCAN" data-done="Kopieret" aria-label="Kopiér WEAPON_PETROLCAN" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="883325847"><code>883325847</code><button type="button" class="vcopy" data-copy="883325847" data-done="Kopieret" aria-label="Kopiér 883325847" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_am_jerrycan"><code>w_am_jerrycan</code><button type="button" class="vcopy" data-copy="w_am_jerrycan" data-done="Kopieret" aria-label="Kopiér w_am_jerrycan" title="Kopiér"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">Grundspillet</span></dd></div>
 <div><dt>Gruppe</dt><dd><span class="vval"><a href="../misc.html#weapon_petrolcan">Petrol can</a></span></dd></div>
 <div><dt>Producent</dt><dd><span class="vval">Ikke nævnt af wikien</span></dd></div>
 </dl>

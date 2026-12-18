@@ -4,6 +4,7 @@ parent: "Marche di veicoli"
 grand_parent: "Veicoli"
 nav_exclude: true
 permalink: "/it/gta-v/vehicles/brands/vomfeuer.html"
+description: "Produttore austriaco di armi; compare come marca di veicoli solo su un rimorchio militare nei dati del gioco."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/vehicles/brands/"

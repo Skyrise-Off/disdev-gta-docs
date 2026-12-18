@@ -36,6 +36,7 @@ cards:
     fit: "contain"
     badge: "5"
 permalink: "/cs/gta-v/groups/jobs/roleplay.html"
+description: "Tato povolání jsou roleplayové nápady, ne něco, co hra ukazuje: z veřejného kódu frameworků pocházejí jen názvy a hodnosti."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"
@@ -46,8 +47,6 @@ nav_url: "/cs/gta-vi/groups/jobs.html"
 # Roleplayová povolání
 
 Tato povolání jsou roleplayové nápady, ne něco, co hra ukazuje: z veřejného kódu frameworků pocházejí jen názvy a hodnosti.
-
-<small>Technické popisy jsou v angličtině.</small>
 
 {% include cards.html items=page.cards %}
 

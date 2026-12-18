@@ -4,6 +4,7 @@ parent: "Elektronikmærker"
 grand_parent: "Mærker"
 nav_exclude: true
 permalink: "/da/gta-v/brands/electronics/meinmacht.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/brands/electronics.html"
@@ -36,3 +37,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Meinmacht](https://gta.fandom.com/wiki/Meinmacht)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

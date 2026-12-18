@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 70
 nav_exclude: true
 permalink: "/nl/gta-v/missions/story/the-big-score.html"
+description: "Deze missie is een overval: The Big Score."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Deze missie is een overval: [The Big Score](../../heists/the-big-score.md).
 
 
 <small>Bronnen: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

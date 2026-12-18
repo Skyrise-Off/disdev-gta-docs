@@ -22,6 +22,7 @@ cards:
     text: "Udgivelse, steder, karakterer, køretøjer og gameplay"
     icon: "beach"
 icon: "home"
+description: "Dokumentation til udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V: spildata, kodenavne, hashes og koordinater, hver oplysning…"
 lang: "da"
 generated: true
 ---
@@ -34,7 +35,7 @@ Dokumentation til udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begynd
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Stjerner på GitHub" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Seneste opdatering" height="20"></a></p>
 
 **Ikke tilknyttet.** Dette websted er ikke tilknyttet, godkendt eller støttet af Rockstar Games eller Take-Two Interactive. Grand Theft Auto, GTA V, GTA Online og de nævnte navne tilhører deres ejere.
 

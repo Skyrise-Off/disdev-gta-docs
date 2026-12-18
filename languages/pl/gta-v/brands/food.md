@@ -6,6 +6,7 @@ nav_order: 7
 has_toc: false
 permalink: "/pl/gta-v/brands/food.html"
 icon: "tag"
+description: "6 marek, alfabetycznie. Każda marka ma własną stronę."
 lang: "pl"
 generated: true
 ---
@@ -26,3 +27,5 @@ generated: true
 </div>
 
 Źródło: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki, zestawione z kategoriami marek (Fashion brands, Alcohol brands…), odczytane przez API MediaWiki. Sprawdzono 2026-12-13.
+
+<small>Opisy techniczne są po angielsku.</small>

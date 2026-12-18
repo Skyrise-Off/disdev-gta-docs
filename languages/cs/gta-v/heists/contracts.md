@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 17
 nav_exclude: true
 permalink: "/cs/gta-v/heists/contracts.html"
+description: "Zakázky na loupeže z nástěnky Auto Shopu. Každá zakázka má dvě plánovací mise ve Freemode a finále, které se musí jet autem třídy Tuner; celkem jich je osm…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641" alt="Contracts (Auto Shop Robbery Contracts)" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
 
 Zakázky na loupeže z nástěnky Auto Shopu. Každá zakázka má dvě plánovací mise ve Freemode a finále, které se musí jet autem třídy Tuner; celkem jich je osm a nejlépe placená je později přidaná Union Depository Contract.
 

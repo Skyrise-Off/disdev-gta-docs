@@ -4,6 +4,7 @@ parent: "Marchi di elettronica"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/electronics/toshi.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/electronics.html"

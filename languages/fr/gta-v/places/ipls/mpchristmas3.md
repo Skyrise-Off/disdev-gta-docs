@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Lieux"
 nav_exclude: true
 permalink: "/fr/gta-v/places/ipls/mpchristmas3.html"
+description: "10 IPL, par ordre alphabétique. Pack(s) DLC : mpchristmas3."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/places/ipls/"

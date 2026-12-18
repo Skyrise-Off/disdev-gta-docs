@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 permalink: "/cs/gta-v/vehicles/classes.html"
 icon: "list-details"
+description: "Čísla vracená nativem GET_VEHICLE_CLASS. Každá třída otevírá svou stránku katalogu. Počty pocházejí ze seznamu vozidel hry."
 lang: "cs"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "IPLs"
 grand_parent: "Orte"
 nav_exclude: true
 permalink: "/de/gta-v/places/ipls/named.html"
+description: "279 IPLs, deren Ort und Zweck im Datendump genannt sind, nach Art."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/places/ipls/"

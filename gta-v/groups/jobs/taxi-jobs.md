@@ -4,6 +4,7 @@ parent: "Story mode jobs"
 grand_parent: "Jobs"
 nav_order: 1
 nav_exclude: true
+description: "Sit in a Taxi and press the horn to ask the radio dispatch for a fare. The pick-up points are fixed and the nearest one is chosen. The tip is about half of…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

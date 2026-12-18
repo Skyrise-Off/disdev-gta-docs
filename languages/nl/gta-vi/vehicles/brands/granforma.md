@@ -4,6 +4,7 @@ parent: "Voertuigmerken"
 grand_parent: "Voertuigen en merken"
 nav_exclude: true
 permalink: "/nl/gta-vi/vehicles/brands/granforma.html"
+description: "1 voertuigen van dit merk in de wikilijst."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/vehicles/brands/"

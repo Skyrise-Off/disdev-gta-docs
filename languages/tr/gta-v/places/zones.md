@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 permalink: "/tr/gta-v/places/zones.html"
 icon: "world"
+description: "Haritanın 97 bölgesi. *Bölge*, GET_NAME_OF_ZONE native’inin döndürdüğü değerdir (oyunda büyük harfle), *Ad* oyundaki İngilizce addır. *Merkez*, bölge…"
 lang: "tr"
 generated: true
 ---

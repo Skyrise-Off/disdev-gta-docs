@@ -37,6 +37,7 @@ cards:
     image: "/assets/images/cards/places.webp"
     badge: "42"
 icon: "home"
+description: "The 296 interiors (MLO) of the game data, with the DLC pack that adds them and their position. An interior placed several times shows its first position and…"
 lang: "en"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 2
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-merryweather-heist.html"
+description: "Trevor, Wade ve Floyd ile birlikte Michael ve Franklin'i, Merryweather Security'nin denizde taşıdığı deneysel bir cihazı çalma işine sürükler. Ya cihazı…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/42/GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg/revision/latest?cb=20140405122351" alt="The Merryweather Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
 
 Trevor, Wade ve Floyd ile birlikte Michael ve Franklin'i, Merryweather Security'nin denizde taşıdığı deneysel bir cihazı çalma işine sürükler. Ya cihazı taşıyan kargo gemisini batırıp cihazı enkazdan çıkarırlar (Freighter) ya da bir mini denizaltıyı helikopterle açık denizdeki test alanına taşıyıp cihazı deniz tabanından alırlar (Offshore). Lester sonra bunun geri vermeleri gereken bir silah olduğunu söyler.
 

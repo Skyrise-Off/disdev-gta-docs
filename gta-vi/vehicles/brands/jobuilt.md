@@ -3,6 +3,7 @@ title: "JoBuilt"
 parent: "Vehicle brands"
 grand_parent: "Vehicles and brands"
 nav_exclude: true
+description: "3 vehicles of this brand in the wiki list."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/vehicles/brands/"

@@ -4,6 +4,7 @@ parent: "Cabinete de avocatură"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/law/hammerstein-and-faust.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/law.html"
@@ -18,7 +19,7 @@ nav_url: "/ro/gta-v/companies/law.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Hammerstein&Faust-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Law firm</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Law Firm</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Hammerstein &amp; Faust](https://gta.fandom.com/wiki/Hammerstein_&_Faust)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

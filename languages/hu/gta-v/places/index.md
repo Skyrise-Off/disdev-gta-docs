@@ -27,6 +27,7 @@ cards:
     icon: "book"
 permalink: "/hu/gta-v/places/"
 icon: "map-pin"
+description: "A GTA V térképzónái és IPL-jei (térképrészek és belső terek), koordinátákkal szkriptekhez."
 lang: "hu"
 generated: true
 ---

@@ -145,6 +145,7 @@ cards:
     badge: "4 vehicles"
     icon: "steering-wheel"
 icon: "layout-grid"
+description: "All 921 vehicles of the game, one page per class. Each vehicle shows its picture, display name, model name, hash, DLC and brand."
 lang: "en"
 generated: true
 ---

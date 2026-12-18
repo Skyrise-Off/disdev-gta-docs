@@ -22,6 +22,7 @@ cards:
     text: "Megjelenés, helyszínek, szereplők, járművek és játékmenet"
     icon: "beach"
 icon: "home"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve: játékadatok, kódnevek, hashek és koordináták, minden adat…"
 lang: "hu"
 generated: true
 ---
@@ -34,7 +35,7 @@ Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról,
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub-csillagok" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Utolsó frissítés" height="20"></a></p>
 
 **Nem hivatalos.** Ez az oldal nem áll kapcsolatban a Rockstar Games-szel vagy a Take-Two Interactive-val, és azok nem hagyták jóvá vagy támogatják. A Grand Theft Auto, a GTA V, a GTA Online és az említett nevek tulajdonosaikéi.
 

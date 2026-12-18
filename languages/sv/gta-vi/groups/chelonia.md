@@ -4,6 +4,7 @@ parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 permalink: "/sv/gta-vi/groups/chelonia.html"
+description: "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

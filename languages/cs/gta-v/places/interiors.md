@@ -38,6 +38,7 @@ cards:
     badge: "42"
 permalink: "/cs/gta-v/places/interiors.html"
 icon: "home"
+description: "Interiéry (MLO) z dat hry (296), s balíčkem DLC, který je přidává, a jejich pozicí. Interiér umístěný vícekrát ukazuje první pozici a počet míst. IPL je…"
 lang: "cs"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Mărci de vehicule"
 grand_parent: "Vehicule"
 nav_exclude: true
 permalink: "/ro/gta-v/vehicles/brands/penaud.html"
+description: "Producător francez, cunoscut pentru o mică mașină electrică (GTA Online)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/brands/"

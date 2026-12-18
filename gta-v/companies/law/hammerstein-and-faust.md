@@ -3,6 +3,7 @@ title: "Hammerstein & Faust"
 parent: "Law firms"
 grand_parent: "Companies"
 nav_exclude: true
+description: "Locations are the places named by the GTA Wiki; it gives no map coordinates, so they stay unknown here."
 lang: "en"
 generated: true
 nav_url: "/gta-v/companies/law.html"
@@ -17,7 +18,7 @@ nav_url: "/gta-v/companies/law.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Hammerstein&Faust-GTAV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Type</dt><dd><span class="vval">Law firm</span></dd></div>
+<div><dt>Type</dt><dd><span class="vval">Law Firm</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parody of</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Founded</dt><dd><span class="vval">—</span></dd></div>

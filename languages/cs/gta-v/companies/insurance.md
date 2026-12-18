@@ -6,6 +6,7 @@ nav_order: 3
 has_toc: false
 permalink: "/cs/gta-v/companies/insurance.html"
 icon: "building-store"
+description: "3 podniků, abecedně. Firmy s burzovním symbolem nebo známou skutečnou předlohou mají vlastní stránku."
 lang: "cs"
 generated: true
 ---
@@ -23,3 +24,5 @@ generated: true
 </div>
 
 Zdroj: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) na GTA Wiki a typové kategorie každé stránky, načteno přes MediaWiki API. Navštíveno 2026-12-13.
+
+<small>Technické popisy jsou v angličtině.</small>

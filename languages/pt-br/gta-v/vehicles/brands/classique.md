@@ -4,6 +4,7 @@ parent: "Marcas de veículos"
 grand_parent: "Veículos"
 nav_exclude: true
 permalink: "/pt-br/gta-v/vehicles/brands/classique.html"
+description: "Fabricante americana de cupês clássicos (GTA Online)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/vehicles/brands/"

@@ -4,6 +4,7 @@ parent: "Cults and other groups"
 grand_parent: "Gangs"
 nav_order: 11
 nav_exclude: true
+description: "A family of rednecks around Grapeseed in Blaine County, minor enemies of the story. The ordinary Grapeseed and Alamo rednecks of the game data use the group…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

@@ -4,6 +4,7 @@ parent: "Tutoriels"
 grand_parent: "FiveM"
 nav_order: 7
 permalink: "/fr/fivem/tutorials/maps.html"
+description: "Les cartes modifient le monde : nouveaux bâtiments, props, routes, ou MLO (intérieurs personnalisés où l'on peut entrer). Comme les véhicules, ce sont des…"
 lang: "fr"
 generated: true
 ---

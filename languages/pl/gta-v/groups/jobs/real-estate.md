@@ -5,6 +5,7 @@ grand_parent: "Zawody roleplay"
 nav_order: 24
 nav_exclude: true
 permalink: "/pl/gta-v/groups/jobs/real-estate.html"
+description: "Ta strona to pomysł na roleplay, a nie coś, co pokazuje gra: z publicznego kodu frameworków pochodzą tylko nazwy i stopnie."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

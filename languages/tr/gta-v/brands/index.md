@@ -119,6 +119,7 @@ cards:
     icon: "tag"
 permalink: "/tr/gta-v/brands/"
 icon: "tag"
+description: "GTA V ve GTA Online’ın kurgusal markaları: araç üreticileri, silah üreticileri ve ürün markaları (giyim, içecek, yiyecek, elektronik…). Şirketler Şirketler…"
 lang: "tr"
 generated: true
 ---

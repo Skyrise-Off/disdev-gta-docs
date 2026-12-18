@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/pl/gta-v/groups/jobs.html"
 icon: "tool"
+description: "To, co gra pokazuje jako zawód, potem domyślne zawody ESX Legacy, QBCore i Qbox, a na końcu pomysły na roleplay łączące zawód z pojazdami i pedami z gry."
 lang: "pl"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Zawody
 
 To, co gra pokazuje jako zawód, potem domyślne zawody ESX Legacy, QBCore i Qbox, a na końcu pomysły na roleplay łączące zawód z pojazdami i pedami z gry.
-
-<small>Opisy techniczne są po angielsku.</small>
 
 {% include cards.html items=page.cards %}

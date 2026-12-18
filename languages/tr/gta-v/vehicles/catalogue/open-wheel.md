@@ -6,6 +6,7 @@ nav_order: 23
 nav_exclude: true
 permalink: "/tr/gta-v/vehicles/catalogue/open-wheel.html"
 icon: "steering-wheel"
+description: "Oyun sınıfı #22: 4 araç, alfabetik sırayla."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/catalogue/"

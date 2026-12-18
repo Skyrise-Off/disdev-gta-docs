@@ -4,6 +4,7 @@ parent: "Guia do desenvolvedor"
 grand_parent: "Lugares"
 nav_order: 5
 permalink: "/pt-br/gta-v/places/guide/troubleshooting.html"
+description: "When an interior is black, empty, missing a floor, flickering or \"mixed up\", the cause is nearly always one of a short list. This page gives the symptom…"
 lang: "pt-br"
 generated: true
 ---

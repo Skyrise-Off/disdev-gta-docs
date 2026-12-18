@@ -4,6 +4,7 @@ parent: "Alkohol"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/alcohol/am-beer.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/brands/alcohol.html"
@@ -23,7 +24,7 @@ nav_url: "/pl/gta-v/brands/alcohol.html"
 <div><dt>Parodia</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Założona</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Symbol giełdowy</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Plik logo</dt><dd><span class="vval"><code>AMBeer-GTAIV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([A.M. Beer](https://gta.fandom.com/wiki/A.M._Beer)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

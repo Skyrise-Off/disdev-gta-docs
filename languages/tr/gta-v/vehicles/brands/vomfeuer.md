@@ -4,6 +4,7 @@ parent: "Araç markaları"
 grand_parent: "Araçlar"
 nav_exclude: true
 permalink: "/tr/gta-v/vehicles/brands/vomfeuer.html"
+description: "Avusturyalı silah üreticisi; oyun verilerinde yalnızca bir askerî römorkta araç markası olarak görünür."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/brands/"

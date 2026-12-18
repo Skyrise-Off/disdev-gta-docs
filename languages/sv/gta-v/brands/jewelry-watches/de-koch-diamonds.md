@@ -4,6 +4,7 @@ parent: "Smycken och klockor"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/jewelry-watches/de-koch-diamonds.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/brands/jewelry-watches.html"
@@ -18,7 +19,7 @@ nav_url: "/sv/gta-v/brands/jewelry-watches.html"
 <small>Logga: [GTA Wiki](https://gta.fandom.com/wiki/File:DeKoch-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Typ</dt><dd><span class="vval">Jewelry Store</span></dd></div>
+<div><dt>Typ</dt><dd><span class="vval">Jewelry store</span></dd></div>
 <div><dt>Spel</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodi på</dt><dd><span class="vval">De Beers</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
@@ -38,3 +39,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([De Koch Diamonds](https://gta.fandom.com/wiki/De_Koch_Diamonds)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

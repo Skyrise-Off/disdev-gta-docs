@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 15
 nav_exclude: true
 permalink: "/hu/gta-v/missions/story/the-jewel-store-job.html"
+description: "Ez a küldetés rablás: The Jewel Store Job."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Ez a küldetés rablás: [The Jewel Store Job](../../heists/the-jewel-store-job.
 - Ammu-Nation: Special Carbine
 
 <small>Források: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

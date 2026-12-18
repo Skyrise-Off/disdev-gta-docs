@@ -4,6 +4,7 @@ parent: "Public services"
 grand_parent: "Roleplay jobs"
 nav_order: 13
 nav_exclude: true
+description: "The county sheriff, for the rural areas and the roads outside the city."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

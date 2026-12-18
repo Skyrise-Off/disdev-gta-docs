@@ -81,7 +81,7 @@
 {%- endunless -%}
 {%- endfor -%}
 
-<nav aria-label="Breadcrumb" class="breadcrumb-nav">
+<nav aria-label="{{ site.data.i18n[page.lang].breadcrumb }}" class="breadcrumb-nav">
   <ol class="breadcrumb-nav-list">
     {%- for nav_breadcrumb in nav_breadcrumbs %}
     <li class="breadcrumb-nav-list-item">{{ nav_breadcrumb }}</li>

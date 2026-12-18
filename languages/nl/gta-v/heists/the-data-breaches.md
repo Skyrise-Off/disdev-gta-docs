@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 12
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-data-breaches.html"
+description: "Akte I van The Doomsday Heist. Samen met Lester en Avon Hertz vecht de crew zich door een aangevallen IAA-basis, zuivert de serververdieping en slaat de…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/2e/TheDataBreaches-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Data Breaches" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akte I van The Doomsday Heist. Samen met Lester en Avon Hertz vecht de crew zich door een aangevallen IAA-basis, zuivert de serververdieping en slaat de aanval af met de geschutskoepels van de basis.
 

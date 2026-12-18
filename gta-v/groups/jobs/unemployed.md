@@ -4,6 +4,7 @@ parent: "Farming and daily life"
 grand_parent: "Roleplay jobs"
 nav_order: 32
 nav_exclude: true
+description: "The starting job of every player in ESX Legacy, QBCore and Qbox."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

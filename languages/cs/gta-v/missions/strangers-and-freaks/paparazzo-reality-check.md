@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 99
 nav_exclude: true
 permalink: "/cs/gta-v/missions/strangers-and-freaks/paparazzo-reality-check.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Zdroje: GTA Wiki ([Paparazzo - Reality Check](https://gta.fandom.com/wiki/Paparazzo_-_Reality_Check)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

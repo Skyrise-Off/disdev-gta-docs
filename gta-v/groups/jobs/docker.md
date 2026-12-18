@@ -4,6 +4,7 @@ parent: "Transport and delivery"
 grand_parent: "Roleplay jobs"
 nav_order: 35
 nav_exclude: true
+description: "Loading and moving containers in the harbour."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

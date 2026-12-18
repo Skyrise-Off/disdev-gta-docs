@@ -4,6 +4,7 @@ parent: "Fastfood"
 grand_parent: "Virksomheder"
 nav_exclude: true
 permalink: "/da/gta-v/companies/fast-food/cluckin-bell.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/companies/fast-food.html"
@@ -23,7 +24,7 @@ nav_url: "/da/gta-v/companies/fast-food.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">1917</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval"><code>LCN: CLK</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>CluckinBell-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Cluckin' Bell (HD Universe)](https://gta.fandom.com/wiki/Cluckin'_Bell_%28HD_Universe%29)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

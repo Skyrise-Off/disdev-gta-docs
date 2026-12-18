@@ -4,6 +4,7 @@ parent: "Mărci de vehicule"
 grand_parent: "Vehicule"
 nav_exclude: true
 permalink: "/ro/gta-v/vehicles/brands/willard.html"
+description: "Producător american de sedanuri și coupé-uri de lux."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/brands/"

@@ -5,6 +5,7 @@ grand_parent: "Missions"
 nav_order: 47
 nav_exclude: true
 permalink: "/fr/gta-v/missions/story/the-paleto-score.html"
+description: "Cette mission est un braquage : The Paleto Score."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Cette mission est un braquage : [The Paleto Score](../../heists/the-paleto-score
 
 
 <small>Sources: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Les noms de scripts sont les fichiers des scripts du jeu (`.ysc`), vérifiés dans la copie décompilée publique : l’identifiant entre parenthèses est la chaîne de mission trouvée dans le script. Consulté le 2026-12-13.</small>
+
+<small>Les descriptions techniques sont en anglais.</small>

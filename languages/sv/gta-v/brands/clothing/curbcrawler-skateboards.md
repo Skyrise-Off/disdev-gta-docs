@@ -4,6 +4,7 @@ parent: "Klädmärken"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/clothing/curbcrawler-skateboards.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/brands/clothing.html"

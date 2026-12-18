@@ -4,6 +4,7 @@ parent: "Snabbmat"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/fast-food/up-n-atom-burger.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/fast-food.html"
@@ -23,7 +24,7 @@ nav_url: "/sv/gta-v/companies/fast-food.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">1947</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>LCN: UPA</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>UpNAtom-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Up-n-Atom Burger](https://gta.fandom.com/wiki/Up-n-Atom_Burger)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

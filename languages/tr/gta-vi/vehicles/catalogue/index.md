@@ -134,6 +134,7 @@ cards:
     badge: "3 araç"
 permalink: "/tr/gta-vi/vehicles/catalogue/"
 icon: "layout-grid"
+description: "GTA Wiki'nin GTA VI için listelediği 306 aracın tamamı, sınıf başına bir sayfa."
 lang: "tr"
 generated: true
 ---

@@ -6,6 +6,7 @@ nav_order: 16
 has_toc: false
 permalink: "/hu/gta-v/brands/other.html"
 icon: "tag"
+description: "2 márka, ábécérendben. Minden márkának külön oldala van."
 lang: "hu"
 generated: true
 ---
@@ -22,3 +23,5 @@ generated: true
 </div>
 
 Forrás: a GTA Wiki [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) kategóriája, a márkakategóriákkal (Fashion brands, Alcohol brands…) összevetve, a MediaWiki API-n át olvasva. Megtekintve: 2026-12-13.
+
+<small>A műszaki leírások angol nyelvűek.</small>

@@ -4,6 +4,7 @@ parent: "Assicurazioni"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/insurance/mors-mutual-insurance.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/insurance.html"
@@ -23,7 +24,7 @@ nav_url: "/it/gta-v/companies/insurance.html"
 <div><dt>Parodia di</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondata</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Simbolo di borsa</dt><dd><span class="vval"><code>LCN: MOR</code></span></dd></div>
-<div><dt>Stato</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stato</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>File del logo</dt><dd><span class="vval"><code>MorsMutual-Logo-GTAV.png</code></span></dd></div>
 </dl>
 
@@ -37,3 +38,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Mors Mutual Insurance](https://gta.fandom.com/wiki/Mors_Mutual_Insurance)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

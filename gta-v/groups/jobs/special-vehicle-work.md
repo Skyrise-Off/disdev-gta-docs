@@ -4,6 +4,7 @@ parent: "GTA Online jobs"
 grand_parent: "Jobs"
 nav_order: 11
 nav_exclude: true
+description: "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused,…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

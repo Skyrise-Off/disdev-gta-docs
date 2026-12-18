@@ -4,6 +4,7 @@ parent: "Frameworkuri"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/ro/fivem/frameworks/qbox.html"
+description: "A fork of QBCore by former QBCore contributors, focused on performance and security and built on ox_lib and ox_inventory. A bridge keeps most QBCore scripts…"
 lang: "ro"
 generated: true
 ---

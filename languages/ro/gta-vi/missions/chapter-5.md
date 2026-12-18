@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 5
 has_toc: false
 permalink: "/ro/gta-vi/missions/chapter-5.html"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Capitolul 5: Top of the World, Ma
 
 Vice City.
-
-<small>Descrierile tehnice sunt în engleză.</small>
 
 <section class="dd-mission"><p><strong>1. Bird in the Hand</strong></p><dl class="dd-facts"><div><dt>Personaj</dt><dd><span class="vval">Jason și Lucia</span></dd></div><div><dt>Dată de</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Loc</dt><dd><span class="vval">Penthouse, coast guard HQ, Mile Zero</span></dd></div><div><dt>Încredere</dt><dd><span class="vval">Confirmat de mai multe surse</span></dd></div></dl><details class="dd-spoiler"><summary>Rezumat (spoiler)</summary>Steal a helicopter for the next operation.</details></section>
 
@@ -38,3 +37,5 @@ Vice City.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Consultat la 2026-12-17.
+
+<small>Descrierile tehnice sunt în engleză.</small>

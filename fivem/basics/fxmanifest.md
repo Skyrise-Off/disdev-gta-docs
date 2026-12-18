@@ -3,6 +3,7 @@ title: "fxmanifest.lua"
 parent: "FiveM basics"
 grand_parent: "FiveM"
 nav_order: 2
+description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
 lang: "en"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Fahrzeugmarken"
 grand_parent: "Fahrzeuge und Marken"
 nav_exclude: true
 permalink: "/de/gta-vi/vehicles/brands/hvy.html"
+description: "3 Fahrzeuge dieser Marke in der Wiki-Liste."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/vehicles/brands/"

@@ -460,6 +460,7 @@ cards:
     badge: "3 modell"
 permalink: "/hu/gta-v/vehicles/brands/"
 icon: "tag"
+description: "A GTA univerzum összes járműmárkája, amely a GTA Wiki „Vehicle manufacturers” kategóriájában, annak listaoldalán és a játék adataiban szerepel."
 lang: "hu"
 generated: true
 ---

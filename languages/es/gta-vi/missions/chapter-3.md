@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
 permalink: "/es/gta-vi/missions/chapter-3.html"
+description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Capítulo 3: Tits Ass Drug Money
 
 Vice City.
-
-<small>Las descripciones técnicas están en inglés.</small>
 
 <section class="dd-mission"><p><strong>1. Welcome to Vice City</strong></p><dl class="dd-facts"><div><dt>Personaje</dt><dd><span class="vval">Jason y Lucia</span></dd></div><div><dt>Dada por</dt><dd><span class="vval">Dre'Quan</span></dd></div><div><dt>Lugar</dt><dd><span class="vval">Jack of Hearts, Bayside apartment</span></dd></div><div><dt>Fiabilidad</dt><dd><span class="vval">Confirmado por varias fuentes</span></dd></div></dl><details class="dd-spoiler"><summary>Resumen (spoiler)</summary>Arrive in Vice City, visit a club and get the apartment keys.</details></section>
 
@@ -76,3 +75,5 @@ Vice City.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Consultado el 2026-12-17.
+
+<small>Las descripciones técnicas están en inglés.</small>

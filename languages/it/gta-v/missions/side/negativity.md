@@ -5,6 +5,7 @@ grand_parent: "Missioni"
 nav_order: 79
 nav_exclude: true
 permalink: "/it/gta-v/missions/side/negativity.html"
+description: "Il wiki non elenca obiettivi della medaglia d’oro."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/side-missions.html"

@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 19
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-cluckin-bell-farm-raid.html"
+description: "O serie în stil de jaf, fără cerințe de rang sau proprietate, oferită de ofițerul LSPD Vincent Effenburger. După cinci misiuni de pregătire, jucătorul atacă…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432" alt="The Cluckin' Bell Farm Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 O serie în stil de jaf, fără cerințe de rang sau proprietate, oferită de ofițerul LSPD Vincent Effenburger. După cinci misiuni de pregătire, jucătorul atacă o operațiune de cocaină a unui cartel ascunsă în fabrica Cluckin' Bell din Paleto Bay, intrând cu un tren de marfă, cu abordarea stabilită în ultima pregătire.
 

@@ -5,6 +5,7 @@ grand_parent: "Meserii"
 nav_order: 11
 nav_exclude: true
 permalink: "/ro/gta-v/groups/jobs/special-vehicle-work.html"
+description: "Missions planned by SecuroServ with modified vehicles, started from the office computer. Each one is unlocked after four more Vehicle Cargo cars warehoused,…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

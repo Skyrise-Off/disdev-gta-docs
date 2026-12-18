@@ -4,6 +4,7 @@ parent: "Marchi di abbigliamento"
 grand_parent: "Marchi"
 nav_exclude: true
 permalink: "/it/gta-v/brands/clothing/eris.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/brands/clothing.html"
@@ -37,3 +38,5 @@ I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui 
 
 
 <small>Fonti: GTA Wiki ([Eris (HD Universe)](https://gta.fandom.com/wiki/Eris_%28HD_Universe%29)). Consultato il 2026-12-13.</small>
+
+<small>Le descrizioni tecniche sono in inglese.</small>

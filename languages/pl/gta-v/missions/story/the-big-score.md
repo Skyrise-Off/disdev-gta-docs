@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 70
 nav_exclude: true
 permalink: "/pl/gta-v/missions/story/the-big-score.html"
+description: "Ta misja jest napadem: The Big Score."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Ta misja jest napadem: [The Big Score](../../heists/the-big-score.md).
 
 
 <small>Źródła: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

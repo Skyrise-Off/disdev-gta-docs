@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/sv/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Vapentillverkare: automatkarbiner, hagelgevär, kulsprutor, raketgevär."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/weapons/manufacturers/"

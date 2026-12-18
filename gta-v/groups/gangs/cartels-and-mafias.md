@@ -4,6 +4,7 @@ parent: "Gangs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
 has_toc: false
+description: "Sources: GTA Wiki, gta-v-data-dumps. Consulted on 2026-12-17."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

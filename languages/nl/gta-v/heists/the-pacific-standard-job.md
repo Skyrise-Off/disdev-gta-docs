@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 11
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-pacific-standard-job.html"
+description: "In de laatste van de oorspronkelijke overvallen beroven vier spelers het hoofdkantoor van de Pacific Standard. Twee spelers houden het publiek in bedwang…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 In de laatste van de oorspronkelijke overvallen beroven vier spelers het hoofdkantoor van de Pacific Standard. Twee spelers houden het publiek in bedwang terwijl de anderen met thermische ladingen door de veiligheidshekken branden en de kluis hacken; daarna vlucht de crew op Lectro-motoren, springt van een brug over een canyon en daalt met een parachute af naar een boot.
 

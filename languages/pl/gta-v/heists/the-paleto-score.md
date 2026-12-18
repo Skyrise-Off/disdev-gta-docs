@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 4
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-paleto-score.html"
+description: "Michael, Trevor, wynajęty strzelec i Franklin napadają na mały bank w Paleto Bay, by sfinansować późniejszą akcję dla FIB. W ciężkich pancerzach…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/20/ThePaletoScore-GTA5.png/revision/latest?cb=20131026173822" alt="The Paleto Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
 
 Michael, Trevor, wynajęty strzelec i Franklin napadają na mały bank w Paleto Bay, by sfinansować późniejszą akcję dla FIB. W ciężkich pancerzach skradzionych z wojskowego konwoju napastnicy przechodzą przez szeregi policji i wojska, a Franklin zabiera ich buldożerem, po czym uciekają pociągiem towarowym; większość łupu trafia do FIB.
 

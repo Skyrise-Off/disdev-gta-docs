@@ -3,6 +3,7 @@ title: "IPLs: Import/Export"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "16 IPL(s), in alphabetical order. DLC pack(s): mpimportexport."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

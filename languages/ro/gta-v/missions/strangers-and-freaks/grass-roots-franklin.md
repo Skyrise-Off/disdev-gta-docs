@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 90
 nav_exclude: true
 permalink: "/ro/gta-v/missions/strangers-and-freaks/grass-roots-franklin.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"

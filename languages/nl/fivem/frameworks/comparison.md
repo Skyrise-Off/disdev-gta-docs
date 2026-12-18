@@ -4,6 +4,7 @@ parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 10
 permalink: "/nl/fivem/frameworks/comparison.html"
+description: "Dezelfde taak in elk framework. De exacte namen komen uit de documentatie van elk framework; controleer je versie."
 lang: "nl"
 generated: true
 ---
@@ -31,5 +32,7 @@ Dezelfde taak in elk framework. De exacte namen komen uit de documentatie van el
 | Spelergegevens (client) | <code>ESX.GetPlayerData()</code> | <code>QBCore.Functions.GetPlayerData()</code> | <code>exports['qb-core']:GetCoreObject().Functions.GetPlayerData() -- qb-core bridge</code> | <code>-- client OxPlayer: userId, charId, stateId, get(), getGroup()</code> |
 | Geldrekeningen | `money`, `bank`, `black_money` | `cash`, `bank`, `crypto` (dirty money is the `markedbills` item) | `cash`, `bank`, `crypto` (as QBCore); dirty money is the ox_inventory item `black_money` in the recipe | Bank accounts (OxAccount) owned by a character or a group; cash is the `money` item of ox_inventory |
 | Licentie | GPL-3.0 | GPL-3.0 | GPL-3.0 | LGPL-3.0 |
+
+<small>Technische beschrijvingen zijn in het Engels.</small>
 
 <small>Versies: laatste release of manifestversie, gezien op 2026-12-13.</small>

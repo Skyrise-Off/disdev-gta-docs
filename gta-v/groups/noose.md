@@ -4,6 +4,7 @@ parent: "Federal agencies"
 grand_parent: "Factions"
 nav_order: 22
 nav_exclude: true
+description: "A federal department with a Tactical Response Unit. Its headquarters is in Palomino Highlands and it has a branch at Los Santos International Airport. The…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

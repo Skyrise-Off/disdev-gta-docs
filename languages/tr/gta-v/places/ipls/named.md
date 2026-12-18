@@ -4,6 +4,7 @@ parent: "IPL’ler"
 grand_parent: "Yerler"
 nav_exclude: true
 permalink: "/tr/gta-v/places/ipls/named.html"
+description: "Yeri ve amacı verilerde adlandırılan 279 IPL, türe göre."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/places/ipls/"

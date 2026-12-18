@@ -4,6 +4,7 @@ parent: "IPL’ler"
 grand_parent: "Yerler"
 nav_exclude: true
 permalink: "/tr/gta-v/places/ipls/base-game.html"
+description: "84 IPL, alfabetik sırayla. DLC paket(ler)i: basegame."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/places/ipls/"

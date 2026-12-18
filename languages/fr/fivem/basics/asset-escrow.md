@@ -4,6 +4,7 @@ parent: "Bases de FiveM"
 grand_parent: "FiveM"
 nav_order: 9
 permalink: "/fr/fivem/basics/asset-escrow.html"
+description: "L'Asset Escrow est la protection de Cfx pour les ressources payantes : le code est chiffré et un serveur qui ne possède pas l'asset ne peut pas le démarrer…"
 lang: "fr"
 generated: true
 ---

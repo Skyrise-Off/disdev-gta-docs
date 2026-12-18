@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 19
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-cluckin-bell-farm-raid.html"
+description: "Une série de missions façon braquage, sans condition de rang ni de propriété, confiée par l'agent du LSPD Vincent Effenburger. Après cinq missions de…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

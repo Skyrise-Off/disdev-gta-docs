@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/hu/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Amit a játék foglalkozásként mutat, majd az ESX Legacy, a QBCore és a Qbox alapértelmezett foglalkozásai, végül roleplay-ötletek, amelyek egy foglalkozást a…"
 lang: "hu"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Foglalkozások
 
 Amit a játék foglalkozásként mutat, majd az ESX Legacy, a QBCore és a Qbox alapértelmezett foglalkozásai, végül roleplay-ötletek, amelyek egy foglalkozást a játék járműveihez és pedjeihez kötnek.
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 {% include cards.html items=page.cards %}

@@ -3,6 +3,7 @@ title: "Fathom"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Japanese maker of premium SUVs and coupes."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

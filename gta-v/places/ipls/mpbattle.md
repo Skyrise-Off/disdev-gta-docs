@@ -3,6 +3,7 @@ title: "IPLs: After Hours"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "61 IPL(s), in alphabetical order. DLC pack(s): mpbattle."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

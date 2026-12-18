@@ -4,6 +4,7 @@ parent: "Vybavení"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/equipment/rooster.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/brands/equipment.html"
@@ -23,7 +24,7 @@ nav_url: "/cs/gta-v/brands/equipment.html"
 <div><dt>Parodie na</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Založeno</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Burzovní symbol</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Stav</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stav</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Soubor loga</dt><dd><span class="vval"><code>Rooster-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Rooster](https://gta.fandom.com/wiki/Rooster)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

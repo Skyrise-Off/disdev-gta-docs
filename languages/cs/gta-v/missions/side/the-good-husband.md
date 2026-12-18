@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 74
 nav_exclude: true
 permalink: "/cs/gta-v/missions/side/the-good-husband.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/side-missions.html"

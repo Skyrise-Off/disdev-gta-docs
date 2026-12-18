@@ -41,6 +41,7 @@ cards:
     icon: "tool"
 permalink: "/pl/fivem/"
 icon: "code"
+description: "Kompendium dla twórców FiveM: jak działa zasób, główne frameworki i biblioteki oraz narzędzia społeczności. Każda strona podaje swoje źródła."
 lang: "pl"
 generated: true
 ---

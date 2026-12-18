@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 18
 nav_exclude: true
 permalink: "/de/gta-v/heists/salvage-yard-robberies.html"
+description: "An der Planungswand eines Salvage Yard wählt der Spieler eines von drei wöchentlich wechselnden Zielfahrzeugen, erledigt ein Auskundschaften,…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/de/SalvageYardRobberies-GTAOe-NewswirePromo.jpg/revision/latest?cb=20231212153102" alt="Salvage Yard Robberies" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
 
 An der Planungswand eines Salvage Yard wählt der Spieler eines von drei wöchentlich wechselnden Zielfahrzeugen, erledigt ein Auskundschaften, Planungsarbeiten und Raubaufgaben und stiehlt dann das Auto. Es kann an Yusuf Amir verkauft oder verschrottet werden, und einige Ziele lassen sich später als eigene Fahrzeuge beanspruchen.
 

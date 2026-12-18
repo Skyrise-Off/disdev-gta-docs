@@ -4,6 +4,7 @@ parent: "Police and sheriff"
 grand_parent: "Factions"
 nav_order: 24
 nav_exclude: true
+description: "The authority that runs Bolingbroke Penitentiary. The game has a prison guard ped and two prisoner peds."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

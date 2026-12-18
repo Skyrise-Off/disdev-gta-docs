@@ -4,6 +4,7 @@ parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/keys-drug-runners.html"
+description: "Jason worked for local drug runners in the Keys after his time in the Army. Brian Heder is described as a classic drug runner from the golden age of…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

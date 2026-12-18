@@ -30,6 +30,7 @@ cards:
     icon: "world"
 permalink: "/hu/gta-v/missions/"
 icon: "flag"
+description: "A GTA V összes küldetése: a történetküldetések (mindegyik külön oldalon), a mellékküldetések, a Strangers and Freaks és a GTA Online kapcsolati küldetései.…"
 lang: "hu"
 generated: true
 ---

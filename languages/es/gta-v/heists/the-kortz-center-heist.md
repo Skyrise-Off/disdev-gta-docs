@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 22
 nav_exclude: true
 permalink: "/es/gta-v/heists/the-kortz-center-heist.html"
+description: "El Sr. Faber contrata al jugador para robar un cuadro valioso de la cámara del museo de arte del Kortz Center, planificado desde el Art Studio de una…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/es/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Imagen: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 El Sr. Faber contrata al jugador para robar un cuadro valioso de la cámara del museo de arte del Kortz Center, planificado desde el Art Studio de una mansión. Como Cayo Perico, se puede hacer en solitario, entrando por la puerta del personal, la claraboya, el muelle de carga o las alcantarillas, y la recompensa baja si quedan grabaciones de las cámaras o guardias testigos; el líder puede quedarse el cuadro como decoración en lugar de venderlo.
 

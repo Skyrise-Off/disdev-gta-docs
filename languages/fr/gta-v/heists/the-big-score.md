@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 6
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-big-score.html"
+description: "Le dernier braquage de l'histoire vise les réserves d'or de l'Union Depository. L'équipe détourne des fourgons blindés et sort l'or déguisée avant de passer…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/story-mode.html"

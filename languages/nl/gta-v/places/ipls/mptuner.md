@@ -4,6 +4,7 @@ parent: "IPL's"
 grand_parent: "Locaties"
 nav_exclude: true
 permalink: "/nl/gta-v/places/ipls/mptuner.html"
+description: "7 IPL('s), alfabetisch. DLC-pakket(ten): mptuner."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/places/ipls/"

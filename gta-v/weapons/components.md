@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 21
 search_exclude: true
 icon: "puzzle"
+description: "The 455 weapon components of the game, by type, with the weapons that accept each one."
 lang: "en"
 generated: true
 ---

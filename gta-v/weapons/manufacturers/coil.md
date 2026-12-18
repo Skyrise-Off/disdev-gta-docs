@@ -46,6 +46,7 @@ cards:
     fit: "contain"
     text: "WEAPON_STUNGUN_MP"
     icon: "crosshair"
+description: "Electric car maker that also makes electric and heavy weapons. See also the Coil vehicle brand."
 lang: "en"
 generated: true
 nav_url: "/gta-v/weapons/manufacturers/"

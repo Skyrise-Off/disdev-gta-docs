@@ -5,6 +5,7 @@ grand_parent: "Missões"
 nav_order: 136
 nav_exclude: true
 permalink: "/pt-br/gta-v/missions/strangers-and-freaks/vinewood-souvenirs-mark.html"
+description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
@@ -40,3 +41,5 @@ nav_url: "/pt-br/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Fontes: GTA Wiki ([Vinewood Souvenirs - Mark](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Mark)). Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

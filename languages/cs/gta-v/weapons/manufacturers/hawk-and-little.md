@@ -101,6 +101,7 @@ cards:
     text: "WEAPON_SMOKEGRENADE"
     icon: "bomb"
 permalink: "/cs/gta-v/weapons/manufacturers/hawk-and-little.html"
+description: "Výrobce zbraní: pistole, samopaly, pušky bullpup, granáty a granátomety."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/weapons/manufacturers/"

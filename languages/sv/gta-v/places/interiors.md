@@ -38,6 +38,7 @@ cards:
     badge: "42"
 permalink: "/sv/gta-v/places/interiors.html"
 icon: "home"
+description: "Speldatans 296 interiörer (MLO), med DLC-paketet som lägger till dem och deras position. En interiör som placerats flera gånger visar första positionen och…"
 lang: "sv"
 generated: true
 ---

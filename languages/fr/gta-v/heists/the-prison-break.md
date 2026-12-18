@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 8
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-prison-break.html"
+description: "Quatre joueurs font évader le scientifique Maxim Rashkovsky de Bolingbroke. Deux entrent déguisés en gardien et en détenu à bord d'un bus de transfert volé,…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

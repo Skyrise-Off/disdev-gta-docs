@@ -3,6 +3,7 @@ title: "Framework comparison"
 parent: "Frameworks"
 grand_parent: "FiveM"
 nav_order: 10
+description: "The same task in each framework. Exact names come from each framework's documentation; check the version you run."
 lang: "en"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Místa"
 nav_exclude: true
 permalink: "/cs/gta-v/places/ipls/title-updates.html"
+description: "215 IPL, abecedně. Balíček (balíčky) DLC: patchday1ng, patchday27ng, patchday2ng, patchday3ng."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/places/ipls/"

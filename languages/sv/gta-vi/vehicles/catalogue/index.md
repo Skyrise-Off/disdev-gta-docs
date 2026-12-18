@@ -134,6 +134,7 @@ cards:
     badge: "3 fordon"
 permalink: "/sv/gta-vi/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Alla 306 fordon som GTA-wikin listar för GTA VI, en sida per klass."
 lang: "sv"
 generated: true
 ---

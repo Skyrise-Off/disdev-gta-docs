@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/pt-br/gta-v/heists/"
 icon: "moneybag"
+description: "Todos os golpes do modo história do GTA V e do GTA Online, com seus preparativos, equipe e abordagens. Os nomes de golpes, missões, locais e abordagens…"
 lang: "pt-br"
 generated: true
 ---

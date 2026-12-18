@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 6
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-big-score.html"
+description: "Historiens sidste kup går efter guldreserverne i Union Depository. Holdet kaprer enten panservogne og kører guldet ud i forklædning, før de skifter til…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047" alt="The Big Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
 
 Historiens sidste kup går efter guldreserverne i Union Depository. Holdet kaprer enten panservogne og kører guldet ud i forklædning, før de skifter til tunede Gauntlets (Subtle), eller borer sig ind i boksen og løfter guldet ud med helikopter til et kørende tog (Obvious).
 

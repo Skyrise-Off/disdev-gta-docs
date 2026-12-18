@@ -146,6 +146,7 @@ cards:
     icon: "steering-wheel"
 permalink: "/ro/gta-v/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Toate cele 921 de vehicule ale jocului, câte o pagină pe clasă. Fiecare vehicul are imagine, nume afișat, nume de model, hash, DLC și marcă."
 lang: "ro"
 generated: true
 ---

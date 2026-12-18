@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 14
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-doomsday-scenario.html"
+description: "A The Doomsday Heist III. felvonása és fináléja. A csapat egy páncélozott járművel behajt egy titkos bázisra a Mount Chiliad alatt, konzolokat tör fel egy…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/TheDoomsdayScenario-GTAO-JobImage.jpg/revision/latest?cb=20230921114031" alt="The Doomsday Scenario" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 A The Doomsday Heist III. felvonása és fináléja. A csapat egy páncélozott járművel behajt egy titkos bázisra a Mount Chiliad alatt, konzolokat tör fel egy rakétaindítás megállítására, az orbitális ágyúval elpusztítja a mesterséges intelligencia szervereit, végül jetpackekkel üldözőbe veszi Avon Hertzet.
 

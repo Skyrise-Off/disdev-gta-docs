@@ -5,6 +5,7 @@ grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
 has_toc: false
 permalink: "/sv/gta-v/groups/jobs/frameworks.html"
+description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"
@@ -15,8 +16,6 @@ nav_url: "/sv/gta-vi/groups/jobs.html"
 # Frameworkens standardjobb
 
 Standardyrken och standardgäng i ramverken
-
-<small>Tekniska beskrivningar är på engelska.</small>
 
 ## ESX Legacy
 
@@ -85,3 +84,5 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Gäng:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Hämtad 2026-12-17.
+
+<small>Tekniska beskrivningar är på engelska.</small>

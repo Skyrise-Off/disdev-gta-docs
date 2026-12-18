@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/hu/gta-v/groups/factions.html"
 icon: "flag"
+description: "A GTA V és a GTA Online rendőrsége, szövetségi hivatalai, tűzoltósága és mentőszolgálata, hadserege és magánbiztonsága. Minden lap megadja a ped-modelleket,…"
 lang: "hu"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Frakciók
 
 A GTA V és a GTA Online rendőrsége, szövetségi hivatalai, tűzoltósága és mentőszolgálata, hadserege és magánbiztonsága. Minden lap megadja a ped-modelleket, járműveket, őrsöket és a játék kapcsolati csoportját.
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 {% include cards.html items=page.cards %}

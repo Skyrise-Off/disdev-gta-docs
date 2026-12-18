@@ -4,6 +4,7 @@ parent: "Eğitimler"
 grand_parent: "FiveM"
 nav_order: 2
 permalink: "/tr/fivem/tutorials/install-linux.html"
+description: "Run FXServer on a Debian or Ubuntu machine (VPS or dedicated server), keep it running in the background, and manage it with txAdmin."
 lang: "tr"
 generated: true
 ---

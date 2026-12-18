@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 22
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-kortz-center-heist.html"
+description: "M. Faber engage le joueur pour voler un tableau de valeur dans la salle des coffres du musée d'art du Kortz Center, en préparant le coup depuis l'Art Studio…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

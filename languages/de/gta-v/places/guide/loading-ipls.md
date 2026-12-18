@@ -4,6 +4,7 @@ parent: "Entwicklerleitfaden"
 grand_parent: "Orte"
 nav_order: 2
 permalink: "/de/gta-v/places/guide/loading-ipls.html"
+description: "An IPL is loaded by name, from the client, with three natives. The hard part is not the calls: it is knowing which IPLs go together, which ones you must…"
 lang: "de"
 generated: true
 ---

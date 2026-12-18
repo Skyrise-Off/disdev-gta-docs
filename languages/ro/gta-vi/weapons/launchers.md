@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 10
 has_toc: false
 permalink: "/ro/gta-vi/weapons/launchers.html"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 ---

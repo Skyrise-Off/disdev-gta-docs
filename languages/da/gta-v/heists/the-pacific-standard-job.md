@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 11
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-pacific-standard-job.html"
+description: "I det sidste af de oprindelige kup røver fire spillere Pacific Standards hovedafdeling. To spillere holder mængden i skak, mens de andre brænder sig gennem…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 I det sidste af de oprindelige kup røver fire spillere Pacific Standards hovedafdeling. To spillere holder mængden i skak, mens de andre brænder sig gennem sikkerhedsgitrene med termiske ladninger og hacker boksen; holdet flygter derefter på Lectro-motorcykler, springer ud fra en bro over en kløft og lander med faldskærm ved en båd.
 

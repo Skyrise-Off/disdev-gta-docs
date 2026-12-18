@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 8
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-prison-break.html"
+description: "Quatro jogadores libertam o cientista Maxim Rashkovsky de Bolingbroke. Dois entram disfarçados de guarda e de detento em um ônibus de transferência roubado,…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254" alt="The Prison Break" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Quatro jogadores libertam o cientista Maxim Rashkovsky de Bolingbroke. Dois entram disfarçados de guarda e de detento em um ônibus de transferência roubado, um destrói o ônibus verdadeiro e dá cobertura aérea de um helicóptero, e o piloto leva todos embora em um avião de contrabando enquanto escapa de caças.
 

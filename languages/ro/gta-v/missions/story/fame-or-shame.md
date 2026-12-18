@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 21
 nav_exclude: true
 permalink: "/ro/gta-v/missions/story/fame-or-shame.html"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
@@ -41,3 +42,5 @@ nav_url: "/ro/gta-v/missions/story-mode.html"
 
 
 <small>Surse: GTA Wiki ([Fame or Shame (mission)](https://gta.fandom.com/wiki/Fame_or_Shame_%28mission%29)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

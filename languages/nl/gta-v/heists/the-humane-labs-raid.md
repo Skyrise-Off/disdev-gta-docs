@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 9
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-humane-labs-raid.html"
+description: "Nadat een EMP de stroom van het complex heeft uitgeschakeld, springt een grondteam van twee spelers met een parachute boven Humane Labs, neemt de…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Nadat een EMP de stroom van het complex heeft uitgeschakeld, springt een grondteam van twee spelers met een parachute boven Humane Labs, neemt de onderzoeksgegevens mee en ontsnapt door een ondergelopen koeltunnel. De andere twee spelers vliegen erboven een Valkyrie-gevechtshelikopter om Merryweather tegen te houden en pikken daarna het grondteam op het strand op.
 

@@ -5,6 +5,7 @@ grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
 has_toc: false
 permalink: "/ro/gta-v/groups/factions/armed-forces.html"
+description: "Surse: GTA Wiki, gta-v-data-dumps. Consultat la 2026-12-17."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"
@@ -19,3 +20,5 @@ nav_url: "/ro/gta-vi/groups/factions.html"
 </div>
 
 Surse: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Consultat la 2026-12-17.
+
+<small>Descrierile tehnice sunt în engleză.</small>

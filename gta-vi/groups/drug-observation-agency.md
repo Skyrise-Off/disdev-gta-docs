@@ -3,6 +3,7 @@ title: "Drug Observation Agency (DOA)"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Federal anti-drug agency seen only through a tourist warning about fake DOA agents and posters; a news reporter wrongly names LTF agents as DOA."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

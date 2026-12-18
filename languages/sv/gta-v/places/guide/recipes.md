@@ -4,6 +4,7 @@ parent: "Utvecklarguide"
 grand_parent: "Platser"
 nav_order: 4
 permalink: "/sv/gta-v/places/guide/recipes.html"
+description: "Four short, tested-pattern recipes: load a property with a style, switch the style for everyone from the server, detect \"player is inside\" without a…"
 lang: "sv"
 generated: true
 ---

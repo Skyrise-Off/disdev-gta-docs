@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/nl/gta-v/groups/gangs.html"
 icon: "users"
+description: "De bendes en criminele organisaties van GTA V en GTA Online. Elk blad geeft de ped-modellen, voertuigen en gebieden van de groep, de vijanden en bondgenoten…"
 lang: "nl"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Bendes
 
 De bendes en criminele organisaties van GTA V en GTA Online. Elk blad geeft de ped-modellen, voertuigen en gebieden van de groep, de vijanden en bondgenoten en de relatiegroep die het spel aan de peds geeft.
-
-<small>Technische beschrijvingen zijn in het Engels.</small>
 
 {% include cards.html items=page.cards %}

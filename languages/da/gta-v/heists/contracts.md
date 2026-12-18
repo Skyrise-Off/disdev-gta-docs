@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 17
 nav_exclude: true
 permalink: "/da/gta-v/heists/contracts.html"
+description: "Røverikontrakter fra opgavetavlen i en Auto Shop. Hver kontrakt har to planlægningsmissioner i Freemode og en finale, der skal køres i en bil af klassen…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641" alt="Contracts (Auto Shop Robbery Contracts)" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
 
 Røverikontrakter fra opgavetavlen i en Auto Shop. Hver kontrakt har to planlægningsmissioner i Freemode og en finale, der skal køres i en bil af klassen Tuner; der er otte i alt, og Union Depository Contract, der kom til senere, betaler mest.
 

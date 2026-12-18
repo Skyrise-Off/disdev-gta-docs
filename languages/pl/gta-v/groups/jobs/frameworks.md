@@ -5,6 +5,7 @@ grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 has_toc: false
 permalink: "/pl/gta-v/groups/jobs/frameworks.html"
+description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"
@@ -15,8 +16,6 @@ nav_url: "/pl/gta-vi/groups/jobs.html"
 # Domyślne prace frameworków
 
 Domyślne zawody i gangi frameworków
-
-<small>Opisy techniczne są po angielsku.</small>
 
 ## ESX Legacy
 
@@ -85,3 +84,5 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Gangi:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Sprawdzono 2026-12-17.
+
+<small>Opisy techniczne są po angielsku.</small>

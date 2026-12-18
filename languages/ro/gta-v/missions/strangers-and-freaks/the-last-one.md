@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 146
 nav_exclude: true
 permalink: "/ro/gta-v/missions/strangers-and-freaks/the-last-one.html"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
@@ -40,3 +41,5 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Surse: GTA Wiki ([The Last One](https://gta.fandom.com/wiki/The_Last_One)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

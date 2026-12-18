@@ -4,6 +4,7 @@ parent: "Banche"
 grand_parent: "Aziende"
 nav_exclude: true
 permalink: "/it/gta-v/companies/banks/pacific-standard-public-deposit-bank.html"
+description: "I luoghi sono quelli nominati dal GTA Wiki; non fornisce coordinate, quindi qui restano sconosciute."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/companies/banks.html"

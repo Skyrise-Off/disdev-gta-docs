@@ -36,6 +36,7 @@ cards:
     fit: "contain"
     badge: "5"
 permalink: "/fr/gta-v/groups/jobs/roleplay.html"
+description: "Ces métiers sont des idées de roleplay, pas quelque chose que le jeu montre : seuls les noms et grades viennent du code public des frameworks."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"
@@ -46,8 +47,6 @@ nav_url: "/fr/gta-vi/groups/jobs.html"
 # Métiers roleplay
 
 Ces métiers sont des idées de roleplay, pas quelque chose que le jeu montre : seuls les noms et grades viennent du code public des frameworks.
-
-<small>Les descriptions techniques sont en anglais.</small>
 
 {% include cards.html items=page.cards %}
 

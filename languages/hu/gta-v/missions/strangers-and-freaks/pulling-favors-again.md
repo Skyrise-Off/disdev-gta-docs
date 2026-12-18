@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 149
 nav_exclude: true
 permalink: "/hu/gta-v/missions/strangers-and-freaks/pulling-favors-again.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/hu/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Források: GTA Wiki ([Pulling Favors Again](https://gta.fandom.com/wiki/Pulling_Favors_Again)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

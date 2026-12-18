@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 15
 nav_exclude: true
 permalink: "/ro/gta-v/missions/story/the-jewel-store-job.html"
+description: "Această misiune este un jaf: The Jewel Store Job."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Această misiune este un jaf: [The Jewel Store Job](../../heists/the-jewel-store
 - Ammu-Nation: Special Carbine
 
 <small>Surse: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

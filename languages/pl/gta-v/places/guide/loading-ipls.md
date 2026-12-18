@@ -4,6 +4,7 @@ parent: "Poradnik dla deweloperów"
 grand_parent: "Miejsca"
 nav_order: 2
 permalink: "/pl/gta-v/places/guide/loading-ipls.html"
+description: "An IPL is loaded by name, from the client, with three natives. The hard part is not the calls: it is knowing which IPLs go together, which ones you must…"
 lang: "pl"
 generated: true
 ---

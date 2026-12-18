@@ -6,6 +6,7 @@ nav_order: 6
 has_toc: false
 permalink: "/es/gta-v/brands/household.html"
 icon: "tag"
+description: "7 marcas, por orden alfabético. Cada marca tiene su página."
 lang: "es"
 generated: true
 ---
@@ -27,3 +28,5 @@ generated: true
 </div>
 
 Fuente: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) en el GTA Wiki, cruzada con sus categorías de marcas (Fashion brands, Alcohol brands…), leídas con la API de MediaWiki. Consultado el 2026-12-13.
+
+<small>Las descripciones técnicas están en inglés.</small>

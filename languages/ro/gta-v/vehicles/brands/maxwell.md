@@ -4,6 +4,7 @@ parent: "Mărci de vehicule"
 grand_parent: "Vehicule"
 nav_exclude: true
 permalink: "/ro/gta-v/vehicles/brands/maxwell.html"
+description: "Producător britanic de mașini mici și buggy-uri (GTA Online)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/brands/"

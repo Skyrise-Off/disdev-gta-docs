@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 4
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-paleto-score.html"
+description: "Michael, Trevor, un tireur engagé et Franklin braquent la petite banque de Paleto Bay pour financer un futur raid pour le FIB. Vêtus d'armures lourdes…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/story-mode.html"

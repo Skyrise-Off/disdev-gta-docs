@@ -5,6 +5,7 @@ grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 has_toc: false
 permalink: "/es/gta-v/groups/jobs/frameworks.html"
+description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"
@@ -15,8 +16,6 @@ nav_url: "/es/gta-vi/groups/jobs.html"
 # Trabajos por defecto de los frameworks
 
 Oficios y bandas por defecto de los frameworks
-
-<small>Las descripciones técnicas están en inglés.</small>
 
 ## ESX Legacy
 
@@ -85,3 +84,5 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Bandas:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Consultado el 2026-12-17.
+
+<small>Las descripciones técnicas están en inglés.</small>

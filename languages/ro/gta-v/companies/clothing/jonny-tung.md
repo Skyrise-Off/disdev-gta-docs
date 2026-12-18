@@ -4,6 +4,7 @@ parent: "Magazine de haine"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/clothing/jonny-tung.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/clothing.html"
@@ -39,3 +40,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Jonny Tung](https://gta.fandom.com/wiki/Jonny_Tung)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

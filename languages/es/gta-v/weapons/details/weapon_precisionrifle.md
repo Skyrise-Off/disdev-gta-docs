@@ -5,6 +5,7 @@ grand_parent: "Armas"
 nav_exclude: true
 search_exclude: true
 permalink: "/es/gta-v/weapons/details/weapon_precisionrifle.html"
+description: "Componentes y tintes según la documentación de FiveM."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/weapons/sniper-rifles.html"

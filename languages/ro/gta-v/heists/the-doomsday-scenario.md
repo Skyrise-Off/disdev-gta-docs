@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 14
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-doomsday-scenario.html"
+description: "Actul III și finalul din The Doomsday Heist. Echipa conduce un vehicul blindat într-o bază secretă sub Mount Chiliad, sparge console pentru a opri lansarea…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/TheDoomsdayScenario-GTAO-JobImage.jpg/revision/latest?cb=20230921114031" alt="The Doomsday Scenario" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Actul III și finalul din The Doomsday Heist. Echipa conduce un vehicul blindat într-o bază secretă sub Mount Chiliad, sparge console pentru a opri lansarea unei rachete, distruge serverele IA cu tunul orbital și, în cele din urmă, îl urmărește pe Avon Hertz cu jetpack-uri.
 

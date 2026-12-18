@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/es/gta-v/groups/gangs.html"
 icon: "users"
+description: "Las bandas y organizaciones criminales de GTA V y GTA Online. Cada ficha da los modelos de peds, los vehículos y las zonas del grupo, sus enemigos y…"
 lang: "es"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Bandas
 
 Las bandas y organizaciones criminales de GTA V y GTA Online. Cada ficha da los modelos de peds, los vehículos y las zonas del grupo, sus enemigos y aliados, y el grupo de relaciones que el juego da a sus peds.
-
-<small>Las descripciones técnicas están en inglés.</small>
 
 {% include cards.html items=page.cards %}

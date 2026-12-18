@@ -5,6 +5,7 @@ grand_parent: "Missionen"
 nav_order: 70
 nav_exclude: true
 permalink: "/de/gta-v/missions/story/the-big-score.html"
+description: "Diese Mission ist ein Überfall: The Big Score."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Diese Mission ist ein Überfall: [The Big Score](../../heists/the-big-score.md).
 
 
 <small>Quellen: GTA Wiki ([The Big Score (GTA V)](https://gta.fandom.com/wiki/The_Big_Score_%28GTA_V%29)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

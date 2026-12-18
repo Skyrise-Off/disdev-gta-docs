@@ -1,78 +1,155 @@
-// Checks the translations of the generator (tools/build/i18n) in every language of _config.yml:
-// 1. no key missing compared with English (a language may have more keys, for example translated brand descriptions);
-// 2. no text identical to the English one (except proper names and codes, see ALLOWED_SAME);
-// 3. every generated page has a translated page whose title is not the English one (except proper names, see ALLOWED_SAME_TITLES).
-// Long page bodies kept in English with the "English note" are listed, not failed (see BODIES_IN_ENGLISH).
-// Usage: node tools/check-i18n.js [--list]   (run by npm run build)
+// Checks the translations of the site in every language of _config.yml. Run by npm run build and by the Pages workflow (before Jekyll).
+// 1. Tables of the generator (tools/build/i18n/*.js): no key missing compared with English, no text identical to the English one
+//    (except code names, proper names and the words a language really writes the same: tools/i18n-allow.js, per language).
+// 2. Translations of the facts (tools/build/i18n/data/<lang>/*.json): no key unknown to English, only texts, no text identical to the
+//    English one unless it is a name.
+// 3. Generated pages: every page exists in every language, with its lang; and every text a reader sees (title, headings, paragraphs,
+//    table cells, card fields, title= / aria-label= / alt= attributes) is not the English text of the same page, except names
+//    (names of the game read from the data, code names, tools/i18n-allow.js per language and per page).
+//    A text still waiting for its translation (a key or a Markdown file listed by tools/i18n-missing.js) is accepted for now and
+//    counted: this allow list empties itself as translations land, and must end empty.
+// Usage: node tools/check-i18n.js [--list] [--lang de] [--strict]   (--strict: texts waiting for a translation fail too)
 const fs = require('fs'), path = require('path');
 const root = path.resolve(__dirname, '..');
 const I18N = path.join(__dirname, 'build', 'i18n');
-const LANGS = [...fs.readFileSync(path.join(root, '_config.yml'), 'utf8').matchAll(/^\s+- code: (\S+)/gm)].map(m => m[1]);
+const { pageSegments, textSegments, hasWords } = require('./lib/visible-text.js');
+const MISSING = require('./i18n-missing.js');
+const ALLOW = require('./i18n-allow.js');
+const LANGS = MISSING.LANGS;
+const args = process.argv.slice(2);
+const onlyLang = args.includes('--lang') ? args[args.indexOf('--lang') + 1] : null;
+const CHECK_LANGS = LANGS.filter(l => l !== 'en' && (!onlyLang || l === onlyLang));
 const load = f => require(path.join(I18N, f));
+const errors = [];
 
-// Every translated table of the generator: name -> { lang: object }.
+// Without --lang: one process per language, run side by side (the page check reads every page of a language).
+if (require.main === module && !onlyLang) {
+  const { spawn } = require('child_process');
+  const queue = LANGS.filter(l => l !== 'en');
+  const results = {};
+  const width = Math.max(1, Math.min(queue.length, require('os').cpus().length));
+  let running = 0;
+  const next = () => {
+    if (!queue.length) { if (!running) finish(); return; }
+    const lang = queue.shift(); running++;
+    const child = spawn(process.execPath, [__filename, ...args, '--lang', lang]);
+    let out = '';
+    child.stdout.on('data', d => { out += d; });
+    child.stderr.on('data', d => { out += d; });
+    child.on('close', code => { results[lang] = { code, out }; running--; next(); });
+  };
+  const finish = () => {
+    let failed = 0;
+    for (const lang of LANGS.filter(l => l !== 'en')) { const r = results[lang]; process.stdout.write(r.out); if (r.code) failed++; }
+    console.log(failed ? `${failed} language(s) with translation problems` : 'Translations: OK in every language');
+    process.exit(failed ? 1 : 0);
+  };
+  for (let i = 0; i < width; i++) next();
+  return;
+}
+
+// ---------- names that stay as in the game ----------
+const CODE_NAMES = ['Model', 'Hash', 'Hash key', 'DLC', 'IPL', 'IPLs', 'NUI', 'OneSync', 'State bags', 'fxmanifest.lua', 'server.cfg', 'sv_enforceGameBuild', 'Asset Escrow',
+  'ESX Legacy', 'QBCore', 'Qbox', 'ox_core', 'ox_lib', 'oxmysql', 'es_extended', 'qb-core', 'qbx_core', 'Build', 'Code', 'Event', 'Logo',
+  'Component']; // Component: header of the column of COMPONENT_… code names
+const PROPER_NAMES = ['DisDev GTA Docs', 'GTA V', 'GTA VI', 'GTA Online', 'FiveM', 'DisDev', 'GTA Wiki', 'Strangers and Freaks', 'Heists', 'Bikers', 'The Chop Shop', 'The Doomsday Heist',
+  'Discord', 'GitHub', 'Patreon', 'Tebex', 'Rockstar Games', 'Cfx.re', 'Cfx', 'Take-Two Interactive', 'Just the Docs', 'Tabler', 'Vehicles in GTA VI', 'Cfx.re Native Reference'];
+// Code shown as text (a usage line, a domain, a repository and commit): never translated.
+const LOOKS_LIKE_CODE = /^(exports[.[]|local |(shared|client|server)_scripts?\b|server_scripts|[\w.-]+\.(com|net|org|re|gg|dev|de|io)(\/\S*)?$|[\w.-]+\/[\w.-]+( @ [0-9a-f]{7,})?$|[\w./-]+\.(png|webp|jpg|lua|json)$|v?\d+\.\d+(\.\d+)?\b)|[{}=]|\w\(\S*\)/;
+const BASE_SAME = new Set([...CODE_NAMES, ...PROPER_NAMES, ...(ALLOW.common || [])]);
+const CODE_LIKE = /^(-- [\s\S]*|WEAPON_[A-Z0-9_]+|COMPONENT_[A-Z0-9_]+|[a-z0-9_.-]+\.(lua|cfg|json|md|sql|ytd|yft|ydr|ymap|ytyp|rpf|meta|dll|exe|zip|png|jpg|webp)|[A-Za-z0-9]+_[A-Za-z0-9_]+|(L?GPL|AGPL|MIT|MPL|Apache|BSD|CC0|CC BY(-SA)?)[- ][\d.]+.*|[a-z][a-z0-9]*[0-9][a-z0-9]*|[A-Z0-9_]{2,}|[a-z]+|0x[0-9A-Fa-f]+)$/;
+
+// Names read from the data: every string of the fields below, in every data file (vehicles, weapons, brands, places, peds,
+// missions, heists, companies…). Files whose texts are translated (jobs, GTA VI groups and activities) are left out: their
+// names are not names of the game.
+const NAME_KEYS = new Set(['name', 'short', 'label', 'wiki', 'giver', 'location', 'locations', 'characters', 'character', 'games', 'game', 'parody', 'strand', 'contact', 'update',
+  'achievement', 'unlockedBy', 'unlocks', 'setups', 'weapons', 'vehicles', 'manufacturer', 'make', 'inspiration', 'tints', 'enemies', 'allies', 'approaches', 'planner', 'players',
+  'title', 'group', 'zone', 'display', 'displayName', 'interior', 'model', 'spawn', 'page', 'region', 'place', 'crew', 'contactName', 'wikiWeapons', 'symbol', 'exchange', 'cells', 'heist', 'gold', 'grades']);
+const SKIP_DATA = new Set(['jobs.json', 'gta-vi-groups.json', 'gta-vi-dev.json']);
+const NAMES = new Set();
+const addName = s => { if (typeof s === 'string' && s.length <= 600) { NAMES.add(s.trim()); NAMES.add(trimText(s)); } };
+// keys: field names collected; from the files of SKIP_DATA only the labels of their sources (titles of the pages cited)
+function collect(v, key, keys) {
+  if (typeof v === 'string') { if (keys.has(key)) addName(v); return; }
+  if (Array.isArray(v)) return v.forEach(x => collect(x, key, keys));
+  if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) collect(x, k, keys);
+}
+for (const f of fs.readdirSync(path.join(__dirname, 'build', 'data')).filter(f => f.endsWith('.json')))
+  collect(JSON.parse(fs.readFileSync(path.join(__dirname, 'build', 'data', f), 'utf8')), '', SKIP_DATA.has(f) ? new Set(['label', 'characters', 'vehicleName', 'place']) : NAME_KEYS);
+for (const p of require('./build/data/peds.json')) addName(p.type); // ped types of the game (PED_TYPE), code values
+(function all(v) { if (typeof v === 'string') addName(v); else if (v && typeof v === 'object') Object.entries(v).forEach(([k, x]) => { addName(k); all(x); }); })(require('./build/data/gta-vi-pictures.json')); // GTA VI names and wiki page titles
+require('./build/lib/data.js').CLASSES.forEach(addName); // vehicle classes: code names of the game
+for (const g of JSON.parse(fs.readFileSync(path.join(__dirname, 'build', 'data', 'jobs.json'), 'utf8')).frameworks ? Object.values(require('./build/data/jobs.json').frameworks) : [])
+  for (const j of [...g.jobs, ...g.gangs]) { addName(j.label); j.grades.forEach(addName); }
+for (const v of Object.values(require('./build/data/dlc-packs.json').packs)) addName(v);
+for (const list of Object.values(require('./build/data/gta-vi-media.js'))) for (const x of list) addName(x[0]);
+{ const V = require('./build/data/gta-vi-vehicles.js'); V.forEach(([cls, names, suffix]) => names.forEach(n => { addName(n.replace(/\sVI$/, '')); addName(n.replace(/\sVI$/, '') + (suffix || '')); })); (V.standout || []).forEach(addName); (V.extraBrands || []).forEach(addName); }
+for (const p of Object.values(require('./build/data/gta-vi-more.json').places)) for (const x of p) addName(x.name);
+{ const F = require('./build/data/fivem.js'); for (const k of ['frameworks', 'otherFrameworks', 'libraries', 'resources', 'tools']) for (const x of F[k]) addName(x.name); for (const b of F.builds) { addName(b.name); if (b.aliases) addName(b.aliases); } }
+
+// A text is a name when it is a name of the game or code, or a list of them ("GTA V, GTA Online"), with or without a build suffix.
+// Lists are split on their separators, one level after the other; "Name (other name)" is two names.
+const SEPARATORS = ['. ', '; ', ', ', ' · ', ': ', ' / ', ' & ', ' and ', ' + '];
+function trimText(x) { x = x.trim().replace(/^[\s,;:.·*]+|[\s,;:.·*]+$/g, ''); if (/^\([^()]*\)$/.test(x)) x = x.slice(1, -1); else if (x.startsWith('(') && !x.includes(')')) x = x.slice(1); else if (x.endsWith(')') && !x.includes('(')) x = x.slice(0, -1); return x.trim(); }
+const isName = (s, extra, depth = 0) => {
+  const raw = s.trim().replace(/^Logo /, ''), x = trimText(raw).replace(/\s*\(build \d+\)$/, '');
+  if (!x || !hasWords(x) || NAMES.has(x) || NAMES.has(raw) || BASE_SAME.has(x) || CODE_LIKE.test(x) || LOOKS_LIKE_CODE.test(raw) || (extra && (extra.has(x) || extra.has(raw))) || /^\$[\d,.]+/.test(x)) return true;
+  const paren = x.match(/^(.+?)\s*\(([^()]+)\)$/);
+  if (paren && isName(paren[1], extra, depth) && isName(paren[2], extra, depth)) return true;
+  for (let d = depth; d < SEPARATORS.length; d++) if (x.includes(SEPARATORS[d])) return x.split(SEPARATORS[d]).every(p => isName(p, extra, d + 1));
+  return false;
+};
+
+// ---------- 1. tables of the generator ----------
 const tables = {};
-for (const lang of LANGS) tables[`${lang}.js`] = { [lang]: load(`${lang}.js`) };
-const merged = (name, obj) => { tables[name] = obj; };
-for (const f of ['cards', 'sections', 'pages', 'gta-vi', 'fivem', 'fivem-tutorials', 'place-ui', 'place-browse', 'guide-ipl', 'about', 'gta-vi-classes', 'orgs', 'orgs-sub', 'gta-vi-story']) merged(`${f}.js`, load(`${f}.js`));
+for (const f of ['cards', 'sections', 'pages', 'gta-vi', 'fivem', 'fivem-tutorials', 'place-ui', 'place-browse', 'guide-ipl', 'about', 'gta-vi-classes', 'orgs', 'orgs-sub', 'gta-vi-story', 'site']) tables[`${f}.js`] = load(`${f}.js`);
 const groups = load('groups.js');
-merged('groups.js (companies)', groups.companies); merged('groups.js (brands)', groups.brands);
-merged('heists/*.json', Object.fromEntries(LANGS.map(l => [l, JSON.parse(fs.readFileSync(path.join(I18N, 'heists', `${l}.json`), 'utf8'))])));
-delete tables[`${LANGS[0]}.js`]; // folded below
-for (const lang of LANGS) delete tables[`${lang}.js`];
-merged('<lang>.js', Object.fromEntries(LANGS.map(l => [l, load(`${l}.js`)])));
+tables['groups.js (companies)'] = groups.companies; tables['groups.js (brands)'] = groups.brands;
+tables['heists/*.json'] = Object.fromEntries(LANGS.map(l => [l, JSON.parse(fs.readFileSync(path.join(I18N, 'heists', `${l}.json`), 'utf8'))]));
+tables['<lang>.js'] = Object.fromEntries(LANGS.map(l => [l, load(`${l}.js`)]));
 
 // Flattens an object into { path: text }. A function is called with sample arguments; what it returns is compared like a text.
 const SAMPLES = [[3, 1, 2], [2, 'a', 'b'], ['a', 'b', 'c']];
 function flatten(value, prefix, out) {
   if (typeof value === 'string') out[prefix] = value;
   else if (typeof value === 'function') {
-    for (const args of SAMPLES) { try { const r = value(...args); if (typeof r === 'string') { out[`${prefix}()`] = r; return out; } if (r && typeof r === 'object') return flatten(r, `${prefix}()`, out); } catch (e) { /* try the next sample */ } }
+    for (const sample of SAMPLES) { try { const r = value(...sample); if (typeof r === 'string') { out[`${prefix}()`] = r; return out; } if (r && typeof r === 'object') return flatten(r, `${prefix}()`, out); } catch (e) { /* try the next sample */ } }
     out[`${prefix}()`] = undefined;
   } else if (Array.isArray(value)) value.forEach((v, i) => flatten(v, `${prefix}[${i}]`, out));
   else if (value && typeof value === 'object') for (const [k, v] of Object.entries(value)) flatten(v, prefix ? `${prefix}.${k}` : k, out);
   return out;
 }
-
-// Texts allowed to be identical to the English one. Keep this list short: a text that is not here and is the same as English fails the build.
-// 1. Code names and technical terms, never translated (the project rule: classes, models, hashes, DLC, manifest fields, resources).
-const CODE_NAMES = ['Model', 'Hash', 'Hash key', 'DLC', 'IPL', 'IPLs', 'NUI', 'OneSync', 'State bags', 'fxmanifest.lua', 'server.cfg', 'sv_enforceGameBuild', 'Asset Escrow',
-  'ESX Legacy', 'QBCore', 'Qbox', 'ox_core', 'ox_lib', 'oxmysql', 'es_extended', 'qb-core', 'qbx_core', 'Script', 'Scripts', 'Software', 'Peds', 'Interior (MLO)', 'Interior'];
-// 2. Proper names: games, sites, updates and mission strands of GTA.
-const PROPER_NAMES = ['DisDev GTA Docs', 'GTA V', 'GTA VI', 'GTA Online', 'FiveM', 'DisDev', 'GTA Wiki', 'Strangers and Freaks', 'Heists', 'Bikers', 'The Chop Shop', 'The Doomsday Heist', 'Logo', 'Discord', 'GitHub', 'Patreon', 'Tebex'];
-// 3. International words that are the same word in several languages (the language names the check by hand: a real word of the language).
-const INTERNATIONAL = ['Internet', 'Multiplayer', 'Gameplay', 'Frameworks', 'Status', 'Games', 'Games (wiki)', 'Update', 'Crew', 'Edition', 'Version', 'Repository', 'Link', 'Licence', 'Documentation', 'Position',
-  'Position (x, y, z)', 'Centre (x, y)', 'Source', 'Sources', 'Notes', 'Events', 'Concepts', 'Zone', 'Zones', 'Home', 'Missions', 'Mission', 'Resources', 'Services', 'Image', 'Name', 'Index', 'Tip', 'Type', 'Types',
-  'Job', 'Rank', 'Arguments', 'Aliases', 'Fast food', 'Cafés', 'Restaurants', 'Finance', 'Alcohol', 'Hotels', 'Culture', 'Pharmacies', 'Agriculture', 'Ports', 'Construction', 'Press', 'Classes', 'Shotguns', 'Side',
-  '1 model', 'Military', 'Game', 'model', 'trains',
-  'Trains', 'Muscle cars', 'Off-road', 'Pickups', 'SUVs', 'Supercars', 'Sedans', 'Vans', 'Transport',
-  'Gangs', 'Factions', 'Idea', 'Note', 'Mode', 'Framework', 'Turquoise', 'Label', 'Grades'];
-const ALLOWED_SAME = new Set([...CODE_NAMES, ...PROPER_NAMES, ...INTERNATIONAL]);
-// Code-like values: weapon hashes, resource names, file names.
-const CODE_LIKE = /^(-- [\s\S]*|WEAPON_[A-Z0-9_]+|[a-z0-9_.-]+\.(lua|cfg|json)|[a-z]+_[A-Za-z0-9_]+)$/;
-// Pages whose titles and headings are names from the game (brands, heists, missions, companies, vehicle classes, update names): never translated.
-const NAME_PAGES = /^(gta-v\/(vehicles\/(brands|catalogue)|brands|heists|missions|companies|weapons\/(manufacturers|details)|places\/(ipls|interiors)|characters)(\/|\.md)|gta-v\/groups\/(?!(?:index|gangs|factions|jobs)\.md$)[a-z0-9-]+\.md$|gta-v\/groups\/jobs\/(?!(?:story-mode|gta-online|roleplay|frameworks)\.md$)[a-z0-9-]+\.md$|gta-vi\/groups\/(?!(?:gangs|factions|jobs)\.md$)[a-z0-9-]+\.md$|gta-vi\/vehicles\/brands\/|gta-v\/weapons\/index\.md)/;
-const hasWords = s => /[A-Za-zÀ-ÿ]{3,}/.test(s.replace(/<[^>]+>|`[^`]*`|\[[^\]]*\]\([^)]*\)|https?:\/\/\S+/g, ''));
-
-const errors = [];
+const sameOk = (lang, text) => BASE_SAME.has(text) || CODE_LIKE.test(text) || ((ALLOW.lang || {})[lang] || []).includes(text);
 for (const [name, byLang] of Object.entries(tables)) {
   const en = flatten(byLang.en, '', {});
-  for (const lang of LANGS.filter(l => l !== 'en')) {
+  for (const lang of CHECK_LANGS) {
     if (!byLang[lang]) { errors.push(`${name}: no ${lang}`); continue; }
     const tr = flatten(byLang[lang], '', {});
     for (const k of Object.keys(en)) if (!(k in tr)) errors.push(`${name} [${lang}] missing key ${k}`);
     for (const k of Object.keys(en)) {
       const e = en[k];
-      if (typeof e !== 'string' || tr[k] !== e || !hasWords(e) || ALLOWED_SAME.has(e) || CODE_LIKE.test(e)) continue;
-      errors.push(`${name} [${lang}] same as English: ${k} = ${e.slice(0, 60)}`);
+      if (typeof e !== 'string' || tr[k] !== e || !hasWords(e) || sameOk(lang, e) || isName(e)) continue;
+      errors.push(`${name} [${lang}] same as English: ${k} = ${e.slice(0, 70)}`);
     }
   }
 }
-module.exports = { errors, tables, flatten, ALLOWED_SAME, CODE_LIKE, NAME_PAGES };
 
-// ---------- generated pages: every page has its translation, with translated labels, cards and titles ----------
-const BODY_NOTE = lang => `<small>${require(path.join(I18N, 'fivem.js'))[lang].englishNote}</small>`;
-const SKIP_DIRS = new Set(['languages', 'tools', 'docs', '.git', '.github', '_data', '_includes', '_sass', 'assets', 'node_modules', '_site']);
+// ---------- 2. translations of the facts ----------
+const SRC = MISSING.source();
+const reports = Object.fromEntries(CHECK_LANGS.map(l => [l, MISSING.report(l, SRC)]));
+for (const lang of CHECK_LANGS) {
+  const r = reports[lang];
+  for (const k of r.stale) errors.push(`i18n/data/${lang}: key ${k} is not in English any more`);
+  const dir = path.join(I18N, 'data', lang);
+  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) {
+    let data; try { data = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch (e) { errors.push(`i18n/data/${lang}/${f}: not valid JSON (${e.message})`); continue; }
+    for (const [k, v] of Object.entries(data)) if (typeof v !== 'string') errors.push(`i18n/data/${lang}/${f}: ${k} is not a text`);
+  }
+  for (const k of r.identical) if (!isName(SRC[k].text) && !sameOk(lang, SRC[k].text)) errors.push(`i18n/data/${lang}: ${k} is the English text: ${SRC[k].text.slice(0, 70)}`);
+}
+
+// ---------- 3. generated pages ----------
+const SKIP_DIRS = new Set(['languages', 'tools', 'docs', '.git', '.github', '_data', '_includes', '_sass', '_layouts', 'assets', 'node_modules', '_site', 'vendor']);
 const generatedPages = [];
 (function walk(dir, rel) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -81,45 +158,67 @@ const generatedPages = [];
     else if (e.name.endsWith('.md') && (rel !== '' || e.name === 'index.md' || e.name === 'about.md')) generatedPages.push(`${rel}${e.name}`);
   }
 })(root, '');
-// Texts a reader sees on a page: title, card titles, texts and badges, field labels (dt), headings and table headers.
-function visibleTexts(source, withBody) {
-  const m = source.match(/^---\n([\s\S]*?)\n---\n/), front = m ? m[1] : '', body = m ? source.slice(m[0].length) : source;
-  const out = [];
-  for (const line of front.split('\n')) { const k = line.match(/^\s*(?:- )?(title|text|badge): "(.*)"$/); if (k) out.push([`front ${k[1]}`, k[2]]); }
-  for (const x of body.matchAll(/<dt>([^<]*)<\/dt>/g)) out.push(['field label', x[1]]);
-  const prose = body.replace(/```[\s\S]*?```/g, ''); // headings inside code blocks are comments of the code
-  if (withBody) for (const x of prose.matchAll(/^#{1,3} (.+)$/gm)) out.push(['heading', x[1]]);
-  return out;
+// Texts waiting for a translation, per language: their segments (exact) and their whole texts (a card shows the first sentence).
+const pending = {};
+for (const lang of CHECK_LANGS) {
+  const r = reports[lang], seg = new Set(), whole = [];
+  // a Markdown text may be shown as HTML (links and code cut it in pieces): its link labels and pieces count too
+  const add = text => {
+    for (const s of textSegments(text)) seg.add(s);
+    for (const m of text.matchAll(/\[([^\]]+)\]\(/g)) seg.add(m[1]);
+    for (const piece of text.split(/\[[^\]]*\]\([^)]*\)|`[^`]*`/)) for (const s of textSegments(piece)) seg.add(s);
+    whole.push(text.replace(/\s+/g, ' '), text.replace(/`[^`]*`/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_]{1,2}/g, '').replace(/\s+/g, ' '));
+  };
+  for (const k of r.missing) add(SRC[k].text);
+  for (const m of r.md) add(fs.readFileSync(path.join(root, m.file), 'utf8'));
+  pending[lang] = { seg, whole: whole.join('\n'), count: 0, pages: new Set() };
 }
-const bodiesInEnglish = {};
+// "Name: text" (a gold medal and its goal), "a, b" (a list of rewards), or a part of a long text (first sentence of a card).
+const isPending = (lang, text, depth = 0) => {
+  const p = pending[lang], raw = text.trim(), x = trimText(text);
+  if (p.seg.has(raw) || p.seg.has(x)) return true;
+  if (x.length >= 20 && p.whole.includes(x.replace(/…$/, ''))) return true;
+  const colon = raw.indexOf(': ');
+  if (colon > 0 && (isName(raw.slice(0, colon)) || sameOk(lang, raw.slice(0, colon))) && isPending(lang, raw.slice(colon + 2), depth + 1)) return true;
+  const paren = raw.match(/^(.+?)\s*\(([^()]+)\)\.?$/);
+  if (paren && (isPending(lang, paren[1], depth + 1) || isName(paren[1])) && (isPending(lang, paren[2], depth + 1) || isName(paren[2]))) return true;
+  return depth < 3 && /,\s|;\s|\s·\s/.test(raw) && raw.split(/,\s|;\s|\s·\s/).every(y => isPending(lang, y, depth + 1) || isName(y));
+};
+const pageAllow = rel => { const out = new Set(); for (const [pre, list] of Object.entries(ALLOW.pages || {})) if (rel.startsWith(pre)) list.forEach(x => out.add(x)); return out; };
+const counts = {};
 for (const rel of generatedPages) {
   const en = fs.readFileSync(path.join(root, rel), 'utf8');
   if (!/^generated: true$/m.test(en.split('\n---')[0])) continue;
-  const enTexts = visibleTexts(en, true);
-  for (const lang of LANGS.filter(l => l !== 'en')) {
+  const enSeg = new Set(pageSegments(en).map(x => x.text));
+  const pageExtra = pageAllow(rel);
+  for (const lang of CHECK_LANGS) {
     const file = path.join(root, 'languages', lang, rel);
     if (!fs.existsSync(file)) { errors.push(`page ${rel}: no ${lang} version`); continue; }
     const tr = fs.readFileSync(file, 'utf8');
     if (!new RegExp(`^lang: "${lang}"$`, 'm').test(tr)) errors.push(`page ${lang}/${rel}: front matter lang is not ${lang}`);
-    const english = tr.includes(BODY_NOTE(lang));
-    if (english) bodiesInEnglish[lang] = (bodiesInEnglish[lang] || []).concat(rel);
-    const seen = new Set(visibleTexts(tr, !english).map(x => x.join('|')));
-    for (const [kind, text] of enTexts) {
-      if (kind === 'heading' && english) continue; // body kept in English with the note
-      if (!hasWords(text) || ALLOWED_SAME.has(text) || CODE_LIKE.test(text) || !seen.has(`${kind}|${text}`)) continue;
-      if (NAME_PAGES.test(rel) && kind !== 'field label') continue; // names of the game
-      errors.push(`page ${lang}/${rel}: ${kind} not translated: ${text.slice(0, 60)}`);
+    const seen = new Set(), extra = new Set([...pageExtra, ...((ALLOW.lang || {})[lang] || [])]);
+    for (const { kind, text } of pageSegments(tr)) {
+      if (!enSeg.has(text) || seen.has(text)) continue;
+      seen.add(text);
+      if (sameOk(lang, text) || isName(text, extra)) continue;
+      if (isPending(lang, text)) { pending[lang].count++; pending[lang].pages.add(rel); continue; }
+      counts[lang] = (counts[lang] || 0) + 1;
+      errors.push(`page ${lang}/${rel}: ${kind} in English: ${text.slice(0, 90)}`);
     }
   }
 }
 
-module.exports.bodiesInEnglish = bodiesInEnglish;
+module.exports = { errors, flatten, isName, NAMES };
 if (require.main === module) {
-  const counts = Object.entries(bodiesInEnglish).map(([l, p]) => `${l} ${p.length}`).join(', ');
-  console.log(`English bodies with the English note (accepted): ${counts}`);
-  if (process.argv.includes('--list')) for (const p of bodiesInEnglish[LANGS[1]] || []) console.log(`  ${p}`);
-  const shown = [...new Set(errors.map(e => e.replace(/^page [a-z-]+\//, 'page ')))];
-  errors.slice(0, 60).forEach(e => console.log(`ERROR: ${e}`));
-  console.log(`${errors.length} translation problem(s)`);
+  const strict = args.includes('--strict');
+  for (const lang of CHECK_LANGS) {
+    const r = reports[lang];
+    console.log(`${lang}: waiting for a translation (accepted for now, list: node tools/i18n-missing.js ${lang}): ${r.missing.length} keys, ${r.md.length} Markdown files, seen on ${pending[lang].pages.size} pages`);
+    if (strict && (r.missing.length || r.md.length)) errors.push(`${lang}: ${r.missing.length} keys and ${r.md.length} Markdown files still in English`);
+  }
+  if (args.includes('--list')) for (const p of [...(pending[CHECK_LANGS[0]] || { pages: [] }).pages].sort()) console.log(`    ${p}`);
+  const shown = args.includes('--all') ? errors : errors.slice(0, 80);
+  shown.forEach(e => console.log(`ERROR: ${e}`));
+  console.log(`${CHECK_LANGS.join(', ')}: ${errors.length} translation problem(s)`);
   process.exit(errors.length ? 1 : 0);
 }

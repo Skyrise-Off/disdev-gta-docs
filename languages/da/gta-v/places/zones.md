@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 permalink: "/da/gta-v/places/zones.html"
 icon: "world"
+description: "Kortets 97 zoner. *Zone* er værdien, som nativen GET_NAME_OF_ZONE returnerer (med versaler i spillet), *Navn* det engelske navn i spillet. *Midte* er den…"
 lang: "da"
 generated: true
 ---

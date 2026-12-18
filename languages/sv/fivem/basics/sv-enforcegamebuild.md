@@ -4,6 +4,7 @@ parent: "Grunderna i FiveM"
 grand_parent: "FiveM"
 nav_order: 8
 permalink: "/sv/fivem/basics/sv-enforcegamebuild.html"
+description: "sv_enforceGameBuild tells every client which game update (title update and DLC content) to load on your server. Vehicles, weapons, clothing, interiors and…"
 lang: "sv"
 generated: true
 ---

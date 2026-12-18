@@ -39,7 +39,7 @@ ${W.sources} ${sourcesLine(t)}
       const d = COMPONENTS[w.hash] || { components: [], tints: [] };
       const sub = m ? subtitle(m.name, `manufacturers/${m.slug}.html`, m.logo) : subtitle(t.words.unknownMaker);
       const more = `<a class="vmore" href="details/${weaponAnchor(w)}.html">${L.components} (${d.components.length}) · ${L.tints} (${d.tints.length})</a>`;
-      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${picture(w.img, w.name, t.words.noImage)}<div class="vbody">${cardName(w.name, `details/${weaponAnchor(w)}.html`)}${sub}<dl class="vfields">${codeRow('Hash', w.hash, L)}${codeRow('Model', w.model, L)}${row('DLC', esc(dlcLabel(w.dlc)), dlcLabel(w.dlc))}${row(L.labelGroup, esc(w.group))}</dl>${more}</div></div>`;
+      return `<div class="vcard vcard--weapon" id="${weaponAnchor(w)}">${picture(w.img, w.name, t.words.noImage)}<div class="vbody">${cardName(w.name, `details/${weaponAnchor(w)}.html`)}${sub}<dl class="vfields">${codeRow('Hash', w.hash, L)}${codeRow('Model', w.model, L)}${row('DLC', esc(dlcLabel(w.dlc, L.baseGame)), dlcLabel(w.dlc, L.baseGame))}${row(L.labelGroup, esc(w.group))}</dl>${more}</div></div>`;
     });
     page(lang, `gta-v/weapons/${slug}.md`, { title: t.weaponCats[slug], parent: T.weapons, grand_parent: T.gtav, nav_order: i + 1 }, `
 # ${t.weaponCats[slug]}
@@ -81,7 +81,7 @@ ${picture(w.img, w.name, t.words.noImage)}
 ${codeRow('Hash', w.hash, L)}
 ${codeRow('Hash key', String(joaat(w.hash)), L)}
 ${codeRow('Model', w.model, L)}
-${row('DLC', esc(dlcLabel(w.dlc)))}
+${row('DLC', esc(dlcLabel(w.dlc, L.baseGame)))}
 ${row(L.labelGroup, `<a href="../${cat}.html#${weaponAnchor(w)}">${esc(w.group)}</a>`)}
 ${row(t.words.manufacturer, m ? `<a href="../manufacturers/${m.slug}.html">${esc(m.name)}</a>` : t.words.unknownMaker)}
 </dl>

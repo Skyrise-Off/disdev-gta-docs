@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 11
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-pacific-standard-job.html"
+description: "Im letzten der ursprünglichen Überfälle rauben vier Spieler die Hauptfiliale der Pacific Standard aus. Zwei Spieler halten die Menge in Schach, während die…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Im letzten der ursprünglichen Überfälle rauben vier Spieler die Hauptfiliale der Pacific Standard aus. Zwei Spieler halten die Menge in Schach, während die anderen die Sicherheitsgitter mit Thermitladungen durchbrennen und den Tresor hacken; danach flieht die Crew auf Lectro-Motorrädern, springt von einer Brücke über einen Canyon und gleitet mit dem Fallschirm zu einem Boot.
 

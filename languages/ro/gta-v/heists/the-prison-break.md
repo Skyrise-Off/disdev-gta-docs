@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 8
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-prison-break.html"
+description: "Patru jucători îl eliberează pe omul de știință Maxim Rashkovsky din Bolingbroke. Doi intră dându-se drept un gardian și un deținut într-un autobuz de…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254" alt="The Prison Break" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Patru jucători îl eliberează pe omul de știință Maxim Rashkovsky din Bolingbroke. Doi intră dându-se drept un gardian și un deținut într-un autobuz de transport furat, unul distruge autobuzul real și asigură acoperire aeriană dintr-un elicopter, iar pilotul îi scoate pe toți cu un avion de contrabandă, evitând avioanele de vânătoare.
 

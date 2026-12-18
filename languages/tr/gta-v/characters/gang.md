@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 nav_exclude: true
 permalink: "/tr/gta-v/characters/gang.html"
+description: "62 model, alfabetik sırayla. *Tür* oyun verilerindeki ped türüdür; *Ad* varsa oyunda görünen addır."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/characters/"

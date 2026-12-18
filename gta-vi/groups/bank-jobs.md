@@ -3,6 +3,7 @@ title: "Bank jobs"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "22 banks: 14 small teller branches (loot the cash drawer and safe) and 8 large ones with vaults that open only when a security van delivers. A vault robbery…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

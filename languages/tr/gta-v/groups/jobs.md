@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/tr/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Oyunun meslek olarak gösterdikleri, ardından ESX Legacy, QBCore ve Qbox’ın varsayılan meslekleri, sonra bir mesleği oyunun araçlarına ve pedlerine bağlayan…"
 lang: "tr"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Meslekler
 
 Oyunun meslek olarak gösterdikleri, ardından ESX Legacy, QBCore ve Qbox’ın varsayılan meslekleri, sonra bir mesleği oyunun araçlarına ve pedlerine bağlayan roleplay fikirleri.
-
-<small>Teknik açıklamalar İngilizcedir.</small>
 
 {% include cards.html items=page.cards %}

@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 7
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-fleeca-job.html"
+description: "Výuková loupež GTA Online pro dva hráče. Driver přiveze obrněnou Kurumu a hlídá rukojmí, zatímco Driller hackne trezor a provrtá bezpečnostní schránku 167;…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Výuková loupež GTA Online pro dva hráče. Driver přiveze obrněnou Kurumu a hlídá rukojmí, zatímco Driller hackne trezor a provrtá bezpečnostní schránku 167; dvojice pak setřese policii a odnese ji Cargobob.
 

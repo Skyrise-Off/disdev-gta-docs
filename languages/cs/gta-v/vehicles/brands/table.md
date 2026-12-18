@@ -5,6 +5,7 @@ grand_parent: "Vozidla"
 nav_order: 0
 permalink: "/cs/gta-v/vehicles/brands/table.html"
 icon: "list-details"
+description: "Značky GTA V a GTA Online (65) v jedné tabulce. *Předloha ze skutečného světa* = hlavní předloha podle GTA Wiki; *Typy* = podle tříd modelů. Zpět na značky.…"
 lang: "cs"
 generated: true
 ---

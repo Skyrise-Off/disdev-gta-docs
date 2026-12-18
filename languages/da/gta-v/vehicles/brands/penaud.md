@@ -4,6 +4,7 @@ parent: "Køretøjsmærker"
 grand_parent: "Køretøjer"
 nav_exclude: true
 permalink: "/da/gta-v/vehicles/brands/penaud.html"
+description: "Fransk producent, kendt for en lille elbil (GTA Online)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/brands/"

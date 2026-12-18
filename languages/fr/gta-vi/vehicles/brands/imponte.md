@@ -4,6 +4,7 @@ parent: "Marques de véhicules"
 grand_parent: "Véhicules et marques"
 nav_exclude: true
 permalink: "/fr/gta-vi/vehicles/brands/imponte.html"
+description: "2 véhicules de cette marque dans la liste du wiki."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/vehicles/brands/"

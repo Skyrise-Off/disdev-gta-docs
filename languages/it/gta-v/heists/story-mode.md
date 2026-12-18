@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/it/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
+description: "Fonti: GTA Wiki. Consultato il 2026-12-12."
 lang: "it"
 generated: true
 ---

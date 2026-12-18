@@ -88,6 +88,7 @@ cards:
     fit: "contain"
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
+description: "Arms maker: assault rifles, shotguns, machine guns, rocket launchers."
 lang: "en"
 generated: true
 nav_url: "/gta-v/weapons/manufacturers/"

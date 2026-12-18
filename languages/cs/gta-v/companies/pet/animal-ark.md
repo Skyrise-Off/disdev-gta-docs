@@ -4,6 +4,7 @@ parent: "Zvířata"
 grand_parent: "Firmy"
 nav_exclude: true
 permalink: "/cs/gta-v/companies/pet/animal-ark.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/companies/pet.html"
@@ -36,3 +37,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Animal Ark](https://gta.fandom.com/wiki/Animal_Ark)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

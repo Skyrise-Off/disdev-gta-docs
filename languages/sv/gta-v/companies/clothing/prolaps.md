@@ -4,6 +4,7 @@ parent: "Klädbutiker"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/clothing/prolaps.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/clothing.html"
@@ -23,7 +24,7 @@ nav_url: "/sv/gta-v/companies/clothing.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>LCN: PRO</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>ProLaps-GTAO-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([ProLaps (HD Universe)](https://gta.fandom.com/wiki/ProLaps_%28HD_Universe%29)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

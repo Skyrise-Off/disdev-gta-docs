@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 1
 nav_exclude: true
 permalink: "/pl/gta-v/heists/the-jewel-store-job.html"
+description: "Michael potrzebuje pieniędzy, by spłacić dług u Martina Madrazo, więc razem z Franklinem okrada jubilera Vangelico z pomocą Lestera i trzech wynajętych…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/49/TheJewelStoreJob-GTAV-Montage.jpg/revision/latest?cb=20140405121255" alt="The Jewel Store Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
 
 Michael potrzebuje pieniędzy, by spłacić dług u Martina Madrazo, więc razem z Franklinem okrada jubilera Vangelico z pomocą Lestera i trzech wynajętych specjalistów. Ekipa wpuszcza gaz do sklepu przez otwór wentylacyjny na dachu (Smart) albo wpada do środka otwarcie (Loud), a potem ucieka na motocyklach kanałami burzowymi do czekającej ciężarówki.
 

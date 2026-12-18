@@ -4,6 +4,7 @@ parent: "Produits ménagers"
 grand_parent: "Marques"
 nav_exclude: true
 permalink: "/fr/gta-v/brands/household/pontius-advanced-hand-sanitizer.html"
+description: "Les lieux sont ceux que nomme le GTA Wiki ; il ne donne pas de coordonnées, elles restent donc inconnues ici."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/brands/household.html"

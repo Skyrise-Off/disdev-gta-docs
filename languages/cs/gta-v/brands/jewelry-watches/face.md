@@ -4,6 +4,7 @@ parent: "Šperky a hodinky"
 grand_parent: "Značky"
 nav_exclude: true
 permalink: "/cs/gta-v/brands/jewelry-watches/face.html"
+description: "Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstávají neznámé."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/brands/jewelry-watches.html"
@@ -36,3 +37,5 @@ Místa jsou ta, která jmenuje GTA Wiki; souřadnice neuvádí, proto tu zůstá
 
 
 <small>Zdroje: GTA Wiki ([Face](https://gta.fandom.com/wiki/Face)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

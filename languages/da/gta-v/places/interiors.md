@@ -38,6 +38,7 @@ cards:
     badge: "42"
 permalink: "/da/gta-v/places/interiors.html"
 icon: "home"
+description: "Spildataenes 296 interiører (MLO), med DLC-pakken der tilføjer dem, og deres position. En interiør placeret flere gange viser første position og antallet af…"
 lang: "da"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Story missions"
 grand_parent: "Missions"
 nav_order: 37
 nav_exclude: true
+description: "This mission is a heist: Blitz Play."
 lang: "en"
 generated: true
 nav_url: "/gta-v/missions/story-mode.html"

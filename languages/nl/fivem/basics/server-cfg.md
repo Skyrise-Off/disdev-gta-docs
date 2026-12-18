@@ -4,6 +4,7 @@ parent: "FiveM-basis"
 grand_parent: "FiveM"
 nav_order: 6
 permalink: "/nl/fivem/basics/server-cfg.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 ---

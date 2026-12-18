@@ -3,6 +3,7 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Lifeguards of the beaches around Ocean Beach. Livery: red."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

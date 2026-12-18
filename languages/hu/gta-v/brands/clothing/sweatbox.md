@@ -4,6 +4,7 @@ parent: "Ruházati márkák"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/clothing/sweatbox.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/clothing.html"
@@ -36,3 +37,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Sweatbox](https://gta.fandom.com/wiki/Sweatbox)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

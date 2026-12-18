@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/de/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Waffenhersteller: Sturmgewehre, Schrotflinten, Maschinengewehre, Raketenwerfer."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/weapons/manufacturers/"

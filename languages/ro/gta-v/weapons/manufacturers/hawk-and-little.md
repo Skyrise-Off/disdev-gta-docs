@@ -101,6 +101,7 @@ cards:
     text: "WEAPON_SMOKEGRENADE"
     icon: "bomb"
 permalink: "/ro/gta-v/weapons/manufacturers/hawk-and-little.html"
+description: "Producător de arme: pistoale, pistoale-mitralieră, puști bullpup, grenade și lansatoare."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/weapons/manufacturers/"

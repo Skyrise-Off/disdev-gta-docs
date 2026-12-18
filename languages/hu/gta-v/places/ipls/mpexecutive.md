@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/mpexecutive.html"
+description: "36 IPL, ábécérendben. DLC-csomag(ok): mpexecutive."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

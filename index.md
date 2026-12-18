@@ -22,6 +22,7 @@ cards:
     text: "Release, locations, characters, vehicles and gameplay"
     icon: "beach"
 icon: "home"
+description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V: game data, code names, hashes and coordinates, every…"
 lang: "en"
 generated: true
 ---

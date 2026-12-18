@@ -4,6 +4,7 @@ parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
 has_toc: false
+description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

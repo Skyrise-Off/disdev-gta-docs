@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/nl/gta-v/heists/gta-online.html"
 icon: "world"
+description: "Bronnen: GTA Wiki. Geraadpleegd op 2026-12-12."
 lang: "nl"
 generated: true
 ---

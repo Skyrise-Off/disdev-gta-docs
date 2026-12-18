@@ -4,6 +4,7 @@ parent: "IPLs"
 grand_parent: "Lugares"
 nav_exclude: true
 permalink: "/es/gta-v/places/ipls/base-game.html"
+description: "84 IPL, por orden alfabético. Paquete(s) DLC: basegame."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/places/ipls/"

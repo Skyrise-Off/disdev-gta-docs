@@ -3,6 +3,7 @@ title: "Resources"
 parent: "FiveM"
 nav_order: 5
 icon: "package"
+description: "Ready-to-use resources a server installs and runs: inventory, targeting, doors, fuel, map, voice. Scripts can also call their exports. Each card gives the…"
 lang: "en"
 generated: true
 ---

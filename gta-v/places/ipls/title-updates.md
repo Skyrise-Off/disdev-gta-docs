@@ -3,6 +3,7 @@ title: "IPLs: Base game title updates"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "215 IPL(s), in alphabetical order. DLC pack(s): patchday1ng, patchday27ng, patchday2ng, patchday3ng."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

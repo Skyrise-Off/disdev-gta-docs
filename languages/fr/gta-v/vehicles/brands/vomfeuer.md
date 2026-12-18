@@ -4,6 +4,7 @@ parent: "Marques de véhicules"
 grand_parent: "Véhicules"
 nav_exclude: true
 permalink: "/fr/gta-v/vehicles/brands/vomfeuer.html"
+description: "Fabricant d'armes autrichien ; n'apparaît comme marque que sur une remorque militaire dans les données."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/vehicles/brands/"

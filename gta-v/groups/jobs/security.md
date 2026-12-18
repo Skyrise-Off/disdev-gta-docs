@@ -4,6 +4,7 @@ parent: "Security and bounty"
 grand_parent: "Roleplay jobs"
 nav_order: 28
 nav_exclude: true
+description: "Private guards for buildings, convoys and events."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

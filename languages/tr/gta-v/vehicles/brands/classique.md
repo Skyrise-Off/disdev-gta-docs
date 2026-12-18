@@ -4,6 +4,7 @@ parent: "Araç markaları"
 grand_parent: "Araçlar"
 nav_exclude: true
 permalink: "/tr/gta-v/vehicles/brands/classique.html"
+description: "Klasik coupe’ler üreten Amerikan üretici (GTA Online)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/brands/"

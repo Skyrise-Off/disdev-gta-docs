@@ -4,6 +4,7 @@ parent: "Tiendas de ropa"
 grand_parent: "Empresas"
 nav_exclude: true
 permalink: "/es/gta-v/companies/clothing/pfister-design.html"
+description: "Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí siguen siendo desconocidas."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/companies/clothing.html"
@@ -36,3 +37,5 @@ Los lugares son los que nombra el GTA Wiki; no da coordenadas, así que aquí si
 
 
 <small>Fuentes: GTA Wiki ([Pfister Design](https://gta.fandom.com/wiki/Pfister_Design)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

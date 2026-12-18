@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 11
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-pacific-standard-job.html"
+description: "Orijinal soygunların sonuncusunda dört oyuncu Pacific Standard'ın ana şubesini soyar. İki oyuncu kalabalığı kontrol ederken diğerleri güvenlik kapılarını…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Orijinal soygunların sonuncusunda dört oyuncu Pacific Standard'ın ana şubesini soyar. İki oyuncu kalabalığı kontrol ederken diğerleri güvenlik kapılarını termal patlayıcılarla eritir ve kasayı hackler; ekip ardından Lectro motosikletleriyle kaçar, bir kanyon köprüsünden atlar ve paraşütle bir tekneye iner.
 

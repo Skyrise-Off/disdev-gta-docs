@@ -24,6 +24,7 @@ cards:
     image: "/assets/images/cards/v-jobs.webp"
     badge: "3"
 icon: "tool"
+description: "What the game shows as a job, then the default jobs of ESX Legacy, QBCore and Qbox, then roleplay ideas that link a job to the vehicles and peds of the game."
 lang: "en"
 generated: true
 ---

@@ -3,6 +3,7 @@ title: "Recipes"
 parent: "Developer guide"
 grand_parent: "Places"
 nav_order: 4
+description: "Four short, tested-pattern recipes: load a property with a style, switch the style for everyone from the server, detect \"player is inside\" without a…"
 lang: "en"
 generated: true
 ---

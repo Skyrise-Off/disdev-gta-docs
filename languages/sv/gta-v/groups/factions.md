@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/sv/gta-v/groups/factions.html"
 icon: "flag"
+description: "Polis, federala myndigheter, brandkår och ambulans, armé och privat säkerhet i GTA V och GTA Online. Varje blad ger ped-modeller, fordon, stationer och…"
 lang: "sv"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Fraktioner
 
 Polis, federala myndigheter, brandkår och ambulans, armé och privat säkerhet i GTA V och GTA Online. Varje blad ger ped-modeller, fordon, stationer och spelets relationsgrupp.
-
-<small>Tekniska beskrivningar är på engelska.</small>
 
 {% include cards.html items=page.cards %}

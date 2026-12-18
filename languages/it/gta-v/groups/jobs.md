@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/it/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Ciò che il gioco mostra come mestiere, poi i mestieri predefiniti di ESX Legacy, QBCore e Qbox, e infine idee di roleplay che collegano un mestiere ai…"
 lang: "it"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Mestieri
 
 Ciò che il gioco mostra come mestiere, poi i mestieri predefiniti di ESX Legacy, QBCore e Qbox, e infine idee di roleplay che collegano un mestiere ai veicoli e ai ped del gioco.
-
-<small>Le descrizioni tecniche sono in inglese.</small>
 
 {% include cards.html items=page.cards %}

@@ -6,6 +6,7 @@ nav_order: 9
 has_toc: false
 permalink: "/it/gta-v/brands/alcohol.html"
 icon: "tag"
+description: "30 marchi, in ordine alfabetico. Ogni marchio ha una pagina propria."
 lang: "it"
 generated: true
 ---
@@ -50,3 +51,5 @@ generated: true
 </div>
 
 Fonte: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sul GTA Wiki, incrociata con le sue categorie di marchi (Fashion brands, Alcohol brands…), lette tramite l’API MediaWiki. Consultato il 2026-12-13.
+
+<small>Le descrizioni tecniche sono in inglese.</small>

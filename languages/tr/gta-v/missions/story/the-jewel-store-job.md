@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 15
 nav_exclude: true
 permalink: "/tr/gta-v/missions/story/the-jewel-store-job.html"
+description: "Bu görev bir soygundur: The Jewel Store Job."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Bu görev bir soygundur: [The Jewel Store Job](../../heists/the-jewel-store-job.
 - Ammu-Nation: Special Carbine
 
 <small>Kaynaklar: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

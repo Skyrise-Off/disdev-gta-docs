@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/mpchristmas2018.html"
+description: "5 IPL, ábécérendben. DLC-csomag(ok): mpchristmas2018."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

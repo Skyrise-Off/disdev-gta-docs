@@ -3,6 +3,7 @@ title: "IPLs: Arena War"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "5 IPL(s), in alphabetical order. DLC pack(s): mpchristmas2018."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

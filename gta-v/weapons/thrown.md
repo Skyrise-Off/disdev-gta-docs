@@ -4,6 +4,7 @@ parent: "Weapons"
 grand_parent: "GTA V"
 nav_order: 9
 icon: "bomb"
+description: "11 weapon(s), in alphabetical order. Each card shows the display name, hash, model, DLC, game group and the manufacturer when the GTA Wiki names one. Back…"
 lang: "en"
 generated: true
 ---

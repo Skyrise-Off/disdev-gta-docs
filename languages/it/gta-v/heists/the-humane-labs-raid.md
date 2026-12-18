@@ -5,6 +5,7 @@ grand_parent: "Colpi"
 nav_order: 9
 nav_exclude: true
 permalink: "/it/gta-v/heists/the-humane-labs-raid.html"
+description: "Dopo che un EMP toglie la corrente alla struttura, una squadra di terra di due giocatori si paracaduta su Humane Labs, prende i dati della ricerca e fugge…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/it/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Immagine: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Dopo che un EMP toglie la corrente alla struttura, una squadra di terra di due giocatori si paracaduta su Humane Labs, prende i dati della ricerca e fugge attraverso un tunnel di raffreddamento allagato. Gli altri due giocatori pilotano un elicottero d'assalto Valkyrie per tenere a bada Merryweather e recuperano poi la squadra di terra sulla spiaggia.
 

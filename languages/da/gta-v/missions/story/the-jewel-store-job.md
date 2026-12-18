@@ -5,6 +5,7 @@ grand_parent: "Missioner"
 nav_order: 15
 nav_exclude: true
 permalink: "/da/gta-v/missions/story/the-jewel-store-job.html"
+description: "Denne mission er et kup: The Jewel Store Job."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Denne mission er et kup: [The Jewel Store Job](../../heists/the-jewel-store-job.
 - Ammu-Nation: Special Carbine
 
 <small>Kilder: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

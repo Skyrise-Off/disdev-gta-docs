@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/hu/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Osztrák fegyvergyártó: karabélyok, mesterlövészpuskák, sörétes puskák, géppisztolyok. Lásd még: Vom Feuer járműmárka."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/weapons/manufacturers/"

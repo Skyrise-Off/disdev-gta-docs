@@ -4,6 +4,7 @@ parent: "Klädmärken"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/clothing/tim-vapid.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/brands/clothing.html"
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Tim Vapid (business)](https://gta.fandom.com/wiki/Tim_Vapid_%28business%29)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

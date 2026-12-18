@@ -3,6 +3,7 @@ title: "Vanilla Unicorn"
 parent: "Nightlife"
 grand_parent: "Companies"
 nav_exclude: true
+description: "Locations are the places named by the GTA Wiki; it gives no map coordinates, so they stay unknown here."
 lang: "en"
 generated: true
 nav_url: "/gta-v/companies/nightlife.html"
@@ -22,7 +23,7 @@ nav_url: "/gta-v/companies/nightlife.html"
 <div><dt>Parody of</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Founded</dt><dd><span class="vval">1984</span></dd></div>
 <div><dt>Stock ticker</dt><dd><span class="vval"><code>LCN: UNI</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logo file</dt><dd><span class="vval"><code>VanillaUnicorn-GTAV-Logo.png</code></span></dd></div>
 </dl>
 

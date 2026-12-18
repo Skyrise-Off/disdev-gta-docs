@@ -460,6 +460,7 @@ cards:
     badge: "3 Modelle"
 permalink: "/de/gta-v/vehicles/brands/"
 icon: "tag"
+description: "Alle Fahrzeugmarken des GTA-Universums aus der Kategorie „Vehicle manufacturers“ des GTA Wiki, ihrer Listenseite und den Spieldaten."
 lang: "de"
 generated: true
 ---

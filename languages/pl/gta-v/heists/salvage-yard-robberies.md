@@ -5,6 +5,7 @@ grand_parent: "Napady"
 nav_order: 18
 nav_exclude: true
 permalink: "/pl/gta-v/heists/salvage-yard-robberies.html"
+description: "Z tablicy planowania Salvage Yard gracz wybiera jeden z trzech samochodów docelowych zmieniających się co tydzień, wykonuje rozpoznanie, prace planistyczne…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/de/SalvageYardRobberies-GTAOe-NewswirePromo.jpg/revision/latest?cb=20231212153102" alt="Salvage Yard Robberies" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
+<small>Obraz: [GTA Wiki](https://gta.fandom.com/wiki/File:SalvageYardRobberies-GTAOe-NewswirePromo.jpg) (Rockstar Games)</small>
 
 Z tablicy planowania Salvage Yard gracz wybiera jeden z trzech samochodów docelowych zmieniających się co tydzień, wykonuje rozpoznanie, prace planistyczne i zadania rabunkowe, a potem kradnie auto. Można je sprzedać Yusufowi Amirowi albo rozebrać na złom, a niektóre cele można później zatrzymać jako własne pojazdy.
 

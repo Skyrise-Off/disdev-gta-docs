@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 28
 nav_exclude: true
 permalink: "/pl/gta-v/missions/story/the-merryweather-heist.html"
+description: "Ta misja jest napadem: The Merryweather Heist."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/story-mode.html"
@@ -48,3 +49,5 @@ Ta misja jest napadem: [The Merryweather Heist](../../heists/the-merryweather-he
 
 
 <small>Źródła: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

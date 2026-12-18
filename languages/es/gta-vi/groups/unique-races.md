@@ -4,6 +4,7 @@ parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/unique-races.html"
+description: "40 races at six venues with entry and vehicle rental fees; first place pays more than both. Winning one opens the next. Seen in: Dealer's Choice opens Hit…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

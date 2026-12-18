@@ -89,6 +89,7 @@ cards:
     text: "WEAPON_AUTOSHOTGUN"
     icon: "circle-dot"
 permalink: "/hu/gta-v/weapons/manufacturers/shrewsbury.html"
+description: "Fegyvergyártó: gépkarabélyok, sörétes puskák, géppuskák, rakétavetők."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/weapons/manufacturers/"

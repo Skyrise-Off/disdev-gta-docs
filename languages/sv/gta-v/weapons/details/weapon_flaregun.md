@@ -5,6 +5,7 @@ grand_parent: "Vapen"
 nav_exclude: true
 search_exclude: true
 permalink: "/sv/gta-v/weapons/details/weapon_flaregun.html"
+description: "Komponenter och färger enligt FiveM-dokumentationen."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/weapons/pistols.html"

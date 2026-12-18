@@ -6,6 +6,7 @@ nav_order: 2
 nav_exclude: true
 icon: "car"
 permalink: "/pl/gta-vi/vehicles/catalogue/muscle-cars.html"
+description: "Pojazdy: 26, w tym nowe w GTA VI: 6. Katalog pojazdów · Klasy pojazdów · Marki pojazdów"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/vehicles/catalogue/"

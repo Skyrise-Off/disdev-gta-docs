@@ -4,6 +4,7 @@ parent: "Kledingmerken"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/clothing/ranch.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/brands/clothing.html"
@@ -23,7 +24,7 @@ nav_url: "/nl/gta-v/brands/clothing.html"
 <div><dt>Parodie op</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">1888</span></dd></div>
 <div><dt>Beurscode</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logobestand</dt><dd><span class="vval"><code>Ranch-GTASA-Logo.svg</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([Ranch (HD Universe)](https://gta.fandom.com/wiki/Ranch_%28HD_Universe%29)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

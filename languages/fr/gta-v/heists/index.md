@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/fr/gta-v/heists/"
 icon: "moneybag"
+description: "Tous les braquages du mode histoire de GTA V et de GTA Online, avec leurs préparatifs, leur équipe et leurs approches. Les noms des braquages, des missions,…"
 lang: "fr"
 generated: true
 ---

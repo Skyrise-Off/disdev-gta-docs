@@ -4,6 +4,7 @@ parent: "Základy FiveM"
 grand_parent: "FiveM"
 nav_order: 7
 permalink: "/cs/fivem/basics/game-builds.html"
+description: "sv_enforceGameBuild sets which game update (DLC content) every player loads. Each build includes everything before it. Set it at startup (number or alias),…"
 lang: "cs"
 generated: true
 ---

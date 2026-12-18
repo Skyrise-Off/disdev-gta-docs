@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 19
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-cluckin-bell-farm-raid.html"
+description: "Eine überfallartige Missionsreihe ohne Rang- oder Immobilienvoraussetzung, vergeben vom LSPD-Beamten Vincent Effenburger. Nach fünf Vorbereitungsmissionen…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432" alt="The Cluckin' Bell Farm Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 Eine überfallartige Missionsreihe ohne Rang- oder Immobilienvoraussetzung, vergeben vom LSPD-Beamten Vincent Effenburger. Nach fünf Vorbereitungsmissionen stürmt der Spieler einen in der Cluckin'-Bell-Fabrik in Paleto Bay versteckten Kokainbetrieb eines Kartells, dringt per Güterzug ein, und die Vorgehensweise wird in der letzten Vorbereitung festgelegt.
 

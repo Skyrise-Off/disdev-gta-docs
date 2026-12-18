@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 86
 nav_exclude: true
 permalink: "/sv/gta-v/missions/strangers-and-freaks/death-at-sea.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wikin listar inga guldmedaljmål.
 
 
 <small>Källor: GTA Wiki ([Death at Sea](https://gta.fandom.com/wiki/Death_at_Sea)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

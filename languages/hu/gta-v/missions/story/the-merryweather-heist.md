@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 28
 nav_exclude: true
 permalink: "/hu/gta-v/missions/story/the-merryweather-heist.html"
+description: "Ez a küldetés rablás: The Merryweather Heist."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/story-mode.html"
@@ -48,3 +49,5 @@ Ez a küldetés rablás: [The Merryweather Heist](../../heists/the-merryweather-
 
 
 <small>Források: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

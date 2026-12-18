@@ -4,6 +4,7 @@ parent: "Rescue services"
 grand_parent: "Factions"
 nav_order: 26
 nav_exclude: true
+description: "The fire department of Los Santos and its surroundings, with seven stations from the airport to Paleto Bay. The same page of the wiki lists the ambulance…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

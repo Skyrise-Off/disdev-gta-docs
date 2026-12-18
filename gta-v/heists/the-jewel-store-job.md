@@ -4,6 +4,7 @@ parent: "GTA V story mode"
 grand_parent: "Heists"
 nav_order: 1
 nav_exclude: true
+description: "Michael needs money to settle his debt with Martin Madrazo, so he and Franklin rob the Vangelico jewelry store with help from Lester and three hired…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/story-mode.html"

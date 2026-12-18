@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 7
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-fleeca-job.html"
+description: "A GTA Online bevezető rablása két játékosnak. A Driver hozza a páncélozott Kurumát, és sakkban tartja a túszokat, míg a Driller feltöri a széfet, és kifúrja…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 A GTA Online bevezető rablása két játékosnak. A Driver hozza a páncélozott Kurumát, és sakkban tartja a túszokat, míg a Driller feltöri a széfet, és kifúrja a 167-es széfrekeszt; a páros ezután lerázza a rendőröket, és egy Cargobob viszi el őket.
 

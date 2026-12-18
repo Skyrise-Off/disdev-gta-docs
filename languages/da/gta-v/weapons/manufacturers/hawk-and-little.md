@@ -101,6 +101,7 @@ cards:
     text: "WEAPON_SMOKEGRENADE"
     icon: "bomb"
 permalink: "/da/gta-v/weapons/manufacturers/hawk-and-little.html"
+description: "Våbenproducent: pistoler, maskinpistoler, bullpup-geværer, granater og granatkastere."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/weapons/manufacturers/"

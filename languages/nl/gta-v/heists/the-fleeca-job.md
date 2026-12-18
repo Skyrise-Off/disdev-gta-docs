@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 7
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-fleeca-job.html"
+description: "De introductieoverval van GTA Online, voor twee spelers. De Driver brengt de gepantserde Kuruma en houdt de gijzelaars in bedwang terwijl de Driller de…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 De introductieoverval van GTA Online, voor twee spelers. De Driver brengt de gepantserde Kuruma en houdt de gijzelaars in bedwang terwijl de Driller de kluis hackt en kluisje 167 openboort; daarna schudt het duo de politie af en wordt het opgepikt door een Cargobob.
 

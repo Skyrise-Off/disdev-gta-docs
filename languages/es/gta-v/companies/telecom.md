@@ -6,6 +6,7 @@ nav_order: 9
 has_toc: false
 permalink: "/es/gta-v/companies/telecom.html"
 icon: "building-store"
+description: "3 empresas, por orden alfabético. Las que tienen símbolo bursátil o un modelo real conocido tienen su página."
 lang: "es"
 generated: true
 ---
@@ -23,3 +24,5 @@ generated: true
 </div>
 
 Fuente: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) en el GTA Wiki y las categorías de tipo de cada página, leídas con la API de MediaWiki. Consultado el 2026-12-13.
+
+<small>Las descripciones técnicas están en inglés.</small>

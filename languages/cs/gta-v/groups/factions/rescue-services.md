@@ -5,6 +5,7 @@ grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
 has_toc: false
 permalink: "/cs/gta-v/groups/factions/rescue-services.html"
+description: "Zdroje: GTA Wiki, gta-v-data-dumps. Navštíveno 2026-12-17."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"
@@ -21,3 +22,5 @@ nav_url: "/cs/gta-vi/groups/factions.html"
 </div>
 
 Zdroje: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Navštíveno 2026-12-17.
+
+<small>Technické popisy jsou v angličtině.</small>

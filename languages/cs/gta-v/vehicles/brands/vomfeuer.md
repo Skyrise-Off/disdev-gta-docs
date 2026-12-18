@@ -4,6 +4,7 @@ parent: "Značky vozidel"
 grand_parent: "Vozidla"
 nav_exclude: true
 permalink: "/cs/gta-v/vehicles/brands/vomfeuer.html"
+description: "Rakouský výrobce zbraní; jako značka vozidel se v herních datech objevuje jen na jednom vojenském přívěsu."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/vehicles/brands/"

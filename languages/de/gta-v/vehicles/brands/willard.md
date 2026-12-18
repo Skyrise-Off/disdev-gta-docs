@@ -4,6 +4,7 @@ parent: "Fahrzeugmarken"
 grand_parent: "Fahrzeuge"
 nav_exclude: true
 permalink: "/de/gta-v/vehicles/brands/willard.html"
+description: "Amerikanischer Hersteller von Luxuslimousinen und Coupés."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/vehicles/brands/"

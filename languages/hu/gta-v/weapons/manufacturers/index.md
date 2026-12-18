@@ -7,6 +7,7 @@ has_children: true
 has_toc: false
 permalink: "/hu/gta-v/weapons/manufacturers/"
 icon: "building-factory-2"
+description: "A GTA Wiki által megnevezett GTA V és GTA Online fegyvergyártók, fegyvereikkel."
 lang: "hu"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 15
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng huurt de speler en Lester in om de kluis van The Diamond Casino & Resort te beroven, voorbereid vanuit een speelhal die als dekmantel dient.…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng huurt de speler en Lester in om de kluis van The Diamond Casino & Resort te beroven, voorbereid vanuit een speelhal die als dekmantel dient. Na het verkennen van het casino en de kluis kiest de leider een van drie aanpakken, voltooit voorbereidingen in Freemode en huurt een NPC-schutter, -chauffeur en -hacker in die elk een deel krijgen.
 

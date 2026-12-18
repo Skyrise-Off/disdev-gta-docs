@@ -4,6 +4,7 @@ parent: "Marques de véhicules"
 grand_parent: "Véhicules"
 nav_exclude: true
 permalink: "/fr/gta-v/vehicles/brands/kraken.html"
+description: "Source : liste des véhicules du jeu (noms affichés en anglais), hash et DLC de la documentation FiveM. 1 entrée(s)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/vehicles/brands/"

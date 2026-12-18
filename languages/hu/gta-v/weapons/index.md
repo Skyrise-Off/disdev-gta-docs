@@ -77,6 +77,7 @@ cards:
     icon: "tool"
 permalink: "/hu/gta-v/weapons/"
 icon: "crosshair"
+description: "A játék összes fegyvere (113) kategóriánként, és gyártóik."
 lang: "hu"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Missões"
 nav_order: 44
 nav_exclude: true
 permalink: "/pt-br/gta-v/missions/story/paleto-score-setup.html"
+description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/missions/story-mode.html"
@@ -42,3 +43,5 @@ nav_url: "/pt-br/gta-v/missions/story-mode.html"
 - Director Mode: Heist Crew Members
 
 <small>Fontes: GTA Wiki ([Paleto Score Setup](https://gta.fandom.com/wiki/Paleto_Score_Setup)), Sainan/GTA-V-Decompiled-Scripts. Os nomes de script são os arquivos dos scripts do jogo (`.ysc`), verificados na cópia descompilada pública: o identificador entre parênteses é o texto de missão encontrado no script. Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

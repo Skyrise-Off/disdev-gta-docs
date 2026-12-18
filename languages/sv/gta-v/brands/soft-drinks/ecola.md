@@ -4,6 +4,7 @@ parent: "Läskedrycker"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/soft-drinks/ecola.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/brands/soft-drinks.html"
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([ECola (HD Universe)](https://gta.fandom.com/wiki/ECola_%28HD_Universe%29)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 20
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-fib-files.html"
+description: "Čtyři tajné operace spouštěné z aplikace Darnell Inc. po koupi Garment Factory. Každý spis vyžaduje tři přípravné mise před samotnou operací a každý týden…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTA%2B-December-2024-GTAOee-TheFIBFiles.jpg/revision/latest?cb=20241210171319" alt="The FIB Files" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
 
 Čtyři tajné operace spouštěné z aplikace Darnell Inc. po koupi Garment Factory. Každý spis vyžaduje tři přípravné mise před samotnou operací a každý týden je jeden spis označen jako Priority File, který platí dvojnásobek.
 

@@ -5,6 +5,7 @@ grand_parent: "Vehicule"
 nav_order: 0
 permalink: "/ro/gta-v/vehicles/brands/table.html"
 icon: "list-details"
+description: "Cele 65 de mărci din GTA V și GTA Online într-un singur tabel. *Inspirație reală* = inspirația principală conform GTA Wiki; *Tipuri* = după clasele…"
 lang: "ro"
 generated: true
 ---

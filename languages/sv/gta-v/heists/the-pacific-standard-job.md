@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 11
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-pacific-standard-job.html"
+description: "I den sista av de ursprungliga kupperna rånar fyra spelare huvudkontoret för Pacific Standard. Två spelare håller folkmassan i schack medan de andra bränner…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 I den sista av de ursprungliga kupperna rånar fyra spelare huvudkontoret för Pacific Standard. Två spelare håller folkmassan i schack medan de andra bränner sig igenom säkerhetsgallren med termiska laddningar och hackar valvet; teamet flyr sedan på Lectro-motorcyklar, hoppar från en bro över en kanjon och landar med fallskärm vid en båt.
 

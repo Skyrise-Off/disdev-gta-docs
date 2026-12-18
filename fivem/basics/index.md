@@ -33,6 +33,7 @@ cards:
     url: "/fivem/basics/asset-escrow.html"
     placeholder: "basics"
 icon: "list-details"
+description: "What every resource is made of and how the server runs it. Each page is short and links to the official documentation."
 lang: "en"
 generated: true
 ---

@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 9
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-humane-labs-raid.html"
+description: "După ce un EMP taie curentul instalației, o echipă terestră de doi jucători sare cu parașuta în Humane Labs, ia datele de cercetare și fuge printr-un tunel…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/15/HumaneRaid-JobImage-GTAO.jpg/revision/latest?cb=20160521124849" alt="The Humane Labs Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:HumaneRaid-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 După ce un EMP taie curentul instalației, o echipă terestră de doi jucători sare cu parașuta în Humane Labs, ia datele de cercetare și fuge printr-un tunel de răcire inundat. Ceilalți doi jucători pilotează deasupra un elicopter de atac Valkyrie pentru a ține Merryweather la distanță, apoi preiau echipa terestră de pe plajă.
 

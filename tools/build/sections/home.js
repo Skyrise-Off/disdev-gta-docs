@@ -7,6 +7,7 @@ const { groups, jobs } = require('../lib/groups.js');
 const FX = require('../i18n/fivem.js');
 const VI = require('./gta-vi.js');
 const { homeLine: aboutLine } = require('./about.js');
+const SITE = require('../i18n/site.js');
 
 module.exports = function buildHome(lang, s) {
   const { t, S, HX, T, n } = s;
@@ -17,7 +18,7 @@ ${t.home.intro}
 
 {% include cards.html items=page.cards %}
 
-<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="GitHub stars" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="Last update" height="20"></a></p>
+<p class="dd-stats"><a href="https://github.com/Skyrise-Off/disdev-gta-docs"><img src="https://img.shields.io/github/stars/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="${SITE[lang].statsStars}" height="20"></a> <a href="https://github.com/Skyrise-Off/disdev-gta-docs/commits/main"><img src="https://img.shields.io/github/last-commit/Skyrise-Off/disdev-gta-docs?style=flat-square&color=7C3AED&labelColor=2a2d36" alt="${SITE[lang].statsUpdate}" height="20"></a></p>
 
 ${t.home.notice}
 

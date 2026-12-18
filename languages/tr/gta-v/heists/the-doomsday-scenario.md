@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 14
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-doomsday-scenario.html"
+description: "The Doomsday Heist'in III. perdesi ve finali. Ekip zırhlı bir araçla Mount Chiliad'ın altındaki gizli bir üsse girer, bir füze fırlatılmasını durdurmak için…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5d/TheDoomsdayScenario-GTAO-JobImage.jpg/revision/latest?cb=20230921114031" alt="The Doomsday Scenario" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDoomsdayScenario-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 The Doomsday Heist'in III. perdesi ve finali. Ekip zırhlı bir araçla Mount Chiliad'ın altındaki gizli bir üsse girer, bir füze fırlatılmasını durdurmak için konsolları hackler, yapay zekâ sunucularını yörünge topuyla yok eder ve sonunda jetpack'lerle Avon Hertz'in peşine düşer.
 

@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/nl/fivem/resources.html"
 icon: "package"
+description: "Kant-en-klare resources die een server installeert en draait: inventaris, targeting, deuren, brandstof, kaart, spraak. Scripts kunnen ook hun exports…"
 lang: "nl"
 generated: true
 ---

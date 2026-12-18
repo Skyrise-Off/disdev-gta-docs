@@ -5,6 +5,7 @@ grand_parent: "Roleplay meslekleri"
 nav_order: 25
 nav_exclude: true
 permalink: "/tr/gta-v/groups/jobs/car-dealer.html"
+description: "Selling vehicles to other players from a showroom."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

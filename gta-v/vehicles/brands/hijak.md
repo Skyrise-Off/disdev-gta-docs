@@ -3,6 +3,7 @@ title: "Hijak"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "American maker of coupes and sports cars."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

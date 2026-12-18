@@ -6,6 +6,7 @@ nav_order: 21
 search_exclude: true
 permalink: "/cs/gta-v/weapons/components.html"
 icon: "puzzle"
+description: "Součásti zbraní ve hře podle typu (455), se zbraněmi, které je přijímají."
 lang: "cs"
 generated: true
 ---

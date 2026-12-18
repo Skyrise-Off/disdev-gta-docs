@@ -4,6 +4,7 @@ parent: "Ausrüstung"
 grand_parent: "Marken"
 nav_exclude: true
 permalink: "/de/gta-v/brands/equipment/pharte-air.html"
+description: "Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, daher bleiben sie hier unbekannt."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/brands/equipment.html"
@@ -23,7 +24,7 @@ nav_url: "/de/gta-v/brands/equipment.html"
 <div><dt>Parodie auf</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Gegründet</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Börsenkürzel</dt><dd><span class="vval">—</span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logodatei</dt><dd><span class="vval"><code>PharteAir-GTAV-LogoSign.png</code></span></dd></div>
 </dl>
 
@@ -39,3 +40,5 @@ Die Orte sind die vom GTA Wiki genannten; es gibt keine Kartenkoordinaten an, da
 
 
 <small>Quellen: GTA Wiki ([Pharte Air](https://gta.fandom.com/wiki/Pharte_Air)). Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

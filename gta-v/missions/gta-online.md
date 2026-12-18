@@ -4,6 +4,7 @@ parent: "Missions"
 grand_parent: "GTA V"
 nav_order: 4
 icon: "world"
+description: "234 contact missions of GTA Online from 23 contacts, with the rank needed, the number of players and the maximum rewards given by the GTA Wiki."
 lang: "en"
 generated: true
 ---

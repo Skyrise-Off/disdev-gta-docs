@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 12
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-data-breaches.html"
+description: "Actul I din The Doomsday Heist. Alături de Lester și Avon Hertz, echipa își croiește drum printr-o bază IAA atacată, curăță nivelul serverelor și folosește…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/2e/TheDataBreaches-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Data Breaches" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDataBreaches-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Actul I din The Doomsday Heist. Alături de Lester și Avon Hertz, echipa își croiește drum printr-o bază IAA atacată, curăță nivelul serverelor și folosește turelele bazei pentru a respinge asaltul.
 

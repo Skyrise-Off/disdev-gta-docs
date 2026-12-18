@@ -4,6 +4,7 @@ parent: "Bygg och hem"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/home-stores/krapea.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/home-stores.html"
@@ -38,3 +39,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Krapea](https://gta.fandom.com/wiki/Krapea)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

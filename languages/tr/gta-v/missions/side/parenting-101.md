@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 76
 nav_exclude: true
 permalink: "/tr/gta-v/missions/side/parenting-101.html"
+description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/side-missions.html"
@@ -38,3 +39,5 @@ Wiki altın madalya hedefi listelemiyor.
 
 
 <small>Kaynaklar: GTA Wiki ([Parenting 101](https://gta.fandom.com/wiki/Parenting_101)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

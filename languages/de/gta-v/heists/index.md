@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/de/gta-v/heists/"
 icon: "moneybag"
+description: "Alle Überfälle aus dem Storymodus von GTA V und aus GTA Online, mit Vorbereitungen, Crew und Vorgehensweisen. Namen von Überfällen, Missionen, Orten und…"
 lang: "de"
 generated: true
 ---

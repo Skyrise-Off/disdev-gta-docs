@@ -6,6 +6,7 @@ nav_order: 2
 nav_exclude: true
 icon: "car"
 permalink: "/cs/gta-vi/vehicles/catalogue/muscle-cars.html"
+description: "Vozidla: 26, z toho nová v GTA VI: 6. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

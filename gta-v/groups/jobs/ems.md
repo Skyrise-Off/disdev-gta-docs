@@ -4,6 +4,7 @@ parent: "Public services"
 grand_parent: "Roleplay jobs"
 nav_order: 15
 nav_exclude: true
+description: "Paramedics and doctors who answer emergency calls and treat injured players."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

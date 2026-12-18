@@ -4,6 +4,7 @@ parent: "Street gangs"
 grand_parent: "Gangs"
 nav_order: 5
 nav_exclude: true
+description: "A smaller Mexican gang in turquoise, in northern Rancho and in Blaine County. Trevor is listed as a former associate."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

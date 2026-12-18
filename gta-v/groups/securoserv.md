@@ -4,6 +4,7 @@ parent: "Private security"
 grand_parent: "Factions"
 nav_order: 16
 nav_exclude: true
+description: "The network behind GTA Online organizations: the player starts an organization as a CEO or VIP through SecuroServ and gets security vehicles and agents. It…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

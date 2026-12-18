@@ -4,6 +4,7 @@ parent: "Street gangs"
 grand_parent: "Gangs"
 nav_order: 4
 nav_exclude: true
+description: "A Salvadoran gang in blue and white, around El Burro Heights and, at night, Vespucci Beach. In the game data its peds use the group named ambient_gang_salva."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

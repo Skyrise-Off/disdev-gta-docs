@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 15
 nav_exclude: true
 permalink: "/es/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng contrata al jugador y a Lester para robar la cámara de The Diamond Casino & Resort, planificado desde un salón recreativo que sirve de…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/es/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Imagen: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng contrata al jugador y a Lester para robar la cámara de The Diamond Casino & Resort, planificado desde un salón recreativo que sirve de tapadera. Tras reconocer el casino y su cámara, el líder elige uno de los tres enfoques, completa preparativos en Freemode y contrata a un pistolero, un conductor y un hacker PNJ que se llevan cada uno una parte.
 

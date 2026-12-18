@@ -5,6 +5,7 @@ grand_parent: "Wapens"
 nav_exclude: true
 search_exclude: true
 permalink: "/nl/gta-v/weapons/details/weapon_hammer.html"
+description: "Onderdelen en kleuren volgens de FiveM-documentatie."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/weapons/melee.html"
@@ -20,7 +21,7 @@ nav_url: "/nl/gta-v/weapons/melee.html"
 <div><dt>Hash</dt><dd title="WEAPON_HAMMER"><code>WEAPON_HAMMER</code><button type="button" class="vcopy" data-copy="WEAPON_HAMMER" data-done="Gekopieerd" aria-label="Kopiëren WEAPON_HAMMER" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="1317494643"><code>1317494643</code><button type="button" class="vcopy" data-copy="1317494643" data-done="Gekopieerd" aria-label="Kopiëren 1317494643" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_me_hammer"><code>w_me_hammer</code><button type="button" class="vcopy" data-copy="w_me_hammer" data-done="Gekopieerd" aria-label="Kopiëren w_me_hammer" title="Kopiëren"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">Basisgame</span></dd></div>
 <div><dt>Groep</dt><dd><span class="vval"><a href="../melee.html#weapon_hammer">Melee</a></span></dd></div>
 <div><dt>Fabrikant</dt><dd><span class="vval">Niet genoemd door de wiki</span></dd></div>
 </dl>

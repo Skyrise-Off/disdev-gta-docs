@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 2
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-merryweather-heist.html"
+description: "Trevor zieht mit Wade und Floyd Michael und Franklin in den Diebstahl eines experimentellen Geräts hinein, das Merryweather Security auf See transportiert.…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/42/GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg/revision/latest?cb=20140405122351" alt="The Merryweather Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
 
 Trevor zieht mit Wade und Floyd Michael und Franklin in den Diebstahl eines experimentellen Geräts hinein, das Merryweather Security auf See transportiert. Sie versenken entweder das Frachtschiff mit dem Gerät und bergen es aus dem Wrack (Freighter), oder sie fliegen ein Mini-U-Boot zum Testgelände vor der Küste und holen es vom Meeresgrund (Offshore). Lester erklärt ihnen danach, dass es eine Waffe ist, die sie zurückgeben müssen.
 

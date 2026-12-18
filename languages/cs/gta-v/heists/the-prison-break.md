@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 8
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-prison-break.html"
+description: "Čtyři hráči osvobodí vědce Maxima Rashkovského z Bolingbroke. Dva se dostanou dovnitř jako dozorce a vězeň v ukradeném přepravním autobusu, jeden zničí…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/PrisonBreak-JobImage-GTAO.jpg/revision/latest?cb=20160521124254" alt="The Prison Break" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:PrisonBreak-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Čtyři hráči osvobodí vědce Maxima Rashkovského z Bolingbroke. Dva se dostanou dovnitř jako dozorce a vězeň v ukradeném přepravním autobusu, jeden zničí skutečný autobus a kryje je z vrtulníku a pilot všechny odveze pašeráckým letadlem, přičemž uniká stíhačkám.
 

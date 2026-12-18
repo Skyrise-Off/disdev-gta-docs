@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 15
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng, oyuncuyu ve Lester'ı The Diamond Casino & Resort'un kasasını soymak için tutar; soygun, paravan olarak kullanılan bir oyun salonundan…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng, oyuncuyu ve Lester'ı The Diamond Casino & Resort'un kasasını soymak için tutar; soygun, paravan olarak kullanılan bir oyun salonundan planlanır. Kumarhane ve kasası keşfedildikten sonra lider üç yaklaşımdan birini seçer, Freemode hazırlık işlerini tamamlar ve her biri pay alan bir NPC tetikçi, şoför ve hacker tutar.
 

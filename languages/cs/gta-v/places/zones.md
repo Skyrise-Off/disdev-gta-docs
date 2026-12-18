@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 permalink: "/cs/gta-v/places/zones.html"
 icon: "world"
+description: "Zóny mapy (97). *Zóna* je hodnota, kterou vrací native GET_NAME_OF_ZONE (ve hře velkými písmeny), *Název* je anglický název ve hře. *Střed* je zaokrouhlený…"
 lang: "cs"
 generated: true
 ---

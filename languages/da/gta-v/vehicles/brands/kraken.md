@@ -4,6 +4,7 @@ parent: "Køretøjsmærker"
 grand_parent: "Køretøjer"
 nav_exclude: true
 permalink: "/da/gta-v/vehicles/brands/kraken.html"
+description: "Kilde: spillets køretøjsliste (visningsnavne på engelsk), med hash og DLC fra FiveM-dokumentationen. 1 post."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/vehicles/brands/"

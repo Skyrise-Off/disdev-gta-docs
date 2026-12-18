@@ -6,6 +6,7 @@ nav_order: 14
 has_toc: false
 permalink: "/fr/gta-v/companies/food-industry.html"
 icon: "building-store"
+description: "14 entreprises, par ordre alphabétique. Celles qui ont un code boursier ou un modèle réel connu ont leur page."
 lang: "fr"
 generated: true
 ---
@@ -34,3 +35,5 @@ generated: true
 </div>
 
 Source : [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sur le GTA Wiki et les catégories de type de chaque page, lues par l’API MediaWiki. Consulté le 2026-12-13.
+
+<small>Les descriptions techniques sont en anglais.</small>

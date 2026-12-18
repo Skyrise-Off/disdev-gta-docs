@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 128
 nav_exclude: true
 permalink: "/ro/gta-v/missions/strangers-and-freaks/glenn-scoville.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"

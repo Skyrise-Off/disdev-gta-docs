@@ -4,6 +4,7 @@ parent: "Tutorial"
 grand_parent: "FiveM"
 nav_order: 6
 permalink: "/it/fivem/tutorials/vehicles.html"
+description: "Custom vehicles are streamed by a resource: players download them when they join. There are two kinds:"
 lang: "it"
 generated: true
 ---

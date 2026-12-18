@@ -5,6 +5,7 @@ grand_parent: "Missionen"
 nav_order: 59
 nav_exclude: true
 permalink: "/de/gta-v/missions/story/the-bureau-raid.html"
+description: "Diese Mission ist ein Überfall: The Bureau Raid."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/missions/story-mode.html"
@@ -49,3 +50,5 @@ Diese Mission ist ein Überfall: [The Bureau Raid](../../heists/the-bureau-raid.
 
 
 <small>Quellen: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Skriptnamen sind die Dateien der Spielskripte (`.ysc`), geprüft in der öffentlichen dekompilierten Kopie: Die Kennung in Klammern ist der Missionsstring im Skript. Abgerufen am 2026-12-13.</small>
+
+<small>Technische Beschreibungen sind auf Englisch.</small>

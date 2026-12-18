@@ -29,6 +29,7 @@ cards:
     text: "234 missions of 23 contacts"
     icon: "world"
 icon: "flag"
+description: "Every mission of GTA V: the story missions (one page each), the side missions, Strangers and Freaks and the contact missions of GTA Online. A mission page…"
 lang: "en"
 generated: true
 ---

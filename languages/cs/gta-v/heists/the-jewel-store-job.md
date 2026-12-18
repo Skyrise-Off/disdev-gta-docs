@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 1
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-jewel-store-job.html"
+description: "Michael potřebuje peníze, aby splatil dluh Martinu Madrazovi, a tak s Franklinem vyloupí klenotnictví Vangelico s pomocí Lestera a tří najatých specialistů.…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/49/TheJewelStoreJob-GTAV-Montage.jpg/revision/latest?cb=20140405121255" alt="The Jewel Store Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:TheJewelStoreJob-GTAV-Montage.jpg) (Rockstar Games)</small>
 
 Michael potřebuje peníze, aby splatil dluh Martinu Madrazovi, a tak s Franklinem vyloupí klenotnictví Vangelico s pomocí Lestera a tří najatých specialistů. Tým buď obchod zaplyní ventilací na střeše (Smart), nebo do něj otevřeně vtrhne (Loud), a pak prchá na motorkách odvodňovacími kanály k čekajícímu kamionu.
 

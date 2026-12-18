@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 20
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-fib-files.html"
+description: "Fire hemmelige operationer, der startes fra appen Darnell Inc. efter købet af Garment Factory. Hver sag kræver tre forberedende missioner før selve…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTA%2B-December-2024-GTAOee-TheFIBFiles.jpg/revision/latest?cb=20241210171319" alt="The FIB Files" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
 
 Fire hemmelige operationer, der startes fra appen Darnell Inc. efter købet af Garment Factory. Hver sag kræver tre forberedende missioner før selve operationen, og hver uge markeres én sag som Priority File, der betaler dobbelt.
 

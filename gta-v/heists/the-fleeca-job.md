@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 7
 nav_exclude: true
+description: "The tutorial heist of GTA Online, played by two players. The Driver brings the armored Kuruma and keeps the hostages in check while the Driller hacks the…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

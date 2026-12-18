@@ -25,6 +25,7 @@ cards:
     icon: "tool"
 permalink: "/pl/gta-v/groups/"
 icon: "users"
+description: "Gangi, policja i służby, ochrona prywatna i zawody San Andreas."
 lang: "pl"
 generated: true
 ---

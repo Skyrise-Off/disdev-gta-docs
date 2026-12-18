@@ -4,6 +4,7 @@ parent: "Companii aeriene"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/airlines/flyus.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/airlines.html"
@@ -23,7 +24,7 @@ nav_url: "/ro/gta-v/companies/airlines.html"
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">1983</span></dd></div>
 <div><dt>Simbol bursier</dt><dd><span class="vval"><code>LCN: FUS</code></span></dd></div>
-<div><dt>Stare</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Stare</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Fișierul logoului</dt><dd><span class="vval"><code>FlyUS-GTASAde-AltLogo.png</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([FlyUS](https://gta.fandom.com/wiki/FlyUS)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

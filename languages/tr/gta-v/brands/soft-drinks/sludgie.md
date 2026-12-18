@@ -4,6 +4,7 @@ parent: "Alkolsüz içecekler"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/soft-drinks/sludgie.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/soft-drinks.html"

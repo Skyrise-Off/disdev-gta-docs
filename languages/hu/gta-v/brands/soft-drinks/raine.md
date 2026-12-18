@@ -4,6 +4,7 @@ parent: "Üdítőitalok"
 grand_parent: "Márkák"
 nav_exclude: true
 permalink: "/hu/gta-v/brands/soft-drinks/raine.html"
+description: "A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért itt ismeretlenek maradnak."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/brands/soft-drinks.html"
@@ -23,7 +24,7 @@ nav_url: "/hu/gta-v/brands/soft-drinks.html"
 <div><dt>Paródiája</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Alapítva</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Tőzsdei jel</dt><dd><span class="vval"><code>LCN: RAI</code></span></dd></div>
-<div><dt>Állapot</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Állapot</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logófájl</dt><dd><span class="vval"><code>Rainé-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ A helyszínek a GTA Wiki által említettek; koordinátát nem ad meg, ezért it
 
 
 <small>Források: GTA Wiki ([Rainé](https://gta.fandom.com/wiki/Rain%C3%A9)). Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

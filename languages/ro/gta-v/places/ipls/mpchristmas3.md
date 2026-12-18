@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Locuri"
 nav_exclude: true
 permalink: "/ro/gta-v/places/ipls/mpchristmas3.html"
+description: "10 IPL, în ordine alfabetică. Pachet(e) DLC: mpchristmas3."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/places/ipls/"

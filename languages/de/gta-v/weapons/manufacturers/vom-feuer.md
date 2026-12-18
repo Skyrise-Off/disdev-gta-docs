@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/de/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Österreichischer Waffenhersteller: Karabiner, Scharfschützengewehre, Schrotflinten, Maschinenpistolen. Siehe auch die Fahrzeugmarke Vom Feuer."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/weapons/manufacturers/"

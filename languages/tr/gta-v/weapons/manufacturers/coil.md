@@ -47,6 +47,7 @@ cards:
     text: "WEAPON_STUNGUN_MP"
     icon: "crosshair"
 permalink: "/tr/gta-v/weapons/manufacturers/coil.html"
+description: "Elektrikli silahlar ve ağır silahlar da üreten elektrikli otomobil üreticisi. Ayrıca bakınız: Coil araç markası."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/weapons/manufacturers/"

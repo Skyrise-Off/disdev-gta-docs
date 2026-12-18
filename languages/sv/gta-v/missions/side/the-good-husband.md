@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 74
 nav_exclude: true
 permalink: "/sv/gta-v/missions/side/the-good-husband.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/side-missions.html"

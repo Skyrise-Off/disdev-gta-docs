@@ -3,6 +3,7 @@ title: "Übermacht"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "German maker of premium sedans, SUVs and sport coupes. Shown in game as Ubermacht."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

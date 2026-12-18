@@ -3,6 +3,7 @@ title: "Bürgerfahrzeug (BF)"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "German maker of popular, vintage and off-road vehicles. Shown in game as BF."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

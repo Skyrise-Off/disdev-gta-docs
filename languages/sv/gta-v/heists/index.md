@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/sv/gta-v/heists/"
 icon: "moneybag"
+description: "Varje kupp i storyläget i GTA V och i GTA Online, med förberedelser, team och tillvägagångssätt. Namn på kupper, uppdrag, platser och tillvägagångssätt står…"
 lang: "sv"
 generated: true
 ---

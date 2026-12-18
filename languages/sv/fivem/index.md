@@ -41,6 +41,7 @@ cards:
     icon: "tool"
 permalink: "/sv/fivem/"
 icon: "code"
+description: "Referens för FiveM-utvecklare: hur en resurs fungerar, de viktigaste ramverken och biblioteken och communityns verktyg. Varje sida anger sina källor."
 lang: "sv"
 generated: true
 ---

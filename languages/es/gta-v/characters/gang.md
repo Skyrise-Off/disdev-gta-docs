@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 nav_exclude: true
 permalink: "/es/gta-v/characters/gang.html"
+description: "62 modelo(s), en orden alfabético. *Tipo* es el tipo de ped de los datos del juego; *Nombre* el nombre del juego cuando lo tiene."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/characters/"

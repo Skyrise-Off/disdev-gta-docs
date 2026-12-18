@@ -5,6 +5,7 @@ grand_parent: "Braquages"
 nav_order: 11
 nav_exclude: true
 permalink: "/fr/gta-v/heists/the-pacific-standard-job.html"
+description: "Le dernier des braquages d'origine voit quatre joueurs braquer l'agence principale de la Pacific Standard. Deux joueurs tiennent la foule pendant que les…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-v/heists/gta-online.html"

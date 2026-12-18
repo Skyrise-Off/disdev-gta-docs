@@ -4,6 +4,7 @@ parent: "Interieurs"
 grand_parent: "Locaties"
 nav_exclude: true
 permalink: "/nl/gta-v/places/interiors/base-game.html"
+description: "Bronnen: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, spelupdate v3717) en de FiveM-documentatie over zones."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/places/interiors.html"

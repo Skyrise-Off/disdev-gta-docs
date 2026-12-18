@@ -5,6 +5,7 @@ grand_parent: "Mestieri"
 nav_order: 9
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/security-contracts.html"
+description: "From the Agency of The Contract update, Franklin Clinton gives CEOs, VIPs and club presidents smaller jobs before the big client. Three random contracts are…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

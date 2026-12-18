@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/da/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Østrigsk våbenproducent: karabiner, snigskyttegeværer, haglgeværer, maskinpistoler. Se også køretøjsmærket Vom Feuer."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/weapons/manufacturers/"

@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 6
 permalink: "/tr/fivem/tools.html"
 icon: "tool"
+description: "Model adlarını bulmak, haritayı düzenlemek, oyun dosyalarını okumak ve sunucu çalıştırmak için siteler ve programlar. Bağlantılar araçların kendisine gider."
 lang: "tr"
 generated: true
 ---

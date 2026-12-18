@@ -4,6 +4,7 @@ parent: "Járműmárkák"
 grand_parent: "Járművek és márkák"
 nav_exclude: true
 permalink: "/hu/gta-vi/vehicles/brands/declasse.html"
+description: "11 jármű ettől a márkától a wiki listájában."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/brands/"

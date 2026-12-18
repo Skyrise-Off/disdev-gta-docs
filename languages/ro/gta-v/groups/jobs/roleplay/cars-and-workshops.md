@@ -5,6 +5,7 @@ grand_parent: "Meserii"
 nav_exclude: true
 has_toc: false
 permalink: "/ro/gta-v/groups/jobs/roleplay/cars-and-workshops.html"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

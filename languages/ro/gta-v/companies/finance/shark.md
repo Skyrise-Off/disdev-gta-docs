@@ -4,6 +4,7 @@ parent: "Finanțe"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/finance/shark.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/finance.html"
@@ -18,7 +19,7 @@ nav_url: "/ro/gta-v/companies/finance.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:Sharkcompany-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Tip</dt><dd><span class="vval">Credit Card Company</span></dd></div>
+<div><dt>Tip</dt><dd><span class="vval">Credit card company</span></dd></div>
 <div><dt>Jocuri</dt><dd><span class="vval">GTA IV, Episodes from Liberty City, Chinatown Wars, GTA V, GTA Online</span></dd></div>
 <div><dt>Parodie a</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Fondată</dt><dd><span class="vval">—</span></dd></div>
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Shark (company)](https://gta.fandom.com/wiki/Shark_%28company%29)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

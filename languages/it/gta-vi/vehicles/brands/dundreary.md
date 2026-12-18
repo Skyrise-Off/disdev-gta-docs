@@ -4,6 +4,7 @@ parent: "Marchi di veicoli"
 grand_parent: "Veicoli e marchi"
 nav_exclude: true
 permalink: "/it/gta-vi/vehicles/brands/dundreary.html"
+description: "2 veicoli di questo marchio nell'elenco della wiki."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/vehicles/brands/"

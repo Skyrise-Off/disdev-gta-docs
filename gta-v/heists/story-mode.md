@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 1
 has_toc: false
 icon: "device-gamepad-2"
+description: "Sources: GTA Wiki. Consulted on 2026-12-12."
 lang: "en"
 generated: true
 ---

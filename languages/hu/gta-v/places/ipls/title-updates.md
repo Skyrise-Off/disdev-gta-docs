@@ -4,6 +4,7 @@ parent: "IPL-ek"
 grand_parent: "Helyszínek"
 nav_exclude: true
 permalink: "/hu/gta-v/places/ipls/title-updates.html"
+description: "215 IPL, ábécérendben. DLC-csomag(ok): patchday1ng, patchday27ng, patchday2ng, patchday3ng."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/places/ipls/"

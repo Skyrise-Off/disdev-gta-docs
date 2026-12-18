@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/cs/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Co hra ukazuje jako povolání, poté výchozí povolání ESX Legacy, QBCore a Qbox a nakonec nápady pro roleplay, které spojují povolání s vozidly a pedy ze hry."
 lang: "cs"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Povolání
 
 Co hra ukazuje jako povolání, poté výchozí povolání ESX Legacy, QBCore a Qbox a nakonec nápady pro roleplay, které spojují povolání s vozidly a pedy ze hry.
-
-<small>Technické popisy jsou v angličtině.</small>
 
 {% include cards.html items=page.cards %}

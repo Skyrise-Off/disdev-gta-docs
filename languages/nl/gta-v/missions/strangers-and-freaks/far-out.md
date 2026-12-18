@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 139
 nav_exclude: true
 permalink: "/nl/gta-v/missions/strangers-and-freaks/far-out.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"

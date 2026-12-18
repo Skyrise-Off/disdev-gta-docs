@@ -4,6 +4,7 @@ parent: "Bănci"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/banks/pacific-standard-public-deposit-bank.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/banks.html"

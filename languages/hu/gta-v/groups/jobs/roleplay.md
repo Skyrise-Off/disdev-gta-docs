@@ -36,6 +36,7 @@ cards:
     fit: "contain"
     badge: "5"
 permalink: "/hu/gta-v/groups/jobs/roleplay.html"
+description: "Ezek a munkák roleplay-ötletek, nem a játék mutatja őket: csak a nevek és rangok származnak a keretrendszerek nyilvános kódjából."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"
@@ -46,8 +47,6 @@ nav_url: "/hu/gta-vi/groups/jobs.html"
 # Roleplay foglalkozások
 
 Ezek a munkák roleplay-ötletek, nem a játék mutatja őket: csak a nevek és rangok származnak a keretrendszerek nyilvános kódjából.
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 {% include cards.html items=page.cards %}
 

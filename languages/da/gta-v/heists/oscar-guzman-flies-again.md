@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 21
 nav_exclude: true
 permalink: "/da/gta-v/heists/oscar-guzman-flies-again.html"
+description: "Efter købet af McKenzie Field Hangar hjælper spilleren våbensmugleren Oscar Guzman med at stjæle et Titan 250 D-kampfly fra våbenproducenten Eberhard.…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/58/OscarGuzmanFliesAgain-GTAO-Artwork.jpg/revision/latest?cb=20250228154903" alt="Oscar Guzman Flies Again" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:OscarGuzmanFliesAgain-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 Efter købet af McKenzie Field Hangar hjælper spilleren våbensmugleren Oscar Guzman med at stjæle et Titan 250 D-kampfly fra våbenproducenten Eberhard. Forberedelserne skaffer en Mogul, signalstøjsendere, en DH-7 Iron Mule og ammunition; det stjålne fly bruges derefter mod Eberhard-mål, før Oscar sælger det.
 

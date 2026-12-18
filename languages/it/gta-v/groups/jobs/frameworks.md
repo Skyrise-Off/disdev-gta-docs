@@ -5,6 +5,7 @@ grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
 has_toc: false
 permalink: "/it/gta-v/groups/jobs/frameworks.html"
+description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"
@@ -15,8 +16,6 @@ nav_url: "/it/gta-vi/groups/jobs.html"
 # Lavori predefiniti dei framework
 
 Mestieri e gang predefiniti dei framework
-
-<small>Le descrizioni tecniche sono in inglese.</small>
 
 ## ESX Legacy
 
@@ -85,3 +84,5 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Gang:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Consultato il 2026-12-17.
+
+<small>Le descrizioni tecniche sono in inglese.</small>

@@ -26,6 +26,7 @@ cards:
     icon: "list-details"
 permalink: "/hu/gta-v/vehicles/"
 icon: "car"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 ---

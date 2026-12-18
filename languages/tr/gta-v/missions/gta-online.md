@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 4
 permalink: "/tr/gta-v/missions/gta-online.html"
 icon: "world"
+description: "23 bağlantıdan 234 GTA Online bağlantı görevi; gereken seviye, oyuncu sayısı ve GTA Wiki’ye göre en yüksek ödüllerle."
 lang: "tr"
 generated: true
 ---

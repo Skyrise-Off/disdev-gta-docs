@@ -4,6 +4,7 @@ parent: "Cartels and mafias"
 grand_parent: "Gangs"
 nav_order: 9
 nav_exclude: true
+description: "The cartel of Martin Madrazo, based at La Fuente Blanca. In GTA Online Martin Madrazo is one of the contacts who send job invitations."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

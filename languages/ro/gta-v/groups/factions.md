@@ -32,6 +32,7 @@ cards:
     badge: "4"
 permalink: "/ro/gta-v/groups/factions.html"
 icon: "flag"
+description: "Poliția, agențiile federale, pompierii și serviciile medicale, armata și paza privată din GTA V și GTA Online. Fiecare fișă arată modelele de peds,…"
 lang: "ro"
 generated: true
 ---
@@ -41,7 +42,5 @@ generated: true
 # Facțiuni
 
 Poliția, agențiile federale, pompierii și serviciile medicale, armata și paza privată din GTA V și GTA Online. Fiecare fișă arată modelele de peds, vehiculele, secțiile și grupul de relații din joc.
-
-<small>Descrierile tehnice sunt în engleză.</small>
 
 {% include cards.html items=page.cards %}

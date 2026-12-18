@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 90
 nav_exclude: true
 permalink: "/nl/gta-v/missions/strangers-and-freaks/grass-roots-franklin.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"

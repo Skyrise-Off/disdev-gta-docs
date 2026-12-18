@@ -272,6 +272,7 @@ cards:
     badge: "1 jármű"
 permalink: "/hu/gta-vi/vehicles/brands/"
 icon: "tag"
+description: "50 márka: amelyeket a GTA wiki a GTA VI-hoz listáz, és amelyek a járművek nevében szerepelnek."
 lang: "hu"
 generated: true
 ---

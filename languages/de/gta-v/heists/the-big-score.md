@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 6
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-big-score.html"
+description: "Der letzte Überfall der Story zielt auf die Goldreserven des Union Depository. Die Crew kapert entweder gepanzerte Transporter und bringt das Gold getarnt…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047" alt="The Big Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
 
 Der letzte Überfall der Story zielt auf die Goldreserven des Union Depository. Die Crew kapert entweder gepanzerte Transporter und bringt das Gold getarnt heraus, bevor sie auf getunte Gauntlets umsteigt (Subtle), oder sie bohrt sich in den Tresorraum und fliegt das Gold per Hubschrauber zu einem fahrenden Zug (Obvious).
 

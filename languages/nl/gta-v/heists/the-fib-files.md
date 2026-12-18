@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 20
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-fib-files.html"
+description: "Vier geheime operaties, gestart vanuit de app van Darnell Inc. na de aankoop van de Garment Factory. Elk dossier vraagt drie voorbereidingsmissies vóór de…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTA%2B-December-2024-GTAOee-TheFIBFiles.jpg/revision/latest?cb=20241210171319" alt="The FIB Files" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
 
 Vier geheime operaties, gestart vanuit de app van Darnell Inc. na de aankoop van de Garment Factory. Elk dossier vraagt drie voorbereidingsmissies vóór de operatie zelf, en elke week wordt één dossier gemarkeerd als Priority File dat het dubbele oplevert.
 

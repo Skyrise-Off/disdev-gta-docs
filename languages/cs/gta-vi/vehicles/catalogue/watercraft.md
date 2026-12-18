@@ -6,6 +6,7 @@ nav_order: 11
 nav_exclude: true
 icon: "sailboat"
 permalink: "/cs/gta-vi/vehicles/catalogue/watercraft.html"
+description: "Vozidla: 28, z toho nová v GTA VI: 26. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

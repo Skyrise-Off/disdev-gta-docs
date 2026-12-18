@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 40
 nav_exclude: true
 permalink: "/cs/gta-v/missions/story/mr-richards.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/story-mode.html"
@@ -41,3 +42,5 @@ nav_url: "/cs/gta-v/missions/story-mode.html"
 
 
 <small>Zdroje: GTA Wiki ([Mr. Richards](https://gta.fandom.com/wiki/Mr._Richards)), Sainan/GTA-V-Decompiled-Scripts. Názvy skriptů jsou soubory herních skriptů (`.ysc`), ověřené ve veřejné dekompilované kopii: identifikátor v závorce je řetězec mise nalezený ve skriptu. Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

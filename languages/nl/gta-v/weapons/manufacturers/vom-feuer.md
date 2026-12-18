@@ -149,6 +149,7 @@ cards:
     text: "WEAPON_TECPISTOL"
     icon: "bolt"
 permalink: "/nl/gta-v/weapons/manufacturers/vom-feuer.html"
+description: "Oostenrijkse wapenfabrikant: karabijnen, sluipschuttersgeweren, shotguns, machinepistolen. Zie ook het voertuigmerk Vom Feuer."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/weapons/manufacturers/"

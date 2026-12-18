@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 132
 nav_exclude: true
 permalink: "/sv/gta-v/missions/strangers-and-freaks/nigel-and-mrs-thornhill.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ Wikin listar inga guldmedaljmål.
 
 
 <small>Källor: GTA Wiki ([Vinewood Souvenirs - Nigel and Mrs. Thornhill](https://gta.fandom.com/wiki/Vinewood_Souvenirs_-_Nigel_and_Mrs._Thornhill)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

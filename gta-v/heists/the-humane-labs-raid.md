@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 9
 nav_exclude: true
+description: "After an EMP knocks out the facility power, a two-player ground team parachutes into Humane Labs, takes the research data and escapes through a flooded…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

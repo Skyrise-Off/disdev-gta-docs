@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 1
 nav_exclude: true
 permalink: "/ro/gta-v/missions/story/prologue.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/story-mode.html"
@@ -41,3 +42,5 @@ Wiki-ul nu listează obiective pentru medalia de aur.
 - Access to GTA Online
 
 <small>Surse: GTA Wiki ([Prologue](https://gta.fandom.com/wiki/Prologue)), Sainan/GTA-V-Decompiled-Scripts. Numele scripturilor sunt fișierele scripturilor din joc (`.ysc`), verificate în copia decompilată publică: identificatorul din paranteze este șirul misiunii găsit în script. Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

@@ -1,0 +1,38 @@
+// Texts of the site frame (layout, theme includes, search script, 404 page, link previews), written to _data/i18n/<lang>.yml
+// by sections/uitexts.js. "%s" is replaced by a name (menu entry). Each row: English, then fr, de, es, pt-br, nl, pl, tr, it, cs, sv, da, ro, hu.
+const ORDER = ['en', 'fr', 'de', 'es', 'pt-br', 'nl', 'pl', 'tr', 'it', 'cs', 'sv', 'da', 'ro', 'hu'];
+const ROWS = {
+  description: [
+    'Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games).',
+    'Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games).',
+    'Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden).',
+    'Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games).',
+    'Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games).',
+    'Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games).',
+    'Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games).',
+    'FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir).',
+    'Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games).',
+    'Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games).',
+    'Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games).',
+    'Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games).',
+    'Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games).',
+    'Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez).',
+  ],
+  skip: ['Skip to main content', 'Aller au contenu principal', 'Zum Hauptinhalt springen', 'Saltar al contenido principal', 'Pular para o conteúdo principal', 'Naar de hoofdinhoud', 'Przejdź do treści głównej', 'Ana içeriğe geç', 'Vai al contenuto principale', 'Přejít na hlavní obsah', 'Hoppa till huvudinnehållet', 'Gå til hovedindholdet', 'Salt la conținutul principal', 'Ugrás a fő tartalomra'],
+  toc: ['Table of contents', 'Table des matières', 'Inhaltsverzeichnis', 'Índice', 'Sumário', 'Inhoudsopgave', 'Spis treści', 'İçindekiler', 'Indice', 'Obsah', 'Innehåll', 'Indhold', 'Cuprins', 'Tartalomjegyzék'],
+  noResults: ['No results found', 'Aucun résultat', 'Keine Ergebnisse gefunden', 'No se encontraron resultados', 'Nenhum resultado encontrado', 'Geen resultaten gevonden', 'Brak wyników', 'Sonuç bulunamadı', 'Nessun risultato', 'Žádné výsledky', 'Inga resultat hittades', 'Ingen resultater fundet', 'Niciun rezultat găsit', 'Nincs találat'],
+  copyCode: ['Copy code to clipboard', 'Copier le code dans le presse-papiers', 'Code in die Zwischenablage kopieren', 'Copiar el código al portapapeles', 'Copiar o código para a área de transferência', 'Code naar het klembord kopiëren', 'Kopiuj kod do schowka', 'Kodu panoya kopyala', 'Copia il codice negli appunti', 'Zkopírovat kód do schránky', 'Kopiera koden till urklipp', 'Kopiér koden til udklipsholderen', 'Copiază codul în clipboard', 'Kód másolása a vágólapra'],
+  menu: ['Menu', 'Menu', 'Menü', 'Menú', 'Menu', 'Menu', 'Menu', 'Menü', 'Menu', 'Nabídka', 'Meny', 'Menu', 'Meniu', 'Menü'],
+  breadcrumb: ['Breadcrumb', 'Fil d’Ariane', 'Brotkrümelnavigation', 'Ruta de navegación', 'Trilha de navegação', 'Kruimelpad', 'Ścieżka nawigacji', 'İçerik haritası', 'Percorso di navigazione', 'Drobečková navigace', 'Brödsmulor', 'Brødkrummesti', 'Fir de navigare', 'Morzsamenü'],
+  mainNav: ['Main navigation', 'Navigation principale', 'Hauptnavigation', 'Navegación principal', 'Navegação principal', 'Hoofdnavigatie', 'Nawigacja główna', 'Ana gezinme', 'Navigazione principale', 'Hlavní navigace', 'Huvudnavigering', 'Hovednavigation', 'Navigare principală', 'Fő navigáció'],
+  submenu: ['%s submenu', 'Sous-menu %s', 'Untermenü %s', 'Submenú %s', 'Submenu %s', 'Submenu %s', 'Podmenu %s', '%s alt menüsü', 'Sottomenu %s', 'Podnabídka %s', 'Undermeny %s', 'Undermenu %s', 'Submeniu %s', '%s almenü'],
+  collection: ['%s collection', 'Collection %s', 'Sammlung %s', 'Colección %s', 'Coleção %s', 'Collectie %s', 'Kolekcja %s', '%s koleksiyonu', 'Raccolta %s', 'Kolekce %s', 'Samling %s', 'Samling %s', 'Colecția %s', '%s gyűjtemény'],
+  notFoundTitle: ['Page not found', 'Page introuvable', 'Seite nicht gefunden', 'Página no encontrada', 'Página não encontrada', 'Pagina niet gevonden', 'Nie znaleziono strony', 'Sayfa bulunamadı', 'Pagina non trovata', 'Stránka nenalezena', 'Sidan hittades inte', 'Siden blev ikke fundet', 'Pagina nu a fost găsită', 'Az oldal nem található'],
+  notFoundText: ['This page does not exist or has moved.', 'Cette page n’existe pas ou a été déplacée.', 'Diese Seite existiert nicht oder wurde verschoben.', 'Esta página no existe o se ha movido.', 'Esta página não existe ou foi movida.', 'Deze pagina bestaat niet of is verplaatst.', 'Ta strona nie istnieje lub została przeniesiona.', 'Bu sayfa yok ya da taşındı.', 'Questa pagina non esiste o è stata spostata.', 'Tato stránka neexistuje nebo byla přesunuta.', 'Sidan finns inte eller har flyttats.', 'Siden findes ikke eller er flyttet.', 'Această pagină nu există sau a fost mutată.', 'Ez az oldal nem létezik, vagy áthelyezték.'],
+  notFoundHome: ['Back to the home page', 'Retour à l’accueil', 'Zur Startseite', 'Volver a la página de inicio', 'Voltar à página inicial', 'Terug naar de startpagina', 'Wróć na stronę główną', 'Ana sayfaya dön', 'Torna alla home page', 'Zpět na úvodní stránku', 'Tillbaka till startsidan', 'Tilbage til forsiden', 'Înapoi la pagina principală', 'Vissza a kezdőlapra'],
+  statsStars: ['GitHub stars', 'Étoiles GitHub', 'GitHub-Sterne', 'Estrellas en GitHub', 'Estrelas no GitHub', 'GitHub-sterren', 'Gwiazdki na GitHubie', 'GitHub yıldızları', 'Stelle su GitHub', 'Hvězdičky na GitHubu', 'Stjärnor på GitHub', 'Stjerner på GitHub', 'Stele pe GitHub', 'GitHub-csillagok'],
+  statsUpdate: ['Last update', 'Dernière mise à jour', 'Letzte Aktualisierung', 'Última actualización', 'Última atualização', 'Laatste update', 'Ostatnia aktualizacja', 'Son güncelleme', 'Ultimo aggiornamento', 'Poslední aktualizace', 'Senaste uppdatering', 'Seneste opdatering', 'Ultima actualizare', 'Utolsó frissítés'],
+};
+// Locale of the link previews (og:locale).
+const LOCALE = { en: 'en_US', fr: 'fr_FR', de: 'de_DE', es: 'es_ES', 'pt-br': 'pt_BR', nl: 'nl_NL', pl: 'pl_PL', tr: 'tr_TR', it: 'it_IT', cs: 'cs_CZ', sv: 'sv_SE', da: 'da_DK', ro: 'ro_RO', hu: 'hu_HU' };
+module.exports = Object.fromEntries(ORDER.map((lang, i) => [lang, { ...Object.fromEntries(Object.entries(ROWS).map(([k, row]) => [k, row[i]])), locale: LOCALE[lang] }]));

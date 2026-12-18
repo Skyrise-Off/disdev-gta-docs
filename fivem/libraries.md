@@ -3,6 +3,7 @@ title: "Libraries"
 parent: "FiveM"
 nav_order: 4
 icon: "puzzle"
+description: "Code that other resources call: exports, @resource files and helpers. A library does nothing on its own; your scripts depend on it. Each card gives the…"
 lang: "en"
 generated: true
 ---

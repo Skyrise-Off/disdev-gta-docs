@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 101
 nav_exclude: true
 permalink: "/ro/gta-v/missions/strangers-and-freaks/an-american-welcome.html"
+description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
@@ -40,3 +41,5 @@ nav_url: "/ro/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Surse: GTA Wiki ([An American Welcome](https://gta.fandom.com/wiki/An_American_Welcome)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

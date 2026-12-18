@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 15
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng contrata o jogador e Lester para roubar o cofre do The Diamond Casino & Resort, planejado a partir de um fliperama usado como fachada. Depois…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng contrata o jogador e Lester para roubar o cofre do The Diamond Casino & Resort, planejado a partir de um fliperama usado como fachada. Depois de reconhecer o cassino e seu cofre, o líder escolhe uma de três abordagens, conclui preparativos no Freemode e contrata um atirador, um motorista e um hacker NPC, que ficam cada um com uma parte.
 

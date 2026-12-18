@@ -6,6 +6,7 @@ nav_order: 2
 has_toc: false
 permalink: "/sv/gta-v/heists/gta-online.html"
 icon: "world"
+description: "Källor: GTA Wiki. Hämtad 2026-12-12."
 lang: "sv"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "Tutun"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/tobacco/homies-sharp.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/tobacco.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Homies Sharp](https://gta.fandom.com/wiki/Homies_Sharp)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

@@ -6,6 +6,7 @@ nav_order: 23
 nav_exclude: true
 permalink: "/es/gta-v/vehicles/catalogue/open-wheel.html"
 icon: "steering-wheel"
+description: "Clase del juego #22: 4 vehículo(s), en orden alfabético."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/vehicles/catalogue/"

@@ -4,6 +4,7 @@ parent: "Marki pojazdów"
 grand_parent: "Pojazdy"
 nav_exclude: true
 permalink: "/pl/gta-v/vehicles/brands/rune.html"
+description: "Rosyjski producent: tanie samochody, pojazdy specjalne, wojskowa łódź podwodna (GTA Online)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/vehicles/brands/"

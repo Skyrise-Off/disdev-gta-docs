@@ -6,6 +6,7 @@ nav_order: 7
 nav_exclude: true
 icon: "car"
 permalink: "/cs/gta-vi/vehicles/catalogue/supercars.html"
+description: "Vozidla: 9, z toho nová v GTA VI: 1. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

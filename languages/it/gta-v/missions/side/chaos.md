@@ -5,6 +5,7 @@ grand_parent: "Missioni"
 nav_order: 77
 nav_exclude: true
 permalink: "/it/gta-v/missions/side/chaos.html"
+description: "Il wiki non elenca obiettivi della medaglia d’oro."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/missions/side-missions.html"

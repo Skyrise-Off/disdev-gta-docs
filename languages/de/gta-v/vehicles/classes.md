@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 3
 permalink: "/de/gta-v/vehicles/classes.html"
 icon: "list-details"
+description: "Werte, die das Native GET_VEHICLE_CLASS zurückgibt. Jede Klasse öffnet ihre Katalogseite. Die Anzahlen stammen aus der Fahrzeugliste des Spiels."
 lang: "de"
 generated: true
 ---

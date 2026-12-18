@@ -5,6 +5,7 @@ grand_parent: "Missioner"
 nav_order: 59
 nav_exclude: true
 permalink: "/da/gta-v/missions/story/the-bureau-raid.html"
+description: "Denne mission er et kup: The Bureau Raid."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/missions/story-mode.html"
@@ -49,3 +50,5 @@ Denne mission er et kup: [The Bureau Raid](../../heists/the-bureau-raid.md).
 
 
 <small>Kilder: GTA Wiki ([The Bureau Raid](https://gta.fandom.com/wiki/The_Bureau_Raid)), Sainan/GTA-V-Decompiled-Scripts. Scriptnavnene er filerne til spillets scripts (`.ysc`), tjekket i den offentlige dekompilerede kopi: id’et i parentes er missionsstrengen fundet i scriptet. Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

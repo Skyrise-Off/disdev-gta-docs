@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 10
 nav_exclude: true
 permalink: "/tr/gta-v/heists/series-a-funding.html"
+description: "Ekip, Trevor Philips Industries büyük bir satış yapabilsin diye birkaç çeteden uyuşturucu çalar. Finalde stoku bir depoda savunur, ardından yüklü kamyonları…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/d/df/SeriesA-JobImage-GTAO.jpg/revision/latest?cb=20160521125359" alt="Series A Funding" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:SeriesA-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Ekip, Trevor Philips Industries büyük bir satış yapabilsin diye birkaç çeteden uyuşturucu çalar. Finalde stoku bir depoda savunur, ardından yüklü kamyonları eyalet boyunca El Gordo Lighthouse'taki alıcıya götürür; alıcı gizli bir federal ajan çıkar.
 

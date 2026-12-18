@@ -19,6 +19,7 @@ cards:
     icon: "world"
 permalink: "/cs/gta-v/heists/"
 icon: "moneybag"
+description: "Všechny loupeže z příběhového režimu GTA V a z GTA Online, s přípravami, týmem a přístupy. Názvy loupeží, misí, míst a přístupů zůstávají v angličtině,…"
 lang: "cs"
 generated: true
 ---

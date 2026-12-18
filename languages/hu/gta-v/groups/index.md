@@ -25,6 +25,7 @@ cards:
     icon: "tool"
 permalink: "/hu/gta-v/groups/"
 icon: "users"
+description: "San Andreas bandái, rendőrsége és szolgálatai, magánbiztonsága és foglalkozásai."
 lang: "hu"
 generated: true
 ---

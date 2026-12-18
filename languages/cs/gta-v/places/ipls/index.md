@@ -98,6 +98,7 @@ cards:
     badge: "13"
 permalink: "/cs/gta-v/places/ipls/"
 icon: "list-details"
+description: "IPL (item placement list) je blok mapy, který hra načte nebo uvolní celý: stavy budov, interiéry, rekvizity misí, oblasti DLC. Zde je 895 IPL z herních dat…"
 lang: "cs"
 generated: true
 ---

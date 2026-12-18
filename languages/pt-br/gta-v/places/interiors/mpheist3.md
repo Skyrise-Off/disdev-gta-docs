@@ -4,6 +4,7 @@ parent: "Interiores"
 grand_parent: "Lugares"
 nav_exclude: true
 permalink: "/pt-br/gta-v/places/interiors/mpheist3.html"
+description: "Fontes: DurtyFree/gta-v-data-dumps (zones.json, mloInteriors.json, atualização do jogo v3717) e a documentação do FiveM sobre zonas."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/places/interiors.html"

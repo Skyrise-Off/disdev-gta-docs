@@ -5,6 +5,7 @@ grand_parent: "Uppdrag"
 nav_order: 109
 nav_exclude: true
 permalink: "/sv/gta-v/missions/strangers-and-freaks/a-starlet-in-vinewood.html"
+description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ nav_url: "/sv/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Källor: GTA Wiki ([A Starlet in Vinewood](https://gta.fandom.com/wiki/A_Starlet_in_Vinewood)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

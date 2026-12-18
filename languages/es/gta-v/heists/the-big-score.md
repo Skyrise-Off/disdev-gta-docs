@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 6
 nav_exclude: true
 permalink: "/es/gta-v/heists/the-big-score.html"
+description: "El último golpe de la historia apunta a las reservas de oro del Union Depository. El equipo secuestra furgones blindados y saca el oro disfrazado antes de…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/es/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f4/GTA5-mission-heist-thebigscore-custom.jpg/revision/latest?cb=20140106210047" alt="The Big Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
+<small>Imagen: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-thebigscore-custom.jpg) (Rockstar Games)</small>
 
 El último golpe de la historia apunta a las reservas de oro del Union Depository. El equipo secuestra furgones blindados y saca el oro disfrazado antes de cambiar a unos Gauntlet modificados (Subtle), o perfora la cámara acorazada y se lleva el oro en helicóptero hasta un tren en marcha (Obvious).
 

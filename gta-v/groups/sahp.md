@@ -4,6 +4,7 @@ parent: "Police and sheriff"
 grand_parent: "Factions"
 nav_order: 19
 nav_exclude: true
+description: "The state patrol of the highways, on motorcycles and cruisers. Its officers are seen at fixed spots on the freeways, for example on the Senora Freeway."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

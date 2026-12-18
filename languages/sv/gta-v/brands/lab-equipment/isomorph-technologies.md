@@ -4,6 +4,7 @@ parent: "Labbutrustning"
 grand_parent: "Märken"
 nav_exclude: true
 permalink: "/sv/gta-v/brands/lab-equipment/isomorph-technologies.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/brands/lab-equipment.html"
@@ -36,3 +37,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Isomorph Technologies](https://gta.fandom.com/wiki/Isomorph_Technologies)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

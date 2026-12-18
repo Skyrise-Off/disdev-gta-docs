@@ -4,6 +4,7 @@ parent: "Tutoriels"
 grand_parent: "FiveM"
 nav_order: 9
 permalink: "/fr/fivem/tutorials/streaming.html"
+description: "Le « streaming », c'est la façon dont FiveM envoie aux joueurs des fichiers de jeu personnalisés (modèles, textures, cartes, collisions) et les charge comme…"
 lang: "fr"
 generated: true
 ---

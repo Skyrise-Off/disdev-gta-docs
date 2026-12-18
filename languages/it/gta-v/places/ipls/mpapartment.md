@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Luoghi"
 nav_exclude: true
 permalink: "/it/gta-v/places/ipls/mpapartment.html"
+description: "121 IPL, in ordine alfabetico. Pacchetto/i DLC: mpapartment."
 lang: "it"
 generated: true
 nav_url: "/it/gta-v/places/ipls/"

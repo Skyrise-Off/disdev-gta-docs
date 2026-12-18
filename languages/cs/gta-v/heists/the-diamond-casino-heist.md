@@ -5,6 +5,7 @@ grand_parent: "Loupeže"
 nav_order: 15
 nav_exclude: true
 permalink: "/cs/gta-v/heists/the-diamond-casino-heist.html"
+description: "Georgina Cheng najme hráče a Lestera, aby vyloupili trezor The Diamond Casino & Resort; loupež se plánuje z herny, která slouží jako zástěrka. Po průzkumu…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/cs/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/f/f3/TheDiamondCasinoHeist-GTAO.png/revision/latest?cb=20191214080022" alt="The Diamond Casino Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
+<small>Obrázek: [GTA Wiki](https://gta.fandom.com/wiki/File:TheDiamondCasinoHeist-GTAO.png) (Rockstar Games)</small>
 
 Georgina Cheng najme hráče a Lestera, aby vyloupili trezor The Diamond Casino & Resort; loupež se plánuje z herny, která slouží jako zástěrka. Po průzkumu kasina a trezoru vybere vůdce jeden ze tří přístupů, splní přípravné úkoly ve Freemode a najme NPC střelce, řidiče a hackera, z nichž každý si vezme podíl.
 

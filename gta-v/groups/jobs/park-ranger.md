@@ -4,6 +4,7 @@ parent: "Public services"
 grand_parent: "Roleplay jobs"
 nav_order: 31
 nav_exclude: true
+description: "Park rangers who watch the parks and the countryside. Not part of the default jobs of the frameworks."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

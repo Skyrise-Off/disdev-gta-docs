@@ -4,6 +4,7 @@ parent: "Tv-kanaler"
 grand_parent: "Företag"
 nav_exclude: true
 permalink: "/sv/gta-v/companies/tv-radio/conglomerated-national-television.html"
+description: "Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förblir okända här."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/companies/tv-radio.html"
@@ -23,7 +24,7 @@ nav_url: "/sv/gta-v/companies/tv-radio.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundat</dt><dd><span class="vval">1974</span></dd></div>
 <div><dt>Börskod</dt><dd><span class="vval"><code>BAWSAQ: CNTU</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Loggfil</dt><dd><span class="vval"><code>CNT-GTAV-Logo.png</code></span></dd></div>
 </dl>
 
@@ -37,3 +38,5 @@ Platserna är de som GTA Wiki nämner; den anger inga koordinater, så de förbl
 
 
 <small>Källor: GTA Wiki ([Conglomerated National Television](https://gta.fandom.com/wiki/Conglomerated_National_Television)). Hämtad 2026-12-13.</small>
+
+<small>Tekniska beskrivningar är på engelska.</small>

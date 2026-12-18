@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 16
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-cayo-perico-heist.html"
+description: "Planejado a partir de um submarino Kosatka, este golpe leva o jogador à ilha particular do chefão do tráfico Juan Strickler (El Rubio) para roubar um alvo…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Planejado a partir de um submarino Kosatka, este golpe leva o jogador à ilha particular do chefão do tráfico Juan Strickler (El Rubio) para roubar um alvo principal de seu complexo, além de qualquer saque secundário. Ao contrário dos golpes anteriores, pode ser jogado totalmente solo, e é possível entrar e sair da ilha por várias rotas escolhidas livremente durante o final.
 

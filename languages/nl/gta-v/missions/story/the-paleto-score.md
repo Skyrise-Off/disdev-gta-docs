@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 47
 nav_exclude: true
 permalink: "/nl/gta-v/missions/story/the-paleto-score.html"
+description: "Deze missie is een overval: The Paleto Score."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/story-mode.html"
@@ -43,3 +44,5 @@ Deze missie is een overval: [The Paleto Score](../../heists/the-paleto-score.md)
 
 
 <small>Bronnen: GTA Wiki ([The Paleto Score](https://gta.fandom.com/wiki/The_Paleto_Score)), Sainan/GTA-V-Decompiled-Scripts. Scriptnamen zijn de bestanden van de spelscripts (`.ysc`), gecontroleerd in de openbare gedecompileerde kopie: de ID tussen haakjes is de missiestring in het script. Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

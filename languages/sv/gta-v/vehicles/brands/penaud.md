@@ -4,6 +4,7 @@ parent: "Fordonsmärken"
 grand_parent: "Fordon"
 nav_exclude: true
 permalink: "/sv/gta-v/vehicles/brands/penaud.html"
+description: "Fransk tillverkare, känd för en liten elbil (GTA Online)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/vehicles/brands/"

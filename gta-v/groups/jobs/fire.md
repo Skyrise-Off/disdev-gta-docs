@@ -4,6 +4,7 @@ parent: "Public services"
 grand_parent: "Roleplay jobs"
 nav_order: 16
 nav_exclude: true
+description: "The fire department. The base QBCore and Qbox job lists have no fire job: servers add it themselves."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

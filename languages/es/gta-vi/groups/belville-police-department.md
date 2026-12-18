@@ -4,6 +4,7 @@ parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 permalink: "/es/gta-vi/groups/belville-police-department.html"
+description: "Police of Belville, with cars provided by Cellerica. Mottos Manifesting Order & Peace and Protect Order Serve. Livery: green and white. Allies: Cellerica…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

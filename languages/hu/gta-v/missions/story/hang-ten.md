@@ -5,6 +5,7 @@ grand_parent: "Küldetések"
 nav_order: 50
 nav_exclude: true
 permalink: "/hu/gta-v/missions/story/hang-ten.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/missions/story-mode.html"
@@ -38,3 +39,5 @@ nav_url: "/hu/gta-v/missions/story-mode.html"
 
 
 <small>Források: GTA Wiki ([Hang Ten](https://gta.fandom.com/wiki/Hang_Ten)), Sainan/GTA-V-Decompiled-Scripts. A szkriptnevek a játék szkriptjeinek (`.ysc`) fájljai, a nyilvános visszafejtett másolatban ellenőrizve: a zárójeles azonosító a szkriptben talált küldetés-karakterlánc. Megtekintve: 2026-12-13.</small>
+
+<small>A műszaki leírások angol nyelvűek.</small>

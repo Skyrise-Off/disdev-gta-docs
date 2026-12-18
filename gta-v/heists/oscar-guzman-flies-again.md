@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 21
 nav_exclude: true
+description: "After buying the McKenzie Field Hangar, the player helps arms smuggler Oscar Guzman steal a Titan 250 D gunship from the arms maker Eberhard. The setups…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

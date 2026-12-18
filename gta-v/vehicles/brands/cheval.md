@@ -3,6 +3,7 @@ title: "Cheval"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Maker of sedans, pickups and sports cars."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

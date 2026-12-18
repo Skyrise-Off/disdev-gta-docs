@@ -3,6 +3,7 @@ title: "Pfister"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "German maker of sport coupes (Comet line) and SUVs."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

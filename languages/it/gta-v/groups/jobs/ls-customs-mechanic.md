@@ -5,6 +5,7 @@ grand_parent: "Mestieri"
 nav_order: 3
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/ls-customs-mechanic.html"
+description: "A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

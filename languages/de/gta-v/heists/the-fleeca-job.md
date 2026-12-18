@@ -5,6 +5,7 @@ grand_parent: "Überfälle"
 nav_order: 7
 nav_exclude: true
 permalink: "/de/gta-v/heists/the-fleeca-job.html"
+description: "Der Einführungsüberfall von GTA Online für zwei Spieler. Der Driver bringt den gepanzerten Kuruma und hält die Geiseln in Schach, während der Driller den…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/de/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Der Einführungsüberfall von GTA Online für zwei Spieler. Der Driver bringt den gepanzerten Kuruma und hält die Geiseln in Schach, während der Driller den Tresor hackt und das Schließfach 167 aufbohrt; anschließend hängen die beiden die Polizei ab und werden von einem Cargobob abgeholt.
 

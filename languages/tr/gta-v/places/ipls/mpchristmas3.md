@@ -4,6 +4,7 @@ parent: "IPL’ler"
 grand_parent: "Yerler"
 nav_exclude: true
 permalink: "/tr/gta-v/places/ipls/mpchristmas3.html"
+description: "10 IPL, alfabetik sırayla. DLC paket(ler)i: mpchristmas3."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/places/ipls/"

@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 16
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-cayo-perico-heist.html"
+description: "Deze overval, voorbereid vanuit een Kosatka-onderzeeër, stuurt de speler naar het privé-eiland van drugsbaron Juan Strickler (El Rubio) om een hoofddoelwit…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Deze overval, voorbereid vanuit een Kosatka-onderzeeër, stuurt de speler naar het privé-eiland van drugsbaron Juan Strickler (El Rubio) om een hoofddoelwit uit zijn landgoed te stelen, plus eventuele bijkomende buit. Anders dan eerdere overvallen kan hij volledig solo worden gespeeld, en het eiland kan tijdens de finale via verschillende vrij te kiezen routes worden betreden en verlaten.
 

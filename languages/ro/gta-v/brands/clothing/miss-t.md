@@ -4,6 +4,7 @@ parent: "Mărci de haine"
 grand_parent: "Mărci"
 nav_exclude: true
 permalink: "/ro/gta-v/brands/clothing/miss-t.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/brands/clothing.html"
@@ -37,3 +38,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Miss T](https://gta.fandom.com/wiki/Miss_T)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

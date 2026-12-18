@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/pt-br/fivem/basics/"
 icon: "list-details"
+description: "Do que um recurso é feito e como o servidor o executa. Cada página é curta e aponta para a documentação oficial."
 lang: "pt-br"
 generated: true
 ---

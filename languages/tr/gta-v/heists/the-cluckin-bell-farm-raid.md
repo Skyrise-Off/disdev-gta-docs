@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 19
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-cluckin-bell-farm-raid.html"
+description: "LSPD memuru Vincent Effenburger'in verdiği, rütbe ya da mülk şartı olmayan soygun tarzı bir görev dizisi. Beş hazırlık görevinden sonra oyuncu, Paleto…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/b6/TheCluckinBellFarmRaid-GTAO-Artwork.jpg/revision/latest?cb=20240301173432" alt="The Cluckin' Bell Farm Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCluckinBellFarmRaid-GTAO-Artwork.jpg) (Rockstar Games)</small>
 
 LSPD memuru Vincent Effenburger'in verdiği, rütbe ya da mülk şartı olmayan soygun tarzı bir görev dizisi. Beş hazırlık görevinden sonra oyuncu, Paleto Bay'deki Cluckin' Bell fabrikasında saklanan bir kartel kokain operasyonuna yük treniyle girerek baskın yapar; yaklaşım son hazırlıkta belirlenir.
 

@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/pt-br/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "As 73 linhas da lista do GTA Wiki, na ordem dela, por parte da história. Cada cartão abre a página da missão; o nome do script tem um botão de copiar."
 lang: "pt-br"
 generated: true
 ---
@@ -122,3 +123,5 @@ As 73 linhas da lista do GTA Wiki, na ordem dela, por parte da história. Cada c
 O wiki conta 69 missões da história; a lista dele também traz os golpes e as três missões finais em linhas próprias. Os nomes das missões ficam em inglês, como no jogo.
 
 Fontes: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Consultado em 2026-12-13.
+
+<small>As descrições técnicas estão em inglês.</small>

@@ -5,6 +5,7 @@ grand_parent: "Broń"
 nav_exclude: true
 search_exclude: true
 permalink: "/pl/gta-v/weapons/details/weapon_vintagepistol.html"
+description: "Komponenty i malowania według dokumentacji FiveM."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/weapons/pistols.html"

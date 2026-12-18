@@ -4,6 +4,7 @@ parent: "Járműmárkák"
 grand_parent: "Járművek"
 nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/willard.html"
+description: "Amerikai gyártó, luxus szedánokat és kupékat gyárt."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"

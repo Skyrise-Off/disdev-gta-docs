@@ -6,6 +6,7 @@ nav_order: 20
 nav_exclude: true
 icon: "truck"
 permalink: "/hu/gta-vi/vehicles/catalogue/trailers.html"
+description: "18 jármű, ebből 1 új a GTA VI-ban. Járműkatalógus · Járműosztályok · Járműmárkák"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/vehicles/catalogue/"

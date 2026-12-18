@@ -4,6 +4,7 @@ parent: "Sieraden en horloges"
 grand_parent: "Merken"
 nav_exclude: true
 permalink: "/nl/gta-v/brands/jewelry-watches/de-koch-diamonds.html"
+description: "De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die blijven hier onbekend."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/brands/jewelry-watches.html"
@@ -18,7 +19,7 @@ nav_url: "/nl/gta-v/brands/jewelry-watches.html"
 <small>Logo: [GTA Wiki](https://gta.fandom.com/wiki/File:DeKoch-GTAIV-Logo.png) (Rockstar Games)</small>
 
 <dl class="dd-facts">
-<div><dt>Soort</dt><dd><span class="vval">Jewelry Store</span></dd></div>
+<div><dt>Soort</dt><dd><span class="vval">Jewelry store</span></dd></div>
 <div><dt>Games</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Parodie op</dt><dd><span class="vval">De Beers</span></dd></div>
 <div><dt>Opgericht</dt><dd><span class="vval">—</span></dd></div>
@@ -38,3 +39,5 @@ De locaties zijn die van de GTA Wiki; die geeft geen kaartcoördinaten, dus die 
 
 
 <small>Bronnen: GTA Wiki ([De Koch Diamonds](https://gta.fandom.com/wiki/De_Koch_Diamonds)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

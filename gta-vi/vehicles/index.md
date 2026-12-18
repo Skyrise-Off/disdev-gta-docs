@@ -25,6 +25,7 @@ cards:
     text: "21 classes and their vehicle counts."
     icon: "list-details"
 icon: "car"
+description: "The vehicles known for GTA VI, from the GTA Wiki article Vehicles in GTA VI (read on 14 December 2026), and the vehicle brands the wiki lists for the game.…"
 lang: "en"
 generated: true
 ---

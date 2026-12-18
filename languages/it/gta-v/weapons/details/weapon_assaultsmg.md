@@ -5,6 +5,7 @@ grand_parent: "Armi"
 nav_exclude: true
 search_exclude: true
 permalink: "/it/gta-v/weapons/details/weapon_assaultsmg.html"
+description: "Componenti e colorazioni secondo la documentazione di FiveM."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/weapons/submachine-guns.html"
@@ -20,7 +21,7 @@ nav_url: "/it/gta-vi/weapons/submachine-guns.html"
 <div><dt>Hash</dt><dd title="WEAPON_ASSAULTSMG"><code>WEAPON_ASSAULTSMG</code><button type="button" class="vcopy" data-copy="WEAPON_ASSAULTSMG" data-done="Copiato" aria-label="Copia WEAPON_ASSAULTSMG" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Hash key</dt><dd title="4024951519"><code>4024951519</code><button type="button" class="vcopy" data-copy="4024951519" data-done="Copiato" aria-label="Copia 4024951519" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
 <div><dt>Model</dt><dd title="w_sb_assaultsmg"><code>w_sb_assaultsmg</code><button type="button" class="vcopy" data-copy="w_sb_assaultsmg" data-done="Copiato" aria-label="Copia w_sb_assaultsmg" title="Copia"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M5.5 5.5V3.25c0-.69.56-1.25 1.25-1.25h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25H10.5M3.25 5.5h6c.69 0 1.25.56 1.25 1.25v6c0 .69-.56 1.25-1.25 1.25h-6C2.56 14 2 13.44 2 12.75v-6c0-.69.56-1.25 1.25-1.25Z"/></svg></button></dd></div>
-<div><dt>DLC</dt><dd><span class="vval">Base game</span></dd></div>
+<div><dt>DLC</dt><dd><span class="vval">Gioco base</span></dd></div>
 <div><dt>Gruppo</dt><dd><span class="vval"><a href="../smgs.html#weapon_assaultsmg">SMG</a></span></dd></div>
 <div><dt>Produttore</dt><dd><span class="vval"><a href="../manufacturers/vom-feuer.html">Vom Feuer</a></span></dd></div>
 </dl>

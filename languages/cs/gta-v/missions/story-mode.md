@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/cs/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "73 řádků seznamu GTA Wiki, v jeho pořadí, podle částí příběhu. Každá karta otevře stránku mise; název skriptu má tlačítko kopírovat."
 lang: "cs"
 generated: true
 ---
@@ -122,3 +123,5 @@ generated: true
 Wiki počítá 69 příběhových misí; jeho seznam uvádí i loupeže a tři závěrečné mise na samostatných řádcích. Názvy misí zůstávají anglicky, jako ve hře.
 
 Zdroje: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Navštíveno 2026-12-13.
+
+<small>Technické popisy jsou v angličtině.</small>

@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 2
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-merryweather-heist.html"
+description: "Trevor trekt met Wade en Floyd Michael en Franklin mee in de diefstal van een experimenteel apparaat dat Merryweather Security over zee vervoert. Ze laten…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/42/GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg/revision/latest?cb=20140405122351" alt="The Merryweather Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
 
 Trevor trekt met Wade en Floyd Michael en Franklin mee in de diefstal van een experimenteel apparaat dat Merryweather Security over zee vervoert. Ze laten het vrachtschip met het apparaat zinken en halen het uit het wrak (Freighter), of vliegen een minionderzeeër naar de testlocatie op zee en pakken het van de zeebodem (Offshore). Lester vertelt hun daarna dat het een wapen is dat ze moeten teruggeven.
 

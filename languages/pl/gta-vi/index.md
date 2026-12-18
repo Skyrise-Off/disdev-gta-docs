@@ -57,6 +57,7 @@ cards:
     icon: "book"
 permalink: "/pl/gta-vi/"
 icon: "beach"
+description: "Co wiadomo publicznie o GTA VI: premiera, lokacje, postacie, pojazdy i rozgrywka. Każdy fakt ma źródło."
 lang: "pl"
 generated: true
 ---

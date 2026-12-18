@@ -5,6 +5,7 @@ grand_parent: "Soygunlar"
 nav_order: 5
 nav_exclude: true
 permalink: "/tr/gta-v/heists/the-bureau-raid.html"
+description: "Michael ve Franklin, Steve Haines hakkındaki verileri sunuculardan almak için FIB binasına girer. Ya yangın çıkarıp itfaiyeci kılığında içeri girerler…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/tr/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/5/5f/TheBureauRaid-GTAV-Thumbnail.jpg/revision/latest?cb=20140715185250" alt="The Bureau Raid" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
+<small>Görsel: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBureauRaid-GTAV-Thumbnail.jpg) (Rockstar Games)</small>
 
 Michael ve Franklin, Steve Haines hakkındaki verileri sunuculardan almak için FIB binasına girer. Ya yangın çıkarıp itfaiyeci kılığında içeri girerler (Covert) ya da bir helikopterden çatıya iple inerler (Roof), ardından yanan kulede savaşarak aşağı iner ve dışarı çıkarlar.
 

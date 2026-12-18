@@ -4,6 +4,7 @@ parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
 permalink: "/pl/gta-vi/groups/music-label.html"
+description: "Dre'Quan Priest and Boobie Ike run the record label Only Raw Records. The rap duo Real Dimez is signed to it, and Dre'Quan books acts into Boobie's strip club."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 13
 nav_exclude: true
 permalink: "/nl/gta-v/heists/the-bogdan-problem.html"
+description: "Akte II van The Doomsday Heist. Eén team bereikt in Stromberg-duikauto's een onderzeeër en bestormt die om commandant Bogdan te confronteren, terwijl het…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/c/c8/TheBogdanProblem-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Bogdan Problem" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Akte II van The Doomsday Heist. Eén team bereikt in Stromberg-duikauto's een onderzeeër en bestormt die om commandant Bogdan te confronteren, terwijl het andere team dekking geeft vanuit een Avenger. Avon onthult dan zijn eigen plannen, de onderzeeër wordt tot zinken gebracht en de crew moet ontsnappen.
 

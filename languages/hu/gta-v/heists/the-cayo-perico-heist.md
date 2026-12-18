@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 16
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-cayo-perico-heist.html"
+description: "Ez a Kosatka tengeralattjáróról tervezett rablás Juan Strickler (El Rubio) drogbáró magánszigetére küldi a játékost, hogy ellopjon egy fő célpontot a…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/b/bc/TheCayoPericoHeist-GTAO-JobImage.jpg/revision/latest?cb=20230908112808" alt="The Cayo Perico Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:TheCayoPericoHeist-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 Ez a Kosatka tengeralattjáróról tervezett rablás Juan Strickler (El Rubio) drogbáró magánszigetére küldi a játékost, hogy ellopjon egy fő célpontot a birtokáról, valamint esetleges másodlagos zsákmányt. A korábbi rablásokkal ellentétben teljesen egyedül is játszható, a szigetre pedig több, a fináléban szabadon választható útvonalon lehet bejutni és onnan távozni.
 

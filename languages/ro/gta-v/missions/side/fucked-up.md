@@ -5,6 +5,7 @@ grand_parent: "Misiuni"
 nav_order: 80
 nav_exclude: true
 permalink: "/ro/gta-v/missions/side/fucked-up.html"
+description: "Wiki-ul nu listează obiective pentru medalia de aur."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/missions/side-missions.html"

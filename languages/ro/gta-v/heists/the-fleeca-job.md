@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 7
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-fleeca-job.html"
+description: "Jaful de inițiere din GTA Online, jucat de doi jucători. Driver aduce Kuruma blindată și ține ostaticii sub control, în timp ce Driller sparge seiful și…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/9/91/FleecaJobandScopeOut-JobImage-GTAO.jpg/revision/latest?cb=20160521123605" alt="The Fleeca Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:FleecaJobandScopeOut-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Jaful de inițiere din GTA Online, jucat de doi jucători. Driver aduce Kuruma blindată și ține ostaticii sub control, în timp ce Driller sparge seiful și forează caseta de valori 167; cei doi scapă apoi de poliție și sunt luați de un Cargobob.
 

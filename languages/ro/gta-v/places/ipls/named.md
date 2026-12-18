@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Locuri"
 nav_exclude: true
 permalink: "/ro/gta-v/places/ipls/named.html"
+description: "279 IPL al căror loc și rol sunt numite în date, pe tipuri."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/places/ipls/"

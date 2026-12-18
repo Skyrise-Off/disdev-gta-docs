@@ -4,6 +4,7 @@ parent: "IPL’ler"
 grand_parent: "Yerler"
 nav_exclude: true
 permalink: "/tr/gta-v/places/ipls/title-updates.html"
+description: "215 IPL, alfabetik sırayla. DLC paket(ler)i: patchday1ng, patchday27ng, patchday2ng, patchday3ng."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/places/ipls/"

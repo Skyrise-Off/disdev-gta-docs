@@ -54,6 +54,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "4"
 permalink: "/hu/gta-vi/weapons.html"
+description: "The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our…"
 lang: "hu"
 generated: true
 ---
@@ -64,10 +65,10 @@ generated: true
 
 The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our sources, so none are listed. Prices are not copied.
 
-<small>A műszaki leírások angol nyelvűek.</small>
-
 Körülbelül 130 egyedi változat létezik (egy adott boltban megtalálható vagy kapható, kiegészítő nélkül). Csak a létezésüket jegyezzük fel.
 
 {% include cards.html items=page.cards %}
 
 Megtekintve: 2026-12-17.
+
+<small>A műszaki leírások angol nyelvűek.</small>

@@ -146,6 +146,7 @@ cards:
     icon: "steering-wheel"
 permalink: "/pl/gta-v/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Wszystkie pojazdy z gry (921), jedna strona na klasę. Każdy pojazd ma obraz, wyświetlaną nazwę, nazwę modelu, hash, DLC i markę."
 lang: "pl"
 generated: true
 ---

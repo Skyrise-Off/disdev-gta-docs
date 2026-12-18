@@ -6,6 +6,7 @@ nav_order: 43
 has_toc: false
 permalink: "/sv/gta-v/companies/vehicle-services.html"
 icon: "building-store"
+description: "12 företag, i bokstavsordning. Företag med börskod eller känd verklig förlaga har en egen sida."
 lang: "sv"
 generated: true
 ---
@@ -32,3 +33,5 @@ generated: true
 </div>
 
 Källa: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) på GTA Wiki och typkategorierna för varje sida, lästa via MediaWikis API. Hämtad 2026-12-13.
+
+<small>Tekniska beskrivningar är på engelska.</small>

@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 15
 nav_exclude: true
 permalink: "/pl/gta-v/missions/story/the-jewel-store-job.html"
+description: "Ta misja jest napadem: The Jewel Store Job."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/story-mode.html"
@@ -46,3 +47,5 @@ Ta misja jest napadem: [The Jewel Store Job](../../heists/the-jewel-store-job.md
 - Ammu-Nation: Special Carbine
 
 <small>Źródła: GTA Wiki ([The Jewel Store Job](https://gta.fandom.com/wiki/The_Jewel_Store_Job)), Sainan/GTA-V-Decompiled-Scripts. Nazwy skryptów to pliki skryptów gry (`.ysc`), sprawdzone w publicznej zdekompilowanej kopii: identyfikator w nawiasie to ciąg misji znaleziony w skrypcie. Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

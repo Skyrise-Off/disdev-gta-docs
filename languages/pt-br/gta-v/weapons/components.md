@@ -6,6 +6,7 @@ nav_order: 21
 search_exclude: true
 permalink: "/pt-br/gta-v/weapons/components.html"
 icon: "puzzle"
+description: "Os 455 componentes de armas do jogo, por tipo, com as armas que aceitam cada um."
 lang: "pt-br"
 generated: true
 ---

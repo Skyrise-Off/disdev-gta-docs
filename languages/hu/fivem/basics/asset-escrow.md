@@ -4,6 +4,7 @@ parent: "FiveM alapok"
 grand_parent: "FiveM"
 nav_order: 9
 permalink: "/hu/fivem/basics/asset-escrow.html"
+description: "Asset Escrow is Cfx's protection for paid resources: the code is encrypted and a server that does not own the asset cannot start it (console: \"You lack the…"
 lang: "hu"
 generated: true
 ---

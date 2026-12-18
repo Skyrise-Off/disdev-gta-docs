@@ -4,6 +4,7 @@ parent: "Fahrzeugmarken"
 grand_parent: "Fahrzeuge"
 nav_exclude: true
 permalink: "/de/gta-v/vehicles/brands/vomfeuer.html"
+description: "Österreichischer Waffenhersteller; erscheint in den Spieldaten nur auf einem Militäranhänger als Fahrzeugmarke."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/vehicles/brands/"

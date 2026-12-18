@@ -4,6 +4,7 @@ parent: "IPL’ler"
 grand_parent: "Yerler"
 nav_exclude: true
 permalink: "/tr/gta-v/places/ipls/other-updates.html"
+description: "13 IPL, alfabetik sırayla. DLC paket(ler)i: mpbiker, mpheist3, mplowrider, mp2023_01_g9ec, mp2023_01, mpsum2, mpsum."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/places/ipls/"

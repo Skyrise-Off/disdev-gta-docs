@@ -7,6 +7,7 @@ has_children: true
 has_toc: false
 permalink: "/es/gta-v/weapons/manufacturers/"
 icon: "building-factory-2"
+description: "Fabricantes de armas de GTA V y GTA Online nombrados por la GTA Wiki, con sus armas."
 lang: "es"
 generated: true
 ---

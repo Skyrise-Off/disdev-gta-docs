@@ -5,6 +5,7 @@ grand_parent: "Mestieri"
 nav_order: 6
 nav_exclude: true
 permalink: "/it/gta-v/groups/jobs/bail-enforcement.html"
+description: "Bottom Dollar Bounties: buy a Bail Office, take over the business of Maude Eccles and work with her daughter Jenette. Two bail enforcement agents can be…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

@@ -25,6 +25,7 @@ cards:
     badge: "3"
 permalink: "/fr/gta-v/groups/jobs.html"
 icon: "tool"
+description: "Ce que le jeu montre comme métier, puis les métiers par défaut d’ESX Legacy, QBCore et Qbox, puis des idées de roleplay qui relient un métier aux véhicules…"
 lang: "fr"
 generated: true
 ---
@@ -34,7 +35,5 @@ generated: true
 # Métiers
 
 Ce que le jeu montre comme métier, puis les métiers par défaut d’ESX Legacy, QBCore et Qbox, puis des idées de roleplay qui relient un métier aux véhicules et aux peds du jeu.
-
-<small>Les descriptions techniques sont en anglais.</small>
 
 {% include cards.html items=page.cards %}

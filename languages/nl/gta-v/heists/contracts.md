@@ -5,6 +5,7 @@ grand_parent: "Overvallen"
 nav_order: 17
 nav_exclude: true
 permalink: "/nl/gta-v/heists/contracts.html"
+description: "Overvalcontracten van het opdrachtenbord van een Auto Shop. Elk contract heeft twee planningsmissies in Freemode en een finale die in een auto uit de…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/nl/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/6/62/CypherWeek-GTAO-RobberyContractsAdvert.jpg/revision/latest?cb=20210902152641" alt="Contracts (Auto Shop Robbery Contracts)" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
+<small>Afbeelding: [GTA Wiki](https://gta.fandom.com/wiki/File:CypherWeek-GTAO-RobberyContractsAdvert.jpg) (Rockstar Games)</small>
 
 Overvalcontracten van het opdrachtenbord van een Auto Shop. Elk contract heeft twee planningsmissies in Freemode en een finale die in een auto uit de Tuner-klasse moet worden gereden; er zijn er in totaal acht, waarvan het Union Depository Contract het best betaalt en later is toegevoegd.
 

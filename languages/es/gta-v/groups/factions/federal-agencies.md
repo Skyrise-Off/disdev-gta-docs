@@ -5,6 +5,7 @@ grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
 has_toc: false
 permalink: "/es/gta-v/groups/factions/federal-agencies.html"
+description: "Fuentes: GTA Wiki, gta-v-data-dumps. Consultado el 2026-12-17."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"
@@ -21,3 +22,5 @@ nav_url: "/es/gta-vi/groups/factions.html"
 </div>
 
 Fuentes: [GTA Wiki](https://gta.fandom.com/), [gta-v-data-dumps](https://github.com/DurtyFree/gta-v-data-dumps). Consultado el 2026-12-17.
+
+<small>Las descripciones técnicas están en inglés.</small>

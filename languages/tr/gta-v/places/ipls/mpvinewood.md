@@ -4,6 +4,7 @@ parent: "IPL’ler"
 grand_parent: "Yerler"
 nav_exclude: true
 permalink: "/tr/gta-v/places/ipls/mpvinewood.html"
+description: "8 IPL, alfabetik sırayla. DLC paket(ler)i: mpvinewood."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/places/ipls/"

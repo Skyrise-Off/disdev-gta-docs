@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Platser"
 nav_exclude: true
 permalink: "/sv/gta-v/places/ipls/base-game.html"
+description: "84 IPL, i bokstavsordning. DLC-paket: basegame."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/places/ipls/"

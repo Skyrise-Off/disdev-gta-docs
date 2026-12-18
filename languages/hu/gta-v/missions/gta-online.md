@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 4
 permalink: "/hu/gta-v/missions/gta-online.html"
 icon: "world"
+description: "234 GTA Online kapcsolati küldetés 23 kapcsolattól, a szükséges szinttel, a játékosok számával és a GTA Wiki szerinti legnagyobb jutalmakkal."
 lang: "hu"
 generated: true
 ---

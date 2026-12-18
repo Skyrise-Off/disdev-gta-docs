@@ -5,6 +5,7 @@ grand_parent: "Mise"
 nav_order: 105
 nav_exclude: true
 permalink: "/cs/gta-v/missions/strangers-and-freaks/risk-assessment.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
@@ -40,3 +41,5 @@ nav_url: "/cs/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Zdroje: GTA Wiki ([Risk Assessment](https://gta.fandom.com/wiki/Risk_Assessment)). Navštíveno 2026-12-13.</small>
+
+<small>Technické popisy jsou v angličtině.</small>

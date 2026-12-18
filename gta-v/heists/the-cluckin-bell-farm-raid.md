@@ -4,6 +4,7 @@ parent: "GTA Online"
 grand_parent: "Heists"
 nav_order: 19
 nav_exclude: true
+description: "A heist-style strand with no rank or property requirement, given by LSPD officer Vincent Effenburger. After five setup missions the player raids a cartel…"
 lang: "en"
 generated: true
 nav_url: "/gta-v/heists/gta-online.html"

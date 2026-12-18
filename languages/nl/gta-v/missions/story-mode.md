@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/nl/gta-v/missions/story-mode.html"
 icon: "flag"
+description: "De 73 regels van de lijst van de GTA Wiki, in haar volgorde, per deel van het verhaal. Elke kaart opent de missiepagina; de scriptnaam heeft een kopieerknop."
 lang: "nl"
 generated: true
 ---
@@ -122,3 +123,5 @@ De 73 regels van de lijst van de GTA Wiki, in haar volgorde, per deel van het ve
 De wiki telt 69 verhaalmissies; haar lijst geeft ook de overvallen en de drie slotmissies op eigen regels. Missienamen blijven Engels, zoals in de game.
 
 Bronnen: [GTA Wiki, Missions in GTA V](https://gta.fandom.com/wiki/Missions_in_GTA_V). Geraadpleegd op 2026-12-13.
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

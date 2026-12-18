@@ -4,6 +4,7 @@ parent: "Bases de FiveM"
 grand_parent: "FiveM"
 nav_order: 7
 permalink: "/fr/fivem/basics/game-builds.html"
+description: "sv_enforceGameBuild fixe la mise à jour du jeu (contenu des DLC) que chaque joueur charge. Chaque build contient tout ce qui précède. Réglez-le au démarrage…"
 lang: "fr"
 generated: true
 ---

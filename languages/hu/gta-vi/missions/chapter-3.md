@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
 permalink: "/hu/gta-vi/missions/chapter-3.html"
+description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Fejezet 3: Tits Ass Drug Money
 
 Vice City.
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 <section class="dd-mission"><p><strong>1. Welcome to Vice City</strong></p><dl class="dd-facts"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Dre'Quan</span></dd></div><div><dt>Hely</dt><dd><span class="vval">Jack of Hearts, Bayside apartment</span></dd></div><div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div></dl><details class="dd-spoiler"><summary>Összefoglaló (spoiler)</summary>Arrive in Vice City, visit a club and get the apartment keys.</details></section>
 
@@ -76,3 +75,5 @@ Vice City.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Megtekintve: 2026-12-17.
+
+<small>A műszaki leírások angol nyelvűek.</small>

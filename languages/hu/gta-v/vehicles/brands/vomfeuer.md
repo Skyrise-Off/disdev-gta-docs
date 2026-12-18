@@ -4,6 +4,7 @@ parent: "Járműmárkák"
 grand_parent: "Járművek"
 nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/vomfeuer.html"
+description: "Osztrák fegyvergyártó; járműmárkaként csak egy katonai utánfutón jelenik meg a játék adataiban."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"

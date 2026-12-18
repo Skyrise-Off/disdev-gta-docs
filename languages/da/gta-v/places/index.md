@@ -27,6 +27,7 @@ cards:
     icon: "book"
 permalink: "/da/gta-v/places/"
 icon: "map-pin"
+description: "Kortzoner og IPL’er (kortdele og interiører) i GTA V, med koordinater til scripts."
 lang: "da"
 generated: true
 ---

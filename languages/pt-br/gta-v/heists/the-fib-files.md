@@ -5,6 +5,7 @@ grand_parent: "Golpes"
 nav_order: 20
 nav_exclude: true
 permalink: "/pt-br/gta-v/heists/the-fib-files.html"
+description: "Quatro operações clandestinas iniciadas pelo aplicativo da Darnell Inc. depois de comprar a Garment Factory. Cada arquivo exige três missões de preparação…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/pt-br/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/1/1c/GTA%2B-December-2024-GTAOee-TheFIBFiles.jpg/revision/latest?cb=20241210171319" alt="The FIB Files" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
+<small>Imagem: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA+-December-2024-GTAOee-TheFIBFiles.jpg) (Rockstar Games)</small>
 
 Quatro operações clandestinas iniciadas pelo aplicativo da Darnell Inc. depois de comprar a Garment Factory. Cada arquivo exige três missões de preparação antes da operação em si, e a cada semana um arquivo é marcado como Priority File e paga o dobro.
 

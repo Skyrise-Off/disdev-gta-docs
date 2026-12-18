@@ -4,6 +4,7 @@ parent: "Rescue services"
 grand_parent: "Factions"
 nav_order: 27
 nav_exclude: true
+description: "Paramedics are pedestrians who respond to casualties in an Ambulance, as in every game of the series. The ped is called Paramedic and has its own…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

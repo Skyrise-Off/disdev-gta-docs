@@ -100,6 +100,7 @@ cards:
     fit: "contain"
     text: "WEAPON_SMOKEGRENADE"
     icon: "bomb"
+description: "Arms maker: pistols, SMGs, bullpup rifles, grenades and launchers."
 lang: "en"
 generated: true
 nav_url: "/gta-v/weapons/manufacturers/"

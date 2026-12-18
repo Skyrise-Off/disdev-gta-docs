@@ -4,6 +4,7 @@ parent: "Járműmárkák"
 grand_parent: "Járművek"
 nav_exclude: true
 permalink: "/hu/gta-v/vehicles/brands/classique.html"
+description: "Amerikai gyártó, veterán kupékat gyárt (GTA Online)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/vehicles/brands/"

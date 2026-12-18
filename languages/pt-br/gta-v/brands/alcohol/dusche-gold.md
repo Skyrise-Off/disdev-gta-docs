@@ -4,6 +4,7 @@ parent: "Álcool"
 grand_parent: "Marcas"
 nav_exclude: true
 permalink: "/pt-br/gta-v/brands/alcohol/dusche-gold.html"
+description: "Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas continuam desconhecidas aqui."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-v/brands/alcohol.html"
@@ -36,3 +37,5 @@ Os locais são os citados pelo GTA Wiki; ele não dá coordenadas, então elas c
 
 
 <small>Fontes: GTA Wiki ([Dusche Gold](https://gta.fandom.com/wiki/Dusche_Gold)). Consultado em 2026-12-13.</small>
+
+<small>As descrições técnicas estão em inglês.</small>

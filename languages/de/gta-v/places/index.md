@@ -27,6 +27,7 @@ cards:
     icon: "book"
 permalink: "/de/gta-v/places/"
 icon: "map-pin"
+description: "Kartenzonen und IPLs (Kartenteile und Innenräume) von GTA V, mit Koordinaten für Skripte."
 lang: "de"
 generated: true
 ---

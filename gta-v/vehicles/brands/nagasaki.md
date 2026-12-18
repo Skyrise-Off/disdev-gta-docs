@@ -3,6 +3,7 @@ title: "Nagasaki"
 parent: "Vehicle brands"
 grand_parent: "Vehicles"
 nav_exclude: true
+description: "Japanese group: motorcycles, quads, boats and aircraft."
 lang: "en"
 generated: true
 nav_url: "/gta-v/vehicles/brands/"

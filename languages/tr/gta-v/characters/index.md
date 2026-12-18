@@ -52,6 +52,7 @@ cards:
     badge: "11"
 permalink: "/tr/gta-v/characters/"
 icon: "users"
+description: "GTA V’in üç ana karakteri ve oyundaki tüm ped modelleri."
 lang: "tr"
 generated: true
 ---

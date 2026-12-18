@@ -4,6 +4,7 @@ parent: "Cars and workshops"
 grand_parent: "Roleplay jobs"
 nav_order: 25
 nav_exclude: true
+description: "Selling vehicles to other players from a showroom."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

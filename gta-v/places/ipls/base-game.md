@@ -3,6 +3,7 @@ title: "IPLs: Base game"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "84 IPL(s), in alphabetical order. DLC pack(s): basegame."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

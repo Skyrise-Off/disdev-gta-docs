@@ -5,6 +5,7 @@ grand_parent: "Kup"
 nav_order: 2
 nav_exclude: true
 permalink: "/da/gta-v/heists/the-merryweather-heist.html"
+description: "Trevor, sammen med Wade og Floyd, trækker Michael og Franklin med i tyveriet af en eksperimentel anordning, som Merryweather Security fragter til søs. De…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/da/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/42/GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg/revision/latest?cb=20140405122351" alt="The Merryweather Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
+<small>Billede: [GTA Wiki](https://gta.fandom.com/wiki/File:GTA5-mission-heist-themerryweatherheist-custom.jpg.jpg) (Rockstar Games)</small>
 
 Trevor, sammen med Wade og Floyd, trækker Michael og Franklin med i tyveriet af en eksperimentel anordning, som Merryweather Security fragter til søs. De sænker enten fragtskibet, der transporterer den, og henter anordningen fra vraget (Freighter), eller flyver en miniubåd ud til testområdet på havet og tager den fra havbunden (Offshore). Lester fortæller dem derefter, at det er et våben, som de skal aflevere igen.
 

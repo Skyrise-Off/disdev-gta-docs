@@ -5,6 +5,7 @@ grand_parent: "Wapens"
 nav_exclude: true
 search_exclude: true
 permalink: "/nl/gta-v/weapons/details/weapon_stungun_mp.html"
+description: "Onderdelen en kleuren volgens de FiveM-documentatie."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/weapons/pistols.html"

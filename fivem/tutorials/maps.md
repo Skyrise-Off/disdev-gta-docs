@@ -3,6 +3,7 @@ title: "Add maps and MLOs"
 parent: "Tutorials"
 grand_parent: "FiveM"
 nav_order: 7
+description: "Maps change the world: new buildings, props, roads, or MLOs (custom interiors you can walk into). Like vehicles, they are resources with a stream folder."
 lang: "en"
 generated: true
 ---

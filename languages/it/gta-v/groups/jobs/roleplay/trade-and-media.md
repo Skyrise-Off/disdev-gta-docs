@@ -5,6 +5,7 @@ grand_parent: "Mestieri"
 nav_exclude: true
 has_toc: false
 permalink: "/it/gta-v/groups/jobs/roleplay/trade-and-media.html"
+description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

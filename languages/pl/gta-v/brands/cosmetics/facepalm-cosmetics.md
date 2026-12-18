@@ -4,6 +4,7 @@ parent: "Kosmetyki"
 grand_parent: "Marki"
 nav_exclude: true
 permalink: "/pl/gta-v/brands/cosmetics/facepalm-cosmetics.html"
+description: "Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu pozostają nieznane."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/brands/cosmetics.html"
@@ -36,3 +37,5 @@ Miejsca to te podane przez GTA Wiki; nie podaje ona współrzędnych, więc tu p
 
 
 <small>Źródła: GTA Wiki ([Facepalm Cosmetics](https://gta.fandom.com/wiki/Facepalm_Cosmetics)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

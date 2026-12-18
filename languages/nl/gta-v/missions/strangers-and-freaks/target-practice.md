@@ -5,6 +5,7 @@ grand_parent: "Missies"
 nav_order: 103
 nav_exclude: true
 permalink: "/nl/gta-v/missions/strangers-and-freaks/target-practice.html"
+description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
@@ -40,3 +41,5 @@ nav_url: "/nl/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Bronnen: GTA Wiki ([Target Practice](https://gta.fandom.com/wiki/Target_Practice)). Geraadpleegd op 2026-12-13.</small>
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

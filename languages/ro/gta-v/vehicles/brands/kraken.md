@@ -4,6 +4,7 @@ parent: "Mărci de vehicule"
 grand_parent: "Vehicule"
 nav_exclude: true
 permalink: "/ro/gta-v/vehicles/brands/kraken.html"
+description: "Sursă: lista de vehicule a jocului (nume afișate în engleză), cu hash și DLC din documentația FiveM. 1 intrare."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/vehicles/brands/"

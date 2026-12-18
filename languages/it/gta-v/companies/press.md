@@ -6,6 +6,7 @@ nav_order: 4
 has_toc: false
 permalink: "/it/gta-v/companies/press.html"
 icon: "building-store"
+description: "22 aziende, in ordine alfabetico. Quelle con un simbolo di borsa o un modello reale noto hanno una pagina propria."
 lang: "it"
 generated: true
 ---
@@ -42,3 +43,5 @@ generated: true
 </div>
 
 Fonte: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) sul GTA Wiki e le categorie di tipo di ogni pagina, lette tramite l’API MediaWiki. Consultato il 2026-12-13.
+
+<small>Le descrizioni tecniche sono in inglese.</small>

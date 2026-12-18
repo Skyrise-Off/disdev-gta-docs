@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 6
 permalink: "/ro/fivem/tools.html"
 icon: "tool"
+description: "Site-uri și programe pentru a găsi nume de modele, a edita harta, a citi fișierele jocului și a rula un server. Linkurile duc la uneltele propriu-zise."
 lang: "ro"
 generated: true
 ---

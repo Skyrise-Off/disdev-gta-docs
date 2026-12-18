@@ -6,6 +6,7 @@ nav_order: 13
 has_toc: false
 permalink: "/da/gta-v/brands/lab-equipment.html"
 icon: "tag"
+description: "5 mærker, alfabetisk. Hvert mærke har sin egen side."
 lang: "da"
 generated: true
 ---
@@ -25,3 +26,5 @@ generated: true
 </div>
 
 Kilde: [Businesses in GTA V](https://gta.fandom.com/wiki/Category:Businesses_in_GTA_V) på GTA Wiki, krydset med dens mærkekategorier (Fashion brands, Alcohol brands…), læst via MediaWikis API. Set den 2026-12-13.
+
+<small>Tekniske beskrivelser er på engelsk.</small>

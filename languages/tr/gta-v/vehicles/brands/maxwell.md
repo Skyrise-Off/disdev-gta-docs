@@ -4,6 +4,7 @@ parent: "Araç markaları"
 grand_parent: "Araçlar"
 nav_exclude: true
 permalink: "/tr/gta-v/vehicles/brands/maxwell.html"
+description: "Küçük otomobiller ve buggy’ler üreten İngiliz üretici (GTA Online)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/vehicles/brands/"

@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/cs/gta-v/groups/gangs.html"
 icon: "users"
+description: "Gangy a zločinecké organizace z GTA V a GTA Online. Každá karta uvádí modely pedů, vozidla a oblasti skupiny, její nepřátele a spojence a skupinu vztahů,…"
 lang: "cs"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Gangy
 
 Gangy a zločinecké organizace z GTA V a GTA Online. Každá karta uvádí modely pedů, vozidla a oblasti skupiny, její nepřátele a spojence a skupinu vztahů, kterou hra jejím pedům dává.
-
-<small>Technické popisy jsou v angličtině.</small>
 
 {% include cards.html items=page.cards %}

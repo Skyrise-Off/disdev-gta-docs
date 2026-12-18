@@ -4,6 +4,7 @@ parent: "FiveM-basis"
 grand_parent: "FiveM"
 nav_order: 3
 permalink: "/nl/fivem/basics/state-bags.html"
+description: "State bags are key/value pairs attached to an entity, a player or the whole server, synced by OneSync. They replace bursts of events for shared state."
 lang: "nl"
 generated: true
 ---

@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 4
 permalink: "/tr/fivem/libraries.html"
 icon: "puzzle"
+description: "Diğer kaynakların çağırdığı kod: export’lar, @resource dosyaları ve yardımcı fonksiyonlar. Bir kütüphane tek başına bir şey yapmaz; script’leriniz ona…"
 lang: "tr"
 generated: true
 ---

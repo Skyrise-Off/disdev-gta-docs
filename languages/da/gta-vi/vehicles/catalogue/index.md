@@ -134,6 +134,7 @@ cards:
     badge: "3 køretøjer"
 permalink: "/da/gta-vi/vehicles/catalogue/"
 icon: "layout-grid"
+description: "Alle 306 køretøjer, som GTA-wikien oplister for GTA VI, én side pr. klasse."
 lang: "da"
 generated: true
 ---

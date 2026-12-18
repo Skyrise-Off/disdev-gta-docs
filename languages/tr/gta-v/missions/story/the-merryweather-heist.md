@@ -5,6 +5,7 @@ grand_parent: "Görevler"
 nav_order: 28
 nav_exclude: true
 permalink: "/tr/gta-v/missions/story/the-merryweather-heist.html"
+description: "Bu görev bir soygundur: The Merryweather Heist."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/missions/story-mode.html"
@@ -48,3 +49,5 @@ Bu görev bir soygundur: [The Merryweather Heist](../../heists/the-merryweather-
 
 
 <small>Kaynaklar: GTA Wiki ([The Merryweather Heist](https://gta.fandom.com/wiki/The_Merryweather_Heist)), Sainan/GTA-V-Decompiled-Scripts. Betik adları oyun betiklerinin (`.ysc`) dosyalarıdır ve herkese açık derlenmemiş kopyada doğrulanmıştır: parantez içindeki kimlik, betikte bulunan görev dizesidir. Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

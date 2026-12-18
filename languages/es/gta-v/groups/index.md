@@ -25,6 +25,7 @@ cards:
     icon: "tool"
 permalink: "/es/gta-v/groups/"
 icon: "users"
+description: "Bandas, policía y servicios, seguridad privada y oficios de San Andreas."
 lang: "es"
 generated: true
 ---

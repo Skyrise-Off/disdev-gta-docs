@@ -4,6 +4,7 @@ parent: "Fahrzeugmarken"
 grand_parent: "Fahrzeuge"
 nav_exclude: true
 permalink: "/de/gta-v/vehicles/brands/eberhard.html"
+description: "Flugzeug- und Waffenhersteller (GTA Online, 2024)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-v/vehicles/brands/"

@@ -5,6 +5,7 @@ grand_parent: "Jafuri"
 nav_order: 11
 nav_exclude: true
 permalink: "/ro/gta-v/heists/the-pacific-standard-job.html"
+description: "Ultimul dintre jafurile originale îi pune pe patru jucători să jefuiască sediul principal Pacific Standard. Doi jucători țin mulțimea sub control, în timp…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/ro/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/4/4b/PacificStandard-JobImage-GTAO.jpg/revision/latest?cb=20160521125941" alt="The Pacific Standard Job" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
+<small>Imagine: [GTA Wiki](https://gta.fandom.com/wiki/File:PacificStandard-JobImage-GTAO.jpg) (Rockstar Games)</small>
 
 Ultimul dintre jafurile originale îi pune pe patru jucători să jefuiască sediul principal Pacific Standard. Doi jucători țin mulțimea sub control, în timp ce ceilalți ard porțile de securitate cu încărcături termice și sparg seiful; echipa fuge apoi pe motociclete Lectro, sare de pe un pod peste un canion și aterizează cu parașuta lângă o barcă.
 

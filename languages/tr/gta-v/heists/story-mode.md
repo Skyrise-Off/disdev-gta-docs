@@ -6,6 +6,7 @@ nav_order: 1
 has_toc: false
 permalink: "/tr/gta-v/heists/story-mode.html"
 icon: "device-gamepad-2"
+description: "Kaynaklar: GTA Wiki. Erişim tarihi: 2026-12-12."
 lang: "tr"
 generated: true
 ---

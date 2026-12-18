@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 5
 has_toc: false
 permalink: "/cs/gta-vi/missions/chapter-5.html"
+description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 ---
@@ -14,8 +15,6 @@ generated: true
 # Kapitola 5: Top of the World, Ma
 
 Vice City.
-
-<small>Technické popisy jsou v angličtině.</small>
 
 <section class="dd-mission"><p><strong>1. Bird in the Hand</strong></p><dl class="dd-facts"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Místo</dt><dd><span class="vval">Penthouse, coast guard HQ, Mile Zero</span></dd></div><div><dt>Spolehlivost</dt><dd><span class="vval">Potvrzeno více zdroji</span></dd></div></dl><details class="dd-spoiler"><summary>Shrnutí (spoiler)</summary>Steal a helicopter for the next operation.</details></section>
 
@@ -38,3 +37,5 @@ Vice City.
 - <a href="https://github.com/shipmindlabs/gta6-companion" target="_blank" rel="noopener">shipmindlabs/gta6-companion, open JSON of the 91 missions (MIT, sources checked 22 Nov 2026): chapter counts 22/11/26/25/7</a>
 
 Navštíveno 2026-12-17.
+
+<small>Technické popisy jsou v angličtině.</small>

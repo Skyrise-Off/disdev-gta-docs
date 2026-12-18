@@ -5,6 +5,7 @@ grand_parent: "Misiones"
 nav_order: 87
 nav_exclude: true
 permalink: "/es/gta-v/missions/strangers-and-freaks/what-lies-beneath.html"
+description: "El wiki no lista objetivos de medalla de oro."
 lang: "es"
 generated: true
 nav_url: "/es/gta-v/missions/strangers-and-freaks.html"
@@ -38,3 +39,5 @@ El wiki no lista objetivos de medalla de oro.
 
 
 <small>Fuentes: GTA Wiki ([What Lies Beneath](https://gta.fandom.com/wiki/What_Lies_Beneath)). Consultado el 2026-12-13.</small>
+
+<small>Las descripciones técnicas están en inglés.</small>

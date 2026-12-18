@@ -34,6 +34,7 @@ cards:
     placeholder: "basics"
 permalink: "/nl/fivem/basics/"
 icon: "list-details"
+description: "Waaruit een resource bestaat en hoe de server hem draait. Elke pagina is kort en verwijst naar de officiële documentatie."
 lang: "nl"
 generated: true
 ---

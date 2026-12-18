@@ -3,6 +3,7 @@ title: "IPLs: The Diamond Casino & Resort"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "8 IPL(s), in alphabetical order. DLC pack(s): mpvinewood."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

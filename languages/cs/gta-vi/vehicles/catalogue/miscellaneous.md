@@ -6,6 +6,7 @@ nav_order: 21
 nav_exclude: true
 icon: "steering-wheel"
 permalink: "/cs/gta-vi/vehicles/catalogue/miscellaneous.html"
+description: "Vozidla: 3, z toho nová v GTA VI: 3. Katalog vozidel · Třídy vozidel · Značky vozidel"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/vehicles/catalogue/"

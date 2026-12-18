@@ -272,6 +272,7 @@ cards:
     badge: "1 veículo"
 permalink: "/pt-br/gta-vi/vehicles/brands/"
 icon: "tag"
+description: "50 marcas: as que a wiki de GTA lista para GTA VI e as encontradas nos nomes dos veículos."
 lang: "pt-br"
 generated: true
 ---

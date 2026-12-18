@@ -41,6 +41,7 @@ cards:
     icon: "tool"
 permalink: "/cs/fivem/"
 icon: "code"
+description: "Příručka pro vývojáře FiveM: jak funguje zdroj (resource), hlavní frameworky a knihovny a nástroje komunity. Každá stránka uvádí své zdroje."
 lang: "cs"
 generated: true
 ---

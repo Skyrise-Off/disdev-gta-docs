@@ -4,6 +4,7 @@ parent: "IPL"
 grand_parent: "Platser"
 nav_exclude: true
 permalink: "/sv/gta-v/places/ipls/mpchristmas2018.html"
+description: "5 IPL, i bokstavsordning. DLC-paket: mpchristmas2018."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/places/ipls/"

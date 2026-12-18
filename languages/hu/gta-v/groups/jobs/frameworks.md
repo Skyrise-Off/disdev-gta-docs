@@ -5,6 +5,7 @@ grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
 has_toc: false
 permalink: "/hu/gta-v/groups/jobs/frameworks.html"
+description: "ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and job_grades tables, added by a resource or by the server owner."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"
@@ -15,8 +16,6 @@ nav_url: "/hu/gta-vi/groups/jobs.html"
 # A keretrendszerek alapértelmezett munkái
 
 A frameworkök alapértelmezett foglalkozásai és bandái
-
-<small>A műszaki leírások angol nyelvűek.</small>
 
 ## ESX Legacy
 
@@ -85,3 +84,5 @@ ESX Legacy creates one job, unemployed. Every other job is a row of the jobs and
 **Bandák:** <code>lostmc</code> (The Lost MC), <code>ballas</code> (Ballas), <code>vagos</code> (Vagos), <code>cartel</code> (Cartel), <code>families</code> (Families), <code>triads</code> (Triads). Recruit, Enforcer, Shot Caller, Boss.
 
 Megtekintve: 2026-12-17.
+
+<small>A műszaki leírások angol nyelvűek.</small>

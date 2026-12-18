@@ -6,6 +6,7 @@ nav_order: 3
 has_toc: false
 permalink: "/da/gta-v/missions/strangers-and-freaks.html"
 icon: "flag"
+description: "Missioner fra fremmede og særlinge på kortet, efter person. Hver persons scripts står under navnet: de har intet missions-id, så vi knytter dem ikke til én…"
 lang: "da"
 generated: true
 ---
@@ -209,3 +210,5 @@ Scripts: `tonya1`, `tonya2`, `tonya3`, `tonya4`, `tonya5`, `launcher_tonya`
 </div>
 
 Kilder: [GTA Wiki, Strangers and Freaks](https://gta.fandom.com/wiki/Strangers_and_Freaks), [Sainan/GTA-V-Decompiled-Scripts](https://github.com/Sainan/GTA-V-Decompiled-Scripts). Set den 2026-12-13.
+
+<small>Tekniske beskrivelser er på engelsk.</small>

@@ -3,6 +3,7 @@ title: "Music business"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Dre'Quan Priest and Boobie Ike run the record label Only Raw Records. The rap duo Real Dimez is signed to it, and Dre'Quan books acts into Boobie's strip club."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

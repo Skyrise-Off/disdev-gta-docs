@@ -3,6 +3,7 @@ title: "IPLs: Los Santos Tuners"
 parent: "IPLs"
 grand_parent: "Places"
 nav_exclude: true
+description: "7 IPL(s), in alphabetical order. DLC pack(s): mptuner."
 lang: "en"
 generated: true
 nav_url: "/gta-v/places/ipls/"

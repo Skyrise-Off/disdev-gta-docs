@@ -38,6 +38,7 @@ cards:
     badge: "42"
 permalink: "/tr/gta-v/places/interiors.html"
 icon: "home"
+description: "Oyun verilerindeki 296 iç mekân (MLO), onları ekleyen DLC paketi ve konumlarıyla. Birden çok kez yerleştirilen iç mekân ilk konumunu ve yer sayısını…"
 lang: "tr"
 generated: true
 ---

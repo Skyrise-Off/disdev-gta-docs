@@ -5,6 +5,7 @@ grand_parent: "Fahrzeuge"
 nav_order: 0
 permalink: "/de/gta-v/vehicles/brands/table.html"
 icon: "list-details"
+description: "Die 65 Marken von GTA V und GTA Online in einer Tabelle. *Reales Vorbild* = wichtigstes Vorbild laut GTA Wiki; *Typen* = aus den Klassen der Modelle. Zurück…"
 lang: "de"
 generated: true
 ---

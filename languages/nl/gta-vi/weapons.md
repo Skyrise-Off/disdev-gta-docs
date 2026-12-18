@@ -54,6 +54,7 @@ cards:
     image: "/assets/images/cards/vi-gameplay.webp"
     badge: "4"
 permalink: "/nl/gta-vi/weapons.html"
+description: "The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our…"
 lang: "nl"
 generated: true
 ---
@@ -64,10 +65,10 @@ generated: true
 
 The 66 standard weapons of GTA VI (53 guns, 9 melee weapons and 4 explosives), grouped by category. Attachments and weapon mods are not covered by our sources, so none are listed. Prices are not copied.
 
-<small>Technische beschrijvingen zijn in het Engels.</small>
-
 Er bestaan ongeveer 130 unieke varianten (gevonden of in één winkel verkocht, zonder opzetstukken). We noteren alleen dat ze bestaan.
 
 {% include cards.html items=page.cards %}
 
 Geraadpleegd op 2026-12-17.
+
+<small>Technische beschrijvingen zijn in het Engels.</small>

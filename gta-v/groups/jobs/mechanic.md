@@ -4,6 +4,7 @@ parent: "Cars and workshops"
 grand_parent: "Roleplay jobs"
 nav_order: 17
 nav_exclude: true
+description: "Workshops that repair and customise vehicles. QBCore has several shop jobs (mechanic, mechanic2, mechanic3, beeker, bennys) and Qbox one."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

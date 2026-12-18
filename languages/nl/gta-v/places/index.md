@@ -27,6 +27,7 @@ cards:
     icon: "book"
 permalink: "/nl/gta-v/places/"
 icon: "map-pin"
+description: "Kaartzones en IPL’s (kaartdelen en interieurs) van GTA V, met coördinaten voor scripts."
 lang: "nl"
 generated: true
 ---

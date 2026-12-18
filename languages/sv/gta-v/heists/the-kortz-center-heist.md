@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 22
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-kortz-center-heist.html"
+description: "Mr. Faber anlitar spelaren för att stjäla en värdefull målning från valvet på konstmuseet Kortz Center, med planeringen från Art Studio i en herrgård.…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/3/30/GTAO-KortzCenterHeist.jpg/revision/latest?cb=20260709151022" alt="The Kortz Center Heist" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:GTAO-KortzCenterHeist.jpg) (Rockstar Games)</small>
 
 Mr. Faber anlitar spelaren för att stjäla en värdefull målning från valvet på konstmuseet Kortz Center, med planeringen från Art Studio i en herrgård. Precis som Cayo Perico kan den göras solo, med insteg via personaldörren, takfönstret, lastkajen eller kloakerna, och utbetalningen minskar om övervakningsfilm eller vakter som vittnen lämnas kvar; ledaren kan behålla målningen som dekoration i stället för att sälja den.
 

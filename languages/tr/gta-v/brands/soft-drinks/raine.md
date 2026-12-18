@@ -4,6 +4,7 @@ parent: "Alkolsüz içecekler"
 grand_parent: "Markalar"
 nav_exclude: true
 permalink: "/tr/gta-v/brands/soft-drinks/raine.html"
+description: "Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği için burada bilinmiyor."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-v/brands/soft-drinks.html"
@@ -23,7 +24,7 @@ nav_url: "/tr/gta-v/brands/soft-drinks.html"
 <div><dt>Parodisi</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Kuruluş</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Borsa kodu</dt><dd><span class="vval"><code>LCN: RAI</code></span></dd></div>
-<div><dt>Durum</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Durum</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logo dosyası</dt><dd><span class="vval"><code>Rainé-Logo.png</code></span></dd></div>
 </dl>
 
@@ -36,3 +37,5 @@ Yerler GTA Wiki’nin adlandırdığı yerlerdir; harita koordinatı vermediği 
 
 
 <small>Kaynaklar: GTA Wiki ([Rainé](https://gta.fandom.com/wiki/Rain%C3%A9)). Erişim tarihi: 2026-12-13.</small>
+
+<small>Teknik açıklamalar İngilizcedir.</small>

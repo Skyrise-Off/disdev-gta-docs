@@ -4,6 +4,7 @@ parent: "Story mode jobs"
 grand_parent: "Jobs"
 nav_order: 3
 nav_exclude: true
+description: "A mechanic works in every Los Santos Customs branch except the one near the airport, which is run by Hao, and also at Beeker's Garage. The game has two…"
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

@@ -4,6 +4,7 @@ parent: "Bases de FiveM"
 grand_parent: "FiveM"
 nav_order: 5
 permalink: "/fr/fivem/basics/nui.html"
+description: "La NUI est l'interface HTML/JS d'une ressource, affichée comme une page plein écran au-dessus du jeu."
 lang: "fr"
 generated: true
 ---

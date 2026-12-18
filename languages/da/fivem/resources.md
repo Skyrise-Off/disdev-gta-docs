@@ -4,6 +4,7 @@ parent: "FiveM"
 nav_order: 5
 permalink: "/da/fivem/resources.html"
 icon: "package"
+description: "Færdige ressourcer, som en server installerer og kører: inventar, targeting, døre, brændstof, kort, stemme. Scripts kan også kalde deres exports. Hvert kort…"
 lang: "da"
 generated: true
 ---

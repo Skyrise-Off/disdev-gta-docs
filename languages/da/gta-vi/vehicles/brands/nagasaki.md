@@ -4,6 +4,7 @@ parent: "Køretøjsmærker"
 grand_parent: "Køretøjer og mærker"
 nav_exclude: true
 permalink: "/da/gta-vi/vehicles/brands/nagasaki.html"
+description: "1 køretøjer af dette mærke i wikiens liste."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/vehicles/brands/"

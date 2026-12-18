@@ -5,6 +5,7 @@ grand_parent: "Misje"
 nav_order: 122
 nav_exclude: true
 permalink: "/pl/gta-v/missions/strangers-and-freaks/breach-of-contract.html"
+description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
@@ -39,3 +40,5 @@ nav_url: "/pl/gta-v/missions/strangers-and-freaks.html"
 
 
 <small>Źródła: GTA Wiki ([Breach of Contract](https://gta.fandom.com/wiki/Breach_of_Contract)). Sprawdzono 2026-12-13.</small>
+
+<small>Opisy techniczne są po angielsku.</small>

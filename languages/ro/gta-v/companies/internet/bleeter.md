@@ -4,6 +4,7 @@ parent: "Internet"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/internet/bleeter.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/internet.html"
@@ -36,3 +37,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Bleeter](https://gta.fandom.com/wiki/Bleeter)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>

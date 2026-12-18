@@ -3,6 +3,7 @@ title: "Chelonia"
 parent: "Gangs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
+description: "Religious cult only mentioned through enamel pins in oat-brand packaging. No place, members or missions."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

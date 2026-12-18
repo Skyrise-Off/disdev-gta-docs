@@ -455,6 +455,7 @@ cards:
     icon: "building-store"
 permalink: "/ro/gta-v/companies/"
 icon: "building-store"
+description: "Firmele și afacerile din GTA V și GTA Online, pe tipuri. Fiecare card arată logoul, tipul de afacere, jocurile, locurile și, când se știu, firma reală…"
 lang: "ro"
 generated: true
 ---

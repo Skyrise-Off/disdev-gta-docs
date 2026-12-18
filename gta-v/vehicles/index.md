@@ -25,6 +25,7 @@ cards:
     text: "The 23 classes of the game"
     icon: "list-details"
 icon: "car"
+description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
 lang: "en"
 generated: true
 ---

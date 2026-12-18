@@ -57,6 +57,7 @@ cards:
     icon: "book"
 permalink: "/it/gta-vi/"
 icon: "beach"
+description: "Ciò che è pubblico su GTA VI: uscita, luoghi, personaggi, veicoli e gameplay. Ogni dato ha la sua fonte."
 lang: "it"
 generated: true
 ---

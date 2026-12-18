@@ -5,6 +5,7 @@ grand_parent: "GTA V"
 nav_order: 4
 permalink: "/ro/gta-v/missions/gta-online.html"
 icon: "world"
+description: "234 misiuni de contact GTA Online de la 23 contacte, cu nivelul cerut, numărul de jucători și recompensele maxime după GTA Wiki."
 lang: "ro"
 generated: true
 ---

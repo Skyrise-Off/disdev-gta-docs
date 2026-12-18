@@ -27,6 +27,7 @@ cards:
     badge: "2"
 permalink: "/da/gta-v/groups/gangs.html"
 icon: "users"
+description: "Banderne og de kriminelle organisationer i GTA V og GTA Online. Hvert kort viser gruppens ped-modeller, køretøjer og områder, dens fjender og allierede og…"
 lang: "da"
 generated: true
 ---
@@ -36,7 +37,5 @@ generated: true
 # Bander
 
 Banderne og de kriminelle organisationer i GTA V og GTA Online. Hvert kort viser gruppens ped-modeller, køretøjer og områder, dens fjender og allierede og den relationsgruppe, spillet giver dens peds.
-
-<small>Tekniske beskrivelser er på engelsk.</small>
 
 {% include cards.html items=page.cards %}

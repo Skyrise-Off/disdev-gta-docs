@@ -12,7 +12,8 @@
 {%- endcomment -%}
 
 {%- assign lang_pages = site.html_pages | where: "lang", include.lang -%}
-<nav aria-label="Main" id="site-nav" class="site-nav">
+{%- assign dd_i18n = site.data.i18n[include.lang] -%}{%- comment -%} DisDev: labels in the page language (also used by nav/links.html) {%- endcomment -%}
+<nav aria-label="{{ dd_i18n.mainNav }}" id="site-nav" class="site-nav">
   {% assign pages_top_size = lang_pages
         | where_exp:"item", "item.title != nil"
         | where_exp:"item", "item.parent == nil"
@@ -49,7 +50,7 @@
             <ul class="nav-list nav-category-list">
               <li class="nav-list-item">
                 {%- if collection.size > 0 -%}
-                <button class="nav-list-expander btn-reset" aria-label="{{ collection_value.name }} collection" aria-expanded="false">
+                <button class="nav-list-expander btn-reset" aria-label="{{ dd_i18n.collection | replace: '%s', collection_value.name }}" aria-expanded="false">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><use xlink:href="#svg-arrow-right"></use></svg>
                 </button>
                 {%- endif -%}

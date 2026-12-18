@@ -5,6 +5,7 @@ grand_parent: "Kupper"
 nav_order: 4
 nav_exclude: true
 permalink: "/sv/gta-v/heists/the-paleto-score.html"
+description: "Michael, Trevor, en inhyrd skytt och Franklin rånar den lilla banken i Paleto Bay för att finansiera en senare stöt åt FIB. I tunga rustningar stulna från…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-v/heists/story-mode.html"
@@ -16,7 +17,7 @@ nav_url: "/sv/gta-v/heists/story-mode.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/2/20/ThePaletoScore-GTA5.png/revision/latest?cb=20131026173822" alt="The Paleto Score" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
+<small>Bild: [GTA Wiki](https://gta.fandom.com/wiki/File:ThePaletoScore-GTA5.png) (Rockstar Games)</small>
 
 Michael, Trevor, en inhyrd skytt och Franklin rånar den lilla banken i Paleto Bay för att finansiera en senare stöt åt FIB. I tunga rustningar stulna från en militärkonvoj går rånarna ut genom polis och militär medan Franklin hämtar dem med en bulldozer, och de flyr på ett godståg; det mesta av bytet går till FIB.
 

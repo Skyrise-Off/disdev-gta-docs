@@ -4,6 +4,7 @@ parent: "Caféer"
 grand_parent: "Virksomheder"
 nav_exclude: true
 permalink: "/da/gta-v/companies/cafes/bean-machine.html"
+description: "Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver ukendte her."
 lang: "da"
 generated: true
 nav_url: "/da/gta-v/companies/cafes.html"
@@ -23,7 +24,7 @@ nav_url: "/da/gta-v/companies/cafes.html"
 <div><dt>Parodi på</dt><dd><span class="vval">—</span></dd></div>
 <div><dt>Grundlagt</dt><dd><span class="vval">1970</span></dd></div>
 <div><dt>Børskode</dt><dd><span class="vval"><code>LCN: BEN</code></span></dd></div>
-<div><dt>Status</dt><dd><span class="vval">active</span></dd></div>
+<div><dt>Status</dt><dd><span class="vval">Active</span></dd></div>
 <div><dt>Logofil</dt><dd><span class="vval"><code>TheBeanMachine-GTA4-logo.png</code></span></dd></div>
 </dl>
 
@@ -38,3 +39,5 @@ Stederne er dem, GTA Wiki nævner; den giver ingen koordinater, så de forbliver
 
 
 <small>Kilder: GTA Wiki ([Bean Machine](https://gta.fandom.com/wiki/Bean_Machine)). Set den 2026-12-13.</small>
+
+<small>Tekniske beskrivelser er på engelsk.</small>

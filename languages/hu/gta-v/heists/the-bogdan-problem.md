@@ -5,6 +5,7 @@ grand_parent: "Rablások"
 nav_order: 13
 nav_exclude: true
 permalink: "/hu/gta-v/heists/the-bogdan-problem.html"
+description: "A The Doomsday Heist II. felvonása. Az egyik csapat Stromberg víz alatti autókkal eljut egy tengeralattjáróhoz, és megrohamozza, hogy szembeszálljon Bogdan…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-v/heists/gta-online.html"
@@ -16,7 +17,7 @@ nav_url: "/hu/gta-v/heists/gta-online.html"
 
 <img class="dd-banner dd-banner--photo" src="https://static.wikia.nocookie.net/gtawiki/images/c/c8/TheBogdanProblem-GTAO-JobImage.jpg/revision/latest?cb=20230921114030" alt="The Bogdan Problem" width="1200" height="675" loading="lazy">
 
-<small>Image: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
+<small>Kép: [GTA Wiki](https://gta.fandom.com/wiki/File:TheBogdanProblem-GTAO-JobImage.jpg) (Rockstar Games)</small>
 
 A The Doomsday Heist II. felvonása. Az egyik csapat Stromberg víz alatti autókkal eljut egy tengeralattjáróhoz, és megrohamozza, hogy szembeszálljon Bogdan parancsnokkal, míg a másik csapat egy Avengerről fedezi őket. Avon ezután felfedi saját terveit, a tengeralattjárót elsüllyesztik, a csapatnak pedig menekülnie kell.
 

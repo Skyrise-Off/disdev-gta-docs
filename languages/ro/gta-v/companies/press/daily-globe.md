@@ -4,6 +4,7 @@ parent: "Presă"
 grand_parent: "Companii"
 nav_exclude: true
 permalink: "/ro/gta-v/companies/press/daily-globe.html"
+description: "Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân necunoscute."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-v/companies/press.html"
@@ -37,3 +38,5 @@ Locurile sunt cele numite de GTA Wiki; nu dă coordonate, așa că aici rămân 
 
 
 <small>Surse: GTA Wiki ([Daily Globe](https://gta.fandom.com/wiki/Daily_Globe)). Consultat la 2026-12-13.</small>
+
+<small>Descrierile tehnice sunt în engleză.</small>
