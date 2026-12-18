@@ -9,6 +9,7 @@ module.exports = function buildVehicles(lang, s) {
   const enhanced = vehicles.filter(v => v.edition === 'enhanced').sort(byName);
   const gtavBrands = brands;
   page(lang, 'gta-v/vehicles/index.md', { title: T.vehicles, parent: T.gtav, nav_order: 1, has_children: true, has_toc: false, cards: [
+    { title: L.all.title, url: link(lang, '/gta-v/vehicles/all.html'), image: FIVEM_VEHICLE('t20'), fit: 'contain', text: L.all.card(vehicles.length) },
     { title: T.catalogue, url: link(lang, '/gta-v/vehicles/catalogue/'), image: FIVEM_VEHICLE('zentorno'), fit: 'contain', text: t.vehicles.catalogueText(vehicles.length) },
     { title: T.brands, url: link(lang, '/gta-v/vehicles/brands/'), image: brands.find(b => b.slug === 'pegassi').logo, fit: 'logo', logo_w: logoWidth(brands.find(b => b.slug === 'pegassi').logoRatio), text: t.vehicles.brandsText(gtavBrands.length) },
     { title: T.classes, url: link(lang, '/gta-v/vehicles/classes.html'), image: FIVEM_VEHICLE('police'), fit: 'contain', text: t.vehicles.classesText(CLASSES.length) },

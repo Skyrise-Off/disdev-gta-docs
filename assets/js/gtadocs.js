@@ -122,20 +122,28 @@
 
   // ---------- lightbox: pictures of vehicles, weapons, heists, logos ----------
   var ZOOMABLE = '.vcard .vpic img, .weapon-head img, .main-content .dd-logo--lg img';
-  var pictures = Array.prototype.slice.call(document.querySelectorAll(ZOOMABLE));
-  if (!pictures.length) return;
+  var pictures = [], box, current = 0, lastFocus = null;
 
-  pictures.forEach(function (img, i) {
-    var target = img.closest('.vpic') || img;
-    target.classList.add('lb-zoomable');
-    target.setAttribute('tabindex', '0');
-    target.setAttribute('role', 'button');
-    target.setAttribute('aria-label', (T.lbOpen || 'Enlarge picture') + ': ' + (img.alt || ''));
-    target.addEventListener('click', function (e) { e.preventDefault(); open(i); });
-    target.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
-  });
-
-  var box, current = 0, lastFocus = null;
+  // Collects the zoomable pictures of the page; cards hidden by a filter are skipped. Pages that draw or filter cards
+  // after the load (the All vehicles page) call window.GTADOCS_PICTURES() again; a picture is only wired once.
+  function collect() {
+    pictures = Array.prototype.filter.call(document.querySelectorAll(ZOOMABLE), function (img) { var c = img.closest('.vcard'); return !c || !c.hidden; });
+    pictures.forEach(function (img) {
+      var target = img.closest('.vpic') || img;
+      if (target._zoom) return;
+      target._zoom = true;
+      target.classList.add('lb-zoomable');
+      target.setAttribute('tabindex', '0');
+      target.setAttribute('role', 'button');
+      target.setAttribute('aria-label', (T.lbOpen || 'Enlarge picture') + ': ' + (img.alt || ''));
+      var openThis = function () { var i = pictures.indexOf(img); if (i !== -1) open(i); };
+      target.addEventListener('click', function (e) { if (e.target.closest('a')) return; e.preventDefault(); openThis(); });
+      target.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openThis(); } });
+    });
+    if (box) box.classList.toggle('lb--single', pictures.length < 2);
+  }
+  window.GTADOCS_PICTURES = collect;
+  collect();
 
   function buildBox() {
     box = document.createElement('div');

@@ -5,7 +5,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [2.10.0] - 2026-12-18
+
 ### Added
+- "All vehicles" page, first entry of the GTA V Vehicles menu: the 921 vehicle cards on one page with a search (name, model, brand), energy chips (petrol, electric, no engine), class, brand and update menus, a live count and a reset button. The address keeps the filters, so a filtered list can be shared. The cards are drawn in the browser from one shared file, `assets/data/vehicles-all.json`, and look like the catalogue cards.
+- Whole site in 14 languages: English plus French, German, Spanish, Brazilian Portuguese, Dutch, Polish, Turkish, Italian, Czech, Swedish, Danish, Romanian and Hungarian. Every page exists in every language.
+- New texts of the "All vehicles" page translated in the 13 languages.
 - Translation of the facts, field by field: `tools/build/i18n/data/<code>/<dataset>.json` (same keys as the English source written by the build in `data/en/`, with hints for translators), and one Markdown file per language for the GTA VI pages, the IPL guide and the FiveM tutorials. A page whose texts still fall back to English says so in a short note, only while one does.
 - `node tools/i18n-missing.js [code] [--keys|--scaffold]`: what is left to translate in each language, with word counts.
 - Layout texts in every language: skip link, search with no result, copy button, menu, breadcrumb and navigation labels, side menu footer, table of contents, home page picture texts, and a 404 page in the language of the address.
@@ -15,6 +20,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Changed
 - "Base game" on vehicle and weapon cards, the picture credit of the heist pages, gang colours, and the money accounts and tables of the FiveM frameworks are translated.
 - `tools/check-i18n.js` now reads every visible text of every page and fails on English left on a translated page; names come from the data and `tools/i18n-allow.js` holds the few words a language writes like English. Texts waiting for a translation are accepted until they are translated. The deploy runs this check before building the site.
+- Menus and pages of the translated sites no longer mix up a GTA V page with a GTA VI page of the same title (the parent link of the GTA V job pages pointed to the GTA VI groups).
+
+### Fixed
+- The energy icon on the vehicle pictures took the link colour of the site icons; it is now white (petrol) and yellow (electric) as intended.
+- Typos in the data taken from the GTA Wiki (Psychology, Company, perfume, Electronic) and in the IPL guide ("Five" recipes, a duplicated source line).
 
 ## [2.9.2] - 2026-12-18
 
@@ -253,7 +263,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Build tool (`tools/build/build.js`) generating every page from facts in `tools/build/data/` and texts in `tools/build/i18n/`; link checker (`tools/check-links.js`).
 - CC0 1.0 licence for our texts, data, tools and illustrations.
 
-[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.2...HEAD
+[Unreleased]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.10.0...HEAD
+[2.10.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.2...v2.10.0
 [2.9.2]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.1...v2.9.2
 [2.9.1]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.9.0...v2.9.1
 [2.9.0]: https://github.com/Skyrise-Off/disdev-gta-docs/compare/v2.7.1...v2.9.0

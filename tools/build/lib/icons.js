@@ -5,7 +5,7 @@ const { LANGS, CLASS_SLUG, DATA } = require('./data.js');
 const CLASS_ICON = ['car', 'car', 'car-suv', 'car', 'car', 'car', 'car', 'car', 'motorbike', 'car-4wd', 'bulldozer', 'tractor', 'truck-delivery', 'bike', 'sailboat', 'helicopter', 'plane', 'bus', 'ambulance', 'tank', 'truck', 'train', 'steering-wheel'];
 const WEAPON_ICON = { melee: 'sword', pistols: 'crosshair', smgs: 'bolt', 'assault-rifles': 'target', shotguns: 'circle-dot', 'sniper-rifles': 'focus-2', 'machine-guns': 'dots', heavy: 'rocket', thrown: 'bomb', misc: 'tool' };
 const ICONS = {
-  'index.md': 'home', 'gta-v/index.md': 'device-gamepad-2', 'gta-v/vehicles/index.md': 'car', 'gta-v/vehicles/catalogue/index.md': 'layout-grid',
+  'index.md': 'home', 'gta-v/index.md': 'device-gamepad-2', 'gta-v/vehicles/index.md': 'car', 'gta-v/vehicles/all.md': 'search', 'gta-v/vehicles/catalogue/index.md': 'layout-grid',
   'gta-v/vehicles/brands/index.md': 'tag', 'gta-v/vehicles/brands/table.md': 'list-details', 'gta-v/vehicles/classes.md': 'list-details',
   'gta-v/weapons/index.md': 'crosshair', 'gta-v/weapons/manufacturers/index.md': 'building-factory-2', 'gta-v/weapons/components.md': 'puzzle',
   'gta-v/places/index.md': 'map-pin', 'gta-v/places/zones.md': 'world', 'gta-v/places/interiors.md': 'home', 'gta-v/characters/index.md': 'users',

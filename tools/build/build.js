@@ -12,6 +12,7 @@ const { buildHeists, heistTexts } = require('./sections/heists.js');
 const buildHome = require('./sections/home.js');
 const buildGtaVi = require('./sections/gta-vi.js');
 const buildVehicles = require('./sections/vehicles.js');
+const buildAllVehicles = require('./sections/vehicles-all.js');
 const buildWeapons = require('./sections/weapons.js');
 const buildUiTexts = require('./sections/uitexts.js');
 const buildPlaces = require('./sections/places.js');
@@ -41,6 +42,7 @@ for (const lang of LANGS) {
   buildHome(lang, s);
   buildGtaVi(lang, s);
   buildVehicles(lang, s);
+  buildAllVehicles(lang, s);
   buildWeapons(lang, s);
   buildHeists(lang, s);
   buildPlaces(lang, s);

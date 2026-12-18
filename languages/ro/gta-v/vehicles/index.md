@@ -5,6 +5,12 @@ nav_order: 1
 has_children: true
 has_toc: false
 cards:
+  - title: "Toate vehiculele"
+    url: "/ro/gta-v/vehicles/all.html"
+    image: "https://docs.fivem.net/vehicles/t20.webp"
+    fit: "contain"
+    text: "Toate vehiculele pe o pagină (921), cu căutare și filtre."
+    icon: "search"
   - title: "Catalog de vehicule"
     url: "/ro/gta-v/vehicles/catalogue/"
     image: "https://docs.fivem.net/vehicles/zentorno.webp"

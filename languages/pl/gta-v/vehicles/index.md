@@ -5,6 +5,12 @@ nav_order: 1
 has_children: true
 has_toc: false
 cards:
+  - title: "Wszystkie pojazdy"
+    url: "/pl/gta-v/vehicles/all.html"
+    image: "https://docs.fivem.net/vehicles/t20.webp"
+    fit: "contain"
+    text: "Wszystkie pojazdy na jednej stronie (921), z wyszukiwaniem i filtrami."
+    icon: "search"
   - title: "Katalog pojazdów"
     url: "/pl/gta-v/vehicles/catalogue/"
     image: "https://docs.fivem.net/vehicles/zentorno.webp"

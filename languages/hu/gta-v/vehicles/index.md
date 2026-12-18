@@ -5,6 +5,12 @@ nav_order: 1
 has_children: true
 has_toc: false
 cards:
+  - title: "Összes jármű"
+    url: "/hu/gta-v/vehicles/all.html"
+    image: "https://docs.fivem.net/vehicles/t20.webp"
+    fit: "contain"
+    text: "Minden jármű egy oldalon (921), kereséssel és szűrőkkel."
+    icon: "search"
   - title: "Járműkatalógus"
     url: "/hu/gta-v/vehicles/catalogue/"
     image: "https://docs.fivem.net/vehicles/zentorno.webp"
