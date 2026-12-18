@@ -3,8 +3,8 @@ title: "Industria musicale"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Dre'Quan Priest e Boobie Ike gestiscono l'etichetta discografica Only Raw Records."
 permalink: "/it/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest e Boobie Ike gestiscono l'etichetta discografica Only Raw Records. Il duo rap Real Dimez ha firmato con loro, e Dre'Quan fa esibire gli…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

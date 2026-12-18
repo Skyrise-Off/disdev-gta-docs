@@ -3,9 +3,9 @@ title: "Revolvere"
 parent: "Våben"
 grand_parent: "GTA VI"
 nav_order: 2
-has_toc: false
+description: "Revolvere. De 66 standardvåben pr. kategori, med producent og hvor man får dem."
 permalink: "/da/gta-vi/weapons/revolvers.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
+icon: "crosshair"
 lang: "da"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Revolvere
 
-| Våben | Hvor man får det | Pålidelighed |
-|---|---|---|
-| **Wortham WCR1**<br><small>Producent: Wortham</small> | Ammu-Nation, efter oplåsning | Én kilde |
-| **Hawk &amp; Little .38**<br><small>Producent: Hawk &amp; Little</small> | Ammu-Nation | Én kilde |
-| **Duke Mustang .357**<br><small>Producent: Duke</small> | Ammu-Nation | Én kilde |
-| **Scorpio Akulus**<br><small>Producent: Scorpio</small> | Kun udvidet Ammu-Nation <small>eller HUNT</small> | Én kilde |
-| **Hawk &amp; Little Morgan**<br><small>Producent: Hawk &amp; Little</small> | Genstand i Ultimate Edition | Én kilde |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-wcr1"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-wcr1.html" title="Wortham WCR1">Wortham WCR1</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation, efter oplåsning</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-38"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-38.html" title="Hawk &amp; Little .38">Hawk &amp; Little .38</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-mustang-357"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-mustang-357.html" title="Duke Mustang .357">Duke Mustang .357</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="scorpio-akulus"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/scorpio-akulus.html" title="Scorpio Akulus">Scorpio Akulus</a><span class="vsub vsub--none">Scorpio</span><p class="vdesc">Kun udvidet Ammu-Nation <small>eller HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-morgan"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-morgan.html" title="Hawk &amp; Little Morgan">Hawk &amp; Little Morgan</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Genstand i Ultimate Edition</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+</div>
 
 ## Kilder
 

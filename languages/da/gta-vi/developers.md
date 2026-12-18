@@ -3,6 +3,7 @@ title: "For udviklere"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/da/gta-vi/developers.html"
+icon: "code"
 description: "Hvor GTA VI står for dem, der laver scripts og servere, pr. 17. december 2026. Det korte svar: spillet findes kun til konsol, og intet er annonceret til PC…"
 lang: "da"
 generated: true

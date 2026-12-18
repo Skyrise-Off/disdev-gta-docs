@@ -3,8 +3,8 @@ title: "Striptiz kulübü ve dansçılar"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Boobie Ike sokaktaki kazancını gayrimenkul, bir striptiz kulübü ve bir kayıt stüdyosundan oluşan bir iş imparatorluğuna dönüştürdü."
 permalink: "/tr/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike sokaktaki kazancını gayrimenkul, bir striptiz kulübü ve bir kayıt stüdyosundan oluşan bir iş imparatorluğuna dönüştürdü. Ekran görüntüleri,…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

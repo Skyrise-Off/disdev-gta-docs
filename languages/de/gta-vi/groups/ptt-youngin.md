@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Junge Crew aus Southside in Vice City, bekannt für Viral-Videos und rücksichtslose Gewalt."
 permalink: "/de/gta-vi/groups/ptt-youngin.html"
-description: "Junge Crew aus Southside in Vice City, bekannt für Viral-Videos und rücksichtslose Gewalt. Ihr Gelände lässt sich über den Bonus des Illegal Goods Store…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Dodos Rising"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Skupina aktivistů za práva zvířat (parodie) jižně od Vice City International Airport s vlastním řetězcem misí."
 permalink: "/cs/gta-vi/groups/dodos-rising.html"
-description: "Skupina aktivistů za práva zvířat (parodie) jižně od Vice City International Airport s vlastním řetězcem misí. Vyskytuje se v: Sisters of the Sea, Bring Out…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Dodos Rising"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Aktivistgrupp för djurrätt (en parodi) söder om Vice City International Airport med en egen uppdragskedja."
 permalink: "/sv/gta-vi/groups/dodos-rising.html"
-description: "Aktivistgrupp för djurrätt (en parodi) söder om Vice City International Airport med en egen uppdragskedja. Syns i: Sisters of the Sea, Bring Out the Chimp,…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

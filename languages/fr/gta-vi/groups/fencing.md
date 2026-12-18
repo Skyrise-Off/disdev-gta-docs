@@ -3,8 +3,8 @@ title: "Receleurs (vente de biens et de voitures volés)"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Personnages qui achètent des biens ou des voitures volés : Yasmani Cabrera (Tropik Haze : bijoux, billets marqués), Moses Watkins (Watkins Auto Parts : voitures sans traceur), Randy Kozlov (Leonida Auto World : voitures), Tyrone Russo et Dunk Porter."
 permalink: "/fr/gta-vi/groups/fencing.html"
-description: "Personnages qui achètent des biens ou des voitures volés : Yasmani Cabrera (Tropik Haze : bijoux, billets marqués), Moses Watkins (Watkins Auto Parts :…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

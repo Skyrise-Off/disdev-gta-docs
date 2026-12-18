@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Ambrosia törvényen kívüli motoros klubja, 1982-ben alapították, nyilvános jótékonysági rendezvényekkel és titkos metgyártással, zsarolással és védelmi pénzszedéssel."
 permalink: "/hu/gta-vi/groups/final-chapter-mc.html"
-description: "Ambrosia törvényen kívüli motoros klubja, 1982-ben alapították, nyilvános jótékonysági rendezvényekkel és titkos metgyártással, zsarolással és védelmi…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

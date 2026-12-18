@@ -3,8 +3,8 @@ title: "Výzvy"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/challenges.html"
 description: "80 volitelných cílů v osmi kategoriích: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+permalink: "/cs/gta-vi/groups/challenges.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

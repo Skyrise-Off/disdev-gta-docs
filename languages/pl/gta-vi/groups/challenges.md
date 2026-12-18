@@ -3,8 +3,8 @@ title: "Wyzwania"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/challenges.html"
 description: "80 opcjonalnych celów w ośmiu kategoriach: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+permalink: "/pl/gta-vi/groups/challenges.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

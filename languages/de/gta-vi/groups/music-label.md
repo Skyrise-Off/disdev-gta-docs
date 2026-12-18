@@ -3,8 +3,8 @@ title: "Musikgeschäft"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Dre'Quan Priest und Boobie Ike betreiben das Plattenlabel Only Raw Records."
 permalink: "/de/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest und Boobie Ike betreiben das Plattenlabel Only Raw Records. Das Rap-Duo Real Dimez steht dort unter Vertrag, und Dre'Quan bucht Acts in…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

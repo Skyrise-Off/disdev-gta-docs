@@ -3,8 +3,8 @@ title: "Delincuentes independientes (cajón de sastre)"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
-permalink: "/es/gta-vi/groups/criminals-independents.html"
 description: "Etiqueta que usa la lista de operaciones contra bandas del juego para 13 guaridas menores repartidas por el estado que no pertenecen a ninguna banda con nombre."
+permalink: "/es/gta-vi/groups/criminals-independents.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

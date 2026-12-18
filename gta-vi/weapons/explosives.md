@@ -3,8 +3,8 @@ title: "Explosives"
 parent: "Weapons"
 grand_parent: "GTA VI"
 nav_order: 12
-has_toc: false
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Explosives. The 66 standard weapons by category, with maker and where to get them."
+icon: "bomb"
 lang: "en"
 generated: true
 ---
@@ -13,12 +13,12 @@ generated: true
 
 # Explosives
 
-| Weapon | Where to get it | Confidence |
-|---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | One source |
-| **Frag Grenade** | Ammu-Nation | One source |
-| **Molotov** | Ammu-Nation <small>(explosives stock, unconfirmed)</small> | One source |
-| **Sticky Bomb** | Ammu-Nation | One source |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="flash-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/flash-grenade.html" title="Flash Grenade">Flash Grenade</a><p class="vdesc">Ammu-Nation <small>(explosives stock, unconfirmed)</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="frag-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/frag-grenade.html" title="Frag Grenade">Frag Grenade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="molotov"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/molotov.html" title="Molotov">Molotov</a><p class="vdesc">Ammu-Nation <small>(explosives stock, unconfirmed)</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="sticky-bomb"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/sticky-bomb.html" title="Sticky Bomb">Sticky Bomb</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+</div>
 
 ## Sources
 

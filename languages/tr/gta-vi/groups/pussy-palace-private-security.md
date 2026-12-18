@@ -3,8 +3,8 @@ title: "Dante Fresh'in özel güvenliği"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Dante Fresh ev hapsindeyken Starfish Island'daki malikânesini koruyan geniş bir muhafız gücü."
 permalink: "/tr/gta-vi/groups/pussy-palace-private-security.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

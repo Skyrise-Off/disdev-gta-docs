@@ -4,8 +4,9 @@ parent: "Bendes, facties en beroepen"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Bendes, crews en criminele groepen."
 permalink: "/nl/gta-vi/groups/gangs.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
+icon: "users"
 lang: "nl"
 generated: true
 ---

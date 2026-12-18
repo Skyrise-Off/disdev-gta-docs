@@ -3,8 +3,8 @@ title: "Kingfishers"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Gang aus dem Grassrivers-Sumpf, die Drogen und Schmuggelware von der Küste bewegt und einen Schwarzmarkt für exotische Tiere betreibt."
 permalink: "/de/gta-vi/groups/kingfishers.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

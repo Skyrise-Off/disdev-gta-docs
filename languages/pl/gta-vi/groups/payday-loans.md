@@ -3,8 +3,8 @@ title: "Napady na punkty pożyczek chwilówek"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Siedem punktów pożyczkowych (MoneyShift): zagroź kasjerowi, otwórz sejf na zapleczu, zgub policję."
 permalink: "/pl/gta-vi/groups/payday-loans.html"
-description: "Siedem punktów pożyczkowych (MoneyShift): zagroź kasjerowi, otwórz sejf na zapleczu, zgub policję. Sojusznicy: Yasmani Cabrera. Występuje w: odblokowane…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

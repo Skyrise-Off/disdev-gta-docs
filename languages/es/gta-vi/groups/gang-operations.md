@@ -3,8 +3,8 @@ title: "Operaciones contra bandas (asalto a guaridas)"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Asalta 39 guaridas de bandas para conseguir dinero, drogas y coleccionables."
 permalink: "/es/gta-vi/groups/gang-operations.html"
-description: "Asalta 39 guaridas de bandas para conseguir dinero, drogas y coleccionables. Un sitio cuenta cuando se han cogido la caja fuerte, los coleccionables clave y…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

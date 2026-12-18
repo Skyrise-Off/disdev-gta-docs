@@ -4,8 +4,9 @@ parent: "Găști, facțiuni și meserii"
 grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
-permalink: "/ro/gta-vi/groups/factions.html"
 description: "Poliție, agenții, închisori și securitate privată."
+permalink: "/ro/gta-vi/groups/factions.html"
+icon: "flag"
 lang: "ro"
 generated: true
 ---

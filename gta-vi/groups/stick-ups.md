@@ -3,7 +3,7 @@ title: "Stick-ups (shop hold-ups)"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "91 convenience, liquor and fast-food stores. Aim at the clerk or knock them out; police are called; high-security stores have armed guards. Available from…"
+description: "91 convenience, liquor and fast-food stores."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Policejní člun a vrtulník"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/police-boat.html"
 description: "Snímek člunu Shitzu Squalo shora ukazuje blízko policejní člun a nad ním policejní vrtulník."
+permalink: "/cs/gta-vi/groups/police-boat.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Sauveteurs des plages autour d'Ocean Beach."
 permalink: "/fr/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Sauveteurs des plages autour d'Ocean Beach. Livrée : rouge."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

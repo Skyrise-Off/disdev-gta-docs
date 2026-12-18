@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Ungt crew fra Southside i Vice City, kendt for virale videoer og hensynsløs vold."
 permalink: "/da/gta-vi/groups/ptt-youngin.html"
-description: "Ungt crew fra Southside i Vice City, kendt for virale videoer og hensynsløs vold. Dets anlæg kan angribes via bonussen Illegal Goods Store."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Cadeia e Leonida Penitentiary"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Lucia foi presa na Leonida Penitentiary, segundo sua biografia oficial."
 permalink: "/pt-br/gta-vi/groups/jail.html"
-description: "Lucia foi presa na Leonida Penitentiary, segundo sua biografia oficial. Uma captura de tela mostra duas mulheres de macacão laranja e algemadas em uma…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

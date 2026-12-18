@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (pandjeshuizen en juweliers)"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "35 pandjeshuizen en juweliers: sla de vitrine kapot, plunder de kluis in de achterkamer, verkoop de buit aan helers."
 permalink: "/nl/gta-vi/groups/smash-n-grabs.html"
-description: "35 pandjeshuizen en juweliers: sla de vitrine kapot, plunder de kluis in de achterkamer, verkoop de buit aan helers. Bondgenoten: Yasmani Cabrera. Te zien…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

@@ -4,8 +4,9 @@ parent: "Gäng, fraktioner och yrken"
 grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
-permalink: "/sv/gta-vi/groups/factions.html"
 description: "Polis, myndigheter, fängelser och privat säkerhet."
+permalink: "/sv/gta-vi/groups/factions.html"
+icon: "flag"
 lang: "sv"
 generated: true
 ---

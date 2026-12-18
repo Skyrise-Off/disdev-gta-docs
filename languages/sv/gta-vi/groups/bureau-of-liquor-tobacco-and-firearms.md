@@ -3,8 +3,8 @@ title: "Bureau of Liquor, Tobacco, and Firearms (BLTF / LTF)"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Federal myndighet för skjutvapen, sprängämnen och handel med alkohol och tobak, knuten till IAA."
 permalink: "/sv/gta-vi/groups/bureau-of-liquor-tobacco-and-firearms.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

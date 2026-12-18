@@ -3,8 +3,8 @@ title: "International Affairs Agency (IAA)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "2026'da hâlâ aktif olan gizli istihbarat kurumu; Cal Hampton, Jason'a IAA bağlantılarını sorar ve Pilot Pete onun kendisini avladığına inanır."
 permalink: "/tr/gta-vi/groups/international-affairs-agency.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

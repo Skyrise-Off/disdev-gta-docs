@@ -3,8 +3,8 @@ title: "Hazine dalışı (Island Dreams)"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Kenton Rees, oyuncuyu sattığı buluntular için dalış noktalarına gönderir; ayrıca tekne kiralama ve bir bekârlığa veda görevi."
 permalink: "/tr/gta-vi/groups/treasure-diving.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

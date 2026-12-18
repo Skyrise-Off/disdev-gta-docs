@@ -3,8 +3,8 @@ title: "Samåkningsappar och taxi (spelaren som passagerare)"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Appen RydeMe och taxibolag ger snabb förflyttning; varje huvudperson kan ringa en taxi."
 permalink: "/sv/gta-vi/groups/ride-hailing-and-taxis.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

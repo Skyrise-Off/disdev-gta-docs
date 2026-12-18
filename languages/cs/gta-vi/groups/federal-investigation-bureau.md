@@ -3,8 +3,8 @@ title: "Federal Investigation Bureau (FIB)"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Federální agentura; v této hře podfinancovaná, zabavuje ilegální weby spolu s VCPD a prodává na nich reklamní prostor."
 permalink: "/cs/gta-vi/groups/federal-investigation-bureau.html"
-description: "Federální agentura; v této hře podfinancovaná, zabavuje ilegální weby spolu s VCPD a prodává na nich reklamní prostor. Spojenci: VCPD. Vyskytuje se v: Gone…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

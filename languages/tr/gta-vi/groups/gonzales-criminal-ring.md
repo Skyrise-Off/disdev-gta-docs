@@ -3,8 +3,8 @@ title: "Gonzales Criminal Ring"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Yalnızca Vice Squad'ın eski operasyonları (Circuit Box, Blizzard) üzerinden bilinen, dağılmış şebeke; Ocean Beach'teki bir otelden çalışıyordu."
 permalink: "/tr/gta-vi/groups/gonzales-criminal-ring.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Leonida Highway Patrol (LHP)"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Stanowa policja drogowa; posterunek przy US Route 628 w hrabstwie Lummox."
 permalink: "/pl/gta-vi/groups/leonida-highway-patrol.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

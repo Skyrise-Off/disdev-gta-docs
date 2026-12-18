@@ -3,8 +3,8 @@ title: "Armén"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Jason tjänstgjorde i armén innan han återvände till Keys."
 permalink: "/sv/gta-vi/groups/army.html"
-description: "Jason tjänstgjorde i armén innan han återvände till Keys. Det hör till hans förflutna och ingen arméenhet visas."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

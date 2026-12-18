@@ -4,8 +4,9 @@ parent: "Gangy, frakce a povolání"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/cs/gta-vi/groups/jobs.html"
 description: "Aktivity, přivýdělky a způsoby, jak vydělat peníze."
+permalink: "/cs/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "cs"
 generated: true
 ---

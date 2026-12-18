@@ -3,8 +3,8 @@ title: "Jagd (Killtelligence Provisions)"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Nach der Mission Veteran Hunted jagt Jason und verkauft Tierkörper an Bret Vogels Laden; die Bezahlung hängt davon ab, wie sauber das Tier getötet wurde."
 permalink: "/de/gta-vi/groups/hunting.html"
-description: "Nach der Mission Veteran Hunted jagt Jason und verkauft Tierkörper an Bret Vogels Laden; die Bezahlung hängt davon ab, wie sauber das Tier getötet wurde. Zu…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

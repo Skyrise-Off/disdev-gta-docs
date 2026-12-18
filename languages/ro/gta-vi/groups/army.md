@@ -3,8 +3,8 @@ title: "Armata"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Jason a servit în armată înainte de a se întoarce în Keys."
 permalink: "/ro/gta-vi/groups/army.html"
-description: "Jason a servit în armată înainte de a se întoarce în Keys. Face parte din trecutul lui și nu este arătată nicio unitate militară."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

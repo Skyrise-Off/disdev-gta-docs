@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Religiös sekt som bara nämns genom emaljnålar i förpackningar till ett havremärke."
 permalink: "/sv/gta-vi/groups/chelonia.html"
-description: "Religiös sekt som bara nämns genom emaljnålar i förpackningar till ett havremärke. Ingen plats, inga medlemmar och inga uppdrag."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

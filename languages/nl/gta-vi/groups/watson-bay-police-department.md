@@ -3,8 +3,8 @@ title: "Watson Bay Police Department (WBPD)"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Slecht gefinancierde politie van Watson Bay (opgericht in 1886) die een gebouw met het stadhuis deelt."
 permalink: "/nl/gta-vi/groups/watson-bay-police-department.html"
-description: "Slecht gefinancierde politie van Watson Bay (opgericht in 1886) die een gebouw met het stadhuis deelt. Livery: wit met zwart en blauw."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

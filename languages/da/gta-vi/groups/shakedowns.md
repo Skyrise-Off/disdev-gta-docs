@@ -3,8 +3,8 @@ title: "Afpresning"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Brian lader Jason bo gratis, så længe han hjælper med lokale afpresninger."
 permalink: "/da/gta-vi/groups/shakedowns.html"
-description: "Brian lader Jason bo gratis, så længe han hjælper med lokale afpresninger. Rapduoen Real Dimez gjorde sin tid med at afpresse lokale dealere til penge…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Tactical Response Unit / Special Task Force"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Unitate federală de intervenție armată sub NOOSE."
 permalink: "/ro/gta-vi/groups/tactical-response-unit-special-task-force.html"
-description: "Unitate federală de intervenție armată sub NOOSE. În acest joc se numește Special Task Force și intervine de la cinci stele, în camuflaj digital albastru;…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

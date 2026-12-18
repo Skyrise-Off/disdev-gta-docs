@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Echipă tânără din Southside, Vice City, cunoscută pentru videoclipuri virale și violență nesăbuită."
 permalink: "/ro/gta-vi/groups/ptt-youngin.html"
-description: "Echipă tânără din Southside, Vice City, cunoscută pentru videoclipuri virale și violență nesăbuită. Complexul ei poate fi atacat prin bonusul Illegal Goods…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

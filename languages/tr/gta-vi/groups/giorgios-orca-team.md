@@ -3,8 +3,8 @@ title: "Giorgio Gallo'nun ORCA ekibi"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Giorgio Gallo'nun bir kıyı uyuşturucu operasyonu için tuttuğu eski Donanma ORCA operatörleri."
 permalink: "/tr/gta-vi/groups/giorgios-orca-team.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

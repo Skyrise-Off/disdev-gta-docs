@@ -3,9 +3,9 @@ title: "Apróvad-puskák"
 parent: "Fegyverek"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Apróvad-puskák. A 66 alapfegyver kategóriánként, gyártóval és beszerzési hellyel."
 permalink: "/hu/gta-vi/weapons/small-game-rifles.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
+icon: "focus-2"
 lang: "hu"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Apróvad-puskák
 
-| Fegyver | Hol szerezhető be | Megbízhatóság |
-|---|---|---|
-| **Wortham W-22**<br><small>Gyártó: Wortham</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(vadászati küldetésszál Jasonnel) vagy HUNT</small> | Egy forrás |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Jutalom egy tevékenységért vagy küldetéssorozatért <small>(vadászati küldetésszál Jasonnel) vagy HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+</div>
 
 ## Források
 

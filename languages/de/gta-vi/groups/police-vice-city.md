@@ -3,8 +3,8 @@ title: "Polizei in Vice City"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Ein Screenshot von Vice City zeigt einen Polizisten, der zwei Frauen neben einem Streifenwagen Handschellen anlegt, während ein zweiter Beamter auf den Boden zeigt."
 permalink: "/de/gta-vi/groups/police-vice-city.html"
-description: "Ein Screenshot von Vice City zeigt einen Polizisten, der zwei Frauen neben einem Streifenwagen Handschellen anlegt, während ein zweiter Beamter auf den…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Cellerica"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Nőkre építő, többszintű hálózati marketingcsoport, amely wellness-márkának látszik, és crackkel átitatott Manifesticks vape-eket árul."
 permalink: "/hu/gta-vi/groups/cellerica.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

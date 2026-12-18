@@ -3,8 +3,8 @@ title: "Leonida Department of Corrections (LDC)"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Autoridade penitenciária estadual, fundada em 1887."
 permalink: "/pt-br/gta-vi/groups/leonida-department-of-corrections.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

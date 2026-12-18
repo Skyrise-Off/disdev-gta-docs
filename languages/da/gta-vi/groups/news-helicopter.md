@@ -3,8 +3,8 @@ title: "Nyhedshelikopter"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/news-helicopter.html"
 description: "Et skærmbillede viser en nyhedshelikopter, der flyver over en skovklædt ås i Mount Kalaga National Park."
+permalink: "/da/gta-vi/groups/news-helicopter.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

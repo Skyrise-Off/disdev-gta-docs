@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (zastavárny a klenotnictví)"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "35 zastaváren a klenotnictví: rozbij vitrínu, vyber sejf v zadní místnosti, prodej zboží překupníkům."
 permalink: "/cs/gta-vi/groups/smash-n-grabs.html"
-description: "35 zastaváren a klenotnictví: rozbij vitrínu, vyber sejf v zadní místnosti, prodej zboží překupníkům. Spojenci: Yasmani Cabrera. Vyskytuje se v: zastavárny…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Ambrosia Police Department (APD)"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Policie Ambrosie popisovaná jako zkorumpovaná: přehlíží zločiny Final Chapter MC."
 permalink: "/cs/gta-vi/groups/ambrosia-police-department.html"
-description: "Policie Ambrosie popisovaná jako zkorumpovaná: přehlíží zločiny Final Chapter MC. Na oficiálním artworku je zobrazena za Jasonem u čerpací stanice. Polepy:…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

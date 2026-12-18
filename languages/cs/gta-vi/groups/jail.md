@@ -3,8 +3,8 @@ title: "Vězení a Leonida Penitentiary"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Lucia byla podle svého oficiálního životopisu uvězněna v Leonida Penitentiary."
 permalink: "/cs/gta-vi/groups/jail.html"
-description: "Lucia byla podle svého oficiálního životopisu uvězněna v Leonida Penitentiary. Snímek obrazovky ukazuje dvě ženy v oranžových overalech ve vazbě ve vězení a…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

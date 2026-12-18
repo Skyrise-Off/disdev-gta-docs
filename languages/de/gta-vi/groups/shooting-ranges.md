@@ -3,8 +3,8 @@ title: "Schießstände"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
-permalink: "/de/gta-vi/groups/shooting-ranges.html"
 description: "42 Schießherausforderungen auf den Schießständen der Rodgers Ranch in Port Gellhorn und den Griffin-Schießständen, überwiegend in Vice City."
+permalink: "/de/gta-vi/groups/shooting-ranges.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

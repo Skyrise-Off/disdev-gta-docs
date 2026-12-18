@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Plavčíci pláží kolem Ocean Beach."
 permalink: "/cs/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Plavčíci pláží kolem Ocean Beach. Polepy: červené."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

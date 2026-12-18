@@ -3,8 +3,8 @@ title: "Bobcat Security"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/bobcat-security.html"
 description: "Eyalet genelinde görülen güvenlik kamerası markası logosu; araç veya rol belgelenmemiştir."
+permalink: "/tr/gta-vi/groups/bobcat-security.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

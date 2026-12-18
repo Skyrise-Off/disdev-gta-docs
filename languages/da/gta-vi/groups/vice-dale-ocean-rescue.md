@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Livredderne på strandene omkring Ocean Beach."
 permalink: "/da/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Livredderne på strandene omkring Ocean Beach. Bemaling: rød."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

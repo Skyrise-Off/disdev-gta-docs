@@ -3,8 +3,8 @@ title: "Mécanicien chez Rideout Customs"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Le Rideout Customs Mod Shop est un objet des éditions précommande."
 permalink: "/fr/gta-vi/groups/mod-shop.html"
-description: "Le Rideout Customs Mod Shop est un objet des éditions précommande. Une capture montre un mécanicien travaillant sous une voiture à l'intérieur pendant qu'un…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Poligoane"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
-permalink: "/ro/gta-vi/groups/shooting-ranges.html"
 description: "42 de provocări de tir la poligoanele Rodgers Ranch din Port Gellhorn și la poligoanele Griffin, în mare parte în Vice City."
+permalink: "/ro/gta-vi/groups/shooting-ranges.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

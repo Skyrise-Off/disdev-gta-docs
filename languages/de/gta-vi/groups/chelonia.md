@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Religiöser Kult, nur durch Emaille-Anstecker in Haferflocken-Verpackungen erwähnt."
 permalink: "/de/gta-vi/groups/chelonia.html"
-description: "Religiöser Kult, nur durch Emaille-Anstecker in Haferflocken-Verpackungen erwähnt. Kein Ort, keine Mitglieder, keine Missionen."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

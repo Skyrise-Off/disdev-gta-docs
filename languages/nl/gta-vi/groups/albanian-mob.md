@@ -3,8 +3,8 @@ title: "Albanian Mob"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Balkan-misdaadsyndicaat (Albanees, Servisch, Grieks, Turks) dat cocaïne uit Leonida naar Europa verscheept."
 permalink: "/nl/gta-vi/groups/albanian-mob.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

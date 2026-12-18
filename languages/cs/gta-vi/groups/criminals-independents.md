@@ -3,8 +3,8 @@ title: "Nezávislí zločinci (sběrná skupina)"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/criminals-independents.html"
 description: "Označení, které seznam gangových operací ve hře používá pro 13 menších úkrytů rozesetých po státě, které nepatří žádnému pojmenovanému gangu."
+permalink: "/cs/gta-vi/groups/criminals-independents.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

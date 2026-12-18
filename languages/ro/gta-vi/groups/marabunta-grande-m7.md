@@ -3,8 +3,8 @@ title: "Marabunta Grande (M7)"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Bandă stradală salvadoriană din Hamlet, condusă de Terro, cunoscută pentru violență, șantaj și metamfetamină."
 permalink: "/ro/gta-vi/groups/marabunta-grande-m7.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

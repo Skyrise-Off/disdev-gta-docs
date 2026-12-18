@@ -3,9 +3,9 @@ title: "Közelharci fegyverek"
 parent: "Fegyverek"
 grand_parent: "GTA VI"
 nav_order: 11
-has_toc: false
+description: "Közelharci fegyverek. A 66 alapfegyver kategóriánként, gyártóval és beszerzési hellyel."
 permalink: "/hu/gta-vi/weapons/melee.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
+icon: "sword"
 lang: "hu"
 generated: true
 ---
@@ -14,17 +14,17 @@ generated: true
 
 # Közelharci fegyverek
 
-| Fegyver | Hol szerezhető be | Megbízhatóság |
-|---|---|---|
-| **Baseball Bat** | A világban található <small>(tengerparti terasz, Key Lento)</small> | Egy forrás |
-| **Brass Knuckles** | Ammu-Nation | Egy forrás |
-| **Hammer** | A világban található <small>(szerszámtárolók)</small> | Egy forrás |
-| **Golf Club** | A világban található <small>(egy veranda alatt, Key Lento)</small> | Egy forrás |
-| **Knife** | Ammu-Nation <small>(a típusok változnak) vagy felfedezés</small> | Egy forrás |
-| **Heavy-Duty Blade** | A forrás nem közli | Egy forrás |
-| **Wrench** | A világban található <small>(Key Lento)</small> | Egy forrás |
-| **Pool Cue** | A forrás nem közli | Egy forrás |
-| **Switchblade** | Ammu-Nation | Egy forrás |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="baseball-bat"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/baseball-bat.html" title="Baseball Bat">Baseball Bat</a><p class="vdesc">A világban található <small>(tengerparti terasz, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="brass-knuckles"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/brass-knuckles.html" title="Brass Knuckles">Brass Knuckles</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hammer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hammer.html" title="Hammer">Hammer</a><p class="vdesc">A világban található <small>(szerszámtárolók)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="golf-club"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/golf-club.html" title="Golf Club">Golf Club</a><p class="vdesc">A világban található <small>(egy veranda alatt, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="knife"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/knife.html" title="Knife">Knife</a><p class="vdesc">Ammu-Nation <small>(a típusok változnak) vagy felfedezés</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="heavy-duty-blade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/heavy-duty-blade.html" title="Heavy-Duty Blade">Heavy-Duty Blade</a><p class="vdesc">A forrás nem közli</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wrench"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wrench.html" title="Wrench">Wrench</a><p class="vdesc">A világban található <small>(Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="pool-cue"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/pool-cue.html" title="Pool Cue">Pool Cue</a><p class="vdesc">A forrás nem közli</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="switchblade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/switchblade.html" title="Switchblade">Switchblade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+</div>
 
 ## Források
 

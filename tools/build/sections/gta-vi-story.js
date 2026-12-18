@@ -2,9 +2,17 @@
 // (docs/recherche/gta6: KeenGamer, Dork, GameLeap, shipmindlabs/gta6-companion). Texts of the facts are English; titles and labels are translated.
 const fs = require('fs'), path = require('path');
 const { ROOT, ART, esc } = require('../lib/data.js');
-// Card picture of a chapter or a weapon category: its own picture when the file exists (docs/GTA-VI-IMAGES.md), else the shared one.
-const ownArt = (name, fallback) => ART(fs.existsSync(path.join(ROOT, 'assets', 'images', 'cards', `${name}.webp`)) ? name : fallback);
-const { row, vcard, vgrid, glyphPicture, cardName } = require('../lib/html.js');
+// Own picture of a chapter, a weapon category, a weapon or a mission: the file when it exists (docs/GTA-VI-IMAGES.md), else nothing.
+// No shared stand-in picture: a card or a catalogue card without its picture keeps its layout on the neutral background of the theme.
+const exists = rel => fs.existsSync(path.join(ROOT, 'assets', 'images', rel));
+const ownArt = name => exists(`cards/${name}.webp`) ? ART(name) : undefined;
+const blank = img => img ? {} : { blank: true };
+const slugify = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+// Picture slot of a catalogue card: assets/images/vi/<kind>/<id>.webp. Empty (neutral background, same 16:9 frame) until the file exists.
+const slotPicture = (kind, id, alt) => exists(`vi/${kind}/${id}.webp`)
+  ? `<span class="vpic"><img src="{{ '/assets/images/vi/${kind}/${id}.webp' | relative_url }}" alt="${esc(alt)}" width="160" height="90" loading="lazy" decoding="async"></span>`
+  : '<span class="vpic" aria-hidden="true"></span>';
+const { row, vgrid, cardName, subtitle } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 const { scope, keyOf, englishNote } = require('../lib/tr.js');
 const SUB = require('../i18n/orgs-sub.js');
@@ -27,7 +35,7 @@ function obtainText(o, Y, D) {
 }
 
 module.exports.buildViStory = function buildViStory(lang, s, TITLE) {
-  const { t } = s;
+  const { t, L } = s;
   const Y = ST[lang] || ST.en, X = SUB[lang] || SUB.en;
   let D = scope(lang);
   const newPage = () => { D = scope(lang); };
@@ -37,12 +45,15 @@ module.exports.buildViStory = function buildViStory(lang, s, TITLE) {
   const srcList = ids => ids.map(id => `- ${ext(DATA.sources[id].url, DATA.sources[id].label)}`).join('\n');
   const conf = c => esc(X.l[CONF[c]] || '');
 
-  // ----- Missions: category page of chapters, one page per chapter (a table, summaries folded)
+  // ----- Missions: category page of chapters, one page per chapter (cards as in GTA V), one sheet per mission (summary folded)
   const chPages = DATA.chapters.map(c => ({ ...c, slug: `chapter-${c.n}` }));
+  const missionId = (c, m) => `c${c.n}-${String(m.order).padStart(2, '0')}-${slugify(m.name)}`; // also the file name of its picture: assets/images/vi/missions/<id>.webp
+  const chapterTitle = c => `${Y.chapter} ${c.n}: ${c.name}`;
+  const chapterRegion = c => D(`gta-vi-missions.chapter-${c.n}.region`, c.region, 'region of the chapter; place names stay as in the game');
   newPage();
   const missionsIntro = D('gta-vi-missions.intro', DATA.missionsIntro);
   page(lang, 'gta-vi/missions.md', { title: Y.missions, parent: TITLE, nav_order: 5, has_children: true, has_toc: false,
-    cards: chPages.map(c => ({ title: `${Y.chapter} ${c.n}: ${c.name}`, url: link(lang, `/gta-vi/missions/${c.slug}.html`), image: ownArt(`vi-chapter-${c.n}`, 'vi-missions'), badge: String(c.missions.length) })) }, `
+    cards: chPages.map(c => { const image = ownArt(`vi-chapter-${c.n}`); return { title: chapterTitle(c), url: link(lang, `/gta-vi/missions/${c.slug}.html`), image, ...blank(image), text: chapterRegion(c), badge: String(c.missions.length) }; }) }, `
 # ${Y.missions}
 
 ${missionsIntro}
@@ -55,14 +66,17 @@ ${consulted}${note()}
     newPage();
     const M = (m, field, hint) => D(`gta-vi-missions.m${c.n}-${m.order}.${field}`, m[field], hint);
     const who = m => (m.character === 'both' ? Y.both : M(m, 'character', 'who plays the mission; character names stay as in the game'));
-    const rows = c.missions.map(m => `<section class="dd-mission"><p><strong>${m.order}. ${esc(m.name)}</strong></p><dl class="dd-facts">${[[Y.character, m.character && esc(who(m))], [Y.giver, m.giver && esc(M(m, 'giver', 'who gives the mission; character names stay as in the game'))], [Y.place, m.location && esc(M(m, 'location', 'where the mission takes place; place names stay as in the game'))], [X.l.confidence, conf(m.confidence)]].filter(r => r[1]).map(([k, v]) => row(k, v)).join('')}</dl><details class="dd-spoiler"><summary>${esc(Y.summary)}</summary>${esc(M(m, 'summary', 'summary of the mission (spoiler)'))}</details></section>`).join('\n\n');
-    const region = D(`gta-vi-missions.chapter-${c.n}.region`, c.region, 'region of the chapter; place names stay as in the game');
-    page(lang, `gta-vi/missions/${c.slug}.md`, { title: `${Y.chapter} ${c.n}: ${c.name}`, parent: Y.missions, grand_parent: TITLE, nav_order: c.n, has_toc: false }, `
-# ${Y.chapter} ${c.n}: ${esc(c.name)}
+    const giver = m => m.giver && M(m, 'giver', 'who gives the mission; character names stay as in the game');
+    const place = m => m.location && M(m, 'location', 'where the mission takes place; place names stay as in the game');
+    const cards = c.missions.map(m => { const id = missionId(c, m);
+      return `<div class="vcard vcard--mission" id="${id}">${slotPicture('missions', id, m.name)}<div class="vbody">${cardName(`${m.order}. ${m.name}`, `story/${id}.html`)}${place(m) ? `<p class="vdesc">${esc(place(m))}</p>` : ''}<dl class="vfields vfields--wide">${[[Y.character, m.character && esc(who(m))], [Y.giver, giver(m) && esc(giver(m))]].filter(r => r[1]).map(([k, v]) => row(k, v)).join('')}</dl></div></div>`; });
+    const region = chapterRegion(c);
+    page(lang, `gta-vi/missions/${c.slug}.md`, { title: chapterTitle(c), parent: Y.missions, grand_parent: TITLE, nav_order: c.n, has_toc: false }, `
+# ${chapterTitle(c)}
 
 ${esc(region)}.
 
-${rows}
+${vgrid(cards)}
 
 ## ${t.words.sources || 'Sources'}
 
@@ -70,14 +84,41 @@ ${srcList(DATA.missionSources)}
 
 ${consulted}${note()}
 `);
+    c.missions.forEach(m => {
+      newPage();
+      const id = missionId(c, m);
+      const facts = [[Y.character, m.character && esc(who(m))], [Y.giver, giver(m) && esc(giver(m))], [Y.place, place(m) && esc(place(m))], [X.l.confidence, conf(m.confidence)]].filter(r => r[1]);
+      page(lang, `gta-vi/missions/story/${id}.md`, { title: m.name, parent: chapterTitle(c), grand_parent: Y.missions, nav_exclude: true, has_toc: false, description: `${m.name}. ${chapterTitle(c)}.` }, `
+# ${esc(m.name)}
+
+<div class="weapon-head">
+${slotPicture('missions', id, m.name)}
+<dl class="vfields vfields--page">
+${facts.map(([k, v]) => row(k, v)).join('\n')}
+</dl>
+</div>
+
+<details class="dd-spoiler"><summary>${esc(Y.summary)}</summary>${esc(M(m, 'summary', 'summary of the mission (spoiler)'))}</details>
+
+## ${t.words.sources || 'Sources'}
+
+${srcList(DATA.missionSources)}
+
+${consulted}${note()}
+`);
+    });
   });
 
-  // ----- Weapons: category page, one page per category (a table)
+  // ----- Weapons: category page, one page per category (cards as in GTA V), one sheet per weapon
   const cats = DATA.weaponCategories.map(c => ({ ...c, slug: CAT_SLUG[c.key], title: Y[CAT_KEY[c.key]] }));
+  const weaponId = w => slugify(w.name); // also the file name of its picture: assets/images/vi/weapons/<id>.webp
+  const seen = new Set();
+  cats.forEach(c => c.weapons.forEach(w => { if (seen.has(weaponId(w))) throw new Error(`GTA VI weapons: duplicate id ${weaponId(w)}`); seen.add(weaponId(w)); }));
+  const makers = c => [...new Set(c.weapons.map(w => w.manufacturer).filter(Boolean))].slice(0, 3).join(', ');
   newPage();
   const weaponsIntro = D('gta-vi-weapons.intro', DATA.weaponsIntro);
   page(lang, 'gta-vi/weapons.md', { title: Y.weapons, parent: TITLE, nav_order: 6, has_children: true, has_toc: false,
-    cards: cats.map(c => ({ title: c.title, url: link(lang, `/gta-vi/weapons/${c.slug}.html`), image: ownArt(`vi-weapons-${c.slug}`, 'vi-gameplay'), badge: String(c.weapons.length) })) }, `
+    cards: cats.map(c => { const image = ownArt(`vi-weapons-${c.slug}`); return { title: c.title, url: link(lang, `/gta-vi/weapons/${c.slug}.html`), image, ...blank(image), text: makers(c), badge: String(c.weapons.length) }; }) }, `
 # ${Y.weapons}
 
 ${weaponsIntro}
@@ -88,19 +129,43 @@ ${Y.unique}
 
 ${consulted}${note()}
 `);
-  cats.forEach((c, i) => { newPage(); const rows = c.weapons.map(w => `| **${esc(w.name)}**${w.manufacturer ? `<br><small>${Y.maker}: ${esc(w.manufacturer)}</small>` : ''} | ${obtainText(w.obtain, Y, D)} | ${conf(w.confidence)} |`).join('\n'); page(lang, `gta-vi/weapons/${c.slug}.md`, { title: c.title, parent: Y.weapons, grand_parent: TITLE, nav_order: i + 1, has_toc: false }, `
+  cats.forEach((c, i) => {
+    newPage();
+    const cards = c.weapons.map(w => { const id = weaponId(w);
+      return `<div class="vcard vcard--weapon" id="${id}">${slotPicture('weapons', id, w.name)}<div class="vbody">${cardName(w.name, `details/${id}.html`)}${w.manufacturer ? subtitle(w.manufacturer) : ''}<p class="vdesc">${obtainText(w.obtain, Y, D)}</p><dl class="vfields vfields--wide">${row(X.l.confidence, conf(w.confidence))}</dl></div></div>`; });
+    page(lang, `gta-vi/weapons/${c.slug}.md`, { title: c.title, parent: Y.weapons, grand_parent: TITLE, nav_order: i + 1, description: `${c.title}. ${Y.weaponsCard}` }, `
 # ${c.title}
 
-| ${Y.weapon} | ${Y.obtain} | ${X.l.confidence} |
-|---|---|---|
-${rows}
+${vgrid(cards)}
 
 ## ${t.words.sources || 'Sources'}
 
 ${srcList(DATA.weaponSources)}
 
 ${consulted}${note()}
-`); });
+`);
+    c.weapons.forEach(w => {
+      newPage();
+      const id = weaponId(w);
+      const facts = [[L.labelGroup, `<a href="../${c.slug}.html#${id}">${esc(c.title)}</a>`], w.manufacturer && [Y.maker, esc(w.manufacturer)], [Y.obtain, obtainText(w.obtain, Y, D)], [X.l.confidence, conf(w.confidence)]].filter(Boolean);
+      page(lang, `gta-vi/weapons/details/${id}.md`, { title: w.name, parent: c.title, grand_parent: Y.weapons, nav_exclude: true, has_toc: false, description: `${w.name}, ${c.title}${w.manufacturer ? ` (${Y.maker}: ${w.manufacturer})` : ''}.` }, `
+# ${esc(w.name)}
+
+<div class="weapon-head">
+${slotPicture('weapons', id, w.name)}
+<dl class="vfields vfields--page">
+${facts.map(([k, v]) => row(k, v)).join('\n')}
+</dl>
+</div>
+
+## ${t.words.sources || 'Sources'}
+
+${srcList(DATA.weaponSources)}
+
+${consulted}${note()}
+`);
+    });
+  });
 };
 module.exports.buildViDev = function buildViDev(lang, s, TITLE) {
   const { t } = s;
@@ -135,4 +200,5 @@ module.exports.placesBlock = D => moreBlock(D, 'places', 'More places', 'Countie
   ['counties', 'Counties', MORE.places.counties], ['towns', 'Towns and areas', MORE.places.towns], ['districts', 'Vice City districts', MORE.places.districts.map(d => ({ ...d, unofficial: !d.official }))], ['buildings', 'Notable places', MORE.places.buildings]]);
 module.exports.playBlock = D => moreBlock(D, 'play', 'Activities and systems', 'Only facts confirmed by two sources or shown by Rockstar. Facts that rest on one source (most heists and strangers, the heat icons, the criminal profile) are left out for now.', [
   ['heists', 'Heists and robberies', MORE.play.heists], ['strangers', 'Strangers and freaks', MORE.play.strangers], ['side', 'Side activities', MORE.play.side], ['illegal', 'Illegal operations', MORE.play.illegal], ['systems', 'Game systems', MORE.play.systems]]);
+module.exports.ownArt = ownArt;
 module.exports.STORY_TITLES = lang => { const Y = ST[lang] || ST.en; return { missions: [Y.missions, Y.missionsCard], weapons: [Y.weapons, Y.weaponsCard], developers: [Y.dev, Y.devCard] }; };

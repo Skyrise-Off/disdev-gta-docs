@@ -3,8 +3,8 @@ title: "Transporte por aplicativo e táxis (jogador como passageiro)"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "O app RydeMe e as empresas de táxi oferecem viagens rápidas; cada protagonista pode chamar um táxi."
 permalink: "/pt-br/gta-vi/groups/ride-hailing-and-taxis.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

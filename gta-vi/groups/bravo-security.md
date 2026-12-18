@@ -3,7 +3,7 @@ title: "Bravo Security"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Guards bank branches and moves cash across the state in white and blue armoured vans. Livery: white and blue."
+description: "Guards bank branches and moves cash across the state in white and blue armoured vans."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

@@ -4,8 +4,9 @@ parent: "Gang, fazioni e mestieri"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/it/gta-vi/groups/jobs.html"
 description: "Attività, lavoretti e modi di guadagnare."
+permalink: "/it/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "it"
 generated: true
 ---

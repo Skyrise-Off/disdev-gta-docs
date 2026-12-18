@@ -3,8 +3,8 @@ title: "Pościg policji w Grassrivers"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/police-grassrivers.html"
 description: "Zrzut ekranu z Grassrivers pokazuje helikopter i dwa radiowozy ścigające pick-upa przez bagno z aligatorami, a w tle łódź powietrzną."
+permalink: "/pl/gta-vi/groups/police-grassrivers.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

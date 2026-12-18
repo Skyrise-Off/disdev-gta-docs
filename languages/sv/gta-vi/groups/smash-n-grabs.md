@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (pantbanker och juvelerare)"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "35 pantbanker och smyckesbutiker: krossa montern, tömma kassaskåpet i bakrummet och sälj varorna till hälare."
 permalink: "/sv/gta-vi/groups/smash-n-grabs.html"
-description: "35 pantbanker och smyckesbutiker: krossa montern, tömma kassaskåpet i bakrummet och sälj varorna till hälare. Allierade: Yasmani Cabrera. Syns i: pantbanker…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (lombardy i jubilerzy)"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "35 lombardów i sklepów jubilerskich: rozbij gablotę, opróżnij sejf na zapleczu, sprzedaj łup paserom."
 permalink: "/pl/gta-vi/groups/smash-n-grabs.html"
-description: "35 lombardów i sklepów jubilerskich: rozbij gablotę, opróżnij sejf na zapleczu, sprzedaj łup paserom. Sojusznicy: Yasmani Cabrera. Występuje w: lombardy po…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

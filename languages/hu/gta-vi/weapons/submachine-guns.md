@@ -3,9 +3,9 @@ title: "Géppisztolyok"
 parent: "Fegyverek"
 grand_parent: "GTA VI"
 nav_order: 3
-has_toc: false
+description: "Géppisztolyok. A 66 alapfegyver kategóriánként, gyártóval és beszerzési hellyel."
 permalink: "/hu/gta-vi/weapons/submachine-guns.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
+icon: "bolt"
 lang: "hu"
 generated: true
 ---
@@ -14,16 +14,16 @@ generated: true
 
 # Géppisztolyok
 
-| Fegyver | Hol szerezhető be | Megbízhatóság |
-|---|---|---|
-| **Wortham W-10**<br><small>Gyártó: Wortham</small> | Ammu-Nation | Egy forrás |
-| **Zhang Wu Type 9**<br><small>Gyártó: Zhang Wu</small> | Ammu-Nation | Egy forrás |
-| **BZI Vatra**<br><small>Gyártó: BZI</small> | Ammu-Nation | Egy forrás |
-| **Deever Tech DSG**<br><small>Gyártó: Deever Tech</small> | Ammu-Nation | Egy forrás |
-| **Schlamm DW-9**<br><small>Gyártó: Schlamm</small> | Ammu-Nation | Egy forrás |
-| **Vom Feuer VF5**<br><small>Gyártó: Vom Feuer</small> | Ammu-Nation | Egy forrás |
-| **Vom Feuer VF5C**<br><small>Gyártó: Vom Feuer</small> | Csak a bővített Ammu-Nation | Egy forrás |
-| **ADB PD-90**<br><small>Gyártó: ADB</small> | Csak a bővített Ammu-Nation | Egy forrás |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-10"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-10.html" title="Wortham W-10">Wortham W-10</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="zhang-wu-type-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/zhang-wu-type-9.html" title="Zhang Wu Type 9">Zhang Wu Type 9</a><span class="vsub vsub--none">Zhang Wu</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="bzi-vatra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/bzi-vatra.html" title="BZI Vatra">BZI Vatra</a><span class="vsub vsub--none">BZI</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-dsg"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-dsg.html" title="Deever Tech DSG">Deever Tech DSG</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="schlamm-dw-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/schlamm-dw-9.html" title="Schlamm DW-9">Schlamm DW-9</a><span class="vsub vsub--none">Schlamm</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5.html" title="Vom Feuer VF5">Vom Feuer VF5</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5c"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5c.html" title="Vom Feuer VF5C">Vom Feuer VF5C</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-pd-90"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-pd-90.html" title="ADB PD-90">ADB PD-90</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+</div>
 
 ## Források
 

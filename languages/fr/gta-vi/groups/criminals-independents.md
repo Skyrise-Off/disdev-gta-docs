@@ -3,8 +3,8 @@ title: "Criminels indépendants (fourre-tout)"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
-permalink: "/fr/gta-vi/groups/criminals-independents.html"
 description: "Étiquette utilisée par la liste des opérations de gangs du jeu pour 13 petites planques réparties dans l'État qui n'appartiennent à aucun gang nommé."
+permalink: "/fr/gta-vi/groups/criminals-independents.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

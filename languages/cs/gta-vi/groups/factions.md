@@ -4,8 +4,9 @@ parent: "Gangy, frakce a povolání"
 grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
-permalink: "/cs/gta-vi/groups/factions.html"
 description: "Policie, agentury, věznice a soukromá ostraha."
+permalink: "/cs/gta-vi/groups/factions.html"
+icon: "flag"
 lang: "cs"
 generated: true
 ---

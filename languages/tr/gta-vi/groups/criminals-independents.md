@@ -3,8 +3,8 @@ title: "Bağımsız suçlular (genel başlık)"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/criminals-independents.html"
 description: "Oyunun çete operasyonları listesinin, hiçbir adlandırılmış çeteye ait olmayan, eyalete yayılmış 13 küçük sığınak için kullandığı etiket."
+permalink: "/tr/gta-vi/groups/criminals-independents.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

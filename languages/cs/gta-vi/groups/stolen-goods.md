@@ -3,8 +3,8 @@ title: "Kradené zboží a překupnictví"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/stolen-goods.html"
 description: "Paradise Garage ve Watson Bay, součást edic pro předobjednávku, má skříňku na zbraně a bezpečné místo pro uložení kradeného zboží k prodeji překupníkovi."
+permalink: "/cs/gta-vi/groups/stolen-goods.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

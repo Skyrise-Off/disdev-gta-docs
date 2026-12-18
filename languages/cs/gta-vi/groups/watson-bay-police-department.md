@@ -3,8 +3,8 @@ title: "Watson Bay Police Department (WBPD)"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Poddimenzovaná policie Watson Bay (založená 1886) sdílející budovu s radnicí."
 permalink: "/cs/gta-vi/groups/watson-bay-police-department.html"
-description: "Poddimenzovaná policie Watson Bay (založená 1886) sdílející budovu s radnicí. Polepy: bílá s černou a modrou."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

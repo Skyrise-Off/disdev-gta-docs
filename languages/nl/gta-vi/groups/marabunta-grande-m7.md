@@ -3,8 +3,8 @@ title: "Marabunta Grande (M7)"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Salvadoraanse straatbende in Hamlet, geleid door Terro, bekend om geweld, afpersing en meth."
 permalink: "/nl/gta-vi/groups/marabunta-grande-m7.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

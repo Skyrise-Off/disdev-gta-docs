@@ -3,8 +3,8 @@ title: "Negocio musical"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Dre'Quan Priest y Boobie Ike dirigen la discográfica Only Raw Records."
 permalink: "/es/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest y Boobie Ike dirigen la discográfica Only Raw Records. El dúo de rap Real Dimez está fichado por ella, y Dre'Quan contrata artistas para el…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

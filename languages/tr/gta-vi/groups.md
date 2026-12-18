@@ -4,22 +4,25 @@ parent: "GTA VI"
 nav_order: 4
 has_children: true
 has_toc: false
+description: "GTA VI'nın çeteleri, hizmetleri ve meslekleri hakkında, her biri kaynağı ve bir güven düzeyiyle birlikte gerçekler."
 cards:
   - title: "Çeteler"
     url: "/tr/gta-vi/groups/gangs.html"
     image: "/assets/images/cards/vi-gangs.webp"
     badge: "21"
+    icon: "users"
   - title: "Gruplar"
     url: "/tr/gta-vi/groups/factions.html"
     image: "/assets/images/cards/vi-factions.webp"
     badge: "29"
+    icon: "flag"
   - title: "Meslekler"
     url: "/tr/gta-vi/groups/jobs.html"
     image: "/assets/images/cards/vi-jobs.webp"
     badge: "20"
+    icon: "tool"
 permalink: "/tr/gta-vi/groups.html"
 icon: "users"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 ---

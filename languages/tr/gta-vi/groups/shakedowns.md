@@ -3,8 +3,8 @@ title: "Haraç toplama"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Brian, yerel haraç işlerinde yardım ettiği sürece Jason'ın kira ödemeden yaşamasına izin verir."
 permalink: "/tr/gta-vi/groups/shakedowns.html"
-description: "Brian, yerel haraç işlerinde yardım ettiği sürece Jason'ın kira ödemeden yaşamasına izin verir. Rap ikilisi Real Dimez, yerel satıcılardan haraç topladığı…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

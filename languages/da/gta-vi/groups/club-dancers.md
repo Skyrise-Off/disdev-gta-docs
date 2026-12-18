@@ -3,8 +3,8 @@ title: "Stripklub og dansere"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Boobie Ike gjorde sine gadeindtægter til et forretningsimperium af ejendomme, en stripklub og et indspilningsstudie."
 permalink: "/da/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike gjorde sine gadeindtægter til et forretningsimperium af ejendomme, en stripklub og et indspilningsstudie. Skærmbilleder viser en klub i Vice City…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Vice Beach Police Department (VBPD)"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Policie Vice Beach se stanicí a parkovacím domem v Ocean Beach."
 permalink: "/cs/gta-vi/groups/vice-beach-police-department.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

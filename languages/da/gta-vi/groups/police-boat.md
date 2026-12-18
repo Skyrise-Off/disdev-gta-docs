@@ -3,8 +3,8 @@ title: "Politibåd og helikopter"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/police-boat.html"
 description: "Et skærmbillede set ovenfra af båden Shitzu Squalo viser en politibåd tæt på og en politihelikopter over den."
+permalink: "/da/gta-vi/groups/police-boat.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

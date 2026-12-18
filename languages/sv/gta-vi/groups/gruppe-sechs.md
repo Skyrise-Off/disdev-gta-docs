@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Företag för pansarbilar."
 permalink: "/sv/gta-vi/groups/gruppe-sechs.html"
-description: "Företag för pansarbilar. Wikin listar bara ett fordon för det här spelet, Stockade, som visas när det rånas i trailern. Inga platser, uniformer eller…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Jafuri la magazine de împrumuturi payday"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Șapte magazine de împrumuturi (MoneyShift): amenințai casierul, deschizi seiful din camera din spate, scapi de poliție."
 permalink: "/ro/gta-vi/groups/payday-loans.html"
-description: "Șapte magazine de împrumuturi (MoneyShift): amenințai casierul, deschizi seiful din camera din spate, scapi de poliție. Aliați: Yasmani Cabrera. Văzut în:…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Inseguimento della polizia a Grassrivers"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Uno screenshot di Grassrivers mostra un elicottero e due auto della polizia che inseguono un pick-up in una palude con alligatori, con un hovercraft sullo sfondo."
 permalink: "/it/gta-vi/groups/police-grassrivers.html"
-description: "Uno screenshot di Grassrivers mostra un elicottero e due auto della polizia che inseguono un pick-up in una palude con alligatori, con un hovercraft sullo…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

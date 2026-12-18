@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Hlídá pobočky bank a převáží hotovost po státě v bílomodrých obrněných dodávkách."
 permalink: "/cs/gta-vi/groups/bravo-security.html"
-description: "Hlídá pobočky bank a převáží hotovost po státě v bílomodrých obrněných dodávkách. Polepy: bílá a modrá."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

@@ -3,9 +3,9 @@ title: "Lanciatori"
 parent: "Armi"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
+description: "Lanciatori. Le 66 armi standard per categoria, con produttore e dove ottenerle."
 permalink: "/it/gta-vi/weapons/launchers.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
+icon: "rocket"
 lang: "it"
 generated: true
 ---
@@ -14,11 +14,11 @@ generated: true
 
 # Lanciatori
 
-| Arma | Dove ottenerla | Affidabilità |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Produttore: Hillinger</small> | Solo Ammu-Nation ampliato | Una sola fonte |
-| **Deever Tech GLR40**<br><small>Produttore: Deever Tech</small> | Solo Ammu-Nation ampliato <small>, o gratis nel garage di un motel a Tequesta</small> | Una sola fonte |
-| **Hauners H-AT**<br><small>Produttore: Hauners</small> | Solo Ammu-Nation ampliato <small>, o una copia non posseduta in un'armeria sotterranea vicino a un poligono di tiro a Balsero</small> | Una sola fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Solo Ammu-Nation ampliato</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Solo Ammu-Nation ampliato <small>, o gratis nel garage di un motel a Tequesta</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Solo Ammu-Nation ampliato <small>, o una copia non posseduta in un'armeria sotterranea vicino a un poligono di tiro a Balsero</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fonti
 

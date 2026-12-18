@@ -3,9 +3,9 @@ title: "Puști de lunetist"
 parent: "Arme"
 grand_parent: "GTA VI"
 nav_order: 8
-has_toc: false
+description: "Puști de lunetist. Cele 66 de arme standard pe categorii, cu producător și unde se obțin."
 permalink: "/ro/gta-vi/weapons/sniper-rifles.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
+icon: "focus-2"
 lang: "ro"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Puști de lunetist
 
-| Armă | Unde se obține | Încredere |
-|---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Producător: Fortune &amp; Son</small> | Ammu-Nation <small>(și magazine de vânătoare)</small> | O singură sursă |
-| **Shrewsbury SM-69**<br><small>Producător: Shrewsbury</small> | Doar Ammu-Nation extins <small>sau HUNT (după deblocare)</small> | O singură sursă |
-| **Shrewsbury SMS-01**<br><small>Producător: Shrewsbury</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(a noua misiune de vânătoare)</small> | O singură sursă |
-| **Fairview FF-SR**<br><small>Producător: Fairview</small> | Doar Ammu-Nation extins | O singură sursă |
-| **Fairview FF-50**<br><small>Producător: Fairview</small> | Doar Ammu-Nation extins | O singură sursă |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-laird-350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-laird-350.html" title="Fortune &amp; Son Laird 350">Fortune &amp; Son Laird 350</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(și magazine de vânătoare)</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sm-69"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sm-69.html" title="Shrewsbury SM-69">Shrewsbury SM-69</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Doar Ammu-Nation extins <small>sau HUNT (după deblocare)</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sms-01"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sms-01.html" title="Shrewsbury SMS-01">Shrewsbury SMS-01</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Recompensă dintr-o activitate sau un lanț de misiuni <small>(a noua misiune de vânătoare)</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-sr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-sr.html" title="Fairview FF-SR">Fairview FF-SR</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-50.html" title="Fairview FF-50">Fairview FF-50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+</div>
 
 ## Surse
 

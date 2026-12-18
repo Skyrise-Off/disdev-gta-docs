@@ -3,8 +3,8 @@ title: "Mercancía robada y receptación"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "El Paradise Garage de Watson Bay, un extra de las ediciones de reserva, tiene una taquilla de armas y un lugar seguro donde dejar mercancía robada para colocarla."
 permalink: "/es/gta-vi/groups/stolen-goods.html"
-description: "El Paradise Garage de Watson Bay, un extra de las ediciones de reserva, tiene una taquilla de armas y un lugar seguro donde dejar mercancía robada para…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

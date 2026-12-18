@@ -3,7 +3,7 @@ title: "Strip club and dancers"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Boobie Ike turned his street earnings into a business empire of real estate, a strip club and a recording studio. Screenshots show a Vice City club with…"
+description: "Boobie Ike turned his street earnings into a business empire of real estate, a strip club and a recording studio."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

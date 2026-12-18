@@ -3,7 +3,7 @@ title: "Dodos Rising"
 parent: "Gangs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Animal-rights activist group (a parody) south of Vice City International Airport with its own mission chain. Seen in: Sisters of the Sea, Bring Out the…"
+description: "Animal-rights activist group (a parody) south of Vice City International Airport with its own mission chain."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

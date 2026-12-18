@@ -3,8 +3,8 @@ title: "Take Out Kitty Litter"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Yan etkinlik: karavanlara, dairelere ve kilitli depolara gizlenmiş 20 uyuşturucu laboratuvarını yok et (çoğu zaman çamaşır minibüsleriyle işaretlidir), ardından Lummox County'deki ana laboratuvarda üreticiyle yüzleş."
 permalink: "/tr/gta-vi/groups/kitty-litter-lab-raids.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

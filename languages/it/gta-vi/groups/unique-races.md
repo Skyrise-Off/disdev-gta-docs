@@ -3,8 +3,8 @@ title: "Gare uniche"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "40 gare in sei sedi con quote d'iscrizione e di noleggio del veicolo; il primo posto paga più di entrambe."
 permalink: "/it/gta-vi/groups/unique-races.html"
-description: "40 gare in sei sedi con quote d'iscrizione e di noleggio del veicolo; il primo posto paga più di entrambe. Vincerne una apre la successiva. Visti in:…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

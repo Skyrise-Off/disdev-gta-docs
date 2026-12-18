@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Os guardas mantêm a paz dentro dos parques, mas não perseguem jogadores procurados e atacá-los não gera estrelas."
 permalink: "/pt-br/gta-vi/groups/national-park-rangers.html"
-description: "Os guardas mantêm a paz dentro dos parques, mas não perseguem jogadores procurados e atacá-los não gera estrelas. Bases no Moreau Pass State Park e em…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

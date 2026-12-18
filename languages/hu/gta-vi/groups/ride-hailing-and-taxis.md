@@ -3,8 +3,8 @@ title: "Telefonos fuvarmegosztás és taxik (a játékos utasként)"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A RydeMe alkalmazás és a taxitársaságok gyors utazást kínálnak; minden főszereplő hívhat taxit."
 permalink: "/hu/gta-vi/groups/ride-hailing-and-taxis.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

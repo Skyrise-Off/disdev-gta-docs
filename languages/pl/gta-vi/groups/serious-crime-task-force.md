@@ -3,8 +3,8 @@ title: "Serious Crime Task Force (STF)"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Wydział VCPD złożony ze skorumpowanych funkcjonariuszy znanych z brutalnych nalotów w biednych dzielnicach."
 permalink: "/pl/gta-vi/groups/serious-crime-task-force.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

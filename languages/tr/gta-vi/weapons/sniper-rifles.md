@@ -3,9 +3,9 @@ title: "Keskin nişancı tüfekleri"
 parent: "Silahlar"
 grand_parent: "GTA VI"
 nav_order: 8
-has_toc: false
+description: "Keskin nişancı tüfekleri. Kategoriye göre 66 standart silah, üretici ve nereden alınacağıyla."
 permalink: "/tr/gta-vi/weapons/sniper-rifles.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
+icon: "focus-2"
 lang: "tr"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Keskin nişancı tüfekleri
 
-| Silah | Nereden alınır | Güvenilirlik |
-|---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Üretici: Fortune &amp; Son</small> | Ammu-Nation <small>(aynı zamanda av mağazaları)</small> | Tek kaynak |
-| **Shrewsbury SM-69**<br><small>Üretici: Shrewsbury</small> | Yalnızca genişletilmiş Ammu-Nation <small>veya HUNT (kilit açıldıktan sonra)</small> | Tek kaynak |
-| **Shrewsbury SMS-01**<br><small>Üretici: Shrewsbury</small> | Bir etkinlik veya görev zincirinin ödülü <small>(dokuzuncu av görevi)</small> | Tek kaynak |
-| **Fairview FF-SR**<br><small>Üretici: Fairview</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Fairview FF-50**<br><small>Üretici: Fairview</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-laird-350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-laird-350.html" title="Fortune &amp; Son Laird 350">Fortune &amp; Son Laird 350</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(aynı zamanda av mağazaları)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sm-69"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sm-69.html" title="Shrewsbury SM-69">Shrewsbury SM-69</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation <small>veya HUNT (kilit açıldıktan sonra)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sms-01"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sms-01.html" title="Shrewsbury SMS-01">Shrewsbury SMS-01</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Bir etkinlik veya görev zincirinin ödülü <small>(dokuzuncu av görevi)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-sr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-sr.html" title="Fairview FF-SR">Fairview FF-SR</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-50.html" title="Fairview FF-50">Fairview FF-50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+</div>
 
 ## Kaynaklar
 

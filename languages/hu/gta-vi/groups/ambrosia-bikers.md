@@ -3,8 +3,8 @@ title: "Ambrosia motoros bandája"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A Rockstar szerint Ambrosiában, Leonida szívében egy cukorfinomító adja a munkát, a helyi motoros banda pedig szinte minden mást."
 permalink: "/hu/gta-vi/groups/ambrosia-bikers.html"
-description: "A Rockstar szerint Ambrosiában, Leonida szívében egy cukorfinomító adja a munkát, a helyi motoros banda pedig szinte minden mást. Egy képernyőkép egy…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

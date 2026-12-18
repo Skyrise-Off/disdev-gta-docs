@@ -3,8 +3,8 @@ title: "Ambrosia Police Department (APD)"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Polícia de Ambrosia descrita como corrupta: ignora os crimes do Final Chapter MC."
 permalink: "/pt-br/gta-vi/groups/ambrosia-police-department.html"
-description: "Polícia de Ambrosia descrita como corrupta: ignora os crimes do Final Chapter MC. Aparece atrás de Jason em um posto de gasolina em uma arte oficial.…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

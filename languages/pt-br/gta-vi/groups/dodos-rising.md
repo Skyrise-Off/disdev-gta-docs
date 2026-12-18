@@ -3,8 +3,8 @@ title: "Dodos Rising"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Grupo de ativistas pelos direitos dos animais (uma paródia) ao sul do Vice City International Airport, com sua própria sequência de missões."
 permalink: "/pt-br/gta-vi/groups/dodos-rising.html"
-description: "Grupo de ativistas pelos direitos dos animais (uma paródia) ao sul do Vice City International Airport, com sua própria sequência de missões. Visto em:…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

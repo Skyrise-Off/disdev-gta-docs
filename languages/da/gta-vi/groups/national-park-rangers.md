@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Rangers opretholder freden i parkerne, men jagter ikke eftersøgte spillere, og at angribe dem giver ingen stjerner."
 permalink: "/da/gta-vi/groups/national-park-rangers.html"
-description: "Rangers opretholder freden i parkerne, men jagter ikke eftersøgte spillere, og at angribe dem giver ingen stjerner. Stationer ved Moreau Pass State Park og…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

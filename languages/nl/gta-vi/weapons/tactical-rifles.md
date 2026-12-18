@@ -3,9 +3,9 @@ title: "Tactische geweren"
 parent: "Wapens"
 grand_parent: "GTA VI"
 nav_order: 6
-has_toc: false
+description: "Tactische geweren. De 66 standaardwapens per categorie, met fabrikant en waar je ze krijgt."
 permalink: "/nl/gta-vi/weapons/tactical-rifles.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
+icon: "target"
 lang: "nl"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Tactische geweren
 
-| Wapen | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Fabrikant: Hawk &amp; Little</small> | Ammu-Nation <small>(korting in Gear Up)</small> | Eén bron |
-| **Wortham W-14**<br><small>Fabrikant: Wortham</small> | Ammu-Nation | Eén bron |
-| **Hillinger M306**<br><small>Fabrikant: Hillinger</small> | Alleen uitgebreide Ammu-Nation <small>of HUNT (na het ontgrendelen)</small> | Eén bron |
-| **Hillinger M306 TMR**<br><small>Fabrikant: Hillinger</small> | Beloning van een activiteit of questreeks <small>(gouden medailles op de schietbaan)</small> | Eén bron |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hawk-and-little-mediator"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-mediator.html" title="Hawk &amp; Little Mediator">Hawk &amp; Little Mediator</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation <small>(korting in Gear Up)</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wortham-w-14"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-14.html" title="Wortham W-14">Wortham W-14</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306.html" title="Hillinger M306">Hillinger M306</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Alleen uitgebreide Ammu-Nation <small>of HUNT (na het ontgrendelen)</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306-tmr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306-tmr.html" title="Hillinger M306 TMR">Hillinger M306 TMR</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Beloning van een activiteit of questreeks <small>(gouden medailles op de schietbaan)</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+</div>
 
 ## Bronnen
 

@@ -3,9 +3,9 @@ title: "Yakın dövüş silahları"
 parent: "Silahlar"
 grand_parent: "GTA VI"
 nav_order: 11
-has_toc: false
+description: "Yakın dövüş silahları. Kategoriye göre 66 standart silah, üretici ve nereden alınacağıyla."
 permalink: "/tr/gta-vi/weapons/melee.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
+icon: "sword"
 lang: "tr"
 generated: true
 ---
@@ -14,17 +14,17 @@ generated: true
 
 # Yakın dövüş silahları
 
-| Silah | Nereden alınır | Güvenilirlik |
-|---|---|---|
-| **Baseball Bat** | Dünyada bulunur <small>(sahil terası, Key Lento)</small> | Tek kaynak |
-| **Brass Knuckles** | Ammu-Nation | Tek kaynak |
-| **Hammer** | Dünyada bulunur <small>(alet depolama alanları)</small> | Tek kaynak |
-| **Golf Club** | Dünyada bulunur <small>(bir sundurmanın altında, Key Lento)</small> | Tek kaynak |
-| **Knife** | Ammu-Nation <small>(türler değişir) veya keşif</small> | Tek kaynak |
-| **Heavy-Duty Blade** | Kaynak belirtmiyor | Tek kaynak |
-| **Wrench** | Dünyada bulunur <small>(Key Lento)</small> | Tek kaynak |
-| **Pool Cue** | Kaynak belirtmiyor | Tek kaynak |
-| **Switchblade** | Ammu-Nation | Tek kaynak |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="baseball-bat"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/baseball-bat.html" title="Baseball Bat">Baseball Bat</a><p class="vdesc">Dünyada bulunur <small>(sahil terası, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="brass-knuckles"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/brass-knuckles.html" title="Brass Knuckles">Brass Knuckles</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hammer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hammer.html" title="Hammer">Hammer</a><p class="vdesc">Dünyada bulunur <small>(alet depolama alanları)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="golf-club"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/golf-club.html" title="Golf Club">Golf Club</a><p class="vdesc">Dünyada bulunur <small>(bir sundurmanın altında, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="knife"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/knife.html" title="Knife">Knife</a><p class="vdesc">Ammu-Nation <small>(türler değişir) veya keşif</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="heavy-duty-blade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/heavy-duty-blade.html" title="Heavy-Duty Blade">Heavy-Duty Blade</a><p class="vdesc">Kaynak belirtmiyor</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wrench"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wrench.html" title="Wrench">Wrench</a><p class="vdesc">Dünyada bulunur <small>(Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="pool-cue"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/pool-cue.html" title="Pool Cue">Pool Cue</a><p class="vdesc">Kaynak belirtmiyor</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="switchblade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/switchblade.html" title="Switchblade">Switchblade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+</div>
 
 ## Kaynaklar
 

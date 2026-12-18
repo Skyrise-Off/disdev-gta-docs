@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Vigila sucursales bancarias y traslada efectivo por el estado en furgones blindados blancos y azules."
 permalink: "/es/gta-vi/groups/bravo-security.html"
-description: "Vigila sucursales bancarias y traslada efectivo por el estado en furgones blindados blancos y azules. Librea: blanca y azul."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

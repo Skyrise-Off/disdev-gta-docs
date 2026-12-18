@@ -3,8 +3,8 @@ title: "Stick-ups (Überfälle auf Läden)"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "91 Kioske, Spirituosengeschäfte und Fast-Food-Läden."
 permalink: "/de/gta-vi/groups/stick-ups.html"
-description: "91 Kioske, Spirituosengeschäfte und Fast-Food-Läden. Auf den Verkäufer zielen oder ihn ausknocken; die Polizei wird gerufen; Läden mit hoher Sicherheit…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

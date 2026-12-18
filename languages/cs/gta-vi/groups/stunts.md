@@ -3,8 +3,8 @@ title: "Kaskadérské kousky"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "397 kousků ve čtyřech druzích: 130 kaskadérských skoků, 202 průletů pod mosty, 40 průletů „knife“ (jen ve Vice-Dale County) a 25 base jumpů."
 permalink: "/cs/gta-vi/groups/stunts.html"
-description: "397 kousků ve čtyřech druzích: 130 kaskadérských skoků, 202 průletů pod mosty, 40 průletů „knife“ (jen ve Vice-Dale County) a 25 base jumpů. Vyskytuje se v:…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

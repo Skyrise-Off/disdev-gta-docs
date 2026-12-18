@@ -3,9 +3,9 @@ title: "Pistoale mitralieră"
 parent: "Arme"
 grand_parent: "GTA VI"
 nav_order: 3
-has_toc: false
+description: "Pistoale mitralieră. Cele 66 de arme standard pe categorii, cu producător și unde se obțin."
 permalink: "/ro/gta-vi/weapons/submachine-guns.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
+icon: "bolt"
 lang: "ro"
 generated: true
 ---
@@ -14,16 +14,16 @@ generated: true
 
 # Pistoale mitralieră
 
-| Armă | Unde se obține | Încredere |
-|---|---|---|
-| **Wortham W-10**<br><small>Producător: Wortham</small> | Ammu-Nation | O singură sursă |
-| **Zhang Wu Type 9**<br><small>Producător: Zhang Wu</small> | Ammu-Nation | O singură sursă |
-| **BZI Vatra**<br><small>Producător: BZI</small> | Ammu-Nation | O singură sursă |
-| **Deever Tech DSG**<br><small>Producător: Deever Tech</small> | Ammu-Nation | O singură sursă |
-| **Schlamm DW-9**<br><small>Producător: Schlamm</small> | Ammu-Nation | O singură sursă |
-| **Vom Feuer VF5**<br><small>Producător: Vom Feuer</small> | Ammu-Nation | O singură sursă |
-| **Vom Feuer VF5C**<br><small>Producător: Vom Feuer</small> | Doar Ammu-Nation extins | O singură sursă |
-| **ADB PD-90**<br><small>Producător: ADB</small> | Doar Ammu-Nation extins | O singură sursă |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-10"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-10.html" title="Wortham W-10">Wortham W-10</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="zhang-wu-type-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/zhang-wu-type-9.html" title="Zhang Wu Type 9">Zhang Wu Type 9</a><span class="vsub vsub--none">Zhang Wu</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="bzi-vatra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/bzi-vatra.html" title="BZI Vatra">BZI Vatra</a><span class="vsub vsub--none">BZI</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-dsg"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-dsg.html" title="Deever Tech DSG">Deever Tech DSG</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="schlamm-dw-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/schlamm-dw-9.html" title="Schlamm DW-9">Schlamm DW-9</a><span class="vsub vsub--none">Schlamm</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5.html" title="Vom Feuer VF5">Vom Feuer VF5</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5c"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5c.html" title="Vom Feuer VF5C">Vom Feuer VF5C</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-pd-90"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-pd-90.html" title="ADB PD-90">ADB PD-90</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+</div>
 
 ## Surse
 

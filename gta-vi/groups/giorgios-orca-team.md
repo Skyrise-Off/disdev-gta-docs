@@ -3,7 +3,7 @@ title: "Giorgio Gallo's ORCA team"
 parent: "Gangs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Former Navy ORCA operators hired by Giorgio Gallo for a coastal drug operation."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

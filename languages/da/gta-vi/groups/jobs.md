@@ -4,8 +4,9 @@ parent: "Bander, fraktioner og erhverv"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/da/gta-vi/groups/jobs.html"
 description: "Aktiviteter, småjobs og måder at tjene penge på."
+permalink: "/da/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "da"
 generated: true
 ---

@@ -3,9 +3,9 @@ title: "Puști pentru vânat mic"
 parent: "Arme"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Puști pentru vânat mic. Cele 66 de arme standard pe categorii, cu producător și unde se obțin."
 permalink: "/ro/gta-vi/weapons/small-game-rifles.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
+icon: "focus-2"
 lang: "ro"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Puști pentru vânat mic
 
-| Armă | Unde se obține | Încredere |
-|---|---|---|
-| **Wortham W-22**<br><small>Producător: Wortham</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(seria de misiuni de vânătoare cu Jason) sau HUNT</small> | O singură sursă |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Recompensă dintr-o activitate sau un lanț de misiuni <small>(seria de misiuni de vânătoare cu Jason) sau HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+</div>
 
 ## Surse
 

@@ -3,6 +3,7 @@ title: "Pro vývojáře"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/cs/gta-vi/developers.html"
+icon: "code"
 description: "Jak si GTA VI stojí z pohledu tvůrců skriptů a serverů k 17. prosinci 2026. Stručně: hra vyšla jen na konzolích a pro PC ani FiveM nebylo nic oznámeno.…"
 lang: "cs"
 generated: true

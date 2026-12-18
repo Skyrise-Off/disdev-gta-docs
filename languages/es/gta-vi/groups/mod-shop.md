@@ -3,8 +3,8 @@ title: "Mecánico en Rideout Customs"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "El taller Rideout Customs Mod Shop es un extra de las ediciones de reserva."
 permalink: "/es/gta-vi/groups/mod-shop.html"
-description: "El taller Rideout Customs Mod Shop es un extra de las ediciones de reserva. Una captura muestra a un mecánico trabajando bajo un coche dentro de él mientras…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

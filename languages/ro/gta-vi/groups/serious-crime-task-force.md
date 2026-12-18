@@ -3,8 +3,8 @@ title: "Serious Crime Task Force (STF)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Divizie a VCPD formată din ofițeri corupți, cunoscută pentru raiduri brutale în cartierele sărace."
 permalink: "/ro/gta-vi/groups/serious-crime-task-force.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

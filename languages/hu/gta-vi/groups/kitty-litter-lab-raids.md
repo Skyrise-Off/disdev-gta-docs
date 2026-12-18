@@ -3,8 +3,8 @@ title: "Take Out Kitty Litter"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Mellékes tevékenység: semmisíts meg 20 pótkocsikban, lakásokban és garázsokban elrejtett drogkonyhát (gyakran mosodás furgonok jelzik őket), majd szállj szembe a gyártóval a Lummox County-beli fő laborban."
 permalink: "/hu/gta-vi/groups/kitty-litter-lab-raids.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

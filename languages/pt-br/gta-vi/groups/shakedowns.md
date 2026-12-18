@@ -3,8 +3,8 @@ title: "Extorsões"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Brian deixa Jason morar de graça desde que ele ajude em extorsões locais."
 permalink: "/pt-br/gta-vi/groups/shakedowns.html"
-description: "Brian deixa Jason morar de graça desde que ele ajude em extorsões locais. A dupla de rap Real Dimez transformou o tempo em que extorquia traficantes locais…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

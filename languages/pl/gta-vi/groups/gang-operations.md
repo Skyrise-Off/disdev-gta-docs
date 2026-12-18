@@ -3,8 +3,8 @@ title: "Operacje przeciw gangom (napady na kryjówki)"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Napadaj na 39 kryjówek gangów po gotówkę, narkotyki i przedmioty kolekcjonerskie."
 permalink: "/pl/gta-vi/groups/gang-operations.html"
-description: "Napadaj na 39 kryjówek gangów po gotówkę, narkotyki i przedmioty kolekcjonerskie. Kryjówka się zalicza, gdy zabierzesz sejf, kluczowe przedmioty…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

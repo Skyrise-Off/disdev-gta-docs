@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Secta religiosa que solo se menciona por unos pins esmaltados en el envase de una marca de avena."
 permalink: "/es/gta-vi/groups/chelonia.html"
-description: "Secta religiosa que solo se menciona por unos pins esmaltados en el envase de una marca de avena. Sin lugar, miembros ni misiones."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

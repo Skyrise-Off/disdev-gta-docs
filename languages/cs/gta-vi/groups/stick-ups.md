@@ -3,8 +3,8 @@ title: "Stick-ups (přepadení obchodů)"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "91 večerek, obchodů s alkoholem a rychlých občerstvení."
 permalink: "/cs/gta-vi/groups/stick-ups.html"
-description: "91 večerek, obchodů s alkoholem a rychlých občerstvení. Zamiř na prodavače nebo ho omrač; je přivolána policie; obchody s vysokou ochranou mají ozbrojené…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

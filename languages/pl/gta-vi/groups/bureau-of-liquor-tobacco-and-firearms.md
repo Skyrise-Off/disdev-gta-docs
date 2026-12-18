@@ -3,8 +3,8 @@ title: "Bureau of Liquor, Tobacco, and Firearms (BLTF / LTF)"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Agencja federalna do spraw broni palnej, materiałów wybuchowych oraz przemytu alkoholu i tytoniu, powiązana z IAA."
 permalink: "/pl/gta-vi/groups/bureau-of-liquor-tobacco-and-firearms.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

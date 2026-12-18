@@ -3,8 +3,8 @@ title: "Acrobacias"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "397 acrobacias de quatro tipos: 130 saltos acrobáticos, 202 voos sob pontes, 40 voos de faca (só em Vice-Dale County) e 25 saltos de base jump."
 permalink: "/pt-br/gta-vi/groups/stunts.html"
-description: "397 acrobacias de quatro tipos: 130 saltos acrobáticos, 202 voos sob pontes, 40 voos de faca (só em Vice-Dale County) e 25 saltos de base jump. Visto em:…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

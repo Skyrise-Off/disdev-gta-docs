@@ -3,8 +3,8 @@ title: "Areszt i Leonida Penitentiary"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Według oficjalnej biografii Lucia trafiła do Leonida Penitentiary."
 permalink: "/pl/gta-vi/groups/jail.html"
-description: "Według oficjalnej biografii Lucia trafiła do Leonida Penitentiary. Zrzut ekranu pokazuje dwie kobiety w pomarańczowych kombinezonach i kajdankach w…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

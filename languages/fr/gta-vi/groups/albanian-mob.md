@@ -3,8 +3,8 @@ title: "Albanian Mob"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Syndicat du crime balkanique (albanais, serbe, grec, turc) qui expédie la cocaïne de Leonida vers l'Europe."
 permalink: "/fr/gta-vi/groups/albanian-mob.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

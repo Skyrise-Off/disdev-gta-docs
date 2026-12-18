@@ -3,8 +3,8 @@ title: "Skattedykning (Island Dreams)"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Kenton Rees sender spilleren til dykkersteder efter fund, som han afsætter; også bådcharter og en mission med polterabend."
 permalink: "/da/gta-vi/groups/treasure-diving.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

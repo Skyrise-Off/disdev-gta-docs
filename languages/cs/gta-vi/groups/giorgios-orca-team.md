@@ -3,8 +3,8 @@ title: "Tým ORCA Giorgia Galla"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Bývalí operátoři ORCA z námořnictva najatí Giorgiem Gallem pro pobřežní drogovou operaci."
 permalink: "/cs/gta-vi/groups/giorgios-orca-team.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

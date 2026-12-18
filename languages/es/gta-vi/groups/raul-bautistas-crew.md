@@ -3,8 +3,8 @@ title: "Equipo de atracos de Raul Bautista"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Equipo de atracos a bancos dirigido desde la zona de Stockyard: un hacker, un especialista en comunicaciones y disfraces, un contacto piloto y un experto en seguridad reclutado."
 permalink: "/es/gta-vi/groups/raul-bautistas-crew.html"
-description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Náboženská sekta zmíněná jen přes smaltované odznaky v obalech ovesné značky."
 permalink: "/cs/gta-vi/groups/chelonia.html"
-description: "Náboženská sekta zmíněná jen přes smaltované odznaky v obalech ovesné značky. Žádné místo, členové ani mise."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

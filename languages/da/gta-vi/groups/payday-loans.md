@@ -3,8 +3,8 @@ title: "Røverier af kviklånsbutikker"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Syv lånebutikker (MoneyShift): true kassedamen, åbn pengeskabet i baglokalet, ryst politiet af."
 permalink: "/da/gta-vi/groups/payday-loans.html"
-description: "Syv lånebutikker (MoneyShift): true kassedamen, åbn pengeskabet i baglokalet, ryst politiet af. Allierede: Yasmani Cabrera. Set i: låses op af Credit Check."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

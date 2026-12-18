@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 5
 has_toc: false
 permalink: "/hu/gta-vi/missions/chapter-5.html"
+icon: "flag"
 description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
@@ -16,19 +17,15 @@ generated: true
 
 Vice City.
 
-<section class="dd-mission"><p><strong>1. Bird in the Hand</strong></p><dl class="dd-facts"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Hely</dt><dd><span class="vval">Penthouse, parti őrség főhadiszállása, Mile Zero</span></dd></div><div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div></dl><details class="dd-spoiler"><summary>Összefoglaló (spoiler)</summary>Lopj el egy helikoptert a következő művelethez.</details></section>
-
-<section class="dd-mission"><p><strong>2. Taking Liberties</strong></p><dl class="dd-facts"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Hely</dt><dd><span class="vval">Gallo szalonja</span></dd></div><div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div></dl><details class="dd-spoiler"><summary>Összefoglaló (spoiler)</summary>Előkészületek a következő tervhez.</details></section>
-
-<section class="dd-mission"><p><strong>3. VC Baby</strong></p><dl class="dd-facts"><div><dt>Szereplő</dt><dd><span class="vval">ismeretlen</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Mattia</span></dd></div><div><dt>Hely</dt><dd><span class="vval">Gallo penthouse-a</span></dd></div><div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div></dl><details class="dd-spoiler"><summary>Összefoglaló (spoiler)</summary>Segítségkérés barátoktól.</details></section>
-
-<section class="dd-mission"><p><strong>4. Doggie Bag</strong></p><dl class="dd-facts"><div><dt>Szereplő</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Vinny</span></dd></div><div><dt>Hely</dt><dd><span class="vval">Sétahajó, parti őrség</span></dd></div><div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div></dl><details class="dd-spoiler"><summary>Összefoglaló (spoiler)</summary>Lopj el egy drogkereső kutyát, és találd meg a csempészárut.</details></section>
-
-<section class="dd-mission"><p><strong>5. Operation Savage Glory</strong></p><dl class="dd-facts"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div><div><dt>Hely</dt><dd><span class="vval">Rivális szállítmány, parti őrség főhadiszállása</span></dd></div><div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div></dl><details class="dd-spoiler"><summary>Összefoglaló (spoiler)</summary>Szerezz vissza egy lefoglalt szállítmányt.</details></section>
-
-<section class="dd-mission"><p><strong>6. Protective Custody</strong></p><dl class="dd-facts"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Abe</span></dd></div><div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div></dl><details class="dd-spoiler"><summary>Összefoglaló (spoiler)</summary>A megbízások utolsó sorozata a befejezés előtt.</details></section>
-
-<section class="dd-mission"><p><strong>7. The End of the Road</strong></p><dl class="dd-facts"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div><div><dt>Hely</dt><dd><span class="vval">Gallo penthouse-a</span></dd></div><div><dt>Megbízhatóság</dt><dd><span class="vval">Több forrás megerősíti</span></dd></div></dl><details class="dd-spoiler"><summary>Összefoglaló (spoiler)</summary>Az utolsó történetküldetés; a befejezés a két főszereplő kapcsolatától függ (egyetlen forrásból származó állítás).</details></section>
+<div class="vgrid">
+<div class="vcard vcard--mission" id="c5-01-bird-in-the-hand"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-01-bird-in-the-hand.html" title="1. Bird in the Hand">1. Bird in the Hand</a><p class="vdesc">Penthouse, parti őrség főhadiszállása, Mile Zero</p><dl class="vfields vfields--wide"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Giorgio Gallo</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-02-taking-liberties"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-02-taking-liberties.html" title="2. Taking Liberties">2. Taking Liberties</a><p class="vdesc">Gallo szalonja</p><dl class="vfields vfields--wide"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Giorgio Gallo</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-03-vc-baby"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-03-vc-baby.html" title="3. VC Baby">3. VC Baby</a><p class="vdesc">Gallo penthouse-a</p><dl class="vfields vfields--wide"><div><dt>Szereplő</dt><dd><span class="vval">ismeretlen</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Mattia</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-04-doggie-bag"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-04-doggie-bag.html" title="4. Doggie Bag">4. Doggie Bag</a><p class="vdesc">Sétahajó, parti őrség</p><dl class="vfields vfields--wide"><div><dt>Szereplő</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Vinny</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-05-operation-savage-glory"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-05-operation-savage-glory.html" title="5. Operation Savage Glory">5. Operation Savage Glory</a><p class="vdesc">Rivális szállítmány, parti őrség főhadiszállása</p><dl class="vfields vfields--wide"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-06-protective-custody"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-06-protective-custody.html" title="6. Protective Custody">6. Protective Custody</a><dl class="vfields vfields--wide"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div><div><dt>Adja</dt><dd><span class="vval">Abe</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-07-the-end-of-the-road"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-07-the-end-of-the-road.html" title="7. The End of the Road">7. The End of the Road</a><p class="vdesc">Gallo penthouse-a</p><dl class="vfields vfields--wide"><div><dt>Szereplő</dt><dd><span class="vval">Jason és Lucia</span></dd></div></dl></div></div>
+</div>
 
 ## Források
 

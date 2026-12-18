@@ -3,8 +3,8 @@ title: "Kincsmerülés (Island Dreams)"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Kenton Rees merülőhelyekre küldi a játékost leletekért, amelyeket ő ad tovább; hajóbérléssel és legénybúcsú-küldetéssel is."
 permalink: "/hu/gta-vi/groups/treasure-diving.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

@@ -3,9 +3,9 @@ title: "Nærkampsvåben"
 parent: "Våben"
 grand_parent: "GTA VI"
 nav_order: 11
-has_toc: false
+description: "Nærkampsvåben. De 66 standardvåben pr. kategori, med producent og hvor man får dem."
 permalink: "/da/gta-vi/weapons/melee.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
+icon: "sword"
 lang: "da"
 generated: true
 ---
@@ -14,17 +14,17 @@ generated: true
 
 # Nærkampsvåben
 
-| Våben | Hvor man får det | Pålidelighed |
-|---|---|---|
-| **Baseball Bat** | Findes i verdenen <small>(terrasse ved stranden, Key Lento)</small> | Én kilde |
-| **Brass Knuckles** | Ammu-Nation | Én kilde |
-| **Hammer** | Findes i verdenen <small>(værktøjsopbevaring)</small> | Én kilde |
-| **Golf Club** | Findes i verdenen <small>(under en veranda, Key Lento)</small> | Én kilde |
-| **Knife** | Ammu-Nation <small>(typerne varierer) eller udforskning</small> | Én kilde |
-| **Heavy-Duty Blade** | Angives ikke af kilden | Én kilde |
-| **Wrench** | Findes i verdenen <small>(Key Lento)</small> | Én kilde |
-| **Pool Cue** | Angives ikke af kilden | Én kilde |
-| **Switchblade** | Ammu-Nation | Én kilde |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="baseball-bat"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/baseball-bat.html" title="Baseball Bat">Baseball Bat</a><p class="vdesc">Findes i verdenen <small>(terrasse ved stranden, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="brass-knuckles"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/brass-knuckles.html" title="Brass Knuckles">Brass Knuckles</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hammer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hammer.html" title="Hammer">Hammer</a><p class="vdesc">Findes i verdenen <small>(værktøjsopbevaring)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="golf-club"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/golf-club.html" title="Golf Club">Golf Club</a><p class="vdesc">Findes i verdenen <small>(under en veranda, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="knife"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/knife.html" title="Knife">Knife</a><p class="vdesc">Ammu-Nation <small>(typerne varierer) eller udforskning</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="heavy-duty-blade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/heavy-duty-blade.html" title="Heavy-Duty Blade">Heavy-Duty Blade</a><p class="vdesc">Angives ikke af kilden</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wrench"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wrench.html" title="Wrench">Wrench</a><p class="vdesc">Findes i verdenen <small>(Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="pool-cue"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/pool-cue.html" title="Pool Cue">Pool Cue</a><p class="vdesc">Angives ikke af kilden</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="switchblade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/switchblade.html" title="Switchblade">Switchblade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+</div>
 
 ## Kilder
 

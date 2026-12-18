@@ -3,8 +3,8 @@ title: "Potápění za pokladem (Island Dreams)"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Kenton Rees posílá hráče na místa k potápění pro nálezy, které prodává překupníkům; také charterové plavby a mise na rozlučku se svobodou."
 permalink: "/cs/gta-vi/groups/treasure-diving.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

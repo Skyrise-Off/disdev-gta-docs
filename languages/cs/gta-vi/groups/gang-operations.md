@@ -3,8 +3,8 @@ title: "Gangové operace (přepadání úkrytů)"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Přepadni 39 gangových úkrytů kvůli penězům, drogám a sběratelským předmětům."
 permalink: "/cs/gta-vi/groups/gang-operations.html"
-description: "Přepadni 39 gangových úkrytů kvůli penězům, drogám a sběratelským předmětům. Místo se počítá, jakmile je vzat sejf, klíčové sběratelské předměty a drogy;…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

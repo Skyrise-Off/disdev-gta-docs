@@ -3,8 +3,8 @@ title: "Jagt (Killtelligence Provisions)"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Efter missionen Veteran Hunted jager Jason og sælger slagtekroppe til Bret Vogels butik; betalingen afhænger af, hvor rent dyret blev dræbt."
 permalink: "/da/gta-vi/groups/hunting.html"
-description: "Efter missionen Veteran Hunted jager Jason og sælger slagtekroppe til Bret Vogels butik; betalingen afhænger af, hvor rent dyret blev dræbt. Set i: Veteran…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

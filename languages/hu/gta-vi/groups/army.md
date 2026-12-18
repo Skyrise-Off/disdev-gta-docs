@@ -3,8 +3,8 @@ title: "Hadsereg"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Jason a hadseregben szolgált, mielőtt visszatért a Keysre."
 permalink: "/hu/gta-vi/groups/army.html"
-description: "Jason a hadseregben szolgált, mielőtt visszatért a Keysre. Ez a múltjának része, és semmilyen hadseregegység nem látható."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

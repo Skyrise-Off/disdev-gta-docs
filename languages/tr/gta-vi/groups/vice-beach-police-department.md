@@ -3,8 +3,8 @@ title: "Vice Beach Police Department (VBPD)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Ocean Beach'te bir karakolu ve otoparkı olan Vice Beach polisi."
 permalink: "/tr/gta-vi/groups/vice-beach-police-department.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

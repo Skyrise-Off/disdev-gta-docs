@@ -4,8 +4,9 @@ parent: "Bendes, facties en beroepen"
 grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
-permalink: "/nl/gta-vi/groups/factions.html"
 description: "Politie, diensten, gevangenissen en particuliere beveiliging."
+permalink: "/nl/gta-vi/groups/factions.html"
+icon: "flag"
 lang: "nl"
 generated: true
 ---

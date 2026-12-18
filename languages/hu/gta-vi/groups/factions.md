@@ -4,8 +4,9 @@ parent: "Bandák, frakciók és foglalkozások"
 grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
-permalink: "/hu/gta-vi/groups/factions.html"
 description: "Rendőrség, hivatalok, börtönök és magánbiztonság."
+permalink: "/hu/gta-vi/groups/factions.html"
+icon: "flag"
 lang: "hu"
 generated: true
 ---

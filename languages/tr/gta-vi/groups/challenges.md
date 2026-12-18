@@ -3,8 +3,8 @@ title: "Meydan okumalar"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/challenges.html"
 description: "Sekiz kategoride 80 isteğe bağlı hedef: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+permalink: "/tr/gta-vi/groups/challenges.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

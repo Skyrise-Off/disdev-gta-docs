@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Banda joven de Southside, en Vice City, conocida por sus vídeos virales y su violencia temeraria."
 permalink: "/es/gta-vi/groups/ptt-youngin.html"
-description: "Banda joven de Southside, en Vice City, conocida por sus vídeos virales y su violencia temeraria. Su recinto se puede asaltar mediante el bonus de Illegal…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

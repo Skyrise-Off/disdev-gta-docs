@@ -3,9 +3,9 @@ title: "Kulomety"
 parent: "Zbraně"
 grand_parent: "GTA VI"
 nav_order: 9
-has_toc: false
+description: "Kulomety. 66 standardních zbraní podle kategorie, s výrobcem a místem získání."
 permalink: "/cs/gta-vi/weapons/machine-guns.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
+icon: "dots"
 lang: "cs"
 generated: true
 ---
@@ -14,10 +14,10 @@ generated: true
 
 # Kulomety
 
-| Zbraň | Kde ji získat | Spolehlivost |
-|---|---|---|
-| **ADB M350**<br><small>Výrobce: ADB</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Goodwin LMG 6**<br><small>Výrobce: Goodwin</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="adb-m350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-m350.html" title="ADB M350">ADB M350</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Jen rozšířená Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-lmg-6"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-lmg-6.html" title="Goodwin LMG 6">Goodwin LMG 6</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Jen rozšířená Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+</div>
 
 ## Zdroje
 

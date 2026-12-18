@@ -3,8 +3,8 @@ title: "Ambrosia Police Department (APD)"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Polizia di Ambrosia descritta come corrotta: ignora i crimini del Final Chapter MC."
 permalink: "/it/gta-vi/groups/ambrosia-police-department.html"
-description: "Polizia di Ambrosia descritta come corrotta: ignora i crimini del Final Chapter MC. Compare dietro a Jason in una stazione di servizio in un'immagine…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

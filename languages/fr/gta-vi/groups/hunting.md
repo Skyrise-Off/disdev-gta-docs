@@ -3,8 +3,8 @@ title: "Chasse (Killtelligence Provisions)"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Après la mission Veteran Hunted, Jason chasse et vend les carcasses à la boutique de Bret Vogel ; le paiement dépend de la propreté avec laquelle l'animal a été tué."
 permalink: "/fr/gta-vi/groups/hunting.html"
-description: "Après la mission Veteran Hunted, Jason chasse et vend les carcasses à la boutique de Bret Vogel ; le paiement dépend de la propreté avec laquelle l'animal a…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Strażnicy utrzymują porządek w parkach, ale nie ścigają poszukiwanych graczy, a atak na nich nie dodaje gwiazdek."
 permalink: "/pl/gta-vi/groups/national-park-rangers.html"
-description: "Strażnicy utrzymują porządek w parkach, ale nie ścigają poszukiwanych graczy, a atak na nich nie dodaje gwiazdek. Posterunki w Moreau Pass State Park i…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

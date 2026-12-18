@@ -3,8 +3,8 @@ title: "De particuliere beveiliging van Dante Fresh"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Grote bewakingsmacht die het landhuis van Dante Fresh op Starfish Island beschermt terwijl hij huisarrest heeft."
 permalink: "/nl/gta-vi/groups/pussy-palace-private-security.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

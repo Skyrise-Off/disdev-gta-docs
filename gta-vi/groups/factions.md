@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
 description: "Police, agencies, prisons and private security."
+icon: "flag"
 lang: "en"
 generated: true
 ---

@@ -3,8 +3,8 @@ title: "Cascades"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "397 cascades de quatre types : 130 sauts de cascade, 202 passages sous les ponts, 40 vols en lame de couteau (Vice-Dale County uniquement) et 25 sauts en base jump."
 permalink: "/fr/gta-vi/groups/stunts.html"
-description: "397 cascades de quatre types : 130 sauts de cascade, 202 passages sous les ponts, 40 vols en lame de couteau (Vice-Dale County uniquement) et 25 sauts en…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

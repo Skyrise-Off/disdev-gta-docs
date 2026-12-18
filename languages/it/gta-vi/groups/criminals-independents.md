@@ -3,8 +3,8 @@ title: "Criminali indipendenti (voce generica)"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
-permalink: "/it/gta-vi/groups/criminals-independents.html"
 description: "Etichetta usata dall'elenco delle operazioni contro le gang del gioco per 13 covi più piccoli sparsi per lo stato che non appartengono ad alcuna gang con nome."
+permalink: "/it/gta-vi/groups/criminals-independents.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

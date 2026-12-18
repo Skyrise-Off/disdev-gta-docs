@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Páncélautós cég."
 permalink: "/hu/gta-vi/groups/gruppe-sechs.html"
-description: "Páncélautós cég. A wiki ehhez a játékhoz csak egy járművet sorol fel, a Stockade-et, amelyet a trailerben kirabolva mutatnak. Helyszíneket, egyenruhákat…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Companie de mașini blindate."
 permalink: "/ro/gta-vi/groups/gruppe-sechs.html"
-description: "Companie de mașini blindate. Wiki-ul listează un singur vehicul pentru acest joc, Stockade, arătat jefuit în trailer. Nu sunt documentate locații, uniforme…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

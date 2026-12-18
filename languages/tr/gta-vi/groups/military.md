@@ -3,8 +3,8 @@ title: "Ordu (Mile Zero Air Station)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/military.html"
 description: "Mile Zero Air Station'da (Goose Key) görülen silahlı kuvvetler; personel Woodland MARPAT ve zeytin yeşili giysiler giyer."
+permalink: "/tr/gta-vi/groups/military.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Elicottero delle news"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
-permalink: "/it/gta-vi/groups/news-helicopter.html"
 description: "Uno screenshot mostra un elicottero delle news che sorvola una cresta boscosa del Mount Kalaga National Park."
+permalink: "/it/gta-vi/groups/news-helicopter.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

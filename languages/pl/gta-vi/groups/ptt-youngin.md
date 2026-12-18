@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Młoda ekipa z Southside w Vice City, znana z wiralowych filmów i bezmyślnej przemocy."
 permalink: "/pl/gta-vi/groups/ptt-youngin.html"
-description: "Młoda ekipa z Southside w Vice City, znana z wiralowych filmów i bezmyślnej przemocy. Jej kompleks można zdobyć przez bonus Illegal Goods Store."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

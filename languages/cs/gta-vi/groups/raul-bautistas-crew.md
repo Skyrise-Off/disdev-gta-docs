@@ -3,8 +3,8 @@ title: "Loupežná parta Raula Bautisty"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Parta na bankovní loupeže řízená z oblasti Stockyard: hacker, specialista na komunikaci a převleky, pilot jako kontakt a najatý expert na zabezpečení."
 permalink: "/cs/gta-vi/groups/raul-bautistas-crew.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

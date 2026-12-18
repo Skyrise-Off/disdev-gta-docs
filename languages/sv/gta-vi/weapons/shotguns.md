@@ -3,9 +3,9 @@ title: "Hagelgevär"
 parent: "Vapen"
 grand_parent: "GTA VI"
 nav_order: 4
-has_toc: false
+description: "Hagelgevär. De 66 standardvapnen per kategori, med tillverkare och var man får dem."
 permalink: "/sv/gta-vi/weapons/shotguns.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
+icon: "circle-dot"
 lang: "sv"
 generated: true
 ---
@@ -14,19 +14,19 @@ generated: true
 
 # Hagelgevär
 
-| Vapen | Var man får det | Tillförlitlighet |
-|---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Tillverkare: Fortune &amp; Son</small> | Ammu-Nation <small>(rabatt i Gear Up)</small> | En källa |
-| **Fortune &amp; Son Gorse 425**<br><small>Tillverkare: Fortune &amp; Son</small> | Ammu-Nation | En källa |
-| **Shrewsbury Drifter**<br><small>Tillverkare: Shrewsbury</small> | Ammu-Nation | En källa |
-| **Shrewsbury Hobo**<br><small>Tillverkare: Shrewsbury</small> | Ammu-Nation | En källa |
-| **Mason &amp; Keen Longshot**<br><small>Tillverkare: Mason &amp; Keen</small> | Ammu-Nation | En källa |
-| **Mason &amp; Keen Shortstraw**<br><small>Tillverkare: Mason &amp; Keen</small> | Ammu-Nation, efter upplåsning | En källa |
-| **Girardi AZ1200**<br><small>Tillverkare: Girardi</small> | Ammu-Nation, efter upplåsning | En källa |
-| **Girardi Verro**<br><small>Tillverkare: Girardi</small> | Ammu-Nation, efter upplåsning | En källa |
-| **Girardi Super400**<br><small>Tillverkare: Girardi</small> | Ammu-Nation | En källa |
-| **Kozlov KVGA-12**<br><small>Tillverkare: Kozlov</small> | Endast utökad Ammu-Nation | En källa |
-| **Goodwin Comshot 12**<br><small>Tillverkare: Goodwin</small> | Endast utökad Ammu-Nation | En källa |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-moreland-850"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-moreland-850.html" title="Fortune &amp; Son Moreland 850">Fortune &amp; Son Moreland 850</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(rabatt i Gear Up)</small></p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fortune-and-son-gorse-425"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-gorse-425.html" title="Fortune &amp; Son Gorse 425">Fortune &amp; Son Gorse 425</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-drifter"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-drifter.html" title="Shrewsbury Drifter">Shrewsbury Drifter</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-hobo"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-hobo.html" title="Shrewsbury Hobo">Shrewsbury Hobo</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="mason-and-keen-longshot"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/mason-and-keen-longshot.html" title="Mason &amp; Keen Longshot">Mason &amp; Keen Longshot</a><span class="vsub vsub--none">Mason &amp; Keen</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="mason-and-keen-shortstraw"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/mason-and-keen-shortstraw.html" title="Mason &amp; Keen Shortstraw">Mason &amp; Keen Shortstraw</a><span class="vsub vsub--none">Mason &amp; Keen</span><p class="vdesc">Ammu-Nation, efter upplåsning</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-az1200"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-az1200.html" title="Girardi AZ1200">Girardi AZ1200</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation, efter upplåsning</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-verro"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-verro.html" title="Girardi Verro">Girardi Verro</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation, efter upplåsning</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-super400"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-super400.html" title="Girardi Super400">Girardi Super400</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="kozlov-kvga-12"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-kvga-12.html" title="Kozlov KVGA-12">Kozlov KVGA-12</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Endast utökad Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-comshot-12"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-comshot-12.html" title="Goodwin Comshot 12">Goodwin Comshot 12</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Endast utökad Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+</div>
 
 ## Källor
 

@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
 description: "Activities, side hustles and ways of earning money."
+icon: "tool"
 lang: "en"
 generated: true
 ---

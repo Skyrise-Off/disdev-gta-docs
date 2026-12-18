@@ -3,8 +3,8 @@ title: "Müzik işi"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Dre'Quan Priest ve Boobie Ike, Only Raw Records plak şirketini yönetir."
 permalink: "/tr/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest ve Boobie Ike, Only Raw Records plak şirketini yönetir. Rap ikilisi Real Dimez onunla anlaşmalıdır ve Dre'Quan sanatçıları Boobie'nin…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

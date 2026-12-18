@@ -3,8 +3,8 @@ title: "Zespół ORCA Giorgia Gallo"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Dawni operatorzy ORCA z marynarki wynajęci przez Giorgia Gallo do przybrzeżnej operacji narkotykowej."
 permalink: "/pl/gta-vi/groups/giorgios-orca-team.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Stick-ups (assaltos a lojas)"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "91 lojas de conveniência, de bebidas e de fast food."
 permalink: "/pt-br/gta-vi/groups/stick-ups.html"
-description: "91 lojas de conveniência, de bebidas e de fast food. Aponte a arma para o atendente ou nocauteie-o; a polícia é chamada; lojas de alta segurança têm guardas…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

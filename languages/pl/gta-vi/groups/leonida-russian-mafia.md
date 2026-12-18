@@ -3,8 +3,8 @@ title: "Leonida Russian Mafia"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Szajka podróbek sprzedająca fałszywe zegarki wokół Vice Beach."
 permalink: "/pl/gta-vi/groups/leonida-russian-mafia.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

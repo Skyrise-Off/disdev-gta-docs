@@ -3,8 +3,8 @@ title: "Lummox County Sheriff's Office (LSO)"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Sceriffo della Lummox County con una SWAT Special Response Unit; senza una stazione propria, le auto sono parcheggiate alla stazione della Highway Patrol a Moreau."
 permalink: "/it/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Sceriffo della Lummox County con una SWAT Special Response Unit; senza una stazione propria, le auto sono parcheggiate alla stazione della Highway Patrol a…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

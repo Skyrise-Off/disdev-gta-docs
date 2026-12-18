@@ -3,8 +3,8 @@ title: "Helicóptero de notícias"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
-permalink: "/pt-br/gta-vi/groups/news-helicopter.html"
 description: "Uma captura de tela mostra um helicóptero de notícias sobrevoando uma serra arborizada do Mount Kalaga National Park."
+permalink: "/pt-br/gta-vi/groups/news-helicopter.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

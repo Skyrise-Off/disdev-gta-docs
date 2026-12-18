@@ -3,8 +3,8 @@ title: "Belville Police Department (BPD)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Belville rendőrsége, a Cellerica által biztosított autókkal."
 permalink: "/hu/gta-vi/groups/belville-police-department.html"
-description: "Belville rendőrsége, a Cellerica által biztosított autókkal. Jelmondatai: Manifesting Order & Peace és Protect Order Serve. Festés: zöld és fehér.…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

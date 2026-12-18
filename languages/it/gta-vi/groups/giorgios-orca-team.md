@@ -3,8 +3,8 @@ title: "La squadra ORCA di Giorgio Gallo"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Ex operatori ORCA della Marina ingaggiati da Giorgio Gallo per un'operazione di droga sulla costa."
 permalink: "/it/gta-vi/groups/giorgios-orca-team.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

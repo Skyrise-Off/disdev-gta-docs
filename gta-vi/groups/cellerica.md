@@ -3,7 +3,7 @@ title: "Cellerica"
 parent: "Gangs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Female-centred multi-level marketing group that looks like a wellness brand and sells Manifesticks vapes laced with crack."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

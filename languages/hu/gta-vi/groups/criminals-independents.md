@@ -3,8 +3,8 @@ title: "Független bűnözők (gyűjtőcsoport)"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
-permalink: "/hu/gta-vi/groups/criminals-independents.html"
 description: "A játék bandaműveleti listájának címkéje 13 kisebb, az államban szétszórt rejtekhelyre, amelyek egyetlen megnevezett bandához sem tartoznak."
+permalink: "/hu/gta-vi/groups/criminals-independents.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

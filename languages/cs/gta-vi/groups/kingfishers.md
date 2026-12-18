@@ -3,8 +3,8 @@ title: "Kingfishers"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Gang z bažin Grassrivers, který pašuje drogy a kontraband z pobřeží a provozuje černý trh s exotickými zvířaty."
 permalink: "/cs/gta-vi/groups/kingfishers.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

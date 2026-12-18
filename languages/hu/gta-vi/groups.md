@@ -4,22 +4,25 @@ parent: "GTA VI"
 nav_order: 4
 has_children: true
 has_toc: false
+description: "A GTA VI bandáinak, szolgálatainak és munkáinak tényei, mindegyik a forrásával és egy megbízhatósági szinttel."
 cards:
   - title: "Bandák"
     url: "/hu/gta-vi/groups/gangs.html"
     image: "/assets/images/cards/vi-gangs.webp"
     badge: "21"
+    icon: "users"
   - title: "Frakciók"
     url: "/hu/gta-vi/groups/factions.html"
     image: "/assets/images/cards/vi-factions.webp"
     badge: "29"
+    icon: "flag"
   - title: "Foglalkozások"
     url: "/hu/gta-vi/groups/jobs.html"
     image: "/assets/images/cards/vi-jobs.webp"
     badge: "20"
+    icon: "tool"
 permalink: "/hu/gta-vi/groups.html"
 icon: "users"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 ---

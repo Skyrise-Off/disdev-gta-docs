@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Wyjęty spod prawa klub motocyklowy z Ambrosii, założony w 1982, z publicznymi wydarzeniami charytatywnymi i prywatną produkcją mety, wymuszeniami i rekietem."
 permalink: "/pl/gta-vi/groups/final-chapter-mc.html"
-description: "Wyjęty spod prawa klub motocyklowy z Ambrosii, założony w 1982, z publicznymi wydarzeniami charytatywnymi i prywatną produkcją mety, wymuszeniami i…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

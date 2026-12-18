@@ -3,9 +3,9 @@ title: "Pistoale"
 parent: "Arme"
 grand_parent: "GTA VI"
 nav_order: 1
-has_toc: false
+description: "Pistoale. Cele 66 de arme standard pe categorii, cu producător și unde se obțin."
 permalink: "/ro/gta-vi/weapons/pistols.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
+icon: "crosshair"
 lang: "ro"
 generated: true
 ---
@@ -14,16 +14,16 @@ generated: true
 
 # Pistoale
 
-| Armă | Unde se obține | Încredere |
-|---|---|---|
-| **Scorpio Nipper .38**<br><small>Producător: Scorpio</small> | Ammu-Nation | O singură sursă |
-| **Girardi ES9**<br><small>Producător: Girardi</small> | Ammu-Nation | O singură sursă |
-| **Klose K17**<br><small>Producător: Klose</small> | Ammu-Nation | O singură sursă |
-| **Duke 1922**<br><small>Producător: Duke</small> | Ammu-Nation | O singură sursă |
-| **Girardi ES18**<br><small>Producător: Girardi</small> | Doar Ammu-Nation extins | O singură sursă |
-| **Klose K17 MCD**<br><small>Producător: Klose</small> | Doar Ammu-Nation extins | O singură sursă |
-| **Schlamm DRX**<br><small>Producător: Schlamm</small> | Ammu-Nation | O singură sursă |
-| **Fairview Kalinga .50**<br><small>Producător: Fairview</small> | Doar Ammu-Nation extins | O singură sursă |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="scorpio-nipper-38"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/scorpio-nipper-38.html" title="Scorpio Nipper .38">Scorpio Nipper .38</a><span class="vsub vsub--none">Scorpio</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-es9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-es9.html" title="Girardi ES9">Girardi ES9</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="klose-k17"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/klose-k17.html" title="Klose K17">Klose K17</a><span class="vsub vsub--none">Klose</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-1922"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-1922.html" title="Duke 1922">Duke 1922</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-es18"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-es18.html" title="Girardi ES18">Girardi ES18</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="klose-k17-mcd"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/klose-k17-mcd.html" title="Klose K17 MCD">Klose K17 MCD</a><span class="vsub vsub--none">Klose</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="schlamm-drx"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/schlamm-drx.html" title="Schlamm DRX">Schlamm DRX</a><span class="vsub vsub--none">Schlamm</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-kalinga-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-kalinga-50.html" title="Fairview Kalinga .50">Fairview Kalinga .50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+</div>
 
 ## Surse
 

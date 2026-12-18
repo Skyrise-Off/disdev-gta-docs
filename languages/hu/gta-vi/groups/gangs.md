@@ -4,8 +4,9 @@ parent: "Bandák, frakciók és foglalkozások"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Bandák, csapatok és bűnözői csoportok."
 permalink: "/hu/gta-vi/groups/gangs.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
+icon: "users"
 lang: "hu"
 generated: true
 ---

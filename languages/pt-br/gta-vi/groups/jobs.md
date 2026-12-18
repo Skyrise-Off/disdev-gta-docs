@@ -4,8 +4,9 @@ parent: "Gangues, facções e profissões"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/pt-br/gta-vi/groups/jobs.html"
 description: "Atividades, bicos e formas de ganhar dinheiro."
+permalink: "/pt-br/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "pt-br"
 generated: true
 ---

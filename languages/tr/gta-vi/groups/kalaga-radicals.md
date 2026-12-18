@@ -3,8 +3,8 @@ title: "Mount Kalaga'nın ormanlık bölgesi"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Eyaletin kuzey sınırındaki ulusal simge Mount Kalaga çevresindeki ormanlar, Rockstar'ın hükümetten uzakta yaşayan hillbilly mistikler ve paranoyak radikaller olarak adlandırdığı kişilere ev sahipliği yapar."
 permalink: "/tr/gta-vi/groups/kalaga-radicals.html"
-description: "Eyaletin kuzey sınırındaki ulusal simge Mount Kalaga çevresindeki ormanlar, Rockstar'ın hükümetten uzakta yaşayan hillbilly mistikler ve paranoyak…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

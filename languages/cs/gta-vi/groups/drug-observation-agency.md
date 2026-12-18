@@ -3,8 +3,8 @@ title: "Drug Observation Agency (DOA)"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/drug-observation-agency.html"
 description: "Federální protidrogová agentura známá jen přes varování turistů před falešnými agenty DOA a plakáty; zpravodajka chybně označuje agenty LTF jako DOA."
+permalink: "/cs/gta-vi/groups/drug-observation-agency.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

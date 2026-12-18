@@ -3,8 +3,8 @@ title: "Jefuitori de bănci"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
-permalink: "/ro/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautista este prezentat ca un jefuitor de bănci experimentat, mereu în căutare de talente dispuse să își asume riscuri mari."
+permalink: "/ro/gta-vi/groups/bank-robbers.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

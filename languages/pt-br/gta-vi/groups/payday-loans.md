@@ -3,8 +3,8 @@ title: "Assaltos a casas de empréstimo"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Sete lojas de empréstimo (MoneyShift): ameace o caixa, abra o cofre dos fundos, despiste a polícia."
 permalink: "/pt-br/gta-vi/groups/payday-loans.html"
-description: "Sete lojas de empréstimo (MoneyShift): ameace o caixa, abra o cofre dos fundos, despiste a polícia. Aliados: Yasmani Cabrera. Visto em: desbloqueado por…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

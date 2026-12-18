@@ -3,8 +3,8 @@ title: "Polisen i Vice City"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
-permalink: "/sv/gta-vi/groups/police-vice-city.html"
 description: "En skärmbild från Vice City visar en polis som sätter handbojor på två kvinnor bredvid en polisbil, medan en andra polis pekar mot marken."
+permalink: "/sv/gta-vi/groups/police-vice-city.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

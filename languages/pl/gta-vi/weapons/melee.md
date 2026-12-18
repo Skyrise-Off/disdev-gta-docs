@@ -3,9 +3,9 @@ title: "Broń biała"
 parent: "Broń"
 grand_parent: "GTA VI"
 nav_order: 11
-has_toc: false
+description: "Broń biała. 66 standardowych broni według kategorii, z producentem i miejscem zdobycia."
 permalink: "/pl/gta-vi/weapons/melee.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
+icon: "sword"
 lang: "pl"
 generated: true
 ---
@@ -14,17 +14,17 @@ generated: true
 
 # Broń biała
 
-| Broń | Gdzie zdobyć | Wiarygodność |
-|---|---|---|
-| **Baseball Bat** | Do znalezienia w świecie gry <small>(taras przy plaży, Key Lento)</small> | Jedno źródło |
-| **Brass Knuckles** | Ammu-Nation | Jedno źródło |
-| **Hammer** | Do znalezienia w świecie gry <small>(składziki z narzędziami)</small> | Jedno źródło |
-| **Golf Club** | Do znalezienia w świecie gry <small>(pod gankiem, Key Lento)</small> | Jedno źródło |
-| **Knife** | Ammu-Nation <small>(typy się różnią) lub eksploracja</small> | Jedno źródło |
-| **Heavy-Duty Blade** | Źródło tego nie podaje | Jedno źródło |
-| **Wrench** | Do znalezienia w świecie gry <small>(Key Lento)</small> | Jedno źródło |
-| **Pool Cue** | Źródło tego nie podaje | Jedno źródło |
-| **Switchblade** | Ammu-Nation | Jedno źródło |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="baseball-bat"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/baseball-bat.html" title="Baseball Bat">Baseball Bat</a><p class="vdesc">Do znalezienia w świecie gry <small>(taras przy plaży, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="brass-knuckles"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/brass-knuckles.html" title="Brass Knuckles">Brass Knuckles</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hammer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hammer.html" title="Hammer">Hammer</a><p class="vdesc">Do znalezienia w świecie gry <small>(składziki z narzędziami)</small></p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="golf-club"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/golf-club.html" title="Golf Club">Golf Club</a><p class="vdesc">Do znalezienia w świecie gry <small>(pod gankiem, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="knife"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/knife.html" title="Knife">Knife</a><p class="vdesc">Ammu-Nation <small>(typy się różnią) lub eksploracja</small></p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="heavy-duty-blade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/heavy-duty-blade.html" title="Heavy-Duty Blade">Heavy-Duty Blade</a><p class="vdesc">Źródło tego nie podaje</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wrench"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wrench.html" title="Wrench">Wrench</a><p class="vdesc">Do znalezienia w świecie gry <small>(Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="pool-cue"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/pool-cue.html" title="Pool Cue">Pool Cue</a><p class="vdesc">Źródło tego nie podaje</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="switchblade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/switchblade.html" title="Switchblade">Switchblade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+</div>
 
 ## Źródła
 

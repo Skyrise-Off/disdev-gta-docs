@@ -3,8 +3,8 @@ title: "Equipo de Kordell Grant"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Equipo de atracadores culturistas con base en Ajax Gym, en Vice Beach; antiguos socios de Raul Bautista."
 permalink: "/es/gta-vi/groups/kordell-grants-crew.html"
-description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

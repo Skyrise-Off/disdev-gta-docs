@@ -3,8 +3,8 @@ title: "Ekipa od skoków Raula Bautisty"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Ekipa od napadów na banki działająca z okolic Stockyard: haker, specjalista od łączności i przebrań, kontakt pilot oraz zwerbowany ekspert od zabezpieczeń."
 permalink: "/pl/gta-vi/groups/raul-bautistas-crew.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

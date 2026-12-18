@@ -3,8 +3,8 @@ title: "De smokkelcrew van Brian Heder"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Ouderwetse drugskoeriercrew van de Keys die werkt vanuit Brian's Boat Works & Marina en met hulp van Pilot Pete handel per vliegtuig en boot vervoert."
 permalink: "/nl/gta-vi/groups/brians-smuggling-crew.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

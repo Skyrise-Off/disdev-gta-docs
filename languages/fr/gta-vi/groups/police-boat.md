@@ -3,8 +3,8 @@ title: "Bateau et hélicoptère de police"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
-permalink: "/fr/gta-vi/groups/police-boat.html"
 description: "Une capture en vue de dessus du bateau Shitzu Squalo montre un bateau de police tout près et un hélicoptère de police au-dessus."
+permalink: "/fr/gta-vi/groups/police-boat.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Bandeoperationer (angreb på skjulesteder)"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Angrib 39 bandeskjulesteder for kontanter, narko og samleobjekter."
 permalink: "/da/gta-vi/groups/gang-operations.html"
-description: "Angrib 39 bandeskjulesteder for kontanter, narko og samleobjekter. Et sted tæller, når pengeskabet, de vigtige samleobjekter og narkoen er taget;…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

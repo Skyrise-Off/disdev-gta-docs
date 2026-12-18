@@ -3,8 +3,8 @@ title: "Börtön és Leonida Penitentiary"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Lucia hivatalos életrajza szerint a Leonida Penitentiaryben ült."
 permalink: "/hu/gta-vi/groups/jail.html"
-description: "Lucia hivatalos életrajza szerint a Leonida Penitentiaryben ült. Egy képernyőkép két narancssárga overallos, megbilincselt nőt mutat egy börtönben,…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

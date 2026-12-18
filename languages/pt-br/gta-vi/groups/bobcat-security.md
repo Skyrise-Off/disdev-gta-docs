@@ -3,8 +3,8 @@ title: "Bobcat Security"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
-permalink: "/pt-br/gta-vi/groups/bobcat-security.html"
 description: "Logotipo de uma marca de câmeras de segurança visto por todo o estado; nenhum veículo ou função documentados."
+permalink: "/pt-br/gta-vi/groups/bobcat-security.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

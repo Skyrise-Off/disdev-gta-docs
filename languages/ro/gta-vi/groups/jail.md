@@ -3,8 +3,8 @@ title: "Închisoarea și Leonida Penitentiary"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Lucia a fost închisă în Leonida Penitentiary, conform biografiei ei oficiale."
 permalink: "/ro/gta-vi/groups/jail.html"
-description: "Lucia a fost închisă în Leonida Penitentiary, conform biografiei ei oficiale. O captură de ecran arată două femei în salopete portocalii, încătușate, într-o…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

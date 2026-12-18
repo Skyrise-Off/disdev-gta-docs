@@ -3,8 +3,8 @@ title: "Voos e viagens de barco de contrabando"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Entregas de drogas e armas para a equipe de Brian Heder e Pilot Pete, incluindo a sequência de cinco partes The Last Mile."
 permalink: "/pt-br/gta-vi/groups/smuggling-flights.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

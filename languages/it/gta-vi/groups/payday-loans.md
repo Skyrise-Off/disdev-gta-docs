@@ -3,8 +3,8 @@ title: "Rapine ai prestiti rapidi"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Sette negozi di prestiti (MoneyShift): minaccia il cassiere, apri la cassaforte del retro, semina la polizia."
 permalink: "/it/gta-vi/groups/payday-loans.html"
-description: "Sette negozi di prestiti (MoneyShift): minaccia il cassiere, apri la cassaforte del retro, semina la polizia. Alleati: Yasmani Cabrera. Visti in: sbloccati…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

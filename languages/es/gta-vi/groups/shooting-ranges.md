@@ -3,8 +3,8 @@ title: "Campos de tiro"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
-permalink: "/es/gta-vi/groups/shooting-ranges.html"
 description: "42 desafíos de tiro en los campos de Rodgers Ranch en Port Gellhorn y en los de Griffin, la mayoría en Vice City."
+permalink: "/es/gta-vi/groups/shooting-ranges.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

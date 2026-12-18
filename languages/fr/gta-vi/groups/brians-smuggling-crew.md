@@ -3,8 +3,8 @@ title: "L'équipe de contrebande de Brian Heder"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Équipe de trafic de drogue à l'ancienne des Keys, qui opère depuis Brian's Boat Works & Marina et transporte la marchandise par avion et par bateau avec l'aide de Pilot Pete."
 permalink: "/fr/gta-vi/groups/brians-smuggling-crew.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Kaçakçılık uçuşları ve tekne seferleri"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Brian Heder'ın ekibi ve Pilot Pete için uyuşturucu ve silah taşımacılığı; beş bölümlük zincir The Last Mile dahil."
 permalink: "/tr/gta-vi/groups/smuggling-flights.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

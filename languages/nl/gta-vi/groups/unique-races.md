@@ -3,8 +3,8 @@ title: "Unieke races"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "40 races op zes locaties met inschrijf- en voertuighuurkosten; de eerste plaats betaalt meer dan beide."
 permalink: "/nl/gta-vi/groups/unique-races.html"
-description: "40 races op zes locaties met inschrijf- en voertuighuurkosten; de eerste plaats betaalt meer dan beide. Een race winnen opent de volgende. Te zien in:…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

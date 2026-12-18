@@ -3,8 +3,8 @@ title: "Ambrosia Police Department (APD)"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Politiet i Ambrosia beskrives som korrupt: det ser stort på Final Chapter MC's forbrydelser."
 permalink: "/da/gta-vi/groups/ambrosia-police-department.html"
-description: "Politiet i Ambrosia beskrives som korrupt: det ser stort på Final Chapter MC's forbrydelser. Vist bag Jason ved en tankstation i officiel kunst. Bemaling:…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

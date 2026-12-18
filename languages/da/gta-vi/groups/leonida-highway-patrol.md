@@ -3,8 +3,8 @@ title: "Leonida Highway Patrol (LHP)"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Motorvejspoliti for hele delstaten; station på US Route 628 i Lummox County."
 permalink: "/da/gta-vi/groups/leonida-highway-patrol.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

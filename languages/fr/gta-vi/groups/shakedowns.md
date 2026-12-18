@@ -3,8 +3,8 @@ title: "Racket"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Brian laisse Jason vivre sans payer de loyer tant qu'il aide pour les racquettes locales."
 permalink: "/fr/gta-vi/groups/shakedowns.html"
-description: "Brian laisse Jason vivre sans payer de loyer tant qu'il aide pour les racquettes locales. Le duo de rap Real Dimez a transformé le temps passé à racketter…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

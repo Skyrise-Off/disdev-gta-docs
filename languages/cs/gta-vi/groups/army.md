@@ -3,8 +3,8 @@ title: "Armáda"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Jason sloužil v armádě, než se vrátil na Keys."
 permalink: "/cs/gta-vi/groups/army.html"
-description: "Jason sloužil v armádě, než se vrátil na Keys. Je to součást jeho minulosti a nezobrazuje se žádná armádní jednotka."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

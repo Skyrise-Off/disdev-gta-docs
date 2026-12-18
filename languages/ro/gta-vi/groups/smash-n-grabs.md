@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (case de amanet și bijuterii)"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "35 de case de amanet și bijuterii: spargi vitrina, golești seiful din camera din spate, vinzi marfa la fences."
 permalink: "/ro/gta-vi/groups/smash-n-grabs.html"
-description: "35 de case de amanet și bijuterii: spargi vitrina, golești seiful din camera din spate, vinzi marfa la fences. Aliați: Yasmani Cabrera. Văzut în: casele de…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

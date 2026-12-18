@@ -3,8 +3,8 @@ title: "Rapinatori di banche"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
-permalink: "/it/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautista è presentato come un rapinatore di banche esperto, sempre in cerca di talenti pronti a correre grandi rischi."
+permalink: "/it/gta-vi/groups/bank-robbers.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

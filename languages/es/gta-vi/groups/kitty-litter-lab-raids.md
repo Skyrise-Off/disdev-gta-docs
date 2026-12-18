@@ -3,8 +3,8 @@ title: "Take Out Kitty Litter"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Actividad secundaria: destruye 20 laboratorios de drogas escondidos en caravanas, apartamentos y trasteros (a menudo señalados por furgonetas de lavandería) y luego enfréntate al fabricante en el laboratorio principal de Lummox County."
 permalink: "/es/gta-vi/groups/kitty-litter-lab-raids.html"
-description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

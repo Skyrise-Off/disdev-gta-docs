@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Bagnini delle spiagge attorno a Ocean Beach."
 permalink: "/it/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Bagnini delle spiagge attorno a Ocean Beach. Livrea: rossa."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

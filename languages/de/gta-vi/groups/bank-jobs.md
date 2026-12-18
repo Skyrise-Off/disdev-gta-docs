@@ -3,8 +3,8 @@ title: "Bankjobs"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "22 Banken: 14 kleine Schalterfilialen (Kasse und Tresor ausräumen) und 8 große mit Tresorräumen, die sich nur öffnen, wenn ein Geldtransporter liefert."
 permalink: "/de/gta-vi/groups/bank-jobs.html"
-description: "22 Banken: 14 kleine Schalterfilialen (Kasse und Tresor ausräumen) und 8 große mit Tresorräumen, die sich nur öffnen, wenn ein Geldtransporter liefert. Ein…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Banka şubelerini korur ve eyalet genelinde beyaz-mavi zırhlı minibüslerle nakit taşır."
 permalink: "/tr/gta-vi/groups/bravo-security.html"
-description: "Banka şubelerini korur ve eyalet genelinde beyaz-mavi zırhlı minibüslerle nakit taşır. Kaplama: beyaz ve mavi."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

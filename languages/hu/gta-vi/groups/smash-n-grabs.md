@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (zálogházak és ékszerészek)"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "35 zálogház és ékszerbolt: törd be a vitrint, fosztd ki a hátsó szoba széfjét, add el az árut az orgazdáknak."
 permalink: "/hu/gta-vi/groups/smash-n-grabs.html"
-description: "35 zálogház és ékszerbolt: törd be a vitrint, fosztd ki a hátsó szoba széfjét, add el az árut az orgazdáknak. Szövetségesek: Yasmani Cabrera. Szerepel: a…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

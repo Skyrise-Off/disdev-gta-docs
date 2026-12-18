@@ -3,8 +3,8 @@ title: "Tactical Response Unit / Special Task Force"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Federal väpnad insatsenhet under NOOSE."
 permalink: "/sv/gta-vi/groups/tactical-response-unit-special-task-force.html"
-description: "Federal väpnad insatsenhet under NOOSE. I det här spelet heter den Special Task Force och rycker ut från fem stjärnor i blå digital kamouflage; sex stjärnor…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

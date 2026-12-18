@@ -3,8 +3,8 @@ title: "Haber helikopteri"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/news-helicopter.html"
 description: "Bir ekran görüntüsü, Mount Kalaga National Park'ın ormanlık bir sırtı üzerinde uçan bir haber helikopterini gösterir."
+permalink: "/tr/gta-vi/groups/news-helicopter.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

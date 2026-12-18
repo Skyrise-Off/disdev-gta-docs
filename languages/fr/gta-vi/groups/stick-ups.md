@@ -3,8 +3,8 @@ title: "Stick-ups (hold-ups de magasins)"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "91 supérettes, magasins d'alcool et fast-foods."
 permalink: "/fr/gta-vi/groups/stick-ups.html"
-description: "91 supérettes, magasins d'alcool et fast-foods. Menacer l'employé ou l'assommer ; la police est appelée ; les magasins très protégés ont des gardes armés.…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

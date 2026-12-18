@@ -3,8 +3,8 @@ title: "Leonard County Sheriff's Office (LCSO)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Leonard County şerifi, yeşil ve beyaz."
 permalink: "/tr/gta-vi/groups/leonard-county-sheriffs-office.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Vice-Dale Police Department (VDPD)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Vice-Dale County megyei rendőrsége Tactical Response Unittal (három csillag), SWAT-ként működő Special Response Teammel és repülőtéri rendőrséggel."
 permalink: "/hu/gta-vi/groups/vice-dale-police-department.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

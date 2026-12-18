@@ -3,9 +3,9 @@ title: "Karabiny maszynowe"
 parent: "Broń"
 grand_parent: "GTA VI"
 nav_order: 9
-has_toc: false
+description: "Karabiny maszynowe. 66 standardowych broni według kategorii, z producentem i miejscem zdobycia."
 permalink: "/pl/gta-vi/weapons/machine-guns.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
+icon: "dots"
 lang: "pl"
 generated: true
 ---
@@ -14,10 +14,10 @@ generated: true
 
 # Karabiny maszynowe
 
-| Broń | Gdzie zdobyć | Wiarygodność |
-|---|---|---|
-| **ADB M350**<br><small>Producent: ADB</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
-| **Goodwin LMG 6**<br><small>Producent: Goodwin</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="adb-m350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-m350.html" title="ADB M350">ADB M350</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Tylko rozszerzony Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-lmg-6"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-lmg-6.html" title="Goodwin LMG 6">Goodwin LMG 6</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Tylko rozszerzony Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+</div>
 
 ## Źródła
 

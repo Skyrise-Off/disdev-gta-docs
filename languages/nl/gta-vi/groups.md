@@ -4,22 +4,25 @@ parent: "GTA VI"
 nav_order: 4
 has_children: true
 has_toc: false
+description: "Feiten over de bendes, diensten en jobs van GTA VI, elk met zijn bron en een betrouwbaarheidsniveau."
 cards:
   - title: "Bendes"
     url: "/nl/gta-vi/groups/gangs.html"
     image: "/assets/images/cards/vi-gangs.webp"
     badge: "21"
+    icon: "users"
   - title: "Facties"
     url: "/nl/gta-vi/groups/factions.html"
     image: "/assets/images/cards/vi-factions.webp"
     badge: "29"
+    icon: "flag"
   - title: "Beroepen"
     url: "/nl/gta-vi/groups/jobs.html"
     image: "/assets/images/cards/vi-jobs.webp"
     badge: "20"
+    icon: "tool"
 permalink: "/nl/gta-vi/groups.html"
 icon: "users"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 ---

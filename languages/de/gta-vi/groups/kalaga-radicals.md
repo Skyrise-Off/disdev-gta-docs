@@ -3,8 +3,8 @@ title: "Hinterwäldler vom Mount Kalaga"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "In den Wäldern rund um den Mount Kalaga, ein nationales Wahrzeichen an der Nordgrenze des Bundesstaats, leben laut Rockstar Hinterwäldler-Mystiker und paranoide Radikale, die weit weg von der Regierung wohnen."
 permalink: "/de/gta-vi/groups/kalaga-radicals.html"
-description: "In den Wäldern rund um den Mount Kalaga, ein nationales Wahrzeichen an der Nordgrenze des Bundesstaats, leben laut Rockstar Hinterwäldler-Mystiker und…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

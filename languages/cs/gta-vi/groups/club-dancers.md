@@ -3,8 +3,8 @@ title: "Striptýzový klub a tanečnice"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Boobie Ike proměnil své pouliční výdělky v obchodní impérium z nemovitostí, striptýzového klubu a nahrávacího studia."
 permalink: "/cs/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike proměnil své pouliční výdělky v obchodní impérium z nemovitostí, striptýzového klubu a nahrávacího studia. Snímky obrazovky ukazují klub ve Vice…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

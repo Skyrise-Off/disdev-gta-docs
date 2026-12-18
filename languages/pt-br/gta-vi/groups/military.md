@@ -3,8 +3,8 @@ title: "Militares (Mile Zero Air Station)"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
-permalink: "/pt-br/gta-vi/groups/military.html"
 description: "Forças armadas mostradas na Mile Zero Air Station (Goose Key); o pessoal usa MARPAT Woodland e roupas verde-oliva."
+permalink: "/pt-br/gta-vi/groups/military.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

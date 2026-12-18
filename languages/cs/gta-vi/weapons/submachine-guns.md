@@ -3,9 +3,9 @@ title: "Samopaly"
 parent: "Zbraně"
 grand_parent: "GTA VI"
 nav_order: 3
-has_toc: false
+description: "Samopaly. 66 standardních zbraní podle kategorie, s výrobcem a místem získání."
 permalink: "/cs/gta-vi/weapons/submachine-guns.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
+icon: "bolt"
 lang: "cs"
 generated: true
 ---
@@ -14,16 +14,16 @@ generated: true
 
 # Samopaly
 
-| Zbraň | Kde ji získat | Spolehlivost |
-|---|---|---|
-| **Wortham W-10**<br><small>Výrobce: Wortham</small> | Ammu-Nation | Jeden zdroj |
-| **Zhang Wu Type 9**<br><small>Výrobce: Zhang Wu</small> | Ammu-Nation | Jeden zdroj |
-| **BZI Vatra**<br><small>Výrobce: BZI</small> | Ammu-Nation | Jeden zdroj |
-| **Deever Tech DSG**<br><small>Výrobce: Deever Tech</small> | Ammu-Nation | Jeden zdroj |
-| **Schlamm DW-9**<br><small>Výrobce: Schlamm</small> | Ammu-Nation | Jeden zdroj |
-| **Vom Feuer VF5**<br><small>Výrobce: Vom Feuer</small> | Ammu-Nation | Jeden zdroj |
-| **Vom Feuer VF5C**<br><small>Výrobce: Vom Feuer</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **ADB PD-90**<br><small>Výrobce: ADB</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-10"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-10.html" title="Wortham W-10">Wortham W-10</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="zhang-wu-type-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/zhang-wu-type-9.html" title="Zhang Wu Type 9">Zhang Wu Type 9</a><span class="vsub vsub--none">Zhang Wu</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="bzi-vatra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/bzi-vatra.html" title="BZI Vatra">BZI Vatra</a><span class="vsub vsub--none">BZI</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-dsg"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-dsg.html" title="Deever Tech DSG">Deever Tech DSG</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="schlamm-dw-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/schlamm-dw-9.html" title="Schlamm DW-9">Schlamm DW-9</a><span class="vsub vsub--none">Schlamm</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5.html" title="Vom Feuer VF5">Vom Feuer VF5</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5c"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5c.html" title="Vom Feuer VF5C">Vom Feuer VF5C</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Jen rozšířená Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-pd-90"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-pd-90.html" title="ADB PD-90">ADB PD-90</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Jen rozšířená Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+</div>
 
 ## Zdroje
 

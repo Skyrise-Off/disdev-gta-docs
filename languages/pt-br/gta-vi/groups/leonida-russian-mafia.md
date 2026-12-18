@@ -3,8 +3,8 @@ title: "Leonida Russian Mafia"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Quadrilha de falsificação que vende relógios falsos em torno de Vice Beach."
 permalink: "/pt-br/gta-vi/groups/leonida-russian-mafia.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Mechaniker bei Rideout Customs"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Der Rideout Customs Mod Shop ist ein Bonus der Vorbesteller-Editionen."
 permalink: "/de/gta-vi/groups/mod-shop.html"
-description: "Der Rideout Customs Mod Shop ist ein Bonus der Vorbesteller-Editionen. Ein Screenshot zeigt einen Mechaniker, der darin unter einem Auto arbeitet, während…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Gonzales Criminal Ring"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Réseau disparu, connu seulement par les anciennes opérations de la Vice Squad (Circuit Box, Blizzard) ; il opérait depuis un hôtel d'Ocean Beach."
 permalink: "/fr/gta-vi/groups/gonzales-criminal-ring.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

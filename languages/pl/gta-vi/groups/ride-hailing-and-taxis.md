@@ -3,8 +3,8 @@ title: "Przejazdy na aplikację i taksówki (gracz jako pasażer)"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Aplikacja RydeMe i firmy taksówkowe dają szybki transport; każdy bohater może wezwać taksówkę."
 permalink: "/pl/gta-vi/groups/ride-hailing-and-taxis.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

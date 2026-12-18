@@ -3,8 +3,8 @@ title: "Unika race"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "40 race på sex arenor med startavgifter och avgifter för fordonshyra; förstaplatsen betalar mer än båda."
 permalink: "/sv/gta-vi/groups/unique-races.html"
-description: "40 race på sex arenor med startavgifter och avgifter för fordonshyra; förstaplatsen betalar mer än båda. Att vinna ett öppnar nästa. Syns i: Dealer's Choice…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

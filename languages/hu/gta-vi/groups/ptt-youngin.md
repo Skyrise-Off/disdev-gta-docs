@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Fiatal Southside Vice City-i csapat, amely a vírusvideóiról és a meggondolatlan erőszakáról ismert."
 permalink: "/hu/gta-vi/groups/ptt-youngin.html"
-description: "Fiatal Southside Vice City-i csapat, amely a vírusvideóiról és a meggondolatlan erőszakáról ismert. A telepére az Illegal Goods Store bónuszon keresztül…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

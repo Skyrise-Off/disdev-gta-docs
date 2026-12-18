@@ -3,8 +3,8 @@ title: "Policie ve Vice City"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/police-vice-city.html"
 description: "Snímek obrazovky Vice City ukazuje policistu, jak spoutává dvě ženy vedle policejního auta, zatímco druhý policista ukazuje na zem."
+permalink: "/cs/gta-vi/groups/police-vice-city.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Kolt & Associates"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Grupo criminal familiar con base en Port Gellhorn que trafica con analgésicos adulterados con otras sustancias."
 permalink: "/es/gta-vi/groups/kolt-and-associates.html"
-description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Lummox County Sheriff's Office (LSO)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Șeriful din Lummox County, cu o SWAT Special Response Unit; nu are secție proprie, mașinile parchează la secția Highway Patrol din Moreau."
 permalink: "/ro/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Șeriful din Lummox County, cu o SWAT Special Response Unit; nu are secție proprie, mașinile parchează la secția Highway Patrol din Moreau. Livrea: negru și…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

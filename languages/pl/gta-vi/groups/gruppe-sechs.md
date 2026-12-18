@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Firma od pancernych samochodów."
 permalink: "/pl/gta-vi/groups/gruppe-sechs.html"
-description: "Firma od pancernych samochodów. Wiki wymienia dla tej gry tylko jeden pojazd, Stockade, pokazany w zwiastunie podczas napadu. Brak udokumentowanych…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

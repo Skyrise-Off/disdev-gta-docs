@@ -3,8 +3,8 @@ title: "Bureau of Liquor, Tobacco, and Firearms (BLTF / LTF)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Agenție federală pentru arme de foc, explozibili și traficul de alcool și tutun, legată de IAA."
 permalink: "/ro/gta-vi/groups/bureau-of-liquor-tobacco-and-firearms.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

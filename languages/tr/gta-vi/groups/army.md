@@ -3,8 +3,8 @@ title: "Ordu"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Jason, Keys'e dönmeden önce Ordu'da görev yaptı."
 permalink: "/tr/gta-vi/groups/army.html"
-description: "Jason, Keys'e dönmeden önce Ordu'da görev yaptı. Bu onun geçmişinin bir parçasıdır ve hiçbir ordu birimi gösterilmez."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

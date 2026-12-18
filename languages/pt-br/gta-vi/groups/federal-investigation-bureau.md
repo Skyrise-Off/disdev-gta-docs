@@ -3,8 +3,8 @@ title: "Federal Investigation Bureau (FIB)"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Agência federal; neste jogo, com poucos recursos, apreende sites ilegais junto com a VCPD e vende espaço publicitário neles."
 permalink: "/pt-br/gta-vi/groups/federal-investigation-bureau.html"
-description: "Agência federal; neste jogo, com poucos recursos, apreende sites ilegais junto com a VCPD e vende espaço publicitário neles. Aliados: VCPD. Visto em: Gone…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

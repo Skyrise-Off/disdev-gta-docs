@@ -3,8 +3,8 @@ title: "Carreras únicas"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "40 carreras en seis recintos con cuotas de inscripción y alquiler de vehículo; el primer puesto paga más que ambas."
 permalink: "/es/gta-vi/groups/unique-races.html"
-description: "40 carreras en seis recintos con cuotas de inscripción y alquiler de vehículo; el primer puesto paga más que ambas. Ganar una abre la siguiente. Visto en:…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

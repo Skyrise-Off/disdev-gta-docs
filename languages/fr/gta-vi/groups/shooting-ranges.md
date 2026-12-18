@@ -3,8 +3,8 @@ title: "Stands de tir"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
-permalink: "/fr/gta-vi/groups/shooting-ranges.html"
 description: "42 défis de tir aux stands du Rodgers Ranch à Port Gellhorn et aux stands Griffin, surtout à Vice City."
+permalink: "/fr/gta-vi/groups/shooting-ranges.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

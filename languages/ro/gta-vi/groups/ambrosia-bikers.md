@@ -3,8 +3,8 @@ title: "Banda de motocicliști din Ambrosia"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Rockstar spune că în Ambrosia, în inima Leonidei, o rafinărie de zahăr oferă locurile de muncă, iar banda locală de motocicliști oferă aproape tot restul."
 permalink: "/ro/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar spune că în Ambrosia, în inima Leonidei, o rafinărie de zahăr oferă locurile de muncă, iar banda locală de motocicliști oferă aproape tot restul. O…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

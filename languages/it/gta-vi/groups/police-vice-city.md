@@ -3,8 +3,8 @@ title: "La polizia a Vice City"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
-permalink: "/it/gta-vi/groups/police-vice-city.html"
 description: "Uno screenshot di Vice City mostra un agente che mette le manette a due donne accanto a un'auto della polizia, mentre un secondo agente indica il suolo."
+permalink: "/it/gta-vi/groups/police-vice-city.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

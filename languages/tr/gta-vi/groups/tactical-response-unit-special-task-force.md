@@ -3,8 +3,8 @@ title: "Tactical Response Unit / Special Task Force"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "NOOSE'a bağlı federal silahlı müdahale birimi."
 permalink: "/tr/gta-vi/groups/tactical-response-unit-special-task-force.html"
-description: "NOOSE'a bağlı federal silahlı müdahale birimi. Bu oyunda Special Task Force olarak anılır ve beş yıldızdan itibaren mavi dijital kamuflajla müdahale eder;…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

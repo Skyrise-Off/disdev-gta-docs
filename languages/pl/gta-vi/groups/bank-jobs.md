@@ -3,8 +3,8 @@ title: "Napady na banki"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "22 banki: 14 małych oddziałów z kasjerami (łup to szuflada z gotówką i sejf) i 8 dużych ze skarbcami, które otwierają się tylko po dostawie furgonetki ochrony."
 permalink: "/pl/gta-vi/groups/bank-jobs.html"
-description: "22 banki: 14 małych oddziałów z kasjerami (łup to szuflada z gotówką i sejf) i 8 dużych ze skarbcami, które otwierają się tylko po dostawie furgonetki…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

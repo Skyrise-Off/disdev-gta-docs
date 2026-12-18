@@ -3,9 +3,9 @@ title: "Pistole"
 parent: "Armi"
 grand_parent: "GTA VI"
 nav_order: 1
-has_toc: false
+description: "Pistole. Le 66 armi standard per categoria, con produttore e dove ottenerle."
 permalink: "/it/gta-vi/weapons/pistols.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
+icon: "crosshair"
 lang: "it"
 generated: true
 ---
@@ -14,16 +14,16 @@ generated: true
 
 # Pistole
 
-| Arma | Dove ottenerla | Affidabilità |
-|---|---|---|
-| **Scorpio Nipper .38**<br><small>Produttore: Scorpio</small> | Ammu-Nation | Una sola fonte |
-| **Girardi ES9**<br><small>Produttore: Girardi</small> | Ammu-Nation | Una sola fonte |
-| **Klose K17**<br><small>Produttore: Klose</small> | Ammu-Nation | Una sola fonte |
-| **Duke 1922**<br><small>Produttore: Duke</small> | Ammu-Nation | Una sola fonte |
-| **Girardi ES18**<br><small>Produttore: Girardi</small> | Solo Ammu-Nation ampliato | Una sola fonte |
-| **Klose K17 MCD**<br><small>Produttore: Klose</small> | Solo Ammu-Nation ampliato | Una sola fonte |
-| **Schlamm DRX**<br><small>Produttore: Schlamm</small> | Ammu-Nation | Una sola fonte |
-| **Fairview Kalinga .50**<br><small>Produttore: Fairview</small> | Solo Ammu-Nation ampliato | Una sola fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="scorpio-nipper-38"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/scorpio-nipper-38.html" title="Scorpio Nipper .38">Scorpio Nipper .38</a><span class="vsub vsub--none">Scorpio</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-es9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-es9.html" title="Girardi ES9">Girardi ES9</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="klose-k17"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/klose-k17.html" title="Klose K17">Klose K17</a><span class="vsub vsub--none">Klose</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-1922"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-1922.html" title="Duke 1922">Duke 1922</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-es18"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-es18.html" title="Girardi ES18">Girardi ES18</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Solo Ammu-Nation ampliato</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="klose-k17-mcd"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/klose-k17-mcd.html" title="Klose K17 MCD">Klose K17 MCD</a><span class="vsub vsub--none">Klose</span><p class="vdesc">Solo Ammu-Nation ampliato</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="schlamm-drx"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/schlamm-drx.html" title="Schlamm DRX">Schlamm DRX</a><span class="vsub vsub--none">Schlamm</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-kalinga-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-kalinga-50.html" title="Fairview Kalinga .50">Fairview Kalinga .50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Solo Ammu-Nation ampliato</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fonti
 

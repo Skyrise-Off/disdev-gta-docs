@@ -3,8 +3,8 @@ title: "Odludzia Mount Kalaga"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "W lasach wokół Mount Kalaga, narodowego pomnika przyrody na północnej granicy stanu, mieszkają ludzie, których Rockstar nazywa wiejskimi mistykami i paranoicznymi radykałami żyjącymi z dala od rządu."
 permalink: "/pl/gta-vi/groups/kalaga-radicals.html"
-description: "W lasach wokół Mount Kalaga, narodowego pomnika przyrody na północnej granicy stanu, mieszkają ludzie, których Rockstar nazywa wiejskimi mistykami i…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

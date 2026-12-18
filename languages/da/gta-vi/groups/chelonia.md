@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Religiøs sekt, der kun nævnes gennem emaljenåle i havregrynsemballage."
 permalink: "/da/gta-vi/groups/chelonia.html"
-description: "Religiøs sekt, der kun nævnes gennem emaljenåle i havregrynsemballage. Intet sted, ingen medlemmer eller missioner."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

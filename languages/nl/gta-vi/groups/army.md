@@ -3,8 +3,8 @@ title: "Leger"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Jason diende in het leger voordat hij terugkeerde naar de Keys."
 permalink: "/nl/gta-vi/groups/army.html"
-description: "Jason diende in het leger voordat hij terugkeerde naar de Keys. Dit hoort bij zijn verleden en er wordt geen legereenheid getoond."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

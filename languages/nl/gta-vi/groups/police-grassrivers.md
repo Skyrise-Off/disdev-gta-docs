@@ -3,8 +3,8 @@ title: "Politieachtervolging in Grassrivers"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Een screenshot van Grassrivers toont een helikopter en twee politieauto's die een pick-up achtervolgen door een moeras met alligators, met een moerasboot op de achtergrond."
 permalink: "/nl/gta-vi/groups/police-grassrivers.html"
-description: "Een screenshot van Grassrivers toont een helikopter en twee politieauto's die een pick-up achtervolgen door een moeras met alligators, met een moerasboot op…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

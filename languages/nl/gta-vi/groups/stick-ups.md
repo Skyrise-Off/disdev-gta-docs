@@ -3,8 +3,8 @@ title: "Stick-ups (winkelovervallen)"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "91 buurtsupers, slijterijen en fastfoodzaken."
 permalink: "/nl/gta-vi/groups/stick-ups.html"
-description: "91 buurtsupers, slijterijen en fastfoodzaken. Richt op de kassamedewerker of sla hem knock-out; de politie wordt gebeld; goed beveiligde winkels hebben…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

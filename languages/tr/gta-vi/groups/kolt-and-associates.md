@@ -3,8 +3,8 @@ title: "Kolt & Associates"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Port Gellhorn merkezli, başka maddelerle karıştırılmış ağrı kesici ticareti yapan aile işletmesi suç grubu."
 permalink: "/tr/gta-vi/groups/kolt-and-associates.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

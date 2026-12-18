@@ -3,8 +3,8 @@ title: "Cash City"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Vice-Dale County bandája, amelyet DWNPLY rapper fogadott fel védelemnek."
 permalink: "/hu/gta-vi/groups/cash-city.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

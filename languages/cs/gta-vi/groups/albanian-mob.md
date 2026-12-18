@@ -3,8 +3,8 @@ title: "Albanian Mob"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Balkánský zločinecký syndikát (albánský, srbský, řecký, turecký), který posílá kokain z Leonidy do Evropy."
 permalink: "/cs/gta-vi/groups/albanian-mob.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

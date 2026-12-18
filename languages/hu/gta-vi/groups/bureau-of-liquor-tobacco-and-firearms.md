@@ -3,8 +3,8 @@ title: "Bureau of Liquor, Tobacco, and Firearms (BLTF / LTF)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Szövetségi hivatal a lőfegyverek, robbanóanyagok, valamint az alkohol- és dohánycsempészet ellen, az IAA-hoz kötődik."
 permalink: "/hu/gta-vi/groups/bureau-of-liquor-tobacco-and-firearms.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

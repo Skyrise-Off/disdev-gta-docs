@@ -3,8 +3,8 @@ title: "Polowanie (Killtelligence Provisions)"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Po misji Veteran Hunted Jason poluje i sprzedaje tusze w sklepie Breta Vogela; zapłata zależy od tego, jak czysto zabito zwierzę."
 permalink: "/pl/gta-vi/groups/hunting.html"
-description: "Po misji Veteran Hunted Jason poluje i sprzedaje tusze w sklepie Breta Vogela; zapłata zależy od tego, jak czysto zabito zwierzę. Występuje w: Veteran…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

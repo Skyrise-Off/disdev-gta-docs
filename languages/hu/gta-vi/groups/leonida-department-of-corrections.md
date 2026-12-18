@@ -3,8 +3,8 @@ title: "Leonida Department of Corrections (LDC)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Állami börtönhatóság, 1887-ben alapították."
 permalink: "/hu/gta-vi/groups/leonida-department-of-corrections.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

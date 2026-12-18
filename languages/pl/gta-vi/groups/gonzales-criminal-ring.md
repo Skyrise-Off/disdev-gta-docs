@@ -3,8 +3,8 @@ title: "Gonzales Criminal Ring"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Nieistniejąca już szajka znana tylko ze starych operacji Vice Squad (Circuit Box, Blizzard); działała z hotelu w Ocean Beach."
 permalink: "/pl/gta-vi/groups/gonzales-criminal-ring.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

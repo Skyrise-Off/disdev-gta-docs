@@ -3,8 +3,8 @@ title: "Atracos a casas de préstamos rápidos"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Siete tiendas de préstamos (MoneyShift): amenaza al cajero, abre la caja fuerte de la trastienda y despista a la policía."
 permalink: "/es/gta-vi/groups/payday-loans.html"
-description: "Siete tiendas de préstamos (MoneyShift): amenaza al cajero, abre la caja fuerte de la trastienda y despista a la policía. Aliados: Yasmani Cabrera. Visto…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

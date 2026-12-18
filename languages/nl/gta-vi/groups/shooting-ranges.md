@@ -3,8 +3,8 @@ title: "Schietbanen"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
-permalink: "/nl/gta-vi/groups/shooting-ranges.html"
 description: "42 schietuitdagingen op de schietbanen van Rodgers Ranch in Port Gellhorn en de schietbanen van Griffin, vooral in Vice City."
+permalink: "/nl/gta-vi/groups/shooting-ranges.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

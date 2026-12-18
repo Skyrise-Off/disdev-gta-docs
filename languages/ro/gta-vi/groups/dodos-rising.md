@@ -3,8 +3,8 @@ title: "Dodos Rising"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Grup de activiști pentru drepturile animalelor (o parodie), la sud de Vice City International Airport, cu propriul lanț de misiuni."
 permalink: "/ro/gta-vi/groups/dodos-rising.html"
-description: "Grup de activiști pentru drepturile animalelor (o parodie), la sud de Vice City International Airport, cu propriul lanț de misiuni. Văzut în: Sisters of the…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Estorsioni"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Brian lascia vivere Jason senza pagare l'affitto finché lo aiuta con le estorsioni locali."
 permalink: "/it/gta-vi/groups/shakedowns.html"
-description: "Brian lascia vivere Jason senza pagare l'affitto finché lo aiuta con le estorsioni locali. Il duo rap Real Dimez ha trasformato in denaro, con i brani rap,…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

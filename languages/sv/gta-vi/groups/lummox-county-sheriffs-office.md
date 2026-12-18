@@ -3,8 +3,8 @@ title: "Lummox County Sheriff's Office (LSO)"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Sheriffen i Lummox County med en SWAT Special Response Unit; ingen egen station, bilarna parkerar vid Highway Patrol-stationen i Moreau."
 permalink: "/sv/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Sheriffen i Lummox County med en SWAT Special Response Unit; ingen egen station, bilarna parkerar vid Highway Patrol-stationen i Moreau. Lackering: svart…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

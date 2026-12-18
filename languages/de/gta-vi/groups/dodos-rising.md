@@ -3,8 +3,8 @@ title: "Dodos Rising"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Tierrechtsaktivisten-Gruppe (eine Parodie) südlich des Vice City International Airport mit einer eigenen Missionskette."
 permalink: "/de/gta-vi/groups/dodos-rising.html"
-description: "Tierrechtsaktivisten-Gruppe (eine Parodie) südlich des Vice City International Airport mit einer eigenen Missionskette. Zu sehen in: Sisters of the Sea,…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

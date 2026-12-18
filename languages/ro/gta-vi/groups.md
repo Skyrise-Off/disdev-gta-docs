@@ -4,22 +4,25 @@ parent: "GTA VI"
 nav_order: 4
 has_children: true
 has_toc: false
+description: "Fapte despre bandele, serviciile și joburile din GTA VI, fiecare cu sursa și un nivel de încredere."
 cards:
   - title: "Găști"
     url: "/ro/gta-vi/groups/gangs.html"
     image: "/assets/images/cards/vi-gangs.webp"
     badge: "21"
+    icon: "users"
   - title: "Facțiuni"
     url: "/ro/gta-vi/groups/factions.html"
     image: "/assets/images/cards/vi-factions.webp"
     badge: "29"
+    icon: "flag"
   - title: "Meserii"
     url: "/ro/gta-vi/groups/jobs.html"
     image: "/assets/images/cards/vi-jobs.webp"
     badge: "20"
+    icon: "tool"
 permalink: "/ro/gta-vi/groups.html"
 icon: "users"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 ---

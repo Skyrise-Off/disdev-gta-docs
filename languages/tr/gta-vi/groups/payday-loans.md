@@ -3,8 +3,8 @@ title: "Maaş avansı soygunları"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Yedi kredi dükkânı (MoneyShift): veznedarı tehdit et, arka odadaki kasayı aç, polisi atlat."
 permalink: "/tr/gta-vi/groups/payday-loans.html"
-description: "Yedi kredi dükkânı (MoneyShift): veznedarı tehdit et, arka odadaki kasayı aç, polisi atlat. Müttefikler: Yasmani Cabrera. Görüldüğü yerler: Credit Check ile…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

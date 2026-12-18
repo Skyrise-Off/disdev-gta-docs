@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Société de fourgons blindés."
 permalink: "/fr/gta-vi/groups/gruppe-sechs.html"
-description: "Société de fourgons blindés. Le wiki ne liste qu'un seul véhicule pour ce jeu, le Stockade, montré en train d'être braqué dans la bande-annonce. Aucun lieu,…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

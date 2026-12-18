@@ -3,9 +3,9 @@ title: "Lanceerinrichtingen"
 parent: "Wapens"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
+description: "Lanceerinrichtingen. De 66 standaardwapens per categorie, met fabrikant en waar je ze krijgt."
 permalink: "/nl/gta-vi/weapons/launchers.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
+icon: "rocket"
 lang: "nl"
 generated: true
 ---
@@ -14,11 +14,11 @@ generated: true
 
 # Lanceerinrichtingen
 
-| Wapen | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Fabrikant: Hillinger</small> | Alleen uitgebreide Ammu-Nation | Eén bron |
-| **Deever Tech GLR40**<br><small>Fabrikant: Deever Tech</small> | Alleen uitgebreide Ammu-Nation <small>, of gratis in een motelgarage in Tequesta</small> | Eén bron |
-| **Hauners H-AT**<br><small>Fabrikant: Hauners</small> | Alleen uitgebreide Ammu-Nation <small>, of een exemplaar zonder eigenaar in een ondergrondse wapenkamer bij een schietbaan in Balsero</small> | Eén bron |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Alleen uitgebreide Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Alleen uitgebreide Ammu-Nation <small>, of gratis in een motelgarage in Tequesta</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Alleen uitgebreide Ammu-Nation <small>, of een exemplaar zonder eigenaar in een ondergrondse wapenkamer bij een schietbaan in Balsero</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+</div>
 
 ## Bronnen
 

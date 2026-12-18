@@ -3,8 +3,8 @@ title: "Echipa de jafuri a lui Raul Bautista"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Echipă de jefuitori de bănci condusă din zona Stockyard: un hacker, un specialist în comunicații și deghizări, un contact pilot și un expert în securitate recrutat."
 permalink: "/ro/gta-vi/groups/raul-bautistas-crew.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

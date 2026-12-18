@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Secte religieuse mentionnée uniquement par des pin's émaillés dans un emballage de marque d'avoine."
 permalink: "/fr/gta-vi/groups/chelonia.html"
-description: "Secte religieuse mentionnée uniquement par des pin's émaillés dans un emballage de marque d'avoine. Ni lieu, ni membres, ni missions."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Hälare (försäljning av stöldgods och bilar)"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Karaktärer som köper stöldgods eller bilar: Yasmani Cabrera (Tropik Haze: smycken, märkta sedlar), Moses Watkins (Watkins Auto Parts: bilar utan spårare), Randy Kozlov (Leonida Auto World: bilar), Tyrone Russo och Dunk Porter."
 permalink: "/sv/gta-vi/groups/fencing.html"
-description: "Karaktärer som köper stöldgods eller bilar: Yasmani Cabrera (Tropik Haze: smycken, märkta sedlar), Moses Watkins (Watkins Auto Parts: bilar utan spårare),…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

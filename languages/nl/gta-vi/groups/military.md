@@ -3,8 +3,8 @@ title: "Leger (Mile Zero Air Station)"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
-permalink: "/nl/gta-vi/groups/military.html"
 description: "Strijdkrachten die te zien zijn op Mile Zero Air Station (Goose Key); het personeel draagt Woodland MARPAT en olijfgroene kleding."
+permalink: "/nl/gta-vi/groups/military.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

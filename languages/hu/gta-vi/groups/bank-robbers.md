@@ -3,8 +3,8 @@ title: "Bankrablók"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
-permalink: "/hu/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautistát tapasztalt bankrablóként mutatják be, aki mindig olyan tehetségeket keres, akik nagy kockázatot vállalnak."
+permalink: "/hu/gta-vi/groups/bank-robbers.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

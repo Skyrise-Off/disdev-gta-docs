@@ -3,8 +3,8 @@ title: "Belville Police Department (BPD)"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Polizia di Belville, con auto fornite da Cellerica."
 permalink: "/it/gta-vi/groups/belville-police-department.html"
-description: "Polizia di Belville, con auto fornite da Cellerica. Motti Manifesting Order & Peace e Protect Order Serve. Livrea: verde e bianca. Alleati: Cellerica (sponsor)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

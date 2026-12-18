@@ -85,6 +85,8 @@ $dd-shadow-hover: if($dd-light, (0 2px 4px rgba(0, 0, 0, 0.08), 0 12px 28px rgba
 .main-content dl.vfields { display: block; margin: 8px 0 0; padding: 2px 10px; border-radius: 8px; background: $dd-soft; font-size: 0.75rem; line-height: 1.4; }
 .vfields > div { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); align-items: center; gap: 8px; min-height: 28px; }
 .vfields > div + div { border-top: 1px solid $dd-edge; }
+.vfields--wide > div { grid-template-columns: 5.6rem minmax(0, 1fr); }
+.vfields--wide dt { overflow-wrap: anywhere; }
 .vfields dt, .dd-facts dt { margin: 0; padding: 0; text-align: left; font-weight: 400; color: $dd-muted; }
 .vfields dt::after, .dd-facts dt::after { content: none; }
 .vfields dt { font-size: 0.62rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }

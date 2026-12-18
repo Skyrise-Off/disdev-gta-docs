@@ -3,8 +3,8 @@ title: "Politie in Vice City"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
-permalink: "/nl/gta-vi/groups/police-vice-city.html"
 description: "Een screenshot van Vice City toont een agent die twee vrouwen naast een politieauto handboeit, terwijl een tweede agent naar de grond wijst."
+permalink: "/nl/gta-vi/groups/police-vice-city.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

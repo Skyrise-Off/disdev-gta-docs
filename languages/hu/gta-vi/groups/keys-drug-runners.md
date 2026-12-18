@@ -3,8 +3,8 @@ title: "A Keys drogfuvarosai"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Jason a hadsereg után helyi drogfuvarosoknak dolgozott a Keysen."
 permalink: "/hu/gta-vi/groups/keys-drug-runners.html"
-description: "Jason a hadsereg után helyi drogfuvarosoknak dolgozott a Keysen. Brian Hedert a Keys csempészetének aranykorából való klasszikus drogfuvarosként írják le,…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

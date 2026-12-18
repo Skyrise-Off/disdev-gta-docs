@@ -3,8 +3,8 @@ title: "Rån mot snabblånebutiker"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Sju lånebutiker (MoneyShift): hota kassören, öppna kassaskåpet i bakrummet, skaka av dig polisen."
 permalink: "/sv/gta-vi/groups/payday-loans.html"
-description: "Sju lånebutiker (MoneyShift): hota kassören, öppna kassaskåpet i bakrummet, skaka av dig polisen. Allierade: Yasmani Cabrera. Syns i: låses upp av Credit Check."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

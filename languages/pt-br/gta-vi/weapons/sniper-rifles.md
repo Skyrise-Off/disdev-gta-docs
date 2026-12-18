@@ -3,9 +3,9 @@ title: "Rifles de precisão"
 parent: "Armas"
 grand_parent: "GTA VI"
 nav_order: 8
-has_toc: false
+description: "Rifles de precisão. As 66 armas padrão por categoria, com fabricante e onde obtê-las."
 permalink: "/pt-br/gta-vi/weapons/sniper-rifles.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
+icon: "focus-2"
 lang: "pt-br"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Rifles de precisão
 
-| Arma | Onde obter | Confiabilidade |
-|---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Fabricante: Fortune &amp; Son</small> | Ammu-Nation <small>(também lojas de caça)</small> | Uma só fonte |
-| **Shrewsbury SM-69**<br><small>Fabricante: Shrewsbury</small> | Só Ammu-Nation ampliada <small>ou HUNT (após desbloqueio)</small> | Uma só fonte |
-| **Shrewsbury SMS-01**<br><small>Fabricante: Shrewsbury</small> | Recompensa de uma atividade ou missão <small>(nona missão de caça)</small> | Uma só fonte |
-| **Fairview FF-SR**<br><small>Fabricante: Fairview</small> | Só Ammu-Nation ampliada | Uma só fonte |
-| **Fairview FF-50**<br><small>Fabricante: Fairview</small> | Só Ammu-Nation ampliada | Uma só fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-laird-350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-laird-350.html" title="Fortune &amp; Son Laird 350">Fortune &amp; Son Laird 350</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(também lojas de caça)</small></p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sm-69"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sm-69.html" title="Shrewsbury SM-69">Shrewsbury SM-69</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Só Ammu-Nation ampliada <small>ou HUNT (após desbloqueio)</small></p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sms-01"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sms-01.html" title="Shrewsbury SMS-01">Shrewsbury SMS-01</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Recompensa de uma atividade ou missão <small>(nona missão de caça)</small></p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-sr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-sr.html" title="Fairview FF-SR">Fairview FF-SR</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Só Ammu-Nation ampliada</p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-50.html" title="Fairview FF-50">Fairview FF-50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Só Ammu-Nation ampliada</p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fontes
 

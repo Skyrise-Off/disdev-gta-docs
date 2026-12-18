@@ -4,8 +4,9 @@ parent: "Gäng, fraktioner och yrken"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/sv/gta-vi/groups/jobs.html"
 description: "Aktiviteter, sidosysslor och sätt att tjäna pengar."
+permalink: "/sv/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "sv"
 generated: true
 ---

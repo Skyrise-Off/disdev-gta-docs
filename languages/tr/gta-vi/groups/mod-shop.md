@@ -3,8 +3,8 @@ title: "Rideout Customs'ta tamirci"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Rideout Customs Mod Shop, ön sipariş sürümlerinin bir öğesidir."
 permalink: "/tr/gta-vi/groups/mod-shop.html"
-description: "Rideout Customs Mod Shop, ön sipariş sürümlerinin bir öğesidir. Bir ekran görüntüsü, içeride bir arabanın altında çalışan bir tamirciyi ve aracın yanında…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

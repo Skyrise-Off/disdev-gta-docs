@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Bevogter bankfilialer og flytter kontanter rundt i delstaten i hvide og blå pansrede varevogne."
 permalink: "/da/gta-vi/groups/bravo-security.html"
-description: "Bevogter bankfilialer og flytter kontanter rundt i delstaten i hvide og blå pansrede varevogne. Bemaling: hvid og blå."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Acrobacias"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "397 acrobacias de cuatro tipos: 130 saltos acrobáticos, 202 vuelos bajo puentes, 40 vuelos de cuchillo (solo en Vice-Dale County) y 25 saltos base."
 permalink: "/es/gta-vi/groups/stunts.html"
-description: "397 acrobacias de cuatro tipos: 130 saltos acrobáticos, 202 vuelos bajo puentes, 40 vuelos de cuchillo (solo en Vice-Dale County) y 25 saltos base. Visto…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

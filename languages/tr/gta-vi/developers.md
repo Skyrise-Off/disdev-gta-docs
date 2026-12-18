@@ -3,6 +3,7 @@ title: "Geliştiriciler için"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/tr/gta-vi/developers.html"
+icon: "code"
 description: "GTA VI'nın script ve server geliştiricileri açısından 17 Aralık 2026 itibarıyla durumu. Kısa cevap: oyun yalnızca konsollarda ve PC ya da FiveM için hiçbir…"
 lang: "tr"
 generated: true

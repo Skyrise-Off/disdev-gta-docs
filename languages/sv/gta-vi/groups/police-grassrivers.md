@@ -3,8 +3,8 @@ title: "Polisjakt i Grassrivers"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
-permalink: "/sv/gta-vi/groups/police-grassrivers.html"
 description: "En skärmbild från Grassrivers visar en helikopter och två polisbilar som jagar en pickup genom en sump med alligatorer, med en luftbåt i bakgrunden."
+permalink: "/sv/gta-vi/groups/police-grassrivers.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

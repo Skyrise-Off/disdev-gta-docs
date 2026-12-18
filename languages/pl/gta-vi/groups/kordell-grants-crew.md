@@ -3,8 +3,8 @@ title: "Ekipa Kordella Granta"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Ekipa rabusiów kulturystów z siedzibą w Ajax Gym na Vice Beach; dawni wspólnicy Raula Bautisty."
 permalink: "/pl/gta-vi/groups/kordell-grants-crew.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

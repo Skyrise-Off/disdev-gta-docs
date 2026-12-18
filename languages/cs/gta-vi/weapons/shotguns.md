@@ -3,9 +3,9 @@ title: "Brokovnice"
 parent: "Zbraně"
 grand_parent: "GTA VI"
 nav_order: 4
-has_toc: false
+description: "Brokovnice. 66 standardních zbraní podle kategorie, s výrobcem a místem získání."
 permalink: "/cs/gta-vi/weapons/shotguns.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
+icon: "circle-dot"
 lang: "cs"
 generated: true
 ---
@@ -14,19 +14,19 @@ generated: true
 
 # Brokovnice
 
-| Zbraň | Kde ji získat | Spolehlivost |
-|---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation <small>(sleva v Gear Up)</small> | Jeden zdroj |
-| **Fortune &amp; Son Gorse 425**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation | Jeden zdroj |
-| **Shrewsbury Drifter**<br><small>Výrobce: Shrewsbury</small> | Ammu-Nation | Jeden zdroj |
-| **Shrewsbury Hobo**<br><small>Výrobce: Shrewsbury</small> | Ammu-Nation | Jeden zdroj |
-| **Mason &amp; Keen Longshot**<br><small>Výrobce: Mason &amp; Keen</small> | Ammu-Nation | Jeden zdroj |
-| **Mason &amp; Keen Shortstraw**<br><small>Výrobce: Mason &amp; Keen</small> | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Girardi AZ1200**<br><small>Výrobce: Girardi</small> | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Girardi Verro**<br><small>Výrobce: Girardi</small> | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Girardi Super400**<br><small>Výrobce: Girardi</small> | Ammu-Nation | Jeden zdroj |
-| **Kozlov KVGA-12**<br><small>Výrobce: Kozlov</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Goodwin Comshot 12**<br><small>Výrobce: Goodwin</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-moreland-850"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-moreland-850.html" title="Fortune &amp; Son Moreland 850">Fortune &amp; Son Moreland 850</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(sleva v Gear Up)</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fortune-and-son-gorse-425"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-gorse-425.html" title="Fortune &amp; Son Gorse 425">Fortune &amp; Son Gorse 425</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-drifter"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-drifter.html" title="Shrewsbury Drifter">Shrewsbury Drifter</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-hobo"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-hobo.html" title="Shrewsbury Hobo">Shrewsbury Hobo</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="mason-and-keen-longshot"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/mason-and-keen-longshot.html" title="Mason &amp; Keen Longshot">Mason &amp; Keen Longshot</a><span class="vsub vsub--none">Mason &amp; Keen</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="mason-and-keen-shortstraw"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/mason-and-keen-shortstraw.html" title="Mason &amp; Keen Shortstraw">Mason &amp; Keen Shortstraw</a><span class="vsub vsub--none">Mason &amp; Keen</span><p class="vdesc">Ammu-Nation, po odemčení</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-az1200"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-az1200.html" title="Girardi AZ1200">Girardi AZ1200</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation, po odemčení</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-verro"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-verro.html" title="Girardi Verro">Girardi Verro</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation, po odemčení</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-super400"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-super400.html" title="Girardi Super400">Girardi Super400</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="kozlov-kvga-12"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-kvga-12.html" title="Kozlov KVGA-12">Kozlov KVGA-12</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Jen rozšířená Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-comshot-12"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-comshot-12.html" title="Goodwin Comshot 12">Goodwin Comshot 12</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Jen rozšířená Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+</div>
 
 ## Zdroje
 

@@ -3,9 +3,9 @@ title: "Wyrzutnie"
 parent: "Broń"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
+description: "Wyrzutnie. 66 standardowych broni według kategorii, z producentem i miejscem zdobycia."
 permalink: "/pl/gta-vi/weapons/launchers.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
+icon: "rocket"
 lang: "pl"
 generated: true
 ---
@@ -14,11 +14,11 @@ generated: true
 
 # Wyrzutnie
 
-| Broń | Gdzie zdobyć | Wiarygodność |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Producent: Hillinger</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
-| **Deever Tech GLR40**<br><small>Producent: Deever Tech</small> | Tylko rozszerzony Ammu-Nation <small>, lub za darmo w garażu motelu w Tequesta</small> | Jedno źródło |
-| **Hauners H-AT**<br><small>Producent: Hauners</small> | Tylko rozszerzony Ammu-Nation <small>, lub egzemplarz bez właściciela w podziemnej zbrojowni przy strzelnicy w Balsero</small> | Jedno źródło |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Tylko rozszerzony Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Tylko rozszerzony Ammu-Nation <small>, lub za darmo w garażu motelu w Tequesta</small></p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Tylko rozszerzony Ammu-Nation <small>, lub egzemplarz bez właściciela w podziemnej zbrojowni przy strzelnicy w Balsero</small></p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+</div>
 
 ## Źródła
 

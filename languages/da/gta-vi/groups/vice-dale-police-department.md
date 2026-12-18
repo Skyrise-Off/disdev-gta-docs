@@ -3,8 +3,8 @@ title: "Vice-Dale Police Department (VDPD)"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Countypoliti i Vice-Dale County med en Tactical Response Unit (tre stjerner), et Special Response Team til SWAT og lufthavnspoliti."
 permalink: "/da/gta-vi/groups/vice-dale-police-department.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

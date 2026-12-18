@@ -3,8 +3,8 @@ title: "Armia"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Jason służył w armii, zanim wrócił do Keys."
 permalink: "/pl/gta-vi/groups/army.html"
-description: "Jason służył w armii, zanim wrócił do Keys. To część jego przeszłości i nie pokazano żadnej jednostki wojskowej."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

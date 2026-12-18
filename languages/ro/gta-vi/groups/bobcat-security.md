@@ -3,8 +3,8 @@ title: "Bobcat Security"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
-permalink: "/ro/gta-vi/groups/bobcat-security.html"
 description: "Logo al unui brand de camere de supraveghere, văzut în tot statul; nu sunt documentate vehicule sau un rol."
+permalink: "/ro/gta-vi/groups/bobcat-security.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

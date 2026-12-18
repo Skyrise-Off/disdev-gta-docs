@@ -3,8 +3,8 @@ title: "Poursuite policière dans les Grassrivers"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Une capture des Grassrivers montre un hélicoptère et deux voitures de police pourchassant un pick-up dans un marais peuplé d'alligators, avec un hydroglisseur à l'arrière-plan."
 permalink: "/fr/gta-vi/groups/police-grassrivers.html"
-description: "Une capture des Grassrivers montre un hélicoptère et deux voitures de police pourchassant un pick-up dans un marais peuplé d'alligators, avec un…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

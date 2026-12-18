@@ -3,8 +3,8 @@ title: "Ritdiensten en taxi's (speler als passagier)"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "De app RydeMe en taxibedrijven zorgen voor snel vervoer; elke hoofdpersoon kan een taxi bellen."
 permalink: "/nl/gta-vi/groups/ride-hailing-and-taxis.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Het ORCA-team van Giorgio Gallo"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Voormalige ORCA-operators van de marine, ingehuurd door Giorgio Gallo voor een drugsoperatie aan de kust."
 permalink: "/nl/gta-vi/groups/giorgios-orca-team.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

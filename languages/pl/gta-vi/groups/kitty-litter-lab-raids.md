@@ -3,8 +3,8 @@ title: "Take Out Kitty Litter"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Zajęcie dodatkowe: zniszcz 20 laboratoriów narkotykowych ukrytych w przyczepach, mieszkaniach i garażach (często oznaczonych przez furgonetki pralni), a potem zmierz się z producentem w głównym laboratorium w hrabstwie Lummox."
 permalink: "/pl/gta-vi/groups/kitty-litter-lab-raids.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

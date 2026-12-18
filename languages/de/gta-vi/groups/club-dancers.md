@@ -3,8 +3,8 @@ title: "Strip-Club und Tänzerinnen"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Boobie Ike machte aus seinen Einnahmen von der Straße ein Geschäftsimperium aus Immobilien, einem Strip-Club und einem Tonstudio."
 permalink: "/de/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike machte aus seinen Einnahmen von der Straße ein Geschäftsimperium aus Immobilien, einem Strip-Club und einem Tonstudio. Screenshots zeigen einen…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

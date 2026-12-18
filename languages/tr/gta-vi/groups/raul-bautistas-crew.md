@@ -3,8 +3,8 @@ title: "Raul Bautista'nın soygun ekibi"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Stockyard bölgesinden yönetilen banka soygunu ekibi: bir hacker, bir iletişim ve kılık değiştirme uzmanı, bir pilot bağlantısı ve işe alınmış bir güvenlik uzmanı."
 permalink: "/tr/gta-vi/groups/raul-bautistas-crew.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

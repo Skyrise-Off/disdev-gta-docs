@@ -3,8 +3,8 @@ title: "Albanian Mob"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Brottssyndikat från Balkan (albanskt, serbiskt, grekiskt, turkiskt) som skeppar Leonidas kokain till Europa."
 permalink: "/sv/gta-vi/groups/albanian-mob.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

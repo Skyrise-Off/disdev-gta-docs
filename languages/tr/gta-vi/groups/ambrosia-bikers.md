@@ -3,8 +3,8 @@ title: "Ambrosia'nın motorcu çetesi"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Rockstar'a göre Leonida'nın kalbindeki Ambrosia'da bir şeker rafinerisi işleri, yerel motorcu çetesi ise hemen her şeyi sağlar."
 permalink: "/tr/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar'a göre Leonida'nın kalbindeki Ambrosia'da bir şeker rafinerisi işleri, yerel motorcu çetesi ise hemen her şeyi sağlar. Bir ekran görüntüsünde bir…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

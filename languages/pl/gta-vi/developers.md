@@ -3,6 +3,7 @@ title: "Dla twórców"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/pl/gta-vi/developers.html"
+icon: "code"
 description: "Jak wygląda sytuacja GTA VI dla osób tworzących skrypty i serwery, stan na 17 grudnia 2026. Krótko: gra jest tylko na konsolach i nic nie ogłoszono dla PC…"
 lang: "pl"
 generated: true

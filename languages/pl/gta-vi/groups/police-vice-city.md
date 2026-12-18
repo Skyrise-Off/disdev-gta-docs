@@ -3,8 +3,8 @@ title: "Policja w Vice City"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/police-vice-city.html"
 description: "Zrzut ekranu z Vice City pokazuje policjanta zakładającego kajdanki dwóm kobietom przy radiowozie, a drugiego policjanta wskazującego ziemię."
+permalink: "/pl/gta-vi/groups/police-vice-city.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

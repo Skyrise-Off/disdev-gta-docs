@@ -3,8 +3,8 @@ title: "Tactical Response Unit / Special Task Force"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Bundesbehördliche bewaffnete Einsatzeinheit unter NOOSE."
 permalink: "/de/gta-vi/groups/tactical-response-unit-special-task-force.html"
-description: "Bundesbehördliche bewaffnete Einsatzeinheit unter NOOSE. In diesem Spiel heißt sie Special Task Force und rückt ab fünf Sternen in blauer Digitaltarnung an;…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

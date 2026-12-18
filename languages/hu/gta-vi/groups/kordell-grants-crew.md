@@ -3,8 +3,8 @@ title: "Kordell Grant csapata"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Testépítőkből álló rablócsapat, a Vice Beach-i Ajax Gymben székel; Raul Bautista egykori társai."
 permalink: "/hu/gta-vi/groups/kordell-grants-crew.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Garde des agences bancaires et transporte de l'argent à travers l'État dans des fourgons blindés blancs et bleus."
 permalink: "/fr/gta-vi/groups/bravo-security.html"
-description: "Garde des agences bancaires et transporte de l'argent à travers l'État dans des fourgons blindés blancs et bleus. Livrée : blanc et bleu."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

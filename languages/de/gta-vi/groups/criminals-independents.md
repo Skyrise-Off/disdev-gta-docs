@@ -3,8 +3,8 @@ title: "Unabhängige Kriminelle (Sammelbegriff)"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Bezeichnung, die die Gang-Operationen-Liste des Spiels für 13 kleinere, über den Bundesstaat verteilte Verstecke verwendet, die zu keiner benannten Gang gehören."
 permalink: "/de/gta-vi/groups/criminals-independents.html"
-description: "Bezeichnung, die die Gang-Operationen-Liste des Spiels für 13 kleinere, über den Bundesstaat verteilte Verstecke verwendet, die zu keiner benannten Gang…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

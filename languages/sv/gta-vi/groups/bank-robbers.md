@@ -3,8 +3,8 @@ title: "Bankrånare"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
-permalink: "/sv/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautista presenteras som en luttrad bankrånare som alltid letar efter talanger som är redo att ta stora risker."
+permalink: "/sv/gta-vi/groups/bank-robbers.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

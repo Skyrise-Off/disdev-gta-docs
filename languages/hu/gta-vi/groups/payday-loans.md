@@ -3,8 +3,8 @@ title: "Fizetésnapi hitelezők kirablása"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Hét hitelező bolt (MoneyShift): fenyegesd meg a pénztárost, nyisd ki a hátsó szoba széfjét, rázd le a rendőröket."
 permalink: "/hu/gta-vi/groups/payday-loans.html"
-description: "Hét hitelező bolt (MoneyShift): fenyegesd meg a pénztárost, nyisd ki a hátsó szoba széfjét, rázd le a rendőröket. Szövetségesek: Yasmani Cabrera. Szerepel:…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

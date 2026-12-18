@@ -3,8 +3,8 @@ title: "Cellerica"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Grupo de marketing multinível voltado ao público feminino que parece uma marca de bem-estar e vende vapes Manifesticks misturados com crack."
 permalink: "/pt-br/gta-vi/groups/cellerica.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

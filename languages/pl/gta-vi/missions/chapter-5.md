@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 5
 has_toc: false
 permalink: "/pl/gta-vi/missions/chapter-5.html"
+icon: "flag"
 description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
@@ -16,19 +17,15 @@ generated: true
 
 Vice City.
 
-<section class="dd-mission"><p><strong>1. Bird in the Hand</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Penthouse, kwatera główna straży przybrzeżnej, Mile Zero</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Ukradnij helikopter do następnej operacji.</details></section>
-
-<section class="dd-mission"><p><strong>2. Taking Liberties</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Spa Gallo</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Przygotowania do kolejnego planu.</details></section>
-
-<section class="dd-mission"><p><strong>3. VC Baby</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">nieznana</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Mattia</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Penthouse Gallo</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Prośba o pomoc od przyjaciół.</details></section>
-
-<section class="dd-mission"><p><strong>4. Doggie Bag</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Vinny</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Statek wycieczkowy, straż przybrzeżna</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Ukradnij psa tropiącego narkotyki i zlokalizuj kontrabandę.</details></section>
-
-<section class="dd-mission"><p><strong>5. Operation Savage Glory</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Przesyłka rywali, kwatera główna straży przybrzeżnej</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Odzyskaj zajętą przesyłkę.</details></section>
-
-<section class="dd-mission"><p><strong>6. Protective Custody</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Abe</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Ostatnia seria zadań przed zakończeniem.</details></section>
-
-<section class="dd-mission"><p><strong>7. The End of the Road</strong></p><dl class="dd-facts"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Miejsce</dt><dd><span class="vval">Penthouse Gallo</span></dd></div><div><dt>Wiarygodność</dt><dd><span class="vval">Potwierdzone przez kilka źródeł</span></dd></div></dl><details class="dd-spoiler"><summary>Streszczenie (spoiler)</summary>Ostatnia misja fabularna; zakończenie zależy od relacji między dwoma bohaterami (twierdzenie z jednego źródła).</details></section>
+<div class="vgrid">
+<div class="vcard vcard--mission" id="c5-01-bird-in-the-hand"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-01-bird-in-the-hand.html" title="1. Bird in the Hand">1. Bird in the Hand</a><p class="vdesc">Penthouse, kwatera główna straży przybrzeżnej, Mile Zero</p><dl class="vfields vfields--wide"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Giorgio Gallo</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-02-taking-liberties"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-02-taking-liberties.html" title="2. Taking Liberties">2. Taking Liberties</a><p class="vdesc">Spa Gallo</p><dl class="vfields vfields--wide"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Giorgio Gallo</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-03-vc-baby"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-03-vc-baby.html" title="3. VC Baby">3. VC Baby</a><p class="vdesc">Penthouse Gallo</p><dl class="vfields vfields--wide"><div><dt>Postać</dt><dd><span class="vval">nieznana</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Mattia</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-04-doggie-bag"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-04-doggie-bag.html" title="4. Doggie Bag">4. Doggie Bag</a><p class="vdesc">Statek wycieczkowy, straż przybrzeżna</p><dl class="vfields vfields--wide"><div><dt>Postać</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Vinny</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-05-operation-savage-glory"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-05-operation-savage-glory.html" title="5. Operation Savage Glory">5. Operation Savage Glory</a><p class="vdesc">Przesyłka rywali, kwatera główna straży przybrzeżnej</p><dl class="vfields vfields--wide"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-06-protective-custody"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-06-protective-custody.html" title="6. Protective Custody">6. Protective Custody</a><dl class="vfields vfields--wide"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div><div><dt>Zleca</dt><dd><span class="vval">Abe</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-07-the-end-of-the-road"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-07-the-end-of-the-road.html" title="7. The End of the Road">7. The End of the Road</a><p class="vdesc">Penthouse Gallo</p><dl class="vfields vfields--wide"><div><dt>Postać</dt><dd><span class="vval">Jason i Lucia</span></dd></div></dl></div></div>
+</div>
 
 ## Źródła
 

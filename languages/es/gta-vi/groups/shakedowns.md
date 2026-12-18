@@ -3,8 +3,8 @@ title: "Cobros de protección"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Brian deja que Jason viva sin pagar alquiler mientras ayude con los cobros de la zona."
 permalink: "/es/gta-vi/groups/shakedowns.html"
-description: "Brian deja que Jason viva sin pagar alquiler mientras ayude con los cobros de la zona. El dúo de rap Real Dimez convirtió en dinero, con sus canciones, el…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

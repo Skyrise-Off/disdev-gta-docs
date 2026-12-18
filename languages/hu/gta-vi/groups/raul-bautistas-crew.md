@@ -3,8 +3,8 @@ title: "Raul Bautista rablócsapata"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A Stockyard környékéről irányított bankrabló csapat: egy hekker, egy kommunikációs és álcázási szakember, egy pilóta kapcsolat és egy toborzott biztonsági szakértő."
 permalink: "/hu/gta-vi/groups/raul-bautistas-crew.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

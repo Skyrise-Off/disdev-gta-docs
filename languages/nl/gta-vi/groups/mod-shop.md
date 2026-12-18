@@ -3,8 +3,8 @@ title: "Monteur bij Rideout Customs"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "De Rideout Customs Mod Shop is een item van de pre-order-edities."
 permalink: "/nl/gta-vi/groups/mod-shop.html"
-description: "De Rideout Customs Mod Shop is een item van de pre-order-edities. Een screenshot toont een monteur die onder een auto werkt terwijl een andere man naast het…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

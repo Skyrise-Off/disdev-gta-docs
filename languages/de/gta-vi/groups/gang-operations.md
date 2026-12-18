@@ -3,8 +3,8 @@ title: "Gang-Operationen (Verstecke überfallen)"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "39 Gang-Verstecke nach Bargeld, Drogen und Sammelobjekten überfallen."
 permalink: "/de/gta-vi/groups/gang-operations.html"
-description: "39 Gang-Verstecke nach Bargeld, Drogen und Sammelobjekten überfallen. Ein Ort zählt, sobald Tresor, wichtige Sammelobjekte und Drogen mitgenommen sind; der…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

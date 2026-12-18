@@ -4,8 +4,9 @@ parent: "Bandák, frakciók és foglalkozások"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/hu/gta-vi/groups/jobs.html"
 description: "Tevékenységek, mellékes munkák és pénzkeresési módok."
+permalink: "/hu/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "hu"
 generated: true
 ---

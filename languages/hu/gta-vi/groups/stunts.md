@@ -3,8 +3,8 @@ title: "Mutatványok"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "397 mutatvány négy fajtában: 130 stunt jump, 202 híd alatti repülés, 40 késrepülés (csak Vice-Dale Countyban) és 25 base jump."
 permalink: "/hu/gta-vi/groups/stunts.html"
-description: "397 mutatvány négy fajtában: 130 stunt jump, 202 híd alatti repülés, 40 késrepülés (csak Vice-Dale Countyban) és 25 base jump. Szerepel: AudaCity Stunts."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

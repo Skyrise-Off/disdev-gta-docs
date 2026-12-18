@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Jonge crew uit Southside in Vice City, bekend om virale video's en roekeloos geweld."
 permalink: "/nl/gta-vi/groups/ptt-youngin.html"
-description: "Jonge crew uit Southside in Vice City, bekend om virale video's en roekeloos geweld. Haar terrein kan worden overvallen via de bonus van de Illegal Goods Store."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

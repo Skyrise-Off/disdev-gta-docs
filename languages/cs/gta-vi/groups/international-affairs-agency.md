@@ -3,8 +3,8 @@ title: "International Affairs Agency (IAA)"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Tajná zpravodajská agentura, v roce 2026 stále aktivní; Cal Hampton se Jasona ptá na spojení s IAA a Pilot Pete věří, že ho loví."
 permalink: "/cs/gta-vi/groups/international-affairs-agency.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

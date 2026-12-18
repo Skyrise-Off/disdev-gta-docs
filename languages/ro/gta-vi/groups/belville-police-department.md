@@ -3,8 +3,8 @@ title: "Belville Police Department (BPD)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Poliția din Belville, cu mașini oferite de Cellerica."
 permalink: "/ro/gta-vi/groups/belville-police-department.html"
-description: "Poliția din Belville, cu mașini oferite de Cellerica. Deviză: Manifesting Order & Peace și Protect Order Serve. Livrea: verde și alb. Aliați: Cellerica…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

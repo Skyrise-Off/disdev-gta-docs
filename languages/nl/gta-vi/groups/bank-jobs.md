@@ -3,8 +3,8 @@ title: "Bankklussen"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "22 banken: 14 kleine filialen met loketten (plunder de kassalade en de kluis) en 8 grote met kluizen die alleen opengaan als een geldwagen levert."
 permalink: "/nl/gta-vi/groups/bank-jobs.html"
-description: "22 banken: 14 kleine filialen met loketten (plunder de kassalade en de kluis) en 8 grote met kluizen die alleen opengaan als een geldwagen levert. Een…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

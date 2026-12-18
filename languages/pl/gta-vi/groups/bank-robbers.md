@@ -3,8 +3,8 @@ title: "Rabusie banków"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautista jest przedstawiony jako doświadczony rabuś banków, który zawsze szuka talentów gotowych na duże ryzyko."
+permalink: "/pl/gta-vi/groups/bank-robbers.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

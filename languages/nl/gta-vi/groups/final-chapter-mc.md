@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Outlaw-motorclub van Ambrosia, opgericht in 1982, met openbare liefdadigheidsevenementen en privé meth-productie, afpersing en racketeering."
 permalink: "/nl/gta-vi/groups/final-chapter-mc.html"
-description: "Outlaw-motorclub van Ambrosia, opgericht in 1982, met openbare liefdadigheidsevenementen en privé meth-productie, afpersing en racketeering. Bondgenoot van…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

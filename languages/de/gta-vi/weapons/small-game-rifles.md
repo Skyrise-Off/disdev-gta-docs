@@ -3,9 +3,9 @@ title: "Kleinwildgewehre"
 parent: "Waffen"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Kleinwildgewehre. Die 66 Standardwaffen nach Kategorie, mit Hersteller und Bezugsquelle."
 permalink: "/de/gta-vi/weapons/small-game-rifles.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
+icon: "focus-2"
 lang: "de"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Kleinwildgewehre
 
-| Waffe | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|
-| **Wortham W-22**<br><small>Hersteller: Wortham</small> | Belohnung einer Aktivität oder Questreihe <small>(Jagd-Questreihe als Jason) oder HUNT</small> | Eine Quelle |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Belohnung einer Aktivität oder Questreihe <small>(Jagd-Questreihe als Jason) oder HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+</div>
 
 ## Quellen
 

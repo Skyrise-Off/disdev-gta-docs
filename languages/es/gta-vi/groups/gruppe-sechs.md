@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Empresa de furgones blindados."
 permalink: "/es/gta-vi/groups/gruppe-sechs.html"
-description: "Empresa de furgones blindados. El wiki lista un solo vehículo para este juego, el Stockade, que se ve robado en el tráiler. No hay documentados lugares,…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

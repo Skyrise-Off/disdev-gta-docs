@@ -3,8 +3,8 @@ title: "Mecanic la Rideout Customs"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Rideout Customs Mod Shop este un element al edițiilor cu precomandă."
 permalink: "/ro/gta-vi/groups/mod-shop.html"
-description: "Rideout Customs Mod Shop este un element al edițiilor cu precomandă. O captură de ecran arată un mecanic care lucrează sub o mașină în interior, în timp ce…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

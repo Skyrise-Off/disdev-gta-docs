@@ -3,8 +3,8 @@ title: "Mergulho atrás de tesouros (Island Dreams)"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Kenton Rees manda o jogador a locais de mergulho em busca de achados que ele revende; também há fretamentos de barco e uma missão de despedida de solteiro."
 permalink: "/pt-br/gta-vi/groups/treasure-diving.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

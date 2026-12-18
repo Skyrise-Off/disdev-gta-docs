@@ -3,9 +3,9 @@ title: "Pušky na drobnou zvěř"
 parent: "Zbraně"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Pušky na drobnou zvěř. 66 standardních zbraní podle kategorie, s výrobcem a místem získání."
 permalink: "/cs/gta-vi/weapons/small-game-rifles.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
+icon: "focus-2"
 lang: "cs"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Pušky na drobnou zvěř
 
-| Zbraň | Kde ji získat | Spolehlivost |
-|---|---|---|
-| **Wortham W-22**<br><small>Výrobce: Wortham</small> | Odměna za aktivitu nebo úkol <small>(lovecká dějová linie za Jasona) nebo HUNT</small> | Jeden zdroj |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Odměna za aktivitu nebo úkol <small>(lovecká dějová linie za Jasona) nebo HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+</div>
 
 ## Zdroje
 

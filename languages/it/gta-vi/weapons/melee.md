@@ -3,9 +3,9 @@ title: "Armi da mischia"
 parent: "Armi"
 grand_parent: "GTA VI"
 nav_order: 11
-has_toc: false
+description: "Armi da mischia. Le 66 armi standard per categoria, con produttore e dove ottenerle."
 permalink: "/it/gta-vi/weapons/melee.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
+icon: "sword"
 lang: "it"
 generated: true
 ---
@@ -14,17 +14,17 @@ generated: true
 
 # Armi da mischia
 
-| Arma | Dove ottenerla | Affidabilità |
-|---|---|---|
-| **Baseball Bat** | Si trova nel mondo <small>(terrazza sulla spiaggia, Key Lento)</small> | Una sola fonte |
-| **Brass Knuckles** | Ammu-Nation | Una sola fonte |
-| **Hammer** | Si trova nel mondo <small>(depositi di attrezzi)</small> | Una sola fonte |
-| **Golf Club** | Si trova nel mondo <small>(sotto un portico, Key Lento)</small> | Una sola fonte |
-| **Knife** | Ammu-Nation <small>(i tipi variano) o esplorazione</small> | Una sola fonte |
-| **Heavy-Duty Blade** | Non indicato dalla fonte | Una sola fonte |
-| **Wrench** | Si trova nel mondo <small>(Key Lento)</small> | Una sola fonte |
-| **Pool Cue** | Non indicato dalla fonte | Una sola fonte |
-| **Switchblade** | Ammu-Nation | Una sola fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="baseball-bat"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/baseball-bat.html" title="Baseball Bat">Baseball Bat</a><p class="vdesc">Si trova nel mondo <small>(terrazza sulla spiaggia, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="brass-knuckles"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/brass-knuckles.html" title="Brass Knuckles">Brass Knuckles</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hammer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hammer.html" title="Hammer">Hammer</a><p class="vdesc">Si trova nel mondo <small>(depositi di attrezzi)</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="golf-club"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/golf-club.html" title="Golf Club">Golf Club</a><p class="vdesc">Si trova nel mondo <small>(sotto un portico, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="knife"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/knife.html" title="Knife">Knife</a><p class="vdesc">Ammu-Nation <small>(i tipi variano) o esplorazione</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="heavy-duty-blade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/heavy-duty-blade.html" title="Heavy-Duty Blade">Heavy-Duty Blade</a><p class="vdesc">Non indicato dalla fonte</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wrench"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wrench.html" title="Wrench">Wrench</a><p class="vdesc">Si trova nel mondo <small>(Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="pool-cue"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/pool-cue.html" title="Pool Cue">Pool Cue</a><p class="vdesc">Non indicato dalla fonte</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="switchblade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/switchblade.html" title="Switchblade">Switchblade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fonti
 

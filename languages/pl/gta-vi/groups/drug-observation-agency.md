@@ -3,8 +3,8 @@ title: "Drug Observation Agency (DOA)"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Federalna agencja antynarkotykowa znana tylko z ostrzeżenia dla turystów przed fałszywymi agentami DOA oraz z plakatów; reporter telewizyjny błędnie nazywa agentów LTF agentami DOA."
 permalink: "/pl/gta-vi/groups/drug-observation-agency.html"
-description: "Federalna agencja antynarkotykowa znana tylko z ostrzeżenia dla turystów przed fałszywymi agentami DOA oraz z plakatów; reporter telewizyjny błędnie nazywa…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

@@ -3,6 +3,7 @@ title: "Voor ontwikkelaars"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/nl/gta-vi/developers.html"
+icon: "code"
 description: "Waar GTA VI staat voor mensen die scripts en servers maken, per 17 december 2026. Het korte antwoord: de game is er alleen op consoles en er is niets…"
 lang: "nl"
 generated: true

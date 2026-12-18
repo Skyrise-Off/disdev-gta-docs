@@ -3,8 +3,8 @@ title: "Kingfishers"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Gäng i Grassrivers-sumpen som flyttar droger och smuggelgods från kusten och driver en svart marknad för exotiska djur."
 permalink: "/sv/gta-vi/groups/kingfishers.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

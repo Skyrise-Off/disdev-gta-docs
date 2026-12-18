@@ -3,8 +3,8 @@ title: "De crew van Kordell Grant"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Overvalcrew van bodybuilders met als thuisbasis Ajax Gym in Vice Beach; voormalige partners van Raul Bautista."
 permalink: "/nl/gta-vi/groups/kordell-grants-crew.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

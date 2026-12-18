@@ -3,8 +3,8 @@ title: "Hélicoptère de presse"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
-permalink: "/fr/gta-vi/groups/news-helicopter.html"
 description: "Une capture montre un hélicoptère de presse survolant une crête boisée du Mount Kalaga National Park."
+permalink: "/fr/gta-vi/groups/news-helicopter.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (rehinci ve kuyumcular)"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "35 rehinci ve mücevher dükkânı: vitrini kır, arka odadaki kasayı soy, malları alıcılara sat."
 permalink: "/tr/gta-vi/groups/smash-n-grabs.html"
-description: "35 rehinci ve mücevher dükkânı: vitrini kır, arka odadaki kasayı soy, malları alıcılara sat. Müttefikler: Yasmani Cabrera. Görüldüğü yerler: Coffee…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

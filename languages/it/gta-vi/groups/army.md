@@ -3,8 +3,8 @@ title: "Esercito"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Jason ha servito nell'esercito prima di tornare nelle Keys."
 permalink: "/it/gta-vi/groups/army.html"
-description: "Jason ha servito nell'esercito prima di tornare nelle Keys. Fa parte del suo passato e non viene mostrata alcuna unità dell'esercito."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Cellerica"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Grupo de marketing multinivel centrado en mujeres que parece una marca de bienestar y vende vapeadores Manifesticks adulterados con crack."
 permalink: "/es/gta-vi/groups/cellerica.html"
-description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

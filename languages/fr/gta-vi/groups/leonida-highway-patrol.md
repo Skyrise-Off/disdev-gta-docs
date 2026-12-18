@@ -3,8 +3,8 @@ title: "Leonida Highway Patrol (LHP)"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Police routière de tout l'État ; poste sur l'US Route 628 dans le comté de Lummox."
 permalink: "/fr/gta-vi/groups/leonida-highway-patrol.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

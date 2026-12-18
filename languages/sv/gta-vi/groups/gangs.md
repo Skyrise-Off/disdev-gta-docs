@@ -4,8 +4,9 @@ parent: "Gäng, fraktioner och yrken"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Gäng, team och kriminella grupper."
 permalink: "/sv/gta-vi/groups/gangs.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
+icon: "users"
 lang: "sv"
 generated: true
 ---

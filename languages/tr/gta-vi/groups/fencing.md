@@ -3,8 +3,8 @@ title: "Alıcılar (çalıntı mal ve araç satışı)"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Çalıntı mal veya araç satın alan karakterler: Yasmani Cabrera (Tropik Haze: mücevher, işaretli banknotlar), Moses Watkins (Watkins Auto Parts: takip cihazı olmayan araçlar), Randy Kozlov (Leonida Auto World: araçlar), Tyrone Russo ve Dunk Porter."
 permalink: "/tr/gta-vi/groups/fencing.html"
-description: "Çalıntı mal veya araç satın alan karakterler: Yasmani Cabrera (Tropik Haze: mücevher, işaretli banknotlar), Moses Watkins (Watkins Auto Parts: takip cihazı…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

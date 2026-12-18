@@ -3,8 +3,8 @@ title: "Ambrosia Police Department (APD)"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Politie van Ambrosia die als corrupt wordt beschreven: ze negeert de misdaden van Final Chapter MC."
 permalink: "/nl/gta-vi/groups/ambrosia-police-department.html"
-description: "Politie van Ambrosia die als corrupt wordt beschreven: ze negeert de misdaden van Final Chapter MC. In officieel artwork achter Jason bij een tankstation te…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

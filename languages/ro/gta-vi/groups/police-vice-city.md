@@ -3,8 +3,8 @@ title: "Poliția din Vice City"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
-permalink: "/ro/gta-vi/groups/police-vice-city.html"
 description: "O captură de ecran din Vice City arată un polițist care încătușează două femei lângă o mașină de poliție, în timp ce un al doilea polițist arată spre pământ."
+permalink: "/ro/gta-vi/groups/police-vice-city.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

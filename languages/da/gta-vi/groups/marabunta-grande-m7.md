@@ -3,8 +3,8 @@ title: "Marabunta Grande (M7)"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Salvadoransk gadebande i Hamlet, ledet af Terro, kendt for vold, afpresning og metamfetamin."
 permalink: "/da/gta-vi/groups/marabunta-grande-m7.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

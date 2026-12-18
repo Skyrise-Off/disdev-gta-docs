@@ -3,8 +3,8 @@ title: "Helikopter telewizyjny"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/news-helicopter.html"
 description: "Zrzut ekranu pokazuje helikopter telewizyjny lecący nad zalesionym grzbietem w Mount Kalaga National Park."
+permalink: "/pl/gta-vi/groups/news-helicopter.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

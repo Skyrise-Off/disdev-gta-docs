@@ -4,8 +4,9 @@ parent: "Bander, fraktioner og erhverv"
 grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
-permalink: "/da/gta-vi/groups/factions.html"
 description: "Politi, agenturer, fængsler og privat sikkerhed."
+permalink: "/da/gta-vi/groups/factions.html"
+icon: "flag"
 lang: "da"
 generated: true
 ---

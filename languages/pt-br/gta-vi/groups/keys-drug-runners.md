@@ -3,8 +3,8 @@ title: "Os traficantes das Keys"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Jason trabalhou para traficantes locais nas Keys depois de sair do Exército."
 permalink: "/pt-br/gta-vi/groups/keys-drug-runners.html"
-description: "Jason trabalhou para traficantes locais nas Keys depois de sair do Exército. Brian Heder é descrito como um traficante clássico da era de ouro do…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

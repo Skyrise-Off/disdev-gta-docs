@@ -3,8 +3,8 @@ title: "Herausforderungen"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
-permalink: "/de/gta-vi/groups/challenges.html"
 description: "80 optionale Ziele in acht Kategorien: Kampf, Kriminalität, Erkundung, Fitness, Einkaufen, Sport, Überleben, Fahrzeug."
+permalink: "/de/gta-vi/groups/challenges.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Armata (Mile Zero Air Station)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
-permalink: "/ro/gta-vi/groups/military.html"
 description: "Forțe armate arătate la Mile Zero Air Station (Goose Key); personalul poartă Woodland MARPAT și haine verde-măsliniu."
+permalink: "/ro/gta-vi/groups/military.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (prêteurs sur gages et bijoutiers)"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "35 prêteurs sur gages et bijouteries : briser la vitrine, piller le coffre de l'arrière-boutique, revendre le butin à des receleurs."
 permalink: "/fr/gta-vi/groups/smash-n-grabs.html"
-description: "35 prêteurs sur gages et bijouteries : briser la vitrine, piller le coffre de l'arrière-boutique, revendre le butin à des receleurs. Alliés : Yasmani…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

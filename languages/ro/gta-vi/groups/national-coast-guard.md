@@ -3,8 +3,8 @@ title: "National Coast Guard (NCG)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Divizie a National Office of Security Enforcement."
 permalink: "/ro/gta-vi/groups/national-coast-guard.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

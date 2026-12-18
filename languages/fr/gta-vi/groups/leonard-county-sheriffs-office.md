@@ -3,8 +3,8 @@ title: "Leonard County Sheriff's Office (LCSO)"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Shérif du comté de Leonard, vert et blanc."
 permalink: "/fr/gta-vi/groups/leonard-county-sheriffs-office.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

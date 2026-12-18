@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "I ranger mantengono l'ordine nei parchi ma non inseguono i giocatori ricercati e attaccarli non dà stelle."
 permalink: "/it/gta-vi/groups/national-park-rangers.html"
-description: "I ranger mantengono l'ordine nei parchi ma non inseguono i giocatori ricercati e attaccarli non dà stelle. Stazioni al Moreau Pass State Park e a Belpoint.…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

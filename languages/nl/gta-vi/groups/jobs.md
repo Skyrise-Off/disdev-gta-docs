@@ -4,8 +4,9 @@ parent: "Bendes, facties en beroepen"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/nl/gta-vi/groups/jobs.html"
 description: "Activiteiten, bijverdiensten en manieren om geld te verdienen."
+permalink: "/nl/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "nl"
 generated: true
 ---

@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Korucular parkların içinde düzeni sağlar ama aranan oyuncuları kovalamaz ve onlara saldırmak yıldız eklemez."
 permalink: "/tr/gta-vi/groups/national-park-rangers.html"
-description: "Korucular parkların içinde düzeni sağlar ama aranan oyuncuları kovalamaz ve onlara saldırmak yıldız eklemez. Moreau Pass State Park ve Belpoint'te…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

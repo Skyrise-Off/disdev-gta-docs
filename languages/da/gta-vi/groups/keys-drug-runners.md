@@ -3,8 +3,8 @@ title: "Narkosmuglerne på Keys"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Jason arbejdede for lokale narkosmuglere på Keys efter sin tid i hæren."
 permalink: "/da/gta-vi/groups/keys-drug-runners.html"
-description: "Jason arbejdede for lokale narkosmuglere på Keys efter sin tid i hæren. Brian Heder beskrives som en klassisk narkosmugler fra smuglingens gyldne tid på…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

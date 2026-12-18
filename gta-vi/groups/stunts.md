@@ -3,7 +3,7 @@ title: "Stunts"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "397 stunts in four kinds: 130 stunt jumps, 202 under-the-bridge flights, 40 knife flights (Vice-Dale County only) and 25 base jumps. Seen in: AudaCity Stunts."
+description: "397 stunts in four kinds: 130 stunt jumps, 202 under-the-bridge flights, 40 knife flights (Vice-Dale County only) and 25 base jumps."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

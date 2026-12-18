@@ -3,8 +3,8 @@ title: "Kordell Grants team"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Rånteam av bodybuilders med bas på Ajax Gym i Vice Beach; tidigare partner till Raul Bautista."
 permalink: "/sv/gta-vi/groups/kordell-grants-crew.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "A gangue de motoqueiros de Ambrosia"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "A Rockstar diz que, em Ambrosia, no coração de Leonida, uma refinaria de açúcar fornece os empregos e a gangue de motoqueiros local fornece quase todo o resto."
 permalink: "/pt-br/gta-vi/groups/ambrosia-bikers.html"
-description: "A Rockstar diz que, em Ambrosia, no coração de Leonida, uma refinaria de açúcar fornece os empregos e a gangue de motoqueiros local fornece quase todo o…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

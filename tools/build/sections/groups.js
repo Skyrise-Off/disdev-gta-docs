@@ -316,7 +316,7 @@ module.exports.buildViGroups = function buildViGroups(lang, s, TITLE) {
   newPage();
   const intro = D('gta-vi-groups.intro', VI_DATA.intro);
   const left = VI_DATA.left_out.map((x, k) => `- ${D(`gta-vi-groups.left-out-${k + 1}`, x, 'a kind of entry left out of the GTA VI groups on purpose')}`).join('\n');
-  page(lang, 'gta-vi/groups.md', { title: L2, parent: TITLE, nav_order: 4, has_children: true, has_toc: false,
+  page(lang, 'gta-vi/groups.md', { title: L2, parent: TITLE, nav_order: 4, has_children: true, has_toc: false, description: firstSentence(intro),
     cards: VI_SECTIONS.map(([sec, key, , art]) => ({ title: O.titles[key], url: link(lang, `/gta-vi/groups/${key}.html`), image: ART(art), badge: String(VI_DATA.sections.find(x => x.id === sec).items.length) })) }, `
 # ${L2}
 
@@ -336,7 +336,7 @@ ${consulted}${note()}
     newPage();
     const head = D(`gta-vi-groups.head-${sec}`, VI_DATA.heads[sec]);
     const cards = vgrid(items.map(it => entryCard(it, glyph)));
-    page(lang, `gta-vi/groups/${key}.md`, { title: O.titles[key], parent: L2, grand_parent: TITLE, nav_order: idx + 1, has_toc: false }, `
+    page(lang, `gta-vi/groups/${key}.md`, { title: O.titles[key], parent: L2, grand_parent: TITLE, nav_order: idx + 1, has_toc: false, description: firstSentence(head) }, `
 # ${O.titles[key]}
 
 ${head}
@@ -354,7 +354,7 @@ ${consulted}${note()}
       const conf = it.confidence ? X.l[{ official: 'confOfficial', confirmed: 'confConfirmed', single: 'confSingle', unverified: 'confUnverified' }[it.confidence]] : null;
       const facts = [[X.l.kind, esc(it.kind ? vKind(it) : '')], conf ? [X.l.confidence, esc(conf)] : null, it.place ? [O.f.place, esc(vPlace(it))] : null, chars ? [X.l.chars, `<a href="../characters.html">${esc(chars)}</a>`] : null].filter(x => x && x[1]);
       const text = it.spoiler ? `<details class="dd-spoiler"><summary>${esc(X.l.spoiler)}</summary>\n\n${vText(it)}\n\n</details>` : vText(it);
-      page(lang, `gta-vi/groups/${it.id}.md`, { title: vName(it), parent: O.titles[key], grand_parent: L2, nav_exclude: true }, `
+      page(lang, `gta-vi/groups/${it.id}.md`, { title: vName(it), parent: O.titles[key], grand_parent: L2, nav_exclude: true, description: firstSentence(vText(it)) }, `
 # ${vName(it)}
 
 ${text}

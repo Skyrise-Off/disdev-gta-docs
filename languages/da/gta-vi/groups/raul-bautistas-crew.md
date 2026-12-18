@@ -3,8 +3,8 @@ title: "Raul Bautistas heist-crew"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Bankrøver-crew ledet fra Stockyard-området: en hacker, en specialist i kommunikation og forklædning, en pilotkontakt og en hvervet sikkerhedsekspert."
 permalink: "/da/gta-vi/groups/raul-bautistas-crew.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

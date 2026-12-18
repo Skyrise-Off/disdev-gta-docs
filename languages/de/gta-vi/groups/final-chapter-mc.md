@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Outlaw-Motorradclub aus Ambrosia, gegründet 1982, mit öffentlichen Wohltätigkeitsveranstaltungen und privater Meth-Herstellung, Erpressung und Schutzgeldgeschäften."
 permalink: "/de/gta-vi/groups/final-chapter-mc.html"
-description: "Outlaw-Motorradclub aus Ambrosia, gegründet 1982, mit öffentlichen Wohltätigkeitsveranstaltungen und privater Meth-Herstellung, Erpressung und…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

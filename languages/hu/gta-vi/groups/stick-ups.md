@@ -3,8 +3,8 @@ title: "Stick-ups (boltrablások)"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "91 éjjel-nappali bolt, italbolt és gyorsétterem."
 permalink: "/hu/gta-vi/groups/stick-ups.html"
-description: "91 éjjel-nappali bolt, italbolt és gyorsétterem. Célozz az eladóra, vagy üsd le; a rendőröket kihívják; a fokozott biztonságú boltokban fegyveres őrök…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

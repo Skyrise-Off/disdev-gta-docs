@@ -3,8 +3,8 @@ title: "Submachine guns"
 parent: "Weapons"
 grand_parent: "GTA VI"
 nav_order: 3
-has_toc: false
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Submachine guns. The 66 standard weapons by category, with maker and where to get them."
+icon: "bolt"
 lang: "en"
 generated: true
 ---
@@ -13,16 +13,16 @@ generated: true
 
 # Submachine guns
 
-| Weapon | Where to get it | Confidence |
-|---|---|---|
-| **Wortham W-10**<br><small>Maker: Wortham</small> | Ammu-Nation | One source |
-| **Zhang Wu Type 9**<br><small>Maker: Zhang Wu</small> | Ammu-Nation | One source |
-| **BZI Vatra**<br><small>Maker: BZI</small> | Ammu-Nation | One source |
-| **Deever Tech DSG**<br><small>Maker: Deever Tech</small> | Ammu-Nation | One source |
-| **Schlamm DW-9**<br><small>Maker: Schlamm</small> | Ammu-Nation | One source |
-| **Vom Feuer VF5**<br><small>Maker: Vom Feuer</small> | Ammu-Nation | One source |
-| **Vom Feuer VF5C**<br><small>Maker: Vom Feuer</small> | Expanded Ammu-Nation only | One source |
-| **ADB PD-90**<br><small>Maker: ADB</small> | Expanded Ammu-Nation only | One source |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-10"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-10.html" title="Wortham W-10">Wortham W-10</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="zhang-wu-type-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/zhang-wu-type-9.html" title="Zhang Wu Type 9">Zhang Wu Type 9</a><span class="vsub vsub--none">Zhang Wu</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="bzi-vatra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/bzi-vatra.html" title="BZI Vatra">BZI Vatra</a><span class="vsub vsub--none">BZI</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-dsg"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-dsg.html" title="Deever Tech DSG">Deever Tech DSG</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="schlamm-dw-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/schlamm-dw-9.html" title="Schlamm DW-9">Schlamm DW-9</a><span class="vsub vsub--none">Schlamm</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5.html" title="Vom Feuer VF5">Vom Feuer VF5</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5c"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5c.html" title="Vom Feuer VF5C">Vom Feuer VF5C</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Expanded Ammu-Nation only</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-pd-90"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-pd-90.html" title="ADB PD-90">ADB PD-90</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Expanded Ammu-Nation only</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+</div>
 
 ## Sources
 

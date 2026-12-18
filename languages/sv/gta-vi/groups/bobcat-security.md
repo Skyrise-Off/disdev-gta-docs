@@ -3,8 +3,8 @@ title: "Bobcat Security"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
-permalink: "/sv/gta-vi/groups/bobcat-security.html"
 description: "Logotyp för ett övervakningskameramärke som syns över hela delstaten; inga fordon eller roll är dokumenterade."
+permalink: "/sv/gta-vi/groups/bobcat-security.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

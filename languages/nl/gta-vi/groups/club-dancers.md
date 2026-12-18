@@ -3,8 +3,8 @@ title: "Stripclub en danseressen"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Boobie Ike maakte van zijn straatinkomsten een zakenimperium van vastgoed, een stripclub en een opnamestudio."
 permalink: "/nl/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike maakte van zijn straatinkomsten een zakenimperium van vastgoed, een stripclub en een opnamestudio. Screenshots tonen een club in Vice City met…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

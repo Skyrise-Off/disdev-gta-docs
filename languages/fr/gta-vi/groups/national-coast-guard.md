@@ -3,8 +3,8 @@ title: "National Coast Guard (NCG)"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Division du National Office of Security Enforcement."
 permalink: "/fr/gta-vi/groups/national-coast-guard.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

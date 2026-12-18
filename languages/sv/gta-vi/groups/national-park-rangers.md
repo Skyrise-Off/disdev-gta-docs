@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Parkvakter upprätthåller ordningen i parkerna men jagar inte efterlysta spelare, och att attackera dem ger inga stjärnor."
 permalink: "/sv/gta-vi/groups/national-park-rangers.html"
-description: "Parkvakter upprätthåller ordningen i parkerna men jagar inte efterlysta spelare, och att attackera dem ger inga stjärnor. Stationer vid Moreau Pass State…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

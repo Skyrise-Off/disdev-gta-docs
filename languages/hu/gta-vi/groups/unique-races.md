@@ -3,8 +3,8 @@ title: "Egyedi versenyek"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "40 verseny hat helyszínen, nevezési és járműbérleti díjjal; az első helyezett többet kap, mint mindkettő együtt."
 permalink: "/hu/gta-vi/groups/unique-races.html"
-description: "40 verseny hat helyszínen, nevezési és járműbérleti díjjal; az első helyezett többet kap, mint mindkettő együtt. Egy megnyerése megnyitja a következőt.…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

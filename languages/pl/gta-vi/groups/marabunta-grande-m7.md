@@ -3,8 +3,8 @@ title: "Marabunta Grande (M7)"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Salwadorski gang uliczny w Hamlet, prowadzony przez Terro, znany z przemocy, wymuszeń i mety."
 permalink: "/pl/gta-vi/groups/marabunta-grande-m7.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

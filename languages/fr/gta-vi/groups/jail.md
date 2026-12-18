@@ -3,8 +3,8 @@ title: "Prison et Leonida Penitentiary"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Lucia a été emprisonnée au Leonida Penitentiary, selon sa biographie officielle."
 permalink: "/fr/gta-vi/groups/jail.html"
-description: "Lucia a été emprisonnée au Leonida Penitentiary, selon sa biographie officielle. Une capture montre deux femmes en combinaison orange et menottées dans une…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

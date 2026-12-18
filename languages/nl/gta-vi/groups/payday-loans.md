@@ -3,8 +3,8 @@ title: "Overvallen op kortlopende-leningwinkels"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Zeven leningwinkels (MoneyShift): bedreig de baliemedewerker, open de kluis in de achterkamer, ontsnap aan de politie."
 permalink: "/nl/gta-vi/groups/payday-loans.html"
-description: "Zeven leningwinkels (MoneyShift): bedreig de baliemedewerker, open de kluis in de achterkamer, ontsnap aan de politie. Bondgenoten: Yasmani Cabrera. Te zien…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

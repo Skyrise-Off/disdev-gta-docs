@@ -3,8 +3,8 @@ title: "Lummox County Sheriff's Office (LSO)"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Šerif Lummox County s jednotkou SWAT Special Response Unit; nemá vlastní stanici, auta parkují u stanice Highway Patrol v Moreau."
 permalink: "/cs/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Šerif Lummox County s jednotkou SWAT Special Response Unit; nemá vlastní stanici, auta parkují u stanice Highway Patrol v Moreau. Polepy: černá a zlatá,…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

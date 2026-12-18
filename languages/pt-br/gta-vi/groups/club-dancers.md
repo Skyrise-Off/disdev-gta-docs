@@ -3,8 +3,8 @@ title: "Casa de strip-tease e dançarinas"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Boobie Ike transformou seus ganhos de rua em um império de negócios com imóveis, uma casa de strip-tease e um estúdio de gravação."
 permalink: "/pt-br/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike transformou seus ganhos de rua em um império de negócios com imóveis, uma casa de strip-tease e um estúdio de gravação. Capturas de tela mostram…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

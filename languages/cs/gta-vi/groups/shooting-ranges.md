@@ -3,8 +3,8 @@ title: "Střelnice"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/shooting-ranges.html"
 description: "42 střeleckých výzev na střelnicích Rodgers Ranch v Port Gellhorn a střelnicích Griffin, většinou ve Vice City."
+permalink: "/cs/gta-vi/groups/shooting-ranges.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

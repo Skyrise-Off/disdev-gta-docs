@@ -3,8 +3,8 @@ title: "Samkørsel og taxaer (spilleren som passager)"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Appen RydeMe og taxaselskaber giver hurtig transport; hver hovedperson kan tilkalde en taxa."
 permalink: "/da/gta-vi/groups/ride-hailing-and-taxis.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

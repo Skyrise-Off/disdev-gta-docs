@@ -3,9 +3,9 @@ title: "Robbanószerek"
 parent: "Fegyverek"
 grand_parent: "GTA VI"
 nav_order: 12
-has_toc: false
+description: "Robbanószerek. A 66 alapfegyver kategóriánként, gyártóval és beszerzési hellyel."
 permalink: "/hu/gta-vi/weapons/explosives.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
+icon: "bomb"
 lang: "hu"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Robbanószerek
 
-| Fegyver | Hol szerezhető be | Megbízhatóság |
-|---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(robbanószer-készlet, nem megerősített)</small> | Egy forrás |
-| **Frag Grenade** | Ammu-Nation | Egy forrás |
-| **Molotov** | Ammu-Nation <small>(robbanószer-készlet, nem megerősített)</small> | Egy forrás |
-| **Sticky Bomb** | Ammu-Nation | Egy forrás |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="flash-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/flash-grenade.html" title="Flash Grenade">Flash Grenade</a><p class="vdesc">Ammu-Nation <small>(robbanószer-készlet, nem megerősített)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="frag-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/frag-grenade.html" title="Frag Grenade">Frag Grenade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="molotov"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/molotov.html" title="Molotov">Molotov</a><p class="vdesc">Ammu-Nation <small>(robbanószer-készlet, nem megerősített)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="sticky-bomb"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/sticky-bomb.html" title="Sticky Bomb">Sticky Bomb</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+</div>
 
 ## Források
 

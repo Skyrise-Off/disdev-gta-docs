@@ -3,8 +3,8 @@ title: "Curse unice"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "40 de curse în șase locații, cu taxe de intrare și de închiriere a vehiculului; locul întâi plătește mai mult decât ambele."
 permalink: "/ro/gta-vi/groups/unique-races.html"
-description: "40 de curse în șase locații, cu taxe de intrare și de închiriere a vehiculului; locul întâi plătește mai mult decât ambele. Câștigarea uneia o deblochează…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

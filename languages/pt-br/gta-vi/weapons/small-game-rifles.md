@@ -3,9 +3,9 @@ title: "Rifles de caça pequena"
 parent: "Armas"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Rifles de caça pequena. As 66 armas padrão por categoria, com fabricante e onde obtê-las."
 permalink: "/pt-br/gta-vi/weapons/small-game-rifles.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
+icon: "focus-2"
 lang: "pt-br"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Rifles de caça pequena
 
-| Arma | Onde obter | Confiabilidade |
-|---|---|---|
-| **Wortham W-22**<br><small>Fabricante: Wortham</small> | Recompensa de uma atividade ou missão <small>(série de missões de caça com Jason) ou HUNT</small> | Uma só fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Recompensa de uma atividade ou missão <small>(série de missões de caça com Jason) ou HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fontes
 

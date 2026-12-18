@@ -3,8 +3,8 @@ title: "Nachrichtenhubschrauber"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
-permalink: "/de/gta-vi/groups/news-helicopter.html"
 description: "Ein Screenshot zeigt einen Nachrichtenhubschrauber, der über einen bewaldeten Kamm des Mount Kalaga National Park fliegt."
+permalink: "/de/gta-vi/groups/news-helicopter.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

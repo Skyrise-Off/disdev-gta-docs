@@ -3,7 +3,7 @@ title: "Fences (selling stolen goods and cars)"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery, marked bills), Moses Watkins (Watkins Auto Parts: cars without trackers),…"
+description: "Characters who buy stolen goods or cars: Yasmani Cabrera (Tropik Haze: jewellery, marked bills), Moses Watkins (Watkins Auto Parts: cars without trackers), Randy Kozlov (Leonida Auto World: cars), Tyrone Russo and Dunk Porter."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

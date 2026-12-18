@@ -3,8 +3,8 @@ title: "Prigione e Leonida Penitentiary"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Secondo la sua biografia ufficiale, Lucia è stata rinchiusa nel Leonida Penitentiary."
 permalink: "/it/gta-vi/groups/jail.html"
-description: "Secondo la sua biografia ufficiale, Lucia è stata rinchiusa nel Leonida Penitentiary. Uno screenshot mostra due donne in tuta arancione, ammanettate, in una…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

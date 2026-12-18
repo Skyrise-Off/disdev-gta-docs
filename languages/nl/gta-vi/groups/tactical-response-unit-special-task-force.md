@@ -3,8 +3,8 @@ title: "Tactical Response Unit / Special Task Force"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Federale gewapende interventie-eenheid onder NOOSE."
 permalink: "/nl/gta-vi/groups/tactical-response-unit-special-task-force.html"
-description: "Federale gewapende interventie-eenheid onder NOOSE. In deze game heet ze Special Task Force en rukt ze vanaf vijf sterren uit in blauwe digitale camouflage;…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

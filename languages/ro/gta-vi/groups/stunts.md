@@ -3,8 +3,8 @@ title: "Cascadorii"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "397 de cascadorii de patru feluri: 130 de salturi cu vehiculul, 202 treceri pe sub poduri, 40 de zboruri printre lame (doar în Vice-Dale County) și 25 de salturi base jump."
 permalink: "/ro/gta-vi/groups/stunts.html"
-description: "397 de cascadorii de patru feluri: 130 de salturi cu vehiculul, 202 treceri pe sub poduri, 40 de zboruri printre lame (doar în Vice-Dale County) și 25 de…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

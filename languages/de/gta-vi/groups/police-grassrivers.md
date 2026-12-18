@@ -3,8 +3,8 @@ title: "Verfolgungsjagd in den Grassrivers"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Ein Screenshot der Grassrivers zeigt einen Hubschrauber und zwei Streifenwagen, die einen Pick-up durch einen Sumpf mit Alligatoren jagen, mit einem Airboat im Hintergrund."
 permalink: "/de/gta-vi/groups/police-grassrivers.html"
-description: "Ein Screenshot der Grassrivers zeigt einen Hubschrauber und zwei Streifenwagen, die einen Pick-up durch einen Sumpf mit Alligatoren jagen, mit einem Airboat…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

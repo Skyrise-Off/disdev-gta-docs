@@ -3,8 +3,8 @@ title: "Belville Police Department (BPD)"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Politiet i Belville, med biler stillet til rådighed af Cellerica."
 permalink: "/da/gta-vi/groups/belville-police-department.html"
-description: "Politiet i Belville, med biler stillet til rådighed af Cellerica. Mottoerne Manifesting Order & Peace og Protect Order Serve. Bemaling: grøn og hvid.…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

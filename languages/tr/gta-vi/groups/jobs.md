@@ -4,8 +4,9 @@ parent: "Çeteler, gruplar ve meslekler"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/tr/gta-vi/groups/jobs.html"
 description: "Etkinlikler, yan işler ve para kazanma yolları."
+permalink: "/tr/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "tr"
 generated: true
 ---

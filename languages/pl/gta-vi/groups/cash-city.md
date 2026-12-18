@@ -3,8 +3,8 @@ title: "Cash City"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Gang z Vice-Dale County wynajęty do ochrony przez rapera DWNPLY."
 permalink: "/pl/gta-vi/groups/cash-city.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

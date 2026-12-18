@@ -3,8 +3,8 @@ title: "Drug Observation Agency (DOA)"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Bundesbehörde zur Drogenbekämpfung, nur durch eine Touristenwarnung vor falschen DOA-Agenten und durch Plakate zu sehen; ein Nachrichtenreporter nennt LTF-Agenten fälschlich DOA."
 permalink: "/de/gta-vi/groups/drug-observation-agency.html"
-description: "Bundesbehörde zur Drogenbekämpfung, nur durch eine Touristenwarnung vor falschen DOA-Agenten und durch Plakate zu sehen; ein Nachrichtenreporter nennt…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

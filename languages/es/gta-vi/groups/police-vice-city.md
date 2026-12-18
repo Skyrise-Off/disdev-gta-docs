@@ -3,8 +3,8 @@ title: "Policía en Vice City"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
-permalink: "/es/gta-vi/groups/police-vice-city.html"
 description: "Una captura de Vice City muestra a un agente esposando a dos mujeres junto a un coche de policía, con un segundo agente señalando al suelo."
+permalink: "/es/gta-vi/groups/police-vice-city.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Loty przemytnicze i rejsy łodziami"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Przerzuty narkotyków i broni dla ekipy Briana Hedera i Pilota Pete'a, w tym pięcioczęściowy łańcuch The Last Mile."
 permalink: "/pl/gta-vi/groups/smuggling-flights.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

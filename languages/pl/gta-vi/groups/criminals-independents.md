@@ -3,8 +3,8 @@ title: "Niezależni przestępcy (zbiorczo)"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/criminals-independents.html"
 description: "Etykieta używana na liście operacji gangów w grze dla 13 mniejszych kryjówek rozsianych po stanie, które nie należą do żadnego nazwanego gangu."
+permalink: "/pl/gta-vi/groups/criminals-independents.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

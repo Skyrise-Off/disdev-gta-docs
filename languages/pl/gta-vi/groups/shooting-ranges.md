@@ -3,8 +3,8 @@ title: "Strzelnice"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/shooting-ranges.html"
 description: "42 wyzwania strzeleckie na strzelnicach Rodgers Ranch w Port Gellhorn i strzelnicach Griffin, głównie w Vice City."
+permalink: "/pl/gta-vi/groups/shooting-ranges.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

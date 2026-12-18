@@ -3,9 +3,9 @@ title: "Explosivos"
 parent: "Armas"
 grand_parent: "GTA VI"
 nav_order: 12
-has_toc: false
+description: "Explosivos. As 66 armas padrão por categoria, com fabricante e onde obtê-las."
 permalink: "/pt-br/gta-vi/weapons/explosives.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
+icon: "bomb"
 lang: "pt-br"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Explosivos
 
-| Arma | Onde obter | Confiabilidade |
-|---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(estoque de explosivos, não confirmado)</small> | Uma só fonte |
-| **Frag Grenade** | Ammu-Nation | Uma só fonte |
-| **Molotov** | Ammu-Nation <small>(estoque de explosivos, não confirmado)</small> | Uma só fonte |
-| **Sticky Bomb** | Ammu-Nation | Uma só fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="flash-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/flash-grenade.html" title="Flash Grenade">Flash Grenade</a><p class="vdesc">Ammu-Nation <small>(estoque de explosivos, não confirmado)</small></p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="frag-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/frag-grenade.html" title="Frag Grenade">Frag Grenade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="molotov"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/molotov.html" title="Molotov">Molotov</a><p class="vdesc">Ammu-Nation <small>(estoque de explosivos, não confirmado)</small></p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="sticky-bomb"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/sticky-bomb.html" title="Sticky Bomb">Sticky Bomb</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fontes
 

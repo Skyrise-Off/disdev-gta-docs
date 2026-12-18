@@ -3,8 +3,8 @@ title: "Giorgio Gallos ORCA-team"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Före detta ORCA-operatörer i flottan som Giorgio Gallo har anlitat för en narkotikaoperation vid kusten."
 permalink: "/sv/gta-vi/groups/giorgios-orca-team.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

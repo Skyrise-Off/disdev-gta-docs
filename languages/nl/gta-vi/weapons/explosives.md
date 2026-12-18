@@ -3,9 +3,9 @@ title: "Explosieven"
 parent: "Wapens"
 grand_parent: "GTA VI"
 nav_order: 12
-has_toc: false
+description: "Explosieven. De 66 standaardwapens per categorie, met fabrikant en waar je ze krijgt."
 permalink: "/nl/gta-vi/weapons/explosives.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
+icon: "bomb"
 lang: "nl"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Explosieven
 
-| Wapen | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(explosievenvoorraad, niet bevestigd)</small> | Eén bron |
-| **Frag Grenade** | Ammu-Nation | Eén bron |
-| **Molotov** | Ammu-Nation <small>(explosievenvoorraad, niet bevestigd)</small> | Eén bron |
-| **Sticky Bomb** | Ammu-Nation | Eén bron |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="flash-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/flash-grenade.html" title="Flash Grenade">Flash Grenade</a><p class="vdesc">Ammu-Nation <small>(explosievenvoorraad, niet bevestigd)</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="frag-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/frag-grenade.html" title="Frag Grenade">Frag Grenade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="molotov"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/molotov.html" title="Molotov">Molotov</a><p class="vdesc">Ammu-Nation <small>(explosievenvoorraad, niet bevestigd)</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="sticky-bomb"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/sticky-bomb.html" title="Sticky Bomb">Sticky Bomb</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+</div>
 
 ## Bronnen
 

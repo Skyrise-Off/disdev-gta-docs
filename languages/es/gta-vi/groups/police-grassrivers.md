@@ -3,8 +3,8 @@ title: "Persecución policial en Grassrivers"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Una captura de Grassrivers muestra un helicóptero y dos coches de policía persiguiendo a una pickup por un pantano con caimanes, con una lancha de hélice al fondo."
 permalink: "/es/gta-vi/groups/police-grassrivers.html"
-description: "Una captura de Grassrivers muestra un helicóptero y dos coches de policía persiguiendo a una pickup por un pantano con caimanes, con una lancha de hélice al…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

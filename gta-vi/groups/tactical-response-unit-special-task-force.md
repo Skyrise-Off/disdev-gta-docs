@@ -3,7 +3,7 @@ title: "Tactical Response Unit / Special Task Force"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Federal armed-response unit under NOOSE. In this game it is called Special Task Force and responds from five stars in blue digital camouflage; six stars add…"
+description: "Federal armed-response unit under NOOSE."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

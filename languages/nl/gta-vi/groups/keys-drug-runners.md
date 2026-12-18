@@ -3,8 +3,8 @@ title: "De drugskoeriers van de Keys"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Jason werkte na zijn tijd in het leger voor lokale drugskoeriers in de Keys."
 permalink: "/nl/gta-vi/groups/keys-drug-runners.html"
-description: "Jason werkte na zijn tijd in het leger voor lokale drugskoeriers in de Keys. Brian Heder wordt beschreven als een klassieke drugskoerier uit de gouden tijd…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

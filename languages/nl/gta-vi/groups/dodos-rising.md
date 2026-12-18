@@ -3,8 +3,8 @@ title: "Dodos Rising"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Activistengroep voor dierenrechten (een parodie) ten zuiden van Vice City International Airport met een eigen missieketen."
 permalink: "/nl/gta-vi/groups/dodos-rising.html"
-description: "Activistengroep voor dierenrechten (een parodie) ten zuiden van Vice City International Airport met een eigen missieketen. Te zien in: Sisters of the Sea,…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

@@ -3,6 +3,7 @@ title: "Pentru dezvoltatori"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/ro/gta-vi/developers.html"
+icon: "code"
 description: "Situația GTA VI pentru cei care fac scripturi și servere, la 17 decembrie 2026. Răspunsul scurt: jocul există doar pe console și nimic nu este anunțat…"
 lang: "ro"
 generated: true

@@ -3,9 +3,9 @@ title: "Melee-wapens"
 parent: "Wapens"
 grand_parent: "GTA VI"
 nav_order: 11
-has_toc: false
+description: "Melee-wapens. De 66 standaardwapens per categorie, met fabrikant en waar je ze krijgt."
 permalink: "/nl/gta-vi/weapons/melee.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
+icon: "sword"
 lang: "nl"
 generated: true
 ---
@@ -14,17 +14,17 @@ generated: true
 
 # Melee-wapens
 
-| Wapen | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|
-| **Baseball Bat** | In de wereld te vinden <small>(terras aan het strand, Key Lento)</small> | Eén bron |
-| **Brass Knuckles** | Ammu-Nation | Eén bron |
-| **Hammer** | In de wereld te vinden <small>(gereedschapsopslag)</small> | Eén bron |
-| **Golf Club** | In de wereld te vinden <small>(onder een veranda, Key Lento)</small> | Eén bron |
-| **Knife** | Ammu-Nation <small>(types verschillen) of verkenning</small> | Eén bron |
-| **Heavy-Duty Blade** | Niet vermeld door de bron | Eén bron |
-| **Wrench** | In de wereld te vinden <small>(Key Lento)</small> | Eén bron |
-| **Pool Cue** | Niet vermeld door de bron | Eén bron |
-| **Switchblade** | Ammu-Nation | Eén bron |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="baseball-bat"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/baseball-bat.html" title="Baseball Bat">Baseball Bat</a><p class="vdesc">In de wereld te vinden <small>(terras aan het strand, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="brass-knuckles"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/brass-knuckles.html" title="Brass Knuckles">Brass Knuckles</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hammer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hammer.html" title="Hammer">Hammer</a><p class="vdesc">In de wereld te vinden <small>(gereedschapsopslag)</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="golf-club"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/golf-club.html" title="Golf Club">Golf Club</a><p class="vdesc">In de wereld te vinden <small>(onder een veranda, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="knife"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/knife.html" title="Knife">Knife</a><p class="vdesc">Ammu-Nation <small>(types verschillen) of verkenning</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="heavy-duty-blade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/heavy-duty-blade.html" title="Heavy-Duty Blade">Heavy-Duty Blade</a><p class="vdesc">Niet vermeld door de bron</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wrench"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wrench.html" title="Wrench">Wrench</a><p class="vdesc">In de wereld te vinden <small>(Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="pool-cue"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/pool-cue.html" title="Pool Cue">Pool Cue</a><p class="vdesc">Niet vermeld door de bron</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="switchblade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/switchblade.html" title="Switchblade">Switchblade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+</div>
 
 ## Bronnen
 

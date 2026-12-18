@@ -3,8 +3,8 @@ title: "Kolt & Associates"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Familiengeführte Verbrechergruppe mit Sitz in Port Gellhorn, die mit Schmerzmitteln handelt, die mit anderen Substanzen gestreckt sind."
 permalink: "/de/gta-vi/groups/kolt-and-associates.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

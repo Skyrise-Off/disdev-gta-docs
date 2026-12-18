@@ -3,8 +3,8 @@ title: "Hehler (Diebesgut und gestohlene Autos verkaufen)"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Figuren, die Diebesgut oder Autos aufkaufen: Yasmani Cabrera (Tropik Haze: Schmuck, markierte Geldscheine), Moses Watkins (Watkins Auto Parts: Autos ohne Tracker), Randy Kozlov (Leonida Auto World: Autos), Tyrone Russo und Dunk Porter."
 permalink: "/de/gta-vi/groups/fencing.html"
-description: "Figuren, die Diebesgut oder Autos aufkaufen: Yasmani Cabrera (Tropik Haze: Schmuck, markierte Geldscheine), Moses Watkins (Watkins Auto Parts: Autos ohne…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

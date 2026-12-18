@@ -4,8 +4,9 @@ parent: "Gangi, frakcje i zawody"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Gangi, ekipy i grupy przestępcze."
 permalink: "/pl/gta-vi/groups/gangs.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
+icon: "users"
 lang: "pl"
 generated: true
 ---

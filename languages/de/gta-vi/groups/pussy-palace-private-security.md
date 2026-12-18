@@ -3,8 +3,8 @@ title: "Dante Freshs private Security"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Große Wachtruppe, die Dante Freshs Villa auf Starfish Island schützt, während er unter Hausarrest steht."
 permalink: "/de/gta-vi/groups/pussy-palace-private-security.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

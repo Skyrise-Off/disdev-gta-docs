@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Salvamarii de pe plajele din jurul Ocean Beach."
 permalink: "/ro/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Salvamarii de pe plajele din jurul Ocean Beach. Livrea: roșu."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Federal Investigation Bureau (FIB)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Szövetségi hivatal; ebben a játékban gyengén finanszírozott, a VCPD-vel együtt lefoglal illegális weboldalakat, és hirdetési felületet árul rajtuk."
 permalink: "/hu/gta-vi/groups/federal-investigation-bureau.html"
-description: "Szövetségi hivatal; ebben a játékban gyengén finanszírozott, a VCPD-vel együtt lefoglal illegális weboldalakat, és hirdetési felületet árul rajtuk.…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

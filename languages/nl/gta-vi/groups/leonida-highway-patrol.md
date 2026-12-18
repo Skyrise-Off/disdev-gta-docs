@@ -3,8 +3,8 @@ title: "Leonida Highway Patrol (LHP)"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Snelwegpolitie van de hele staat; bureau aan US Route 628 in Lummox County."
 permalink: "/nl/gta-vi/groups/leonida-highway-patrol.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

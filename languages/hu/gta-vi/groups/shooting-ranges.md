@@ -3,8 +3,8 @@ title: "Lőterek"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
-permalink: "/hu/gta-vi/groups/shooting-ranges.html"
 description: "42 lövészeti kihívás a Port Gellhorn-i Rodgers Ranch lőtereken és a főleg Vice Cityben található Griffin lőtereken."
+permalink: "/hu/gta-vi/groups/shooting-ranges.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

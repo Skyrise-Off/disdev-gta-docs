@@ -3,8 +3,8 @@ title: "Parta Kordella Granta"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Loupežná parta kulturistů sídlící v Ajax Gym ve Vice Beach; bývalí partneři Raula Bautisty."
 permalink: "/cs/gta-vi/groups/kordell-grants-crew.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

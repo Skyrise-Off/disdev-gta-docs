@@ -3,8 +3,8 @@ title: "Matas de Mount Kalaga"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "As matas ao redor de Mount Kalaga, um marco nacional na divisa norte do estado, abrigam o que a Rockstar chama de místicos caipiras e radicais paranoicos que vivem longe do governo."
 permalink: "/pt-br/gta-vi/groups/kalaga-radicals.html"
-description: "As matas ao redor de Mount Kalaga, um marco nacional na divisa norte do estado, abrigam o que a Rockstar chama de místicos caipiras e radicais paranoicos…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

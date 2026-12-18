@@ -3,8 +3,8 @@ title: "Strip club e ballerine"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Boobie Ike ha trasformato i guadagni di strada in un impero di immobili, uno strip club e uno studio di registrazione."
 permalink: "/it/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike ha trasformato i guadagni di strada in un impero di immobili, uno strip club e uno studio di registrazione. Gli screenshot mostrano un locale di…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

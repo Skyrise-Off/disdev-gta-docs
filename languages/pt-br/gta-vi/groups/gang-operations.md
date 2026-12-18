@@ -3,8 +3,8 @@ title: "Operações contra gangues (invasão de esconderijos)"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Invada 39 esconderijos de gangues para pegar dinheiro, drogas e itens colecionáveis."
 permalink: "/pt-br/gta-vi/groups/gang-operations.html"
-description: "Invada 39 esconderijos de gangues para pegar dinheiro, drogas e itens colecionáveis. Um local conta quando o cofre, os colecionáveis principais e as drogas…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

@@ -3,9 +3,9 @@ title: "Carabines de petit gibier"
 parent: "Armes"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Carabines de petit gibier. Les 66 armes standard par catégorie, avec fabricant et où les obtenir."
 permalink: "/fr/gta-vi/weapons/small-game-rifles.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
+icon: "focus-2"
 lang: "fr"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Carabines de petit gibier
 
-| Arme | Où l’obtenir | Fiabilité |
-|---|---|---|
-| **Wortham W-22**<br><small>Fabricant: Wortham</small> | Récompense d’une activité ou d’une quête <small>(série de quêtes de chasse avec Jason) ou HUNT</small> | Une seule source |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Récompense d’une activité ou d’une quête <small>(série de quêtes de chasse avec Jason) ou HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Fiabilité</dt><dd><span class="vval">Une seule source</span></dd></div></dl></div></div>
+</div>
 
 ## Sources
 

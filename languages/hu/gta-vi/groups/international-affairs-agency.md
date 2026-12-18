@@ -3,8 +3,8 @@ title: "International Affairs Agency (IAA)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Titkos hírszerző ügynökség, 2026-ban is aktív; Cal Hampton az IAA-kapcsolatairól faggatja Jasont, Pilot Pete pedig azt hiszi, hogy vadásznak rá."
 permalink: "/hu/gta-vi/groups/international-affairs-agency.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

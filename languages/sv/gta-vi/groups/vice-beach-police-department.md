@@ -3,8 +3,8 @@ title: "Vice Beach Police Department (VBPD)"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Polisen i Vice Beach med en station och ett parkeringshus i Ocean Beach."
 permalink: "/sv/gta-vi/groups/vice-beach-police-department.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

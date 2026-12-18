@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Bewaakt bankfilialen en vervoert geld door de hele staat in witte en blauwe gepantserde wagens."
 permalink: "/nl/gta-vi/groups/bravo-security.html"
-description: "Bewaakt bankfilialen en vervoert geld door de hele staat in witte en blauwe gepantserde wagens. Livery: wit en blauw."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

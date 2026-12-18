@@ -3,8 +3,8 @@ title: "Stick-ups (dükkân soygunları)"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "91 market, içki ve fast food dükkânı."
 permalink: "/tr/gta-vi/groups/stick-ups.html"
-description: "91 market, içki ve fast food dükkânı. Tezgâhtara nişan al veya onu bayılt; polis çağrılır; yüksek güvenlikli dükkânlarda silahlı muhafızlar vardır. Baştan…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

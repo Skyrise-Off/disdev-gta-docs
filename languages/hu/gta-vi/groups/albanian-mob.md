@@ -3,8 +3,8 @@ title: "Albanian Mob"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Balkáni bűnszervezet (albán, szerb, görög, török), amely Leonida kokainját Európába szállítja."
 permalink: "/hu/gta-vi/groups/albanian-mob.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Watson Bay Police Department (WBPD)"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Schlecht finanzierte Polizei von Watson Bay (gegründet 1886), die sich ein Gebäude mit dem Rathaus teilt."
 permalink: "/de/gta-vi/groups/watson-bay-police-department.html"
-description: "Schlecht finanzierte Polizei von Watson Bay (gegründet 1886), die sich ein Gebäude mit dem Rathaus teilt. Lackierung: Weiß mit Schwarz und Blau."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

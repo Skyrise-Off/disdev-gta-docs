@@ -25,6 +25,11 @@ ICONS['gta-v/missions/gta-online.md'] = 'world';
 for (const g of DATA('companies.json').groups) ICONS['gta-v/companies/' + g.id + '.md'] = 'building-store';
 for (const g of DATA('product-brands.json').groups) ICONS['gta-v/brands/' + g.id + '.md'] = 'tag';
 for (const [c, ic] of Object.entries(WEAPON_ICON)) ICONS[`gta-v/weapons/${c}.md`] = ic;
+// GTA VI: Missions (flag), Weapons (as in GTA V), For developers (code), the three groups pages, one icon per chapter and per weapon category.
+const VI_WEAPON_ICON = { pistols: 'crosshair', revolvers: 'crosshair', 'submachine-guns': 'bolt', shotguns: 'circle-dot', 'assault-rifles': 'target', 'tactical-rifles': 'target', 'small-game-rifles': 'focus-2', 'sniper-rifles': 'focus-2', 'machine-guns': 'dots', launchers: 'rocket', melee: 'sword', explosives: 'bomb' };
+Object.assign(ICONS, { 'gta-vi/missions.md': 'flag', 'gta-vi/weapons.md': 'crosshair', 'gta-vi/developers.md': 'code', 'gta-vi/groups/gangs.md': 'users', 'gta-vi/groups/factions.md': 'flag', 'gta-vi/groups/jobs.md': 'tool' });
+for (let c = 1; c <= 5; c++) ICONS[`gta-vi/missions/chapter-${c}.md`] = 'flag';
+for (const [c, ic] of Object.entries(VI_WEAPON_ICON)) ICONS[`gta-vi/weapons/${c}.md`] = ic;
 // card url (site path, any language) -> icon of the page it opens
 const iconForUrl = u => {
   let p = u.split('#')[0];
@@ -33,4 +38,4 @@ const iconForUrl = u => {
   return ICONS[p.endsWith('/') || p === '' ? p + 'index.md' : p.replace(/\.html$/, '.md')];
 };
 
-module.exports = { CLASS_ICON, WEAPON_ICON, ICONS, iconForUrl };
+module.exports = { CLASS_ICON, WEAPON_ICON, VI_WEAPON_ICON, ICONS, iconForUrl };

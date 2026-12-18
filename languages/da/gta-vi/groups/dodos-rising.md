@@ -3,8 +3,8 @@ title: "Dodos Rising"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Aktivistgruppe for dyrs rettigheder (en parodi) syd for Vice City International Airport med sin egen missionskæde."
 permalink: "/da/gta-vi/groups/dodos-rising.html"
-description: "Aktivistgruppe for dyrs rettigheder (en parodi) syd for Vice City International Airport med sin egen missionskæde. Set i: Sisters of the Sea, Bring Out the…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

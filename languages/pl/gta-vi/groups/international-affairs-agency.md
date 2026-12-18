@@ -3,8 +3,8 @@ title: "International Affairs Agency (IAA)"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Tajna agencja wywiadowcza, wciąż aktywna w 2026; Cal Hampton pyta Jasona o powiązania z IAA, a Pilot Pete uważa, że agencja na niego poluje."
 permalink: "/pl/gta-vi/groups/international-affairs-agency.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

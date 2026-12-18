@@ -3,8 +3,8 @@ title: "Gonzales Criminal Ring"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Opgeheven bende die alleen bekend is door de oude operaties van de Vice Squad (Circuit Box, Blizzard); ze werkte vanuit een hotel in Ocean Beach."
 permalink: "/nl/gta-vi/groups/gonzales-criminal-ring.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

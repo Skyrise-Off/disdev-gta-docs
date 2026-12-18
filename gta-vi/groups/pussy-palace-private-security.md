@@ -3,7 +3,7 @@ title: "Dante Fresh's private security"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Large guard force that protects Dante Fresh's Starfish Island mansion while he is under house arrest."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

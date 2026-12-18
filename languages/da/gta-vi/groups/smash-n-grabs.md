@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (pantelånere og juvelerer)"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "35 pantelånere og smykkebutikker: smadr udstillingen, tøm pengeskabet i baglokalet, sælg varerne til hælere."
 permalink: "/da/gta-vi/groups/smash-n-grabs.html"
-description: "35 pantelånere og smykkebutikker: smadr udstillingen, tøm pengeskabet i baglokalet, sælg varerne til hælere. Allierede: Yasmani Cabrera. Set i: pantelånere…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

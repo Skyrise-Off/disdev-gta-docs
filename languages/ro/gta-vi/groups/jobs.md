@@ -4,8 +4,9 @@ parent: "Găști, facțiuni și meserii"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/ro/gta-vi/groups/jobs.html"
 description: "Activități, surse secundare de venit și modalități de a face bani."
+permalink: "/ro/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "ro"
 generated: true
 ---

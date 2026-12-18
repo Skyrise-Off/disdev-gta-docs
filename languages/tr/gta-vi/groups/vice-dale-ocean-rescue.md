@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Ocean Beach çevresindeki plajların cankurtaranları."
 permalink: "/tr/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Ocean Beach çevresindeki plajların cankurtaranları. Kaplama: kırmızı."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

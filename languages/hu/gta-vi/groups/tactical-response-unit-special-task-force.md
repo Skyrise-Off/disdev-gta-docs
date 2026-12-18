@@ -3,8 +3,8 @@ title: "Tactical Response Unit / Special Task Force"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A NOOSE alá tartozó szövetségi fegyveres reagáló egység."
 permalink: "/hu/gta-vi/groups/tactical-response-unit-special-task-force.html"
-description: "A NOOSE alá tartozó szövetségi fegyveres reagáló egység. Ebben a játékban Special Task Force a neve, és öt csillagtól reagál kék digitális terepmintában;…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

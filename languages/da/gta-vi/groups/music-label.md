@@ -3,8 +3,8 @@ title: "Musikbranchen"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Dre'Quan Priest og Boobie Ike driver pladeselskabet Only Raw Records."
 permalink: "/da/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest og Boobie Ike driver pladeselskabet Only Raw Records. Rapduoen Real Dimez er signet hos det, og Dre'Quan booker kunstnere til Boobies stripklub."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

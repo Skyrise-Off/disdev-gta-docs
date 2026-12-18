@@ -3,8 +3,8 @@ title: "Csempészrepülések és hajós fuvarok"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Drog- és fegyverfuvarok Brian Heder csapatának és Pilot Pete-nek, köztük az ötrészes The Last Mile lánc."
 permalink: "/hu/gta-vi/groups/smuggling-flights.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

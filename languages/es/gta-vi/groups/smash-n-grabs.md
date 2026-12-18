@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (casas de empeños y joyerías)"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "35 casas de empeños y joyerías: rompe el expositor, vacía la caja fuerte de la trastienda y vende el botín a los receptadores."
 permalink: "/es/gta-vi/groups/smash-n-grabs.html"
-description: "35 casas de empeños y joyerías: rompe el expositor, vacía la caja fuerte de la trastienda y vende el botín a los receptadores. Aliados: Yasmani Cabrera.…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

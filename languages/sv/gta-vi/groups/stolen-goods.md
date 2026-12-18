@@ -3,8 +3,8 @@ title: "Stöldgods och hälare"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
-permalink: "/sv/gta-vi/groups/stolen-goods.html"
 description: "Paradise Garage i Watson Bay, ett föremål i förbeställningsutgåvorna, har ett vapenskåp och en säker plats att lämna stöldgods på för att säljas via hälare."
+permalink: "/sv/gta-vi/groups/stolen-goods.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

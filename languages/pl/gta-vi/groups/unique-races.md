@@ -3,8 +3,8 @@ title: "Unikalne wyścigi"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "40 wyścigów na sześciu obiektach z opłatą wpisową i za wypożyczenie pojazdu; pierwsze miejsce płaci więcej niż obie razem."
 permalink: "/pl/gta-vi/groups/unique-races.html"
-description: "40 wyścigów na sześciu obiektach z opłatą wpisową i za wypożyczenie pojazdu; pierwsze miejsce płaci więcej niż obie razem. Wygranie jednego otwiera…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

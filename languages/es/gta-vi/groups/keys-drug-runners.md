@@ -3,8 +3,8 @@ title: "Los traficantes de los Cayos"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Jason trabajó para traficantes locales en los Cayos tras su paso por el Ejército."
 permalink: "/es/gta-vi/groups/keys-drug-runners.html"
-description: "Jason trabajó para traficantes locales en los Cayos tras su paso por el Ejército. Brian Heder se describe como un traficante clásico de la edad de oro del…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

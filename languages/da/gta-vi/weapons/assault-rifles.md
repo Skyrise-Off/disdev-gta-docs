@@ -3,9 +3,9 @@ title: "Automatrifler"
 parent: "Våben"
 grand_parent: "GTA VI"
 nav_order: 5
-has_toc: false
+description: "Automatrifler. De 66 standardvåben pr. kategori, med producent og hvor man får dem."
 permalink: "/da/gta-vi/weapons/assault-rifles.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
+icon: "target"
 lang: "da"
 generated: true
 ---
@@ -14,14 +14,14 @@ generated: true
 
 # Automatrifler
 
-| Våben | Hvor man får det | Pålidelighed |
-|---|---|---|
-| **Kozlov KZ-59**<br><small>Producent: Kozlov</small> | Ammu-Nation, efter oplåsning | Én kilde |
-| **Duke 556**<br><small>Producent: Duke</small> | Ammu-Nation <small>(også en jagtbutik)</small> | Én kilde |
-| **Kozlov Hind**<br><small>Producent: Kozlov</small> | Ammu-Nation | Én kilde |
-| **Hillinger Heathen**<br><small>Producent: Hillinger</small> | Kun udvidet Ammu-Nation | Én kilde |
-| **ADB FRA**<br><small>Producent: ADB</small> | Ammu-Nation, efter oplåsning | Én kilde |
-| **Vom Feuer VF-G1**<br><small>Producent: Vom Feuer</small> | Kun udvidet Ammu-Nation | Én kilde |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="kozlov-kz-59"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-kz-59.html" title="Kozlov KZ-59">Kozlov KZ-59</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Ammu-Nation, efter oplåsning</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-556"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-556.html" title="Duke 556">Duke 556</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation <small>(også en jagtbutik)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="kozlov-hind"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-hind.html" title="Kozlov Hind">Kozlov Hind</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-heathen"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-heathen.html" title="Hillinger Heathen">Hillinger Heathen</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Kun udvidet Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-fra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-fra.html" title="ADB FRA">ADB FRA</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Ammu-Nation, efter oplåsning</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf-g1"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf-g1.html" title="Vom Feuer VF-G1">Vom Feuer VF-G1</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Kun udvidet Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+</div>
 
 ## Kilder
 

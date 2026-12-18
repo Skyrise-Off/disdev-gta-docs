@@ -3,8 +3,8 @@ title: "Belville Police Department (BPD)"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Policie Belville s auty poskytnutými Cellericou."
 permalink: "/cs/gta-vi/groups/belville-police-department.html"
-description: "Policie Belville s auty poskytnutými Cellericou. Hesla Manifesting Order & Peace a Protect Order Serve. Polepy: zelená a bílá. Spojenci: Cellerica (sponzor)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

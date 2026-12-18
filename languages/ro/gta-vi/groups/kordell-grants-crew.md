@@ -3,8 +3,8 @@ title: "Echipa lui Kordell Grant"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Echipă de jefuitori culturiști cu sediul la Ajax Gym din Vice Beach; foști parteneri ai lui Raul Bautista."
 permalink: "/ro/gta-vi/groups/kordell-grants-crew.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

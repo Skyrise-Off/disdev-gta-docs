@@ -3,8 +3,8 @@ title: "L'équipe de braquage de Raul Bautista"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Équipe de braquage de banques dirigée depuis le secteur de Stockyard : un hacker, un spécialiste des communications et des déguisements, un contact pilote et un expert en sécurité recruté."
 permalink: "/fr/gta-vi/groups/raul-bautistas-crew.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

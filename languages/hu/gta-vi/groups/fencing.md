@@ -3,8 +3,8 @@ title: "Orgazdák (lopott áru és autók értékesítése)"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Karakterek, akik lopott árut vagy autókat vásárolnak: Yasmani Cabrera (Tropik Haze: ékszerek, megjelölt bankjegyek), Moses Watkins (Watkins Auto Parts: nyomkövető nélküli autók), Randy Kozlov (Leonida Auto World: autók), Tyrone Russo és Dunk Porter."
 permalink: "/hu/gta-vi/groups/fencing.html"
-description: "Karakterek, akik lopott árut vagy autókat vásárolnak: Yasmani Cabrera (Tropik Haze: ékszerek, megjelölt bankjegyek), Moses Watkins (Watkins Auto Parts:…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

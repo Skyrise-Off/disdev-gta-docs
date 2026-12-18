@@ -3,9 +3,9 @@ title: "Taktik tüfekler"
 parent: "Silahlar"
 grand_parent: "GTA VI"
 nav_order: 6
-has_toc: false
+description: "Taktik tüfekler. Kategoriye göre 66 standart silah, üretici ve nereden alınacağıyla."
 permalink: "/tr/gta-vi/weapons/tactical-rifles.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
+icon: "target"
 lang: "tr"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Taktik tüfekler
 
-| Silah | Nereden alınır | Güvenilirlik |
-|---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Üretici: Hawk &amp; Little</small> | Ammu-Nation <small>(Gear Up'ta indirim)</small> | Tek kaynak |
-| **Wortham W-14**<br><small>Üretici: Wortham</small> | Ammu-Nation | Tek kaynak |
-| **Hillinger M306**<br><small>Üretici: Hillinger</small> | Yalnızca genişletilmiş Ammu-Nation <small>veya HUNT (kilit açıldıktan sonra)</small> | Tek kaynak |
-| **Hillinger M306 TMR**<br><small>Üretici: Hillinger</small> | Bir etkinlik veya görev zincirinin ödülü <small>(atış poligonunda altın madalyalar)</small> | Tek kaynak |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hawk-and-little-mediator"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-mediator.html" title="Hawk &amp; Little Mediator">Hawk &amp; Little Mediator</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation <small>(Gear Up'ta indirim)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wortham-w-14"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-14.html" title="Wortham W-14">Wortham W-14</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306.html" title="Hillinger M306">Hillinger M306</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation <small>veya HUNT (kilit açıldıktan sonra)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306-tmr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306-tmr.html" title="Hillinger M306 TMR">Hillinger M306 TMR</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Bir etkinlik veya görev zincirinin ödülü <small>(atış poligonunda altın madalyalar)</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+</div>
 
 ## Kaynaklar
 

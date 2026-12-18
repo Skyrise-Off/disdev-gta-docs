@@ -3,8 +3,8 @@ title: "Belville Police Department (BPD)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Araçları Cellerica tarafından sağlanan Belville polisi."
 permalink: "/tr/gta-vi/groups/belville-police-department.html"
-description: "Araçları Cellerica tarafından sağlanan Belville polisi. Sloganlar: Manifesting Order & Peace ve Protect Order Serve. Kaplama: yeşil ve beyaz. Müttefikler:…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

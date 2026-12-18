@@ -3,9 +3,9 @@ title: "Revolvery"
 parent: "Zbraně"
 grand_parent: "GTA VI"
 nav_order: 2
-has_toc: false
+description: "Revolvery. 66 standardních zbraní podle kategorie, s výrobcem a místem získání."
 permalink: "/cs/gta-vi/weapons/revolvers.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
+icon: "crosshair"
 lang: "cs"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Revolvery
 
-| Zbraň | Kde ji získat | Spolehlivost |
-|---|---|---|
-| **Wortham WCR1**<br><small>Výrobce: Wortham</small> | Ammu-Nation, po odemčení | Jeden zdroj |
-| **Hawk &amp; Little .38**<br><small>Výrobce: Hawk &amp; Little</small> | Ammu-Nation | Jeden zdroj |
-| **Duke Mustang .357**<br><small>Výrobce: Duke</small> | Ammu-Nation | Jeden zdroj |
-| **Scorpio Akulus**<br><small>Výrobce: Scorpio</small> | Jen rozšířená Ammu-Nation <small>nebo HUNT</small> | Jeden zdroj |
-| **Hawk &amp; Little Morgan**<br><small>Výrobce: Hawk &amp; Little</small> | Položka edice Ultimate | Jeden zdroj |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-wcr1"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-wcr1.html" title="Wortham WCR1">Wortham WCR1</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation, po odemčení</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-38"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-38.html" title="Hawk &amp; Little .38">Hawk &amp; Little .38</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-mustang-357"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-mustang-357.html" title="Duke Mustang .357">Duke Mustang .357</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="scorpio-akulus"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/scorpio-akulus.html" title="Scorpio Akulus">Scorpio Akulus</a><span class="vsub vsub--none">Scorpio</span><p class="vdesc">Jen rozšířená Ammu-Nation <small>nebo HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-morgan"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-morgan.html" title="Hawk &amp; Little Morgan">Hawk &amp; Little Morgan</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Položka edice Ultimate</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+</div>
 
 ## Zdroje
 

@@ -3,8 +3,8 @@ title: "Smugglarflyg och båtturer"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Drog- och vapenleveranser åt Brian Heders team och Pilot Pete, inklusive kedjan i fem delar The Last Mile."
 permalink: "/sv/gta-vi/groups/smuggling-flights.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

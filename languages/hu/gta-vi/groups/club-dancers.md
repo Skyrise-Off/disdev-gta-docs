@@ -3,8 +3,8 @@ title: "Sztriptízklub és táncosok"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Boobie Ike az utcai keresetét ingatlanokból, egy sztriptízklubból és egy hangstúdióból álló üzleti birodalommá változtatta."
 permalink: "/hu/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike az utcai keresetét ingatlanokból, egy sztriptízklubból és egy hangstúdióból álló üzleti birodalommá változtatta. A képernyőképeken egy Vice…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

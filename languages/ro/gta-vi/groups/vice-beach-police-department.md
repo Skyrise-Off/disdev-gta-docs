@@ -3,8 +3,8 @@ title: "Vice Beach Police Department (VBPD)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Poliția din Vice Beach, cu o secție și un garaj de parcare în Ocean Beach."
 permalink: "/ro/gta-vi/groups/vice-beach-police-department.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

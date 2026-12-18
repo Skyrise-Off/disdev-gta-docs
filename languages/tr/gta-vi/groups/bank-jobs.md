@@ -3,8 +3,8 @@ title: "Banka soygunları"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "22 banka: 14 küçük gişeli şube (kasayı ve nakit çekmecesini soy) ve ancak bir güvenlik aracı teslimat yaptığında açılan kasalı 8 büyük banka."
 permalink: "/tr/gta-vi/groups/bank-jobs.html"
-description: "22 banka: 14 küçük gişeli şube (kasayı ve nakit çekmecesini soy) ve ancak bir güvenlik aracı teslimat yaptığında açılan kasalı 8 büyük banka. Bir kasa…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

@@ -4,22 +4,25 @@ parent: "GTA VI"
 nav_order: 4
 has_children: true
 has_toc: false
+description: "Fakten zu den Gangs, Diensten und Jobs von GTA VI, jeweils mit Quelle und Verlässlichkeitsstufe."
 cards:
   - title: "Gangs"
     url: "/de/gta-vi/groups/gangs.html"
     image: "/assets/images/cards/vi-gangs.webp"
     badge: "21"
+    icon: "users"
   - title: "Fraktionen"
     url: "/de/gta-vi/groups/factions.html"
     image: "/assets/images/cards/vi-factions.webp"
     badge: "29"
+    icon: "flag"
   - title: "Berufe"
     url: "/de/gta-vi/groups/jobs.html"
     image: "/assets/images/cards/vi-jobs.webp"
     badge: "20"
+    icon: "tool"
 permalink: "/de/gta-vi/groups.html"
 icon: "users"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 ---

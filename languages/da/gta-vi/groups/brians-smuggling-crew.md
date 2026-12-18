@@ -3,8 +3,8 @@ title: "Brian Heders smuglercrew"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Gammeldags narkosmuglercrew fra Keys, der arbejder ud fra Brian's Boat Works & Marina og flyver og sejler varer ud med hjælp fra Pilot Pete."
 permalink: "/da/gta-vi/groups/brians-smuggling-crew.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Watson Bay Police Department (WBPD)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Watson Bay (1886-ban alapított) gyengén finanszírozott rendőrsége, amely egy épületen osztozik a városházával."
 permalink: "/hu/gta-vi/groups/watson-bay-police-department.html"
-description: "Watson Bay (1886-ban alapított) gyengén finanszírozott rendőrsége, amely egy épületen osztozik a városházával. Festés: fehér fekete és kék elemekkel."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

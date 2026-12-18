@@ -3,8 +3,8 @@ title: "Watson Bay Police Department (WBPD)"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Underfinansierad polis i Watson Bay (grundad 1886) som delar byggnad med stadshuset."
 permalink: "/sv/gta-vi/groups/watson-bay-police-department.html"
-description: "Underfinansierad polis i Watson Bay (grundad 1886) som delar byggnad med stadshuset. Lackering: vit med svart och blått."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

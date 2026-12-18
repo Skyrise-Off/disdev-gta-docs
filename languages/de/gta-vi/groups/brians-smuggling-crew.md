@@ -3,8 +3,8 @@ title: "Brian Heders Schmugglercrew"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Drogenschmuggler-Crew der alten Schule von den Keys, die von Brian's Boat Works & Marina aus arbeitet und Ware mit Hilfe von Pilot Pete per Flugzeug und Boot befördert."
 permalink: "/de/gta-vi/groups/brians-smuggling-crew.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

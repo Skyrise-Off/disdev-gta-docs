@@ -3,8 +3,8 @@ title: "Vânătoare (Killtelligence Provisions)"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "După misiunea Veteran Hunted, Jason vânează și vinde carcasele la magazinul lui Bret Vogel; plata depinde de cât de curat a fost ucis animalul."
 permalink: "/ro/gta-vi/groups/hunting.html"
-description: "După misiunea Veteran Hunted, Jason vânează și vinde carcasele la magazinul lui Bret Vogel; plata depinde de cât de curat a fost ucis animalul. Văzut în:…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

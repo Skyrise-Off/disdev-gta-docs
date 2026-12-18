@@ -3,8 +3,8 @@ title: "Stick-ups (rapine ai negozi)"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "91 minimarket, negozi di alcolici e fast food."
 permalink: "/it/gta-vi/groups/stick-ups.html"
-description: "91 minimarket, negozi di alcolici e fast food. Punta l'arma contro il commesso o stendilo; viene chiamata la polizia; i negozi ad alta sicurezza hanno…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

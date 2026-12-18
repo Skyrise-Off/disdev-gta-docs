@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Motorcycle club fuorilegge di Ambrosia, fondato nel 1982, con eventi di beneficenza pubblici e, in privato, produzione di metanfetamina, estorsioni e racket."
 permalink: "/it/gta-vi/groups/final-chapter-mc.html"
-description: "Motorcycle club fuorilegge di Ambrosia, fondato nel 1982, con eventi di beneficenza pubblici e, in privato, produzione di metanfetamina, estorsioni e…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

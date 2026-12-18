@@ -3,8 +3,8 @@ title: "Rendőrség Vice Cityben"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
-permalink: "/hu/gta-vi/groups/police-vice-city.html"
 description: "Egy Vice City-i képernyőkép egy rendőrt mutat, amint megbilincsel két nőt egy rendőrautó mellett, míg egy második rendőr a földre mutat."
+permalink: "/hu/gta-vi/groups/police-vice-city.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

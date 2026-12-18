@@ -3,8 +3,8 @@ title: "Hæren"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Jason tjente i hæren, før han vendte tilbage til Keys."
 permalink: "/da/gta-vi/groups/army.html"
-description: "Jason tjente i hæren, før han vendte tilbage til Keys. Det er en del af hans fortid, og ingen hærenhed vises."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

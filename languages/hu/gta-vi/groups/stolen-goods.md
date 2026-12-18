@@ -3,8 +3,8 @@ title: "Lopott áru és orgazdaság"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A Watson Bay-i Paradise Garage, az előrendelői kiadások egyik tartozéka, fegyverszekrénnyel és egy biztonságos hellyel rendelkezik, ahol a lopott árut le lehet adni továbbértékesítésre."
 permalink: "/hu/gta-vi/groups/stolen-goods.html"
-description: "A Watson Bay-i Paradise Garage, az előrendelői kiadások egyik tartozéka, fegyverszekrénnyel és egy biztonságos hellyel rendelkezik, ahol a lopott árut le…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

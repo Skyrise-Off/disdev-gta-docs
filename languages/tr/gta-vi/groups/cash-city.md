@@ -3,8 +3,8 @@ title: "Cash City"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Rapçi DWNPLY tarafından koruma olarak tutulan Vice-Dale County çetesi."
 permalink: "/tr/gta-vi/groups/cash-city.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

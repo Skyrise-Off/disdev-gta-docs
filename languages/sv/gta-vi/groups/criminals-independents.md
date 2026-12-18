@@ -3,8 +3,8 @@ title: "Oberoende kriminella (samlingskategori)"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
-permalink: "/sv/gta-vi/groups/criminals-independents.html"
 description: "Etikett som spelets lista över gängoperationer använder för 13 mindre gömställen utspridda över delstaten som inte tillhör något namngivet gäng."
+permalink: "/sv/gta-vi/groups/criminals-independents.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

@@ -4,8 +4,9 @@ parent: "Gangs, Fraktionen und Berufe"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/de/gta-vi/groups/jobs.html"
 description: "Aktivitäten, Nebenverdienste und Wege, Geld zu verdienen."
+permalink: "/de/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "de"
 generated: true
 ---

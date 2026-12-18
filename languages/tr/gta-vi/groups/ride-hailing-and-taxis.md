@@ -3,8 +3,8 @@ title: "Araç çağırma ve taksiler (oyuncu yolcu olarak)"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "RydeMe uygulaması ve taksi şirketleri hızlı ulaşım sağlar; her kahraman bir taksi çağırabilir."
 permalink: "/tr/gta-vi/groups/ride-hailing-and-taxis.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

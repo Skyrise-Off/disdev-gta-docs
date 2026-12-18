@@ -3,8 +3,8 @@ title: "Die Bikergang von Ambrosia"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Laut Rockstar sorgt in Ambrosia, im Herzen von Leonida, eine Zuckerraffinerie für die Arbeitsplätze und die lokale Bikergang für fast alles andere."
 permalink: "/de/gta-vi/groups/ambrosia-bikers.html"
-description: "Laut Rockstar sorgt in Ambrosia, im Herzen von Leonida, eine Zuckerraffinerie für die Arbeitsplätze und die lokale Bikergang für fast alles andere. Ein…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

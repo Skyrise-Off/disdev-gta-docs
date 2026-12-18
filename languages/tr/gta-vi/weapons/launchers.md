@@ -3,9 +3,9 @@ title: "Fırlatıcılar"
 parent: "Silahlar"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
+description: "Fırlatıcılar. Kategoriye göre 66 standart silah, üretici ve nereden alınacağıyla."
 permalink: "/tr/gta-vi/weapons/launchers.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
+icon: "rocket"
 lang: "tr"
 generated: true
 ---
@@ -14,11 +14,11 @@ generated: true
 
 # Fırlatıcılar
 
-| Silah | Nereden alınır | Güvenilirlik |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Üretici: Hillinger</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Deever Tech GLR40**<br><small>Üretici: Deever Tech</small> | Yalnızca genişletilmiş Ammu-Nation <small>, veya Tequesta'daki bir motel garajında ücretsiz</small> | Tek kaynak |
-| **Hauners H-AT**<br><small>Üretici: Hauners</small> | Yalnızca genişletilmiş Ammu-Nation <small>, veya Balsero'daki bir atış poligonunun yakınındaki yeraltı cephaneliğinde sahipsiz bir kopya</small> | Tek kaynak |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation <small>, veya Tequesta'daki bir motel garajında ücretsiz</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation <small>, veya Balsero'daki bir atış poligonunun yakınındaki yeraltı cephaneliğinde sahipsiz bir kopya</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+</div>
 
 ## Kaynaklar
 

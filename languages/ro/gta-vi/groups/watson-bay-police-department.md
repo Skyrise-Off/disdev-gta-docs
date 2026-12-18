@@ -3,8 +3,8 @@ title: "Watson Bay Police Department (WBPD)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Poliția subfinanțată din Watson Bay (fondată în 1886), care împarte o clădire cu primăria."
 permalink: "/ro/gta-vi/groups/watson-bay-police-department.html"
-description: "Poliția subfinanțată din Watson Bay (fondată în 1886), care împarte o clădire cu primăria. Livrea: alb cu negru și albastru."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

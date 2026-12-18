@@ -3,8 +3,8 @@ title: "Drug Observation Agency (DOA)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Yalnızca sahte DOA ajanları hakkında bir turist uyarısı ve afişler üzerinden görülen federal uyuşturucu karşıtı kurum; bir haber muhabiri LTF ajanlarına yanlışlıkla DOA der."
 permalink: "/tr/gta-vi/groups/drug-observation-agency.html"
-description: "Yalnızca sahte DOA ajanları hakkında bir turist uyarısı ve afişler üzerinden görülen federal uyuşturucu karşıtı kurum; bir haber muhabiri LTF ajanlarına…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

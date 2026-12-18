@@ -3,8 +3,8 @@ title: "Caça (Killtelligence Provisions)"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Depois da missão Veteran Hunted, Jason caça e vende carcaças à loja de Bret Vogel; o pagamento depende de quão limpo foi o abate do animal."
 permalink: "/pt-br/gta-vi/groups/hunting.html"
-description: "Depois da missão Veteran Hunted, Jason caça e vende carcaças à loja de Bret Vogel; o pagamento depende de quão limpo foi o abate do animal. Visto em:…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

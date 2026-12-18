@@ -3,8 +3,8 @@ title: "Stunts"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "397 stunts in vier soorten: 130 stuntsprongen, 202 vluchten onder bruggen door, 40 vluchten tussen messen (alleen in Vice-Dale County) en 25 basejumps."
 permalink: "/nl/gta-vi/groups/stunts.html"
-description: "397 stunts in vier soorten: 130 stuntsprongen, 202 vluchten onder bruggen door, 40 vluchten tussen messen (alleen in Vice-Dale County) en 25 basejumps. Te…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

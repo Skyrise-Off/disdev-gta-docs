@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Firma med pansrede værditransportbiler."
 permalink: "/da/gta-vi/groups/gruppe-sechs.html"
-description: "Firma med pansrede værditransportbiler. Wikien opfører kun ét køretøj for dette spil, Stockade, vist røvet i traileren. Ingen steder, uniformer eller…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

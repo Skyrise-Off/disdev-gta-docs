@@ -3,8 +3,8 @@ title: "Motorcykelgänget i Ambrosia"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Rockstar säger att i Ambrosia, i hjärtat av Leonida, står ett sockerraffinaderi för jobben och det lokala motorcykelgänget för nästan allt annat."
 permalink: "/sv/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar säger att i Ambrosia, i hjärtat av Leonida, står ett sockerraffinaderi för jobben och det lokala motorcykelgänget för nästan allt annat. En…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

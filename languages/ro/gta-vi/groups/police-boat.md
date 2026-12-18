@@ -3,8 +3,8 @@ title: "Barcă și elicopter de poliție"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
-permalink: "/ro/gta-vi/groups/police-boat.html"
 description: "O captură de ecran văzută de sus a bărcii Shitzu Squalo arată o barcă de poliție aproape și un elicopter de poliție deasupra."
+permalink: "/ro/gta-vi/groups/police-boat.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

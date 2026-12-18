@@ -3,8 +3,8 @@ title: "Le gang de motards d'Ambrosia"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Rockstar indique qu'à Ambrosia, au cœur de Leonida, une raffinerie de sucre fournit les emplois et le gang de motards local fournit presque tout le reste."
 permalink: "/fr/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar indique qu'à Ambrosia, au cœur de Leonida, une raffinerie de sucre fournit les emplois et le gang de motards local fournit presque tout le reste.…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

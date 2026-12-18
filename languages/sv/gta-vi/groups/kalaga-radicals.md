@@ -3,8 +3,8 @@ title: "Obygderna kring Mount Kalaga"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Skogarna kring Mount Kalaga, ett nationellt landmärke vid delstatens norra gräns, är hem åt det Rockstar kallar hillbilly-mystiker och paranoida radikaler som bor långt från regeringen."
 permalink: "/sv/gta-vi/groups/kalaga-radicals.html"
-description: "Skogarna kring Mount Kalaga, ett nationellt landmärke vid delstatens norra gräns, är hem åt det Rockstar kallar hillbilly-mystiker och paranoida radikaler…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

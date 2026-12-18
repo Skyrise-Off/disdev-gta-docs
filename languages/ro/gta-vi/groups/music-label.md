@@ -3,8 +3,8 @@ title: "Industria muzicală"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Dre'Quan Priest și Boobie Ike conduc casa de discuri Only Raw Records."
 permalink: "/ro/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest și Boobie Ike conduc casa de discuri Only Raw Records. Duo-ul de rap Real Dimez este semnat la ea, iar Dre'Quan programează artiști în…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

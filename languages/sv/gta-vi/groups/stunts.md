@@ -3,8 +3,8 @@ title: "Stunts"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "397 stunts i fyra sorter: 130 stunthopp, 202 flygningar under broar, 40 knivflygningar (endast Vice-Dale County) och 25 basehopp."
 permalink: "/sv/gta-vi/groups/stunts.html"
-description: "397 stunts i fyra sorter: 130 stunthopp, 202 flygningar under broar, 40 knivflygningar (endast Vice-Dale County) och 25 basehopp. Syns i: AudaCity Stunts."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

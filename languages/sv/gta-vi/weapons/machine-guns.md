@@ -3,9 +3,9 @@ title: "Kulsprutor"
 parent: "Vapen"
 grand_parent: "GTA VI"
 nav_order: 9
-has_toc: false
+description: "Kulsprutor. De 66 standardvapnen per kategori, med tillverkare och var man får dem."
 permalink: "/sv/gta-vi/weapons/machine-guns.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
+icon: "dots"
 lang: "sv"
 generated: true
 ---
@@ -14,10 +14,10 @@ generated: true
 
 # Kulsprutor
 
-| Vapen | Var man får det | Tillförlitlighet |
-|---|---|---|
-| **ADB M350**<br><small>Tillverkare: ADB</small> | Endast utökad Ammu-Nation | En källa |
-| **Goodwin LMG 6**<br><small>Tillverkare: Goodwin</small> | Endast utökad Ammu-Nation | En källa |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="adb-m350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-m350.html" title="ADB M350">ADB M350</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Endast utökad Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-lmg-6"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-lmg-6.html" title="Goodwin LMG 6">Goodwin LMG 6</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Endast utökad Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+</div>
 
 ## Källor
 

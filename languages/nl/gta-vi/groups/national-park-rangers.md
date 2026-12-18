@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Rangers houden de orde in parken maar achtervolgen gezochte spelers niet en ze aanvallen levert geen sterren op."
 permalink: "/nl/gta-vi/groups/national-park-rangers.html"
-description: "Rangers houden de orde in parken maar achtervolgen gezochte spelers niet en ze aanvallen levert geen sterren op. Bureaus in Moreau Pass State Park en…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

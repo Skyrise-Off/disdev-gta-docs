@@ -3,8 +3,8 @@ title: "Take Out Kitty Litter"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Nebenaktivität: 20 Drogenlabore zerstören, die in Trailern, Eigentumswohnungen und Lagerboxen versteckt sind (oft durch Wäscherei-Vans markiert), dann dem Hersteller im Hauptlabor in Lummox County gegenübertreten."
 permalink: "/de/gta-vi/groups/kitty-litter-lab-raids.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

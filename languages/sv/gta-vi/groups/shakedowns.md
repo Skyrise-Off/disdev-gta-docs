@@ -3,8 +3,8 @@ title: "Utpressningar"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Brian låter Jason bo hyresfritt så länge han hjälper till med lokala utpressningar."
 permalink: "/sv/gta-vi/groups/shakedowns.html"
-description: "Brian låter Jason bo hyresfritt så länge han hjälper till med lokala utpressningar. Rapduon Real Dimez förvandlade tiden de pressade lokala langare till…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Ricettatori (vendita di merce e auto rubate)"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Personaggi che comprano merce o auto rubate: Yasmani Cabrera (Tropik Haze: gioielli, banconote segnate), Moses Watkins (Watkins Auto Parts: auto senza localizzatori), Randy Kozlov (Leonida Auto World: auto), Tyrone Russo e Dunk Porter."
 permalink: "/it/gta-vi/groups/fencing.html"
-description: "Personaggi che comprano merce o auto rubate: Yasmani Cabrera (Tropik Haze: gioielli, banconote segnate), Moses Watkins (Watkins Auto Parts: auto senza…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

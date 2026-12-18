@@ -3,8 +3,8 @@ title: "Militæret (Mile Zero Air Station)"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/military.html"
 description: "Væbnede styrker vist ved Mile Zero Air Station (Goose Key); personellet bærer Woodland MARPAT og olivengrønt tøj."
+permalink: "/da/gta-vi/groups/military.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

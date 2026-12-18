@@ -3,8 +3,8 @@ title: "Opérations de gangs (attaque de planques)"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Attaquer 39 planques de gangs pour de l'argent, de la drogue et des objets de collection."
 permalink: "/fr/gta-vi/groups/gang-operations.html"
-description: "Attaquer 39 planques de gangs pour de l'argent, de la drogue et des objets de collection. Un site compte une fois le coffre-fort, les objets de collection…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

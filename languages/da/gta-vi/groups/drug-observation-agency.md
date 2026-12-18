@@ -3,8 +3,8 @@ title: "Drug Observation Agency (DOA)"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/drug-observation-agency.html"
 description: "Føderalt anti-narkotikaagentur, der kun ses gennem en turistadvarsel om falske DOA-agenter og plakater; en nyhedsreporter kalder fejlagtigt LTF-agenter for DOA."
+permalink: "/da/gta-vi/groups/drug-observation-agency.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

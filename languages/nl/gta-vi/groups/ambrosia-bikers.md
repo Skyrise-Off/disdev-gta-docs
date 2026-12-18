@@ -3,8 +3,8 @@ title: "De motorbende van Ambrosia"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Rockstar zegt dat in Ambrosia, in het hart van Leonida, een suikerraffinaderij voor de banen zorgt en de lokale motorbende voor bijna al het andere."
 permalink: "/nl/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar zegt dat in Ambrosia, in het hart van Leonida, een suikerraffinaderij voor de banen zorgt en de lokale motorbende voor bijna al het andere. Een…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

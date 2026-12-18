@@ -3,8 +3,8 @@ title: "Uafhængige kriminelle (samlekategori)"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/criminals-independents.html"
 description: "Betegnelse brugt af spillets liste over bandeoperationer for 13 mindre skjulesteder spredt over delstaten, som ikke tilhører nogen navngiven bande."
+permalink: "/da/gta-vi/groups/criminals-independents.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

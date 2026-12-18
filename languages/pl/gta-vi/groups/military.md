@@ -3,8 +3,8 @@ title: "Wojsko (Mile Zero Air Station)"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/military.html"
 description: "Siły zbrojne widoczne w Mile Zero Air Station (Goose Key); personel nosi mundury Woodland MARPAT i oliwkową odzież."
+permalink: "/pl/gta-vi/groups/military.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

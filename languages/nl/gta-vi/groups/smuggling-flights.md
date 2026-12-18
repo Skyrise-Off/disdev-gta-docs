@@ -3,8 +3,8 @@ title: "Smokkelvluchten en botenritten"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Drugs- en wapenritten voor de crew van Brian Heder en Pilot Pete, waaronder de keten van vijf delen The Last Mile."
 permalink: "/nl/gta-vi/groups/smuggling-flights.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

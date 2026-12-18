@@ -3,9 +3,9 @@ title: "Odpalovače"
 parent: "Zbraně"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
+description: "Odpalovače. 66 standardních zbraní podle kategorie, s výrobcem a místem získání."
 permalink: "/cs/gta-vi/weapons/launchers.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
+icon: "rocket"
 lang: "cs"
 generated: true
 ---
@@ -14,11 +14,11 @@ generated: true
 
 # Odpalovače
 
-| Zbraň | Kde ji získat | Spolehlivost |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Výrobce: Hillinger</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Deever Tech GLR40**<br><small>Výrobce: Deever Tech</small> | Jen rozšířená Ammu-Nation <small>, nebo zdarma v motelové garáži v Tequestě</small> | Jeden zdroj |
-| **Hauners H-AT**<br><small>Výrobce: Hauners</small> | Jen rozšířená Ammu-Nation <small>, nebo nevlastněný kus v podzemní zbrojnici poblíž střelnice v Balseru</small> | Jeden zdroj |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Jen rozšířená Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Jen rozšířená Ammu-Nation <small>, nebo zdarma v motelové garáži v Tequestě</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Jen rozšířená Ammu-Nation <small>, nebo nevlastněný kus v podzemní zbrojnici poblíž střelnice v Balseru</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+</div>
 
 ## Zdroje
 

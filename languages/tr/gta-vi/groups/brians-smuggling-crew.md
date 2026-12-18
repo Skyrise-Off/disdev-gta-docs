@@ -3,8 +3,8 @@ title: "Brian Heder'ın kaçakçılık ekibi"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Brian's Boat Works & Marina'dan çalışan ve Pilot Pete'in yardımıyla malı uçakla ve tekneyle taşıyan Keys'in eski usul uyuşturucu kaçakçılığı ekibi."
 permalink: "/tr/gta-vi/groups/brians-smuggling-crew.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

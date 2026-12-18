@@ -3,8 +3,8 @@ title: "Erpressungen"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Brian lässt Jason mietfrei wohnen, solange er bei lokalen Erpressungen hilft."
 permalink: "/de/gta-vi/groups/shakedowns.html"
-description: "Brian lässt Jason mietfrei wohnen, solange er bei lokalen Erpressungen hilft. Das Rap-Duo Real Dimez machte seine Zeit als Erpresser lokaler Dealer mit…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

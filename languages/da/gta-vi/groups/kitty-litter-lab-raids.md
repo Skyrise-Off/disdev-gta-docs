@@ -3,8 +3,8 @@ title: "Take Out Kitty Litter"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Sideaktivitet: ødelæg 20 narkolaboratorier skjult i trailere, ejerlejligheder og aflåste rum (ofte markeret af vaskerivarevogne), og mød derefter fabrikanten i hovedlaboratoriet i Lummox County."
 permalink: "/da/gta-vi/groups/kitty-litter-lab-raids.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

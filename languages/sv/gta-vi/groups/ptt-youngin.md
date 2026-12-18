@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Ungt team i Southside i Vice City, känt för virala videor och hänsynslöst våld."
 permalink: "/sv/gta-vi/groups/ptt-youngin.html"
-description: "Ungt team i Southside i Vice City, känt för virala videor och hänsynslöst våld. Deras gömställe kan rensas via bonusen Illegal Goods Store."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

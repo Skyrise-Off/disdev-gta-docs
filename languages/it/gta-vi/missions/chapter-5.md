@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 5
 has_toc: false
 permalink: "/it/gta-vi/missions/chapter-5.html"
+icon: "flag"
 description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
@@ -16,19 +17,15 @@ generated: true
 
 Vice City.
 
-<section class="dd-mission"><p><strong>1. Bird in the Hand</strong></p><dl class="dd-facts"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Luogo</dt><dd><span class="vval">Attico, sede della guardia costiera, Mile Zero</span></dd></div><div><dt>Affidabilità</dt><dd><span class="vval">Confermato da più fonti</span></dd></div></dl><details class="dd-spoiler"><summary>Riassunto (spoiler)</summary>Ruba un elicottero per la prossima operazione.</details></section>
-
-<section class="dd-mission"><p><strong>2. Taking Liberties</strong></p><dl class="dd-facts"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Luogo</dt><dd><span class="vval">Spa di Gallo</span></dd></div><div><dt>Affidabilità</dt><dd><span class="vval">Confermato da più fonti</span></dd></div></dl><details class="dd-spoiler"><summary>Riassunto (spoiler)</summary>Preparazione per il piano successivo.</details></section>
-
-<section class="dd-mission"><p><strong>3. VC Baby</strong></p><dl class="dd-facts"><div><dt>Personaggio</dt><dd><span class="vval">sconosciuto</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Mattia</span></dd></div><div><dt>Luogo</dt><dd><span class="vval">Attico di Gallo</span></dd></div><div><dt>Affidabilità</dt><dd><span class="vval">Confermato da più fonti</span></dd></div></dl><details class="dd-spoiler"><summary>Riassunto (spoiler)</summary>Una richiesta di aiuto da parte di amici.</details></section>
-
-<section class="dd-mission"><p><strong>4. Doggie Bag</strong></p><dl class="dd-facts"><div><dt>Personaggio</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Vinny</span></dd></div><div><dt>Luogo</dt><dd><span class="vval">Nave da crociera, guardia costiera</span></dd></div><div><dt>Affidabilità</dt><dd><span class="vval">Confermato da più fonti</span></dd></div></dl><details class="dd-spoiler"><summary>Riassunto (spoiler)</summary>Ruba un cane antidroga e individua il contrabbando.</details></section>
-
-<section class="dd-mission"><p><strong>5. Operation Savage Glory</strong></p><dl class="dd-facts"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Luogo</dt><dd><span class="vval">Carico dei rivali, sede della guardia costiera</span></dd></div><div><dt>Affidabilità</dt><dd><span class="vval">Confermato da più fonti</span></dd></div></dl><details class="dd-spoiler"><summary>Riassunto (spoiler)</summary>Recupera un carico sequestrato.</details></section>
-
-<section class="dd-mission"><p><strong>6. Protective Custody</strong></p><dl class="dd-facts"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Abe</span></dd></div><div><dt>Affidabilità</dt><dd><span class="vval">Confermato da più fonti</span></dd></div></dl><details class="dd-spoiler"><summary>Riassunto (spoiler)</summary>Ultima serie di incarichi prima del finale.</details></section>
-
-<section class="dd-mission"><p><strong>7. The End of the Road</strong></p><dl class="dd-facts"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Luogo</dt><dd><span class="vval">Attico di Gallo</span></dd></div><div><dt>Affidabilità</dt><dd><span class="vval">Confermato da più fonti</span></dd></div></dl><details class="dd-spoiler"><summary>Riassunto (spoiler)</summary>Ultima missione della storia; il finale dipende dal rapporto tra i due protagonisti (affermazione da fonte unica).</details></section>
+<div class="vgrid">
+<div class="vcard vcard--mission" id="c5-01-bird-in-the-hand"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-01-bird-in-the-hand.html" title="1. Bird in the Hand">1. Bird in the Hand</a><p class="vdesc">Attico, sede della guardia costiera, Mile Zero</p><dl class="vfields vfields--wide"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Giorgio Gallo</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-02-taking-liberties"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-02-taking-liberties.html" title="2. Taking Liberties">2. Taking Liberties</a><p class="vdesc">Spa di Gallo</p><dl class="vfields vfields--wide"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Giorgio Gallo</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-03-vc-baby"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-03-vc-baby.html" title="3. VC Baby">3. VC Baby</a><p class="vdesc">Attico di Gallo</p><dl class="vfields vfields--wide"><div><dt>Personaggio</dt><dd><span class="vval">sconosciuto</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Mattia</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-04-doggie-bag"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-04-doggie-bag.html" title="4. Doggie Bag">4. Doggie Bag</a><p class="vdesc">Nave da crociera, guardia costiera</p><dl class="vfields vfields--wide"><div><dt>Personaggio</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Vinny</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-05-operation-savage-glory"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-05-operation-savage-glory.html" title="5. Operation Savage Glory">5. Operation Savage Glory</a><p class="vdesc">Carico dei rivali, sede della guardia costiera</p><dl class="vfields vfields--wide"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-06-protective-custody"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-06-protective-custody.html" title="6. Protective Custody">6. Protective Custody</a><dl class="vfields vfields--wide"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div><div><dt>Assegnata da</dt><dd><span class="vval">Abe</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-07-the-end-of-the-road"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-07-the-end-of-the-road.html" title="7. The End of the Road">7. The End of the Road</a><p class="vdesc">Attico di Gallo</p><dl class="vfields vfields--wide"><div><dt>Personaggio</dt><dd><span class="vval">Jason e Lucia</span></dd></div></dl></div></div>
+</div>
 
 ## Fonti
 

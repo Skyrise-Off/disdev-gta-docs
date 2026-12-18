@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Mladá parta z jižní části Vice City známá virálními videi a bezohledným násilím."
 permalink: "/cs/gta-vi/groups/ptt-youngin.html"
-description: "Mladá parta z jižní části Vice City známá virálními videi a bezohledným násilím. Jejich areál lze přepadnout díky bonusu Illegal Goods Store."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

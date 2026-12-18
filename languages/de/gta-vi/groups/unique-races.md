@@ -3,8 +3,8 @@ title: "Einzigartige Rennen"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "40 Rennen an sechs Austragungsorten mit Startgeld und Fahrzeugmiete; der erste Platz zahlt mehr als beides."
 permalink: "/de/gta-vi/groups/unique-races.html"
-description: "40 Rennen an sechs Austragungsorten mit Startgeld und Fahrzeugmiete; der erste Platz zahlt mehr als beides. Ein Sieg öffnet das nächste Rennen. Zu sehen in:…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

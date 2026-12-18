@@ -3,8 +3,8 @@ title: "Unikátní závody"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "40 závodů na šesti místech se startovným a poplatky za půjčení vozidla; první místo vyplácí víc než obojí."
 permalink: "/cs/gta-vi/groups/unique-races.html"
-description: "40 závodů na šesti místech se startovným a poplatky za půjčení vozidla; první místo vyplácí víc než obojí. Výhra otevírá další. Vyskytuje se v: Dealer's…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

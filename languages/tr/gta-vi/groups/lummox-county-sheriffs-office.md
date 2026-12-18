@@ -3,8 +3,8 @@ title: "Lummox County Sheriff's Office (LSO)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "SWAT Special Response Unit'i olan Lummox County şerifi; kendi karakolu yok, araçlar Moreau'daki Highway Patrol karakoluna park eder."
 permalink: "/tr/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "SWAT Special Response Unit'i olan Lummox County şerifi; kendi karakolu yok, araçlar Moreau'daki Highway Patrol karakoluna park eder. Kaplama: siyah ve…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

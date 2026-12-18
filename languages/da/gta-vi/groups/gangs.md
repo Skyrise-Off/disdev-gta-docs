@@ -4,8 +4,9 @@ parent: "Bander, fraktioner og erhverv"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Bander, crews og kriminelle grupper."
 permalink: "/da/gta-vi/groups/gangs.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
+icon: "users"
 lang: "da"
 generated: true
 ---

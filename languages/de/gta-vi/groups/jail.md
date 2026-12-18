@@ -3,8 +3,8 @@ title: "Gefängnis und Leonida Penitentiary"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Laut ihrer offiziellen Biografie saß Lucia im Leonida Penitentiary."
 permalink: "/de/gta-vi/groups/jail.html"
-description: "Laut ihrer offiziellen Biografie saß Lucia im Leonida Penitentiary. Ein Screenshot zeigt zwei Frauen in orangen Overalls in Handschellen in einem Gefängnis,…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

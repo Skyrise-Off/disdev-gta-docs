@@ -3,8 +3,8 @@ title: "Keys'in uyuşturucu kaçakçıları"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Jason, Ordu'dan sonra Keys'te yerel uyuşturucu kaçakçıları için çalıştı."
 permalink: "/tr/gta-vi/groups/keys-drug-runners.html"
-description: "Jason, Ordu'dan sonra Keys'te yerel uyuşturucu kaçakçıları için çalıştı. Brian Heder, Keys'teki kaçakçılığın altın çağından kalma klasik bir uyuşturucu…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

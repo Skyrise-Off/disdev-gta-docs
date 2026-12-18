@@ -3,8 +3,8 @@ title: "Gestolen goederen en heling"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "De Paradise Garage in Watson Bay, een item van de pre-order-edities, heeft een wapenkluisje en een veilige plek om gestolen goederen af te leveren die geheeld moeten worden."
 permalink: "/nl/gta-vi/groups/stolen-goods.html"
-description: "De Paradise Garage in Watson Bay, een item van de pre-order-edities, heeft een wapenkluisje en een veilige plek om gestolen goederen af te leveren die…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Receptadores (venta de mercancía y coches robados)"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Personajes que compran mercancía o coches robados: Yasmani Cabrera (Tropik Haze: joyas, billetes marcados), Moses Watkins (Watkins Auto Parts: coches sin rastreador), Randy Kozlov (Leonida Auto World: coches), Tyrone Russo y Dunk Porter."
 permalink: "/es/gta-vi/groups/fencing.html"
-description: "Personajes que compran mercancía o coches robados: Yasmani Cabrera (Tropik Haze: joyas, billetes marcados), Moses Watkins (Watkins Auto Parts: coches sin…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

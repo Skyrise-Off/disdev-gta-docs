@@ -3,8 +3,8 @@ title: "Çalıntı mallar ve alıcılar"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/stolen-goods.html"
 description: "Ön sipariş sürümlerinin bir öğesi olan Watson Bay'deki Paradise Garage'ın bir silah dolabı ve satılacak çalıntı malları bırakmak için güvenli bir yeri vardır."
+permalink: "/tr/gta-vi/groups/stolen-goods.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

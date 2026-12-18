@@ -3,9 +3,9 @@ title: "Revolver"
 parent: "Waffen"
 grand_parent: "GTA VI"
 nav_order: 2
-has_toc: false
+description: "Revolver. Die 66 Standardwaffen nach Kategorie, mit Hersteller und Bezugsquelle."
 permalink: "/de/gta-vi/weapons/revolvers.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
+icon: "crosshair"
 lang: "de"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Revolver
 
-| Waffe | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|
-| **Wortham WCR1**<br><small>Hersteller: Wortham</small> | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
-| **Hawk &amp; Little .38**<br><small>Hersteller: Hawk &amp; Little</small> | Ammu-Nation | Eine Quelle |
-| **Duke Mustang .357**<br><small>Hersteller: Duke</small> | Ammu-Nation | Eine Quelle |
-| **Scorpio Akulus**<br><small>Hersteller: Scorpio</small> | Nur erweiterte Ammu-Nation <small>oder HUNT</small> | Eine Quelle |
-| **Hawk &amp; Little Morgan**<br><small>Hersteller: Hawk &amp; Little</small> | Gegenstand der Ultimate Edition | Eine Quelle |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-wcr1"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-wcr1.html" title="Wortham WCR1">Wortham WCR1</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation, nach einer Freischaltung</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-38"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-38.html" title="Hawk &amp; Little .38">Hawk &amp; Little .38</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-mustang-357"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-mustang-357.html" title="Duke Mustang .357">Duke Mustang .357</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="scorpio-akulus"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/scorpio-akulus.html" title="Scorpio Akulus">Scorpio Akulus</a><span class="vsub vsub--none">Scorpio</span><p class="vdesc">Nur erweiterte Ammu-Nation <small>oder HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-morgan"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-morgan.html" title="Hawk &amp; Little Morgan">Hawk &amp; Little Morgan</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Gegenstand der Ultimate Edition</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+</div>
 
 ## Quellen
 

@@ -3,8 +3,8 @@ title: "Akrobasiler"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Dört türde 397 akrobasi: 130 akrobasi atlayışı, 202 köprü altı uçuşu, 40 bıçak uçuşu (yalnızca Vice-Dale County) ve 25 base jump."
 permalink: "/tr/gta-vi/groups/stunts.html"
-description: "Dört türde 397 akrobasi: 130 akrobasi atlayışı, 202 köprü altı uçuşu, 40 bıçak uçuşu (yalnızca Vice-Dale County) ve 25 base jump. Görüldüğü yerler: AudaCity…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

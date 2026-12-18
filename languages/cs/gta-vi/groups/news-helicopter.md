@@ -3,8 +3,8 @@ title: "Zpravodajský vrtulník"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/news-helicopter.html"
 description: "Snímek obrazovky ukazuje zpravodajský vrtulník letící nad zalesněným hřebenem národního parku Mount Kalaga."
+permalink: "/cs/gta-vi/groups/news-helicopter.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

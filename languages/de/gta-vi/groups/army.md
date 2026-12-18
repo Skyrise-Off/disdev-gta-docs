@@ -3,8 +3,8 @@ title: "Armee"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Jason diente in der Armee, bevor er auf die Keys zurückkehrte."
 permalink: "/de/gta-vi/groups/army.html"
-description: "Jason diente in der Armee, bevor er auf die Keys zurückkehrte. Das gehört zu seiner Vergangenheit, eine Armee-Einheit wird nicht gezeigt."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

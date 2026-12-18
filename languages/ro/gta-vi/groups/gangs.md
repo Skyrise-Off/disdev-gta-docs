@@ -4,8 +4,9 @@ parent: "Găști, facțiuni și meserii"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Bande, echipe și grupuri criminale."
 permalink: "/ro/gta-vi/groups/gangs.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
+icon: "users"
 lang: "ro"
 generated: true
 ---

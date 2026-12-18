@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Seita religiosa citada apenas por meio de broches esmaltados em embalagens de uma marca de aveia."
 permalink: "/pt-br/gta-vi/groups/chelonia.html"
-description: "Seita religiosa citada apenas por meio de broches esmaltados em embalagens de uma marca de aveia. Sem local, membros ou missões."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

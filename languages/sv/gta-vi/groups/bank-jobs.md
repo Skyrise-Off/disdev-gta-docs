@@ -3,8 +3,8 @@ title: "Bankjobb"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "22 banker: 14 små kontor med kassapersonal (tömma kassalådan och kassaskåpet) och 8 stora med valv som bara öppnas när en värdetransport levererar."
 permalink: "/sv/gta-vi/groups/bank-jobs.html"
-description: "22 banker: 14 små kontor med kassapersonal (tömma kassalådan och kassaskåpet) och 8 stora med valv som bara öppnas när en värdetransport levererar. Ett…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

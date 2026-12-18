@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (casas de penhores e joalherias)"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "35 casas de penhores e joalherias: quebre a vitrine, saqueie o cofre dos fundos, venda as mercadorias a receptadores."
 permalink: "/pt-br/gta-vi/groups/smash-n-grabs.html"
-description: "35 casas de penhores e joalherias: quebre a vitrine, saqueie o cofre dos fundos, venda as mercadorias a receptadores. Aliados: Yasmani Cabrera. Visto em:…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

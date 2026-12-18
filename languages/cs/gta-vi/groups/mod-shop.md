@@ -3,8 +3,8 @@ title: "Mechanik v Rideout Customs"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Tuningová dílna Rideout Customs je součástí edic pro předobjednávku."
 permalink: "/cs/gta-vi/groups/mod-shop.html"
-description: "Tuningová dílna Rideout Customs je součástí edic pro předobjednávku. Snímek obrazovky ukazuje mechanika pracujícího pod autem uvnitř, zatímco vedle vozidla…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

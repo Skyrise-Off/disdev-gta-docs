@@ -3,8 +3,8 @@ title: "Kihívások"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
-permalink: "/hu/gta-vi/groups/challenges.html"
 description: "80 opcionális cél nyolc kategóriában: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+permalink: "/hu/gta-vi/groups/challenges.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

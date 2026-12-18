@@ -4,7 +4,8 @@ parent: "Gangs, factions and jobs"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Gangs, crews and criminal groups."
+icon: "users"
 lang: "en"
 generated: true
 ---

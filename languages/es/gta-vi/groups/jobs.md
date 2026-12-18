@@ -4,8 +4,9 @@ parent: "Bandas, facciones y oficios"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/es/gta-vi/groups/jobs.html"
 description: "Actividades, negocios paralelos y formas de ganar dinero."
+permalink: "/es/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "es"
 generated: true
 ---

@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Socorristas de las playas de los alrededores de Ocean Beach."
 permalink: "/es/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Socorristas de las playas de los alrededores de Ocean Beach. Librea: roja."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

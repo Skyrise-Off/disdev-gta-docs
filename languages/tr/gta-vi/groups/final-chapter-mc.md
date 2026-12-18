@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "1982'de kurulmuş, herkese açık hayır etkinlikleri ve özel meth üretimi, haraç ve şantaj yapan Ambrosia'nın kanun kaçağı motosiklet kulübü."
 permalink: "/tr/gta-vi/groups/final-chapter-mc.html"
-description: "1982'de kurulmuş, herkese açık hayır etkinlikleri ve özel meth üretimi, haraç ve şantaj yapan Ambrosia'nın kanun kaçağı motosiklet kulübü. Yerel polisle…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

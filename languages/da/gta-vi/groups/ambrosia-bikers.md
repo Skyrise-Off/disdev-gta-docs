@@ -3,8 +3,8 @@ title: "Rockerbanden i Ambrosia"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Rockstar siger, at i Ambrosia, i Leonidas hjerte, giver et sukkerraffinaderi arbejdspladserne, og den lokale rockerbande giver næsten alt andet."
 permalink: "/da/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar siger, at i Ambrosia, i Leonidas hjerte, giver et sukkerraffinaderi arbejdspladserne, og den lokale rockerbande giver næsten alt andet. Et…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

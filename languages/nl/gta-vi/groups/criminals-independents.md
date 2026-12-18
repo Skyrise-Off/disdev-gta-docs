@@ -3,8 +3,8 @@ title: "Onafhankelijke criminelen (verzamelgroep)"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
-permalink: "/nl/gta-vi/groups/criminals-independents.html"
 description: "Label dat de lijst met bendeoperaties van de game gebruikt voor 13 kleinere schuilplaatsen verspreid over de staat die bij geen benoemde bende horen."
+permalink: "/nl/gta-vi/groups/criminals-independents.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

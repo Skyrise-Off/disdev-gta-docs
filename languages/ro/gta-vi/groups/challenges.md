@@ -3,8 +3,8 @@ title: "Provocări"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
-permalink: "/ro/gta-vi/groups/challenges.html"
 description: "80 de obiective opționale în opt categorii: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+permalink: "/ro/gta-vi/groups/challenges.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

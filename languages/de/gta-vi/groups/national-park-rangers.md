@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Ranger sorgen in den Parks für Ordnung, verfolgen aber keine gesuchten Spieler, und sie anzugreifen bringt keine Sterne."
 permalink: "/de/gta-vi/groups/national-park-rangers.html"
-description: "Ranger sorgen in den Parks für Ordnung, verfolgen aber keine gesuchten Spieler, und sie anzugreifen bringt keine Sterne. Wachen im Moreau Pass State Park…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

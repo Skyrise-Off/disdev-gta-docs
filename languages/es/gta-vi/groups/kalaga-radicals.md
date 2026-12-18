@@ -3,8 +3,8 @@ title: "Los bosques de Mount Kalaga"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Los bosques alrededor de Mount Kalaga, un monumento nacional en la frontera norte del estado, albergan a lo que Rockstar llama místicos paletos y radicales paranoicos que viven lejos del gobierno."
 permalink: "/es/gta-vi/groups/kalaga-radicals.html"
-description: "Los bosques alrededor de Mount Kalaga, un monumento nacional en la frontera norte del estado, albergan a lo que Rockstar llama místicos paletos y radicales…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

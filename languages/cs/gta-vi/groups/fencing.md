@@ -3,8 +3,8 @@ title: "Překupníci (prodej kradeného zboží a aut)"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Postavy, které vykupují kradené zboží nebo auta: Yasmani Cabrera (Tropik Haze: šperky, označené bankovky), Moses Watkins (Watkins Auto Parts: auta bez sledovačů), Randy Kozlov (Leonida Auto World: auta), Tyrone Russo a Dunk Porter."
 permalink: "/cs/gta-vi/groups/fencing.html"
-description: "Postavy, které vykupují kradené zboží nebo auta: Yasmani Cabrera (Tropik Haze: šperky, označené bankovky), Moses Watkins (Watkins Auto Parts: auta bez…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

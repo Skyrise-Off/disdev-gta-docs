@@ -3,8 +3,8 @@ title: "Skydebaner"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/shooting-ranges.html"
 description: "42 skydeudfordringer på Rodgers Ranch-banerne i Port Gellhorn og Griffin-banerne, for det meste i Vice City."
+permalink: "/da/gta-vi/groups/shooting-ranges.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

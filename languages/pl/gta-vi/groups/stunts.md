@@ -3,8 +3,8 @@ title: "Akrobacje"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "397 akrobacji w czterech rodzajach: 130 skoków kaskaderskich, 202 przeloty pod mostami, 40 przelotów przez nóż (tylko Vice-Dale County) i 25 skoków BASE."
 permalink: "/pl/gta-vi/groups/stunts.html"
-description: "397 akrobacji w czterech rodzajach: 130 skoków kaskaderskich, 202 przeloty pod mostami, 40 przelotów przez nóż (tylko Vice-Dale County) i 25 skoków BASE.…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

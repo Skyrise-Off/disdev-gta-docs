@@ -3,8 +3,8 @@ title: "Mount Kalaga vadonja"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A Mount Kalaga, az állam északi határán fekvő nemzeti nevezetesség körüli erdőkben él az, amit a Rockstar hillbilly misztikusoknak és paranoiás radikálisoknak nevez, akik messze élnek a kormánytól."
 permalink: "/hu/gta-vi/groups/kalaga-radicals.html"
-description: "A Mount Kalaga, az állam északi határán fekvő nemzeti nevezetesség körüli erdőkben él az, amit a Rockstar hillbilly misztikusoknak és paranoiás…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

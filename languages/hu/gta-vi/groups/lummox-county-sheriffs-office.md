@@ -3,8 +3,8 @@ title: "Lummox County Sheriff's Office (LSO)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Lummox County seriffje SWAT Special Response Unittal; saját őrse nincs, az autók a moreau-i Highway Patrol őrsnél parkolnak."
 permalink: "/hu/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Lummox County seriffje SWAT Special Response Unittal; saját őrse nincs, az autók a moreau-i Highway Patrol őrsnél parkolnak. Festés: fekete és arany,…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

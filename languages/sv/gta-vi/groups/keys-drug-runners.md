@@ -3,8 +3,8 @@ title: "Knarkkörarna på Keys"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Jason arbetade för lokala knarkkörare på Keys efter sin tid i armén."
 permalink: "/sv/gta-vi/groups/keys-drug-runners.html"
-description: "Jason arbetade för lokala knarkkörare på Keys efter sin tid i armén. Brian Heder beskrivs som en klassisk knarkkörare från smugglingens guldålder på Keys,…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

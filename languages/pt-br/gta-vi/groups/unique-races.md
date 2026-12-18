@@ -3,8 +3,8 @@ title: "Corridas únicas"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "40 corridas em seis locais, com taxas de inscrição e de aluguel de veículo; o primeiro lugar paga mais que as duas juntas."
 permalink: "/pt-br/gta-vi/groups/unique-races.html"
-description: "40 corridas em seis locais, com taxas de inscrição e de aluguel de veículo; o primeiro lugar paga mais que as duas juntas. Vencer uma abre a seguinte. Visto…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

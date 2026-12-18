@@ -3,8 +3,8 @@ title: "Drug Observation Agency (DOA)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Szövetségi drogellenes hivatal, amelyet csak a hamis DOA-ügynökökre figyelmeztető turistafigyelmeztetés és plakátok révén látni; egy híradós tévesen LTF-ügynököket nevez DOA-nak."
 permalink: "/hu/gta-vi/groups/drug-observation-agency.html"
-description: "Szövetségi drogellenes hivatal, amelyet csak a hamis DOA-ügynökökre figyelmeztető turistafigyelmeztetés és plakátok révén látni; egy híradós tévesen…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

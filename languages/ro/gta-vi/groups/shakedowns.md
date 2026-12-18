@@ -3,8 +3,8 @@ title: "Șantaje (shakedowns)"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Brian îl lasă pe Jason să locuiască fără chirie atât timp cât îl ajută la șantajele locale."
 permalink: "/ro/gta-vi/groups/shakedowns.html"
-description: "Brian îl lasă pe Jason să locuiască fără chirie atât timp cât îl ajută la șantajele locale. Duo-ul de rap Real Dimez și-a transformat timpul petrecut…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

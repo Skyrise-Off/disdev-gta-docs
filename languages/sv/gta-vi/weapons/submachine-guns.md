@@ -3,9 +3,9 @@ title: "Kulsprutepistoler"
 parent: "Vapen"
 grand_parent: "GTA VI"
 nav_order: 3
-has_toc: false
+description: "Kulsprutepistoler. De 66 standardvapnen per kategori, med tillverkare och var man får dem."
 permalink: "/sv/gta-vi/weapons/submachine-guns.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
+icon: "bolt"
 lang: "sv"
 generated: true
 ---
@@ -14,16 +14,16 @@ generated: true
 
 # Kulsprutepistoler
 
-| Vapen | Var man får det | Tillförlitlighet |
-|---|---|---|
-| **Wortham W-10**<br><small>Tillverkare: Wortham</small> | Ammu-Nation | En källa |
-| **Zhang Wu Type 9**<br><small>Tillverkare: Zhang Wu</small> | Ammu-Nation | En källa |
-| **BZI Vatra**<br><small>Tillverkare: BZI</small> | Ammu-Nation | En källa |
-| **Deever Tech DSG**<br><small>Tillverkare: Deever Tech</small> | Ammu-Nation | En källa |
-| **Schlamm DW-9**<br><small>Tillverkare: Schlamm</small> | Ammu-Nation | En källa |
-| **Vom Feuer VF5**<br><small>Tillverkare: Vom Feuer</small> | Ammu-Nation | En källa |
-| **Vom Feuer VF5C**<br><small>Tillverkare: Vom Feuer</small> | Endast utökad Ammu-Nation | En källa |
-| **ADB PD-90**<br><small>Tillverkare: ADB</small> | Endast utökad Ammu-Nation | En källa |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-10"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-10.html" title="Wortham W-10">Wortham W-10</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="zhang-wu-type-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/zhang-wu-type-9.html" title="Zhang Wu Type 9">Zhang Wu Type 9</a><span class="vsub vsub--none">Zhang Wu</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="bzi-vatra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/bzi-vatra.html" title="BZI Vatra">BZI Vatra</a><span class="vsub vsub--none">BZI</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-dsg"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-dsg.html" title="Deever Tech DSG">Deever Tech DSG</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="schlamm-dw-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/schlamm-dw-9.html" title="Schlamm DW-9">Schlamm DW-9</a><span class="vsub vsub--none">Schlamm</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5.html" title="Vom Feuer VF5">Vom Feuer VF5</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5c"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5c.html" title="Vom Feuer VF5C">Vom Feuer VF5C</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Endast utökad Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-pd-90"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-pd-90.html" title="ADB PD-90">ADB PD-90</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Endast utökad Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+</div>
 
 ## Källor
 

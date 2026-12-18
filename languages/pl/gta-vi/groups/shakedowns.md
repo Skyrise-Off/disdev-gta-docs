@@ -3,8 +3,8 @@ title: "Wymuszenia"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Brian pozwala Jasonowi mieszkać za darmo, dopóki ten pomaga przy lokalnych wymuszeniach."
 permalink: "/pl/gta-vi/groups/shakedowns.html"
-description: "Brian pozwala Jasonowi mieszkać za darmo, dopóki ten pomaga przy lokalnych wymuszeniach. Raperski duet Real Dimez zamienił czas spędzony na wymuszaniu…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

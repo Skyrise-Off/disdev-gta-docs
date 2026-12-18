@@ -3,8 +3,8 @@ title: "Politiet i Vice City"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/police-vice-city.html"
 description: "Et skærmbillede fra Vice City viser en politibetjent, der lægger to kvinder i håndjern ved siden af en politibil, mens en anden betjent peger mod jorden."
+permalink: "/da/gta-vi/groups/police-vice-city.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

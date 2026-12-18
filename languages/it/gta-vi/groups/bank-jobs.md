@@ -3,8 +3,8 @@ title: "Colpi in banca"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "22 banche: 14 piccole filiali con sportelli (si svuotano cassetto e cassaforte) e 8 grandi con caveau che si aprono solo quando arriva un furgone blindato."
 permalink: "/it/gta-vi/groups/bank-jobs.html"
-description: "22 banche: 14 piccole filiali con sportelli (si svuotano cassetto e cassaforte) e 8 grandi con caveau che si aprono solo quando arriva un furgone blindato.…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

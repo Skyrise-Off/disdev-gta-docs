@@ -3,8 +3,8 @@ title: "Skovene ved Mount Kalaga"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Skovene omkring Mount Kalaga, et nationalt vartegn på delstatens nordgrænse, er hjemsted for det, Rockstar kalder hillbilly-mystikere og paranoide radikale, der bor langt fra regeringen."
 permalink: "/da/gta-vi/groups/kalaga-radicals.html"
-description: "Skovene omkring Mount Kalaga, et nationalt vartegn på delstatens nordgrænse, er hjemsted for det, Rockstar kalder hillbilly-mystikere og paranoide radikale,…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

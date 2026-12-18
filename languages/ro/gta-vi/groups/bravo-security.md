@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Păzește sucursale bancare și mută numerar prin stat în dube blindate alb-albastre."
 permalink: "/ro/gta-vi/groups/bravo-security.html"
-description: "Păzește sucursale bancare și mută numerar prin stat în dube blindate alb-albastre. Livrea: alb și albastru."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

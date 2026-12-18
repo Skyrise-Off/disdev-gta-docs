@@ -3,9 +3,9 @@ title: "Metralhadoras"
 parent: "Armas"
 grand_parent: "GTA VI"
 nav_order: 9
-has_toc: false
+description: "Metralhadoras. As 66 armas padrão por categoria, com fabricante e onde obtê-las."
 permalink: "/pt-br/gta-vi/weapons/machine-guns.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
+icon: "dots"
 lang: "pt-br"
 generated: true
 ---
@@ -14,10 +14,10 @@ generated: true
 
 # Metralhadoras
 
-| Arma | Onde obter | Confiabilidade |
-|---|---|---|
-| **ADB M350**<br><small>Fabricante: ADB</small> | Só Ammu-Nation ampliada | Uma só fonte |
-| **Goodwin LMG 6**<br><small>Fabricante: Goodwin</small> | Só Ammu-Nation ampliada | Uma só fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="adb-m350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-m350.html" title="ADB M350">ADB M350</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Só Ammu-Nation ampliada</p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-lmg-6"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-lmg-6.html" title="Goodwin LMG 6">Goodwin LMG 6</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Só Ammu-Nation ampliada</p><dl class="vfields vfields--wide"><div><dt>Confiabilidade</dt><dd><span class="vval">Uma só fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fontes
 

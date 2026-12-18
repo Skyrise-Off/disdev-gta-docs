@@ -3,8 +3,8 @@ title: "La crew di contrabbandieri di Brian Heder"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Crew di trafficanti della vecchia scuola delle Keys, che opera dal Brian's Boat Works & Marina e porta la merce in volo e in barca con l'aiuto di Pilot Pete."
 permalink: "/it/gta-vi/groups/brians-smuggling-crew.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

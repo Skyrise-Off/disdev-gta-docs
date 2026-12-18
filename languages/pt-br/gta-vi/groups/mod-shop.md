@@ -3,8 +3,8 @@ title: "Mecânico na Rideout Customs"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "A Rideout Customs Mod Shop é um item das edições de pré-venda."
 permalink: "/pt-br/gta-vi/groups/mod-shop.html"
-description: "A Rideout Customs Mod Shop é um item das edições de pré-venda. Uma captura de tela mostra um mecânico trabalhando sob um carro lá dentro, enquanto outro…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

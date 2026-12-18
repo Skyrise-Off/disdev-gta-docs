@@ -3,6 +3,7 @@ title: "Per gli sviluppatori"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/it/gta-vi/developers.html"
+icon: "code"
 description: "A che punto è GTA VI per chi sviluppa script e server, al 17 dicembre 2026. In breve: il gioco è disponibile solo su console e per PC o FiveM non è stato…"
 lang: "it"
 generated: true

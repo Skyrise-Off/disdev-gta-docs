@@ -3,8 +3,8 @@ title: "Leonard County Sheriff's Office (LCSO)"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Sheriffen i Leonard County, grön och vit."
 permalink: "/sv/gta-vi/groups/leonard-county-sheriffs-office.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

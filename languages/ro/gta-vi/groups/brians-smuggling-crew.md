@@ -3,8 +3,8 @@ title: "Echipa de contrabandă a lui Brian Heder"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Echipă de traficanți de modă veche din Keys, care lucrează de la Brian's Boat Works & Marina și transportă marfa cu avionul și cu barca, ajutată de Pilot Pete."
 permalink: "/ro/gta-vi/groups/brians-smuggling-crew.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

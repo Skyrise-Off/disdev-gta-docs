@@ -3,8 +3,8 @@ title: "Die Drogenschmuggler der Keys"
 parent: "Gangs"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Jason arbeitete nach seiner Zeit in der Armee für lokale Drogenschmuggler auf den Keys."
 permalink: "/de/gta-vi/groups/keys-drug-runners.html"
-description: "Jason arbeitete nach seiner Zeit in der Armee für lokale Drogenschmuggler auf den Keys. Brian Heder wird als klassischer Drogenschmuggler aus der Blütezeit…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/gangs.html"

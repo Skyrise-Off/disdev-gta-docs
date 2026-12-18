@@ -3,8 +3,8 @@ title: "Kingfishers"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Bandă din mlaștina Grassrivers care mută droguri și contrabandă de pe coastă și conduce o piață neagră de animale exotice."
 permalink: "/ro/gta-vi/groups/kingfishers.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

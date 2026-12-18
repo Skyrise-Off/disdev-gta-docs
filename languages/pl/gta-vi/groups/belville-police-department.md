@@ -3,8 +3,8 @@ title: "Belville Police Department (BPD)"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Policja Belville, z autami dostarczonymi przez Cellerica."
 permalink: "/pl/gta-vi/groups/belville-police-department.html"
-description: "Policja Belville, z autami dostarczonymi przez Cellerica. Hasła Manifesting Order & Peace i Protect Order Serve. Malowanie: zielono-białe. Sojusznicy:…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Echipa ORCA a lui Giorgio Gallo"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Foști operatori ORCA din Marină, angajați de Giorgio Gallo pentru o operațiune de droguri pe coastă."
 permalink: "/ro/gta-vi/groups/giorgios-orca-team.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

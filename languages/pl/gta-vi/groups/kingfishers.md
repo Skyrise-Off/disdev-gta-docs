@@ -3,8 +3,8 @@ title: "Kingfishers"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Gang z bagien Grassrivers, który przerzuca narkotyki i kontrabandę z wybrzeża oraz prowadzi czarny rynek egzotycznych zwierząt."
 permalink: "/pl/gta-vi/groups/kingfishers.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

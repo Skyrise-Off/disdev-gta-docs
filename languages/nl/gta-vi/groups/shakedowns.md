@@ -3,8 +3,8 @@ title: "Afpersingen"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Brian laat Jason gratis wonen zolang hij helpt bij lokale afpersingen."
 permalink: "/nl/gta-vi/groups/shakedowns.html"
-description: "Brian laat Jason gratis wonen zolang hij helpt bij lokale afpersingen. Het rapduo Real Dimez maakte van zijn tijd als afperser van lokale dealers geld via…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Diebesgut und Hehlerei"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Die Paradise Garage in Watson Bay, ein Bonus der Vorbesteller-Editionen, hat einen Waffenschrank und einen sicheren Ort, um Diebesgut für den Weiterverkauf abzulegen."
 permalink: "/de/gta-vi/groups/stolen-goods.html"
-description: "Die Paradise Garage in Watson Bay, ein Bonus der Vorbesteller-Editionen, hat einen Waffenschrank und einen sicheren Ort, um Diebesgut für den Weiterverkauf…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

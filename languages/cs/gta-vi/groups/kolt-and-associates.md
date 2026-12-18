@@ -3,8 +3,8 @@ title: "Kolt & Associates"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Rodinná zločinecká skupina sídlící v Port Gellhorn, která obchoduje s léky proti bolesti smíchanými s jinými látkami."
 permalink: "/cs/gta-vi/groups/kolt-and-associates.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

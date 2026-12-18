@@ -3,9 +3,9 @@ title: "Fucili d’assalto"
 parent: "Armi"
 grand_parent: "GTA VI"
 nav_order: 5
-has_toc: false
+description: "Fucili d’assalto. Le 66 armi standard per categoria, con produttore e dove ottenerle."
 permalink: "/it/gta-vi/weapons/assault-rifles.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
+icon: "target"
 lang: "it"
 generated: true
 ---
@@ -14,14 +14,14 @@ generated: true
 
 # Fucili d’assalto
 
-| Arma | Dove ottenerla | Affidabilità |
-|---|---|---|
-| **Kozlov KZ-59**<br><small>Produttore: Kozlov</small> | Ammu-Nation, dopo uno sblocco | Una sola fonte |
-| **Duke 556**<br><small>Produttore: Duke</small> | Ammu-Nation <small>(anche negozio di caccia)</small> | Una sola fonte |
-| **Kozlov Hind**<br><small>Produttore: Kozlov</small> | Ammu-Nation | Una sola fonte |
-| **Hillinger Heathen**<br><small>Produttore: Hillinger</small> | Solo Ammu-Nation ampliato | Una sola fonte |
-| **ADB FRA**<br><small>Produttore: ADB</small> | Ammu-Nation, dopo uno sblocco | Una sola fonte |
-| **Vom Feuer VF-G1**<br><small>Produttore: Vom Feuer</small> | Solo Ammu-Nation ampliato | Una sola fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="kozlov-kz-59"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-kz-59.html" title="Kozlov KZ-59">Kozlov KZ-59</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Ammu-Nation, dopo uno sblocco</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-556"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-556.html" title="Duke 556">Duke 556</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation <small>(anche negozio di caccia)</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="kozlov-hind"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-hind.html" title="Kozlov Hind">Kozlov Hind</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-heathen"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-heathen.html" title="Hillinger Heathen">Hillinger Heathen</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Solo Ammu-Nation ampliato</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-fra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-fra.html" title="ADB FRA">ADB FRA</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Ammu-Nation, dopo uno sblocco</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf-g1"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf-g1.html" title="Vom Feuer VF-G1">Vom Feuer VF-G1</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Solo Ammu-Nation ampliato</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fonti
 

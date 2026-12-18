@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Yalnızca yulaf markası ambalajlarındaki emaye rozetler üzerinden anılan dini tarikat."
 permalink: "/tr/gta-vi/groups/chelonia.html"
-description: "Yalnızca yulaf markası ambalajlarındaki emaye rozetler üzerinden anılan dini tarikat. Yer, üye veya görev yok."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

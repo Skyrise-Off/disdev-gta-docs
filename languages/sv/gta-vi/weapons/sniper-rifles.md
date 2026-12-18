@@ -3,9 +3,9 @@ title: "Prickskyttegevär"
 parent: "Vapen"
 grand_parent: "GTA VI"
 nav_order: 8
-has_toc: false
+description: "Prickskyttegevär. De 66 standardvapnen per kategori, med tillverkare och var man får dem."
 permalink: "/sv/gta-vi/weapons/sniper-rifles.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
+icon: "focus-2"
 lang: "sv"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Prickskyttegevär
 
-| Vapen | Var man får det | Tillförlitlighet |
-|---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Tillverkare: Fortune &amp; Son</small> | Ammu-Nation <small>(även jaktbutiker)</small> | En källa |
-| **Shrewsbury SM-69**<br><small>Tillverkare: Shrewsbury</small> | Endast utökad Ammu-Nation <small>eller HUNT (efter upplåsning)</small> | En källa |
-| **Shrewsbury SMS-01**<br><small>Tillverkare: Shrewsbury</small> | Belöning för en aktivitet eller uppdragskedja <small>(nionde jaktuppdraget)</small> | En källa |
-| **Fairview FF-SR**<br><small>Tillverkare: Fairview</small> | Endast utökad Ammu-Nation | En källa |
-| **Fairview FF-50**<br><small>Tillverkare: Fairview</small> | Endast utökad Ammu-Nation | En källa |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-laird-350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-laird-350.html" title="Fortune &amp; Son Laird 350">Fortune &amp; Son Laird 350</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(även jaktbutiker)</small></p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sm-69"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sm-69.html" title="Shrewsbury SM-69">Shrewsbury SM-69</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Endast utökad Ammu-Nation <small>eller HUNT (efter upplåsning)</small></p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sms-01"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sms-01.html" title="Shrewsbury SMS-01">Shrewsbury SMS-01</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Belöning för en aktivitet eller uppdragskedja <small>(nionde jaktuppdraget)</small></p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-sr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-sr.html" title="Fairview FF-SR">Fairview FF-SR</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Endast utökad Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-50.html" title="Fairview FF-50">Fairview FF-50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Endast utökad Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+</div>
 
 ## Källor
 

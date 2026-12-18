@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (Pfandleihhäuser und Juweliere)"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "35 Pfandleihhäuser und Juweliergeschäfte: die Auslage einschlagen, den Tresor im Hinterzimmer ausräumen, die Beute an Hehler verkaufen."
 permalink: "/de/gta-vi/groups/smash-n-grabs.html"
-description: "35 Pfandleihhäuser und Juweliergeschäfte: die Auslage einschlagen, den Tresor im Hinterzimmer ausräumen, die Beute an Hehler verkaufen. Verbündete: Yasmani…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Smuglerflyvninger og bådture"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Narko- og våbenture for Brian Heders crew og Pilot Pete, herunder den femdelte kæde The Last Mile."
 permalink: "/da/gta-vi/groups/smuggling-flights.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

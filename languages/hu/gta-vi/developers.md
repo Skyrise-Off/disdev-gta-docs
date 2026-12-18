@@ -3,6 +3,7 @@ title: "Fejlesztőknek"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/hu/gta-vi/developers.html"
+icon: "code"
 description: "A GTA VI helyzete a scriptet és szervert készítők számára, 2026. december 17-i állapot szerint. A rövid válasz: a játék csak konzolokon van, és PC-re vagy…"
 lang: "hu"
 generated: true

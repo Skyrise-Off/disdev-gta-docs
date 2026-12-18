@@ -3,8 +3,8 @@ title: "Barca ed elicottero della polizia"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
-permalink: "/it/gta-vi/groups/police-boat.html"
 description: "Uno screenshot dall'alto della barca Shitzu Squalo mostra una barca della polizia vicina e un elicottero della polizia sopra di essa."
+permalink: "/it/gta-vi/groups/police-boat.html"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

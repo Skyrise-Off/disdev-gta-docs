@@ -3,8 +3,8 @@ title: "Vydírání"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Brian nechává Jasona bydlet zdarma, pokud pomáhá s místním vydíráním."
 permalink: "/cs/gta-vi/groups/shakedowns.html"
-description: "Brian nechává Jasona bydlet zdarma, pokud pomáhá s místním vydíráním. Rapový duet Real Dimez proměnil čas strávený vydíráním místních dealerů v peníze…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

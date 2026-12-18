@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Turma jovem de Southside, em Vice City, conhecida por vídeos virais e violência imprudente."
 permalink: "/pt-br/gta-vi/groups/ptt-youngin.html"
-description: "Turma jovem de Southside, em Vice City, conhecida por vídeos virais e violência imprudente. Seu complexo pode ser invadido pelo bônus da Illegal Goods Store."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

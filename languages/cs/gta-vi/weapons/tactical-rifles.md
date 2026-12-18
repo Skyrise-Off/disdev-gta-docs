@@ -3,9 +3,9 @@ title: "Taktické pušky"
 parent: "Zbraně"
 grand_parent: "GTA VI"
 nav_order: 6
-has_toc: false
+description: "Taktické pušky. 66 standardních zbraní podle kategorie, s výrobcem a místem získání."
 permalink: "/cs/gta-vi/weapons/tactical-rifles.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
+icon: "target"
 lang: "cs"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Taktické pušky
 
-| Zbraň | Kde ji získat | Spolehlivost |
-|---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Výrobce: Hawk &amp; Little</small> | Ammu-Nation <small>(sleva v Gear Up)</small> | Jeden zdroj |
-| **Wortham W-14**<br><small>Výrobce: Wortham</small> | Ammu-Nation | Jeden zdroj |
-| **Hillinger M306**<br><small>Výrobce: Hillinger</small> | Jen rozšířená Ammu-Nation <small>nebo HUNT (po odemknutí)</small> | Jeden zdroj |
-| **Hillinger M306 TMR**<br><small>Výrobce: Hillinger</small> | Odměna za aktivitu nebo úkol <small>(zlaté medaile na střelnici)</small> | Jeden zdroj |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hawk-and-little-mediator"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-mediator.html" title="Hawk &amp; Little Mediator">Hawk &amp; Little Mediator</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation <small>(sleva v Gear Up)</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wortham-w-14"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-14.html" title="Wortham W-14">Wortham W-14</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306.html" title="Hillinger M306">Hillinger M306</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Jen rozšířená Ammu-Nation <small>nebo HUNT (po odemknutí)</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306-tmr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306-tmr.html" title="Hillinger M306 TMR">Hillinger M306 TMR</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Odměna za aktivitu nebo úkol <small>(zlaté medaile na střelnici)</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+</div>
 
 ## Zdroje
 

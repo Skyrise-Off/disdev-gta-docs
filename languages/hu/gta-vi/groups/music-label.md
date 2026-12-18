@@ -3,8 +3,8 @@ title: "Zeneipar"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Dre'Quan Priest és Boobie Ike vezeti az Only Raw Records lemezkiadót."
 permalink: "/hu/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest és Boobie Ike vezeti az Only Raw Records lemezkiadót. A Real Dimez rapduó szerződött vele, és Dre'Quan fellépőket szervez Boobie…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

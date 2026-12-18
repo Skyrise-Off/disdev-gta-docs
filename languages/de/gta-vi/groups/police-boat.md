@@ -3,8 +3,8 @@ title: "Polizeiboot und Hubschrauber"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
-permalink: "/de/gta-vi/groups/police-boat.html"
 description: "Ein Screenshot des Shitzu Squalo von oben zeigt in der Nähe ein Polizeiboot und darüber einen Polizeihubschrauber."
+permalink: "/de/gta-vi/groups/police-boat.html"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

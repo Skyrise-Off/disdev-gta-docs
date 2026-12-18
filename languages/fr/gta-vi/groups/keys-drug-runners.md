@@ -3,8 +3,8 @@ title: "Les trafiquants des Keys"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Jason a travaillé pour des trafiquants locaux dans les Keys après son passage dans l'armée."
 permalink: "/fr/gta-vi/groups/keys-drug-runners.html"
-description: "Jason a travaillé pour des trafiquants locaux dans les Keys après son passage dans l'armée. Brian Heder est décrit comme un trafiquant classique de l'âge…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

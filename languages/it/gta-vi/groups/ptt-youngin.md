@@ -3,8 +3,8 @@ title: "PTT Youngin$"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Giovane crew del Southside di Vice City, nota per i video virali e la violenza sconsiderata."
 permalink: "/it/gta-vi/groups/ptt-youngin.html"
-description: "Giovane crew del Southside di Vice City, nota per i video virali e la violenza sconsiderata. Il suo covo può essere assaltato tramite il bonus Illegal Goods…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

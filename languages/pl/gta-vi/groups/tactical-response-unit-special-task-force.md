@@ -3,8 +3,8 @@ title: "Tactical Response Unit / Special Task Force"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Federalna jednostka szybkiego reagowania podlegająca NOOSE."
 permalink: "/pl/gta-vi/groups/tactical-response-unit-special-task-force.html"
-description: "Federalna jednostka szybkiego reagowania podlegająca NOOSE. W tej grze nazywa się Special Task Force i reaguje od pięciu gwiazdek w niebieskim kamuflażu…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

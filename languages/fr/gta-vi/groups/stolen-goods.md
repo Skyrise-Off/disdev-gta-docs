@@ -3,8 +3,8 @@ title: "Biens volés et recel"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
-permalink: "/fr/gta-vi/groups/stolen-goods.html"
 description: "Le Paradise Garage de Watson Bay, un objet des éditions précommande, a un casier à armes et un endroit sûr pour déposer des biens volés destinés au recel."
+permalink: "/fr/gta-vi/groups/stolen-goods.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

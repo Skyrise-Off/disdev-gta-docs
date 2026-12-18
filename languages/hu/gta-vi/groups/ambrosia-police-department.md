@@ -3,8 +3,8 @@ title: "Ambrosia Police Department (APD)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Ambrosia rendőrségét korruptnak írják le: szemet huny a Final Chapter MC bűncselekményei felett."
 permalink: "/hu/gta-vi/groups/ambrosia-police-department.html"
-description: "Ambrosia rendőrségét korruptnak írják le: szemet huny a Final Chapter MC bűncselekményei felett. A hivatalos grafikán Jason mögött látható egy benzinkútnál.…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

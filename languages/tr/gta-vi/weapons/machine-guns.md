@@ -3,9 +3,9 @@ title: "Makineli tüfekler"
 parent: "Silahlar"
 grand_parent: "GTA VI"
 nav_order: 9
-has_toc: false
+description: "Makineli tüfekler. Kategoriye göre 66 standart silah, üretici ve nereden alınacağıyla."
 permalink: "/tr/gta-vi/weapons/machine-guns.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
+icon: "dots"
 lang: "tr"
 generated: true
 ---
@@ -14,10 +14,10 @@ generated: true
 
 # Makineli tüfekler
 
-| Silah | Nereden alınır | Güvenilirlik |
-|---|---|---|
-| **ADB M350**<br><small>Üretici: ADB</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
-| **Goodwin LMG 6**<br><small>Üretici: Goodwin</small> | Yalnızca genişletilmiş Ammu-Nation | Tek kaynak |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="adb-m350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-m350.html" title="ADB M350">ADB M350</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-lmg-6"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-lmg-6.html" title="Goodwin LMG 6">Goodwin LMG 6</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+</div>
 
 ## Kaynaklar
 

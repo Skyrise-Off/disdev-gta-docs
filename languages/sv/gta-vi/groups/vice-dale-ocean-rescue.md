@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Badvakter på stränderna kring Ocean Beach."
 permalink: "/sv/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Badvakter på stränderna kring Ocean Beach. Lackering: röd."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

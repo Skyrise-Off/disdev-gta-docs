@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Společnost s obrněnými vozy."
 permalink: "/cs/gta-vi/groups/gruppe-sechs.html"
-description: "Společnost s obrněnými vozy. Wiki uvádí pro tuto hru jediné vozidlo, Stockade, zobrazené v traileru při přepadení. Nejsou zdokumentována žádná místa,…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

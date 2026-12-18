@@ -3,8 +3,8 @@ title: "Híradós helikopter"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
-permalink: "/hu/gta-vi/groups/news-helicopter.html"
 description: "Egy képernyőkép egy híradós helikoptert mutat, amint a Mount Kalaga Nemzeti Park egy erdős gerince fölött repül."
+permalink: "/hu/gta-vi/groups/news-helicopter.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

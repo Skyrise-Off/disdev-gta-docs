@@ -3,8 +3,8 @@ title: "Bankovní lupiči"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautista je představen jako ostřílený bankovní lupič, který stále hledá talenty ochotné podstoupit velké riziko."
+permalink: "/cs/gta-vi/groups/bank-robbers.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

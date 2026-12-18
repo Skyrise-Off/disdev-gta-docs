@@ -3,8 +3,8 @@ title: "Ambrosia Police Department (APD)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Yozlaşmış olarak tanımlanan Ambrosia polisi: Final Chapter MC'nin suçlarını görmezden gelir."
 permalink: "/tr/gta-vi/groups/ambrosia-police-department.html"
-description: "Yozlaşmış olarak tanımlanan Ambrosia polisi: Final Chapter MC'nin suçlarını görmezden gelir. Resmi çizimde bir benzin istasyonunda Jason'ın arkasında…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

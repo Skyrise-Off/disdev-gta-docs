@@ -3,8 +3,8 @@ title: "Çete operasyonları (sığınak baskınları)"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Nakit, uyuşturucu ve koleksiyon öğeleri için 39 çete sığınağına baskın yap."
 permalink: "/tr/gta-vi/groups/gang-operations.html"
-description: "Nakit, uyuşturucu ve koleksiyon öğeleri için 39 çete sığınağına baskın yap. Kasa, ana koleksiyon öğeleri ve uyuşturucular alındığında bir yer sayılır; kasa…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

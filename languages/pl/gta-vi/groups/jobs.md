@@ -4,8 +4,9 @@ parent: "Gangi, frakcje i zawody"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/pl/gta-vi/groups/jobs.html"
 description: "Zajęcia, dorywcze zarobki i sposoby zarabiania pieniędzy."
+permalink: "/pl/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "pl"
 generated: true
 ---

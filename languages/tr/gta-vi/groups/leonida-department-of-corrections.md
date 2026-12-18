@@ -3,8 +3,8 @@ title: "Leonida Department of Corrections (LDC)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "1887'de kurulan eyalet cezaevi idaresi."
 permalink: "/tr/gta-vi/groups/leonida-department-of-corrections.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

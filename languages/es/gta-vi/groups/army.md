@@ -3,8 +3,8 @@ title: "Ejército"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Jason sirvió en el Ejército antes de volver a los Cayos."
 permalink: "/es/gta-vi/groups/army.html"
-description: "Jason sirvió en el Ejército antes de volver a los Cayos. Forma parte de su pasado y no se muestra ninguna unidad del ejército."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

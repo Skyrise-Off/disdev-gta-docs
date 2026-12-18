@@ -3,8 +3,8 @@ title: "Federal Investigation Bureau (FIB)"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Federale dienst; in deze game slecht gefinancierd, ze neemt samen met de VCPD illegale websites in beslag en verkoopt er advertentieruimte op."
 permalink: "/nl/gta-vi/groups/federal-investigation-bureau.html"
-description: "Federale dienst; in deze game slecht gefinancierd, ze neemt samen met de VCPD illegale websites in beslag en verkoopt er advertentieruimte op. Bondgenoten:…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

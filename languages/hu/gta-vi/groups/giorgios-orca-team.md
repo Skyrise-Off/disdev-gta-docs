@@ -3,8 +3,8 @@ title: "Giorgio Gallo ORCA-csapata"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Volt haditengerészeti ORCA-operátorok, akiket Giorgio Gallo fogadott fel egy part menti drogművelethez."
 permalink: "/hu/gta-vi/groups/giorgios-orca-team.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

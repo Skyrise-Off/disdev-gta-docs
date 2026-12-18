@@ -3,8 +3,8 @@ title: "Jafuri de bănci"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "22 de bănci: 14 sucursale mici cu casieri (golești sertarul cu numerar și seiful) și 8 mari, cu seifuri care se deschid doar când sosește o dubă de securitate."
 permalink: "/ro/gta-vi/groups/bank-jobs.html"
-description: "22 de bănci: 14 sucursale mici cu casieri (golești sertarul cu numerar și seiful) și 8 mari, cu seifuri care se deschid doar când sosește o dubă de…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

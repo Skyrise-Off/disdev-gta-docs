@@ -3,8 +3,8 @@ title: "Take Out Kitty Litter"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Vedlejší aktivita: znič 20 drogových laboratoří ukrytých v přívěsech, bytech a garážích (často označených dodávkami prádelen), pak se postav výrobci v hlavní laboratoři v Lummox County."
 permalink: "/cs/gta-vi/groups/kitty-litter-lab-raids.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

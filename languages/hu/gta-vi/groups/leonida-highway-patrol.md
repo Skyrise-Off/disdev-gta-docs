@@ -3,8 +3,8 @@ title: "Leonida Highway Patrol (LHP)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Az egész államot lefedő autópálya-rendőrség; az őrs a US Route 628-on van, Lummox Countyban."
 permalink: "/hu/gta-vi/groups/leonida-highway-patrol.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

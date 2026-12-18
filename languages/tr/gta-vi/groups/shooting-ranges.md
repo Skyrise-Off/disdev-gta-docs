@@ -3,8 +3,8 @@ title: "Atış poligonları"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/shooting-ranges.html"
 description: "Port Gellhorn'daki Rodgers Ranch poligonlarında ve çoğu Vice City'deki Griffin poligonlarında 42 atış görevi."
+permalink: "/tr/gta-vi/groups/shooting-ranges.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

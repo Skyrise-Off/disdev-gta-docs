@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Vallási szekta, amelyet csak zabmárka-csomagolásokban talált zománcozott kitűzők említenek."
 permalink: "/hu/gta-vi/groups/chelonia.html"
-description: "Vallási szekta, amelyet csak zabmárka-csomagolásokban talált zománcozott kitűzők említenek. Nincs hely, tag vagy küldetés."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

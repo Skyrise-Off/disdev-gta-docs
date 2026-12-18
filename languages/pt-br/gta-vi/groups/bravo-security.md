@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Protege agências bancárias e transporta dinheiro pelo estado em vans blindadas brancas e azuis."
 permalink: "/pt-br/gta-vi/groups/bravo-security.html"
-description: "Protege agências bancárias e transporta dinheiro pelo estado em vans blindadas brancas e azuis. Pintura: branca e azul."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

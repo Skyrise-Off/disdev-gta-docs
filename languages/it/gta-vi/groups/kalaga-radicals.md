@@ -3,8 +3,8 @@ title: "Le campagne di Mount Kalaga"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "I boschi attorno al Mount Kalaga, un monumento nazionale al confine settentrionale dello stato, ospitano quelli che Rockstar chiama mistici hillbilly e radicali paranoici che vivono lontano dal governo."
 permalink: "/it/gta-vi/groups/kalaga-radicals.html"
-description: "I boschi attorno al Mount Kalaga, un monumento nazionale al confine settentrionale dello stato, ospitano quelli che Rockstar chiama mistici hillbilly e…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

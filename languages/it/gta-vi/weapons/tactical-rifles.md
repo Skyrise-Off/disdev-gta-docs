@@ -3,9 +3,9 @@ title: "Fucili tattici"
 parent: "Armi"
 grand_parent: "GTA VI"
 nav_order: 6
-has_toc: false
+description: "Fucili tattici. Le 66 armi standard per categoria, con produttore e dove ottenerle."
 permalink: "/it/gta-vi/weapons/tactical-rifles.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
+icon: "target"
 lang: "it"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Fucili tattici
 
-| Arma | Dove ottenerla | Affidabilità |
-|---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Produttore: Hawk &amp; Little</small> | Ammu-Nation <small>(sconto in Gear Up)</small> | Una sola fonte |
-| **Wortham W-14**<br><small>Produttore: Wortham</small> | Ammu-Nation | Una sola fonte |
-| **Hillinger M306**<br><small>Produttore: Hillinger</small> | Solo Ammu-Nation ampliato <small>o HUNT (dopo lo sblocco)</small> | Una sola fonte |
-| **Hillinger M306 TMR**<br><small>Produttore: Hillinger</small> | Ricompensa di un’attività o di una serie di missioni <small>(medaglie d'oro al poligono di tiro)</small> | Una sola fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hawk-and-little-mediator"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-mediator.html" title="Hawk &amp; Little Mediator">Hawk &amp; Little Mediator</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation <small>(sconto in Gear Up)</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wortham-w-14"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-14.html" title="Wortham W-14">Wortham W-14</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306.html" title="Hillinger M306">Hillinger M306</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Solo Ammu-Nation ampliato <small>o HUNT (dopo lo sblocco)</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306-tmr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306-tmr.html" title="Hillinger M306 TMR">Hillinger M306 TMR</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Ricompensa di un’attività o di una serie di missioni <small>(medaglie d'oro al poligono di tiro)</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fonti
 

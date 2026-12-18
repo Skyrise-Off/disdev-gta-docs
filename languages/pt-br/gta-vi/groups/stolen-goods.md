@@ -3,8 +3,8 @@ title: "Produtos roubados e receptação"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "A Paradise Garage em Watson Bay, um item das edições de pré-venda, tem um armário de armas e um local seguro para depositar produtos roubados que serão revendidos."
 permalink: "/pt-br/gta-vi/groups/stolen-goods.html"
-description: "A Paradise Garage em Watson Bay, um item das edições de pré-venda, tem um armário de armas e um local seguro para depositar produtos roubados que serão…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

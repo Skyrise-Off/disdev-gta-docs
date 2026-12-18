@@ -3,8 +3,8 @@ title: "Strippklubb och dansare"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Boobie Ike förvandlade sina gatuinkomster till ett affärsimperium av fastigheter, en strippklubb och en inspelningsstudio."
 permalink: "/sv/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike förvandlade sina gatuinkomster till ett affärsimperium av fastigheter, en strippklubb och en inspelningsstudio. Skärmbilder visar en klubb i Vice…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

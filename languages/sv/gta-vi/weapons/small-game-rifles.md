@@ -3,9 +3,9 @@ title: "Smaviltsgevär"
 parent: "Vapen"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Smaviltsgevär. De 66 standardvapnen per kategori, med tillverkare och var man får dem."
 permalink: "/sv/gta-vi/weapons/small-game-rifles.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
+icon: "focus-2"
 lang: "sv"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Smaviltsgevär
 
-| Vapen | Var man får det | Tillförlitlighet |
-|---|---|---|
-| **Wortham W-22**<br><small>Tillverkare: Wortham</small> | Belöning för en aktivitet eller uppdragskedja <small>(jaktuppdragskedjan som Jason) eller HUNT</small> | En källa |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Belöning för en aktivitet eller uppdragskedja <small>(jaktuppdragskedjan som Jason) eller HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+</div>
 
 ## Källor
 

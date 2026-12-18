@@ -3,8 +3,8 @@ title: "Estandes de tiro"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
-permalink: "/pt-br/gta-vi/groups/shooting-ranges.html"
 description: "42 desafios de tiro nos estandes do Rodgers Ranch em Port Gellhorn e nos estandes Griffin, a maioria em Vice City."
+permalink: "/pt-br/gta-vi/groups/shooting-ranges.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

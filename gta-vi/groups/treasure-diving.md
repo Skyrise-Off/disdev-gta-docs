@@ -3,7 +3,7 @@ title: "Treasure diving (Island Dreams)"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Kenton Rees sends the player to dive sites for finds that he fences; also boat charters and a bachelor-party mission."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

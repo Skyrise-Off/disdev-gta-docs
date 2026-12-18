@@ -3,8 +3,8 @@ title: "Belville Police Department (BPD)"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Politie van Belville, met auto's die Cellerica levert."
 permalink: "/nl/gta-vi/groups/belville-police-department.html"
-description: "Politie van Belville, met auto's die Cellerica levert. Motto's Manifesting Order & Peace en Protect Order Serve. Livery: groen en wit. Bondgenoten:…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

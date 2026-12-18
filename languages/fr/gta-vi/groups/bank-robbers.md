@@ -3,8 +3,8 @@ title: "Braqueurs de banques"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
-permalink: "/fr/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautista est présenté comme un braqueur de banques chevronné, toujours à la recherche de talents prêts à prendre de gros risques."
+permalink: "/fr/gta-vi/groups/bank-robbers.html"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

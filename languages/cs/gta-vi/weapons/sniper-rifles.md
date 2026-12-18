@@ -3,9 +3,9 @@ title: "Odstřelovačské pušky"
 parent: "Zbraně"
 grand_parent: "GTA VI"
 nav_order: 8
-has_toc: false
+description: "Odstřelovačské pušky. 66 standardních zbraní podle kategorie, s výrobcem a místem získání."
 permalink: "/cs/gta-vi/weapons/sniper-rifles.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
+icon: "focus-2"
 lang: "cs"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Odstřelovačské pušky
 
-| Zbraň | Kde ji získat | Spolehlivost |
-|---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Výrobce: Fortune &amp; Son</small> | Ammu-Nation <small>(také lovecké obchody)</small> | Jeden zdroj |
-| **Shrewsbury SM-69**<br><small>Výrobce: Shrewsbury</small> | Jen rozšířená Ammu-Nation <small>nebo HUNT (po odemknutí)</small> | Jeden zdroj |
-| **Shrewsbury SMS-01**<br><small>Výrobce: Shrewsbury</small> | Odměna za aktivitu nebo úkol <small>(devátý lovecký úkol)</small> | Jeden zdroj |
-| **Fairview FF-SR**<br><small>Výrobce: Fairview</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
-| **Fairview FF-50**<br><small>Výrobce: Fairview</small> | Jen rozšířená Ammu-Nation | Jeden zdroj |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-laird-350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-laird-350.html" title="Fortune &amp; Son Laird 350">Fortune &amp; Son Laird 350</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(také lovecké obchody)</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sm-69"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sm-69.html" title="Shrewsbury SM-69">Shrewsbury SM-69</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Jen rozšířená Ammu-Nation <small>nebo HUNT (po odemknutí)</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sms-01"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sms-01.html" title="Shrewsbury SMS-01">Shrewsbury SMS-01</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Odměna za aktivitu nebo úkol <small>(devátý lovecký úkol)</small></p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-sr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-sr.html" title="Fairview FF-SR">Fairview FF-SR</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Jen rozšířená Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-50.html" title="Fairview FF-50">Fairview FF-50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Jen rozšířená Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Spolehlivost</dt><dd><span class="vval">Jeden zdroj</span></dd></div></dl></div></div>
+</div>
 
 ## Zdroje
 

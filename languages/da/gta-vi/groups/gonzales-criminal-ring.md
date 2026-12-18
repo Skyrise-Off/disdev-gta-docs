@@ -3,8 +3,8 @@ title: "Gonzales Criminal Ring"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Nedlagt ring, kun kendt gennem Vice Squads gamle operationer (Circuit Box, Blizzard); den arbejdede fra et hotel i Ocean Beach."
 permalink: "/da/gta-vi/groups/gonzales-criminal-ring.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

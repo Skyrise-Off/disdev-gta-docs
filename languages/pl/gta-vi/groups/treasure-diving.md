@@ -3,8 +3,8 @@ title: "Nurkowanie po skarby (Island Dreams)"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Kenton Rees wysyła gracza na miejsca nurkowe po znaleziska, które potem upłynnia; do tego czartery łodzi i misja wieczoru kawalerskiego."
 permalink: "/pl/gta-vi/groups/treasure-diving.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

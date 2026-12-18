@@ -3,9 +3,9 @@ title: "Trommelrevolvers"
 parent: "Wapens"
 grand_parent: "GTA VI"
 nav_order: 2
-has_toc: false
+description: "Trommelrevolvers. De 66 standaardwapens per categorie, met fabrikant en waar je ze krijgt."
 permalink: "/nl/gta-vi/weapons/revolvers.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
+icon: "crosshair"
 lang: "nl"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Trommelrevolvers
 
-| Wapen | Waar te krijgen | Betrouwbaarheid |
-|---|---|---|
-| **Wortham WCR1**<br><small>Fabrikant: Wortham</small> | Ammu-Nation, na een ontgrendeling | Eén bron |
-| **Hawk &amp; Little .38**<br><small>Fabrikant: Hawk &amp; Little</small> | Ammu-Nation | Eén bron |
-| **Duke Mustang .357**<br><small>Fabrikant: Duke</small> | Ammu-Nation | Eén bron |
-| **Scorpio Akulus**<br><small>Fabrikant: Scorpio</small> | Alleen uitgebreide Ammu-Nation <small>of HUNT</small> | Eén bron |
-| **Hawk &amp; Little Morgan**<br><small>Fabrikant: Hawk &amp; Little</small> | Item van de Ultimate Edition | Eén bron |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-wcr1"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-wcr1.html" title="Wortham WCR1">Wortham WCR1</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation, na een ontgrendeling</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-38"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-38.html" title="Hawk &amp; Little .38">Hawk &amp; Little .38</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-mustang-357"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-mustang-357.html" title="Duke Mustang .357">Duke Mustang .357</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="scorpio-akulus"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/scorpio-akulus.html" title="Scorpio Akulus">Scorpio Akulus</a><span class="vsub vsub--none">Scorpio</span><p class="vdesc">Alleen uitgebreide Ammu-Nation <small>of HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-morgan"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-morgan.html" title="Hawk &amp; Little Morgan">Hawk &amp; Little Morgan</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Item van de Ultimate Edition</p><dl class="vfields vfields--wide"><div><dt>Betrouwbaarheid</dt><dd><span class="vval">Eén bron</span></dd></div></dl></div></div>
+</div>
 
 ## Bronnen
 

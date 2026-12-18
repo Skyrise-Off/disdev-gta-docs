@@ -3,8 +3,8 @@ title: "Pašeráci drog z Keys"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Jason po službě v armádě pracoval pro místní pašeráky drog na Keys."
 permalink: "/cs/gta-vi/groups/keys-drug-runners.html"
-description: "Jason po službě v armádě pracoval pro místní pašeráky drog na Keys. Brian Heder je popisován jako klasický pašerák drog ze zlaté éry pašeráctví na Keys,…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

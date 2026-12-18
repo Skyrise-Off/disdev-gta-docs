@@ -3,9 +3,9 @@ title: "Småvildsrifler"
 parent: "Våben"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Småvildsrifler. De 66 standardvåben pr. kategori, med producent og hvor man får dem."
 permalink: "/da/gta-vi/weapons/small-game-rifles.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
+icon: "focus-2"
 lang: "da"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Småvildsrifler
 
-| Våben | Hvor man får det | Pålidelighed |
-|---|---|---|
-| **Wortham W-22**<br><small>Producent: Wortham</small> | Belønning for en aktivitet eller en opgaveserie <small>(jagtquests som Jason) eller HUNT</small> | Én kilde |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Belønning for en aktivitet eller en opgaveserie <small>(jagtquests som Jason) eller HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+</div>
 
 ## Kilder
 

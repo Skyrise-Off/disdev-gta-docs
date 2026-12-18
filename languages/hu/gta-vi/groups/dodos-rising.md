@@ -3,8 +3,8 @@ title: "Dodos Rising"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Állatjogi aktivista csoport (paródia) a Vice City International Airporttól délre, saját küldetéslánccal."
 permalink: "/hu/gta-vi/groups/dodos-rising.html"
-description: "Állatjogi aktivista csoport (paródia) a Vice City International Airporttól délre, saját küldetéslánccal. Szerepel: Sisters of the Sea, Bring Out the Chimp,…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

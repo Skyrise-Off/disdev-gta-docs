@@ -3,8 +3,8 @@ title: "Jagen (Killtelligence Provisions)"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Na de missie Veteran Hunted jaagt Jason en verkoopt hij karkassen aan de winkel van Bret Vogel; de betaling hangt ervan af hoe zuiver het dier is gedood."
 permalink: "/nl/gta-vi/groups/hunting.html"
-description: "Na de missie Veteran Hunted jaagt Jason en verkoopt hij karkassen aan de winkel van Bret Vogel; de betaling hangt ervan af hoe zuiver het dier is gedood. Te…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

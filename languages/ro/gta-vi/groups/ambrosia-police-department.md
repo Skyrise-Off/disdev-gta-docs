@@ -3,8 +3,8 @@ title: "Ambrosia Police Department (APD)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Poliția din Ambrosia, descrisă ca fiind coruptă: ignoră crimele Final Chapter MC."
 permalink: "/ro/gta-vi/groups/ambrosia-police-department.html"
-description: "Poliția din Ambrosia, descrisă ca fiind coruptă: ignoră crimele Final Chapter MC. Apare în spatele lui Jason la o benzinărie într-o ilustrație oficială.…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

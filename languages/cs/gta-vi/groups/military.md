@@ -3,8 +3,8 @@ title: "Armáda (Mile Zero Air Station)"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/military.html"
 description: "Ozbrojené síly zobrazené na Mile Zero Air Station (Goose Key); personál nosí Woodland MARPAT a olivové oblečení."
+permalink: "/cs/gta-vi/groups/military.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

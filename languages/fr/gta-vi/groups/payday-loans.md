@@ -3,8 +3,8 @@ title: "Braquages de prêteurs sur salaire"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Sept boutiques de prêt (MoneyShift) : menacer le guichetier, ouvrir le coffre de l'arrière-boutique, semer la police."
 permalink: "/fr/gta-vi/groups/payday-loans.html"
-description: "Sept boutiques de prêt (MoneyShift) : menacer le guichetier, ouvrir le coffre de l'arrière-boutique, semer la police. Alliés : Yasmani Cabrera. Vus dans :…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

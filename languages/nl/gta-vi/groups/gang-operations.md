@@ -3,8 +3,8 @@ title: "Bendeoperaties (schuilplaatsen overvallen)"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Overval 39 bendeschuilplaatsen voor geld, drugs en verzamelobjecten."
 permalink: "/nl/gta-vi/groups/gang-operations.html"
-description: "Overval 39 bendeschuilplaatsen voor geld, drugs en verzamelobjecten. Een locatie telt pas mee als de kluis, de belangrijkste verzamelobjecten en de drugs…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

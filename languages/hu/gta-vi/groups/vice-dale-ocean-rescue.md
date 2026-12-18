@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Az Ocean Beach körüli strandok életmentői."
 permalink: "/hu/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Az Ocean Beach körüli strandok életmentői. Festés: piros."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Pasierzy (sprzedaż kradzionych towarów i aut)"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Postacie, które skupują kradzione towary lub auta: Yasmani Cabrera (Tropik Haze: biżuteria, znaczone banknoty), Moses Watkins (Watkins Auto Parts: auta bez nadajników), Randy Kozlov (Leonida Auto World: auta), Tyrone Russo i Dunk Porter."
 permalink: "/pl/gta-vi/groups/fencing.html"
-description: "Postacie, które skupują kradzione towary lub auta: Yasmani Cabrera (Tropik Haze: biżuteria, znaczone banknoty), Moses Watkins (Watkins Auto Parts: auta bez…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

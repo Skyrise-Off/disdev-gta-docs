@@ -3,8 +3,8 @@ title: "Hadsereg (Mile Zero Air Station)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
-permalink: "/hu/gta-vi/groups/military.html"
 description: "A Mile Zero Air Stationön (Goose Key) látható fegyveres erők; a személyzet Woodland MARPAT és olívazöld ruhát visel."
+permalink: "/hu/gta-vi/groups/military.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

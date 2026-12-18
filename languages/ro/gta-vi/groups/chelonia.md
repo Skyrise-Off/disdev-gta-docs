@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Sectă religioasă menționată doar prin insigne emailate din ambalajele unui brand de ovăz."
 permalink: "/ro/gta-vi/groups/chelonia.html"
-description: "Sectă religioasă menționată doar prin insigne emailate din ambalajele unui brand de ovăz. Fără loc, membri sau misiuni."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

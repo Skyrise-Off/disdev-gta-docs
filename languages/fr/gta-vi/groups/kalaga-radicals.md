@@ -3,8 +3,8 @@ title: "Arrière-pays du mont Kalaga"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Les bois autour du mont Kalaga, site national à la frontière nord de l'État, abritent ce que Rockstar appelle des mystiques ploucs et des radicaux paranoïaques qui vivent loin du gouvernement."
 permalink: "/fr/gta-vi/groups/kalaga-radicals.html"
-description: "Les bois autour du mont Kalaga, site national à la frontière nord de l'État, abritent ce que Rockstar appelle des mystiques ploucs et des radicaux…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

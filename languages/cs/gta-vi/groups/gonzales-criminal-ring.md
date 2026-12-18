@@ -3,8 +3,8 @@ title: "Gonzales Criminal Ring"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Zaniklá skupina známá jen ze starých operací Vice Squad (Circuit Box, Blizzard); působila z hotelu v Ocean Beach."
 permalink: "/cs/gta-vi/groups/gonzales-criminal-ring.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

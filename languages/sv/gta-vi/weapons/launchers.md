@@ -3,9 +3,9 @@ title: "Raketgevär"
 parent: "Vapen"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
+description: "Raketgevär. De 66 standardvapnen per kategori, med tillverkare och var man får dem."
 permalink: "/sv/gta-vi/weapons/launchers.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
+icon: "rocket"
 lang: "sv"
 generated: true
 ---
@@ -14,11 +14,11 @@ generated: true
 
 # Raketgevär
 
-| Vapen | Var man får det | Tillförlitlighet |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Tillverkare: Hillinger</small> | Endast utökad Ammu-Nation | En källa |
-| **Deever Tech GLR40**<br><small>Tillverkare: Deever Tech</small> | Endast utökad Ammu-Nation <small>, eller gratis i ett motellgarage i Tequesta</small> | En källa |
-| **Hauners H-AT**<br><small>Tillverkare: Hauners</small> | Endast utökad Ammu-Nation <small>, eller ett herrelöst exemplar i ett underjordiskt vapenförråd nära en skjutbana i Balsero</small> | En källa |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Endast utökad Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Endast utökad Ammu-Nation <small>, eller gratis i ett motellgarage i Tequesta</small></p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Endast utökad Ammu-Nation <small>, eller ett herrelöst exemplar i ett underjordiskt vapenförråd nära en skjutbana i Balsero</small></p><dl class="vfields vfields--wide"><div><dt>Tillförlitlighet</dt><dd><span class="vval">En källa</span></dd></div></dl></div></div>
+</div>
 
 ## Källor
 

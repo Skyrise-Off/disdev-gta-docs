@@ -3,8 +3,8 @@ title: "Barco e helicóptero da polícia"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
-permalink: "/pt-br/gta-vi/groups/police-boat.html"
 description: "Uma captura de tela vista de cima do barco Shitzu Squalo mostra um barco da polícia por perto e um helicóptero da polícia sobrevoando."
+permalink: "/pt-br/gta-vi/groups/police-boat.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

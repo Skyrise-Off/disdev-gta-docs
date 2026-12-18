@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Geldtransport-Unternehmen."
 permalink: "/de/gta-vi/groups/gruppe-sechs.html"
-description: "Geldtransport-Unternehmen. Das Wiki führt für dieses Spiel nur ein Fahrzeug auf, den Stockade, der im Trailer überfallen wird. Orte, Uniformen oder…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

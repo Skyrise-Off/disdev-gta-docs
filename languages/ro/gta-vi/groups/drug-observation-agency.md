@@ -3,8 +3,8 @@ title: "Drug Observation Agency (DOA)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Agenție federală antidrog văzută doar printr-un avertisment pentru turiști despre agenți DOA falși și prin afișe; un reporter de știri îi numește greșit DOA pe agenții LTF."
 permalink: "/ro/gta-vi/groups/drug-observation-agency.html"
-description: "Agenție federală antidrog văzută doar printr-un avertisment pentru turiști despre agenți DOA falși și prin afișe; un reporter de știri îi numește greșit DOA…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

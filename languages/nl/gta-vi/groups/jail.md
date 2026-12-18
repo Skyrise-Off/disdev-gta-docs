@@ -3,8 +3,8 @@ title: "Gevangenis en Leonida Penitentiary"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Lucia zat volgens haar officiële biografie in Leonida Penitentiary."
 permalink: "/nl/gta-vi/groups/jail.html"
-description: "Lucia zat volgens haar officiële biografie in Leonida Penitentiary. Een screenshot toont twee vrouwen in oranje overalls in handboeien in een gevangenis,…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

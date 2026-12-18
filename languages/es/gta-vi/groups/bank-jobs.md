@@ -3,8 +3,8 @@ title: "Golpes a bancos"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "22 bancos: 14 sucursales pequeñas con cajeros (se vacían el cajón del dinero y la caja fuerte) y 8 grandes con cámaras acorazadas que solo se abren cuando llega un furgón de seguridad."
 permalink: "/es/gta-vi/groups/bank-jobs.html"
-description: "22 bancos: 14 sucursales pequeñas con cajeros (se vacían el cajón del dinero y la caja fuerte) y 8 grandes con cámaras acorazadas que solo se abren cuando…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

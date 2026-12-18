@@ -3,8 +3,8 @@ title: "Bobcat Security"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
-permalink: "/nl/gta-vi/groups/bobcat-security.html"
 description: "Logo van een merk beveiligingscamera's dat in de hele staat te zien is; geen voertuigen of rol gedocumenteerd."
+permalink: "/nl/gta-vi/groups/bobcat-security.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Les rangers font régner la paix dans les parcs mais ne poursuivent pas les joueurs recherchés, et les attaquer n'ajoute aucune étoile."
 permalink: "/fr/gta-vi/groups/national-park-rangers.html"
-description: "Les rangers font régner la paix dans les parcs mais ne poursuivent pas les joueurs recherchés, et les attaquer n'ajoute aucune étoile. Postes à Moreau Pass…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

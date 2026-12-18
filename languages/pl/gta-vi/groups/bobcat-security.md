@@ -3,8 +3,8 @@ title: "Bobcat Security"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/bobcat-security.html"
 description: "Logo marki kamer ochrony widoczne w całym stanie; brak udokumentowanych pojazdów i roli."
+permalink: "/pl/gta-vi/groups/bobcat-security.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

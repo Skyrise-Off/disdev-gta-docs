@@ -4,8 +4,9 @@ parent: "Gangs, factions et métiers"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Gangs, équipes et groupes criminels."
 permalink: "/fr/gta-vi/groups/gangs.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
+icon: "users"
 lang: "fr"
 generated: true
 ---

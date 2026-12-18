@@ -3,7 +3,7 @@ title: "Backwoods of Mount Kalaga"
 parent: "Gangs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "The woods around Mount Kalaga, a national landmark on the northern border of the state, are home to what Rockstar calls hillbilly mystics and paranoid…"
+description: "The woods around Mount Kalaga, a national landmark on the northern border of the state, are home to what Rockstar calls hillbilly mystics and paranoid radicals who live far from the government."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/gangs.html"

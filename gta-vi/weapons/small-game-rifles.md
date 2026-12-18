@@ -3,8 +3,8 @@ title: "Small game rifles"
 parent: "Weapons"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Small game rifles. The 66 standard weapons by category, with maker and where to get them."
+icon: "focus-2"
 lang: "en"
 generated: true
 ---
@@ -13,9 +13,9 @@ generated: true
 
 # Small game rifles
 
-| Weapon | Where to get it | Confidence |
-|---|---|---|
-| **Wortham W-22**<br><small>Maker: Wortham</small> | Reward from an activity or a questline <small>(hunting questline as Jason) or HUNT</small> | One source |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Reward from an activity or a questline <small>(hunting questline as Jason) or HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+</div>
 
 ## Sources
 

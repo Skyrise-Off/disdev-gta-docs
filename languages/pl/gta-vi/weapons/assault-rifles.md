@@ -3,9 +3,9 @@ title: "Karabiny szturmowe"
 parent: "Broń"
 grand_parent: "GTA VI"
 nav_order: 5
-has_toc: false
+description: "Karabiny szturmowe. 66 standardowych broni według kategorii, z producentem i miejscem zdobycia."
 permalink: "/pl/gta-vi/weapons/assault-rifles.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
+icon: "target"
 lang: "pl"
 generated: true
 ---
@@ -14,14 +14,14 @@ generated: true
 
 # Karabiny szturmowe
 
-| Broń | Gdzie zdobyć | Wiarygodność |
-|---|---|---|
-| **Kozlov KZ-59**<br><small>Producent: Kozlov</small> | Ammu-Nation, po odblokowaniu | Jedno źródło |
-| **Duke 556**<br><small>Producent: Duke</small> | Ammu-Nation <small>(także sklep myśliwski)</small> | Jedno źródło |
-| **Kozlov Hind**<br><small>Producent: Kozlov</small> | Ammu-Nation | Jedno źródło |
-| **Hillinger Heathen**<br><small>Producent: Hillinger</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
-| **ADB FRA**<br><small>Producent: ADB</small> | Ammu-Nation, po odblokowaniu | Jedno źródło |
-| **Vom Feuer VF-G1**<br><small>Producent: Vom Feuer</small> | Tylko rozszerzony Ammu-Nation | Jedno źródło |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="kozlov-kz-59"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-kz-59.html" title="Kozlov KZ-59">Kozlov KZ-59</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Ammu-Nation, po odblokowaniu</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-556"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-556.html" title="Duke 556">Duke 556</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation <small>(także sklep myśliwski)</small></p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="kozlov-hind"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-hind.html" title="Kozlov Hind">Kozlov Hind</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-heathen"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-heathen.html" title="Hillinger Heathen">Hillinger Heathen</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Tylko rozszerzony Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-fra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-fra.html" title="ADB FRA">ADB FRA</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Ammu-Nation, po odblokowaniu</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf-g1"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf-g1.html" title="Vom Feuer VF-G1">Vom Feuer VF-G1</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Tylko rozszerzony Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+</div>
 
 ## Źródła
 

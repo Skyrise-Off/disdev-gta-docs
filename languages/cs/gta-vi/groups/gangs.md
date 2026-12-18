@@ -4,8 +4,9 @@ parent: "Gangy, frakce a povolání"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Gangy, party a zločinecké skupiny."
 permalink: "/cs/gta-vi/groups/gangs.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
+icon: "users"
 lang: "cs"
 generated: true
 ---

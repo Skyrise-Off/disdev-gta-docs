@@ -3,8 +3,8 @@ title: "Kolt & Associates"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Rodzinna grupa przestępcza z Port Gellhorn, która handluje środkami przeciwbólowymi mieszanymi z innymi substancjami."
 permalink: "/pl/gta-vi/groups/kolt-and-associates.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

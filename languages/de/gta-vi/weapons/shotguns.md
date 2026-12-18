@@ -3,9 +3,9 @@ title: "Schrotflinten"
 parent: "Waffen"
 grand_parent: "GTA VI"
 nav_order: 4
-has_toc: false
+description: "Schrotflinten. Die 66 Standardwaffen nach Kategorie, mit Hersteller und Bezugsquelle."
 permalink: "/de/gta-vi/weapons/shotguns.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
+icon: "circle-dot"
 lang: "de"
 generated: true
 ---
@@ -14,19 +14,19 @@ generated: true
 
 # Schrotflinten
 
-| Waffe | Bezugsquelle | Zuverlässigkeit |
-|---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Hersteller: Fortune &amp; Son</small> | Ammu-Nation <small>(Rabatt bei Gear Up)</small> | Eine Quelle |
-| **Fortune &amp; Son Gorse 425**<br><small>Hersteller: Fortune &amp; Son</small> | Ammu-Nation | Eine Quelle |
-| **Shrewsbury Drifter**<br><small>Hersteller: Shrewsbury</small> | Ammu-Nation | Eine Quelle |
-| **Shrewsbury Hobo**<br><small>Hersteller: Shrewsbury</small> | Ammu-Nation | Eine Quelle |
-| **Mason &amp; Keen Longshot**<br><small>Hersteller: Mason &amp; Keen</small> | Ammu-Nation | Eine Quelle |
-| **Mason &amp; Keen Shortstraw**<br><small>Hersteller: Mason &amp; Keen</small> | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
-| **Girardi AZ1200**<br><small>Hersteller: Girardi</small> | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
-| **Girardi Verro**<br><small>Hersteller: Girardi</small> | Ammu-Nation, nach einer Freischaltung | Eine Quelle |
-| **Girardi Super400**<br><small>Hersteller: Girardi</small> | Ammu-Nation | Eine Quelle |
-| **Kozlov KVGA-12**<br><small>Hersteller: Kozlov</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
-| **Goodwin Comshot 12**<br><small>Hersteller: Goodwin</small> | Nur erweiterte Ammu-Nation | Eine Quelle |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-moreland-850"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-moreland-850.html" title="Fortune &amp; Son Moreland 850">Fortune &amp; Son Moreland 850</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(Rabatt bei Gear Up)</small></p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fortune-and-son-gorse-425"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-gorse-425.html" title="Fortune &amp; Son Gorse 425">Fortune &amp; Son Gorse 425</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-drifter"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-drifter.html" title="Shrewsbury Drifter">Shrewsbury Drifter</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-hobo"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-hobo.html" title="Shrewsbury Hobo">Shrewsbury Hobo</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="mason-and-keen-longshot"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/mason-and-keen-longshot.html" title="Mason &amp; Keen Longshot">Mason &amp; Keen Longshot</a><span class="vsub vsub--none">Mason &amp; Keen</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="mason-and-keen-shortstraw"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/mason-and-keen-shortstraw.html" title="Mason &amp; Keen Shortstraw">Mason &amp; Keen Shortstraw</a><span class="vsub vsub--none">Mason &amp; Keen</span><p class="vdesc">Ammu-Nation, nach einer Freischaltung</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-az1200"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-az1200.html" title="Girardi AZ1200">Girardi AZ1200</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation, nach einer Freischaltung</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-verro"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-verro.html" title="Girardi Verro">Girardi Verro</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation, nach einer Freischaltung</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-super400"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-super400.html" title="Girardi Super400">Girardi Super400</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="kozlov-kvga-12"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-kvga-12.html" title="Kozlov KVGA-12">Kozlov KVGA-12</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Nur erweiterte Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-comshot-12"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-comshot-12.html" title="Goodwin Comshot 12">Goodwin Comshot 12</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Nur erweiterte Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Zuverlässigkeit</dt><dd><span class="vval">Eine Quelle</span></dd></div></dl></div></div>
+</div>
 
 ## Quellen
 

@@ -3,8 +3,8 @@ title: "Nieuwshelikopter"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
-permalink: "/nl/gta-vi/groups/news-helicopter.html"
 description: "Een screenshot toont een nieuwshelikopter die over een beboste bergrug van Mount Kalaga National Park vliegt."
+permalink: "/nl/gta-vi/groups/news-helicopter.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

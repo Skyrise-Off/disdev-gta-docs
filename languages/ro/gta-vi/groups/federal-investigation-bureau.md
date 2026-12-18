@@ -3,8 +3,8 @@ title: "Federal Investigation Bureau (FIB)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Agenție federală; în acest joc este subfinanțată, confiscă site-uri ilegale împreună cu VCPD și vinde spațiu publicitar pe ele."
 permalink: "/ro/gta-vi/groups/federal-investigation-bureau.html"
-description: "Agenție federală; în acest joc este subfinanțată, confiscă site-uri ilegale împreună cu VCPD și vinde spațiu publicitar pe ele. Aliați: VCPD. Văzut în: Gone…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

@@ -5,6 +5,7 @@ grand_parent: "GTA VI"
 nav_order: 5
 has_toc: false
 permalink: "/cs/gta-vi/missions/chapter-5.html"
+icon: "flag"
 description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
@@ -16,19 +17,15 @@ generated: true
 
 Vice City.
 
-<section class="dd-mission"><p><strong>1. Bird in the Hand</strong></p><dl class="dd-facts"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Místo</dt><dd><span class="vval">Penthouse, ústředí pobřežní stráže, Mile Zero</span></dd></div><div><dt>Spolehlivost</dt><dd><span class="vval">Potvrzeno více zdroji</span></dd></div></dl><details class="dd-spoiler"><summary>Shrnutí (spoiler)</summary>Ukradni vrtulník pro další operaci.</details></section>
-
-<section class="dd-mission"><p><strong>2. Taking Liberties</strong></p><dl class="dd-facts"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Giorgio Gallo</span></dd></div><div><dt>Místo</dt><dd><span class="vval">Gallovo spa</span></dd></div><div><dt>Spolehlivost</dt><dd><span class="vval">Potvrzeno více zdroji</span></dd></div></dl><details class="dd-spoiler"><summary>Shrnutí (spoiler)</summary>Příprava na další plán.</details></section>
-
-<section class="dd-mission"><p><strong>3. VC Baby</strong></p><dl class="dd-facts"><div><dt>Postava</dt><dd><span class="vval">neznámé</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Mattia</span></dd></div><div><dt>Místo</dt><dd><span class="vval">Gallův penthouse</span></dd></div><div><dt>Spolehlivost</dt><dd><span class="vval">Potvrzeno více zdroji</span></dd></div></dl><details class="dd-spoiler"><summary>Shrnutí (spoiler)</summary>Žádost o pomoc od přátel.</details></section>
-
-<section class="dd-mission"><p><strong>4. Doggie Bag</strong></p><dl class="dd-facts"><div><dt>Postava</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Vinny</span></dd></div><div><dt>Místo</dt><dd><span class="vval">Výletní loď, pobřežní stráž</span></dd></div><div><dt>Spolehlivost</dt><dd><span class="vval">Potvrzeno více zdroji</span></dd></div></dl><details class="dd-spoiler"><summary>Shrnutí (spoiler)</summary>Ukradni psa na vyhledávání drog a najdi kontraband.</details></section>
-
-<section class="dd-mission"><p><strong>5. Operation Savage Glory</strong></p><dl class="dd-facts"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div><div><dt>Místo</dt><dd><span class="vval">Zásilka konkurence, ústředí pobřežní stráže</span></dd></div><div><dt>Spolehlivost</dt><dd><span class="vval">Potvrzeno více zdroji</span></dd></div></dl><details class="dd-spoiler"><summary>Shrnutí (spoiler)</summary>Získej zpět zabavenou zásilku.</details></section>
-
-<section class="dd-mission"><p><strong>6. Protective Custody</strong></p><dl class="dd-facts"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Abe</span></dd></div><div><dt>Spolehlivost</dt><dd><span class="vval">Potvrzeno více zdroji</span></dd></div></dl><details class="dd-spoiler"><summary>Shrnutí (spoiler)</summary>Poslední série úkolů před zakončením.</details></section>
-
-<section class="dd-mission"><p><strong>7. The End of the Road</strong></p><dl class="dd-facts"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div><div><dt>Místo</dt><dd><span class="vval">Gallův penthouse</span></dd></div><div><dt>Spolehlivost</dt><dd><span class="vval">Potvrzeno více zdroji</span></dd></div></dl><details class="dd-spoiler"><summary>Shrnutí (spoiler)</summary>Závěrečná příběhová mise; zakončení závisí na vztahu mezi oběma protagonisty (tvrzení z jediného zdroje).</details></section>
+<div class="vgrid">
+<div class="vcard vcard--mission" id="c5-01-bird-in-the-hand"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-01-bird-in-the-hand.html" title="1. Bird in the Hand">1. Bird in the Hand</a><p class="vdesc">Penthouse, ústředí pobřežní stráže, Mile Zero</p><dl class="vfields vfields--wide"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Giorgio Gallo</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-02-taking-liberties"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-02-taking-liberties.html" title="2. Taking Liberties">2. Taking Liberties</a><p class="vdesc">Gallovo spa</p><dl class="vfields vfields--wide"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Giorgio Gallo</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-03-vc-baby"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-03-vc-baby.html" title="3. VC Baby">3. VC Baby</a><p class="vdesc">Gallův penthouse</p><dl class="vfields vfields--wide"><div><dt>Postava</dt><dd><span class="vval">neznámé</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Mattia</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-04-doggie-bag"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-04-doggie-bag.html" title="4. Doggie Bag">4. Doggie Bag</a><p class="vdesc">Výletní loď, pobřežní stráž</p><dl class="vfields vfields--wide"><div><dt>Postava</dt><dd><span class="vval">Lucia</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Vinny</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-05-operation-savage-glory"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-05-operation-savage-glory.html" title="5. Operation Savage Glory">5. Operation Savage Glory</a><p class="vdesc">Zásilka konkurence, ústředí pobřežní stráže</p><dl class="vfields vfields--wide"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-06-protective-custody"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-06-protective-custody.html" title="6. Protective Custody">6. Protective Custody</a><dl class="vfields vfields--wide"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div><div><dt>Zadává</dt><dd><span class="vval">Abe</span></dd></div></dl></div></div>
+<div class="vcard vcard--mission" id="c5-07-the-end-of-the-road"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="story/c5-07-the-end-of-the-road.html" title="7. The End of the Road">7. The End of the Road</a><p class="vdesc">Gallův penthouse</p><dl class="vfields vfields--wide"><div><dt>Postava</dt><dd><span class="vval">Jason a Lucia</span></dd></div></dl></div></div>
+</div>
 
 ## Zdroje
 

@@ -3,8 +3,8 @@ title: "Lov (Killtelligence Provisions)"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Po misi Veteran Hunted Jason loví a prodává zvěřinu do obchodu Breta Vogela; platba závisí na tom, jak čistě bylo zvíře zabito."
 permalink: "/cs/gta-vi/groups/hunting.html"
-description: "Po misi Veteran Hunted Jason loví a prodává zvěřinu do obchodu Breta Vogela; platba závisí na tom, jak čistě bylo zvíře zabito. Vyskytuje se v: Veteran…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Drug Observation Agency (DOA)"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Federale antidrugsdienst die alleen te zien is via een toeristenwaarschuwing over valse DOA-agenten en posters; een nieuwsverslaggever noemt LTF-agenten ten onrechte DOA."
 permalink: "/nl/gta-vi/groups/drug-observation-agency.html"
-description: "Federale antidrugsdienst die alleen te zien is via een toeristenwaarschuwing over valse DOA-agenten en posters; een nieuwsverslaggever noemt LTF-agenten ten…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

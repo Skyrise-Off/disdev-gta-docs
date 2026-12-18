@@ -3,8 +3,8 @@ title: "Utmaningar"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
-permalink: "/sv/gta-vi/groups/challenges.html"
 description: "80 valfria mål i åtta kategorier: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+permalink: "/sv/gta-vi/groups/challenges.html"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

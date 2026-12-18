@@ -3,8 +3,8 @@ title: "Mekaniker hos Rideout Customs"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Rideout Customs Mod Shop er et element i forhåndsbestillingsudgaverne."
 permalink: "/da/gta-vi/groups/mod-shop.html"
-description: "Rideout Customs Mod Shop er et element i forhåndsbestillingsudgaverne. Et skærmbillede viser en mekaniker, der arbejder under en bil derinde, mens en anden…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

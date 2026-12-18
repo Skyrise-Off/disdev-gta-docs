@@ -3,8 +3,8 @@ title: "Muziekbusiness"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Dre'Quan Priest en Boobie Ike leiden het platenlabel Only Raw Records."
 permalink: "/nl/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest en Boobie Ike leiden het platenlabel Only Raw Records. Het rapduo Real Dimez staat onder contract en Dre'Quan boekt artiesten in de…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

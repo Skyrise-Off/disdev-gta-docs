@@ -3,8 +3,8 @@ title: "Bankrablások"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "22 bank: 14 kis pénztáras fiók (a kassza és a széf kirablása) és 8 nagy, olyan trezorral, amely csak akkor nyílik ki, ha egy biztonsági furgon szállít."
 permalink: "/hu/gta-vi/groups/bank-jobs.html"
-description: "22 bank: 14 kis pénztáras fiók (a kassza és a széf kirablása) és 8 nagy, olyan trezorral, amely csak akkor nyílik ki, ha egy biztonsági furgon szállít. A…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

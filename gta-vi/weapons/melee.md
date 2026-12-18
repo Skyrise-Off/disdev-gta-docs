@@ -3,8 +3,8 @@ title: "Melee weapons"
 parent: "Weapons"
 grand_parent: "GTA VI"
 nav_order: 11
-has_toc: false
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Melee weapons. The 66 standard weapons by category, with maker and where to get them."
+icon: "sword"
 lang: "en"
 generated: true
 ---
@@ -13,17 +13,17 @@ generated: true
 
 # Melee weapons
 
-| Weapon | Where to get it | Confidence |
-|---|---|---|
-| **Baseball Bat** | Found in the world <small>(beachfront deck, Key Lento)</small> | One source |
-| **Brass Knuckles** | Ammu-Nation | One source |
-| **Hammer** | Found in the world <small>(tool storage areas)</small> | One source |
-| **Golf Club** | Found in the world <small>(under a porch, Key Lento)</small> | One source |
-| **Knife** | Ammu-Nation <small>(types vary) or exploration</small> | One source |
-| **Heavy-Duty Blade** | Not stated by the source | One source |
-| **Wrench** | Found in the world <small>(Key Lento)</small> | One source |
-| **Pool Cue** | Not stated by the source | One source |
-| **Switchblade** | Ammu-Nation | One source |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="baseball-bat"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/baseball-bat.html" title="Baseball Bat">Baseball Bat</a><p class="vdesc">Found in the world <small>(beachfront deck, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="brass-knuckles"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/brass-knuckles.html" title="Brass Knuckles">Brass Knuckles</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hammer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hammer.html" title="Hammer">Hammer</a><p class="vdesc">Found in the world <small>(tool storage areas)</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="golf-club"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/golf-club.html" title="Golf Club">Golf Club</a><p class="vdesc">Found in the world <small>(under a porch, Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="knife"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/knife.html" title="Knife">Knife</a><p class="vdesc">Ammu-Nation <small>(types vary) or exploration</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="heavy-duty-blade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/heavy-duty-blade.html" title="Heavy-Duty Blade">Heavy-Duty Blade</a><p class="vdesc">Not stated by the source</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wrench"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wrench.html" title="Wrench">Wrench</a><p class="vdesc">Found in the world <small>(Key Lento)</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="pool-cue"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/pool-cue.html" title="Pool Cue">Pool Cue</a><p class="vdesc">Not stated by the source</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="switchblade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/switchblade.html" title="Switchblade">Switchblade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+</div>
 
 ## Sources
 

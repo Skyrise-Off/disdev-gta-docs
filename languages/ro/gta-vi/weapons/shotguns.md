@@ -3,9 +3,9 @@ title: "Puști cu pompă"
 parent: "Arme"
 grand_parent: "GTA VI"
 nav_order: 4
-has_toc: false
+description: "Puști cu pompă. Cele 66 de arme standard pe categorii, cu producător și unde se obțin."
 permalink: "/ro/gta-vi/weapons/shotguns.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
+icon: "circle-dot"
 lang: "ro"
 generated: true
 ---
@@ -14,19 +14,19 @@ generated: true
 
 # Puști cu pompă
 
-| Armă | Unde se obține | Încredere |
-|---|---|---|
-| **Fortune &amp; Son Moreland 850**<br><small>Producător: Fortune &amp; Son</small> | Ammu-Nation <small>(reducere în Gear Up)</small> | O singură sursă |
-| **Fortune &amp; Son Gorse 425**<br><small>Producător: Fortune &amp; Son</small> | Ammu-Nation | O singură sursă |
-| **Shrewsbury Drifter**<br><small>Producător: Shrewsbury</small> | Ammu-Nation | O singură sursă |
-| **Shrewsbury Hobo**<br><small>Producător: Shrewsbury</small> | Ammu-Nation | O singură sursă |
-| **Mason &amp; Keen Longshot**<br><small>Producător: Mason &amp; Keen</small> | Ammu-Nation | O singură sursă |
-| **Mason &amp; Keen Shortstraw**<br><small>Producător: Mason &amp; Keen</small> | Ammu-Nation, după deblocare | O singură sursă |
-| **Girardi AZ1200**<br><small>Producător: Girardi</small> | Ammu-Nation, după deblocare | O singură sursă |
-| **Girardi Verro**<br><small>Producător: Girardi</small> | Ammu-Nation, după deblocare | O singură sursă |
-| **Girardi Super400**<br><small>Producător: Girardi</small> | Ammu-Nation | O singură sursă |
-| **Kozlov KVGA-12**<br><small>Producător: Kozlov</small> | Doar Ammu-Nation extins | O singură sursă |
-| **Goodwin Comshot 12**<br><small>Producător: Goodwin</small> | Doar Ammu-Nation extins | O singură sursă |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-moreland-850"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-moreland-850.html" title="Fortune &amp; Son Moreland 850">Fortune &amp; Son Moreland 850</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(reducere în Gear Up)</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fortune-and-son-gorse-425"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-gorse-425.html" title="Fortune &amp; Son Gorse 425">Fortune &amp; Son Gorse 425</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-drifter"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-drifter.html" title="Shrewsbury Drifter">Shrewsbury Drifter</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-hobo"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-hobo.html" title="Shrewsbury Hobo">Shrewsbury Hobo</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="mason-and-keen-longshot"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/mason-and-keen-longshot.html" title="Mason &amp; Keen Longshot">Mason &amp; Keen Longshot</a><span class="vsub vsub--none">Mason &amp; Keen</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="mason-and-keen-shortstraw"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/mason-and-keen-shortstraw.html" title="Mason &amp; Keen Shortstraw">Mason &amp; Keen Shortstraw</a><span class="vsub vsub--none">Mason &amp; Keen</span><p class="vdesc">Ammu-Nation, după deblocare</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-az1200"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-az1200.html" title="Girardi AZ1200">Girardi AZ1200</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation, după deblocare</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-verro"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-verro.html" title="Girardi Verro">Girardi Verro</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation, după deblocare</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-super400"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-super400.html" title="Girardi Super400">Girardi Super400</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="kozlov-kvga-12"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-kvga-12.html" title="Kozlov KVGA-12">Kozlov KVGA-12</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-comshot-12"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-comshot-12.html" title="Goodwin Comshot 12">Goodwin Comshot 12</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+</div>
 
 ## Surse
 

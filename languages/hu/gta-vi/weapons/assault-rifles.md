@@ -3,9 +3,9 @@ title: "Gépkarabélyok"
 parent: "Fegyverek"
 grand_parent: "GTA VI"
 nav_order: 5
-has_toc: false
+description: "Gépkarabélyok. A 66 alapfegyver kategóriánként, gyártóval és beszerzési hellyel."
 permalink: "/hu/gta-vi/weapons/assault-rifles.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
+icon: "target"
 lang: "hu"
 generated: true
 ---
@@ -14,14 +14,14 @@ generated: true
 
 # Gépkarabélyok
 
-| Fegyver | Hol szerezhető be | Megbízhatóság |
-|---|---|---|
-| **Kozlov KZ-59**<br><small>Gyártó: Kozlov</small> | Ammu-Nation, feloldás után | Egy forrás |
-| **Duke 556**<br><small>Gyártó: Duke</small> | Ammu-Nation <small>(vadászbolt is)</small> | Egy forrás |
-| **Kozlov Hind**<br><small>Gyártó: Kozlov</small> | Ammu-Nation | Egy forrás |
-| **Hillinger Heathen**<br><small>Gyártó: Hillinger</small> | Csak a bővített Ammu-Nation | Egy forrás |
-| **ADB FRA**<br><small>Gyártó: ADB</small> | Ammu-Nation, feloldás után | Egy forrás |
-| **Vom Feuer VF-G1**<br><small>Gyártó: Vom Feuer</small> | Csak a bővített Ammu-Nation | Egy forrás |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="kozlov-kz-59"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-kz-59.html" title="Kozlov KZ-59">Kozlov KZ-59</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Ammu-Nation, feloldás után</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-556"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-556.html" title="Duke 556">Duke 556</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation <small>(vadászbolt is)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="kozlov-hind"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/kozlov-hind.html" title="Kozlov Hind">Kozlov Hind</a><span class="vsub vsub--none">Kozlov</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-heathen"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-heathen.html" title="Hillinger Heathen">Hillinger Heathen</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-fra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-fra.html" title="ADB FRA">ADB FRA</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Ammu-Nation, feloldás után</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf-g1"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf-g1.html" title="Vom Feuer VF-G1">Vom Feuer VF-G1</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+</div>
 
 ## Források
 

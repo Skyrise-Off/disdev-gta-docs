@@ -3,8 +3,8 @@ title: "Lummox County Sheriff's Office (LSO)"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Sheriff de Lummox County con una SWAT Special Response Unit; no tiene comisaría propia, los coches se aparcan en la comisaría de la Highway Patrol en Moreau."
 permalink: "/es/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Sheriff de Lummox County con una SWAT Special Response Unit; no tiene comisaría propia, los coches se aparcan en la comisaría de la Highway Patrol en…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

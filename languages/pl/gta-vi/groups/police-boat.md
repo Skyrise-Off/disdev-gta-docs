@@ -3,8 +3,8 @@ title: "Łódź policyjna i helikopter"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/police-boat.html"
 description: "Zrzut ekranu z góry pokazuje łódź Shitzu Squalo, w pobliżu łódź policyjną i nad nią helikopter policyjny."
+permalink: "/pl/gta-vi/groups/police-boat.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

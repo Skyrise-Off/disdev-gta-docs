@@ -3,8 +3,8 @@ title: "Kolt & Associates"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Grup criminal de familie cu sediul în Port Gellhorn, care vinde calmante amestecate cu alte substanțe."
 permalink: "/ro/gta-vi/groups/kolt-and-associates.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

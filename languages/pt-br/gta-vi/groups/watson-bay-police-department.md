@@ -3,8 +3,8 @@ title: "Watson Bay Police Department (WBPD)"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Polícia de Watson Bay (fundada em 1886), com poucos recursos, que divide um prédio com a prefeitura."
 permalink: "/pt-br/gta-vi/groups/watson-bay-police-department.html"
-description: "Polícia de Watson Bay (fundada em 1886), com poucos recursos, que divide um prédio com a prefeitura. Pintura: branca com preto e azul."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

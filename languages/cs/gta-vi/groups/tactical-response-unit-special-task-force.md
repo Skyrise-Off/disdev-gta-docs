@@ -3,8 +3,8 @@ title: "Tactical Response Unit / Special Task Force"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Federální ozbrojená zásahová jednotka podřízená NOOSE."
 permalink: "/cs/gta-vi/groups/tactical-response-unit-special-task-force.html"
-description: "Federální ozbrojená zásahová jednotka podřízená NOOSE. V této hře se nazývá Special Task Force a zasahuje od pěti hvězd v modrém digitálním maskování; šest…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

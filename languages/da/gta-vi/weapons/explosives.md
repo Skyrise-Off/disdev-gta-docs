@@ -3,9 +3,9 @@ title: "Sprængstoffer"
 parent: "Våben"
 grand_parent: "GTA VI"
 nav_order: 12
-has_toc: false
+description: "Sprængstoffer. De 66 standardvåben pr. kategori, med producent og hvor man får dem."
 permalink: "/da/gta-vi/weapons/explosives.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
+icon: "bomb"
 lang: "da"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Sprængstoffer
 
-| Våben | Hvor man får det | Pålidelighed |
-|---|---|---|
-| **Flash Grenade** | Ammu-Nation <small>(lager af sprængstoffer, ubekræftet)</small> | Én kilde |
-| **Frag Grenade** | Ammu-Nation | Én kilde |
-| **Molotov** | Ammu-Nation <small>(lager af sprængstoffer, ubekræftet)</small> | Én kilde |
-| **Sticky Bomb** | Ammu-Nation | Én kilde |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="flash-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/flash-grenade.html" title="Flash Grenade">Flash Grenade</a><p class="vdesc">Ammu-Nation <small>(lager af sprængstoffer, ubekræftet)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="frag-grenade"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/frag-grenade.html" title="Frag Grenade">Frag Grenade</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="molotov"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/molotov.html" title="Molotov">Molotov</a><p class="vdesc">Ammu-Nation <small>(lager af sprængstoffer, ubekræftet)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="sticky-bomb"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/sticky-bomb.html" title="Sticky Bomb">Sticky Bomb</a><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+</div>
 
 ## Kilder
 

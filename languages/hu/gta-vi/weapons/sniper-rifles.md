@@ -3,9 +3,9 @@ title: "Mesterlövészpuskák"
 parent: "Fegyverek"
 grand_parent: "GTA VI"
 nav_order: 8
-has_toc: false
+description: "Mesterlövészpuskák. A 66 alapfegyver kategóriánként, gyártóval és beszerzési hellyel."
 permalink: "/hu/gta-vi/weapons/sniper-rifles.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
+icon: "focus-2"
 lang: "hu"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Mesterlövészpuskák
 
-| Fegyver | Hol szerezhető be | Megbízhatóság |
-|---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Gyártó: Fortune &amp; Son</small> | Ammu-Nation <small>(vadászboltok is)</small> | Egy forrás |
-| **Shrewsbury SM-69**<br><small>Gyártó: Shrewsbury</small> | Csak a bővített Ammu-Nation <small>vagy HUNT (feloldás után)</small> | Egy forrás |
-| **Shrewsbury SMS-01**<br><small>Gyártó: Shrewsbury</small> | Jutalom egy tevékenységért vagy küldetéssorozatért <small>(kilencedik vadászati küldetés)</small> | Egy forrás |
-| **Fairview FF-SR**<br><small>Gyártó: Fairview</small> | Csak a bővített Ammu-Nation | Egy forrás |
-| **Fairview FF-50**<br><small>Gyártó: Fairview</small> | Csak a bővített Ammu-Nation | Egy forrás |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-laird-350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-laird-350.html" title="Fortune &amp; Son Laird 350">Fortune &amp; Son Laird 350</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(vadászboltok is)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sm-69"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sm-69.html" title="Shrewsbury SM-69">Shrewsbury SM-69</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Csak a bővített Ammu-Nation <small>vagy HUNT (feloldás után)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sms-01"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sms-01.html" title="Shrewsbury SMS-01">Shrewsbury SMS-01</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Jutalom egy tevékenységért vagy küldetéssorozatért <small>(kilencedik vadászati küldetés)</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-sr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-sr.html" title="Fairview FF-SR">Fairview FF-SR</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-50.html" title="Fairview FF-50">Fairview FF-50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+</div>
 
 ## Források
 

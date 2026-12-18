@@ -3,8 +3,8 @@ title: "Bankovní loupeže"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "22 bank: 14 malých poboček s pokladnami (vyber pokladnu a sejf) a 8 velkých s trezory, které se otevřou jen při příjezdu dodávky s hotovostí."
 permalink: "/cs/gta-vi/groups/bank-jobs.html"
-description: "22 bank: 14 malých poboček s pokladnami (vyber pokladnu a sejf) a 8 velkých s trezory, které se otevřou jen při příjezdu dodávky s hotovostí. Loupež trezoru…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

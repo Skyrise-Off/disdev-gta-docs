@@ -3,8 +3,8 @@ title: "La crew di rapinatori di Raul Bautista"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Crew di rapine in banca guidata dalla zona di Stockyard: un hacker, uno specialista di comunicazioni e travestimenti, un contatto pilota e un esperto di sicurezza reclutato."
 permalink: "/it/gta-vi/groups/raul-bautistas-crew.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

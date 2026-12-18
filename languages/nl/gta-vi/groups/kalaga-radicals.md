@@ -3,8 +3,8 @@ title: "Achterland van Mount Kalaga"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "De bossen rond Mount Kalaga, een nationaal monument aan de noordgrens van de staat, zijn de thuis van wat Rockstar hillbilly-mystici en paranoïde radicalen noemt, die ver van de overheid leven."
 permalink: "/nl/gta-vi/groups/kalaga-radicals.html"
-description: "De bossen rond Mount Kalaga, een nationaal monument aan de noordgrens van de staat, zijn de thuis van wat Rockstar hillbilly-mystici en paranoïde radicalen…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

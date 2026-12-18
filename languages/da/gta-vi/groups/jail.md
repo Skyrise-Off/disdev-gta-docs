@@ -3,8 +3,8 @@ title: "Fængsel og Leonida Penitentiary"
 parent: "Fraktioner"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Lucia sad fængslet i Leonida Penitentiary ifølge sin officielle biografi."
 permalink: "/da/gta-vi/groups/jail.html"
-description: "Lucia sad fængslet i Leonida Penitentiary ifølge sin officielle biografi. Et skærmbillede viser to kvinder i orange kedeldragter i håndjern i et fængsel,…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/factions.html"

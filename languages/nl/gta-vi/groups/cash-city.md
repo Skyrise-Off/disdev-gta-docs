@@ -3,8 +3,8 @@ title: "Cash City"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Bende uit Vice-Dale County, ingehuurd als beveiliging door de rapper DWNPLY."
 permalink: "/nl/gta-vi/groups/cash-city.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

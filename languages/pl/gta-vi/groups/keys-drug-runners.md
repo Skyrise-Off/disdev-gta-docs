@@ -3,8 +3,8 @@ title: "Przemytnicy narkotyków z Keys"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Jason po służbie w armii pracował dla lokalnych przemytników narkotyków w Keys."
 permalink: "/pl/gta-vi/groups/keys-drug-runners.html"
-description: "Jason po służbie w armii pracował dla lokalnych przemytników narkotyków w Keys. Brian Heder jest opisany jako klasyczny przemytnik ze złotej ery przemytu w…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

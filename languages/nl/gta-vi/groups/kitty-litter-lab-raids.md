@@ -3,8 +3,8 @@ title: "Take Out Kitty Litter"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Nevenactiviteit: vernietig 20 drugslabs die verborgen zitten in caravans, appartementen en opslagboxen (vaak gemarkeerd door wasserijbusjes) en neem het dan op tegen de fabrikant in het hoofdlab in Lummox County."
 permalink: "/nl/gta-vi/groups/kitty-litter-lab-raids.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

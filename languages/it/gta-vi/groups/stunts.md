@@ -3,8 +3,8 @@ title: "Acrobazie"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "397 acrobazie di quattro tipi: 130 salti acrobatici, 202 passaggi sotto i ponti, 40 voli a filo (solo nella Vice-Dale County) e 25 salti base."
 permalink: "/it/gta-vi/groups/stunts.html"
-description: "397 acrobazie di quattro tipi: 130 salti acrobatici, 202 passaggi sotto i ponti, 40 voli a filo (solo nella Vice-Dale County) e 25 salti base. Visti in:…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

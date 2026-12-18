@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Rettungsschwimmer der Strände rund um Ocean Beach."
 permalink: "/de/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Rettungsschwimmer der Strände rund um Ocean Beach. Lackierung: Rot."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

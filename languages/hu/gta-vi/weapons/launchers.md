@@ -3,9 +3,9 @@ title: "Kilövők"
 parent: "Fegyverek"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
+description: "Kilövők. A 66 alapfegyver kategóriánként, gyártóval és beszerzési hellyel."
 permalink: "/hu/gta-vi/weapons/launchers.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
+icon: "rocket"
 lang: "hu"
 generated: true
 ---
@@ -14,11 +14,11 @@ generated: true
 
 # Kilövők
 
-| Fegyver | Hol szerezhető be | Megbízhatóság |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Gyártó: Hillinger</small> | Csak a bővített Ammu-Nation | Egy forrás |
-| **Deever Tech GLR40**<br><small>Gyártó: Deever Tech</small> | Csak a bővített Ammu-Nation <small>, vagy ingyen egy tequestai motelgarázsban</small> | Egy forrás |
-| **Hauners H-AT**<br><small>Gyártó: Hauners</small> | Csak a bővített Ammu-Nation <small>, vagy egy gazdátlan példány egy földalatti fegyverraktárban, egy lőtér közelében Balseróban</small> | Egy forrás |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Csak a bővített Ammu-Nation <small>, vagy ingyen egy tequestai motelgarázsban</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Csak a bővített Ammu-Nation <small>, vagy egy gazdátlan példány egy földalatti fegyverraktárban, egy lőtér közelében Balseróban</small></p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+</div>
 
 ## Források
 

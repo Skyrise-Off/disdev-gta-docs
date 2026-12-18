@@ -3,8 +3,8 @@ title: "Cárcel y Leonida Penitentiary"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Según su biografía oficial, Lucia estuvo presa en Leonida Penitentiary."
 permalink: "/es/gta-vi/groups/jail.html"
-description: "Según su biografía oficial, Lucia estuvo presa en Leonida Penitentiary. Una captura muestra a dos mujeres con monos naranjas y esposadas en una cárcel, con…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

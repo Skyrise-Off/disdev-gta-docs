@@ -3,9 +3,9 @@ title: "Maskingeværer"
 parent: "Våben"
 grand_parent: "GTA VI"
 nav_order: 9
-has_toc: false
+description: "Maskingeværer. De 66 standardvåben pr. kategori, med producent og hvor man får dem."
 permalink: "/da/gta-vi/weapons/machine-guns.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
+icon: "dots"
 lang: "da"
 generated: true
 ---
@@ -14,10 +14,10 @@ generated: true
 
 # Maskingeværer
 
-| Våben | Hvor man får det | Pålidelighed |
-|---|---|---|
-| **ADB M350**<br><small>Producent: ADB</small> | Kun udvidet Ammu-Nation | Én kilde |
-| **Goodwin LMG 6**<br><small>Producent: Goodwin</small> | Kun udvidet Ammu-Nation | Én kilde |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="adb-m350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-m350.html" title="ADB M350">ADB M350</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Kun udvidet Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="goodwin-lmg-6"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/goodwin-lmg-6.html" title="Goodwin LMG 6">Goodwin LMG 6</a><span class="vsub vsub--none">Goodwin</span><p class="vdesc">Kun udvidet Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+</div>
 
 ## Kilder
 

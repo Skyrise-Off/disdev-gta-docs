@@ -5,6 +5,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+- GTA VI Weapons built like GTA V: one card per weapon in each category (picture frame, maker, where to get it, confidence) and one sheet per weapon (66).
+- GTA VI Missions built like GTA V: one card per mission in each chapter and one sheet per mission (91), summary still folded.
+- Picture slots on final file names (`assets/images/vi/weapons/<id>.webp`, `assets/images/vi/missions/<id>.webp`); a card without its picture keeps its frame on the neutral background, no stand-in picture.
+
+### Fixed
+- GTA VI: the Missions, Weapons and For developers cards (and the chapters, weapon categories and groups pages) now carry their icon like GTA V; the shared Gameplay picture no longer stands in for the weapon categories.
+- GTA VI groups pages: each page has its own description instead of the site one.
+
 ## [2.11.0] - 2026-12-18
 
 ### Added

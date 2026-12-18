@@ -3,8 +3,8 @@ title: "Club de striptease și dansatoare"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Boobie Ike și-a transformat câștigurile din stradă într-un imperiu de afaceri cu imobiliare, un club de striptease și un studio de înregistrări."
 permalink: "/ro/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike și-a transformat câștigurile din stradă într-un imperiu de afaceri cu imobiliare, un club de striptease și un studio de înregistrări. Capturile…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

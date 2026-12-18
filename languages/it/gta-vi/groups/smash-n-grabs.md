@@ -3,8 +3,8 @@ title: "Smash 'n' Grabs (banchi dei pegni e gioiellerie)"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "35 banchi dei pegni e gioiellerie: spacca la vetrina, svuota la cassaforte del retro, vendi la refurtiva ai ricettatori."
 permalink: "/it/gta-vi/groups/smash-n-grabs.html"
-description: "35 banchi dei pegni e gioiellerie: spacca la vetrina, svuota la cassaforte del retro, vendi la refurtiva ai ricettatori. Alleati: Yasmani Cabrera. Visti in:…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

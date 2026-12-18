@@ -3,8 +3,8 @@ title: "Courses uniques"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "40 courses sur six sites avec droits d'inscription et de location de véhicule ; la première place rapporte plus que les deux réunis."
 permalink: "/fr/gta-vi/groups/unique-races.html"
-description: "40 courses sur six sites avec droits d'inscription et de location de véhicule ; la première place rapporte plus que les deux réunis. En gagner une ouvre la…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

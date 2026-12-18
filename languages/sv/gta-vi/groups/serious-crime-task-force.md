@@ -3,8 +3,8 @@ title: "Serious Crime Task Force (STF)"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Avdelning inom VCPD bestående av korrupta poliser som är kända för brutala räder i fattiga områden."
 permalink: "/sv/gta-vi/groups/serious-crime-task-force.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Traficanții de droguri din Keys"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Jason a lucrat pentru traficanții de droguri locali din Keys după perioada petrecută în armată."
 permalink: "/ro/gta-vi/groups/keys-drug-runners.html"
-description: "Jason a lucrat pentru traficanții de droguri locali din Keys după perioada petrecută în armată. Brian Heder este descris ca un traficant clasic din epoca de…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

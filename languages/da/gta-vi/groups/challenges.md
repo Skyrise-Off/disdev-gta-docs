@@ -3,8 +3,8 @@ title: "Udfordringer"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/challenges.html"
 description: "80 valgfrie mål i otte kategorier: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+permalink: "/da/gta-vi/groups/challenges.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

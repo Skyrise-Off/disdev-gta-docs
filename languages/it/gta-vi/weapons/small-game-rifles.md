@@ -3,9 +3,9 @@ title: "Carabine da piccola caccia"
 parent: "Armi"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Carabine da piccola caccia. Le 66 armi standard per categoria, con produttore e dove ottenerle."
 permalink: "/it/gta-vi/weapons/small-game-rifles.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
+icon: "focus-2"
 lang: "it"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Carabine da piccola caccia
 
-| Arma | Dove ottenerla | Affidabilità |
-|---|---|---|
-| **Wortham W-22**<br><small>Produttore: Wortham</small> | Ricompensa di un’attività o di una serie di missioni <small>(missioni di caccia con Jason) o HUNT</small> | Una sola fonte |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ricompensa di un’attività o di una serie di missioni <small>(missioni di caccia con Jason) o HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Affidabilità</dt><dd><span class="vval">Una sola fonte</span></dd></div></dl></div></div>
+</div>
 
 ## Fonti
 

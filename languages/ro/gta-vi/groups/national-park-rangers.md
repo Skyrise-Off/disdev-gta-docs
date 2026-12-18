@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Rangerii mențin ordinea în parcuri, dar nu urmăresc jucătorii căutați, iar atacarea lor nu adaugă stele."
 permalink: "/ro/gta-vi/groups/national-park-rangers.html"
-description: "Rangerii mențin ordinea în parcuri, dar nu urmăresc jucătorii căutați, iar atacarea lor nu adaugă stele. Stații la Moreau Pass State Park și Belpoint.…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

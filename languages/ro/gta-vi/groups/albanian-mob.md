@@ -3,8 +3,8 @@ title: "Albanian Mob"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Sindicat criminal balcanic (albanez, sârb, grec, turc) care trimite cocaina din Leonida în Europa."
 permalink: "/ro/gta-vi/groups/albanian-mob.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

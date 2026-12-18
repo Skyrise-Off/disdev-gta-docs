@@ -4,8 +4,9 @@ parent: "Gangs, factions et métiers"
 grand_parent: "GTA VI"
 nav_order: 3
 has_toc: false
-permalink: "/fr/gta-vi/groups/jobs.html"
 description: "Activités, combines et façons de gagner de l'argent."
+permalink: "/fr/gta-vi/groups/jobs.html"
+icon: "tool"
 lang: "fr"
 generated: true
 ---

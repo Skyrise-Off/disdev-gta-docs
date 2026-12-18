@@ -3,8 +3,8 @@ title: "Vadászat (Killtelligence Provisions)"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A Veteran Hunted küldetés után Jason vadászik, és a tetemeket Bret Vogel boltjának adja el; a fizetés attól függ, mennyire tisztán ejtették el az állatot."
 permalink: "/hu/gta-vi/groups/hunting.html"
-description: "A Veteran Hunted küldetés után Jason vadászik, és a tetemeket Bret Vogel boltjának adja el; a fizetés attól függ, mennyire tisztán ejtették el az állatot.…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

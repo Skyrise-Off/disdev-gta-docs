@@ -3,8 +3,8 @@ title: "Lancha y helicóptero de policía"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
-permalink: "/es/gta-vi/groups/police-boat.html"
 description: "Una captura cenital de la lancha Shitzu Squalo muestra una lancha de policía cerca y un helicóptero de policía sobrevolándola."
+permalink: "/es/gta-vi/groups/police-boat.html"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

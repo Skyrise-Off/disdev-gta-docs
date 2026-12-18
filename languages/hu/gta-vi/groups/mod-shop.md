@@ -3,8 +3,8 @@ title: "Szerelő a Rideout Customsnál"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A Rideout Customs Mod Shop az előrendelői kiadások egyik tartozéka."
 permalink: "/hu/gta-vi/groups/mod-shop.html"
-description: "A Rideout Customs Mod Shop az előrendelői kiadások egyik tartozéka. Egy képernyőkép egy szerelőt mutat, amint egy autó alatt dolgozik benne, míg egy másik…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

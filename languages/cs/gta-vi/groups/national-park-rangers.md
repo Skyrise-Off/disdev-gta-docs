@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Strážci udržují pořádek v parcích, ale nepronásledují hledané hráče a jejich napadení nepřidává hvězdy."
 permalink: "/cs/gta-vi/groups/national-park-rangers.html"
-description: "Strážci udržují pořádek v parcích, ale nepronásledují hledané hráče a jejich napadení nepřidává hvězdy. Stanice v Moreau Pass State Park a Belpoint. Polepy:…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

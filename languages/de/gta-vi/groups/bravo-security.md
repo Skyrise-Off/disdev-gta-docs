@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Bewacht Bankfilialen und transportiert Bargeld durch den Bundesstaat in weiß-blauen gepanzerten Vans."
 permalink: "/de/gta-vi/groups/bravo-security.html"
-description: "Bewacht Bankfilialen und transportiert Bargeld durch den Bundesstaat in weiß-blauen gepanzerten Vans. Lackierung: Weiß und Blau."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

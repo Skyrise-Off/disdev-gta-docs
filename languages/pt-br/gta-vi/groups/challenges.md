@@ -3,8 +3,8 @@ title: "Desafios"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
-permalink: "/pt-br/gta-vi/groups/challenges.html"
 description: "80 objetivos opcionais em oito categorias: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+permalink: "/pt-br/gta-vi/groups/challenges.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

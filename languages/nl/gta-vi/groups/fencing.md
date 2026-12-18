@@ -3,8 +3,8 @@ title: "Helers (gestolen goederen en auto's verkopen)"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Personages die gestolen goederen of auto's kopen: Yasmani Cabrera (Tropik Haze: juwelen, gemarkeerde biljetten), Moses Watkins (Watkins Auto Parts: auto's zonder tracker), Randy Kozlov (Leonida Auto World: auto's), Tyrone Russo en Dunk Porter."
 permalink: "/nl/gta-vi/groups/fencing.html"
-description: "Personages die gestolen goederen of auto's kopen: Yasmani Cabrera (Tropik Haze: juwelen, gemarkeerde biljetten), Moses Watkins (Watkins Auto Parts: auto's…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

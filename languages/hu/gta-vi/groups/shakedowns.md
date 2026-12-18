@@ -3,8 +3,8 @@ title: "Védelmipénz-behajtás"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Brian ingyen lakni hagyja Jasont, amíg segít a helyi védelmipénz-behajtásokban."
 permalink: "/hu/gta-vi/groups/shakedowns.html"
-description: "Brian ingyen lakni hagyja Jasont, amíg segít a helyi védelmipénz-behajtásokban. A Real Dimez rapduó a helyi dílerek zsarolásával töltött idejét rapszámokkal…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

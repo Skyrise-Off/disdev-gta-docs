@@ -3,8 +3,8 @@ title: "Criminosos independentes (grupo genérico)"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
-permalink: "/pt-br/gta-vi/groups/criminals-independents.html"
 description: "Rótulo usado pela lista de operações contra gangues do jogo para 13 esconderijos menores espalhados pelo estado que não pertencem a nenhuma gangue com nome."
+permalink: "/pt-br/gta-vi/groups/criminals-independents.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Operazioni contro le gang (assalto ai covi)"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Assalta 39 covi di gang per contanti, droga e oggetti da collezione."
 permalink: "/it/gta-vi/groups/gang-operations.html"
-description: "Assalta 39 covi di gang per contanti, droga e oggetti da collezione. Un sito conta quando sono stati presi la cassaforte, gli oggetti da collezione chiave e…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

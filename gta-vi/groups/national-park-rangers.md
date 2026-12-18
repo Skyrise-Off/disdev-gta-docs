@@ -3,7 +3,7 @@ title: "National Park Rangers and Preservation Service"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Rangers keep the peace inside parks but do not chase wanted players and attacking them adds no stars. Stations at Moreau Pass State Park and Belpoint.…"
+description: "Rangers keep the peace inside parks but do not chase wanted players and attacking them adds no stars."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Bankfiókokat őriz, és fehér-kék páncélozott furgonokkal szállít készpénzt az államban."
 permalink: "/hu/gta-vi/groups/bravo-security.html"
-description: "Bankfiókokat őriz, és fehér-kék páncélozott furgonokkal szállít készpénzt az államban. Festés: fehér és kék."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

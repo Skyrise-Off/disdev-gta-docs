@@ -3,8 +3,8 @@ title: "Zboruri și curse cu barca de contrabandă"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Transporturi de droguri și arme pentru echipa lui Brian Heder și pentru Pilot Pete, inclusiv lanțul în cinci părți The Last Mile."
 permalink: "/ro/gta-vi/groups/smuggling-flights.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

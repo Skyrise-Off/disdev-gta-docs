@@ -3,8 +3,8 @@ title: "Cellerica"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Op vrouwen gerichte multilevelmarketinggroep die eruitziet als een wellnessmerk en Manifesticks-vapes verkoopt die met crack zijn vermengd."
 permalink: "/nl/gta-vi/groups/cellerica.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

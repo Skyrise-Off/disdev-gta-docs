@@ -3,8 +3,8 @@ title: "Urmărire de poliție în Grassrivers"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "O captură de ecran din Grassrivers arată un elicopter și două mașini de poliție care urmăresc o camionetă printr-o mlaștină cu aligatori, cu o barcă cu elice în fundal."
 permalink: "/ro/gta-vi/groups/police-grassrivers.html"
-description: "O captură de ecran din Grassrivers arată un elicopter și două mașini de poliție care urmăresc o camionetă printr-o mlaștină cu aligatori, cu o barcă cu…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

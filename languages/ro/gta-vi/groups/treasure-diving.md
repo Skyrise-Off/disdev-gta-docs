@@ -3,8 +3,8 @@ title: "Scufundări după comori (Island Dreams)"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Kenton Rees îl trimite pe jucător la locuri de scufundare după obiecte pe care le valorifică el; include și curse charter cu barca și o misiune de petrecere de burlaci."
 permalink: "/ro/gta-vi/groups/treasure-diving.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

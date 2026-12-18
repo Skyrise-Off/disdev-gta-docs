@@ -3,8 +3,8 @@ title: "Equipe de assaltos de Raul Bautista"
 parent: "Gangues"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Equipe de assalto a bancos comandada a partir da área de Stockyard: um hacker, um especialista em comunicações e disfarces, um contato piloto e um especialista em segurança recrutado."
 permalink: "/pt-br/gta-vi/groups/raul-bautistas-crew.html"
-description: "Documentação para desenvolvedores de scripts de FiveM e mods de GTA sobre os jogos GTA, começando pelo GTA V (fatos e links; sem afiliação com a Rockstar Games)."
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/gangs.html"

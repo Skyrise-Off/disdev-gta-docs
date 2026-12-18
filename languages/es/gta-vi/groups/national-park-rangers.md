@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Facciones"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Los guardabosques mantienen el orden dentro de los parques pero no persiguen a jugadores buscados, y atacarlos no suma estrellas."
 permalink: "/es/gta-vi/groups/national-park-rangers.html"
-description: "Los guardabosques mantienen el orden dentro de los parques pero no persiguen a jugadores buscados, y atacarlos no suma estrellas. Estaciones en Moreau Pass…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/factions.html"

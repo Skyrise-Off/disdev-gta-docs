@@ -3,8 +3,8 @@ title: "Caza (Killtelligence Provisions)"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Tras la misión Veteran Hunted, Jason caza y vende los cadáveres a la tienda de Bret Vogel; el pago depende de lo limpiamente que se abatió al animal."
 permalink: "/es/gta-vi/groups/hunting.html"
-description: "Tras la misión Veteran Hunted, Jason caza y vende los cadáveres a la tienda de Bret Vogel; el pago depende de lo limpiamente que se abatió al animal. Visto…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

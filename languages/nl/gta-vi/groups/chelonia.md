@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Religieuze sekte die alleen genoemd wordt via emaillen pins in de verpakking van een havermerk."
 permalink: "/nl/gta-vi/groups/chelonia.html"
-description: "Religieuze sekte die alleen genoemd wordt via emaillen pins in de verpakking van een havermerk. Geen plek, leden of missies."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

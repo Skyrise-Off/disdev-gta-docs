@@ -3,8 +3,8 @@ title: "Gängoperationer (räder mot gömställen)"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Rensa 39 gänggömställen på kontanter, droger och samlarobjekt."
 permalink: "/sv/gta-vi/groups/gang-operations.html"
-description: "Rensa 39 gänggömställen på kontanter, droger och samlarobjekt. En plats räknas när kassaskåpet, de viktigaste samlarobjekten och drogerna är tagna; skåpets…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

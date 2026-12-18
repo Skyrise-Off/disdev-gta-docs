@@ -3,8 +3,8 @@ title: "Loupeže půjčoven před výplatou"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Sedm půjčoven (MoneyShift): vyhrožuj pokladní, otevři sejf v zadní místnosti, unikni policii."
 permalink: "/cs/gta-vi/groups/payday-loans.html"
-description: "Sedm půjčoven (MoneyShift): vyhrožuj pokladní, otevři sejf v zadní místnosti, unikni policii. Spojenci: Yasmani Cabrera. Vyskytuje se v: odemčeno přes…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

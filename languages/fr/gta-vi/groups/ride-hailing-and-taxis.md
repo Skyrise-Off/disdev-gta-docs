@@ -3,8 +3,8 @@ title: "VTC et taxis (le joueur comme passager)"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "L'application RydeMe et les compagnies de taxis offrent des déplacements rapides ; chaque protagoniste peut appeler un taxi."
 permalink: "/fr/gta-vi/groups/ride-hailing-and-taxis.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

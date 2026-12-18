@@ -3,9 +3,9 @@ title: "Puști tactice"
 parent: "Arme"
 grand_parent: "GTA VI"
 nav_order: 6
-has_toc: false
+description: "Puști tactice. Cele 66 de arme standard pe categorii, cu producător și unde se obțin."
 permalink: "/ro/gta-vi/weapons/tactical-rifles.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
+icon: "target"
 lang: "ro"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Puști tactice
 
-| Armă | Unde se obține | Încredere |
-|---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Producător: Hawk &amp; Little</small> | Ammu-Nation <small>(reducere în Gear Up)</small> | O singură sursă |
-| **Wortham W-14**<br><small>Producător: Wortham</small> | Ammu-Nation | O singură sursă |
-| **Hillinger M306**<br><small>Producător: Hillinger</small> | Doar Ammu-Nation extins <small>sau HUNT (după deblocare)</small> | O singură sursă |
-| **Hillinger M306 TMR**<br><small>Producător: Hillinger</small> | Recompensă dintr-o activitate sau un lanț de misiuni <small>(medalii de aur la poligon)</small> | O singură sursă |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hawk-and-little-mediator"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-mediator.html" title="Hawk &amp; Little Mediator">Hawk &amp; Little Mediator</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation <small>(reducere în Gear Up)</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wortham-w-14"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-14.html" title="Wortham W-14">Wortham W-14</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306.html" title="Hillinger M306">Hillinger M306</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Doar Ammu-Nation extins <small>sau HUNT (după deblocare)</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306-tmr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306-tmr.html" title="Hillinger M306 TMR">Hillinger M306 TMR</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Recompensă dintr-o activitate sau un lanț de misiuni <small>(medalii de aur la poligon)</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+</div>
 
 ## Surse
 

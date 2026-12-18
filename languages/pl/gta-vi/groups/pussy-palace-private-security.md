@@ -3,8 +3,8 @@ title: "Prywatna ochrona Dante'a Fresha"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Duża obstawa chroniąca rezydencję Dante'a Fresha na Starfish Island, gdy ten przebywa w areszcie domowym."
 permalink: "/pl/gta-vi/groups/pussy-palace-private-security.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

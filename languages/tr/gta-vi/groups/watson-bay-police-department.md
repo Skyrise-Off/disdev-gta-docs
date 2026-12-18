@@ -3,8 +3,8 @@ title: "Watson Bay Police Department (WBPD)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Belediye binasıyla aynı binayı paylaşan, yetersiz finanse edilen Watson Bay polisi (1886'da kuruldu)."
 permalink: "/tr/gta-vi/groups/watson-bay-police-department.html"
-description: "Belediye binasıyla aynı binayı paylaşan, yetersiz finanse edilen Watson Bay polisi (1886'da kuruldu). Kaplama: siyah ve mavili beyaz."
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

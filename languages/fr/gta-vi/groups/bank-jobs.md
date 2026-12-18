@@ -3,8 +3,8 @@ title: "Braquages de banques"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "22 banques : 14 petites agences avec guichet (piller le tiroir-caisse et le coffre) et 8 grandes avec des chambres fortes qui ne s'ouvrent que lorsqu'un fourgon de sécurité livre."
 permalink: "/fr/gta-vi/groups/bank-jobs.html"
-description: "22 banques : 14 petites agences avec guichet (piller le tiroir-caisse et le coffre) et 8 grandes avec des chambres fortes qui ne s'ouvrent que lorsqu'un…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Jakt (Killtelligence Provisions)"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Efter uppdraget Veteran Hunted jagar Jason och säljer kadaver till Bret Vogels butik; betalningen beror på hur rent djuret dödades."
 permalink: "/sv/gta-vi/groups/hunting.html"
-description: "Efter uppdraget Veteran Hunted jagar Jason och säljer kadaver till Bret Vogels butik; betalningen beror på hur rent djuret dödades. Syns i: Veteran Hunted,…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

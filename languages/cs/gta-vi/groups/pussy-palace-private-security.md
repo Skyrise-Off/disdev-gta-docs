@@ -3,8 +3,8 @@ title: "Soukromá ostraha Danta Fresha"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Početná stráž, která chrání sídlo Danta Fresha na Starfish Island, zatímco je v domácím vězení."
 permalink: "/cs/gta-vi/groups/pussy-palace-private-security.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

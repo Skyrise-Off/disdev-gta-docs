@@ -3,8 +3,8 @@ title: "Armée"
 parent: "Factions"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Jason a servi dans l'armée avant de retourner dans les Keys."
 permalink: "/fr/gta-vi/groups/army.html"
-description: "Jason a servi dans l'armée avant de retourner dans les Keys. Cela fait partie de son passé et aucune unité militaire n'est montrée."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/factions.html"

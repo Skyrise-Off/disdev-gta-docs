@@ -3,8 +3,8 @@ title: "Schatduiken (Island Dreams)"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Kenton Rees stuurt de speler naar duikplekken voor vondsten die hij heelt; ook bootcharters en een missie voor een vrijgezellenfeest."
 permalink: "/nl/gta-vi/groups/treasure-diving.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

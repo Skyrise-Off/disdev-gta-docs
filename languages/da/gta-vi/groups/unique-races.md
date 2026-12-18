@@ -3,8 +3,8 @@ title: "Særlige løb"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "40 løb på seks steder med startgebyr og leje af køretøj; førstepladsen betaler mere end begge dele."
 permalink: "/da/gta-vi/groups/unique-races.html"
-description: "40 løb på seks steder med startgebyr og leje af køretøj; førstepladsen betaler mere end begge dele. At vinde ét åbner det næste. Set i: Dealer's Choice…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

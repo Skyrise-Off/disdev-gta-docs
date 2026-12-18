@@ -3,8 +3,8 @@ title: "Club de striptease y bailarinas"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Boobie Ike convirtió las ganancias de la calle en un imperio de negocios con inmobiliaria, un club de striptease y un estudio de grabación."
 permalink: "/es/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike convirtió las ganancias de la calle en un imperio de negocios con inmobiliaria, un club de striptease y un estudio de grabación. Las capturas…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

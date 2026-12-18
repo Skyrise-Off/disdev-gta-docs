@@ -3,8 +3,8 @@ title: "Federal Investigation Bureau (FIB)"
 parent: "Fraktioner"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Federal myndighet; i det här spelet underfinansierad, den tar beslag på olagliga webbplatser tillsammans med VCPD och säljer annonsplats på dem."
 permalink: "/sv/gta-vi/groups/federal-investigation-bureau.html"
-description: "Federal myndighet; i det här spelet underfinansierad, den tar beslag på olagliga webbplatser tillsammans med VCPD och säljer annonsplats på dem. Allierade:…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/factions.html"

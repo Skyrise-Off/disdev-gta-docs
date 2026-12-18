@@ -3,7 +3,7 @@ title: "Gang operations (raiding hideouts)"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Raid 39 gang hideouts for cash, drugs and collectibles. A site counts once the safe, key collectibles and drugs are taken; the safe code is found on site or…"
+description: "Raid 39 gang hideouts for cash, drugs and collectibles."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

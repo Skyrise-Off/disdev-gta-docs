@@ -3,8 +3,8 @@ title: "Plongée au trésor (Island Dreams)"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Kenton Rees envoie le joueur sur des sites de plongée pour des trouvailles qu'il revend ; aussi des affrètements de bateau et une mission d'enterrement de vie de garçon."
 permalink: "/fr/gta-vi/groups/treasure-diving.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

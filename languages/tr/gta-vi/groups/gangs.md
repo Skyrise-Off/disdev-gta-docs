@@ -4,8 +4,9 @@ parent: "Çeteler, gruplar ve meslekler"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Çeteler, ekipler ve suç grupları."
 permalink: "/tr/gta-vi/groups/gangs.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
+icon: "users"
 lang: "tr"
 generated: true
 ---

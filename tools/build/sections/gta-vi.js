@@ -16,7 +16,7 @@ const { page, link, redirectPage } = require('../lib/writer.js');
 const { scope, keyOf, englishNote, readMd } = require('../lib/tr.js');
 const ORGS = require('../i18n/orgs.js');
 const { buildViGroups } = require('./groups.js');
-const { buildViStory, buildViDev, STORY_TITLES, placesBlock, playBlock } = require('./gta-vi-story.js');
+const { buildViStory, buildViDev, STORY_TITLES, ownArt, placesBlock, playBlock } = require('./gta-vi-story.js');
 const { ART, hero } = require('../lib/data.js');
 
 const DIR = path.join(__dirname, '..', 'data');
@@ -100,7 +100,7 @@ module.exports = function buildGtaVi(lang, s) {
   const art = { overview: { image: LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(807 / 540) }, locations: { image: ART('vi-locations') }, characters: { image: ART('vi-characters') },
     vehicles: { image: ART('vi-vehicles'), badge: n('vehicle', CARS.length) }, gameplay: { image: ART('vi-gameplay') },
     sources: { image: ART('vi-sources') },
-    groups: { image: ART('vi-gangs') }, missions: { image: ART('vi-missions') }, weapons: { image: ART('vi-gameplay') }, developers: { image: ART('vi-developers') } };
+    groups: { image: ART('vi-gangs') }, missions: { image: ART('vi-missions') }, weapons: { image: ownArt('vi-weapons'), ...(ownArt('vi-weapons') ? {} : { blank: true }) }, developers: { image: ART('vi-developers') } };
   page(lang, 'gta-vi/index.md', { title: TITLE, nav_order: 4, has_children: true, has_toc: false,
     cards: PAGES.map((slug, i) => ({ title: title(i), url: link(lang, slug === 'vehicles' ? '/gta-vi/vehicles/' : `/gta-vi/${slug}.html`), text: info(slug)[1], ...art[slug] })) }, `
 # ${TITLE}

@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Club de motocicliști în afara legii din Ambrosia, fondat în 1982, cu evenimente caritabile publice și, în privat, producție de metamfetamină, șantaj și rackete."
 permalink: "/ro/gta-vi/groups/final-chapter-mc.html"
-description: "Club de motocicliști în afara legii din Ambrosia, fondat în 1982, cu evenimente caritabile publice și, în privat, producție de metamfetamină, șantaj și…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

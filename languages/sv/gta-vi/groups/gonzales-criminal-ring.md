@@ -3,8 +3,8 @@ title: "Gonzales Criminal Ring"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Nedlagd liga som bara är känd genom Vice Squads gamla operationer (Circuit Box, Blizzard); den arbetade från ett hotell i Ocean Beach."
 permalink: "/sv/gta-vi/groups/gonzales-criminal-ring.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

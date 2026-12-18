@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Club de motards hors-la-loi d'Ambrosia, fondé en 1982, avec des évènements caritatifs publics et, en privé, fabrication de méthamphétamine, extorsion et racket."
 permalink: "/fr/gta-vi/groups/final-chapter-mc.html"
-description: "Club de motards hors-la-loi d'Ambrosia, fondé en 1982, avec des évènements caritatifs publics et, en privé, fabrication de méthamphétamine, extorsion et…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"

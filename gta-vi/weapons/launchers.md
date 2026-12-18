@@ -3,8 +3,8 @@ title: "Launchers"
 parent: "Weapons"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Launchers. The 66 standard weapons by category, with maker and where to get them."
+icon: "rocket"
 lang: "en"
 generated: true
 ---
@@ -13,11 +13,11 @@ generated: true
 
 # Launchers
 
-| Weapon | Where to get it | Confidence |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Maker: Hillinger</small> | Expanded Ammu-Nation only | One source |
-| **Deever Tech GLR40**<br><small>Maker: Deever Tech</small> | Expanded Ammu-Nation only <small>, or free at a motel garage in Tequesta</small> | One source |
-| **Hauners H-AT**<br><small>Maker: Hauners</small> | Expanded Ammu-Nation only <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small> | One source |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Expanded Ammu-Nation only</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Expanded Ammu-Nation only <small>, or free at a motel garage in Tequesta</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Expanded Ammu-Nation only <small>, or an unowned copy in an underground armory near a shooting range in Balsero</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+</div>
 
 ## Sources
 

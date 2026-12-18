@@ -3,8 +3,8 @@ title: "Stjålne varer og hæleri"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/stolen-goods.html"
 description: "Paradise Garage i Watson Bay, et element i forhåndsbestillingsudgaverne, har et våbenskab og et sikkert sted til at aflevere stjålne varer, der skal afsættes."
+permalink: "/da/gta-vi/groups/stolen-goods.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

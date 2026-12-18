@@ -3,8 +3,8 @@ title: "Schatztauchen (Island Dreams)"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Kenton Rees schickt den Spieler zu Tauchplätzen, um Fundstücke zu holen, die er weiterverkauft; dazu Bootscharter und eine Junggesellenabschied-Mission."
 permalink: "/de/gta-vi/groups/treasure-diving.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

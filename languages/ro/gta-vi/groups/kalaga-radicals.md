@@ -3,8 +3,8 @@ title: "Pădurile din Mount Kalaga"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Pădurile din jurul Mount Kalaga, un monument național de la granița de nord a statului, găzduiesc ceea ce Rockstar numește mistici hillbilly și radicali paranoici care trăiesc departe de guvern."
 permalink: "/ro/gta-vi/groups/kalaga-radicals.html"
-description: "Pădurile din jurul Mount Kalaga, un monument național de la granița de nord a statului, găzduiesc ceea ce Rockstar numește mistici hillbilly și radicali…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

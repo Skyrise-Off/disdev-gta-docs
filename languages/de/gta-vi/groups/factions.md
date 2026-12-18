@@ -4,8 +4,9 @@ parent: "Gangs, Fraktionen und Berufe"
 grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
-permalink: "/de/gta-vi/groups/factions.html"
 description: "Polizei, Behörden, Gefängnisse und private Sicherheit."
+permalink: "/de/gta-vi/groups/factions.html"
+icon: "flag"
 lang: "de"
 generated: true
 ---

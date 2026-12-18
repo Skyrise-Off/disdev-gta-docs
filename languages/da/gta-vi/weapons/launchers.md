@@ -3,9 +3,9 @@ title: "Raketkastere"
 parent: "Våben"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
+description: "Raketkastere. De 66 standardvåben pr. kategori, med producent og hvor man får dem."
 permalink: "/da/gta-vi/weapons/launchers.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
+icon: "rocket"
 lang: "da"
 generated: true
 ---
@@ -14,11 +14,11 @@ generated: true
 
 # Raketkastere
 
-| Våben | Hvor man får det | Pålidelighed |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Producent: Hillinger</small> | Kun udvidet Ammu-Nation | Én kilde |
-| **Deever Tech GLR40**<br><small>Producent: Deever Tech</small> | Kun udvidet Ammu-Nation <small>, eller gratis i en motelgarage i Tequesta</small> | Én kilde |
-| **Hauners H-AT**<br><small>Producent: Hauners</small> | Kun udvidet Ammu-Nation <small>, eller et ejerløst eksemplar i et underjordisk våbenlager nær en skydebane i Balsero</small> | Én kilde |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Kun udvidet Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Kun udvidet Ammu-Nation <small>, eller gratis i en motelgarage i Tequesta</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Kun udvidet Ammu-Nation <small>, eller et ejerløst eksemplar i et underjordisk våbenlager nær en skydebane i Balsero</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+</div>
 
 ## Kilder
 

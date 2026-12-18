@@ -3,8 +3,8 @@ title: "Uitdagingen"
 parent: "Beroepen"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
-permalink: "/nl/gta-vi/groups/challenges.html"
 description: "80 optionele doelen in acht categorieën: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle."
+permalink: "/nl/gta-vi/groups/challenges.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/jobs.html"

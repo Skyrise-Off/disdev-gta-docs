@@ -3,8 +3,8 @@ title: "Hudební byznys"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Dre'Quan Priest a Boobie Ike vedou hudební vydavatelství Only Raw Records."
 permalink: "/cs/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest a Boobie Ike vedou hudební vydavatelství Only Raw Records. Rapový duet Real Dimez u něj podepsal smlouvu a Dre'Quan zajišťuje vystoupení v…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

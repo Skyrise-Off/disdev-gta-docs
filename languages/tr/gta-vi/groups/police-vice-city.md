@@ -3,8 +3,8 @@ title: "Vice City'de polis"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/police-vice-city.html"
 description: "Vice City'den bir ekran görüntüsü, bir polis arabasının yanında iki kadına kelepçe takan bir polis memurunu ve yere işaret eden ikinci bir memuru gösterir."
+permalink: "/tr/gta-vi/groups/police-vice-city.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

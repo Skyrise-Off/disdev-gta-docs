@@ -4,8 +4,9 @@ parent: "Çeteler, gruplar ve meslekler"
 grand_parent: "GTA VI"
 nav_order: 2
 has_toc: false
-permalink: "/tr/gta-vi/groups/factions.html"
 description: "Polis, kurumlar, cezaevleri ve özel güvenlik."
+permalink: "/tr/gta-vi/groups/factions.html"
+icon: "flag"
 lang: "tr"
 generated: true
 ---

@@ -3,9 +3,9 @@ title: "Revolverler"
 parent: "Silahlar"
 grand_parent: "GTA VI"
 nav_order: 2
-has_toc: false
+description: "Revolverler. Kategoriye göre 66 standart silah, üretici ve nereden alınacağıyla."
 permalink: "/tr/gta-vi/weapons/revolvers.html"
-description: "FiveM betikleri ve GTA modları geliştiricileri için GTA oyunları hakkında, GTA V ile başlayan belgeler (bilgiler ve bağlantılar; Rockstar Games ile bağlantılı değildir)."
+icon: "crosshair"
 lang: "tr"
 generated: true
 ---
@@ -14,13 +14,13 @@ generated: true
 
 # Revolverler
 
-| Silah | Nereden alınır | Güvenilirlik |
-|---|---|---|
-| **Wortham WCR1**<br><small>Üretici: Wortham</small> | Ammu-Nation, kilit açıldıktan sonra | Tek kaynak |
-| **Hawk &amp; Little .38**<br><small>Üretici: Hawk &amp; Little</small> | Ammu-Nation | Tek kaynak |
-| **Duke Mustang .357**<br><small>Üretici: Duke</small> | Ammu-Nation | Tek kaynak |
-| **Scorpio Akulus**<br><small>Üretici: Scorpio</small> | Yalnızca genişletilmiş Ammu-Nation <small>veya HUNT</small> | Tek kaynak |
-| **Hawk &amp; Little Morgan**<br><small>Üretici: Hawk &amp; Little</small> | Ultimate Edition öğesi | Tek kaynak |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-wcr1"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-wcr1.html" title="Wortham WCR1">Wortham WCR1</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation, kilit açıldıktan sonra</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-38"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-38.html" title="Hawk &amp; Little .38">Hawk &amp; Little .38</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-mustang-357"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-mustang-357.html" title="Duke Mustang .357">Duke Mustang .357</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="scorpio-akulus"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/scorpio-akulus.html" title="Scorpio Akulus">Scorpio Akulus</a><span class="vsub vsub--none">Scorpio</span><p class="vdesc">Yalnızca genişletilmiş Ammu-Nation <small>veya HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hawk-and-little-morgan"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-morgan.html" title="Hawk &amp; Little Morgan">Hawk &amp; Little Morgan</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ultimate Edition öğesi</p><dl class="vfields vfields--wide"><div><dt>Güvenilirlik</dt><dd><span class="vval">Tek kaynak</span></dd></div></dl></div></div>
+</div>
 
 ## Kaynaklar
 

@@ -3,9 +3,9 @@ title: "Karabiny na drobną zwierzynę"
 parent: "Broń"
 grand_parent: "GTA VI"
 nav_order: 7
-has_toc: false
+description: "Karabiny na drobną zwierzynę. 66 standardowych broni według kategorii, z producentem i miejscem zdobycia."
 permalink: "/pl/gta-vi/weapons/small-game-rifles.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
+icon: "focus-2"
 lang: "pl"
 generated: true
 ---
@@ -14,9 +14,9 @@ generated: true
 
 # Karabiny na drobną zwierzynę
 
-| Broń | Gdzie zdobyć | Wiarygodność |
-|---|---|---|
-| **Wortham W-22**<br><small>Producent: Wortham</small> | Nagroda za aktywność lub zadanie <small>(linia zadań łowieckich jako Jason) lub HUNT</small> | Jedno źródło |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-22"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-22.html" title="Wortham W-22">Wortham W-22</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Nagroda za aktywność lub zadanie <small>(linia zadań łowieckich jako Jason) lub HUNT</small></p><dl class="vfields vfields--wide"><div><dt>Wiarygodność</dt><dd><span class="vval">Jedno źródło</span></dd></div></dl></div></div>
+</div>
 
 ## Źródła
 

@@ -3,8 +3,8 @@ title: "Hælere (salg af stjålne varer og biler)"
 parent: "Erhverv"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Karakterer, der køber stjålne varer eller biler: Yasmani Cabrera (Tropik Haze: smykker, mærkede sedler), Moses Watkins (Watkins Auto Parts: biler uden trackere), Randy Kozlov (Leonida Auto World: biler), Tyrone Russo og Dunk Porter."
 permalink: "/da/gta-vi/groups/fencing.html"
-description: "Karakterer, der køber stjålne varer eller biler: Yasmani Cabrera (Tropik Haze: smykker, mærkede sedler), Moses Watkins (Watkins Auto Parts: biler uden…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Mekaniker på Rideout Customs"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Tuningverkstaden Rideout Customs är ett föremål i förbeställningsutgåvorna."
 permalink: "/sv/gta-vi/groups/mod-shop.html"
-description: "Tuningverkstaden Rideout Customs är ett föremål i förbeställningsutgåvorna. En skärmbild visar en mekaniker som arbetar under en bil där inne medan en annan…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

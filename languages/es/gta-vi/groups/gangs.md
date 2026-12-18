@@ -4,8 +4,9 @@ parent: "Bandas, facciones y oficios"
 grand_parent: "GTA VI"
 nav_order: 1
 has_toc: false
+description: "Bandas, equipos y grupos criminales."
 permalink: "/es/gta-vi/groups/gangs.html"
-description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
+icon: "users"
 lang: "es"
 generated: true
 ---

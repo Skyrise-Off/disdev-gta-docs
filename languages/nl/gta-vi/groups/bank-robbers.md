@@ -3,8 +3,8 @@ title: "Bankovervallers"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
-permalink: "/nl/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautista wordt voorgesteld als een doorgewinterde bankrover die altijd op zoek is naar talent dat grote risico's wil nemen."
+permalink: "/nl/gta-vi/groups/bank-robbers.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

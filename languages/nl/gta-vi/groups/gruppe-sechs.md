@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Bedrijf voor geldtransport met gepantserde wagens."
 permalink: "/nl/gta-vi/groups/gruppe-sechs.html"
-description: "Bedrijf voor geldtransport met gepantserde wagens. De wiki noemt voor deze game maar één voertuig, de Stockade, die in de trailer wordt beroofd. Er zijn…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

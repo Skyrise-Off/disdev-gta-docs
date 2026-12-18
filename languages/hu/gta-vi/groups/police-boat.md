@@ -3,8 +3,8 @@ title: "Rendőrségi hajó és helikopter"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
-permalink: "/hu/gta-vi/groups/police-boat.html"
 description: "A Shitzu Squalo hajó felülnézeti képernyőképén közel egy rendőrhajó látható, fölötte pedig egy rendőrségi helikopter."
+permalink: "/hu/gta-vi/groups/police-boat.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Kradzione towary i paserstwo"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
-permalink: "/pl/gta-vi/groups/stolen-goods.html"
 description: "Paradise Garage w Watson Bay, element edycji przedsprzedażowych, ma szafkę na broń i bezpieczne miejsce do składowania kradzionych towarów do upłynnienia."
+permalink: "/pl/gta-vi/groups/stolen-goods.html"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

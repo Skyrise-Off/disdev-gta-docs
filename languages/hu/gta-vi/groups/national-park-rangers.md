@@ -3,8 +3,8 @@ title: "National Park Rangers and Preservation Service"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A rangerek a parkokon belül tartanak rendet, de nem üldözik a körözött játékosokat, és megtámadásuk nem ad csillagot."
 permalink: "/hu/gta-vi/groups/national-park-rangers.html"
-description: "A rangerek a parkokon belül tartanak rendet, de nem üldözik a körözött játékosokat, és megtámadásuk nem ad csillagot. Állomásaik a Moreau Pass State Parkban…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

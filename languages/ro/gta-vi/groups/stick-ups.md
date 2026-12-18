@@ -3,8 +3,8 @@ title: "Stick-ups (jafuri la magazine)"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "91 de magazine de proximitate, de băuturi alcoolice și fast food."
 permalink: "/ro/gta-vi/groups/stick-ups.html"
-description: "91 de magazine de proximitate, de băuturi alcoolice și fast food. Țintești vânzătorul sau îl doborî; se cheamă poliția; magazinele cu securitate ridicată au…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

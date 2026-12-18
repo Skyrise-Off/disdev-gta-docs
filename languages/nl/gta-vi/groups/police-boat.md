@@ -3,8 +3,8 @@ title: "Politieboot en helikopter"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
-permalink: "/nl/gta-vi/groups/police-boat.html"
 description: "Een screenshot van bovenaf van de boot Shitzu Squalo toont een politieboot vlakbij en een politiehelikopter erboven."
+permalink: "/nl/gta-vi/groups/police-boat.html"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

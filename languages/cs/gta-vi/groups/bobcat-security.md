@@ -3,8 +3,8 @@ title: "Bobcat Security"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/bobcat-security.html"
 description: "Logo značky bezpečnostních kamer, který je vidět po celém státě; nejsou zdokumentována žádná vozidla ani role."
+permalink: "/cs/gta-vi/groups/bobcat-security.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Branża muzyczna"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Dre'Quan Priest i Boobie Ike prowadzą wytwórnię Only Raw Records."
 permalink: "/pl/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest i Boobie Ike prowadzą wytwórnię Only Raw Records. Raperski duet Real Dimez ma w niej kontrakt, a Dre'Quan załatwia występy w klubie ze…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

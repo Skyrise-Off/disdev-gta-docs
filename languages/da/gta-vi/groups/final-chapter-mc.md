@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
+description: "Udlovsmotorcykelklub i Ambrosia, grundlagt i 1982, med offentlige velgørenhedsarrangementer og privat fremstilling af metamfetamin, afpresning og organiseret kriminalitet."
 permalink: "/da/gta-vi/groups/final-chapter-mc.html"
-description: "Udlovsmotorcykelklub i Ambrosia, grundlagt i 1982, med offentlige velgørenhedsarrangementer og privat fremstilling af metamfetamin, afpresning og…"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

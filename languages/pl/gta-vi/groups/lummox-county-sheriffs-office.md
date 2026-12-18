@@ -3,8 +3,8 @@ title: "Lummox County Sheriff's Office (LSO)"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Szeryf hrabstwa Lummox z Special Response Unit jako SWAT; bez własnego komisariatu, auta parkują przy posterunku Highway Patrol w Moreau."
 permalink: "/pl/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Szeryf hrabstwa Lummox z Special Response Unit jako SWAT; bez własnego komisariatu, auta parkują przy posterunku Highway Patrol w Moreau. Malowanie:…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

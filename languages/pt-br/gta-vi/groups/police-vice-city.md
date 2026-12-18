@@ -3,8 +3,8 @@ title: "Polícia de Vice City"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
-permalink: "/pt-br/gta-vi/groups/police-vice-city.html"
 description: "Uma captura de tela de Vice City mostra um policial algemando duas mulheres ao lado de uma viatura, enquanto um segundo policial aponta para o chão."
+permalink: "/pt-br/gta-vi/groups/police-vice-city.html"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

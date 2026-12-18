@@ -3,8 +3,8 @@ title: "Cash City"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Gäng i Vice-Dale County som rapparen DWNPLY har anlitat som skydd."
 permalink: "/sv/gta-vi/groups/cash-city.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

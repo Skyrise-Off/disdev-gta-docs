@@ -3,8 +3,8 @@ title: "Brian Heder csempészcsapata"
 parent: "Bandák"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A Keys régi vágású drogfuvaros csapata, amely Brian's Boat Works & Marinából működik, és Pilot Pete segítségével repülővel és hajóval szállítja az árut."
 permalink: "/hu/gta-vi/groups/brians-smuggling-crew.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Cellerica"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Skupiona na kobietach grupa marketingu wielopoziomowego, która wygląda jak marka wellness i sprzedaje waporyzatory Manifesticks z domieszką cracku."
 permalink: "/pl/gta-vi/groups/cellerica.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

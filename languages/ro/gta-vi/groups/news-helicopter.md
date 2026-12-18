@@ -3,8 +3,8 @@ title: "Elicopter de știri"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
-permalink: "/ro/gta-vi/groups/news-helicopter.html"
 description: "O captură de ecran arată un elicopter de știri care zboară deasupra unei creste împădurite din Mount Kalaga National Park."
+permalink: "/ro/gta-vi/groups/news-helicopter.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

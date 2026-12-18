@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Facções"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Empresa de carros-fortes."
 permalink: "/pt-br/gta-vi/groups/gruppe-sechs.html"
-description: "Empresa de carros-fortes. A wiki lista apenas um veículo para este jogo, o Stockade, mostrado sendo roubado no trailer. Não há locais, uniformes ou missões…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/factions.html"

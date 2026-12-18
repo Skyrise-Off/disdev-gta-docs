@@ -3,8 +3,8 @@ title: "Leonard County Sheriff's Office (LCSO)"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Leonard County seriffje, zöld-fehér."
 permalink: "/hu/gta-vi/groups/leonard-county-sheriffs-office.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

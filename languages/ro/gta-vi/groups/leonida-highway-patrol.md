@@ -3,8 +3,8 @@ title: "Leonida Highway Patrol (LHP)"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Poliția rutieră a statului; secție pe US Route 628 în Lummox County."
 permalink: "/ro/gta-vi/groups/leonida-highway-patrol.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

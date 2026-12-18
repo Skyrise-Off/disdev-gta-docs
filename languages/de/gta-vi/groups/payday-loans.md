@@ -3,8 +3,8 @@ title: "Überfälle auf Kurzzeitkredit-Läden"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Sieben Kreditläden (MoneyShift): den Kassierer bedrohen, den Tresor im Hinterzimmer öffnen, die Polizei abhängen."
 permalink: "/de/gta-vi/groups/payday-loans.html"
-description: "Sieben Kreditläden (MoneyShift): den Kassierer bedrohen, den Tresor im Hinterzimmer öffnen, die Polizei abhängen. Verbündete: Yasmani Cabrera. Zu sehen in:…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

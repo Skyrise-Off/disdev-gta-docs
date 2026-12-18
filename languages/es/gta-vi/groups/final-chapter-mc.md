@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Club de moteros fuera de la ley de Ambrosia, fundado en 1982, con actos benéficos públicos y, en privado, fabricación de metanfetamina, extorsión y crimen organizado."
 permalink: "/es/gta-vi/groups/final-chapter-mc.html"
-description: "Club de moteros fuera de la ley de Ambrosia, fundado en 1982, con actos benéficos públicos y, en privado, fabricación de metanfetamina, extorsión y crimen…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

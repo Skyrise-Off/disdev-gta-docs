@@ -3,8 +3,8 @@ title: "Rendőrségi üldözés a Grassriversben"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "A Grassriversről készült képernyőkép egy helikoptert és két rendőrautót mutat, amint egy pickupot üldöznek egy aligátoros mocsáron át, a háttérben egy légcsavaros hajóval."
 permalink: "/hu/gta-vi/groups/police-grassrivers.html"
-description: "A Grassriversről készült képernyőkép egy helikoptert és két rendőrautót mutat, amint egy pickupot üldöznek egy aligátoros mocsáron át, a háttérben egy…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

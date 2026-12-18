@@ -3,8 +3,8 @@ title: "Buceo de tesoros (Island Dreams)"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Kenton Rees envía al jugador a zonas de buceo a buscar hallazgos que él coloca; también hay alquileres de barcos y una misión de despedida de soltero."
 permalink: "/es/gta-vi/groups/treasure-diving.html"
-description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

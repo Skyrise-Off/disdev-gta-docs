@@ -3,8 +3,8 @@ title: "Motorkářský gang z Ambrosie"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Rockstar uvádí, že v Ambrosii, v srdci Leonidy, poskytuje práci cukrovar a téměř vše ostatní místní motorkářský gang."
 permalink: "/cs/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar uvádí, že v Ambrosii, v srdci Leonidy, poskytuje práci cukrovar a téměř vše ostatní místní motorkářský gang. Snímek obrazovky ukazuje motorkářský…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

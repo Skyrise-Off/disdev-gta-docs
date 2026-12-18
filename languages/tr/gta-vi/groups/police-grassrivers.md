@@ -3,8 +3,8 @@ title: "Grassrivers'ta polis kovalamacası"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Grassrivers'tan bir ekran görüntüsü, bir helikopterin ve iki polis arabasının timsahlı bir bataklıkta bir pick-up'ı kovaladığını gösterir; arka planda bir hava teknesi (airboat) vardır."
 permalink: "/tr/gta-vi/groups/police-grassrivers.html"
-description: "Grassrivers'tan bir ekran görüntüsü, bir helikopterin ve iki polis arabasının timsahlı bir bataklıkta bir pick-up'ı kovaladığını gösterir; arka planda bir…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

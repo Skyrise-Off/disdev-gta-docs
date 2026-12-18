@@ -3,8 +3,8 @@ title: "Securitatea privată a lui Dante Fresh"
 parent: "Facțiuni"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Forță mare de pază care apără conacul lui Dante Fresh din Starfish Island cât timp el este în arest la domiciliu."
 permalink: "/ro/gta-vi/groups/pussy-palace-private-security.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/factions.html"

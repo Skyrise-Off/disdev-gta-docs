@@ -3,8 +3,8 @@ title: "Industrie musicale"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Dre'Quan Priest et Boobie Ike dirigent le label Only Raw Records."
 permalink: "/fr/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest et Boobie Ike dirigent le label Only Raw Records. Le duo de rap Real Dimez y est signé, et Dre'Quan programme des artistes dans le club de…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

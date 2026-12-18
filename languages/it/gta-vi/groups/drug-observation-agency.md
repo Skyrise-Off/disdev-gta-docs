@@ -3,8 +3,8 @@ title: "Drug Observation Agency (DOA)"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Agenzia federale antidroga vista solo tramite un avviso ai turisti su finti agenti DOA e dei manifesti; un giornalista attribuisce per errore la sigla DOA agli agenti LTF."
 permalink: "/it/gta-vi/groups/drug-observation-agency.html"
-description: "Agenzia federale antidroga vista solo tramite un avviso ai turisti su finti agenti DOA e dei manifesti; un giornalista attribuisce per errore la sigla DOA…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

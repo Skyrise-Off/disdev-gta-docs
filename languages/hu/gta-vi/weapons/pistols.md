@@ -3,9 +3,9 @@ title: "Pisztolyok"
 parent: "Fegyverek"
 grand_parent: "GTA VI"
 nav_order: 1
-has_toc: false
+description: "Pisztolyok. A 66 alapfegyver kategóriánként, gyártóval és beszerzési hellyel."
 permalink: "/hu/gta-vi/weapons/pistols.html"
-description: "Dokumentáció FiveM-szkriptek és GTA-modok fejlesztőinek a GTA-játékokról, a GTA V-tel kezdve (tények és linkek; nem kapcsolódik a Rockstar Games-hez)."
+icon: "crosshair"
 lang: "hu"
 generated: true
 ---
@@ -14,16 +14,16 @@ generated: true
 
 # Pisztolyok
 
-| Fegyver | Hol szerezhető be | Megbízhatóság |
-|---|---|---|
-| **Scorpio Nipper .38**<br><small>Gyártó: Scorpio</small> | Ammu-Nation | Egy forrás |
-| **Girardi ES9**<br><small>Gyártó: Girardi</small> | Ammu-Nation | Egy forrás |
-| **Klose K17**<br><small>Gyártó: Klose</small> | Ammu-Nation | Egy forrás |
-| **Duke 1922**<br><small>Gyártó: Duke</small> | Ammu-Nation | Egy forrás |
-| **Girardi ES18**<br><small>Gyártó: Girardi</small> | Csak a bővített Ammu-Nation | Egy forrás |
-| **Klose K17 MCD**<br><small>Gyártó: Klose</small> | Csak a bővített Ammu-Nation | Egy forrás |
-| **Schlamm DRX**<br><small>Gyártó: Schlamm</small> | Ammu-Nation | Egy forrás |
-| **Fairview Kalinga .50**<br><small>Gyártó: Fairview</small> | Csak a bővített Ammu-Nation | Egy forrás |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="scorpio-nipper-38"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/scorpio-nipper-38.html" title="Scorpio Nipper .38">Scorpio Nipper .38</a><span class="vsub vsub--none">Scorpio</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-es9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-es9.html" title="Girardi ES9">Girardi ES9</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="klose-k17"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/klose-k17.html" title="Klose K17">Klose K17</a><span class="vsub vsub--none">Klose</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="duke-1922"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/duke-1922.html" title="Duke 1922">Duke 1922</a><span class="vsub vsub--none">Duke</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="girardi-es18"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/girardi-es18.html" title="Girardi ES18">Girardi ES18</a><span class="vsub vsub--none">Girardi</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="klose-k17-mcd"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/klose-k17-mcd.html" title="Klose K17 MCD">Klose K17 MCD</a><span class="vsub vsub--none">Klose</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="schlamm-drx"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/schlamm-drx.html" title="Schlamm DRX">Schlamm DRX</a><span class="vsub vsub--none">Schlamm</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-kalinga-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-kalinga-50.html" title="Fairview Kalinga .50">Fairview Kalinga .50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Csak a bővített Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Megbízhatóság</dt><dd><span class="vval">Egy forrás</span></dd></div></dl></div></div>
+</div>
 
 ## Források
 

@@ -3,6 +3,7 @@ title: "Pour les développeurs"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/fr/gta-vi/developers.html"
+icon: "code"
 description: "Où en est GTA VI pour celles et ceux qui créent des scripts et des serveurs, au 17 décembre 2026. En bref : le jeu n'existe que sur consoles, et rien n'est…"
 lang: "fr"
 generated: true

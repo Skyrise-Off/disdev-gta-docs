@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Fazioni"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Sorveglia le filiali bancarie e trasporta contanti in tutto lo stato su furgoni blindati bianchi e blu."
 permalink: "/it/gta-vi/groups/bravo-security.html"
-description: "Sorveglia le filiali bancarie e trasporta contanti in tutto lo stato su furgoni blindati bianchi e blu. Livrea: bianca e blu."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/factions.html"

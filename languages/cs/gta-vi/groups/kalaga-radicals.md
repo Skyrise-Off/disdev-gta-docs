@@ -3,8 +3,8 @@ title: "Divočina Mount Kalaga"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "V lesích kolem Mount Kalaga, národní památky na severní hranici státu, žijí lidé, které Rockstar nazývá hillbilly mystiky a paranoidními radikály žijícími daleko od vlády."
 permalink: "/cs/gta-vi/groups/kalaga-radicals.html"
-description: "V lesích kolem Mount Kalaga, národní památky na severní hranici státu, žijí lidé, které Rockstar nazývá hillbilly mystiky a paranoidními radikály žijícími…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

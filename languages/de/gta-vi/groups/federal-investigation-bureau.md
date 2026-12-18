@@ -3,8 +3,8 @@ title: "Federal Investigation Bureau (FIB)"
 parent: "Fraktionen"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Bundesbehörde; in diesem Spiel schlecht finanziert, beschlagnahmt sie zusammen mit dem VCPD illegale Websites und verkauft darauf Werbeflächen."
 permalink: "/de/gta-vi/groups/federal-investigation-bureau.html"
-description: "Bundesbehörde; in diesem Spiel schlecht finanziert, beschlagnahmt sie zusammen mit dem VCPD illegale Websites und verkauft darauf Werbeflächen. Verbündete:…"
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/factions.html"

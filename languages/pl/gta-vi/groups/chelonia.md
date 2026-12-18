@@ -3,8 +3,8 @@ title: "Chelonia"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Sekta religijna wspomniana tylko przez emaliowane przypinki w opakowaniach płatków owsianych."
 permalink: "/pl/gta-vi/groups/chelonia.html"
-description: "Sekta religijna wspomniana tylko przez emaliowane przypinki w opakowaniach płatków owsianych. Brak miejsca, członków i misji."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

@@ -3,8 +3,8 @@ title: "Mechanik w Rideout Customs"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Rideout Customs Mod Shop to element edycji przedsprzedażowych."
 permalink: "/pl/gta-vi/groups/mod-shop.html"
-description: "Rideout Customs Mod Shop to element edycji przedsprzedażowych. Zrzut ekranu pokazuje mechanika pracującego pod autem w środku, a obok pojazdu stoi inny…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

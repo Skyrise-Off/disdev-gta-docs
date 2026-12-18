@@ -3,8 +3,8 @@ title: "Raul Bautistas rånteam"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Bankrånsteam som drivs från området Stockyard: en hackare, en specialist på kommunikation och förklädnad, en pilotkontakt och en rekryterad säkerhetsexpert."
 permalink: "/sv/gta-vi/groups/raul-bautistas-crew.html"
-description: "Dokumentation för utvecklare av FiveM-skript och GTA-moddar om GTA-spelen, med början i GTA V (fakta och länkar; inte knuten till Rockstar Games)."
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

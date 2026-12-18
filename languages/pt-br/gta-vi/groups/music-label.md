@@ -3,8 +3,8 @@ title: "Negócio da música"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "Dre'Quan Priest e Boobie Ike comandam a gravadora Only Raw Records."
 permalink: "/pt-br/gta-vi/groups/music-label.html"
-description: "Dre'Quan Priest e Boobie Ike comandam a gravadora Only Raw Records. A dupla de rap Real Dimez é contratada dela, e Dre'Quan agenda atrações no clube de…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

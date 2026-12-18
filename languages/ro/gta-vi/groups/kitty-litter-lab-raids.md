@@ -3,8 +3,8 @@ title: "Take Out Kitty Litter"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Activitate secundară: distrugi 20 de laboratoare de droguri ascunse în rulote, apartamente și boxe (adesea marcate de dube de spălătorie), apoi îl înfrunți pe producător la laboratorul principal din Lummox County."
 permalink: "/ro/gta-vi/groups/kitty-litter-lab-raids.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

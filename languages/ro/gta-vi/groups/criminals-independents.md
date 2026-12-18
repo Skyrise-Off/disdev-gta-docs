@@ -3,8 +3,8 @@ title: "Infractori independenți (categorie generală)"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
-permalink: "/ro/gta-vi/groups/criminals-independents.html"
 description: "Etichetă folosită de lista de operațiuni împotriva bandelor din joc pentru 13 ascunzători mai mici, răspândite în stat, care nu aparțin niciunei bande cu nume."
+permalink: "/ro/gta-vi/groups/criminals-independents.html"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

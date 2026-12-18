@@ -3,8 +3,8 @@ title: "Bobcat Security"
 parent: "Frakciók"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
-permalink: "/hu/gta-vi/groups/bobcat-security.html"
 description: "Biztonsági kamera márka logója, amely az egész államban látható; járművek vagy szerep nem dokumentált."
+permalink: "/hu/gta-vi/groups/bobcat-security.html"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/factions.html"

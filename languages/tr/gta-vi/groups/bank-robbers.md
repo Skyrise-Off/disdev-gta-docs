@@ -3,8 +3,8 @@ title: "Banka soyguncuları"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautista, büyük riskler almaya hazır yetenekleri sürekli arayan deneyimli bir banka soyguncusu olarak tanıtılır."
+permalink: "/tr/gta-vi/groups/bank-robbers.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

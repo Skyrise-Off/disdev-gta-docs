@@ -3,8 +3,8 @@ title: "Vice-Dale Ocean Rescue"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Ratownicy plażowi z plaż wokół Ocean Beach."
 permalink: "/pl/gta-vi/groups/vice-dale-ocean-rescue.html"
-description: "Ratownicy plażowi z plaż wokół Ocean Beach. Malowanie: czerwone."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

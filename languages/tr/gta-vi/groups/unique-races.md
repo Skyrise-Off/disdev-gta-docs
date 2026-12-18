@@ -3,8 +3,8 @@ title: "Özel yarışlar"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Giriş ve araç kiralama ücretli altı mekânda 40 yarış; birincilik ikisinden de fazla öder."
 permalink: "/tr/gta-vi/groups/unique-races.html"
-description: "Giriş ve araç kiralama ücretli altı mekânda 40 yarış; birincilik ikisinden de fazla öder. Birini kazanmak sonrakini açar. Görüldüğü yerler: Dealer's Choice,…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

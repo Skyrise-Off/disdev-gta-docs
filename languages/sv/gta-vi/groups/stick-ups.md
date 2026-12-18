@@ -3,8 +3,8 @@ title: "Stick-ups (butiksrån)"
 parent: "Yrken"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "91 närbutiker, spritbutiker och snabbmatsställen."
 permalink: "/sv/gta-vi/groups/stick-ups.html"
-description: "91 närbutiker, spritbutiker och snabbmatsställen. Sikta på expediten eller slå ut dem; polisen kallas; butiker med hög säkerhet har beväpnade vakter.…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/jobs.html"

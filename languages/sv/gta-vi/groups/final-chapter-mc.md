@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Gäng"
 grand_parent: "Gäng, fraktioner och yrken"
 nav_exclude: true
+description: "Laglös motorcykelklubb i Ambrosia, grundad 1982, med offentliga välgörenhetsevenemang och privat tillverkning av meth, utpressning och racketverksamhet."
 permalink: "/sv/gta-vi/groups/final-chapter-mc.html"
-description: "Laglös motorcykelklubb i Ambrosia, grundad 1982, med offentliga välgörenhetsevenemang och privat tillverkning av meth, utpressning och racketverksamhet.…"
 lang: "sv"
 generated: true
 nav_url: "/sv/gta-vi/groups/gangs.html"

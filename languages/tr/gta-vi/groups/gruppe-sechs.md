@@ -3,8 +3,8 @@ title: "Gruppe Sechs"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Zırhlı araç şirketi."
 permalink: "/tr/gta-vi/groups/gruppe-sechs.html"
-description: "Zırhlı araç şirketi. Wiki bu oyun için yalnızca tek bir araç listeler: fragmanda soyulurken gösterilen Stockade. Hiçbir konum, üniforma veya görev…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

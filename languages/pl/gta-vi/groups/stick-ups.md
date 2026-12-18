@@ -3,8 +3,8 @@ title: "Stick-ups (napady na sklepy)"
 parent: "Zawody"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "91 sklepów convenience, monopolowych i barów szybkiej obsługi."
 permalink: "/pl/gta-vi/groups/stick-ups.html"
-description: "91 sklepów convenience, monopolowych i barów szybkiej obsługi. Wyceluj w sprzedawcę lub ogłusz go; policja jest wzywana; sklepy z wysoką ochroną mają…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/jobs.html"

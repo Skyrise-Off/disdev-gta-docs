@@ -3,8 +3,8 @@ title: "Operațiuni împotriva bandelor (atacarea ascunzătorilor)"
 parent: "Meserii"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Ataci 39 de ascunzători ale bandelor pentru bani, droguri și obiecte de colecție."
 permalink: "/ro/gta-vi/groups/gang-operations.html"
-description: "Ataci 39 de ascunzători ale bandelor pentru bani, droguri și obiecte de colecție. O locație se consideră terminată după ce sunt luate seiful, obiectele de…"
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/jobs.html"

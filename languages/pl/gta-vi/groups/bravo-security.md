@@ -3,8 +3,8 @@ title: "Bravo Security"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Pilnuje oddziałów banków i przewozi gotówkę po całym stanie biało-niebieskimi pancernymi furgonetkami."
 permalink: "/pl/gta-vi/groups/bravo-security.html"
-description: "Pilnuje oddziałów banków i przewozi gotówkę po całym stanie biało-niebieskimi pancernymi furgonetkami. Malowanie: biało-niebieskie."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

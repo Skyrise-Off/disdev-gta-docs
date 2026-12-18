@@ -3,8 +3,8 @@ title: "La banda de moteros de Ambrosia"
 parent: "Bandas"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "Rockstar dice que en Ambrosia, en el corazón de Leonida, una refinería de azúcar da los empleos y la banda de moteros local da casi todo lo demás."
 permalink: "/es/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar dice que en Ambrosia, en el corazón de Leonida, una refinería de azúcar da los empleos y la banda de moteros local da casi todo lo demás. Una…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/gangs.html"

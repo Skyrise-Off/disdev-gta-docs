@@ -3,8 +3,8 @@ title: "Stick-ups (atracos a tiendas)"
 parent: "Oficios"
 grand_parent: "Bandas, facciones y oficios"
 nav_exclude: true
+description: "91 tiendas de conveniencia, licorerías y locales de comida rápida."
 permalink: "/es/gta-vi/groups/stick-ups.html"
-description: "91 tiendas de conveniencia, licorerías y locales de comida rápida. Apunta al dependiente o noquéalo; se avisa a la policía; las tiendas de alta seguridad…"
 lang: "es"
 generated: true
 nav_url: "/es/gta-vi/groups/jobs.html"

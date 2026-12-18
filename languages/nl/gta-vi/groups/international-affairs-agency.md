@@ -3,8 +3,8 @@ title: "International Affairs Agency (IAA)"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Geheime inlichtingendienst, in 2026 nog actief; Cal Hampton vraagt Jason naar banden met de IAA en Pilot Pete gelooft dat ze op hem jaagt."
 permalink: "/nl/gta-vi/groups/international-affairs-agency.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

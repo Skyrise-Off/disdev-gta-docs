@@ -3,9 +3,9 @@ title: "Lansatoare"
 parent: "Arme"
 grand_parent: "GTA VI"
 nav_order: 10
-has_toc: false
+description: "Lansatoare. Cele 66 de arme standard pe categorii, cu producător și unde se obțin."
 permalink: "/ro/gta-vi/weapons/launchers.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
+icon: "rocket"
 lang: "ro"
 generated: true
 ---
@@ -14,11 +14,11 @@ generated: true
 
 # Lansatoare
 
-| Armă | Unde se obține | Încredere |
-|---|---|---|
-| **Hillinger Boomer**<br><small>Producător: Hillinger</small> | Doar Ammu-Nation extins | O singură sursă |
-| **Deever Tech GLR40**<br><small>Producător: Deever Tech</small> | Doar Ammu-Nation extins <small>, sau gratis într-un garaj de motel din Tequesta</small> | O singură sursă |
-| **Hauners H-AT**<br><small>Producător: Hauners</small> | Doar Ammu-Nation extins <small>, sau un exemplar fără proprietar într-o armurărie subterană lângă un poligon din Balsero</small> | O singură sursă |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hillinger-boomer"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-boomer.html" title="Hillinger Boomer">Hillinger Boomer</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Doar Ammu-Nation extins</p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-glr40"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-glr40.html" title="Deever Tech GLR40">Deever Tech GLR40</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Doar Ammu-Nation extins <small>, sau gratis într-un garaj de motel din Tequesta</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hauners-h-at"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hauners-h-at.html" title="Hauners H-AT">Hauners H-AT</a><span class="vsub vsub--none">Hauners</span><p class="vdesc">Doar Ammu-Nation extins <small>, sau un exemplar fără proprietar într-o armurărie subterană lângă un poligon din Balsero</small></p><dl class="vfields vfields--wide"><div><dt>Încredere</dt><dd><span class="vval">O singură sursă</span></dd></div></dl></div></div>
+</div>
 
 ## Surse
 

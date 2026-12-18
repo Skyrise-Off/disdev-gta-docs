@@ -3,8 +3,8 @@ title: "Bankrøvere"
 parent: "Bander"
 grand_parent: "Bander, fraktioner og erhverv"
 nav_exclude: true
-permalink: "/da/gta-vi/groups/bank-robbers.html"
 description: "Raul Bautista præsenteres som en garvet bankrøver, der altid leder efter talenter, der er klar til at løbe store risici."
+permalink: "/da/gta-vi/groups/bank-robbers.html"
 lang: "da"
 generated: true
 nav_url: "/da/gta-vi/groups/gangs.html"

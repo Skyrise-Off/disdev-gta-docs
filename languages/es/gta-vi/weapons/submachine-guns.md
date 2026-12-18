@@ -3,9 +3,9 @@ title: "Subfusiles"
 parent: "Armas"
 grand_parent: "GTA VI"
 nav_order: 3
-has_toc: false
+description: "Subfusiles. Las 66 armas estándar por categoría, con fabricante y dónde conseguirlas."
 permalink: "/es/gta-vi/weapons/submachine-guns.html"
-description: "Documentación para desarrolladores de scripts de FiveM y mods de GTA sobre los juegos GTA, empezando por GTA V (datos y enlaces; sin afiliación con Rockstar Games)."
+icon: "bolt"
 lang: "es"
 generated: true
 ---
@@ -14,16 +14,16 @@ generated: true
 
 # Subfusiles
 
-| Arma | Dónde conseguirla | Fiabilidad |
-|---|---|---|
-| **Wortham W-10**<br><small>Fabricante: Wortham</small> | Ammu-Nation | Una sola fuente |
-| **Zhang Wu Type 9**<br><small>Fabricante: Zhang Wu</small> | Ammu-Nation | Una sola fuente |
-| **BZI Vatra**<br><small>Fabricante: BZI</small> | Ammu-Nation | Una sola fuente |
-| **Deever Tech DSG**<br><small>Fabricante: Deever Tech</small> | Ammu-Nation | Una sola fuente |
-| **Schlamm DW-9**<br><small>Fabricante: Schlamm</small> | Ammu-Nation | Una sola fuente |
-| **Vom Feuer VF5**<br><small>Fabricante: Vom Feuer</small> | Ammu-Nation | Una sola fuente |
-| **Vom Feuer VF5C**<br><small>Fabricante: Vom Feuer</small> | Solo Ammu-Nation ampliada | Una sola fuente |
-| **ADB PD-90**<br><small>Fabricante: ADB</small> | Solo Ammu-Nation ampliada | Una sola fuente |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="wortham-w-10"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-10.html" title="Wortham W-10">Wortham W-10</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="zhang-wu-type-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/zhang-wu-type-9.html" title="Zhang Wu Type 9">Zhang Wu Type 9</a><span class="vsub vsub--none">Zhang Wu</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="bzi-vatra"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/bzi-vatra.html" title="BZI Vatra">BZI Vatra</a><span class="vsub vsub--none">BZI</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="deever-tech-dsg"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/deever-tech-dsg.html" title="Deever Tech DSG">Deever Tech DSG</a><span class="vsub vsub--none">Deever Tech</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="schlamm-dw-9"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/schlamm-dw-9.html" title="Schlamm DW-9">Schlamm DW-9</a><span class="vsub vsub--none">Schlamm</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5.html" title="Vom Feuer VF5">Vom Feuer VF5</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="vom-feuer-vf5c"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/vom-feuer-vf5c.html" title="Vom Feuer VF5C">Vom Feuer VF5C</a><span class="vsub vsub--none">Vom Feuer</span><p class="vdesc">Solo Ammu-Nation ampliada</p><dl class="vfields vfields--wide"><div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="adb-pd-90"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/adb-pd-90.html" title="ADB PD-90">ADB PD-90</a><span class="vsub vsub--none">ADB</span><p class="vdesc">Solo Ammu-Nation ampliada</p><dl class="vfields vfields--wide"><div><dt>Fiabilidad</dt><dd><span class="vval">Una sola fuente</span></dd></div></dl></div></div>
+</div>
 
 ## Fuentes
 

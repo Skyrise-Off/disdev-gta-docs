@@ -3,8 +3,8 @@ title: "Club de strip-tease et danseuses"
 parent: "Métiers"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Boobie Ike a transformé ses revenus de la rue en un empire d'affaires : immobilier, un club de strip-tease et un studio d'enregistrement."
 permalink: "/fr/gta-vi/groups/club-dancers.html"
-description: "Boobie Ike a transformé ses revenus de la rue en un empire d'affaires : immobilier, un club de strip-tease et un studio d'enregistrement. Des captures…"
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/jobs.html"

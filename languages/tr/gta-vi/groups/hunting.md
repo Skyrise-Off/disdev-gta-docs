@@ -3,8 +3,8 @@ title: "Avcılık (Killtelligence Provisions)"
 parent: "Meslekler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Veteran Hunted görevinden sonra Jason avlanır ve leşleri Bret Vogel'in dükkânına satar; ödeme hayvanın ne kadar temiz öldürüldüğüne bağlıdır."
 permalink: "/tr/gta-vi/groups/hunting.html"
-description: "Veteran Hunted görevinden sonra Jason avlanır ve leşleri Bret Vogel'in dükkânına satar; ödeme hayvanın ne kadar temiz öldürüldüğüne bağlıdır. Görüldüğü…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/jobs.html"

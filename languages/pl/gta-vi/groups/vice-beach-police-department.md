@@ -3,8 +3,8 @@ title: "Vice Beach Police Department (VBPD)"
 parent: "Frakcje"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Policja Vice Beach z komisariatem i parkingiem wielopoziomowym w Ocean Beach."
 permalink: "/pl/gta-vi/groups/vice-beach-police-department.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/factions.html"

@@ -3,9 +3,9 @@ title: "Taktiske rifler"
 parent: "Våben"
 grand_parent: "GTA VI"
 nav_order: 6
-has_toc: false
+description: "Taktiske rifler. De 66 standardvåben pr. kategori, med producent og hvor man får dem."
 permalink: "/da/gta-vi/weapons/tactical-rifles.html"
-description: "Dokumentation for udviklere af FiveM-scripts og GTA-mods om GTA-spillene, begyndende med GTA V (fakta og links; ikke tilknyttet Rockstar Games)."
+icon: "target"
 lang: "da"
 generated: true
 ---
@@ -14,12 +14,12 @@ generated: true
 
 # Taktiske rifler
 
-| Våben | Hvor man får det | Pålidelighed |
-|---|---|---|
-| **Hawk &amp; Little Mediator**<br><small>Producent: Hawk &amp; Little</small> | Ammu-Nation <small>(rabat i Gear Up)</small> | Én kilde |
-| **Wortham W-14**<br><small>Producent: Wortham</small> | Ammu-Nation | Én kilde |
-| **Hillinger M306**<br><small>Producent: Hillinger</small> | Kun udvidet Ammu-Nation <small>eller HUNT (efter oplåsning)</small> | Én kilde |
-| **Hillinger M306 TMR**<br><small>Producent: Hillinger</small> | Belønning for en aktivitet eller en opgaveserie <small>(guldmedaljer på skydebanen)</small> | Én kilde |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="hawk-and-little-mediator"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hawk-and-little-mediator.html" title="Hawk &amp; Little Mediator">Hawk &amp; Little Mediator</a><span class="vsub vsub--none">Hawk &amp; Little</span><p class="vdesc">Ammu-Nation <small>(rabat i Gear Up)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="wortham-w-14"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/wortham-w-14.html" title="Wortham W-14">Wortham W-14</a><span class="vsub vsub--none">Wortham</span><p class="vdesc">Ammu-Nation</p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306.html" title="Hillinger M306">Hillinger M306</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Kun udvidet Ammu-Nation <small>eller HUNT (efter oplåsning)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="hillinger-m306-tmr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/hillinger-m306-tmr.html" title="Hillinger M306 TMR">Hillinger M306 TMR</a><span class="vsub vsub--none">Hillinger</span><p class="vdesc">Belønning for en aktivitet eller en opgaveserie <small>(guldmedaljer på skydebanen)</small></p><dl class="vfields vfields--wide"><div><dt>Pålidelighed</dt><dd><span class="vval">Én kilde</span></dd></div></dl></div></div>
+</div>
 
 ## Kilder
 

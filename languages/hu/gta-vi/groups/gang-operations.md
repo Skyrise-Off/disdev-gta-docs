@@ -3,8 +3,8 @@ title: "Bandaműveletek (rejtekhelyek kirablása)"
 parent: "Foglalkozások"
 grand_parent: "Bandák, frakciók és foglalkozások"
 nav_exclude: true
+description: "Rabolj ki 39 bandarejtekhelyet készpénzért, drogért és gyűjthető tárgyakért."
 permalink: "/hu/gta-vi/groups/gang-operations.html"
-description: "Rabolj ki 39 bandarejtekhelyet készpénzért, drogért és gyűjthető tárgyakért. Egy helyszín akkor számít, ha a széf, a kulcsfontosságú gyűjthető tárgyak és a…"
 lang: "hu"
 generated: true
 nav_url: "/hu/gta-vi/groups/jobs.html"

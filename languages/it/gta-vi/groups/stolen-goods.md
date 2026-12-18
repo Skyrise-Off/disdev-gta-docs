@@ -3,8 +3,8 @@ title: "Merce rubata e ricettazione"
 parent: "Mestieri"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Il Paradise Garage a Watson Bay, un contenuto delle edizioni in preordine, ha un armadietto per le armi e un posto sicuro dove depositare la merce rubata da piazzare ai ricettatori."
 permalink: "/it/gta-vi/groups/stolen-goods.html"
-description: "Il Paradise Garage a Watson Bay, un contenuto delle edizioni in preordine, ha un armadietto per le armi e un posto sicuro dove depositare la merce rubata da…"
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Policejní honička v Grassrivers"
 parent: "Frakce"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
-permalink: "/cs/gta-vi/groups/police-grassrivers.html"
 description: "Snímek obrazovky z Grassrivers ukazuje vrtulník a dvě policejní auta pronásledující pick-up bažinou s aligátory, na pozadí je vzduchový člun."
+permalink: "/cs/gta-vi/groups/police-grassrivers.html"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/factions.html"

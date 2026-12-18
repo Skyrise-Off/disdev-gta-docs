@@ -3,8 +3,8 @@ title: "Hapishane ve Leonida Penitentiary"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Resmi biyografisine göre Lucia, Leonida Penitentiary'ye hapsedildi."
 permalink: "/tr/gta-vi/groups/jail.html"
-description: "Resmi biyografisine göre Lucia, Leonida Penitentiary'ye hapsedildi. Bir ekran görüntüsü, turuncu tulumlu ve kelepçeli iki kadını yanlarında duran bir…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

@@ -3,8 +3,8 @@ title: "Pašerácké lety a plavby"
 parent: "Povolání"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Převozy drog a zbraní pro partu Briana Hedera a Pilota Peta, včetně pětidílného řetězce The Last Mile."
 permalink: "/cs/gta-vi/groups/smuggling-flights.html"
-description: "Dokumentace pro vývojáře skriptů FiveM a modů GTA o hrách GTA, počínaje GTA V (fakta a odkazy; bez vazby na Rockstar Games)."
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/jobs.html"

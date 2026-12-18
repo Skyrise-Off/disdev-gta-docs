@@ -3,7 +3,7 @@ title: "Police chase in the Grassrivers"
 parent: "Factions"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the…"
+description: "A screenshot of the Grassrivers shows a helicopter and two police cars chasing a pick-up truck through a swamp with alligators, with an airboat in the background."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/factions.html"

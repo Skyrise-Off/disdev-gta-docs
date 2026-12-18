@@ -3,8 +3,8 @@ title: "Federal Investigation Bureau (FIB)"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Federal kolluk kurumu; bu oyunda yetersiz finanse edilir, VCPD ile yasa dışı web sitelerine el koyar ve üzerlerindeki reklam alanlarını satar."
 permalink: "/tr/gta-vi/groups/federal-investigation-bureau.html"
-description: "Federal kolluk kurumu; bu oyunda yetersiz finanse edilir, VCPD ile yasa dışı web sitelerine el koyar ve üzerlerindeki reklam alanlarını satar. Müttefikler:…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

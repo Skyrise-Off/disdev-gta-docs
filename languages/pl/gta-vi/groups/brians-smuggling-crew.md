@@ -3,8 +3,8 @@ title: "Ekipa przemytnicza Briana Hedera"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Staroświecka ekipa przemytników narkotyków z Keys, działająca z Brian's Boat Works & Marina, która przewozi towar samolotem i łodzią z pomocą Pilota Pete'a."
 permalink: "/pl/gta-vi/groups/brians-smuggling-crew.html"
-description: "Dokumentacja dla twórców skryptów FiveM i modów GTA o grach GTA, zaczynając od GTA V (fakty i linki; brak powiązań z Rockstar Games)."
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

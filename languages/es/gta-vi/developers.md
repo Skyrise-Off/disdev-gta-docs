@@ -3,6 +3,7 @@ title: "Para desarrolladores"
 parent: "GTA VI"
 nav_order: 7
 permalink: "/es/gta-vi/developers.html"
+icon: "code"
 description: "Dónde está GTA VI para quienes crean scripts y servidores, a 17 de diciembre de 2026. La respuesta corta: el juego solo está en consolas y no hay nada…"
 lang: "es"
 generated: true

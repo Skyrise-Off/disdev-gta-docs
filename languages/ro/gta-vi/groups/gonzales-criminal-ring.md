@@ -3,8 +3,8 @@ title: "Gonzales Criminal Ring"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Rețea dispărută, cunoscută doar prin vechile operațiuni ale Vice Squad (Circuit Box, Blizzard); lucra dintr-un hotel din Ocean Beach."
 permalink: "/ro/gta-vi/groups/gonzales-criminal-ring.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

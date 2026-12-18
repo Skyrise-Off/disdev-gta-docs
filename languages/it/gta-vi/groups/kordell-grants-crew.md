@@ -3,8 +3,8 @@ title: "La crew di Kordell Grant"
 parent: "Gang"
 grand_parent: "Gang, fazioni e mestieri"
 nav_exclude: true
+description: "Crew di rapinatori culturisti con base all'Ajax Gym di Vice Beach; ex soci di Raul Bautista."
 permalink: "/it/gta-vi/groups/kordell-grants-crew.html"
-description: "Documentazione per sviluppatori di script FiveM e mod di GTA sui giochi GTA, a partire da GTA V (fatti e link; non affiliata a Rockstar Games)."
 lang: "it"
 generated: true
 nav_url: "/it/gta-vi/groups/gangs.html"

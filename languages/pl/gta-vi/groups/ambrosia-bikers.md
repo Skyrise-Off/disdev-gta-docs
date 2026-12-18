@@ -3,8 +3,8 @@ title: "Gang motocyklistów z Ambrosii"
 parent: "Gangi"
 grand_parent: "Gangi, frakcje i zawody"
 nav_exclude: true
+description: "Rockstar mówi, że w Ambrosii, w sercu Leonidy, cukrownia daje pracę, a lokalny gang motocyklistów resztę."
 permalink: "/pl/gta-vi/groups/ambrosia-bikers.html"
-description: "Rockstar mówi, że w Ambrosii, w sercu Leonidy, cukrownia daje pracę, a lokalny gang motocyklistów resztę. Zrzut ekranu pokazuje gang motocyklowy jadący…"
 lang: "pl"
 generated: true
 nav_url: "/pl/gta-vi/groups/gangs.html"

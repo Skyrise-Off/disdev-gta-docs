@@ -3,7 +3,7 @@ title: "Payday loan robberies"
 parent: "Jobs"
 grand_parent: "Gangs, factions and jobs"
 nav_exclude: true
-description: "Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lose the police. Allies: Yasmani Cabrera. Seen in: unlocked by Credit Check."
+description: "Seven loan stores (MoneyShift): threaten the teller, open the back-room safe, lose the police."
 lang: "en"
 generated: true
 nav_url: "/gta-vi/groups/jobs.html"

@@ -3,8 +3,8 @@ title: "Kolt & Associates"
 parent: "Bendes"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Misdaadgroep van een familie met als thuisbasis Port Gellhorn, die handelt in pijnstillers vermengd met andere stoffen."
 permalink: "/nl/gta-vi/groups/kolt-and-associates.html"
-description: "Documentatie voor ontwikkelaars van FiveM-scripts en GTA-mods over de GTA-games, te beginnen met GTA V (feiten en links; niet verbonden aan Rockstar Games)."
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/gangs.html"

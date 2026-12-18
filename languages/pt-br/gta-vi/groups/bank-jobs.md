@@ -3,8 +3,8 @@ title: "Assaltos a banco"
 parent: "Profissões"
 grand_parent: "Gangues, facções e profissões"
 nav_exclude: true
+description: "22 bancos: 14 agências pequenas (saqueie a gaveta de dinheiro e o cofre) e 8 grandes, com cofres-fortes que só abrem quando um carro-forte faz uma entrega."
 permalink: "/pt-br/gta-vi/groups/bank-jobs.html"
-description: "22 bancos: 14 agências pequenas (saqueie a gaveta de dinheiro e o cofre) e 8 grandes, com cofres-fortes que só abrem quando um carro-forte faz uma entrega.…"
 lang: "pt-br"
 generated: true
 nav_url: "/pt-br/gta-vi/groups/jobs.html"

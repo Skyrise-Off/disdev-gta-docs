@@ -3,8 +3,8 @@ title: "Dodos Rising"
 parent: "Çeteler"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
+description: "Vice City International Airport'un güneyinde, kendi görev zinciri olan hayvan hakları aktivist grubu (bir parodi)."
 permalink: "/tr/gta-vi/groups/dodos-rising.html"
-description: "Vice City International Airport'un güneyinde, kendi görev zinciri olan hayvan hakları aktivist grubu (bir parodi). Görüldüğü yerler: Sisters of the Sea,…"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/gangs.html"

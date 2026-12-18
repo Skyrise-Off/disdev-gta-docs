@@ -3,8 +3,8 @@ title: "Final Chapter MC"
 parent: "Gangy"
 grand_parent: "Gangy, frakce a povolání"
 nav_exclude: true
+description: "Motorkářský klub psanců z Ambrosie, založený 1982, s veřejnými charitativními akcemi a soukromou výrobou pervitinu, vydíráním a organizovaným zločinem."
 permalink: "/cs/gta-vi/groups/final-chapter-mc.html"
-description: "Motorkářský klub psanců z Ambrosie, založený 1982, s veřejnými charitativními akcemi a soukromou výrobou pervitinu, vydíráním a organizovaným zločinem.…"
 lang: "cs"
 generated: true
 nav_url: "/cs/gta-vi/groups/gangs.html"

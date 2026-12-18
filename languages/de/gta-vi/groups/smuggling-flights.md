@@ -3,8 +3,8 @@ title: "Schmuggelflüge und Bootsfahrten"
 parent: "Berufe"
 grand_parent: "Gangs, Fraktionen und Berufe"
 nav_exclude: true
+description: "Drogen- und Waffentransporte für Brian Heders Crew und Pilot Pete, darunter die fünfteilige Kette The Last Mile."
 permalink: "/de/gta-vi/groups/smuggling-flights.html"
-description: "Dokumentation für Entwickler von FiveM-Skripten und GTA-Mods über die GTA-Spiele, beginnend mit GTA V (Fakten und Links; nicht mit Rockstar Games verbunden)."
 lang: "de"
 generated: true
 nav_url: "/de/gta-vi/groups/jobs.html"

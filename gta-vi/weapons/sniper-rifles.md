@@ -3,8 +3,8 @@ title: "Sniper rifles"
 parent: "Weapons"
 grand_parent: "GTA VI"
 nav_order: 8
-has_toc: false
-description: "Documentation for developers of FiveM scripts and GTA mods, about the GTA games, starting with GTA V (facts and links; not affiliated with Rockstar Games)."
+description: "Sniper rifles. The 66 standard weapons by category, with maker and where to get them."
+icon: "focus-2"
 lang: "en"
 generated: true
 ---
@@ -13,13 +13,13 @@ generated: true
 
 # Sniper rifles
 
-| Weapon | Where to get it | Confidence |
-|---|---|---|
-| **Fortune &amp; Son Laird 350**<br><small>Maker: Fortune &amp; Son</small> | Ammu-Nation <small>(also hunting stores)</small> | One source |
-| **Shrewsbury SM-69**<br><small>Maker: Shrewsbury</small> | Expanded Ammu-Nation only <small>or HUNT (after unlock)</small> | One source |
-| **Shrewsbury SMS-01**<br><small>Maker: Shrewsbury</small> | Reward from an activity or a questline <small>(ninth hunting quest)</small> | One source |
-| **Fairview FF-SR**<br><small>Maker: Fairview</small> | Expanded Ammu-Nation only | One source |
-| **Fairview FF-50**<br><small>Maker: Fairview</small> | Expanded Ammu-Nation only | One source |
+<div class="vgrid">
+<div class="vcard vcard--weapon" id="fortune-and-son-laird-350"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fortune-and-son-laird-350.html" title="Fortune &amp; Son Laird 350">Fortune &amp; Son Laird 350</a><span class="vsub vsub--none">Fortune &amp; Son</span><p class="vdesc">Ammu-Nation <small>(also hunting stores)</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sm-69"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sm-69.html" title="Shrewsbury SM-69">Shrewsbury SM-69</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Expanded Ammu-Nation only <small>or HUNT (after unlock)</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="shrewsbury-sms-01"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/shrewsbury-sms-01.html" title="Shrewsbury SMS-01">Shrewsbury SMS-01</a><span class="vsub vsub--none">Shrewsbury</span><p class="vdesc">Reward from an activity or a questline <small>(ninth hunting quest)</small></p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-sr"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-sr.html" title="Fairview FF-SR">Fairview FF-SR</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Expanded Ammu-Nation only</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+<div class="vcard vcard--weapon" id="fairview-ff-50"><span class="vpic" aria-hidden="true"></span><div class="vbody"><a class="vname" href="details/fairview-ff-50.html" title="Fairview FF-50">Fairview FF-50</a><span class="vsub vsub--none">Fairview</span><p class="vdesc">Expanded Ammu-Nation only</p><dl class="vfields vfields--wide"><div><dt>Confidence</dt><dd><span class="vval">One source</span></dd></div></dl></div></div>
+</div>
 
 ## Sources
 

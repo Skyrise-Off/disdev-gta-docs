@@ -3,8 +3,8 @@ title: "Polis botu ve helikopteri"
 parent: "Gruplar"
 grand_parent: "Çeteler, gruplar ve meslekler"
 nav_exclude: true
-permalink: "/tr/gta-vi/groups/police-boat.html"
 description: "Shitzu Squalo botunun yukarıdan çekilmiş bir ekran görüntüsü, yakınında bir polis botunu ve tepede bir polis helikopterini gösterir."
+permalink: "/tr/gta-vi/groups/police-boat.html"
 lang: "tr"
 generated: true
 nav_url: "/tr/gta-vi/groups/factions.html"

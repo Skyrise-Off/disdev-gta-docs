@@ -3,8 +3,8 @@ title: "Cellerica"
 parent: "Găști"
 grand_parent: "Găști, facțiuni și meserii"
 nav_exclude: true
+description: "Grup de marketing multi-nivel centrat pe femei, care arată ca un brand de wellness și vinde vape-uri Manifesticks amestecate cu crack."
 permalink: "/ro/gta-vi/groups/cellerica.html"
-description: "Documentație pentru dezvoltatorii de scripturi FiveM și moduri GTA despre jocurile GTA, începând cu GTA V (fapte și linkuri; neafiliat cu Rockstar Games)."
 lang: "ro"
 generated: true
 nav_url: "/ro/gta-vi/groups/gangs.html"

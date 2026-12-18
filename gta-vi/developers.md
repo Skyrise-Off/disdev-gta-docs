@@ -2,6 +2,7 @@
 title: "For developers"
 parent: "GTA VI"
 nav_order: 7
+icon: "code"
 description: "Where GTA VI stands for people who make scripts and servers, as of 17 December 2026. The short answer: the game is on consoles only, and nothing is…"
 lang: "en"
 generated: true

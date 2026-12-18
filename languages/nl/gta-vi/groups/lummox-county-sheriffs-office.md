@@ -3,8 +3,8 @@ title: "Lummox County Sheriff's Office (LSO)"
 parent: "Facties"
 grand_parent: "Bendes, facties en beroepen"
 nav_exclude: true
+description: "Sheriff van Lummox County met een SWAT Special Response Unit; geen eigen bureau, de auto's staan geparkeerd bij het bureau van de Highway Patrol in Moreau."
 permalink: "/nl/gta-vi/groups/lummox-county-sheriffs-office.html"
-description: "Sheriff van Lummox County met een SWAT Special Response Unit; geen eigen bureau, de auto's staan geparkeerd bij het bureau van de Highway Patrol in Moreau.…"
 lang: "nl"
 generated: true
 nav_url: "/nl/gta-vi/groups/factions.html"

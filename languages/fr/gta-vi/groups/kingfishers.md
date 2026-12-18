@@ -3,8 +3,8 @@ title: "Kingfishers"
 parent: "Gangs"
 grand_parent: "Gangs, factions et métiers"
 nav_exclude: true
+description: "Gang du marais de Grassrivers qui fait passer drogue et contrebande depuis la côte et tient un marché noir d'animaux exotiques."
 permalink: "/fr/gta-vi/groups/kingfishers.html"
-description: "Documentation pour les développeurs de scripts FiveM et de mods GTA, sur les jeux GTA, en commençant par GTA V (faits et liens ; non affilié à Rockstar Games)."
 lang: "fr"
 generated: true
 nav_url: "/fr/gta-vi/groups/gangs.html"
