@@ -65,6 +65,19 @@ Still life only: the weapon lies on a surface, nobody holds it. **ChatGPT refuse
 Each entry card shows the glyph of its section (users, flag, tool) until its picture exists: the build takes
 `vi-group-<id>.webp` as soon as the file is there (`viGroupArt` in `tools/build/sections/groups.js`). No real logo, no real police livery text: colours only, as in the data.
 
+**State 18/12: all 70 done, none refused.** Portraits exported with crop `0.05` (marabunta-grande-m7, kordell-grants-crew,
+giorgios-orca-team, pussy-palace-private-security, shakedowns, treasure-diving, stunts, ambrosia-bikers).
+Prompt additions that were needed (the subjects below stay the reference):
+- every car, SUV, van or truck: add *"The car must be a fictional design that does not resemble any real car brand or
+  model: smooth wedge-shaped futuristic body, slim horizontal light-bar headlights, no grille, no badge or emblem"*
+  (SUVs, pickups and trucks: *"rounded boxy body, simple flat grille, slightly toy-like proportions, no badge or emblem"*).
+  Without it ChatGPT draws police sedans that look like a real American muscle sedan, and rounded "toy-like" cars with
+  round headlights drift towards a real British compact: both were redone;
+- watches (leonida-russian-mafia, fencing): *"of invented design, plain dials with no brand mark"* (the first render
+  had crown-like marks on the dials and was redone).
+To check by Jason: military (the jet looks close to a real stealth fighter), national-park-rangers and hunting (generic
+American pickups), national-coast-guard (the real-life diagonal stripe colours on the hull).
+
 ### Gangs and crews (`vi-group-<id>.webp`)
 
 | id | Subject |
