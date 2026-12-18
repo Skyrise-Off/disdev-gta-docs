@@ -3,7 +3,9 @@
 // GTA VI: same shape, from data/gta-vi-groups.json (Rockstar's official pages only).
 // Facts: data/groups.json, data/jobs.json (GTA Wiki, game data, public code of the frameworks), data/gta-vi-groups.json.
 // The sentences that describe a group or a job are English in the data files; labels, titles and cards are translated (i18n/orgs.js, orgs-sub.js).
-const { peds, interiors, bySpawn, FIVEM_PED, FIVEM_VEHICLE, CLASS_SLUG, ART, esc } = require('../lib/data.js');
+const { ROOT, peds, interiors, bySpawn, FIVEM_PED, FIVEM_VEHICLE, CLASS_SLUG, ART, esc } = require('../lib/data.js');
+// GTA VI entry picture (assets/images/cards/vi-group-<id>.webp, list in docs/GTA-VI-IMAGES.md); null = the section glyph.
+const viGroupArt = id => require('fs').existsSync(require('path').join(ROOT, 'assets', 'images', 'cards', `vi-group-${id}.webp`)) ? `{{ '${ART(`vi-group-${id}`)}' | relative_url }}` : null;
 const { row, codeRow, vcard, vgrid, picture, cardName, subtitle, glyphPicture, vehicleCard } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 const G = require('../lib/groups.js');
@@ -308,7 +310,7 @@ module.exports.buildViGroups = function buildViGroups(lang, s, TITLE) {
   const vPlace = it => V(it, 'place', 'place in Leonida; place names stay as in the game');
   const vText = it => V(it, 'text');
   const firstSentence = x => x.replace(/^([\s\S]*?[.!?])\s[\s\S]*$/, '$1');
-  const entryCard = (it, glyph) => vcard({ id: it.id, media: glyphPicture(glyph, t.words.noImage), body: `${cardName(vName(it), `${it.id}.html`)}<p class="vdesc">${esc(firstSentence(vText(it)))}</p><dl class="vfields">${[
+  const entryCard = (it, glyph) => vcard({ id: it.id, media: viGroupArt(it.id) ? picture(viGroupArt(it.id), vName(it), t.words.noImage, 'cover') : glyphPicture(glyph, t.words.noImage), body: `${cardName(vName(it), `${it.id}.html`)}<p class="vdesc">${esc(firstSentence(vText(it)))}</p><dl class="vfields">${[
     (it.kind ? row(X.l.kind, esc(vKind(it)), vKind(it)) : ''), it.place ? row(O.f.place, esc(vPlace(it)), vPlace(it)) : ''].join('')}</dl>` });
   // category page of the section: three cards, the "left out" list; old anchors of the one-page version stay valid
   newPage();

@@ -1,6 +1,9 @@
 // GTA VI: Missions (by chapter) and Weapons (by category). Facts: data/gta-vi-story.json, written from the research notes
 // (docs/recherche/gta6: KeenGamer, Dork, GameLeap, shipmindlabs/gta6-companion). Texts of the facts are English; titles and labels are translated.
-const { ART, esc } = require('../lib/data.js');
+const fs = require('fs'), path = require('path');
+const { ROOT, ART, esc } = require('../lib/data.js');
+// Card picture of a chapter or a weapon category: its own picture when the file exists (docs/GTA-VI-IMAGES.md), else the shared one.
+const ownArt = (name, fallback) => ART(fs.existsSync(path.join(ROOT, 'assets', 'images', 'cards', `${name}.webp`)) ? name : fallback);
 const { row, vcard, vgrid, glyphPicture, cardName } = require('../lib/html.js');
 const { page, link, sourcesLine } = require('../lib/writer.js');
 const { scope, keyOf, englishNote } = require('../lib/tr.js');
@@ -39,7 +42,7 @@ module.exports.buildViStory = function buildViStory(lang, s, TITLE) {
   newPage();
   const missionsIntro = D('gta-vi-missions.intro', DATA.missionsIntro);
   page(lang, 'gta-vi/missions.md', { title: Y.missions, parent: TITLE, nav_order: 5, has_children: true, has_toc: false,
-    cards: chPages.map(c => ({ title: `${Y.chapter} ${c.n}: ${c.name}`, url: link(lang, `/gta-vi/missions/${c.slug}.html`), image: ART('vi-gameplay'), badge: String(c.missions.length) })) }, `
+    cards: chPages.map(c => ({ title: `${Y.chapter} ${c.n}: ${c.name}`, url: link(lang, `/gta-vi/missions/${c.slug}.html`), image: ownArt(`vi-chapter-${c.n}`, 'vi-missions'), badge: String(c.missions.length) })) }, `
 # ${Y.missions}
 
 ${missionsIntro}
@@ -74,7 +77,7 @@ ${consulted}${note()}
   newPage();
   const weaponsIntro = D('gta-vi-weapons.intro', DATA.weaponsIntro);
   page(lang, 'gta-vi/weapons.md', { title: Y.weapons, parent: TITLE, nav_order: 6, has_children: true, has_toc: false,
-    cards: cats.map(c => ({ title: c.title, url: link(lang, `/gta-vi/weapons/${c.slug}.html`), image: ART('vi-gameplay'), badge: String(c.weapons.length) })) }, `
+    cards: cats.map(c => ({ title: c.title, url: link(lang, `/gta-vi/weapons/${c.slug}.html`), image: ownArt(`vi-weapons-${c.slug}`, 'vi-gameplay'), badge: String(c.weapons.length) })) }, `
 # ${Y.weapons}
 
 ${weaponsIntro}

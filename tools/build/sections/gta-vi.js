@@ -100,7 +100,7 @@ module.exports = function buildGtaVi(lang, s) {
   const art = { overview: { image: LOGO, fit: 'logo', tone: 'dark', logo_w: logoWidth(807 / 540) }, locations: { image: ART('vi-locations') }, characters: { image: ART('vi-characters') },
     vehicles: { image: ART('vi-vehicles'), badge: n('vehicle', CARS.length) }, gameplay: { image: ART('vi-gameplay') },
     sources: { image: ART('vi-sources') },
-    groups: { image: ART('vi-gangs') }, missions: { image: ART('vi-gameplay') }, weapons: { image: ART('vi-gameplay') }, developers: { image: ART('vi-sources') } };
+    groups: { image: ART('vi-gangs') }, missions: { image: ART('vi-missions') }, weapons: { image: ART('vi-gameplay') }, developers: { image: ART('vi-developers') } };
   page(lang, 'gta-vi/index.md', { title: TITLE, nav_order: 4, has_children: true, has_toc: false,
     cards: PAGES.map((slug, i) => ({ title: title(i), url: link(lang, slug === 'vehicles' ? '/gta-vi/vehicles/' : `/gta-vi/${slug}.html`), text: info(slug)[1], ...art[slug] })) }, `
 # ${TITLE}
