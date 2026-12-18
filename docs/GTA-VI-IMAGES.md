@@ -75,8 +75,25 @@ Prompt additions that were needed (the subjects below stay the reference):
   round headlights drift towards a real British compact: both were redone;
 - watches (leonida-russian-mafia, fencing): *"of invented design, plain dials with no brand mark"* (the first render
   had crown-like marks on the dials and was redone).
-To check by Jason: military (the jet looks close to a real stealth fighter), national-park-rangers and hunting (generic
-American pickups), national-coast-guard (the real-life diagonal stripe colours on the hull).
+
+**Redone 18/12 (second pass, none refused)** because they were still too close to real designs:
+- `military`: the jet looked like a real stealth fighter. Now *"a fictional stubby twin-boom aircraft with no real
+  design: short rounded central fuselage, two thin tail booms joined by one horizontal tail, straight wings; it must not
+  resemble any real aircraft (no stealth fighter, no real jet), no insignia, no markings"*.
+- `national-coast-guard`: the hull had the real-life slanted red and blue stripe. Now *"invented colour scheme: pale
+  sand-beige hull with a single plain teal band along the waterline, off-white superstructure; pale sand-beige helicopter
+  with a teal tail. No diagonal stripe, no slanted racing stripe, no red or blue stripe, no insignia"*.
+- `fencing`: watches with a plain smooth round bezel, *"no octagonal, angular or screwed bezel anywhere"*.
+- `national-park-rangers`, `hunting`: the short pickup addition still gave a real American heavy-duty truck face. What
+  works: *"The pickup must be a fictional design that does not resemble any real car brand or model (not a Ford,
+  Chevrolet, GMC, Ram or Toyota truck): compact rounded boxy body, short rounded hood, a simple flat smooth grille panel
+  without slots or bars, slim horizontal light-bar headlights, slightly toy-like proportions, no badge or emblem"*.
+- `watson-bay-police-department`, `vice-dale-police-department`, `vice-beach-police-department`,
+  `ambrosia-police-department`: the wedge addition alone gave, twice out of four, a sedan close to a real electric
+  luxury sedan. What works: *"The car must be a fictional design that does not resemble any real car brand or model (not
+  a Tesla, Lucid, Dodge, Ford or Chevrolet): smooth wedge-shaped futuristic body with crisp angular faceted panels and a
+  short high cabin, slim horizontal light-bar headlights, no grille, no badge or emblem. Police livery in colours only,
+  no text, no star, no shield, no emblem"* (watson-bay was fine with the plain wedge addition plus the livery sentence).
 
 ### Gangs and crews (`vi-group-<id>.webp`)
 
